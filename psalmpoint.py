@@ -1301,66 +1301,81 @@ def html_line_sing(words, st, meta, ctr):
 
 
 SING_CSS = """
-.sing{display:flex;gap:.7em;justify-content:center;align-items:center;flex-wrap:wrap;margin:.2em 0 1.5em}
+.sing{position:sticky;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
+ flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper);
+ box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
 .sing .tempo{font-size:.8em;color:var(--note)}
 .sing .tempo input{vertical-align:middle;margin-left:.3em}
 .sing .tempo output{margin-left:.45em;font-variant-numeric:tabular-nums;color:var(--accent)}
-.syl{border-radius:4px;transition:background .12s ease,color .12s ease}
+.syl{border-radius:4px;cursor:pointer;transition:background .12s ease,color .12s ease}
+.syl:hover{background:rgba(140,43,31,.09)}
 .syl.lit{background:rgba(140,43,31,.16);color:var(--accent)}
 .syl.lit .s svg{fill:var(--accent)}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
 """
 
 SING_JS = """(function(){
- var seq=%s, baseM=%d, ac=null, playing=false, voices=[], raf=null, startT=0, lastEl=-1;
+ var seq=%s, baseM=%d;
+ var ac=null, playing=false, voices=[], raf=null, startT=0, lastEl=-1, curIdx=0;
  var cum=[], durs=[], total=0;
  var btn=document.getElementById("singBtn"), sel=document.getElementById("trSel"),
-     tempo=document.getElementById("tempo");
+     tempo=document.getElementById("tempo"), tout=document.getElementById("tempoVal"),
+     bar=document.querySelector(".sing");
  var els=Array.prototype.slice.call(document.querySelectorAll(".syl"));
- var tout=document.getElementById("tempoVal");
+ var elToSeq={};                                             // element index -> position in seq
+ for(var q=0;q<seq.length;q++){ if(seq[q][0]>=0 && elToSeq[seq[q][0]]===undefined) elToSeq[seq[q][0]]=q; }
  function showTempo(){ if(tout) tout.textContent = tempo.value + " / 7"; }
- if(tempo){ tempo.addEventListener("input", showTempo); } showTempo();
- function label(){ btn.textContent = playing ? "■ Stop" : "▶ Zing mee";
+ showTempo();
+ function slotLen(){ return 0.72-((+tempo.value)-1)*((0.72-0.22)/6); }    // step 1=slow .. 7=fast
+ function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
+ function label(){ btn.textContent = playing ? "⏸ Pauze" : (curIdx>0 ? "▶ Verder" : "▶ Zing mee");
   btn.classList.toggle("playing", playing); }
  function clearLit(){ if(lastEl>=0&&els[lastEl]) els[lastEl].classList.remove("lit"); }
- function stop(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[];
-  if(raf) cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; playing=false; label(); }
- function tone(t,f,dur){ var g=ac.createGain(); g.connect(ac.destination);
+ function ensureVisible(node){ var r=node.getBoundingClientRect(),
+   h=window.innerHeight||document.documentElement.clientHeight,
+   toppad=(bar?bar.getBoundingClientRect().bottom:60)+12;
+  if(r.top<toppad || r.bottom>h-24) node.scrollIntoView({block:"center"}); }
+ function litNow(el){ if(el===lastEl) return; clearLit();
+  if(el>=0&&els[el]){ els[el].classList.add("lit"); ensureVisible(els[el]); } lastEl=el; }
+ function tone(t,f,dur){ dur=Math.max(0.08,dur); var g=ac.createGain(); g.connect(ac.destination);
   g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(0.13,t+0.04);
   g.gain.setValueAtTime(0.13,t+dur-0.06); g.gain.linearRampToValueAtTime(0,t+dur);
   [[1,1],[2,0.5],[3,0.28],[4,0.14]].forEach(function(h){ var o=ac.createOscillator();
    o.type="sine"; o.frequency.value=f*h[0]; var gg=ac.createGain(); gg.gain.value=h[1];
    o.connect(gg); gg.connect(g); o.start(t); o.stop(t+dur); voices.push(o);}); }
- function stepUI(){ var e=ac.currentTime-startT, idx=-1, k;
-  for(k=0;k<seq.length;k++){ if(e>=cum[k] && e<cum[k]+durs[k]){ idx=k; break; } }
-  var el = idx>=0 ? seq[idx][0] : -1;
-  if(el!==lastEl){ clearLit();
-   if(el>=0&&els[el]){ els[el].classList.add("lit"); els[el].scrollIntoView({block:"nearest"}); }
-   lastEl=el; }
-  if(e < total+0.3 && playing) raf=requestAnimationFrame(stepUI); else stop(); }
- btn.addEventListener("click",function(){
-  if(playing){ stop(); return; }
-  if(!ac) ac=new (window.AudioContext||window.webkitAudioContext)();
-  ac.resume();
-  var slot=0.72-((+tempo.value)-1)*((0.72-0.22)/6), shift=(+sel.value)-baseM;   // step 1=slow .. 7=fast
-  var freq=function(m){ return 440*Math.pow(2,(m+shift-69)/12); };
-  startT=ac.currentTime+0.2;
-  cum=[]; durs=[]; var acc=0, k;                             // start/length (s) of each entry
-  for(k=0;k<seq.length;k++){ cum.push(acc); durs.push(seq[k][2]*slot); acc+=durs[k]; }
-  total=acc;
-  var i=0;                                                   // schedule the whole psalm
+ function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
+ function recompute(){ var slot=slotLen(), acc=0, k; cum=[]; durs=[];
+  for(k=0;k<seq.length;k++){ cum.push(acc); durs.push(seq[k][2]*slot); acc+=durs[k]; } total=acc; }
+ function schedule(from){ var slot=slotLen(), i=from, k;      // schedule tones from entry 'from' on
   while(i<seq.length){ var p=seq[i][1];
    if(p===null){ i++; continue; }                            // a breath / pause: silence
    if(p.length===1){ var j=i;                                // hold one note continuously over a run
      while(j+1<seq.length && seq[j+1][1] && seq[j+1][1].length===1 && seq[j+1][1][0]===p[0]) j++;
      tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])-0.03); i=j+1; }
-   else { var nn=p.length, lead=1.0*slot;                    // podatus: each lead note a full beat,
-     var lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // then hold the last note
-     if(lastDur < 0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
+   else { var nn=p.length, lead=slot, lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // podatus
+     if(lastDur<0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
      for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead*0.95);
-     tone(startT+cum[i]+lastStart, freq(p[nn-1]), lastDur*0.95); i++; } }
-  playing=true; label(); stepUI();
- });
+     tone(startT+cum[i]+lastStart, freq(p[nn-1]), lastDur*0.95); i++; } } }
+ function stepUI(){ var e=ac.currentTime-startT, idx=-1, k;
+  for(k=0;k<seq.length;k++){ if(e>=cum[k] && e<cum[k]+durs[k]){ idx=k; break; } }
+  if(idx>=0){ curIdx=idx; litNow(seq[idx][0]); }
+  if(playing && e<total+0.3){ raf=requestAnimationFrame(stepUI); }
+  else if(playing){ playing=false; curIdx=0; killVoices();   // reached the end
+    if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; label(); } }
+ function playFrom(i){ if(!ac) ac=new (window.AudioContext||window.webkitAudioContext)(); ac.resume();
+  killVoices(); if(raf)cancelAnimationFrame(raf); recompute();
+  if(i<0||i>=seq.length) i=0; curIdx=i;
+  startT=ac.currentTime+0.12-cum[i]; schedule(i);            // so entry i sounds now
+  playing=true; label(); raf=requestAnimationFrame(stepUI); }
+ function pause(){ killVoices(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false; label(); }
+ btn.addEventListener("click", function(){ if(playing) pause(); else playFrom(curIdx); });
+ var reTimer=null;                                           // live tempo change, coalesced
+ if(tempo) tempo.addEventListener("input", function(){ showTempo();
+   if(playing){ if(reTimer)clearTimeout(reTimer); reTimer=setTimeout(function(){ if(playing) playFrom(curIdx); },60); } });
+ if(sel) sel.addEventListener("change", function(){ if(playing) playFrom(curIdx); });  // live pitch
+ els.forEach(function(node, ix){ node.addEventListener("click", function(){   // click a word to jump
+   var k=elToSeq[ix]; if(k===undefined) return; curIdx=k;
+   if(playing){ playFrom(k); } else { litNow(ix); label(); } }); });
 })();"""
 
 
