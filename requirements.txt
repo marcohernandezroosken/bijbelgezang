@@ -1,0 +1,5 @@
+# Nodig om de site te bouwen (build.py / psalmpoint.py).
+# De gegenereerde HTML in docs/ is op zichzelf staand en heeft niets nodig.
+reportlab>=4.0          # PDF-uitvoer + de noten
+music21>=9.0            # de gegraveerde toonformule-notenbalk bovenaan de meezing-pagina
+showscore>=0.1.4        # rendert die notenbalk met OpenSheetMusicDisplay (inline in de HTML)

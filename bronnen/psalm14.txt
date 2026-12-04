@@ -1,0 +1,38 @@
+label:         Psalm
+chapter:       14
+psalmtitle:    Een psalm van Dauíd.
+heading:       auto
+subtitle:      Toon VIII.5
+intonation:    GAC
+reciting note: C
+transpose:     G
+
+1. O |Heer, |wie zal verblijven in Uw taber|na|kel?             => DC
+   En wie zal zich legeren in Uw |hei|li|ge |berg?               => BCA(G-A)
+
+2. Hij, Die vlekkeloos voortgaat en rechtvaardigheid |werkt;     => D
+   de waarheid sprekende |met |Zijn |hart                        => BCA
+
+3. Die niet bedrogen heeft met Zijn tong, *
+   noch Zijn naaste kwaad aangedaan |heeft,                      => D
+   en geen laster tegen Zijn bloedverwant |heeft |aan|vaard.     => BCA
+
+4. De kwaaddoener is veracht geweest tegenover Hem,
+   maar wie de Heer vreest |eert |Hij;                           => DC
+   Hij, Die zweert tot Zijn naaste en |het |niet |ont|bindt.      => BCA(G-A)
+
+5. Zijn goud heeft Hij niet gegeven tegen |ren|te,                => DC
+   en Hij heeft geen geschenk ontvangen tegen |de |on|schul|di|ge.   => BCAA(G-A)
+
+6. Hij Die deze dingen |doet                                     => D
+   zal tot in eeuwig|heid |niet |wan|ke|len.                    => BCAA(G-A)
+
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam             => D
+   zij de |ze|gen |en |de |eer                                   => BCAA(G-A)
+   en de glorie en de |kracht                                    => D
+   tot in de eeuwen der |eeuw|en. |A|men!                        => BCA(G-A)
+
+# Ending (differentia) BCA(G-A): A is the stressed syllable, B and C just before it,
+# (G-A) on the last syllable.  Stressed syllable = last syllable: no podatus (BCA).
+# Syllables after the stress repeat A:  BCAA(G-A)
+# Pause inside a line:  *     Extra pause (symbol + new line):  †

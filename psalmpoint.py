@@ -1,0 +1,1534 @@
+#!/usr/bin/env python3
+"""
+psalmpoint.py - compact psalm-tone pointing above/below the text.  PDF + HTML.
+
+The reciting note (tenor) gets NO mark; think of the text itself as the line
+on which the tenor C sits.  Every other note is a small oval note head above
+the syllable (higher than the tenor) or below it (lower than the tenor).  The
+height encodes the pitch.  Ledger lines work like those above or below a G
+clef: with C on a line, D and B are in a space (no line), E and A are ON a
+line, G sits below the A line, F is on a line with another line above it -
+every line between the tenor and the note is drawn.  Notes sung on one
+syllable (podatus = rising, clivis = falling) are two note heads joined by a
+slur (legato).  No stems.
+
+INPUT FILE   (see psalm14.txt)
+----------
+    label:       Psalm            (header line 1 is "PSALM 14")
+    chapter:     14
+    psalmtitle:  Een psalm van Dauíd.
+    heading:     auto             (auto = first 5 words of verse 1; or write it)
+    heading_words: 5
+    subtitle:    Toon VIII.5
+    tenor:       C                (reciting note, default C)
+    intonation:  GAC              (first lines of the FIRST verse only)
+    intonation_each_verse: no     (yes = at the start of every verse)
+    tenor_on_line: yes
+
+    1. O |Heer, |wie |zal verblijven in Uw taber|na|kel?   => DC
+       En wie zal zich legeren in Uw |hei|li|ge |berg?     => BC(G-A)
+
+* A pipe '|' marks a syllable that carries a note: the text from the pipe to
+  the next pipe or space.  Write the pipe where the syllable begins, also in
+  the middle of a word (taber|na|kel).  The pipe is never printed.
+* The notes after '=>' are given, in order, to the LAST marked syllables of the
+  line.  A note equal to the tenor (C) is not drawn but does use up a syllable.
+  If the line has more marked syllables than notes, the first ones are plain
+  recitation.  (G-A) = several notes on ONE syllable (rising = podatus, falling
+  = clivis).  A letter is the nearest such note to the tenor; G' = octave up,
+  F, = octave down.
+* The intonation notes go to the FIRST marked syllables of the first line of
+  the verse (in the example above: Heer = G, wie = A, zal = C).
+* A line without notes after '=>' is plain recitation.
+* A line starting with a number (or a reference such as "Op. 5:13") starts a
+  new verse; the lines below it (without a number) are the next lines of the
+  same verse.  Lines starting with # are comments.  The 2nd, 3rd ... line of a
+  verse is indented a little.
+* Pauses inside a line:   *   = pause, the line goes on
+                          †   = extra pause, followed by a new line
+  (a lone + is accepted in place of †).  Write them in the text and give each
+  part its own notes:   ... |werk|en * ... |hart   =>   DC * BCA
+
+USAGE
+-----
+    python3 psalmpoint.py psalm14.txt            # -> psalm14.pdf + psalm14.html
+    python3 psalmpoint.py psalm14.txt --only html
+    python3 psalmpoint.py psalm14.txt --style numbers
+    python3 psalmpoint.py psalm14.txt --size 12 --step 2.6 --paper a5
+
+All lines are equally far apart.  That distance is the smallest one at which
+no note touches a note or the text of a neighbouring line, so it is set by
+the deepest / highest note used; a smaller --step makes the notes (and the
+line distance) smaller.
+
+Requires:  pip install reportlab      (HTML output needs nothing)
+"""
+import argparse
+import html
+import os
+import re
+import sys
+
+from reportlab.lib.pagesizes import A4, A5
+from reportlab.lib.units import mm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
+
+LETTERS = "CDEFGAB"
+PUNCT = "\"'“”‘’«».,;:!?()[]—–-…"
+ACCENT = (0.55, 0.17, 0.12)
+ACCENT_HEX = "#8c2b1f"
+NOTE = (0.29, 0.29, 0.28)          # charcoal for the note heads / slurs (not pure black)
+NOTE_HEX = "#49494b"
+PAUSE = "\u00a0*"            # glued to the last word before a pause
+DAGGER = "\u00a0†"           # glued to the last word before an extra pause
+SYMS = (PAUSE, DAGGER)
+SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
+
+# ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
+LONG, SHORT, TILT = 1.18, 0.74, 20     # semi-axes of the oval, tilt in degrees (slanted like engraved note heads)
+HALF_W, HALF_H = LONG, SHORT           # visual half size of the oval
+PITCH = 3.0                            # distance between notes of one neume
+LINE_OVER = 0.75                       # ledger line overhang
+LINE_W, SLUR_W = 0.2, 0.22
+SLUR_GAP, SLUR_BULGE = 0.2, 0.9
+VK = 0.72                              # vertical compression of the pitch steps
+
+
+def neume_geometry(steps, on_line):
+    """steps = pitch steps relative to the tenor, one neume.
+    -> (shapes, (x0, y0, x1, y1)).
+    shapes: ('line',xa,y,xb) | ('head',x,y) | ('slur',x0,y0,x1,y1,bulge)"""
+    n = len(steps)
+    xs = [(k - (n - 1) / 2) * PITCH for k in range(n)]
+    below = min(steps) < 0
+    shapes = []
+    for x, s in zip(xs, steps):                       # ledger lines
+        d = 1 if s > 0 else -1
+        for m in range(1, abs(s) + 1):
+            if (m % 2 == 0) == on_line:
+                shapes.append(("line", x - HALF_W - LINE_OVER, d * m * VK, x + HALF_W + LINE_OVER))
+    for x, s in zip(xs, steps):
+        shapes.append(("head", x, s * VK))
+    dirn = -1 if below else 1
+    for k in range(n - 1):                            # slurs
+        off = dirn * (HALF_H + SLUR_GAP)
+        shapes.append(("slur", xs[k], steps[k] * VK + off, xs[k + 1], steps[k + 1] * VK + off,
+                       dirn * SLUR_BULGE))
+    bx0 = by0 = 1e9
+    bx1 = by1 = -1e9
+    for sh in shapes:
+        if sh[0] == "head":
+            a, b, c_, d = sh[1] - HALF_W, sh[2] - HALF_H, sh[1] + HALF_W, sh[2] + HALF_H
+        elif sh[0] == "line":
+            a, b, c_, d = sh[1], sh[2] - LINE_W, sh[3], sh[2] + LINE_W
+        else:
+            peak = 0.75 * sh[5]
+            a, c_ = sh[1], sh[3]
+            b, d = min(sh[2], sh[4], sh[2] + peak, sh[4] + peak), \
+                max(sh[2], sh[4], sh[2] + peak, sh[4] + peak)
+        bx0, by0, bx1, by1 = min(bx0, a), min(by0, b), max(bx1, c_), max(by1, d)
+    return shapes, (bx0, by0, bx1, by1)
+
+
+def slur_points(sh):
+    _, x0, y0, x1, y1, b = sh
+    x0, x1 = x0 + 0.35, x1 - 0.35
+    dx = (x1 - x0) * 0.25
+    return (x0, y0), (x0 + dx, y0 + b), (x1 - dx, y1 + b), (x1, y1)
+
+
+# ---- fonts -----------------------------------------------------------------
+FONT_CANDIDATES = [  # (regular, bold, italic)
+    ("/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Regular.ttf",
+     "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Bold.ttf",
+     "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-Italic.ttf"),
+    ("/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+     "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+     "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf"),
+    ("/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+     "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+     "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf"),
+    ("/Library/Fonts/Times New Roman.ttf", "/Library/Fonts/Times New Roman Bold.ttf",
+     "/Library/Fonts/Times New Roman Italic.ttf"),
+    ("C:/Windows/Fonts/times.ttf", "C:/Windows/Fonts/timesbd.ttf", "C:/Windows/Fonts/timesi.ttf"),
+]
+
+
+def register_fonts(user_font=None):
+    cands = ([(user_font, user_font, user_font)] if user_font else []) + FONT_CANDIDATES
+    for reg, bold, ital in cands:
+        if os.path.exists(reg):
+            pdfmetrics.registerFont(TTFont("Body", reg))
+            pdfmetrics.registerFont(TTFont("BodyBold", bold if os.path.exists(bold) else reg))
+            pdfmetrics.registerFont(TTFont("BodyItalic", ital if os.path.exists(ital) else reg))
+            return "Body", "BodyBold", "BodyItalic"
+    return "Times-Roman", "Times-Bold", "Times-Italic"
+
+
+# ---- parsing ---------------------------------------------------------------
+def note_step(tok, tenor):
+    letter = tok[0].upper()
+    d = (LETTERS.index(letter) - LETTERS.index(tenor)) % 7
+    step = d if d <= 3 else d - 7
+    return step + 7 * (tok.count("'") - tok.count(","))
+
+
+def transpose_target(meta):
+    """The reciting note actually rendered. 'transpose' may be a note letter (A-G) or a
+    signed number of steps up/down (e.g. '+3', '-2', 'up 4', 'down 1'; clamped to +-4).
+    Returns (letter, flips_parity); an odd diatonic shift swaps line <-> space."""
+    t = (meta.get("transpose") or "").strip().upper()
+    if not t:
+        return meta["tenor"], False
+    m = re.search(r"(UP|DOWN)?\s*([+-]?\d+)", t)          # numeric shift?
+    if m:
+        n = int(m.group(2))
+        if m.group(1) == "DOWN":
+            n = -abs(n)
+        elif m.group(1) == "UP":
+            n = abs(n)
+        n = max(-4, min(4, n))                            # up to four notes up or down
+        letter = LETTERS[(LETTERS.index(meta["tenor"]) + n) % 7]
+        return letter, (abs(n) % 2 == 1)
+    if t[0] in LETTERS:                                    # a note letter
+        d = (LETTERS.index(t[0]) - LETTERS.index(meta["tenor"])) % 7
+        return t[0], (d % 2 == 1)
+    return meta["tenor"], False
+
+
+def effective_on_line(meta):
+    """Ledger-line parity for the text notation, flipped when transposing to a
+    reciting note that sits in a space (e.g. C on a line -> F in a space)."""
+    base = yes(meta["tenor_on_line"])
+    _, flip = transpose_target(meta)
+    return (not base) if flip else base
+
+
+PITCH_CLASS = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+
+
+def transposed_pitch(meta, step):
+    """(letter, octave) for a pitch 'step' diatonic steps from the (transposed) tenor.
+    The rendered reciting note is the 'transpose' target, else the tenor; it is kept
+    near the staff (reciting C->C5, F->F4, G->G4)."""
+    target, _ = transpose_target(meta)
+    bi = LETTERS.index(target)
+    boct = 5 if bi <= 2 else 4
+    idx = bi + step
+    return LETTERS[idx % 7], boct + idx // 7
+
+
+SHARP_ORDER = "FCGDAEB"
+FLAT_ORDER = "BEADGCF"
+# a diatonic target reciting note implies the key of its major scale (circle of fifths)
+KEY_FIFTHS = {"C": 0, "G": 1, "D": 2, "A": 3, "E": 4, "B": 5, "F": -1}
+
+
+def key_fifths(meta):
+    """Signed number of sharps (+) or flats (-) implied by the transposition.
+    A true transposition of the (white-note) chant to G adds a sharp, so the
+    leading note B becomes F#; to F it adds a flat; etc. -- done automatically."""
+    target, _ = transpose_target(meta)
+    return KEY_FIFTHS.get(target, 0)
+
+
+def alteration(letter, fifths):
+    if fifths > 0 and letter in SHARP_ORDER[:fifths]:
+        return 1
+    if fifths < 0 and letter in FLAT_ORDER[:-fifths]:
+        return -1
+    return 0
+
+
+def true_pitch_name(meta, step):
+    """Pitch with its accidental, spelled for music21 (e.g. 'F#4')."""
+    letter, octave = transposed_pitch(meta, step)
+    alt = alteration(letter, key_fifths(meta))
+    return letter + ("#" if alt > 0 else "-" if alt < 0 else "") + str(octave)
+
+
+def step_to_midi(meta, step):
+    letter, octave = transposed_pitch(meta, step)
+    return (octave + 1) * 12 + PITCH_CLASS[letter] + alteration(letter, key_fifths(meta))
+
+
+def read_note(s, i):
+    if i >= len(s) or s[i].upper() not in LETTERS:
+        raise ValueError(f"note letter A-G expected at '{s[i:i + 5]}' in pointing '{s}'")
+    j = i + 1
+    while j < len(s) and s[j] in "',":
+        j += 1
+    return s[i:j], j
+
+
+def parse_notes(s, tenor):
+    """'DC', 'BC(G-A)', 'GAC' -> list of neumes (a neume = list of pitch steps)."""
+    out, i = [], 0
+    while i < len(s):
+        c = s[i]
+        if c.isspace() or c in ".…":
+            i += 1
+        elif c == "(":
+            j = s.find(")", i)
+            if j < 0:
+                raise ValueError(f"missing ')' in '{s}'")
+            inner, k, steps = s[i + 1:j], 0, []
+            while k < len(inner):
+                if inner[k] in " -–":
+                    k += 1
+                    continue
+                tok, k = read_note(inner, k)
+                steps.append(note_step(tok, tenor))
+            out.append(steps)
+            i = j + 1
+        else:
+            tok, i = read_note(s, i)
+            out.append([note_step(tok, tenor)])
+    return out
+
+
+def yes(v):
+    return str(v).strip().lower() in ("yes", "ja", "true", "1")
+
+
+def auto_pointing(text, formula):
+    """Place a tone formula on the LAST pause-segment of a half-line that carries
+    marked (|) syllables, leaving everything before it as recitation. Returns a
+    '=>'-style pointing string aligned to the segment's pauses (* / †)."""
+    parts = SEP.split(text)
+    segs, seps = parts[0::2], parts[1::2]
+    idx = next((k for k in range(len(segs) - 1, -1, -1) if "|" in segs[k]), None)
+    if idx is None:
+        return ""
+    pseg = ["" for _ in segs]
+    pseg[idx] = formula
+    out = pseg[0]
+    for k in range(len(seps)):
+        out += " " + seps[k] + " " + pseg[k + 1]
+    return out
+
+
+def parse_file(path):
+    meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
+            "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no",
+            "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
+            "mediation": "", "ending": ""}
+    keys = "|".join(sorted(meta, key=len, reverse=True))
+    key_re = re.compile(rf"^({keys})\s*:\s*(.*)$", re.I)
+    num_re = re.compile(r"^\s*(\d+)\.?\s+(.*)$")
+    lab_re = re.compile(r"^\s*((?:[1-3]\s?)?[A-Za-z]{1,6}\.\s?\d+[:,]\d+(?:[-–]\d+)?)\s+(.*)$")
+    verses = []
+    with open(path, encoding="utf-8") as f:
+        raw = f.read().splitlines()
+    for ln, line in enumerate(raw, 1):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        m = key_re.match(line.strip())
+        if m and not verses:
+            meta[m.group(1).lower()] = m.group(2).strip()
+            continue
+        mnum = num_re.match(line)
+        m = mnum or lab_re.match(line)
+        if m:
+            # a verse introduced by a reference label (e.g. "Op. 5:13"), such as the
+            # doxology / Gloria, uses alternating indentation, as if it were two verses
+            verses.append({"number": m.group(1), "lines": [], "alternate": mnum is None})
+            line = m.group(2)
+        if not verses:
+            verses.append({"number": None, "lines": []})
+        text, _, pointing = line.partition("=>")
+        verses[-1]["lines"].append([text.strip(), pointing.strip(), ln])
+    if meta["reciting note"].strip():          # "reciting note:" is an alias for "tenor:"
+        meta["tenor"] = meta["reciting note"]
+    meta["tenor"] = (meta["tenor"].strip().upper() or "C")[0]
+    if meta["tenor"] not in LETTERS:
+        raise ValueError("tenor must be a letter A-G")
+    # A tone with a fixed mediation / ending: a half-line with marked (|) syllables
+    # but no explicit '=> ...' pointing gets the tone's formula automatically.  Within
+    # a verse the half-lines alternate: 1st = mediation, 2nd = ending, 3rd = mediation ...
+    # (no duplicated or podatus notes are added -- the formula is used exactly as given).
+    if meta["ending"] or meta["mediation"]:
+        for v in verses:
+            for i, line in enumerate(v["lines"]):
+                if line[1].strip():                       # explicit pointing wins
+                    continue
+                if "|" not in line[0]:                    # nothing marked -> plain recitation
+                    continue
+                formula = (meta["ending"] if i % 2 == 1 else meta["mediation"]) \
+                    or meta["ending"] or meta["mediation"]
+                line[1] = auto_pointing(line[0], formula)
+    if meta["intonation"]:
+        for vi, v in enumerate(verses):
+            if vi == 0 or yes(meta["intonation_each_verse"]):
+                v["lines"][0].append(meta["intonation"])      # 4th item = intonation notes
+    return meta, verses
+
+
+def build_words(text, notes, intro, ln, raw=False):
+    """-> list of words; word = list of (syllable_text, neume_or_None).
+    A '|' marks a syllable that carries a note: the piece of text from the pipe
+    to the next pipe or space.
+    * The intonation ('intro') runs over the FIRST syllables of the line, one
+      note per syllable, counting every syllable whether it is marked or not
+      (so 'O Heer wie' with GAC -> O=G, Heer=A, wie=C).  The reciting note (C)
+      draws nothing but still uses up its syllable.
+    * The ending/mediation ('notes') goes on the LAST marked syllables.
+    Marked syllables left over, and all unmarked text, are recitation."""
+    words, order, marked = [], [], []
+    for tok in text.split():
+        pieces = [(p, k > 0) for k, p in enumerate(tok.split("|")) if p]
+        if not pieces:
+            continue
+        wi = len(words)
+        words.append([p for p, _ in pieces])
+        for si, (_, mk) in enumerate(pieces):
+            order.append((wi, si))                    # every syllable, in order
+            if mk:
+                marked.append((wi, si))
+    if len(intro) > len(order):
+        raise ValueError(f"line {ln}: intonation has {len(intro)} notes but the line "
+                         f"has only {len(order)} syllables")
+    if len(notes) > len(marked):
+        raise ValueError(f"line {ln}: {len(notes)} notes but only {len(marked)} "
+                         f"marked syllables (mark them with |)")
+    assign = {}
+    for k, nm in enumerate(intro):                     # intonation: first syllables
+        assign[order[k]] = nm
+    for k, nm in enumerate(notes):                     # ending: last marked syllables
+        assign[marked[len(marked) - len(notes) + k]] = nm
+    def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
+        a = assign.get(pos)
+        return a if raw else clean(a, ln)
+    return [[(s, neume_for((wi, si))) for si, s in enumerate(w)]
+            for wi, w in enumerate(words)]
+
+
+def build_line(text, pointing, tenor, ln, intro="", raw=False):
+    """One line of the file -> list of DISPLAY lines (a dagger starts a new one).
+    The pause symbol is glued to the last word before it as an extra 'syllable'."""
+    tparts = SEP.split(text)
+    tsegs, tseps = tparts[0::2], tparts[1::2]
+    psegs = SEP.split(pointing)[0::2] if pointing.strip() else []
+    if len(psegs) > len(tsegs):
+        raise ValueError(f"line {ln}: the pointing has more pause marks than the text")
+    psegs += [""] * (len(tsegs) - len(psegs))
+    lines = [[]]
+    for k, (t, p) in enumerate(zip(tsegs, psegs)):
+        if k:
+            sym = "*" if tseps[k - 1] == "*" else "†"
+            if lines[-1]:
+                lines[-1][-1].append((PAUSE if sym == "*" else DAGGER, None))
+            if sym == "†":
+                lines.append([])
+        lines[-1].extend(build_words(t, parse_notes(p, tenor),
+                                     parse_notes(intro, tenor) if k == 0 else [], ln, raw))
+    return [l for l in lines if l]
+
+
+def display_lines(meta, v, raw=False):
+    out = []
+    for line in v["lines"]:
+        text, pointing, ln = line[:3]
+        intro = line[3] if len(line) > 3 else ""
+        out.extend(build_line(text, pointing, meta["tenor"], ln, intro, raw))
+    return out
+
+
+def ends_with_pause(line):
+    return bool(line) and bool(line[-1]) and line[-1][-1][0] == PAUSE
+
+
+def indent_levels(disp, alternate):
+    """Indent level (0 = flush, 1 = tab) for each display line.
+    The first line is flush; later lines are indented, except that a line ending
+    in a pause '*' keeps the NEXT line at the same level (aligned with it).
+    An 'alternate' verse (a doxology) alternates flush / tab, as if two verses."""
+    levels, prev_pause = [], False
+    for i, line in enumerate(disp):
+        if i == 0:
+            lv = 0
+        elif prev_pause:
+            lv = levels[-1]
+        elif alternate:
+            lv = i % 2
+        else:
+            lv = 1
+        levels.append(lv)
+        prev_pause = ends_with_pause(line)
+    return levels
+
+
+def clean(neume, ln):
+    if not neume or all(n == 0 for n in neume):
+        return None
+    if min(neume) < 0 < max(neume):
+        raise ValueError(f"line {ln}: a neume with notes on both sides of the tenor "
+                         f"is not supported")
+    return neume
+
+
+def heading_text(meta, verses):
+    if meta["heading"].lower() != "auto":
+        return meta["heading"]
+    words = [w for w in verses[0]["lines"][0][0].replace("|", "").split()
+             if w not in ("*", "†", "+")]
+    words = words[:int(meta["heading_words"])]
+    return re.sub(r"[,.;:!?()\[\]«»“”‘’\"…*†]", "", " ".join(words)).strip()
+
+
+def all_neumes(meta, verses):
+    for v in verses:
+        for words in display_lines(meta, v):
+            for w in words:
+                for _, nm in w:
+                    if nm:
+                        yield nm
+
+
+# ============================================================================
+# Tone formula  (a little music bar: intonation | tenor | mediation | tenor | ending)
+# ============================================================================
+# A stroked treble (G) clef, coordinates in line-spaces, origin on the G line, y up.
+CLEF = [
+    [("M", 0.30, 2.35),
+     ("C", -0.55, 2.68, -1.02, 1.80, -0.18, 1.24),
+     ("C", 0.80, 0.88, 1.00, -0.22, 0.00, -0.62),
+     ("C", -1.02, -0.98, -1.10, 0.52, 0.00, 0.74),
+     ("C", 0.82, 0.94, 0.72, 0.04, 0.05, -0.10)],
+    [("M", 0.30, 2.35),
+     ("C", 0.44, 1.40, 0.47, -0.10, 0.34, -1.58),
+     ("C", 0.23, -2.42, -0.66, -2.34, -0.60, -1.50)],
+]
+CLEF_DOT = (-0.60, -1.52)          # little ball at the end of the tail
+
+
+def tone_formula(meta, verses):
+    """-> list of (kind, neumes): the intonation, reciting tone, mediation,
+    reciting tone, ending -- taken from the intonation header and verse 1."""
+    tenor = meta["tenor"]
+    secs = []
+    if meta["intonation"]:
+        secs.append(("solid", parse_notes(meta["intonation"], tenor)))
+    secs.append(("recite", [[0]]))
+    v0 = verses[0]["lines"] if verses else []
+    if v0 and v0[0][1]:
+        secs.append(("solid", parse_notes(v0[0][1], tenor)))
+        secs.append(("recite", [[0]]))
+    if v0 and v0[-1][1]:
+        secs.append(("solid", parse_notes(v0[-1][1], tenor)))
+    return secs
+
+
+def tf_layout(secs, ls, first=True):
+    """Primitives for one staff row (y up, bottom line y=0). first=draw a clef."""
+    p, x = [], 0.0
+    if first:
+        p.append(("clef", x + 1.15 * ls, ls))         # G clef, spiral on line 2 (y=ls)
+        x += 2.55 * ls
+    else:
+        x += 0.4 * ls
+    ny = lambda step: (5 + step) * (ls / 2)            # C(tenor)=2.5ls (3rd space)
+    for si, (kind, neumes) in enumerate(secs):
+        if si:
+            x += 0.55 * ls
+            p.append(("vdash", x, 0, 4 * ls))
+            x += 0.7 * ls
+        for nm in neumes:
+            if len(nm) == 1:
+                p.append(("oval", x, ny(nm[0]), kind != "recite"))
+                x += 1.35 * ls
+            else:
+                xs = []
+                for st in nm:
+                    p.append(("oval", x, ny(st), True))
+                    xs.append((x, ny(st)))
+                    x += 0.85 * ls
+                p.append(("slur", xs[0][0], xs[-1][0], min(c for _, c in xs)))
+                x += 0.55 * ls
+    x += 0.5 * ls
+    for k in range(5):                                 # 5 staff lines
+        p.insert(0, ("hline", 0, x, k * ls))
+    return p, x
+
+
+def tf_clef_path(cx, gy, ls):
+    """CLEF as a list of subpaths of absolute (M/C) ops, for SVG and PDF."""
+    out = []
+    for sub in CLEF:
+        ops = []
+        for op in sub:
+            if op[0] == "M":
+                ops.append(("M", cx + op[1] * ls, gy + op[2] * ls))
+            else:
+                ops.append(("C", cx + op[1] * ls, gy + op[2] * ls,
+                            cx + op[3] * ls, gy + op[4] * ls,
+                            cx + op[5] * ls, gy + op[6] * ls))
+        out.append(ops)
+    return out
+
+
+def tf_split(secs):
+    """Rows for the narrow layout: break after the mediation (before 2nd tenor)."""
+    rec = [i for i, (k, _) in enumerate(secs) if k == "recite"]
+    if len(rec) >= 2:
+        return [secs[:rec[1]], secs[rec[1]:]]
+    return [secs]
+
+
+TOP_PAD, BOT_PAD = 0.6, 1.8         # line-spaces of room above / below the staff
+
+
+def music_svg(rows, ls=10.0):
+    rh = (4 + TOP_PAD + BOT_PAD) * ls
+    laid = [tf_layout(secs, ls) for secs in rows]
+    W = max(w for _, w in laid)
+    H = rh * len(rows)
+    rx, ry = 0.62 * ls, 0.42 * ls
+    el = []
+    for ri, (prim, _) in enumerate(laid):
+        base = rh * ri + TOP_PAD * ls + 4 * ls         # svg-y of the bottom line
+        Y = lambda yu: base - yu                        # y-up -> svg-y
+        for it in prim:
+            if it[0] == "hline":
+                el.append(f'<line x1="{it[1]:.1f}" y1="{Y(it[3]):.1f}" x2="{it[2]:.1f}" '
+                          f'y2="{Y(it[3]):.1f}" stroke="var(--note)" stroke-width="1.1"/>')
+            elif it[0] == "vdash":
+                el.append(f'<line x1="{it[1]:.1f}" y1="{Y(it[2]):.1f}" x2="{it[1]:.1f}" '
+                          f'y2="{Y(it[3]):.1f}" stroke="var(--note)" stroke-width="1" '
+                          f'stroke-dasharray="2.2 2.4" opacity=".55"/>')
+            elif it[0] == "oval":
+                cx, cy, fill = it[1], it[2], it[3]
+                if fill:
+                    el.append(f'<ellipse cx="{cx:.1f}" cy="{Y(cy):.1f}" rx="{rx:.1f}" '
+                              f'ry="{ry:.1f}" fill="var(--note)"/>')
+                else:
+                    el.append(f'<ellipse cx="{cx:.1f}" cy="{Y(cy):.1f}" rx="{rx:.1f}" '
+                              f'ry="{ry:.1f}" fill="none" stroke="var(--note)" stroke-width="1.5"/>')
+            elif it[0] == "slur":
+                x1, x2, yc = it[1], it[2], it[3]
+                y0 = Y(yc - ry - 0.12 * ls)
+                yb = Y(yc - ry - 0.8 * ls)
+                el.append(f'<path d="M{x1:.1f} {y0:.1f}Q{(x1+x2)/2:.1f} {yb:.1f} {x2:.1f} {y0:.1f}" '
+                          f'fill="none" stroke="var(--note)" stroke-width="1.3"/>')
+            elif it[0] == "clef":
+                for ops in tf_clef_path(it[1], it[2], ls):
+                    d = ""
+                    for o in ops:
+                        d += (f'M{o[1]:.1f} {Y(o[2]):.1f}' if o[0] == "M" else
+                              f'C{o[1]:.1f} {Y(o[2]):.1f} {o[3]:.1f} {Y(o[4]):.1f} '
+                              f'{o[5]:.1f} {Y(o[6]):.1f}')
+                    el.append(f'<path d="{d}" fill="none" stroke="var(--note)" '
+                              f'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>')
+                dx, dy = CLEF_DOT
+                el.append(f'<circle cx="{it[1]+dx*ls:.1f}" cy="{Y(it[2]+dy*ls):.1f}" '
+                          f'r="{0.2*ls:.1f}" fill="var(--note)"/>')
+    return (f'<svg viewBox="0 0 {W:.1f} {H:.1f}" aria-hidden="true" '
+            f'preserveAspectRatio="xMidYMid meet">{"".join(el)}</svg>')
+
+
+# --- engraved version via music21 + showscore / OSMD (used for the HTML page) ----
+def formula_sequence(meta, verses):
+    """The tone formula as a list of measures (one per section, for the dividers).
+    Each measure is a list of events: ('n', step, beats) a note, ('r', beats) a rest,
+    ('p', [steps], beats) a slurred group. The reciting tone is a 4-beat note; the
+    final note of a cadence line (mediation, ending) is two quarter notes + a half
+    rest, and a trailing reciting-C in a cadence is omitted."""
+    tenor = meta["tenor"]
+    intro = parse_notes(meta["intonation"], tenor) if meta["intonation"] else []
+    v0 = verses[0]["lines"] if verses else []
+    med = parse_notes(v0[0][1], tenor) if (v0 and v0[0][1]) else []
+    end = parse_notes(v0[-1][1], tenor) if (v0 and v0[-1][1]) else []
+
+    def plain(neumes):
+        return [("n", ne[0], 1) if len(ne) == 1 else ("p", ne, [1] * len(ne)) for ne in neumes]
+
+    def cadence(neumes):
+        """The last note of the line is lengthened to a half note (two beats), then a
+        half rest (two quarter-rests / a breath)."""
+        evs = []
+        for k, g in enumerate(neumes):
+            last = (k == len(neumes) - 1)
+            if len(g) == 1:
+                evs.append(("n", g[0], 2 if last else 1))
+            else:                                 # podatus/clivis: last note lengthened if final
+                qls = [1] * len(g)
+                if last:
+                    qls[-1] = 2
+                evs.append(("p", g, qls))
+        evs.append(("r", 2))
+        return evs
+
+    if intro and intro[-1] == [0]:               # omit the redundant third intro note (reciting C)
+        intro = intro[:-1]
+    measures = []
+    if intro:
+        measures.append(plain(intro))
+    measures.append([("n", 0, 4)])               # reciting tenor (hollow whole note)
+    if med:
+        measures.append(cadence(med))
+    measures.append([("n", 0, 4)])               # reciting tenor
+    if end:
+        measures.append(cadence(end))
+    return measures
+
+
+def build_formula_xml(meta, verses):
+    """MusicXML for the tone formula. Notes come from the intonation header and
+    verse 1. Raises if music21 is absent."""
+    from music21 import stream, note, clef, bar, spanner, metadata, meter, key
+    from music21.musicxml import m21ToXml
+    name = lambda step: true_pitch_name(meta, step)             # true pitch (e.g. F# at G)
+    part = stream.Part()
+    part.partName = ""
+    part.partAbbreviation = ""
+    slurs = []
+
+    def mknote(step, ql):
+        n = note.Note(name(step), quarterLength=ql)
+        n.stemDirection = "none"
+        return n
+
+    measures = formula_sequence(meta, verses)
+    built = []
+    for events in measures:
+        m = stream.Measure()
+        for ev in events:
+            if ev[0] == "r":
+                m.append(note.Rest(quarterLength=ev[1]))
+            elif ev[0] == "n":
+                m.append(mknote(ev[1], ev[2]))
+            else:                                          # "p": a slurred group (podatus/clivis)
+                ns = [mknote(s, q) for s, q in zip(ev[1], ev[2])]
+                for n in ns:
+                    m.append(n)
+                slurs.append((ns[0], ns[-1]))
+        built.append(m)
+    built[0].insert(0, clef.TrebleClef())
+    built[0].insert(0, key.KeySignature(key_fifths(meta)))     # e.g. 1 sharp when reciting on G
+    for i, m in enumerate(built):
+        beats = sum(e.quarterLength for e in m.notesAndRests)
+        m.insert(0, meter.TimeSignature(f"{int(beats)}/4"))
+        m.rightBarline = bar.Barline("none" if i == len(built) - 1 else "dotted")  # divider
+        part.append(m)
+    for a, b in slurs:
+        part.append(spanner.Slur(a, b))
+    sc = stream.Score([part])
+    sc.insert(0, metadata.Metadata())
+    sc.metadata.title = ""
+    sc.metadata.composer = ""
+    return m21ToXml.GeneralObjectExporter(sc).parse().decode("utf-8")
+
+
+def osmd_fragment(meta, verses):
+    """An HTML fragment that renders the tone formula with OSMD (via showscore).
+    Returns None if music21 / showscore are not installed."""
+    import os
+    import json
+    try:
+        import showscore
+        xml = build_formula_xml(meta, verses)
+    except Exception:
+        return None
+    pkg = os.path.dirname(showscore.__file__)
+    loader = open(os.path.join(pkg, "showscore.js")).read()
+    osmd = open(os.path.join(pkg, "opensheetmusicdisplay.min.js"), encoding="utf-8").read()
+    rules = ["RenderTimeSignatures", "RenderMeasureNumbers", "RenderPartNames"]
+    before = "".join(f"openSheetMusicDisplay.EngravingRules.{r}=false;" for r in rules)
+    # after render: shorten the full-height barlines into centred half-height "semi-lines"
+    after = ("(function(){var s=document.getElementById('tone-staff').querySelector('svg');"
+             "if(!s)return;s.querySelectorAll('rect').forEach(function(r){"
+             "var w=+r.getAttribute('width'),h=+r.getAttribute('height'),y=+r.getAttribute('y');"
+             "if(w<=1.6&&h>20){var nh=h*0.5;r.setAttribute('y',(y+(h-nh)/2).toFixed(2));"
+             "r.setAttribute('height',nh.toFixed(2));}});})();")
+    loader = loader.replace("openSheetMusicDisplay.render();",
+                            before + "openSheetMusicDisplay.render();" + after)
+    opts = {"autoResize": False, "backend": "svg", "drawTitle": False, "drawPartNames": False,
+            "drawingParameters": "compacttight", "defaultColorMusic": NOTE_HEX,
+            "renderSingleHorizontalStaffline": True}      # one line; SVG scales via CSS
+    script = (loader.replace("$$osmd_options", json.dumps(opts))
+              .replace("$$python_options", json.dumps(
+                  {"div_id": "tone-staff", "offline_script": osmd, "xml_data": xml})))
+    return ('<div class="music"><div id="tone-staff"></div></div>'
+            f'<script>{script}</script>')
+
+
+def audio_notes(meta, verses):
+    """[(midi_or_null, beats)] for the tone formula (null = a rest / silence)."""
+    out = []
+    for events in formula_sequence(meta, verses):
+        for ev in events:
+            if ev[0] == "r":
+                out.append([None, ev[1]])
+            elif ev[0] == "n":
+                out.append([step_to_midi(meta, ev[1]), ev[2]])
+            else:
+                for s, q in zip(ev[1], ev[2]):
+                    out.append([step_to_midi(meta, s), q])
+    return out
+
+
+def transpose_options(meta):
+    """(<option> html, base reciting midi) for the Toonhoogte selector, +-4 notes."""
+    letter, octave = transposed_pitch(meta, 0)
+    dia0 = (octave - 5) * 7 + LETTERS.index(letter)
+    base_m = (octave + 1) * 12 + PITCH_CLASS[letter]
+    html = ""
+    for o in range(-4, 5):
+        dia = dia0 + o
+        lt = LETTERS[dia % 7]
+        oc = 5 + dia // 7
+        m = (oc + 1) * 12 + PITCH_CLASS[lt]
+        diff = "0" if o == 0 else (f"+{o}" if o > 0 else str(o))
+        html += (f'<option value="{m}"{" selected" if o == 0 else ""}>{lt}{oc} ({diff})</option>')
+    return html, base_m
+
+
+def audio_player(meta, verses):
+    """A small Web-Audio player (gentle additive-organ) with a transpose selector."""
+    import json
+    notes = audio_notes(meta, verses)
+    if not notes:
+        return ""
+    options, base_m = transpose_options(meta)
+    js = """(function(){
+ var notes=%s, bpm=101, beat=60/bpm, baseM=%d, ac=null;
+ var sel=document.getElementById("trSel"), btn=document.getElementById("playBtn");
+ var voices=[], timer=null, playing=false;
+ function label(){ btn.textContent = playing ? "■ Stop" : "♪ Beluister";
+  btn.classList.toggle("playing", playing); }
+ function stop(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[];
+  if(timer){clearTimeout(timer); timer=null;} playing=false; label(); }
+ function tone(t,f,dur){
+  var g=ac.createGain(); g.connect(ac.destination);
+  g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(0.14,t+0.05);
+  g.gain.setValueAtTime(0.14,t+dur-0.14); g.gain.linearRampToValueAtTime(0,t+dur);
+  [[1,1],[2,0.5],[3,0.28],[4,0.14]].forEach(function(h){
+   var o=ac.createOscillator(); o.type="sine"; o.frequency.value=f*h[0];
+   var gg=ac.createGain(); gg.gain.value=h[1]; o.connect(gg); gg.connect(g);
+   o.start(t); o.stop(t+dur); voices.push(o);});
+ }
+ btn.addEventListener("click",function(){
+  if(playing){ stop(); return; }                       // press again = pause/stop
+  if(!ac) ac=new (window.AudioContext||window.webkitAudioContext)();
+  ac.resume(); var shift=(+sel.value)-baseM, t=ac.currentTime+0.12, total=0;
+  notes.forEach(function(n){var d=n[1]*beat;
+   if(n[0]!==null){tone(t,440*Math.pow(2,(n[0]+shift-69)/12),d*0.95);} t+=d; total+=d;});
+  playing=true; label(); timer=setTimeout(stop,(total+0.3)*1000);
+ });
+})();""" % (json.dumps(notes), base_m)
+    return ('<div class="audio">'
+            f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
+            '<button id="playBtn" class="playbtn">♪ Beluister</button></div>'
+            f'<script>{js}</script>')
+
+
+# ============================================================================
+# PDF
+# ============================================================================
+class Style:
+    def __init__(self, fonts, size, step, mode, on_line):
+        self.font, self.bold, self.italic = fonts
+        self.size, self.step, self.mode, self.on_line = size, step, mode, on_line
+        self.ascent, self.descent = 0.68 * size, 0.22 * size
+        self.gap = 0.42                          # tenor level from the text (notes sit close)
+        self.num_size = max(5.5, size * 0.5)
+
+    def extent(self, nm):
+        """-> (kind, size in pt above text top / below text bottom, half width)"""
+        if self.mode == "numbers":
+            lab = "-".join(str(abs(n)) for n in nm)
+            return ("d" if min(nm) < 0 else "u"), self.num_size + 1.8, \
+                0.3 * self.num_size * len(lab)
+        _, bb = neume_geometry(nm, self.on_line)
+        half = (bb[2] - bb[0]) / 2 * self.step
+        if min(nm) < 0:
+            return "d", self.gap - bb[1] * self.step, half
+        return "u", self.gap + bb[3] * self.step, half
+
+
+def pdf_neume(c, st, cx, ref_y, neume):
+    shapes, _ = neume_geometry(neume, st.on_line)
+    k = st.step
+    c.setFillColorRGB(*NOTE)
+    c.setStrokeColorRGB(*NOTE)
+    c.setLineCap(1)
+    for sh in shapes:
+        if sh[0] == "line":
+            c.setLineWidth(max(0.35, LINE_W * k))
+            c.line(cx + sh[1] * k, ref_y + sh[2] * k, cx + sh[3] * k, ref_y + sh[2] * k)
+        elif sh[0] == "head":
+            c.saveState()
+            c.translate(cx + sh[1] * k, ref_y + sh[2] * k)
+            c.rotate(TILT)
+            c.scale(LONG * k, SHORT * k)
+            c.circle(0, 0, 1, stroke=0, fill=1)
+            c.restoreState()
+        else:
+            p0, p1, p2, p3 = [(cx + x * k, ref_y + y * k) for x, y in slur_points(sh)]
+            p = c.beginPath()
+            p.moveTo(*p0)
+            p.curveTo(*p1, *p2, *p3)
+            c.setLineWidth(max(0.4, SLUR_W * k))
+            c.drawPath(p, stroke=1, fill=0)
+    c.setLineCap(0)
+
+
+def pdf_mark(c, st, cx, base_y, neume):
+    top, bottom = base_y + st.ascent, base_y - st.descent
+    below = min(neume) < 0
+    if st.mode == "numbers":
+        label = "-".join(str(abs(n)) for n in neume)
+        c.setFont(st.font, st.num_size)
+        c.setFillGray(0)
+        w = c.stringWidth(label, st.font, st.num_size)
+        y = bottom - 1.0 - st.num_size * 0.72 if below else top + 1.2
+        c.drawString(cx - w / 2, y, label)
+    else:
+        ref = (bottom - st.gap) if below else (top + st.gap)
+        pdf_neume(c, st, cx, ref, neume)
+
+
+def sw(st, text):
+    return pdfmetrics.stringWidth(text.replace("\u00a0", " "), st.font, st.size)
+
+
+def layout_rows(words, st, first_avail, next_avail):
+    """Wrap whole words into rows -> [[(x, word), ...], ...]"""
+    space = sw(st, " ")
+    rows, cur, x, avail = [], [], 0.0, first_avail
+    for w in words:
+        ww = sw(st, "".join(s for s, _ in w))
+        if cur and x + ww > avail:
+            rows.append(cur)
+            cur, x, avail = [], 0.0, next_avail
+        cur.append((x, w))
+        x += ww + space
+    if cur:
+        rows.append(cur)
+    return rows
+
+
+def row_text_width(st, row):
+    if not row:
+        return 0.0
+    x, word = row[-1]
+    return x + sw(st, "".join(s for s, _ in word))
+
+
+def row_marks(st, row):
+    out = []
+    for x, word in row:
+        pos = x
+        for syl, nm in word:
+            if nm:
+                core = syl.strip(PUNCT) or syl
+                lead = len(syl) - len(syl.lstrip(PUNCT))
+                out.append((pos + sw(st, syl[:lead]) + sw(st, core) / 2, nm))
+            pos += sw(st, syl)
+    return out
+
+
+def abs_marks(st, x_left, row):
+    out = []
+    for cx, nm in row_marks(st, row):
+        kind, ext, half = st.extent(nm)
+        out.append((x_left + cx - half, x_left + cx + half, kind, ext))
+    return out
+
+
+def needed_gap(prev, nxt):
+    """Space needed between the text of one row and the text of the next one."""
+    d = [(a, b, e) for a, b, k, e in prev if k == "d"]
+    u = [(a, b, e) for a, b, k, e in nxt if k == "u"]
+    gap = max([e for *_, e in d] + [e for *_, e in u] + [0])
+    for a, b, e in d:                       # notes that collide add up
+        for a2, b2, e2 in u:
+            if a < b2 and a2 < b:
+                gap = max(gap, e + e2)
+    return gap
+
+
+def pdf_music(c, secs, ls, x0, yb):
+    """Draw the tone formula; yb = y of the bottom staff line, x0 = left edge."""
+    prim, _ = tf_layout(secs, ls)
+    rx, ry = 0.62 * ls, 0.42 * ls
+    c.setStrokeColorRGB(*NOTE)
+    c.setFillColorRGB(*NOTE)
+    for it in prim:
+        if it[0] == "hline":
+            c.setLineWidth(0.6)
+            c.line(x0 + it[1], yb + it[3], x0 + it[2], yb + it[3])
+        elif it[0] == "vdash":
+            c.setLineWidth(0.5)
+            c.setDash(1.6, 1.8)
+            c.line(x0 + it[1], yb + it[2], x0 + it[1], yb + it[3])
+            c.setDash()
+        elif it[0] == "oval":
+            cx, cy, fill = x0 + it[1], yb + it[2], it[3]
+            c.setLineWidth(1.1)
+            c.ellipse(cx - rx, cy - ry, cx + rx, cy + ry, stroke=0 if fill else 1, fill=1 if fill else 0)
+        elif it[0] == "slur":
+            x1, x2, yc = x0 + it[1], x0 + it[2], yb + it[3]
+            p = c.beginPath()
+            p.moveTo(x1, yc - ry - 0.12 * ls)
+            p.curveTo((x1 + x2) / 2, yc - ry - 1.0 * ls, (x1 + x2) / 2, yc - ry - 1.0 * ls,
+                      x2, yc - ry - 0.12 * ls)
+            c.setLineWidth(1.0)
+            c.setLineCap(1)
+            c.drawPath(p, stroke=1, fill=0)
+            c.setLineCap(0)
+        elif it[0] == "clef":
+            c.setLineWidth(1.5)
+            c.setLineCap(1)
+            c.setLineJoin(1)
+            for ops in tf_clef_path(x0 + it[1], yb + it[2], ls):
+                p = c.beginPath()
+                for o in ops:
+                    if o[0] == "M":
+                        p.moveTo(o[1], o[2])
+                    else:
+                        p.curveTo(o[1], o[2], o[3], o[4], o[5], o[6])
+                c.drawPath(p, stroke=1, fill=0)
+            c.setLineCap(0)
+            dx, dy = CLEF_DOT
+            c.circle(x0 + it[1] + dx * ls, yb + it[2] + dy * ls, 0.2 * ls, stroke=0, fill=1)
+
+
+def draw_row(c, st, x_left, base_y, row):
+    for x, word in row:
+        wx = x_left + x
+        main = "".join(s for s, _ in word if s not in SYMS)
+        c.setFont(st.font, st.size)
+        c.setFillGray(0)
+        c.drawString(wx, base_y, main)
+        if word and word[-1][0] in SYMS:
+            c.setFillColorRGB(*ACCENT)
+            c.drawString(wx + sw(st, main), base_y, word[-1][0].replace("\u00a0", " "))
+            c.setFillGray(0)
+    for cx, nm in row_marks(st, row):
+        pdf_mark(c, st, x_left + cx, base_y, nm)
+
+
+def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, verse_gap):
+    """Draw one psalm, starting at the top of the current page of canvas c."""
+    fonts = register_fonts(font_path)
+    font, bold, italic = fonts
+    st = Style(fonts, size, step, mode, effective_on_line(meta))
+    page_w, page_h = paper
+    m = 20 * mm if paper == A4 else 14 * mm
+    min_dist = size * 1.2                       # baseline to baseline, no notes
+    indent = size * 2.2                         # indent of the 2nd, 3rd ... line of a verse
+
+    y = page_h - m
+
+    INK, GREY = (0.15, 0.14, 0.12), (0.42, 0.40, 0.37)
+
+    def centered(text, fnt, fsz, base, color, space=0.0):
+        w = pdfmetrics.stringWidth(text, fnt, fsz) + space * (len(text) - 1)
+        t = c.beginText(page_w / 2 - w / 2, base)
+        t.setFont(fnt, fsz)
+        t.setCharSpace(space)
+        t.setFillColorRGB(*color)
+        t.textOut(text)
+        t.setCharSpace(0)
+        c.drawText(t)
+
+    kind = f"{meta['label']} {meta['chapter']}".strip().upper()
+    if kind:
+        centered(kind, bold, size * 1.5, y - size * 1.2, ACCENT, 2.2)
+        y -= size * 1.2 + size * 0.5
+    head = heading_text(meta, verses)
+    if head:
+        centered(head, font, size * 1.15, y - size * 0.92, INK)
+        y -= size * 0.92 + size * 0.4
+    if meta["subtitle"]:
+        centered(meta["subtitle"], font, size * 0.85, y - size * 0.68, GREY)
+        y -= size * 0.68 + size * 0.3
+    y -= size * 0.9
+    if meta["psalmtitle"]:
+        centered(meta["psalmtitle"], italic, size * 1.1, y - size * 0.88, ACCENT)
+        y -= size * 0.88 + size * 0.7
+    secs = tone_formula(meta, verses)
+    if secs:
+        ls_m = size * 0.7
+        _, wmus = tf_layout(secs, ls_m)
+        yb = y - 4 * ls_m                                      # bottom staff line
+        pdf_music(c, secs, ls_m, (page_w - wmus) / 2, yb)
+        y = yb - 1.42 * ls_m - size * 1.0                      # below the clef tail
+    top_limit = y
+
+    # --- lay out every row of the psalm first ---
+    groups = []
+    for v in verses:
+        numw = (pdfmetrics.stringWidth(v["number"], bold, size * 0.85) + size * 0.4
+                if v["number"] else 0)
+        rows = []
+        disp = display_lines(meta, v)
+        levels = indent_levels(disp, v.get("alternate"))
+        for li, words in enumerate(disp):
+            ind = 0 if levels[li] == 0 else indent            # the "tab" is a left indent
+            numg = numw if (li == 0 and v["number"]) else 0
+            start = m + (numg if li == 0 else ind)            # where the first row begins
+            cont = m + ind                                    # wrapped rows: the line's indent
+            laid = layout_rows(words, st, (page_w - m) - start, (page_w - m) - cont)
+            for ri, row in enumerate(laid):
+                xl = start if ri == 0 else cont               # everything left-aligned
+                rows.append({"xl": xl, "row": row, "marks": abs_marks(st, xl, row)})
+        groups.append((v, rows))
+    flat = [r for _, rows in groups for r in rows]
+    E = max([needed_gap(flat[i - 1]["marks"], flat[i]["marks"]) for i in range(1, len(flat))]
+            + [0])
+    pitch = max(min_dist, st.ascent + st.descent + E + spacing)   # the same for every line
+
+    prev_base = None
+
+    def maxext(marks, kind):
+        return max([e for *_, k, e in marks if k == kind] + [0])
+
+    for v, rows in groups:
+        vg = verse_gap * (3.6 if v.get("alternate") else 1.0)   # extra space before the Gloria
+        def bases_from(pb, limit, vg=vg):
+            if pb is None:
+                b0 = limit - st.ascent - maxext(rows[0]["marks"], "u")
+            else:
+                b0 = pb - pitch - vg
+            return [b0 - k * pitch for k in range(len(rows))]
+        bases = bases_from(prev_base, top_limit)
+        if bases[-1] - st.descent - maxext(rows[-1]["marks"], "d") < m and prev_base is not None:
+            c.showPage()                                      # keep a verse on one page
+            top_limit = page_h - m
+            bases = bases_from(None, top_limit)
+        for k, r in enumerate(rows):
+            if k == 0 and v["number"]:
+                c.setFont(bold, size * 0.85)
+                c.setFillColorRGB(*ACCENT)
+                c.drawString(m, bases[0], v["number"])
+                c.setFillGray(0)
+            draw_row(c, st, r["xl"], bases[k], r["row"])
+        prev_base = bases[-1]
+
+
+def render_pdf(meta, verses, out, size, step, mode, paper, font_path, spacing, verse_gap):
+    c = canvas.Canvas(out, pagesize=paper)
+    c.setTitle(f"Psalm {meta['chapter']}".strip())
+    _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, verse_gap)
+    c.save()
+
+
+def render_combined_pdf(items, out, size, step, mode, paper, font_path, spacing, verse_gap,
+                        title="Psalmen"):
+    """One PDF for many psalms; each starts on a fresh page. items = [(meta, verses), ...]."""
+    c = canvas.Canvas(out, pagesize=paper)
+    c.setTitle(title)
+    for i, (meta, verses) in enumerate(items):
+        if i:
+            c.showPage()
+        _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, verse_gap)
+    c.save()
+
+
+# ============================================================================
+# HTML
+# ============================================================================
+CSS = """
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{--ink:#26231f;--paper:#fefefb;--accent:__ACCENT__;--note:__NOTE__}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Crimson Pro","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(15px,1.5vw + 9.5px,21px)}
+.psalm{max-width:44em;margin:0 auto;
+ padding:1.6em max(1em,env(safe-area-inset-right)) 3em max(1em,env(safe-area-inset-left))}
+.top{text-align:center;margin:0 0 1.1em}
+.kind{margin:0;font-size:1.5em;font-weight:700;letter-spacing:.14em;color:var(--accent)}
+.heading{margin:.15em 0 0;font-size:1.15em}
+.sub{margin:.2em 0 0;font-size:.85em;color:#6b645a}
+.psalmtitle{text-align:center;font-style:italic;color:var(--accent);font-size:1.1em;margin:0 0 .5em}
+.tone{text-align:center;color:var(--accent);font-size:.95em;letter-spacing:.08em;margin:.4em 0 .2em}
+.music{text-align:center;margin:.1em auto .4em;max-width:640px}
+.music svg{display:inline-block;max-width:100%;height:auto}
+#tone-staff{margin:0 auto}
+.audio{text-align:center;margin:.1em 0 1.5em;display:flex;gap:.6em;justify-content:center;align-items:center;flex-wrap:wrap}
+.trsel{font-size:.8em;color:var(--note);letter-spacing:.03em}
+.trsel select{font:inherit;font-size:1em;color:var(--note);background:var(--paper);
+ border:1px solid var(--note);border-radius:6px;padding:.15em .4em;margin-left:.3em}
+.playbtn{font:inherit;font-size:.9em;color:var(--paper);background:var(--accent);border:none;
+ border-radius:999px;padding:.4em 1.2em;cursor:pointer;opacity:.9;transition:opacity .2s}
+.playbtn:hover,.playbtn.playing{opacity:1}
+.playbtn.playing{background:var(--note)}
+.verse{margin:0 0 __VGAP__em}
+.verse.glo{margin-top:1.5em}
+.vnum{color:var(--accent);font-weight:700;font-size:.8em;margin-right:.35em}
+.half{display:block;text-align:left;line-height:__LH__}
+.half.ind{padding-left:2.2em}
+.w{white-space:nowrap}
+.s{position:relative;display:inline-block;line-height:1}
+.s svg{position:absolute;left:50%;overflow:visible;fill:var(--note);pointer-events:none}
+.pause{color:var(--accent)}
+.num{position:absolute;left:50%;transform:translateX(-50%);font-size:.5em;line-height:1}
+.num.u{top:-.55em}.num.d{top:1.35em}
+@media print{body{background:#fff}.psalm{padding:0}}
+"""
+
+
+def esc(s):
+    return html.escape(s, quote=False)
+
+
+def html_neume(neume, st):
+    shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"])
+    u = st["step"]                              # em per step
+    below = min(neume) < 0
+    top = (1 + st["gap_b"] - y1 * u) if below else (-st["gap_a"] - y1 * u)
+    inner = []
+    for sh in shapes:
+        if sh[0] == "line":
+            inner.append(f'<line x1="{sh[1]:.3f}" x2="{sh[3]:.3f}" y1="{-sh[2]:g}" y2="{-sh[2]:g}" '
+                         f'stroke="var(--note)" stroke-width="{LINE_W}"/>')
+        elif sh[0] == "head":
+            cx, cy = sh[1], -sh[2]
+            inner.append(f'<ellipse cx="{cx:.3f}" cy="{cy:g}" rx="{LONG}" ry="{SHORT}" '
+                         f'transform="rotate({-TILT:g} {cx:.3f} {cy:g})"/>')
+        else:
+            (a, b), (c1, d1), (c2, d2), (e, f) = slur_points(sh)
+            inner.append(f'<path d="M{a:.3f} {-b:.3f}C{c1:.3f} {-d1:.3f} {c2:.3f} {-d2:.3f} '
+                         f'{e:.3f} {-f:.3f}" fill="none" stroke="var(--note)" '
+                         f'stroke-width="{SLUR_W}" stroke-linecap="round"/>')
+    return (f'<svg viewBox="{x0:.3f} {-y1:.3f} {x1 - x0:.3f} {y1 - y0:.3f}" '
+            f'style="top:{top:.3f}em;margin-left:{x0 * u:.3f}em;'
+            f'width:{(x1 - x0) * u:.3f}em;height:{(y1 - y0) * u:.3f}em" '
+            f'aria-hidden="true">{"".join(inner)}</svg>')
+
+
+def html_mark(neume, st):
+    if st["mode"] == "numbers":
+        label = "-".join(str(abs(n)) for n in neume)
+        return f'<span class="num {"d" if min(neume) < 0 else "u"}">{label}</span>'
+    return html_neume(neume, st)
+
+
+def html_syllable(syl, neume, st):
+    if syl in SYMS:
+        return f'<span class="pause">&nbsp;{syl[-1]}</span>'
+    if not neume:
+        return esc(syl)
+    core = syl.strip(PUNCT) or syl
+    i = syl.find(core)
+    return (esc(syl[:i]) + f'<span class="s">{esc(core)}{html_mark(neume, st)}</span>'
+            + esc(syl[i + len(core):]))
+
+
+def html_line(words, st):
+    return " ".join('<span class="w">' + "".join(html_syllable(s, n, st) for s, n in w)
+                    + '</span>' for w in words)
+
+
+SYL_VOWELS = set("aeiouyàáâäèéêëìíîïòóôöùúûüæœ")
+
+
+def syllable_beats(sub, base=0.55):
+    """Beats for one recited syllable. Syllables packed with consonants (the
+    clusters in words like 'bloed-ver-want') are slower to pronounce, so they
+    get a little more time than a light, open syllable such as 'de' or 'na'."""
+    low = sub.lower()
+    cons = sum(1 for ch in low if ch.isalpha() and ch not in SYL_VOWELS)
+    return base + min(0.45, 0.09 * max(0, cons - 1))
+
+
+def syllabify(piece):
+    """Split a word (or word-piece) into syllables by a vowel-group heuristic, keeping
+    every character. A single consonant between vowels starts the next syllable; a
+    cluster leaves one consonant with the previous syllable (so bloedverwant -> bloed,
+    ver, want; verblijven -> ver, blij, ven)."""
+    low = piece.lower()
+    groups, i, n = [], 0, len(piece)
+    while i < n:
+        if low[i] in SYL_VOWELS:
+            j = i
+            while j < n and low[j] in SYL_VOWELS:
+                j += 1
+            groups.append((i, j))
+            i = j
+        else:
+            i += 1
+    if len(groups) <= 1:
+        return [piece]
+    syls, start = [], 0
+    for k in range(len(groups) - 1):
+        cs, ce = groups[k][1], groups[k + 1][0]
+        cut = cs if (ce - cs) <= 1 else cs + 1
+        syls.append(piece[start:cut])
+        start = cut
+    syls.append(piece[start:])
+    return [s for s in syls if s]
+
+
+def html_line_sing(words, st, meta, ctr):
+    """-> (html, entries). Every syllable is a highlightable <span class="syl">; entries
+    are [elementIndex, pitches_or_null, beats]. Reciting text is split into syllables
+    automatically; the last syllable of the line (the cadence note) is held 2 beats."""
+    tenor_m = step_to_midi(meta, 0)
+    html, entries, last_real = [], [], -1
+
+    def add(text, pitches, beats=1.0, cls="syl"):
+        nonlocal last_real
+        ei = ctr[0]
+        ctr[0] += 1
+        entries.append([ei, pitches, beats])
+        if pitches is not None:
+            last_real = len(entries) - 1
+        return f'<span class="{cls}" data-i="{ei}">'
+
+    for w in words:
+        inner = []
+        for s, rn in w:                               # rn = raw neume (kept even if tenor-pitch)
+            if s in SYMS:
+                inner.append(add(s, None, 1.0, "syl rest")
+                             + f'<span class="pause">&nbsp;{s[-1]}</span></span>')
+            elif rn is not None:                      # a pointed note (mediation / ending)
+                drawn = rn if any(x != 0 for x in rn) else None    # don't draw an oval for the tenor
+                inner.append(add(s, [step_to_midi(meta, t) for t in rn], 0.8)
+                             + html_syllable(s, drawn, st) + "</span>")
+            else:                                     # recitation: brisk, weighted by consonants
+                for sub in syllabify(s):
+                    inner.append(add(sub, [tenor_m], syllable_beats(sub)) + esc(sub) + "</span>")
+        html.append('<span class="w">' + "".join(inner) + '</span>')
+    if last_real >= 0:                                # hold the line's last syllable (cadence)
+        entries[last_real][2] = 2.1 if len(entries[last_real][1]) > 1 else 1.7
+    return " ".join(html), entries
+
+
+SING_CSS = """
+.sing{display:flex;gap:.7em;justify-content:center;align-items:center;flex-wrap:wrap;margin:.2em 0 1.5em}
+.sing .tempo{font-size:.8em;color:var(--note)}
+.sing .tempo input{vertical-align:middle;margin-left:.3em}
+.sing .tempo output{margin-left:.45em;font-variant-numeric:tabular-nums;color:var(--accent)}
+.syl{border-radius:4px;transition:background .12s ease,color .12s ease}
+.syl.lit{background:rgba(140,43,31,.16);color:var(--accent)}
+.syl.lit .s svg{fill:var(--accent)}
+.syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
+"""
+
+SING_JS = """(function(){
+ var seq=%s, baseM=%d, ac=null, playing=false, voices=[], raf=null, startT=0, lastEl=-1;
+ var cum=[], durs=[], total=0;
+ var btn=document.getElementById("singBtn"), sel=document.getElementById("trSel"),
+     tempo=document.getElementById("tempo");
+ var els=Array.prototype.slice.call(document.querySelectorAll(".syl"));
+ var tout=document.getElementById("tempoVal");
+ function showTempo(){ if(tout) tout.textContent = tempo.value + " / 7"; }
+ if(tempo){ tempo.addEventListener("input", showTempo); } showTempo();
+ function label(){ btn.textContent = playing ? "■ Stop" : "▶ Zing mee";
+  btn.classList.toggle("playing", playing); }
+ function clearLit(){ if(lastEl>=0&&els[lastEl]) els[lastEl].classList.remove("lit"); }
+ function stop(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[];
+  if(raf) cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; playing=false; label(); }
+ function tone(t,f,dur){ var g=ac.createGain(); g.connect(ac.destination);
+  g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(0.13,t+0.04);
+  g.gain.setValueAtTime(0.13,t+dur-0.06); g.gain.linearRampToValueAtTime(0,t+dur);
+  [[1,1],[2,0.5],[3,0.28],[4,0.14]].forEach(function(h){ var o=ac.createOscillator();
+   o.type="sine"; o.frequency.value=f*h[0]; var gg=ac.createGain(); gg.gain.value=h[1];
+   o.connect(gg); gg.connect(g); o.start(t); o.stop(t+dur); voices.push(o);}); }
+ function stepUI(){ var e=ac.currentTime-startT, idx=-1, k;
+  for(k=0;k<seq.length;k++){ if(e>=cum[k] && e<cum[k]+durs[k]){ idx=k; break; } }
+  var el = idx>=0 ? seq[idx][0] : -1;
+  if(el!==lastEl){ clearLit();
+   if(el>=0&&els[el]){ els[el].classList.add("lit"); els[el].scrollIntoView({block:"nearest"}); }
+   lastEl=el; }
+  if(e < total+0.3 && playing) raf=requestAnimationFrame(stepUI); else stop(); }
+ btn.addEventListener("click",function(){
+  if(playing){ stop(); return; }
+  if(!ac) ac=new (window.AudioContext||window.webkitAudioContext)();
+  ac.resume();
+  var slot=0.72-((+tempo.value)-1)*((0.72-0.22)/6), shift=(+sel.value)-baseM;   // step 1=slow .. 7=fast
+  var freq=function(m){ return 440*Math.pow(2,(m+shift-69)/12); };
+  startT=ac.currentTime+0.2;
+  cum=[]; durs=[]; var acc=0, k;                             // start/length (s) of each entry
+  for(k=0;k<seq.length;k++){ cum.push(acc); durs.push(seq[k][2]*slot); acc+=durs[k]; }
+  total=acc;
+  var i=0;                                                   // schedule the whole psalm
+  while(i<seq.length){ var p=seq[i][1];
+   if(p===null){ i++; continue; }                            // a breath / pause: silence
+   if(p.length===1){ var j=i;                                // hold one note continuously over a run
+     while(j+1<seq.length && seq[j+1][1] && seq[j+1][1].length===1 && seq[j+1][1][0]===p[0]) j++;
+     tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])-0.03); i=j+1; }
+   else { var nn=p.length, lead=1.0*slot;                    // podatus: each lead note a full beat,
+     var lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // then hold the last note
+     if(lastDur < 0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
+     for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead*0.95);
+     tone(startT+cum[i]+lastStart, freq(p[nn-1]), lastDur*0.95); i++; } }
+  playing=true; label(); stepUI();
+ });
+})();"""
+
+
+def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
+    """A karaoke version: the chant plays at a steady pace per syllable while each
+    syllable lights up; the reciting note sounds continuously over a run."""
+    import json
+    st = {"mode": mode, "on_line": effective_on_line(meta), "step": step_pt / size,
+          "gap_a": -0.04, "gap_b": 0.02}
+    u = st["step"]
+    up = down = 0.0
+    for nm in all_neumes(meta, verses):
+        if mode == "numbers":
+            ext = 0.55
+            up, down = (up, max(down, ext)) if min(nm) < 0 else (max(up, ext), down)
+            continue
+        _, bb = neume_geometry(nm, st["on_line"])
+        if min(nm) < 0:
+            down = max(down, st["gap_b"] - bb[1] * u)
+        else:
+            up = max(up, st["gap_a"] + bb[3] * u)
+    lh = max(1.3, 1 + up + down + 0.08)
+    css = (CSS.replace("__ACCENT__", ACCENT_HEX).replace("__NOTE__", NOTE_HEX)
+           .replace("__LH__", f"{lh:.3f}").replace("__VGAP__", f"{verse_gap_em:g}") + SING_CSS)
+
+    kind = f"{meta['label']} {meta['chapter']}".strip().upper()
+    top = []
+    if kind:
+        top.append(f'<p class="kind">{esc(kind)}</p>')
+    head = heading_text(meta, verses)
+    if head:
+        top.append(f'<p class="heading">{esc(head)}</p>')
+    body = ['<header class="top">' + "".join(top) + '</header>']
+    if meta["psalmtitle"]:
+        body.append(f'<p class="psalmtitle">{esc(meta["psalmtitle"])}</p>')
+    if meta["subtitle"]:
+        body.append(f'<p class="tone">{esc(meta["subtitle"])}</p>')
+    frag = osmd_fragment(meta, verses)
+    if frag:
+        body.append(frag)
+    options, base_m = transpose_options(meta)
+    body.append('<div class="sing">'
+                '<button id="singBtn" class="playbtn">▶ Zing mee</button>'
+                f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
+                '<label class="tempo">Tempo '
+                '<input id="tempo" type="range" min="1" max="7" step="1" value="4" list="tempoticks">'
+                '<datalist id="tempoticks">'
+                + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
+                + '</datalist>'
+                '<output id="tempoVal">4 / 7</output></label></div>')
+    seq = []
+    ctr = [0]
+    for v in verses:
+        halves = []
+        disp = display_lines(meta, v, raw=True)        # keep tenor-pitch cadence notes as pointed
+        levels = indent_levels(disp, v.get("alternate"))
+        for k, words in enumerate(disp):
+            cls = "half" if levels[k] == 0 else "half ind"
+            num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
+            html, entries = html_line_sing(words, st, meta, ctr)
+            seq.extend(entries)
+            seq.append([-1, None, 1])              # a breath at the end of each line
+            halves.append(f'<span class="{cls}">{num}{html}</span>')
+        vcls = "verse glo" if v.get("alternate") else "verse"
+        body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
+    script = SING_JS % (json.dumps(seq), base_m)
+    title = f"Psalm {meta['chapter']}".strip() + " (meezingen)"
+    doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
+           f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+           f'<title>{esc(title)}</title><style>{css}</style></head>'
+           f'<body><main class="psalm">\n' + "\n".join(body) + f'\n</main><script>{script}</script></body></html>\n')
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(doc)
+
+
+def render_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
+    st = {"mode": mode, "on_line": effective_on_line(meta), "step": step_pt / size,
+          "gap_a": -0.04, "gap_b": 0.02}
+    # one line height for the whole page: room for the highest / deepest note
+    u = st["step"]
+    up = down = 0.0
+    for nm in all_neumes(meta, verses):
+        if mode == "numbers":
+            ext = 0.55
+            up, down = (up, max(down, ext)) if min(nm) < 0 else (max(up, ext), down)
+            continue
+        _, bb = neume_geometry(nm, st["on_line"])
+        if min(nm) < 0:
+            down = max(down, st["gap_b"] - bb[1] * u)
+        else:
+            up = max(up, st["gap_a"] + bb[3] * u)
+    # room for a deep note on one line and a high note on the next; tight line buffer
+    lh = max(1.3, 1 + up + down + 0.08)
+    css = (CSS.replace("__ACCENT__", ACCENT_HEX).replace("__NOTE__", NOTE_HEX)
+           .replace("__LH__", f"{lh:.3f}").replace("__VGAP__", f"{verse_gap_em:g}"))
+
+    kind = f"{meta['label']} {meta['chapter']}".strip().upper()
+    top = []
+    if kind:
+        top.append(f'<p class="kind">{esc(kind)}</p>')
+    head = heading_text(meta, verses)
+    if head:
+        top.append(f'<p class="heading">{esc(head)}</p>')
+    body = ['<header class="top">' + "".join(top) + '</header>']
+    if meta["psalmtitle"]:
+        body.append(f'<p class="psalmtitle">{esc(meta["psalmtitle"])}</p>')
+    if meta["subtitle"]:                                   # e.g. "Toon VIII.5" -> above the staff
+        body.append(f'<p class="tone">{esc(meta["subtitle"])}</p>')
+    frag = osmd_fragment(meta, verses)                    # engraved via showscore/OSMD
+    if frag:
+        body.append(frag)
+    else:
+        secs = tone_formula(meta, verses)                 # fallback: native vector staff
+        if secs:
+            body.append(f'<div class="music">{music_svg([secs])}</div>')
+    body.append(audio_player(meta, verses))               # play the formula (gentle organ)
+    for v in verses:
+        halves = []
+        disp = display_lines(meta, v)
+        levels = indent_levels(disp, v.get("alternate"))
+        for k, words in enumerate(disp):
+            cls = "half" if levels[k] == 0 else "half ind"
+            num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
+            halves.append(f'<span class="{cls}">{num}{html_line(words, st)}</span>')
+        vcls = "verse glo" if v.get("alternate") else "verse"
+        body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
+    title = f"Psalm {meta['chapter']}".strip()
+    doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
+           f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+           f'<title>{esc(title)}</title><style>{css}</style></head>'
+           f'<body><main class="psalm">\n' + "\n".join(body) + '\n</main></body></html>\n')
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(doc)
+
+
+# ============================================================================
+def main():
+    ap = argparse.ArgumentParser(description="Compact psalm-tone pointing -> PDF + HTML")
+    ap.add_argument("input")
+    ap.add_argument("-o", "--output", help="output base name (without extension)")
+    ap.add_argument("--only", choices=["pdf", "html"], help="make only one format")
+    ap.add_argument("--style", choices=["neumes", "numbers"], default="neumes")
+    ap.add_argument("--size", type=float, default=11, help="PDF text size in pt (11)")
+    ap.add_argument("--step", type=float, default=2.5,
+                    help="pt per pitch step, i.e. note size (2.5)")
+    ap.add_argument("--spacing", type=float, default=1.1,
+                    help="PDF: extra space added to the line distance, in pt (1.1)")
+    ap.add_argument("--versegap", type=float, default=0.8,
+                    help="extra space between verses, in lines")
+    ap.add_argument("--paper", choices=["a4", "a5"], default="a4")
+    ap.add_argument("--font", help="PDF: path to a .ttf font")
+    a = ap.parse_args()
+    base = a.output or os.path.splitext(a.input)[0]
+    try:
+        meta, verses = parse_file(a.input)
+        if a.only != "html":
+            render_pdf(meta, verses, base + ".pdf", a.size, a.step, a.style,
+                       A4 if a.paper == "a4" else A5, a.font, a.spacing,
+                       a.versegap * a.size * 1.2)
+            print("written", base + ".pdf")
+        if a.only != "pdf":
+            render_html(meta, verses, base + ".html", a.size, a.step, a.style, a.versegap)
+            print("written", base + ".html")
+            render_sing_html(meta, verses, base + "_sing.html", a.size, a.step, a.style, a.versegap)
+            print("written", base + "_sing.html")
+    except ValueError as e:
+        sys.exit(f"Error: {e}")
+
+
+if __name__ == "__main__":
+    main()

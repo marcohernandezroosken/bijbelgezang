@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Build the Bijbelgezang site into docs/ (ready for GitHub Pages).
+
+  bronnen/psalm<N>.txt   ->  docs/psalmen/psalm<N>.html   (meezing-versie)
+  all psalms             ->  docs/psalmen.pdf             (één gecombineerde PDF)
+  landing page           ->  docs/index.html              (rooster + liederenlijst)
+
+Usage:  python3 build.py            # alle extra psalmpoint-opties worden doorgegeven,
+        python3 build.py --style numbers --size 12
+"""
+import glob
+import html as _html
+import os
+import re
+import sys
+
+import psalmpoint as pp
+from reportlab.lib.pagesizes import A4
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(ROOT, "bronnen")
+OUT = os.path.join(ROOT, "docs")
+PSALM_DIR = os.path.join(OUT, "psalmen")
+
+# The nine Biblical Odes (geestelijke liederen), all taken straight from Scripture.
+ODES = [
+    ("1", "De lofzang van Mozes", "Exodus 15:1–19"),
+    ("2", "De lofzang van Mozes", "Deuteronomium 32:1–43"),
+    ("3", "Het gebed van Anna", "1 Koningen 2:1–10"),
+    ("4", "Het gebed van Habakuk", "Habakuk 3:1–19"),
+    ("5", "Het gebed van Jesaja", "Jesaja 26:9–20"),
+    ("6", "Het gebed van Jona", "Jona 2:3–10"),
+    ("7", "Het gebed van de drie jongelingen", "Daniël 3:26–56"),
+    ("8", "De lofzang van de drie jongelingen", "Daniël 3:57–88"),
+    ("9", "De lofzang van de Moeder Gods en van Zacharias", "Lucas 1:46–55, 68–79"),
+]
+
+PAGE_CSS = """
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--note:#49494b;--line:#e4ddcf}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.5}
+.wrap{max-width:52em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+header.site{text-align:center;margin:0 0 1.8em}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+header.site p{margin:.3em 0 0;color:#6b645a;font-style:italic}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:.4em}
+@media(max-width:620px){.grid{grid-template-columns:repeat(8,1fr)}}
+@media(max-width:430px){.grid{grid-template-columns:repeat(6,1fr)}}
+.cell{display:flex;align-items:center;justify-content:center;aspect-ratio:1;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.odes{list-style:none;padding:0;margin:0;display:grid;gap:.5em}
+.odes li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5em;
+ border:1px solid var(--line);border-radius:8px;padding:.6em .9em;background:#fff}
+.odes .n{font-weight:700;color:var(--accent);min-width:1.4em}
+.odes .ref{color:#6b645a;font-size:.85em;margin-left:auto}
+.odes a{color:inherit;text-decoration:none}
+.odes a:hover{color:var(--accent)}
+.odes li.off{color:#a69f92;background:#faf8f2}
+.tools{text-align:center;margin:1.6em 0 0}
+.tools a{display:inline-block;color:var(--accent);text-decoration:none;border:1px solid var(--accent);
+ border-radius:999px;padding:.35em 1.2em;font-size:.9em}
+.tools a:hover{background:var(--accent);color:#fff}
+footer{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em}
+"""
+
+
+def psalm_number(path):
+    m = re.search(r"psalm0*(\d+)", os.path.basename(path), re.I)
+    return int(m.group(1)) if m else None
+
+
+def build():
+    os.makedirs(PSALM_DIR, exist_ok=True)
+    extra = sys.argv[1:]
+    # parse the extra psalmpoint options once (so build.py mirrors psalmpoint.py)
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--style", choices=["neumes", "numbers"], default="neumes")
+    ap.add_argument("--size", type=float, default=11)
+    ap.add_argument("--step", type=float, default=2.5)
+    ap.add_argument("--spacing", type=float, default=1.1)
+    ap.add_argument("--versegap", type=float, default=0.8)
+    ap.add_argument("--font")
+    a = ap.parse_args(extra)
+
+    available = {}            # psalm number -> relative html path
+    pdf_items = []            # (number, meta, verses) for the combined PDF
+    for path in sorted(glob.glob(os.path.join(SRC, "psalm*.txt")), key=lambda p: psalm_number(p) or 0):
+        num = psalm_number(path)
+        meta, verses = pp.parse_file(path)
+        name = f"psalm{num}"
+        pp.render_sing_html(meta, verses, os.path.join(PSALM_DIR, name + ".html"),
+                            a.size, a.step, a.style, a.versegap)
+        available[num] = f"psalmen/{name}.html"
+        pdf_items.append((num, meta, verses))
+        print("gezet:", name)
+
+    if pdf_items:
+        pdf_items.sort(key=lambda t: t[0])
+        pp.render_combined_pdf([(m, v) for _, m, v in pdf_items],
+                               os.path.join(OUT, "psalmen.pdf"),
+                               a.size, a.step, a.style, A4, a.font, a.spacing,
+                               a.versegap * a.size * 1.2, title="Psalmen — Bijbelgezang")
+        print("gezet: psalmen.pdf")
+
+    write_index(available)
+    open(os.path.join(OUT, ".nojekyll"), "w").close()
+    print("gezet: index.html")
+
+
+def write_index(available):
+    cells = []
+    for n in range(1, 152):                       # 151 psalmen, rooster 10 breed
+        if n in available:
+            cells.append(f'<a class="cell" href="{available[n]}">{n}</a>')
+        else:
+            cells.append(f'<span class="cell off">{n}</span>')
+    grid = "\n".join(cells)
+
+    odes = []
+    for n, title, ref in ODES:
+        odes.append(f'<li class="off"><span class="n">{n}</span>'
+                    f'<span class="t">{_html.escape(title)}</span>'
+                    f'<span class="ref">{_html.escape(ref)}</span></li>')
+    odes_html = "\n".join(odes)
+
+    doc = f"""<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bijbelgezang</title>
+<style>{PAGE_CSS}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <h1>Bijbelgezang</h1>
+    <p>De psalmen en de geestelijke liederen, om mee te zingen &mdash; alles uit de Schrift.</p>
+  </header>
+
+  <h2>De 151 psalmen</h2>
+  <div class="grid">
+{grid}
+  </div>
+  <div class="tools"><a href="psalmen.pdf">Alle psalmen als PDF</a></div>
+
+  <h2>Geestelijke liederen (de oden)</h2>
+  <ul class="odes">
+{odes_html}
+  </ul>
+
+  <footer>Septuaginta-telling &middot; gezet met psalmpoint</footer>
+</div>
+</body>
+</html>
+"""
+    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
+        f.write(doc)
+
+
+if __name__ == "__main__":
+    build()
