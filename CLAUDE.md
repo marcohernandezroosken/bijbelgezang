@@ -1,0 +1,95 @@
+# CLAUDE.md — Bijbelgezang
+
+Projectsamenvatting voor volgende Claude-sessies. Lees dit eerst.
+
+## Wat is dit
+Een **meezing-site** voor **de 151 psalmen** (Septuaginta-telling) en **de geestelijke
+liederen / oden**. Alle tekst komt uit de Schrift. Elke psalm is een HTML-pagina waar
+de gebruiker meezingt: de tekst licht lettergreep voor lettergreep op terwijl de toon
+klinkt (Web Audio), met de pointering (noten) boven/onder de tekst en de gegraveerde
+toonformule (notenbalk) erboven. Live op GitHub Pages (domein `bijbelgezang`).
+
+Repo: `marcohernandezroosken/bijbelgezang`. Eigenaar/gebruiker spreekt Nederlands;
+UI-teksten en commits in het Nederlands.
+
+## Structuur
+```
+psalmpoint.py      de zetter (zie uitvoerige docstring bovenin)
+build.py           bouwt de hele site naar docs/
+requirements.txt   reportlab (PDF+noten), music21 + showscore (notenbalk via OSMD, inline)
+bronnen/psalm<N>.txt   bronbestanden; <N> = LXX-nummer (bv. psalm11.txt = LXX 11 / MT 12)
+docs/              GitHub Pages-root (committen!)
+  index.html         landingspagina: rooster 10×16 (151 psalmen) + lijst van 9 oden
+  psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
+  psalmen.pdf        één gecombineerde PDF van alle psalmen
+  .nojekyll
+```
+
+## Bouwen
+```bash
+pip install -r requirements.txt
+python3 build.py            # extra opties worden doorgegeven: --style numbers --size 12 ...
+```
+`build.py` globt `bronnen/psalm*.txt`, rendert per psalm de meezing-HTML
+(`render_sing_html`) naar `docs/psalmen/`, bouwt de gecombineerde PDF
+(`render_combined_pdf`) en schrijft `docs/index.html`.
+Let op: de gewone (niet-meezing) `render_html` wordt NIET meer gebruikt in de site;
+de meezing-versie is de hoofdvorm. `render_html`/enkel-`render_pdf` bestaan nog in de code.
+
+## Invoerformaat (kort; volledige uitleg in psalmpoint.py)
+Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt`.
+- `reciting note:` (= `tenor:`) de eigen reciteertoon van de toon; `transpose: G` voor alle psalmen.
+- `intonation:` noten op de EERSTE lettergrepen van vers 1.
+- `mediation:` / `ending:` de formules; `|` markeert de LAATSTE X lettergrepen van een
+  halfregel (X = aantal noten). Zonder `=> ...` worden mediatie/slot automatisch toegepast:
+  binnen een vers wisselen de halfregels af (even index = mediatie, oneven = slot),
+  zie `auto_pointing`. Expliciete `=> ...` heeft voorrang (zo blijft psalm14 ongewijzigd).
+- `*` = pauze in de regel, `†` = extra pauze + nieuwe regel.
+
+## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
+- **Transpositie = echte transpositie in halve tonen** (`transpose_delta`, `step_to_midi`,
+  `true_pitch_name`). GEEN opgelegde toonsoort (`KeySignature(0)`). Intervallen blijven
+  exact behouden, dus het klinkt gelijk aan het origineel, alleen hoger/lager. Voortekens
+  volgen uit de transpositie (C-toon→G houdt F♯; A-toon→G krijgt natuurlijke F + een E♭).
+  De oude `key_fifths`/`alteration` worden niet meer gebruikt (reden: ze sharpten modale
+  tonen waarvan de reciteertoon niet de grondtoon is). Toonhoogte-selector: diatonische
+  opties −4..+4, `baseM` = getransponeerde reciteertoon; de optie die terug op de
+  eigen reciteertoon valt reproduceert de oorspronkelijke toon noot voor noot.
+- **Timing** (`html_line_sing`): recitatie via `syllable_beats` (medeklinker-gewogen,
+  basis 0,55 — medeklinkerrijke lettergrepen als "bloedverwant" duren langer); gemarkeerde
+  noot = 1,0 tel; slothoud = 2,0 (enkel) / 2,6 (podatus). (Deze waarden zijn meermaals
+  bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
+- **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
+- **Meezing-speler** (`SING_JS`/`SING_CSS`): bediening is *sticky* (altijd kunnen pauzeren);
+  pauze/hervatten bewaart de plek (`curIdx`); klik op een lettergreep om te springen;
+  tempo (slider 1–7 met uitlezing `x/7`) en toonhoogte passen tijdens het zingen live toe;
+  auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd).
+- **Voorkeuren in `localStorage`**: `bg_tempo` (1–7) en `bg_pitch` (verschuiving −4..+4,
+  niet absoluut, zodat het per psalm past). Gedeeld over alle pagina's (zelfde domein).
+
+## Conventies
+- **Nummering = Septuaginta.** Bestandsnaam `psalm<N>` gebruikt het LXX-nummer; in de
+  header staat `chapter: N (MT)` (bv. `11 (12)`). Het rooster op index gebruikt 1..151.
+- **Doxologie i.p.v. Gloria Patri:** de bijbelse doxologie **Openb. 5:13** (label `Op. 5:13`),
+  zoals in psalm14. (Gloria Patri is niet bijbels; alles moet uit de Schrift komen.)
+- **Git:** de repo heeft object-formaat **sha256** (de GitHub-repo is zo aangemaakt). Een
+  verse clone van GitHub is automatisch sha256 — goed. De `push negotiation failed`-waar-
+  schuwing bij pushen is onschuldig. Commit-/PR-attributieregels volgens de sessie-instructie.
+- **GitHub Pages:** Deploy from a branch → `main` → map `/docs`.
+
+## Nog te verifiëren met de gebruiker (aannames bij de toegevoegde psalmen 11–13)
+1. **Mediatie/slot-afwisseling**: aangenomen dat binnen elk vers de halfregels afwisselen
+   (chanta/chantc = mediatie, chantb/chantd = slot). `|`-markeringen staan op de laatste
+   X lettergrepen. Makkelijk te verschuiven als een cadens net anders moet vallen.
+2. **Doxologie Openb. 5:13** is bij elke nieuwe psalm toegevoegd (keuze, niet door gebruiker
+   bevestigd).
+3. **Oden**: de 9 oden staan als lijst op index (`ODES` in `build.py`) maar hebben nog GEEN
+   bronbestanden/pagina's. `build.py` verwerkt nu alleen `psalm*.txt`; voor oden moet dat
+   uitgebreid worden.
+
+## Werkwijze / verificatie
+- Na wijzigingen: `python3 build.py`, visueel controleren met het voorgeïnstalleerde
+  Playwright (`require('playwright')`, `chromium.launch()`), screenshot + console-check.
+  Voor geluid/speler: start playback via klik op `#singBtn` en inspecteer `.syl.lit`.
+- Lever wijzigingen aan de gebruiker als weer te geven bestanden (de meezing-HTML).
+- Committen en pushen naar `main`; Pages werkt dan vanzelf bij.
