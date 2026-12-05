@@ -22,17 +22,15 @@ SRC = os.path.join(ROOT, "bronnen")
 OUT = os.path.join(ROOT, "docs")
 PSALM_DIR = os.path.join(OUT, "psalmen")
 
-# The nine Biblical Odes (geestelijke liederen), all taken straight from Scripture.
+# Hymnes en oden (alles uit de Schrift), in bijbelse volgorde.
 ODES = [
-    ("1", "Lied van Mozes"),
-    ("2", "Lied van Mozes"),
-    ("3", "Lied van Hanna"),
-    ("4", "Lied van Habakuk"),
-    ("5", "Lied van Jesaja"),
-    ("6", "Lied van Jona"),
-    ("7", "Gebed van Azarja"),
-    ("8", "Lied van de drie jongemannen"),
-    ("9", "Magnificat en Benedictus"),
+    ("1", "Ode van Mousés"),
+    ("2", "Zaligsprekingen"),
+    ("3", "Ode van Máriam"),
+    ("4", "Ode van Zacharías"),
+    ("5", "Ode van Sumeón"),
+    ("6", "Ode uit Filippenzen"),
+    ("7", "Ode uit Kolossenzen"),
 ]
 
 PAGE_CSS = """
@@ -151,7 +149,7 @@ def write_index(available):
   </div>
   <div class="tools"><a href="psalmen.pdf">Alle psalmen als PDF</a></div>
 
-  <h2>Oden</h2>
+  <h2>Hymnes en oden</h2>
   <ul class="odes">
 {odes_html}
   </ul>

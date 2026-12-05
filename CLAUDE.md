@@ -22,7 +22,7 @@ latex/psalmen.tex  de LaTeX-versie van de gebruiker (bron van de vertaling, psal
 tools/tex2bron.py  zet latex/psalmen.tex om naar bronnen/psalm1–10.txt (TONEN-tabel =
                    Sarum-keuzes van de gebruiker; vereist `pip install pyphen`)
 docs/              GitHub Pages-root (committen!)
-  index.html         landingspagina: rooster 10×16 (151 psalmen) + lijst van 9 oden
+  index.html         landingspagina 'Bijbelse gezangen': rooster (151 psalmen) + lijst 'Hymnes en oden'
   psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
   psalmen.pdf        één gecombineerde PDF van alle psalmen
   .nojekyll
@@ -95,7 +95,8 @@ Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10
    X lettergrepen. Makkelijk te verschuiven als een cadens net anders moet vallen.
 2. **Doxologie Openb. 5:13** is bij elke nieuwe psalm toegevoegd (keuze, niet door gebruiker
    bevestigd).
-3. **Oden**: de 9 oden staan als lijst op index (`ODES` in `build.py`) maar hebben nog GEEN
+3. **Hymnes en oden**: 7 stuks in bijbelse volgorde (Mousés, Zaligsprekingen, Máriam,
+   Zacharías, Sumeón, Filippenzen, Kolossenzen) staan als lijst op index (`ODES` in `build.py`) maar hebben nog GEEN
    bronbestanden/pagina's. `build.py` verwerkt nu alleen `psalm*.txt`; voor oden moet dat
    uitgebreid worden.
 
