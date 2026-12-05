@@ -57,13 +57,14 @@ INPUT FILE   (see psalm14.txt)
   intonation only split them (Ge|luk|zalig with FG: Ge = F, luk = G).
 * A line starting with a number (or a reference such as "Op. 5:13") starts a
   new verse; the lines below it (without a number) are the next lines of the
-  same verse.  Lines starting with # are comments.  The 2nd, 3rd ... line of a
-  verse is indented a little.
+  same verse.  Lines starting with # are comments.  A mediation half-line starts
+  flush, an ending half-line is indented (see song_layout); when the chant goes on
+  across a verse number, the space between the verses is left out.
 * A line starting with '~' is a rubric (e.g. '~ Diapsalma'): printed in italics
   after the verse above it, not sung.
-* Pauses inside a half-line:  *  = pause, the line goes on       (printed as †)
-                              †  = pause, followed by a new line  (printed as †,
-                                   the new line keeps the same indentation)
+* Pauses inside a half-line (both printed as †, both end the display line):
+                              *  = pause, the next line is indented one level further
+                              †  = pause, the next line keeps the same indentation
   (a lone + is accepted in place of †).  The formula goes on the part after the
   last pause.  Every mediation is followed by a printed '*'.
 
@@ -365,7 +366,7 @@ def parse_file(path):
         m = mnum or lab_re.match(line)
         if m:
             # a verse introduced by a reference label (e.g. "Op. 5:13"), such as the
-            # doxology / Gloria, uses alternating indentation, as if it were two verses
+            # doxology / Gloria, gets extra space above it
             verses.append({"number": m.group(1), "lines": [], "alternate": mnum is None})
             line = m.group(2)
         if not verses:
@@ -389,7 +390,7 @@ def parse_file(path):
     for v in verses:
         marked = [i for i, line in enumerate(v["lines"])
                   if SYLSEP.search(line[0]) or not (formulas or TRAIL_PAUSE.search(line[0]))]
-        v["med"] = set()
+        v["med"], v["marked"] = set(), set(marked)
         for i in marked:
             if k % 2 == 0:
                 v["med"].add(i)
@@ -467,7 +468,7 @@ def build_words(text, notes, intro, ln, raw=False):
 
 
 def build_line(text, pointing, tenor, ln, intro="", raw=False):
-    """One line of the file -> list of DISPLAY lines (a dagger starts a new one).
+    """One line of the file -> list of DISPLAY lines (every pause, * or †, ends one).
     The pause symbol is glued to the last word before it as an extra 'syllable'."""
     tparts = SEP.split(text)
     tsegs, tseps = tparts[0::2], tparts[1::2]
@@ -481,49 +482,77 @@ def build_line(text, pointing, tenor, ln, intro="", raw=False):
             sym = "*" if tseps[k - 1] == "*" else "†"
             if lines[-1]:
                 lines[-1][-1].append((PAUSE if sym == "*" else DAGGER, None))
-            if sym == "†":
-                lines.append([])
+            lines.append([])                               # every pause ends the display line
         lines[-1].extend(build_words(t, parse_notes(p, tenor),
                                      parse_notes(intro, tenor) if k == 0 else [], ln, raw))
     return [l for l in lines if l]
 
 
+def source_line_display(meta, v, i, raw=False):
+    """Source line i of verse v -> its display lines ('*' glued after a mediation)."""
+    text, pointing, ln = v["lines"][i][:3]
+    intro = v["lines"][i][3] if len(v["lines"][i]) > 3 else ""
+    disp = build_line(text, pointing, meta["tenor"], ln, intro, raw)
+    if i in v.get("med", ()) and disp and disp[-1] and disp[-1][-1][-1][0] not in SYMS:
+        disp[-1][-1].append((MEDIANT, None))              # '*' after the mediation
+    return disp
+
+
 def display_lines(meta, v, raw=False):
     out = []
-    for i, line in enumerate(v["lines"]):
-        text, pointing, ln = line[:3]
-        intro = line[3] if len(line) > 3 else ""
-        disp = build_line(text, pointing, meta["tenor"], ln, intro, raw)
-        if i in v.get("med", ()) and disp and disp[-1] and disp[-1][-1][-1][0] not in SYMS:
-            disp[-1][-1].append((MEDIANT, None))          # '*' after the mediation
-        out.extend(disp)
+    for i in range(len(v["lines"])):
+        out.extend(source_line_display(meta, v, i, raw))
     return out
 
 
-def ends_with_pause(line):
-    """A line ending in a dagger (pause inside a half-line): the next display line
-    continues the same half-line and keeps its indentation."""
-    return bool(line) and bool(line[-1]) and line[-1][-1][0] in (PAUSE, DAGGER)
+def line_end(line):
+    """The pause symbol a display line ends with (PAUSE / DAGGER), else None."""
+    if line and line[-1] and line[-1][-1][0] in (PAUSE, DAGGER):
+        return line[-1][-1][0]
+    return None
 
 
-def indent_levels(disp, alternate):
-    """Indent level (0 = flush, 1 = tab) for each display line.
-    The first line is flush; later lines are indented, except that a line ending
-    in a dagger (pause inside a half-line) keeps the NEXT line at the same level (aligned with it).
-    An 'alternate' verse (a doxology) alternates flush / tab, as if two verses."""
-    levels, prev_pause = [], False
-    for i, line in enumerate(disp):
-        if i == 0:
-            lv = 0
-        elif prev_pause:
-            lv = levels[-1]
-        elif alternate:
-            lv = i % 2
-        else:
-            lv = 1
-        levels.append(lv)
-        prev_pause = ends_with_pause(line)
-    return levels
+def song_layout(meta, verses, raw=False):
+    """Lay out the whole song -> one (disp, levels, joined) per verse.
+    disp   = the verse's display lines, levels = indent level of each (0 = flush),
+    joined = the verse goes on with a half-line that started in the verse above
+             (the chant crosses the verse number): no verse gap in front of it.
+    Indentation follows the chant, over the whole song (also across verse numbers):
+      * a mediation half-line starts flush, an ending half-line starts at level 1;
+        so after every mediation the ending jumps back to its own level, whatever
+        the mediation did, and after every ending the next mediation is flush again;
+      * every pause ends the display line: after a dagger (†) the next display line
+        keeps the same level, after a * it is indented one level further;
+      * an unmarked line belongs to the half-line of the next marked line (in a song
+        without mediation / ending: the line it goes on in, after a pause)."""
+    roles, nxt = {}, "med"
+    for vi in range(len(verses) - 1, -1, -1):
+        v = verses[vi]
+        for i in range(len(v["lines"]) - 1, -1, -1):
+            if i in v.get("med", ()):
+                nxt = "med"
+            elif i in v.get("marked", ()):
+                nxt = "end"
+            roles[vi, i] = nxt
+    out, level, prev_end, prev_role = [], 0, None, None
+    for vi, v in enumerate(verses):
+        disp, levels, joined = [], [], False
+        for i in range(len(v["lines"])):
+            role = roles[vi, i]
+            for line in source_line_display(meta, v, i, raw):
+                if prev_end == PAUSE:
+                    level += 1
+                elif prev_end is None and role != prev_role:
+                    level = 0 if role == "med" else 1          # a new half-line
+                if not disp and vi:
+                    joined = prev_end is not None or role == prev_role or role == "end"
+                disp.append(line)
+                levels.append(level)
+                prev_end, prev_role = line_end(line), role
+        if v.get("rubrics"):
+            prev_end, prev_role = None, None                   # a rubric breaks the chain
+        out.append((disp, levels, joined and not verses[vi - 1].get("rubrics")))
+    return out
 
 
 def clean(neume, ln):
@@ -1140,23 +1169,21 @@ def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, ver
 
     # --- lay out every row of the psalm first ---
     groups = []
-    for v in verses:
+    for v, (disp, levels, joined) in zip(verses, song_layout(meta, verses)):
         numw = (pdfmetrics.stringWidth(v["number"], bold, size * 0.85) + size * 0.4
                 if v["number"] else 0)
         rows = []
-        disp = display_lines(meta, v)
-        levels = indent_levels(disp, v.get("alternate"))
         for li, words in enumerate(disp):
-            ind = 0 if levels[li] == 0 else indent            # the "tab" is a left indent
+            ind = indent * levels[li]                         # the "tab" is a left indent
             numg = numw if (li == 0 and v["number"]) else 0
-            start = m + (numg if li == 0 else ind)            # where the first row begins
+            start = m + (max(numg, ind) if li == 0 else ind)            # where the first row begins
             cont = m + ind                                    # wrapped rows: the line's indent
             laid = layout_rows(words, st, (page_w - m) - start, (page_w - m) - cont)
             for ri, row in enumerate(laid):
                 xl = start if ri == 0 else cont               # everything left-aligned
                 rows.append({"xl": xl, "row": row, "marks": abs_marks(st, xl, row)})
-        groups.append((v, rows))
-    flat = [r for _, rows in groups for r in rows]
+        groups.append((v, rows, joined))
+    flat = [r for _, rows, _ in groups for r in rows]
     E = max([needed_gap(flat[i - 1]["marks"], flat[i]["marks"]) for i in range(1, len(flat))]
             + [0])
     pitch = max(min_dist, st.ascent + st.descent + E + spacing)   # the same for every line
@@ -1166,8 +1193,8 @@ def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, ver
     def maxext(marks, kind):
         return max([e for *_, k, e in marks if k == kind] + [0])
 
-    for v, rows in groups:
-        vg = verse_gap * (3.6 if v.get("alternate") else 1.0)   # extra space before the Gloria
+    for v, rows, joined in groups:
+        vg = 0 if joined else verse_gap * (3.6 if v.get("alternate") else 1.0)  # extra space before the Gloria
         def bases_from(pb, limit, vg=vg):
             if pb is None:
                 b0 = limit - st.ascent - maxext(rows[0]["marks"], "u")
@@ -1250,7 +1277,9 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .verse.glo{margin-top:1.5em}
 .vnum{color:var(--accent);font-weight:700;font-size:.8em;margin-right:.35em}
 .half{display:block;text-align:left;line-height:__LH__}
-.half.ind{padding-left:2.2em}
+.half.ind1{padding-left:2.2em}.half.ind2{padding-left:4.4em}.half.ind3{padding-left:6.6em}
+.verse.join{margin-top:-__VGAP__em}
+.half[class*=" ind"]>.vnum{position:absolute;transform:translateX(calc(-100% - .35em))}
 .rubric{font-style:italic;color:var(--accent);margin:-.3em 0 __VGAP__em 2.2em;font-size:.95em}
 .w{white-space:nowrap}
 .s{position:relative;display:inline-block;line-height:1}
@@ -1549,18 +1578,16 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '<output id="tempoVal">4 / 7</output></label></div>')
     seq = []
     ctr = [0]
-    for v in verses:
+    for v, (disp, levels, joined) in zip(verses, song_layout(meta, verses, raw=True)):  # raw: keep tenor-pitch cadence notes
         halves = []
-        disp = display_lines(meta, v, raw=True)        # keep tenor-pitch cadence notes as pointed
-        levels = indent_levels(disp, v.get("alternate"))
         for k, words in enumerate(disp):
-            cls = "half" if levels[k] == 0 else "half ind"
+            cls = "half" + (f" ind{levels[k]}" if levels[k] else "")
             num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
             html, entries = html_line_sing(words, st, meta, ctr)
             seq.extend(entries)
             seq.append([-1, None, 1])              # a breath at the end of each line
             halves.append(f'<span class="{cls}">{num}{html}</span>')
-        vcls = "verse glo" if v.get("alternate") else "verse"
+        vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
         for rb in v.get("rubrics", []):
             body.append(f'<p class="rubric">{esc(rb)}</p>')
@@ -1616,15 +1643,13 @@ def render_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
         if secs:
             body.append(f'<div class="music">{music_svg([secs])}</div>')
     body.append(audio_player(meta, verses))               # play the formula (gentle organ)
-    for v in verses:
+    for v, (disp, levels, joined) in zip(verses, song_layout(meta, verses)):
         halves = []
-        disp = display_lines(meta, v)
-        levels = indent_levels(disp, v.get("alternate"))
         for k, words in enumerate(disp):
-            cls = "half" if levels[k] == 0 else "half ind"
+            cls = "half" + (f" ind{levels[k]}" if levels[k] else "")
             num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
             halves.append(f'<span class="{cls}">{num}{html_line(words, st)}</span>')
-        vcls = "verse glo" if v.get("alternate") else "verse"
+        vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
         for rb in v.get("rubrics", []):
             body.append(f'<p class="rubric">{esc(rb)}</p>')

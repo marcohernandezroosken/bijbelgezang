@@ -59,7 +59,12 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   recitatie en tellen niet mee (psalm14 v.3/4). Zonder mediation/ending in de header:
   recto tono (alles op de reciteertoon) en elke regel telt als halfregel, behalve een regel
   die eindigt op `*`/`†`: die loopt door in de volgende (ook over een versnummer, Luk. 1:73/74).
-- `*` = pauze in de regel, `†` = extra pauze + nieuwe regel.
+- `*` en `†` = pauze in de halfregel (beide gedrukt als †); na ELKE pauze begint een nieuwe
+  weergaveregel: na `†` op dezelfde inspringing, na `*` een niveau verder ingesprongen.
+- Inspringing (`song_layout`) volgt de zang over het hele gezang: een mediatie-halfregel begint
+  tegen de kantlijn, een slot-halfregel op niveau 1 (na de mediatie wordt dus altijd teruggesprongen,
+  wat de mediatie zelf ook deed). Loopt de zang over een versnummer heen (vers begint met een slot,
+  of de vorige regel eindigde op een pauze), dan vervalt de witruimte tussen die verzen (`verse join`).
 - `~ Diapsalma` = rubriek (cursief na het vers erboven, niet gezongen).
 - Staff/formule bovenaan komt uit `mediation:`/`ending:` in de header als die er staan.
 
