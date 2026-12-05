@@ -1289,14 +1289,14 @@ def html_line_sing(words, st, meta, ctr):
                              + f'<span class="pause">&nbsp;{s[-1]}</span></span>')
             elif rn is not None:                      # a pointed note (mediation / ending)
                 drawn = rn if any(x != 0 for x in rn) else None    # don't draw an oval for the tenor
-                inner.append(add(s, [step_to_midi(meta, t) for t in rn], 0.8)
+                inner.append(add(s, [step_to_midi(meta, t) for t in rn], 0.92)
                              + html_syllable(s, drawn, st) + "</span>")
             else:                                     # recitation: brisk, weighted by consonants
                 for sub in syllabify(s):
                     inner.append(add(sub, [tenor_m], syllable_beats(sub)) + esc(sub) + "</span>")
         html.append('<span class="w">' + "".join(inner) + '</span>')
     if last_real >= 0:                                # hold the line's last syllable (cadence)
-        entries[last_real][2] = 2.1 if len(entries[last_real][1]) > 1 else 1.7
+        entries[last_real][2] = 2.4 if len(entries[last_real][1]) > 1 else 1.95
     return " ".join(html), entries
 
 
