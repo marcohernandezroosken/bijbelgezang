@@ -44,7 +44,7 @@ DOXOLOGIE = [
     "Aan Hem die op de troon zit en aan het Lam",
     "zij de zegen en de eer",
     "en de glorie en de kracht",
-    "tot in de eeuwen der eeuwen. Amen!",
+    "tot in de eeuwen van de eeuwen. Amen!",
 ]
 # lettergreepsplitsing waar de automatische splitsing het niet goed doet
 UITZONDERING = {

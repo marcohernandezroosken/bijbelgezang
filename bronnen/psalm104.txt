@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       104 (105)
-psalmtitle:    Alleluja!
+psalmtitle:    Allelóuia!
 heading:       auto
 toon:          III.1
 alternatief:   III.5
@@ -147,4 +147,4 @@ transpose:     G
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de ze|gen |en |de |eer
    en de glo|rie |en |de |kracht
-   tot in de eeuwen der |eeu|wen. |A|men!
+   tot in de eeuwen van de |eeu|wen. |A|men!

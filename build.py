@@ -26,7 +26,7 @@ ODE_DIR = os.path.join(OUT, "oden")
 # Hymnes en oden (alles uit de Schrift), in bijbelse volgorde:
 # (nummer, naam, bestand)  ->  bronnen/<bestand>.txt  ->  docs/oden/<bestand>.html
 ODES = [
-    ("1", "Ode van Mousés", "ode-mouses"),
+    ("1", "Ode van Moüsés", "ode-mouses"),
     ("2", "Zaligsprekingen", "zaligsprekingen"),
     ("3", "Ode van Mariám", "ode-mariam"),
     ("4", "Ode van Zacharías", "ode-zacharias"),
