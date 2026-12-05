@@ -308,7 +308,7 @@ def parse_notes(s, tenor):
     out, i = [], 0
     while i < len(s):
         c = s[i]
-        if c.isspace() or c in ".…":
+        if c.isspace() or c in ".…^":         # '^' = accent mark (see accents())
             i += 1
         elif c == "(":
             j = s.find(")", i)
@@ -326,6 +326,29 @@ def parse_notes(s, tenor):
         else:
             tok, i = read_note(s, i)
             out.append([note_step(tok, tenor)])
+    return out
+
+
+def accents(s):
+    """Indices of the accented neumes in a formula: '^' before a note or group
+    ('^DC^BC' -> {0, 2}). The accents (Palmer's comma above the note) do not change
+    the notes; they are drawn in the tone formula and tell where the stress falls."""
+    out, k, i, acc = set(), 0, 0, False
+    while i < len(s):
+        c = s[i]
+        if c == "^":
+            acc = True
+        elif c == "(" or c.upper() in LETTERS:
+            if acc:
+                out.add(k)
+            acc = False
+            k += 1
+            if c == "(":
+                i = s.find(")", i)
+            else:
+                while i + 1 < len(s) and s[i + 1] in "',":
+                    i += 1
+        i += 1
     return out
 
 
@@ -816,19 +839,19 @@ def formula_sequence(meta, verses):
     def plain(neumes):
         return [("n", ne[0], 1) if len(ne) == 1 else ("p", ne, [1] * len(ne)) for ne in neumes]
 
-    def cadence(neumes):
+    def cadence(neumes, acc=()):
         """The last note of the line is lengthened to a half note (two beats), then a
-        half rest (two quarter-rests / a breath)."""
+        half rest (two quarter-rests / a breath). A 4th item True = accented (^)."""
         evs = []
         for k, g in enumerate(neumes):
             last = (k == len(neumes) - 1)
             if len(g) == 1:
-                evs.append(("n", g[0], 2 if last else 1))
+                evs.append(("n", g[0], 2 if last else 1, k in acc))
             else:                                 # podatus/clivis: last note lengthened if final
                 qls = [1] * len(g)
                 if last:
                     qls[-1] = 2
-                evs.append(("p", g, qls))
+                evs.append(("p", g, qls, k in acc))
         evs.append(("r", 2))
         return evs
 
@@ -839,17 +862,17 @@ def formula_sequence(meta, verses):
         measures.append(plain(intro))
     measures.append([("n", 0, 4)])               # reciting tenor (hollow whole note)
     if med:
-        measures.append(cadence(med))
+        measures.append(cadence(med, accents(med_s)))
     measures.append([("n", 0, 4)])               # reciting tenor
     if end:
-        measures.append(cadence(end))
+        measures.append(cadence(end, accents(end_s)))
     return measures
 
 
 def build_formula_xml(meta, verses):
     """MusicXML for the tone formula. Notes come from the intonation header and
     verse 1. Raises if music21 is absent."""
-    from music21 import stream, note, clef, bar, spanner, metadata, meter, key
+    from music21 import stream, note, clef, bar, spanner, metadata, meter, key, articulations
     from music21.musicxml import m21ToXml
     name = lambda step: true_pitch_name(meta, step)             # true pitch (e.g. F# at G)
     part = stream.Part()
@@ -862,6 +885,12 @@ def build_formula_xml(meta, verses):
         n.stemDirection = "none"
         return n
 
+    def accent(n):
+        """Palmer's accent, subtly: a small tenuto stroke under the note."""
+        t = articulations.Tenuto()
+        t.placement = "below"
+        n.articulations.append(t)
+
     measures = formula_sequence(meta, verses)
     built = []
     for events in measures:
@@ -870,9 +899,14 @@ def build_formula_xml(meta, verses):
             if ev[0] == "r":
                 m.append(note.Rest(quarterLength=ev[1]))
             elif ev[0] == "n":
-                m.append(mknote(ev[1], ev[2]))
+                n = mknote(ev[1], ev[2])
+                if len(ev) > 3 and ev[3]:
+                    accent(n)
+                m.append(n)
             else:                                          # "p": a slurred group (podatus/clivis)
                 ns = [mknote(s, q) for s, q in zip(ev[1], ev[2])]
+                if len(ev) > 3 and ev[3]:
+                    accent(ns[0])                          # accent on the first note of the group
                 for n in ns:
                     m.append(n)
                 slurs.append((ns[0], ns[-1]))
