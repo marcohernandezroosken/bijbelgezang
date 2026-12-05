@@ -220,38 +220,42 @@ def transposed_pitch(meta, step):
     return LETTERS[idx % 7], boct + idx // 7
 
 
-SHARP_ORDER = "FCGDAEB"
-FLAT_ORDER = "BEADGCF"
-# a diatonic target reciting note implies the key of its major scale (circle of fifths)
-KEY_FIFTHS = {"C": 0, "G": 1, "D": 2, "A": 3, "E": 4, "B": 5, "F": -1}
+def _white_midi(letter, octave):
+    return (octave + 1) * 12 + PITCH_CLASS[letter]
 
 
-def key_fifths(meta):
-    """Signed number of sharps (+) or flats (-) implied by the transposition.
-    A true transposition of the (white-note) chant to G adds a sharp, so the
-    leading note B becomes F#; to F it adds a flat; etc. -- done automatically."""
+def _anchor_octave(letter):
+    return 5 if LETTERS.index(letter) <= 2 else 4           # keep the note near the staff
+
+
+def native_white_midi(meta, step):
+    """MIDI of the plain white note 'step' diatonic steps from the NATIVE reciting
+    note (no transposition, no accidentals) -- the chant as originally notated."""
+    bi = LETTERS.index(meta["tenor"])
+    idx = bi + step
+    return _white_midi(LETTERS[idx % 7], _anchor_octave(meta["tenor"]) + idx // 7)
+
+
+def transpose_delta(meta):
+    """Semitones to shift the whole chant so the native reciting note lands on the
+    transposed reciting note. A TRUE transposition: every interval is preserved, so
+    it sounds exactly like the original tone, only higher or lower (no key signature
+    is imposed, so a modal tone is not bent into a major key)."""
     target, _ = transpose_target(meta)
-    return KEY_FIFTHS.get(target, 0)
-
-
-def alteration(letter, fifths):
-    if fifths > 0 and letter in SHARP_ORDER[:fifths]:
-        return 1
-    if fifths < 0 and letter in FLAT_ORDER[:-fifths]:
-        return -1
-    return 0
-
-
-def true_pitch_name(meta, step):
-    """Pitch with its accidental, spelled for music21 (e.g. 'F#4')."""
-    letter, octave = transposed_pitch(meta, step)
-    alt = alteration(letter, key_fifths(meta))
-    return letter + ("#" if alt > 0 else "-" if alt < 0 else "") + str(octave)
+    return _white_midi(target, _anchor_octave(target)) - native_white_midi(meta, 0)
 
 
 def step_to_midi(meta, step):
+    return native_white_midi(meta, step) + transpose_delta(meta)
+
+
+def true_pitch_name(meta, step):
+    """Pitch with the accidental that the true transposition requires, spelled for
+    music21 (e.g. 'F#4' transposing a C-tone to G, but a natural 'F' for an A-tone)."""
     letter, octave = transposed_pitch(meta, step)
-    return (octave + 1) * 12 + PITCH_CLASS[letter] + alteration(letter, key_fifths(meta))
+    alt = step_to_midi(meta, step) - _white_midi(letter, octave)
+    acc = {2: "##", 1: "#", 0: "", -1: "-", -2: "--"}.get(alt, "")
+    return letter + acc + str(octave)
 
 
 def read_note(s, i):
@@ -706,7 +710,7 @@ def build_formula_xml(meta, verses):
                 slurs.append((ns[0], ns[-1]))
         built.append(m)
     built[0].insert(0, clef.TrebleClef())
-    built[0].insert(0, key.KeySignature(key_fifths(meta)))     # e.g. 1 sharp when reciting on G
+    built[0].insert(0, key.KeySignature(0))     # no imposed key; accidentals come from the true transposition
     for i, m in enumerate(built):
         beats = sum(e.quarterLength for e in m.notesAndRests)
         m.insert(0, meter.TimeSignature(f"{int(beats)}/4"))
