@@ -5,47 +5,47 @@ heading:       auto
 toon:          I.1
 transpose:     G
 
-# Toon I.1 (Sarum, slot op D): mediatie GA, slot G F G E D (D, = de D onder de tenor).
+# Toon I.1 (Palmer (1)): mediatie GA, slot G F (G-A) G.
 # Afwisseling: 1e gemarkeerde halfregel = mediatie, 2e = slot.  |-markeringen op de
-# laatste lettergrepen (2 voor de mediatie, 5 voor het slot).
+# laatste lettergrepen (2 voor de mediatie, 4 voor het slot).
 # Vers 11: de eerste regel is recitatie (pauze), daarna mediatie en slot.
 
 1. Bewaak Mij, |o |Heer,
-   want op |U |heb |Ik |ge|hoopt.
+   want op U |heb |Ik |ge|hoopt.
 
 2. Ik zei tegen de Heer: “U bent |Mijn |Heer”,
-   want U heeft Mijn |schat|ten |niet |no|dig.
+   want U heeft Mijn schat|ten |niet |no|dig.
    Wat betreft de heiligen in |Zijn |land:
-   Hij heeft al Zijn behagens wonder|lijk |in |hen |vol|bracht.
+   Hij heeft al Zijn behagens wonderlijk |in |hen |vol|bracht.
 
 4. Hun ziektes waren vermenig|vul|digd,
-   daar|na |haast|ten |zij |zich.
+   daarna |haast|ten |zij |zich.
    Ik zal volstrekt niet bijeenkomen in hun synagogen |van |bloed,
-   noch zal Ik ooit hun namen geden|ken |met |Mijn |lip|pen!
+   noch zal Ik ooit hun namen gedenken |met |Mijn |lip|pen!
 
 5. De Heer is het deel van Mijn erfenis en van Mijn |be|ker;
-   U bent degene die Mijn erfe|nis |aan |Mij |her|stelt.
+   U bent degene die Mijn erfenis |aan |Mij |her|stelt.
 
 6. De koorden zijn voor Mij op de meest voortreffelijke plaatsen ge|val|len;
-   ja, want Mijn erfenis is |Mij |voor|tref|fe|lijk!
+   ja, want Mijn erfenis is Mij |voor|tref|fe|lijk!
 
 7. Ik zal de Heer zegenen, Die Mij verstan|dig |maakt;
-   ja, zelfs tot in de nacht onderwij|zen |Mij |Mijn |nie|ren.
+   ja, zelfs tot in de nacht onderwijzen |Mij |Mijn |nie|ren.
 
 8. Het aangezicht van de Heer is voortdurend |voor |Mij,
-   want Hij is aan Mijn rechterhand, opdat Ik niet tot wankelen |ge|bracht |zou |wor|den.
+   want Hij is aan Mijn rechterhand, opdat Ik niet tot wankelen ge|bracht |zou |wor|den.
 
 9. Daarom is Mijn hart vrolijk geweest en zijn Mijn lippen opgesprongen van |vreug|de;
-   ja, en Mijn vlees zal zich le|ge|ren |op |de |hoop,
+   ja, en Mijn vlees zal zich lege|ren |op |de |hoop,
 
 10. omdat U Mijn ziel niet tot Hades zal ver|la|ten,
-   noch zult U toestaan dat Uw vro|me |ont|bin|ding |ziet.
+   noch zult U toestaan dat Uw vrome |ont|bin|ding |ziet.
 
 11. U heeft Mij de weg van het leven geleerd; *
    U heeft Mij vervuld met vrolijkheid voor Uw aan|ge|zicht.
-   In Uw rechterhand zijn genoe|gens |ten |ein|de |toe.
+   In Uw rechterhand zijn genoegens |ten |ein|de |toe.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de |ze|gen |en |de |eer
+   zij de ze|gen |en |de |eer
    en de glorie en |de |kracht
-   tot in de eeuwen |van de |eeu|wen. |A|men!
+   tot in de eeuwen van de |eeu|wen. |A|men!

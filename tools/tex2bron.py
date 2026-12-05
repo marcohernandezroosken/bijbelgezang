@@ -30,6 +30,8 @@ import psalmpoint as pp  # noqa: E402
 # bronnen/modi.txt; de bronbestanden krijgen alleen 'toon: <modus>'.
 TONEN = {1: "I.4", 2: "III.4", 3: "VII.1", 4: "VIII.1", 5: "II.2",
          6: "II.1", 7: "I.3", 8: "VIII.2", 9: "VII.7", 10: "III.1"}
+# Palmers andere keuze(s), tussen haakjes op de pagina ('alternatief:')
+ALTERNATIEF = {1: "I.1", 2: "VIII.1", 3: "VI", 5: "Palmer: II.1 of VIII.2", 7: "I.1", 9: "I.4"}
 CHAPTER = {9: "9 (9–10)", 10: "10 (11)"}
 # Cantica (latex/cantica.tex): begin van de \alineatitel -> (bestand, naam, opschrift).
 # Zonder toon in CANTICA_TONEN: recto tono (alles op de reciteertoon).
@@ -280,7 +282,7 @@ def point_intro(text, k):
     return " ".join(words)
 
 
-def write_song(p, path, label, chapter, heading, tone, what):
+def write_song(p, path, label, chapter, heading, tone, what, alt=""):
     """Schrijf een bronbestand.  tone = modus (bv. "III.1", noten uit bronnen/modi.txt)
     of None: recto tono, dan geen markeringen."""
     if tone:
@@ -289,6 +291,8 @@ def write_song(p, path, label, chapter, heading, tone, what):
         intro, tenor = mode["intonation"], mode["reciting note"]
         med, end = mode["mediation"], mode["ending"]
         head = [f"toon:          {name}"]
+        if alt:
+            head.append(f"alternatief:   {alt}")
         note = [f"# Omgezet uit {p['src']} met tools/tex2bron.py (Sarum-psalter).",
                 "# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.",
                 "# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)",
@@ -334,7 +338,8 @@ def write_psalm(p, outdir):
     n = p["num"]
     heading = re.sub(r"^Psalm[^:]*:\s*", "", p["title"]).split("|")[0].strip()
     return write_song(p, os.path.join(outdir, f"psalm{n}.txt"), "Psalm",
-                      CHAPTER.get(n, str(n)), heading, TONEN[n], f"psalm {n}")
+                      CHAPTER.get(n, str(n)), heading, TONEN[n], f"psalm {n}",
+                      ALTERNATIEF.get(n, ""))
 
 
 def write_canticum(p, outdir):

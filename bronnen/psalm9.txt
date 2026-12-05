@@ -3,6 +3,7 @@ chapter:       9 (9–10)
 psalmtitle:    Ten einde toe; over de verborgenheden van de Zoon; een psalm van Dauíd.
 heading:       Ik zal U openlijk belijden, o Heer
 toon:          VII.7
+alternatief:   I.4
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

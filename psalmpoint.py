@@ -35,7 +35,8 @@ INPUT FILE   (see psalm14.txt)
 * The tone is written ONCE, in the header; the text only says where it goes.
   Usually just 'toon: VIII.5': the intonation, reciting note, mediation and
   ending then come from modi.txt (next to the source file, else bronnen/).
-  'alternatief: VII.7' adds a second choice to the subtitle: "Toon III.5 (of VII.7)".
+  'alternatief: VII.7' adds a second choice to the subtitle: "Toon III.5 (of VII.7)";
+  'alternatief: Palmer: II.1 of VIII.2' is shown as is: "Toon II.2 (Palmer: II.1 of VIII.2)".
   A separator starts a syllable that carries a note (the text up to the next
   separator or space), also in the middle of a word (taber|na|kel):
       |    the next note of the formula
@@ -392,7 +393,9 @@ def apply_mode(meta, src):
     meta.update(modes[name])
     if not meta["subtitle"]:
         alt = meta["alternatief"].strip()
-        meta["subtitle"] = f"Toon {name}" + (f" (of {alt})" if alt else "")
+        if alt and not alt.lower().startswith("palmer"):
+            alt = "of " + alt                     # Palmers andere keuze
+        meta["subtitle"] = f"Toon {name}" + (f" ({alt})" if alt else "")
 
 
 def parse_file(path):

@@ -8,38 +8,38 @@
 # Notatie: letters = noot dichtst bij de reciteertoon; (G-A) = groep op één lettergreep;
 # D, = octaaf lager; G' = octaaf hoger. Het slot = de noten na de reciteertoon.
 # Bron: Palmer (1916), Table of Tones p. iii-viii, gelezen uit de notatieplaten
-# (neumen-extractie, december 2026). ⚠ = lezing onzeker. CONFLICT = Palmer leest
-# het anders dan jouw eerdere invoer; jouw versie staat er nog, keuze volgt.
+# (neumen-extractie, december 2026). ⚠ = lezing onzeker. 'gekozen' = door de
+# vertaler beslist (5 december 2026).
 #
 # modus    intonatie  reciteertoon  mediatie  slot
-I.1        FG         A             GA        GFGED,                  # CONFLICT, jouw invoer behouden; Palmer leest: FG A GA GF(G-A)G
-I.2        FG         A             GA        GF(G-A)G                # CONFLICT, jouw invoer behouden; Palmer leest: FG A GA GF(G-A)(G-F)
+I.1        FG         A             GA        GF(G-A)G                # gekozen: Palmer (1); was GFGED,
+I.2        FG         A             GA        GF(G-A)(G-F)            # gekozen: Palmer (2); was GF(G-A)G
 I.3        FG         A             GA        GFG(G-A-G)
 I.4        FG         A             GA        GFGA
 I.5        FG         A             GA        GFG(G-F-E-D,)
-I.6        FG         A             GA        GFG(G-F-E-D,-F)         # ⚠ laatste F: mogelijk aparte lettergreep
-I.7        FG         A             GA        GFG(G-F-E-D,-G)         # ⚠ idem, laatste G
-I.8        FG         A             GA        GF(G-F)FD,              # ⚠ 6 noten op 5 lettergrepen: (G-F)F mogelijk één groep
+I.6        FG         A             GA        GFG(G-F-E-D,-F)         # gekozen: eigen invoer GFG(G-F-E-D-F), D als D, gelezen
+I.7        FG         A             GA        GFG(G-F-E-D,-G)         # gekozen: zoals gelezen
+I.8        FG         A             GA        GF(G-F-F)D,             # gekozen: andere lezing ((G-F)F als één groep)
 I.9        FG         A             GA        GF(G-A)(G-A)            # bij Palmer tussen haken
 I.10       FG         A             GA        GFAG
 I.11       FG         A             GA        GFG(F-A)
-I.12       FG         A             GA        GFG(G-A-D,)             # ⚠ 'Sarum'; A met lange staart naar D
+I.12       FG         A             GA        GFG(G-A-D,)             # gekozen: zoals gelezen
 II.1       CD         F             GF        ECD
-II.2       CD         F             GD        (E-D)(F-E)CD            # CONFLICT, jouw invoer behouden; Palmer leest: CD F GF (E-D)(F-E)CD
+II.2       CD         F             GF        (E-D)(F-E)CD            # gekozen: Palmer; mediatie was GD
 III.1      GA         C             DCBC      (C-B)(A-B)A(G-A)
 III.2      GA         C             DCBC      (C-B)(A-B)AG
 III.3      GA         C             DCBC      (C-B)(A-B-A)(G-F,-E,)(E,-F,-D,)
 III.4      GA         C             DCBC      ACB
-III.5      GA         C             DCBC      AC(B-A)A                # ⚠ laatste A mogelijk bij (B-A)
+III.5      GA         C             DCBC      AC(B-A-A)               # gekozen: andere lezing (laatste A in de groep)
 III.6      GA         C             DCBC      ACBAG                   # 'and this IS the ending': 6 lettergrepen
 III.7      GA         C             DCBC      (C-B)(A-B-A)(G-F,-E,)E,
 III.8      GA         C             DCBC      AC(B-C)
 IV.1       AG         A             GABA      GA(B-A)(G-F-E)E
-IV.2       AG         A             GABA      GA(B-A)(G-F-E)(E-D,-D,) # ⚠ laatste groep klein gedrukt
+IV.2       AG         A             GABA      GA(B-A)(G-F-E)(E-D,-D,) # gekozen: zoals gelezen
 IV.3       AG         A             GABA      GA(B-A)(G-F-E)(E-F)
 IV.4       AG         A             GABA      GABGE
 IV.5       AG         A             GABA      GABG(E-G)
-IV.6       AG         A             GABA      B                       # CONFLICT, jouw invoer behouden; Palmer leest: AG A GABA G
+IV.6       AG         A             GABA      G                       # gekozen: Palmer (6); slot was B
 IV.7       AG         A             GABA      GA
 IV.8       AG         A             GABA      (G-B)A
 IV.9       AG         A             GABA      G(G-A-G)                # Palmer-notitie: voorlaatste lettergreep
@@ -63,8 +63,8 @@ VII.9      BC         D             FEDE      ED(C-D)B
 VIII.1     GA         C             DC        BCAG
 VIII.2     GA         C             DC        ACDC
 VIII.3     GA         C             DC        BACC
-VIII.4     GA         C             DC        BCA(A-G-F,)             # ⚠ gestapelde A/G + ruitjes: vorm onzeker
-VIII.5     GAC        C             DC        BCA(G-A)                # jouw intonatie GAC; Palmer GA (klinkt gelijk)
+VIII.4     GA         C             DC        BCA(G-A-G-F,)           # gekozen: eigen invoer
+VIII.5     GA         C             DC        BCA(G-A)                # gekozen: Palmer; intonatie was GAC
 VIII.6     GA         C             DC        BCA(G-A-G)
 #
 # Niet opgenomen:

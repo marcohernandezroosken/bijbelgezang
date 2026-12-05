@@ -3,6 +3,7 @@ chapter:       1
 psalmtitle:    
 heading:       Gelukzalig is de Man
 toon:          I.4
+alternatief:   I.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

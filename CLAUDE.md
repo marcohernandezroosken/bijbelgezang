@@ -87,10 +87,14 @@ Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10
 
 ## Sarum-modi (Palmer) en open keuzes
 `bronnen/modi.txt` bevat alle modi uit Palmers Table of Tones (neumen-extractie dec. 2026).
-`CONFLICT` = Palmer leest anders dan de eerdere invoer van de gebruiker (I.1, I.2, II.2, IV.6):
-daar staat nog de versie van de gebruiker tot hij kiest. `⚠` = onzekere lezing.
-Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze (tweede in `alternatief:`);
+De gebruiker koos op 5 dec. 2026 per twijfelgeval (commentaar `gekozen:` in modi.txt): bij
+I.1, I.2, II.2, IV.6 en VIII.5 Palmers lezing (de oude eigen invoer staat erachter als "was").
+De TOONKEUZE per psalm voor 1–15 is van de gebruiker zelf: niet aanpassen.
+`alternatief:` = Palmers andere optie(s), tussen haakjes op de pagina; kiest de gebruiker een
+toon die Palmer niet noemt, dan `alternatief: Palmer: II.1 of VIII.2` (psalm 5).
+Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze;
 psalm 39 en de oden zijn nog recto tono (Palmer onleesbaar / geen suggestie).
+Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
 - **Transpositie = echte transpositie in halve tonen** (`transpose_delta`, `step_to_midi`,
