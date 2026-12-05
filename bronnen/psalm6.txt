@@ -1,0 +1,49 @@
+label:         Psalm
+chapter:       6
+psalmtitle:    Ten einde toe; onder de hymnes; over de achtste; een psalm van Dauíd.
+heading:       O Heer, bestraf Mij niet
+subtitle:      Toon II.1
+intonation:    CD
+reciting note: F
+mediation:     GF
+ending:        ECD
+transpose:     G
+
+# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
+# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+
+2. O Heer, bestraf Mij niet in Uw |woe|de,
+   noch tuchtig Mij |in |Uw |toorn.
+
+3. Wees Mij genadig, want Ik |ben |ziek;
+   genees Mij, o Heer, want Mijn botten zijn |ver|ont|rust,
+
+4. en Mijn ziel is hevig ver|ont|rust,
+   en U, o Heer: |hoe |lang |nog?
+
+5. Keer terug, o Heer, verlos |Mijn |ziel;
+   red Mij omwille van Uw |ge|na|de,
+
+6. want in de dood is er niemand die U |ge|denkt;
+   en wie zal U openlijk belijden |in |Ha|des?
+
+7. Ik ben uitgeput van Mijn kreunen; † elke nacht zal Ik Mijn bank |was|sen;
+   Ik zal Mijn beddengoed doordrenken |met |tra|nen.
+
+8. Mijn oog is verontrust van de |woe|de;
+   Ik ben oud geworden te midden van al Mijn |vij|an|den.
+
+9. Ga weg van Mij, allen die de wetteloosheid |wer|ken,
+   want de Heer heeft naar de stem van Mijn geween |ge|luis|terd.
+
+10. De Heer heeft geluisterd naar Mijn smeek|be|de;
+   de Heer heeft Mijn gebed |ont|van|gen.
+
+11. Moge al Mijn vijanden beschaamd * en hevig verontrust |wor|den;
+   moge zij spoedig omgekeerd en diep be|schaamd |wor|den.
+
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen der eeu|wen. |A|men!

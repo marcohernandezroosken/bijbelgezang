@@ -1,0 +1,70 @@
+label:         Psalm
+chapter:       7
+psalmtitle:    Een psalm van Dauíd, die hij zong tot de Heer vanwege de woorden van Choúsi, de zoon van Ieminí.
+heading:       O Heer, Mijn God, op U heb ik gehoopt
+subtitle:      Toon I.3
+intonation:    FG
+reciting note: A
+mediation:     GA
+ending:        GFG(G-A-G)
+transpose:     G
+
+# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
+# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+
+1. O Heer, Mijn God, * op U heb Ik |ge|hoopt;
+   red Mij van allen die Mij vervolgen, |en |ver|los |Mij,
+
+2. zodat hij Mijn ziel niet grijpt als |een |leeuw,
+   terwijl er niemand is om Mij los te kopen |of |te |red|den.
+
+3. O Heer, Mijn God, * als Ik dit ge|daan |heb;
+   als er onrechtvaardigheid in |Mijn |han|den |is;
+
+4. als Ik hem vergolden heb, die Mij kwaad vergol|den |heeft,
+   laat Mij dan leeghandig vallen vanwege |Mijn |vij|an|den;
+
+5. laat de vijand Mijn ziel dan achtervolgen en |van|gen,
+   en Mijn leven vertrappen op de aarde, † en Mij eer zich doen lege|ren |in |het |stof.
+
+6. Sta op, o Heer, in Uw toorn; † wordt verhoogd binnen de grenzen van Mijn vij|an|den,
+   naar de verordening, die U |be|vo|len |heeft,
+
+7. en de vergadering van de volken zal U om|rin|gen,
+   en keer hierom terug |naar |de |hoog|te.
+
+8. De Heer zal de volken oordelen: † oordeel Mij, |o |Heer,
+   naar Mijn rechtvaardigheid en naar Mijn |on|schuld |in |Mij.
+
+9. O, laat het kwaad van de zondaars toch voleindigd |wor|den,
+   en dan zult U de rechtvaardige richten, † o God, die harten en |nie|ren |door|zoekt.
+
+10. Rechtvaardig is Mijn hulp van|uit |God,
+   Die de oprech|ten |van |hart |redt.
+
+11. De Heer is een rechtvaardige, sterke en geduldige |Rech|ter,
+   Die niet elke |dag |toorn |be|zoekt.
+
+12. Als Jullie niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
+   Hij heeft Zijn boog gespannen en |het |voor|be|reid,
+
+13. en heeft daarin de middelen van de dood voor|be|reid;
+   Zijn pijlen heeft Hij gesmeed voor |de |bran|den|den.
+
+14. Zie, hij was in barensnood met onrechtvaar|dig|heid;
+   hij heeft zwoegen verkregen † en heeft wette|loos|heid |ge|baard.
+
+15. Hij groef een kuil en holde |het |uit,
+   en zal vallen in het gat dat |hij |ge|maakt |heeft.
+
+16. Zijn zwoegen zal terugkeren op |zijn |hoofd,
+   en zijn onrechtvaardigheid zal neerkomen op zijn |ei|gen |sche|del!
+
+17. Ik zal de Heer openlijk belijden naar Zijn rechtvaar|dig|heid,
+   en zal psalmzingen voor de naam van de Heer, de |Al|ler|hoog|ste!
+
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen der |eeu|wen. |A|men!

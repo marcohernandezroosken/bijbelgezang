@@ -44,6 +44,8 @@ INPUT FILE   (see psalm14.txt)
   new verse; the lines below it (without a number) are the next lines of the
   same verse.  Lines starting with # are comments.  The 2nd, 3rd ... line of a
   verse is indented a little.
+* A line starting with '~' is a rubric (e.g. '~ Diapsalma'): printed in italics
+  after the verse above it, not sung.
 * Pauses inside a line:   *   = pause, the line goes on
                           †   = extra pause, followed by a new line
   (a lone + is accepted in place of †).  Write them in the text and give each
@@ -329,6 +331,10 @@ def parse_file(path):
     for ln, line in enumerate(raw, 1):
         if not line.strip() or line.lstrip().startswith("#"):
             continue
+        if line.lstrip().startswith("~"):              # rubric after the verse above
+            if verses:
+                verses[-1].setdefault("rubrics", []).append(line.strip()[1:].strip())
+            continue
         m = key_re.match(line.strip())
         if m and not verses:
             meta[m.group(1).lower()] = m.group(2).strip()
@@ -508,6 +514,19 @@ CLEF = [
 CLEF_DOT = (-0.60, -1.52)          # little ball at the end of the tail
 
 
+def cadence_formulas(meta, verses):
+    """(mediation, ending) as note strings: the header's mediation/ending if given,
+    else the pointing of the first and last line of verse 1 (its last pause-segment)."""
+    v0 = verses[0]["lines"] if verses else []
+
+    def last_seg(p):
+        segs = [x for x in SEP.split(p)[0::2] if x.strip()] if p else []
+        return segs[-1] if segs else ""
+    med = meta.get("mediation") or (last_seg(v0[0][1]) if v0 else "")
+    end = meta.get("ending") or (last_seg(v0[-1][1]) if v0 else "")
+    return med, end
+
+
 def tone_formula(meta, verses):
     """-> list of (kind, neumes): the intonation, reciting tone, mediation,
     reciting tone, ending -- taken from the intonation header and verse 1."""
@@ -516,12 +535,12 @@ def tone_formula(meta, verses):
     if meta["intonation"]:
         secs.append(("solid", parse_notes(meta["intonation"], tenor)))
     secs.append(("recite", [[0]]))
-    v0 = verses[0]["lines"] if verses else []
-    if v0 and v0[0][1]:
-        secs.append(("solid", parse_notes(v0[0][1], tenor)))
+    med, end = cadence_formulas(meta, verses)
+    if med:
+        secs.append(("solid", parse_notes(med, tenor)))
         secs.append(("recite", [[0]]))
-    if v0 and v0[-1][1]:
-        secs.append(("solid", parse_notes(v0[-1][1], tenor)))
+    if end:
+        secs.append(("solid", parse_notes(end, tenor)))
     return secs
 
 
@@ -641,9 +660,9 @@ def formula_sequence(meta, verses):
     rest, and a trailing reciting-C in a cadence is omitted."""
     tenor = meta["tenor"]
     intro = parse_notes(meta["intonation"], tenor) if meta["intonation"] else []
-    v0 = verses[0]["lines"] if verses else []
-    med = parse_notes(v0[0][1], tenor) if (v0 and v0[0][1]) else []
-    end = parse_notes(v0[-1][1], tenor) if (v0 and v0[-1][1]) else []
+    med_s, end_s = cadence_formulas(meta, verses)
+    med = parse_notes(med_s, tenor) if med_s else []
+    end = parse_notes(end_s, tenor) if end_s else []
 
     def plain(neumes):
         return [("n", ne[0], 1) if len(ne) == 1 else ("p", ne, [1] * len(ne)) for ne in neumes]
@@ -1112,6 +1131,15 @@ def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, ver
                 c.setFillGray(0)
             draw_row(c, st, r["xl"], bases[k], r["row"])
         prev_base = bases[-1]
+        for rb in v.get("rubrics", []):                       # e.g. "Diapsalma", not sung
+            if prev_base - min_dist - st.descent < m:
+                c.showPage()
+                prev_base = page_h - m
+            prev_base -= min_dist
+            c.setFont(italic, size)
+            c.setFillColorRGB(*ACCENT)
+            c.drawString(m + indent, prev_base, rb)
+            c.setFillGray(0)
 
 
 def render_pdf(meta, verses, out, size, step, mode, paper, font_path, spacing, verse_gap):
@@ -1167,6 +1195,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .vnum{color:var(--accent);font-weight:700;font-size:.8em;margin-right:.35em}
 .half{display:block;text-align:left;line-height:__LH__}
 .half.ind{padding-left:2.2em}
+.rubric{font-style:italic;color:var(--accent);margin:-.3em 0 __VGAP__em 2.2em;font-size:.95em}
 .w{white-space:nowrap}
 .s{position:relative;display:inline-block;line-height:1}
 .s svg{position:absolute;left:50%;overflow:visible;fill:var(--note);pointer-events:none}
@@ -1452,6 +1481,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
             halves.append(f'<span class="{cls}">{num}{html}</span>')
         vcls = "verse glo" if v.get("alternate") else "verse"
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
+        for rb in v.get("rubrics", []):
+            body.append(f'<p class="rubric">{esc(rb)}</p>')
     script = SING_JS % (json.dumps(seq), base_m)
     title = f"Psalm {meta['chapter']}".strip() + " (meezingen)"
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
@@ -1513,6 +1544,8 @@ def render_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
             halves.append(f'<span class="{cls}">{num}{html_line(words, st)}</span>')
         vcls = "verse glo" if v.get("alternate") else "verse"
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
+        for rb in v.get("rubrics", []):
+            body.append(f'<p class="rubric">{esc(rb)}</p>')
     title = f"Psalm {meta['chapter']}".strip()
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'

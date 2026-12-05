@@ -1,0 +1,58 @@
+label:         Psalm
+chapter:       2
+psalmtitle:    
+heading:       Waarom hebben de natiën gebriest
+subtitle:      Toon III.4
+intonation:    GA
+reciting note: C
+mediation:     DCBC
+ending:        ACB
+transpose:     G
+
+# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
+# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+
+1. Waar|om hebben de na|ti|ën |ge|briest,
+   en hebben de volken zich toegewijd aan ij|del|he|den?
+
+2. De koningen van het land hebben |zich |op|ge|steld,
+   en de oversten zijn bijeengekomen † tegen de Heer en tegen Zijn |Ge|zalf|de:
+~ Diapsalma
+
+3. “Laat ons Hun |ke|tens |bre|ken,
+   en Hun juk van |ons |wer|pen!”
+
+4. Hij die in de hemel woont, zal spottend |om |hen |la|chen,
+   en de Heer zal hen |be|spot|ten.
+
+5. Dan zal Hij tot hen spre|ken |in |Zijn |toorn,
+   en in Zijn woede zal Hij hen ver|ont|rus|ten:
+
+6. “Ik echter ben door Hem aangesteld tot Koning † op Sion, Zijn |Hei|li|ge |berg,
+   verkondigende het besluit |van |de |Heer:
+
+7. de Heer heeft |tot |Mij |ge|zegd:
+   ‘U bent Mijn Zoon; † vandaag heb ik U |voort|ge|bracht.
+
+8. Vraag het van Mij, en Ik zal U de natiën geven |tot |Uw |erf|deel,
+   en de einden van het land tot Uw |be|zit|ting.
+
+9. U zult hen hoeden met een ij|ze|ren |scep|ter;
+   U zult hen in stukken slaan als een potten|bak|kers|vat.’”
+
+10. En nu, koningen, |wees |ver|stan|dig;
+   laat u tuchtigen, * allen die het land |oor|de|len.
+
+11. Dien de |Heer |met |vre|ze,
+   en verheug u |met |be|ving.
+
+12. Grijp de tucht aan, * zodat de Heer |niet |toor|nig |wordt,
+   en Jullie vergaan van de rechtvaardige weg, † wanneer Zijn toorn wel|dra |ont|brandt.
+   Gelukza|lig |zijn |al|len,
+   die hun vertrouwen op Hem ge|steld |heb|ben!
+
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glo|rie |en |de |kracht
+   tot in de eeuwen der eeu|wen. |A|men!

@@ -1,0 +1,45 @@
+label:         Psalm
+chapter:       3
+psalmtitle:    Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalom.
+heading:       O Heer, waarom zijn zij vermenigvuldigd
+subtitle:      Toon VII
+intonation:    BC
+reciting note: D
+mediation:     FEDE
+ending:        EDC(B-A)
+transpose:     G
+
+# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
+# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+
+2. O Heer, waarom zijn zij vermenigvuldigd die |Mij |ver|druk|ken?
+   Velen staan |te|gen |Mij |op.
+
+3. Velen zeg|gen |van |Mijn |ziel:
+   “Er is geen redding voor |Hem |in |Zijn |God.”
+~ Diapsalma
+
+4. Maar U, o Heer, bent Mijn |On|der|steu|ner;
+   Mijn Eer en Degene die |Mijn |hoofd |op|heft.
+
+5. Met Mijn stem riep ik |uit |tot |de |Heer,
+   en Hij verhoorde Mij van Zijn |Hei|li|ge |berg.
+~ Diapsalma
+
+6. Ik |lag |neer |en |sliep;
+   Ik ontwaakte want de Heer zal Mij |on|der|steu|nen.
+
+7. Ik zal niet vrezen voor tienduizen|den |van |het |volk,
+   die zich rondom tegen |Mij |op|stel|len.
+
+8. Sta op, o Heer; red Mij, Mijn God! † Want U heeft allen geslagen die zonder reden Mijn vij|an|den |wa|ren;
+   de tanden van de zondaars heeft |U |ver|bro|ken.
+
+9. De redding |is |van |de |Heer,
+   en Uw zegen is |o|ver |Uw |volk.
+
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glo|rie |en |de |kracht
+   tot in de eeuwen der |eeu|wen. |A|men!

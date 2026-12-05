@@ -18,6 +18,9 @@ psalmpoint.py      de zetter (zie uitvoerige docstring bovenin)
 build.py           bouwt de hele site naar docs/
 requirements.txt   reportlab (PDF+noten), music21 + showscore (notenbalk via OSMD, inline)
 bronnen/psalm<N>.txt   bronbestanden; <N> = LXX-nummer (bv. psalm11.txt = LXX 11 / MT 12)
+latex/psalmen.tex  de LaTeX-versie van de gebruiker (bron van de vertaling, psalm 1–10)
+tools/tex2bron.py  zet latex/psalmen.tex om naar bronnen/psalm1–10.txt (TONEN-tabel =
+                   Sarum-keuzes van de gebruiker; vereist `pip install pyphen`)
 docs/              GitHub Pages-root (committen!)
   index.html         landingspagina: rooster 10×16 (151 psalmen) + lijst van 9 oden
   psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
@@ -45,6 +48,15 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   binnen een vers wisselen de halfregels af (even index = mediatie, oneven = slot),
   zie `auto_pointing`. Expliciete `=> ...` heeft voorrang (zo blijft psalm14 ongewijzigd).
 - `*` = pauze in de regel, `†` = extra pauze + nieuwe regel.
+- `~ Diapsalma` = rubriek (cursief na het vers erboven, niet gezongen).
+- Staff/formule bovenaan komt uit `mediation:`/`ending:` in de header als die er staan.
+
+## Psalm 1–10 (uit LaTeX)
+Tekst letterlijk uit `latex/psalmen.tex` (geen vertaalwijzigingen). Pointering volgens de
+Sarum-keuzes van de gebruiker: chanta/chantc = mediatie, chantb/chantd = slot, formule op
+de LAATSTE X lettergrepen (X = aantal neumen), nooit noten herhaald of weggelaten.
+`\chantpauze` = `*`, met `\chantparlong/short` = `†`; `\gloria` -> doxologie Op. 5:13.
+Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10.txt!).
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
 - **Transpositie = echte transpositie in halve tonen** (`transpose_delta`, `step_to_midi`,

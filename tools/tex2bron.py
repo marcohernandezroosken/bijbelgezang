@@ -1,0 +1,334 @@
+#!/usr/bin/env python3
+"""tex2bron.py - zet latex/psalmen.tex om naar bronnen/psalm<N>.txt met pointering.
+
+De tekst (vertaling) blijft letterlijk zoals in de LaTeX; alleen de LaTeX-opmaak,
+voetnoten en kruisverwijzingen verdwijnen.  De pointering volgt de opgegeven toon:
+
+  * \\chanta / \\chantc  = eerste halfregel  -> mediatie
+  * \\chantb / \\chantd  = tweede halfregel  -> slot (ending)
+  * de formule komt op de LAATSTE X lettergrepen van de halfregel (X = aantal
+    noten/neumen van de formule); geen noten herhaald of weggelaten.  Staat er een
+    pauze (* of †) in de halfregel, dan op de laatste X lettergrepen na de pauze.
+  * de intonatie op de eerste lettergrepen van het eerste gezongen vers.
+  * \\chantpauze = *  (met \\chantpar... = †);  \\diapsalma = rubriek '~ Diapsalma'.
+  * \\gloria wordt de bijbelse doxologie Op. 5:13 (zoals in de andere psalmen).
+
+Gebruik:  python3 tools/tex2bron.py latex/psalmen.tex      (vereist: pip install pyphen)
+De TONEN-tabel hieronder bevat per psalm: toon, intonatie, reciteertoon, mediatie, slot.
+"""
+import os
+import re
+import sys
+
+import pyphen
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import psalmpoint as pp  # noqa: E402
+
+# Sarum-psalter: psalm -> (toon, intonatie, reciteertoon, mediatie, slot)
+TONEN = {
+    1: ("I.4", "FG", "A", "GA", "GFGA"),
+    2: ("III.4", "GA", "C", "DCBC", "ACB"),
+    3: ("VII", "BC", "D", "FEDE", "EDC(B-A)"),
+    4: ("VIII.1", "GA", "C", "DC", "BCAG"),
+    5: ("II.2", "CD", "F", "GD", "(E-D)(F-E)CD"),
+    6: ("II.1", "CD", "F", "GF", "ECD"),
+    7: ("I.3", "FG", "A", "GA", "GFG(G-A-G)"),
+    8: ("VIII.2", "GA", "C", "DC", "ACDC"),
+    9: ("VII.7", "BC", "D", "FEDE", "EDCD"),
+    10: ("III.1", "GA", "C", "DCBC", "(C-B)(A-B)A(G-A)"),
+}
+CHAPTER = {9: "9 (9–10)", 10: "10 (11)"}
+RUBRIEK = {"diapsalma": "Diapsalma", "odediapsalma": "Ode van diapsalma"}
+DOXOLOGIE = [
+    "Aan Hem die op de troon zit en aan het Lam",
+    "zij de zegen en de eer",
+    "en de glorie en de kracht",
+    "tot in de eeuwen der eeuwen. Amen!",
+]
+# lettergreepsplitsing waar de automatische splitsing het niet goed doet
+UITZONDERING = {
+    "dauíd": "Da-uíd",
+}
+
+VOWELS = "aeiouyáéíóúàèìòùâêîôûäëïöü"
+DIAER = "ëïöüä"
+HYPH = pyphen.Pyphen(lang="nl_NL", left=1, right=1)
+WARN = []
+
+
+# ---------------------------------------------------------------- LaTeX
+def strip_comments(t):
+    return re.sub(r"(?<!\\)%[^\n]*\n?", "", t)
+
+
+def group(t, i):
+    """t[i] == '{' -> (inhoud, index na de sluitaccolade)."""
+    assert t[i] == "{", t[i:i + 20]
+    depth, j = 0, i
+    while j < len(t):
+        if t[j] == "{":
+            depth += 1
+        elif t[j] == "}":
+            depth -= 1
+            if depth == 0:
+                return t[i + 1:j], j + 1
+        j += 1
+    return t[i + 1:], len(t)
+
+
+def drop_macro(t, name, nargs=1):
+    out, i = [], 0
+    pat = re.compile(r"\\" + name + r"(?![A-Za-z])\s*")
+    while True:
+        m = pat.search(t, i)
+        if not m:
+            out.append(t[i:])
+            return "".join(out)
+        out.append(t[i:m.start()])
+        j = m.end()
+        for _ in range(nargs):
+            if j < len(t) and t[j] == "{":
+                _, j = group(t, j)
+        i = j
+
+
+def unwrap_macro(t, name, sep=""):
+    """\\name{a}{b}... -> a<sep>b"""
+    pat = re.compile(r"\\" + name + r"(?![A-Za-z])")
+    while True:
+        m = pat.search(t)
+        if not m:
+            return t
+        j, parts = m.end(), []
+        while j < len(t) and t[j] == "{":
+            c, j = group(t, j)
+            parts.append(c)
+        t = t[:m.start()] + sep.join(parts) + t[j:]
+
+
+def clean(t):
+    t = t.replace("\\&", "&")
+    t = re.sub(r"\\chant[abcd]\{.*", "", t, flags=re.S)        # geneste halfregel: apart
+    for mac in ("bfootnote", "footnoteV", "footnote", "ntrefb", "ntref"):
+        t = drop_macro(t, mac)
+    t = re.sub(r"\\chantpauze\{\}((?:\s|\\biblepar\{\}|\{\})*)(\\chantpar(?:long|short)\{\})?",
+               lambda m: " † " if m.group(2) else " * ", t)
+    t = re.sub(r"\\(?:ll|llm|hll|hllm|hllM|oo|hoo)\{\}", "", t)  # oude pointering weg
+    t = re.sub(r"\\(?:bfnsep|biblepar|biblenewline|chanthyphen|chantbarr|chantparlong|"
+               r"chantparshort|chantsecondhalf)(?:\{\})?", "", t)
+    for mac in ("chantsc", "citaat", "bibleit", "textit", "textsc", "dchantbull", "shortpoint"):
+        t = unwrap_macro(t, mac)
+    if "\\" in t:
+        WARN.append(f"onbekende LaTeX over: {t!r}")
+    t = t.replace("{", "").replace("}", "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def parse_tex(path):
+    t = strip_comments(open(path, encoding="utf-8").read())
+    tok = re.compile(r"\\(alineatitel|hoofdstuk|psalmintroverse|versstart|vers|chant[abcd]|"
+                     r"odediapsalma|diapsalma|gloria)(?![A-Za-z])")
+    psalms, cur, pending = [], None, None
+    for m in tok.finditer(t):
+        name, j = m.group(1), m.end()
+        args = []
+        nargs = {"alineatitel": 1, "hoofdstuk": 1, "psalmintroverse": 3, "versstart": 2,
+                 "vers": 1}.get(name, 1 if name.startswith("chant") else 0)
+        for _ in range(nargs):
+            while j < len(t) and t[j] in " \n":
+                j += 1
+            c, j = group(t, j)
+            args.append(c)
+        if name == "alineatitel":
+            cur = {"title": clean(args[0]), "intro": "", "verses": []}
+            if pending:
+                cur["num"], pending = pending, None
+            psalms.append(cur)
+        elif name == "hoofdstuk":
+            if cur is None or cur.get("num"):        # \hoofdstuk voor \alineatitel
+                pending = int(args[0])
+            else:
+                cur["num"] = int(args[0])
+        elif name == "psalmintroverse":
+            cur["intro"] = clean(args[2])
+        elif name in ("vers", "versstart"):
+            cur["verses"].append({"number": args[-1].strip() or "1", "halves": []})
+        elif name.startswith("chant"):
+            cur["verses"][-1]["halves"].append((name[-1], clean(args[0])))
+        elif name in RUBRIEK:
+            cur["verses"][-1].setdefault("rubrics", []).append(RUBRIEK[name])
+        elif name == "gloria":
+            cur["gloria"] = True
+    return psalms
+
+
+# ---------------------------------------------------------------- lettergrepen
+def nuclei(w):
+    """aantal klinkergroepen (ij = klinker; trema begint een nieuwe)."""
+    w = w.lower()
+    n, prev = 0, False
+    for k, ch in enumerate(w):
+        v = ch in VOWELS or (ch == "j" and k > 0 and w[k - 1] == "i")
+        p1 = w[k - 1] if k else ""
+        new = (ch in DIAER or (p1 == "j" and k > 1 and w[k - 2] == "i")   # trema; na 'ij'
+               or (p1 == "i" and ch in "aou" and not (k > 1 and w[k - 2] in "aeou")))  # Si-on
+        if v and (not prev or new):
+            n += 1
+        prev = v
+    return n
+
+
+def split_piece(p):
+    """Splits een stuk met meer klinkergroepen op de gewone Nederlandse manier."""
+    if nuclei(p) <= 1:
+        return [p]
+    low = p.lower()
+    isv = [c in VOWELS or (c == "j" and k > 0 and low[k - 1] == "i") for k, c in enumerate(low)]
+    # begin van de 2e klinkergroep
+    starts = [k for k in range(len(p)) if isv[k] and (k == 0 or not isv[k - 1] or low[k] in DIAER)]
+    s2 = starts[1]
+    e1 = s2
+    while e1 > 0 and not isv[e1 - 1]:
+        e1 -= 1
+    cons = low[e1:s2]
+    if len(cons) == 0:
+        cut = s2
+    elif len(cons) == 1 or cons in ("ch", "sch"):
+        cut = e1
+    elif cons.endswith("ch") or cons.endswith("sch"):
+        cut = s2 - (3 if cons.endswith("sch") else 2)
+    else:
+        cut = e1 + 1
+    return [p[:cut]] + split_piece(p[cut:])
+
+
+def syllables(word):
+    """'vertrouwen,' -> ['ver', 'trou', 'wen,'] (leestekens blijven aan de randen)."""
+    m = re.match(r"^([^\wÀ-ÿ]*)(.*?)([^\wÀ-ÿ]*)$", word)
+    lead, core, trail = m.groups()
+    if not core:
+        return [word]
+    if core.lower() in UITZONDERING:
+        parts = UITZONDERING[core.lower()].split("-")
+    else:
+        parts = []
+        for piece in HYPH.inserted(core).split("-"):
+            parts.extend(split_piece(piece))
+    if sum(nuclei(p) for p in parts) != nuclei(core) or any(nuclei(p) != 1 for p in parts):
+        WARN.append(f"lettergrepen? {core} -> {'-'.join(parts)}")
+    # lettergreep zonder klinker (bv. "‘s") aan de buren plakken
+    parts[0] = lead + parts[0]
+    parts[-1] = parts[-1] + trail
+    return parts
+
+
+# ---------------------------------------------------------------- pointering
+def mark_end(seg, n):
+    """Markeer de laatste n lettergrepen van seg met '|'. -> (tekst, gelukt)"""
+    words = seg.split()
+    out, left = [], n
+    for w in reversed(words):
+        if left <= 0:
+            out.append(w)
+            continue
+        syl = syllables(w)
+        if nuclei(w) == 0:                    # bv. een los leesteken
+            out.append(w)
+            continue
+        take = min(left, len(syl))
+        keep = "".join(syl[:len(syl) - take])
+        out.append(keep + "".join("|" + s for s in syl[len(syl) - take:]))
+        left -= take
+    return " ".join(reversed(out)), left == 0
+
+
+def point_line(text, formula, tenor, where):
+    n = len(pp.parse_notes(formula, tenor))
+    parts = pp.SEP.split(text)
+    segs = parts[0::2]
+    marked, ok = mark_end(segs[-1].strip(), n)
+    if not ok:
+        WARN.append(f"{where}: te weinig lettergrepen voor {formula}: {text!r}")
+    parts[-1] = " " + marked if len(parts) > 1 else marked
+    return re.sub(r"\s+", " ", "".join(parts)).strip()
+
+
+def point_intro(text, k):
+    """Splits de eerste k lettergrepen (zonder markering op de eerste)."""
+    words = text.split()
+    count = 0
+    for wi, w in enumerate(words):
+        if count >= k:
+            break
+        syl = syllables(w)
+        if "|" in w:                           # al gemarkeerd (slot): niets doen
+            count += len(w.split("|"))
+            continue
+        need = k - count
+        if need < len(syl):
+            words[wi] = "|".join(syl[:need]) + "|" + "".join(syl[need:]) if need > 1 \
+                else syl[0] + "|" + "".join(syl[1:])
+        else:
+            words[wi] = "|".join(syl)
+        count += min(len(syl), need) if need < len(syl) else len(syl)
+    return " ".join(words)
+
+
+def write_psalm(p, outdir):
+    n = p["num"]
+    tone, intro, tenor, med, end = TONEN[n]
+    heading = re.sub(r"^Psalm[^:]*:\s*", "", p["title"]).split("|")[0].strip()
+    L = [f"label:         Psalm",
+         f"chapter:       {CHAPTER.get(n, str(n))}",
+         f"psalmtitle:    {p['intro']}",
+         f"heading:       {heading}",
+         f"subtitle:      Toon {tone}",
+         f"intonation:    {intro}",
+         f"reciting note: {tenor}",
+         f"mediation:     {med}",
+         f"ending:        {end}",
+         f"transpose:     G",
+         "",
+         "# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).",
+         "# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule",
+         "# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.",
+         ""]
+    for vi, v in enumerate(p["verses"]):
+        lines = []
+        for i, (kind, text) in enumerate(v["halves"]):
+            formula = med if kind in "ac" else end
+            auto = med if i % 2 == 0 else end
+            t = point_line(text, formula, tenor, f"psalm {n} vers {v['number']}")
+            if formula != auto:                # wijkt af van de automatische afwisseling
+                t += "   => " + pp.auto_pointing(t, formula).strip()
+            lines.append(t)
+        if vi == 0 and lines:
+            lines[0] = point_intro(lines[0], len(pp.parse_notes(intro, tenor)))
+        for i, t in enumerate(lines):
+            L.append((f"{v['number']}. " if i == 0 else "   ") + t)
+        for rb in v.get("rubrics", []):
+            L.append(f"~ {rb}")
+        L.append("")
+    if p.get("gloria"):
+        for i, t in enumerate(DOXOLOGIE):
+            t = point_line(t, med if i % 2 == 0 else end, tenor, f"psalm {n} doxologie")
+            L.append(("Op. 5:13 " if i == 0 else "   ") + t)
+    path = os.path.join(outdir, f"psalm{n}.txt")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(L).rstrip() + "\n")
+    return path
+
+
+def main():
+    src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "latex", "psalmen.tex")
+    for p in parse_tex(src):
+        if p.get("num") in TONEN:
+            print("geschreven:", write_psalm(p, os.path.join(ROOT, "bronnen")))
+    for w in WARN:
+        print("LET OP:", w)
+
+
+if __name__ == "__main__":
+    main()

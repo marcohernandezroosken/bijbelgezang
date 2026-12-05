@@ -1,0 +1,45 @@
+label:         Psalm
+chapter:       4
+psalmtitle:    Ten einde toe; een ode van Dauíd onder de psalmen.
+heading:       Toen ik Hem aanriep
+subtitle:      Toon VIII.1
+intonation:    GA
+reciting note: C
+mediation:     DC
+ending:        BCAG
+transpose:     G
+
+# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
+# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+
+2. Toen ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid |naar |Mij.
+   In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister |naar |Mijn |ge|bed.
+
+3. O zonen van mensen, hoe lang zullen Jullie traag van |hart |zijn?
+   Waarom hebben Jullie de ijdelheid lief, † en zoeken ulie|den |de |leu|gen?
+~ Diapsalma
+
+4. Weet ook, dat de Heer Zijn Vrome wonderlijk ge|maakt |heeft;
+   de Heer zal naar Mij luisteren, wanneer Ik |tot |Hem |uit|roep.
+
+5. Wees toornig en zon|dig |niet;
+   spreek in uw harten en wees op uw bed|den |door|sto|ken.
+~ Diapsalma
+
+6. Offer een offerande van rechtvaar|dig|heid,
+   en |hoop |op |de |Heer.
+
+7. Velen zeggen: “Wie zal ons goede dingen |doen |zien?”
+   Het licht van Uw aangezicht is op ons ge|stem|peld, |o |Heer!
+
+8. U heeft vrolijkheid in Mijn hart ge|ge|ven;
+   Vanaf de tijd van hun graan, wijn en olie † zijn zij ver|me|nig|vul|digd.
+
+9. In vrede zal ik tesamen neerliggen en |sla|pen,
+   want U, o Heer, alleen heeft Mij op hoop |doen |le|ge|ren.
+
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen der |eeu|wen. |A|men!
