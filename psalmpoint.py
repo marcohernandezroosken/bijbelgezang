@@ -1325,6 +1325,12 @@ SING_JS = """(function(){
  var elToSeq={};                                             // element index -> position in seq
  for(var q=0;q<seq.length;q++){ if(seq[q][0]>=0 && elToSeq[seq[q][0]]===undefined) elToSeq[seq[q][0]]=q; }
  function showTempo(){ if(tout) tout.textContent = tempo.value + " / 7"; }
+ function save(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+ try{ var t0=localStorage.getItem("bg_tempo");               // bewaarde voorkeuren terugzetten
+   if(t0!==null && tempo) tempo.value=t0;
+   var p0=localStorage.getItem("bg_pitch");                  // verschuiving -4..+4 (per psalm passend)
+   if(p0!==null && sel){ var ix=(+p0)+4; if(ix>=0 && ix<sel.options.length) sel.selectedIndex=ix; }
+ }catch(e){}
  showTempo();
  function slotLen(){ return 0.72-((+tempo.value)-1)*((0.72-0.22)/6); }    // step 1=slow .. 7=fast
  function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
@@ -1370,9 +1376,10 @@ SING_JS = """(function(){
  function pause(){ killVoices(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false; label(); }
  btn.addEventListener("click", function(){ if(playing) pause(); else playFrom(curIdx); });
  var reTimer=null;                                           // live tempo change, coalesced
- if(tempo) tempo.addEventListener("input", function(){ showTempo();
+ if(tempo) tempo.addEventListener("input", function(){ showTempo(); save("bg_tempo",tempo.value);
    if(playing){ if(reTimer)clearTimeout(reTimer); reTimer=setTimeout(function(){ if(playing) playFrom(curIdx); },60); } });
- if(sel) sel.addEventListener("change", function(){ if(playing) playFrom(curIdx); });  // live pitch
+ if(sel) sel.addEventListener("change", function(){ save("bg_pitch", sel.selectedIndex-4);  // live pitch
+   if(playing) playFrom(curIdx); });
  els.forEach(function(node, ix){ node.addEventListener("click", function(){   // click a word to jump
    var k=elToSeq[ix]; if(k===undefined) return; curIdx=k;
    if(playing){ playFrom(k); } else { litNow(ix); label(); } }); });
