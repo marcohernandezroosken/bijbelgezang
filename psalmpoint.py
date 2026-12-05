@@ -585,7 +585,8 @@ def song_layout(meta, verses, raw=False):
       * every pause (* or †, both printed as a dagger) ends the display line, and
         the next display line keeps the same level;
       * an unmarked line belongs to the half-line of the next marked line (in a song
-        without mediation / ending: the line it goes on in, after a pause)."""
+        without mediation / ending: the line it goes on in, after a pause);
+        it always ends in a dagger: one is added when the source has no pause there."""
     roles, nxt = {}, "med"
     for vi in range(len(verses) - 1, -1, -1):
         v = verses[vi]
@@ -595,21 +596,24 @@ def song_layout(meta, verses, raw=False):
             elif i in v.get("marked", ()):
                 nxt = "end"
             roles[vi, i] = nxt
-    out, level, prev_end, prev_role = [], 0, None, None
+    out, level, prev_end, prev_role, prev_line = [], 0, None, None, None
     for vi, v in enumerate(verses):
         disp, levels, joined = [], [], False
         for i in range(len(v["lines"])):
             role = roles[vi, i]
             for line in source_line_display(meta, v, i, raw):
+                if prev_line and prev_end is None and role == prev_role:
+                    prev_line[-1].append((DAGGER, None))       # same half-line goes on: always a †
+                    prev_end = DAGGER
                 if prev_end is None and role != prev_role:
                     level = 0 if role == "med" else 1          # a new half-line
                 if not disp and vi:
                     joined = prev_end is not None or role == prev_role or role == "end"
                 disp.append(line)
                 levels.append(level)
-                prev_end, prev_role = line_end(line), role
+                prev_end, prev_role, prev_line = line_end(line), role, line
         if v.get("rubrics"):
-            prev_end, prev_role = None, None                   # a rubric breaks the chain
+            prev_end, prev_role, prev_line = None, None, None  # a rubric breaks the chain
         out.append((disp, levels, joined and not verses[vi - 1].get("rubrics")))
     return out
 

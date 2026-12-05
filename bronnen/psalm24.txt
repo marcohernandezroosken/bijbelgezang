@@ -8,9 +8,9 @@ transpose:     G
 # Modus II.1 uit de Sarum-psalter (Palmer). Pointering mechanisch gezet met tools/punteer.py
 # (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
 
-1. Tot U, o Heer, hef Ik Mijn ziel op, Mijn God.
+1. Tot U, o Heer, hef Ik Mijn ziel op, |Mijn |God.
 
-2. Op U heb Ik vertrouwd;
+2. Op U heb |Ik |ver|trouwd;
    laat Mij niet beschaamd |wor|den,
    noch Mijn vijanden spottend om |Mij |la|chen.
 

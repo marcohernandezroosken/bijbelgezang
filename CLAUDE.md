@@ -65,7 +65,8 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   woorden van de intonatie splitsen alleen (`Ge|luk|zalig`).
   Rollen wisselen af over het HELE gezang (ook over versnummers heen, bv. Kol. 1:19/20):
   1e gemarkeerde halfregel = mediatie (krijgt `*`), 2e = slot, enz. Ongemarkeerde regels =
-  recitatie en tellen niet mee (psalm14 v.3/4). Zonder mediation/ending in de header:
+  recitatie en tellen niet mee (psalm14 v.3/4); zo'n regel hoort bij de halfregel eronder en
+  krijgt altijd een † aan het eind (automatisch als de bron er geen pauze heeft). Zonder mediation/ending in de header:
   recto tono (alles op de reciteertoon) en elke regel telt als halfregel, behalve een regel
   die eindigt op `*`/`†`: die loopt door in de volgende (ook over een versnummer, Luk. 1:73/74).
 - `*` en `†` = pauze in de halfregel (beide gedrukt als †); na ELKE pauze begint een nieuwe
