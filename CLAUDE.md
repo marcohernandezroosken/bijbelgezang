@@ -69,7 +69,7 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   recto tono (alles op de reciteertoon) en elke regel telt als halfregel, behalve een regel
   die eindigt op `*`/`†`: die loopt door in de volgende (ook over een versnummer, Luk. 1:73/74).
 - `*` en `†` = pauze in de halfregel (beide gedrukt als †); na ELKE pauze begint een nieuwe
-  weergaveregel: na `†` op dezelfde inspringing, na `*` een niveau verder ingesprongen.
+  weergaveregel op dezelfde inspringing (het gedrukte `*` na de mediatie geeft het slot op niveau 1).
 - Inspringing (`song_layout`) volgt de zang over het hele gezang: een mediatie-halfregel begint
   tegen de kantlijn, een slot-halfregel op niveau 1 (na de mediatie wordt dus altijd teruggesprongen,
   wat de mediatie zelf ook deed). Loopt de zang over een versnummer heen (vers begint met een slot,

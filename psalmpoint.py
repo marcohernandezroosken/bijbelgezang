@@ -66,8 +66,8 @@ INPUT FILE   (see psalm14.txt)
 * A line starting with '~' is a rubric (e.g. '~ Diapsalma'): printed in italics
   after the verse above it, not sung.
 * Pauses inside a half-line (both printed as †, both end the display line):
-                              *  = pause, the next line is indented one level further
-                              †  = pause, the next line keeps the same indentation
+                              *  = pause, the next line keeps the same indentation
+                              †  = the same
   (a lone + is accepted in place of †).  The formula goes on the part after the
   last pause.  Every mediation is followed by a printed '*'.
 
@@ -579,8 +579,8 @@ def song_layout(meta, verses, raw=False):
       * a mediation half-line starts flush, an ending half-line starts at level 1;
         so after every mediation the ending jumps back to its own level, whatever
         the mediation did, and after every ending the next mediation is flush again;
-      * every pause ends the display line: after a dagger (†) the next display line
-        keeps the same level, after a * it is indented one level further;
+      * every pause (* or †, both printed as a dagger) ends the display line, and
+        the next display line keeps the same level;
       * an unmarked line belongs to the half-line of the next marked line (in a song
         without mediation / ending: the line it goes on in, after a pause)."""
     roles, nxt = {}, "med"
@@ -598,9 +598,7 @@ def song_layout(meta, verses, raw=False):
         for i in range(len(v["lines"])):
             role = roles[vi, i]
             for line in source_line_display(meta, v, i, raw):
-                if prev_end == PAUSE:
-                    level += 1
-                elif prev_end is None and role != prev_role:
+                if prev_end is None and role != prev_role:
                     level = 0 if role == "med" else 1          # a new half-line
                 if not disp and vi:
                     joined = prev_end is not None or role == prev_role or role == "end"
