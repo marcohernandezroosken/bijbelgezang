@@ -1182,8 +1182,11 @@ def draw_row(c, st, x_left, base_y, row):
         pdf_mark(c, st, x_left + cx, base_y, nm)
 
 
-def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, verse_gap):
-    """Draw one psalm, starting at the top of the current page of canvas c."""
+def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, verse_gap,
+               y_start=None):
+    """Draw one psalm on canvas c, starting at y_start (default: top of the current
+    page). If the heading, tone formula and first verse do not fit below y_start,
+    a new page is started. Returns the lowest y used (for the next psalm)."""
     fonts = register_fonts(font_path)
     font, bold, italic = fonts
     st = Style(fonts, size, step, mode, effective_on_line(meta))
@@ -1191,44 +1194,6 @@ def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, ver
     m = 20 * mm if paper == A4 else 14 * mm
     min_dist = size * 1.2                       # baseline to baseline, no notes
     indent = size * 2.2                         # indent of the 2nd, 3rd ... line of a verse
-
-    y = page_h - m
-
-    INK, GREY = (0.15, 0.14, 0.12), (0.42, 0.40, 0.37)
-
-    def centered(text, fnt, fsz, base, color, space=0.0):
-        w = pdfmetrics.stringWidth(text, fnt, fsz) + space * (len(text) - 1)
-        t = c.beginText(page_w / 2 - w / 2, base)
-        t.setFont(fnt, fsz)
-        t.setCharSpace(space)
-        t.setFillColorRGB(*color)
-        t.textOut(text)
-        t.setCharSpace(0)
-        c.drawText(t)
-
-    kind = f"{meta['label']} {meta['chapter']}".strip().upper()
-    if kind:
-        centered(kind, bold, size * 1.5, y - size * 1.2, ACCENT, 2.2)
-        y -= size * 1.2 + size * 0.5
-    head = heading_text(meta, verses)
-    if head:
-        centered(head, font, size * 1.15, y - size * 0.92, INK)
-        y -= size * 0.92 + size * 0.4
-    if meta["subtitle"]:
-        centered(meta["subtitle"], font, size * 0.85, y - size * 0.68, GREY)
-        y -= size * 0.68 + size * 0.3
-    y -= size * 0.9
-    if meta["psalmtitle"]:
-        centered(meta["psalmtitle"], italic, size * 1.1, y - size * 0.88, ACCENT)
-        y -= size * 0.88 + size * 0.7
-    secs = tone_formula(meta, verses)
-    if secs:
-        ls_m = size * 0.7
-        _, wmus = tf_layout(secs, ls_m)
-        yb = y - 4 * ls_m                                      # bottom staff line
-        pdf_music(c, secs, ls_m, (page_w - wmus) / 2, yb)
-        y = yb - 1.42 * ls_m - size * 1.0                      # below the clef tail
-    top_limit = y
 
     # --- lay out every row of the psalm first ---
     groups = []
@@ -1251,11 +1216,66 @@ def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, ver
             + [0])
     pitch = max(min_dist, st.ascent + st.descent + E + spacing)   # the same for every line
 
-    prev_base = None
 
     def maxext(marks, kind):
         return max([e for *_, k, e in marks if k == kind] + [0])
 
+    INK, GREY = (0.15, 0.14, 0.12), (0.42, 0.40, 0.37)
+
+    def centered(text, fnt, fsz, base, color, space=0.0):
+        w = pdfmetrics.stringWidth(text, fnt, fsz) + space * (len(text) - 1)
+        t = c.beginText(page_w / 2 - w / 2, base)
+        t.setFont(fnt, fsz)
+        t.setCharSpace(space)
+        t.setFillColorRGB(*color)
+        t.textOut(text)
+        t.setCharSpace(0)
+        c.drawText(t)
+
+    kind = f"{meta['label']} {meta['chapter']}".strip().upper()
+    head = heading_text(meta, verses)
+    secs = tone_formula(meta, verses)
+
+    def header(y, draw):
+        """Draw (or only measure) the heading block from y down; returns the new y."""
+        if kind:
+            if draw:
+                centered(kind, bold, size * 1.5, y - size * 1.2, ACCENT, 2.2)
+            y -= size * 1.2 + size * 0.5
+        if head:
+            if draw:
+                centered(head, font, size * 1.15, y - size * 0.92, INK)
+            y -= size * 0.92 + size * 0.4
+        if meta["subtitle"]:
+            if draw:
+                centered(meta["subtitle"], font, size * 0.85, y - size * 0.68, GREY)
+            y -= size * 0.68 + size * 0.3
+        y -= size * 0.9
+        if meta["psalmtitle"]:
+            if draw:
+                centered(meta["psalmtitle"], italic, size * 1.1, y - size * 0.88, ACCENT)
+            y -= size * 0.88 + size * 0.7
+        if secs:
+            ls_m = size * 0.7
+            _, wmus = tf_layout(secs, ls_m)
+            yb = y - 4 * ls_m                                  # bottom staff line
+            if draw:
+                pdf_music(c, secs, ls_m, (page_w - wmus) / 2, yb)
+            y = yb - 1.42 * ls_m - size * 1.0                  # below the clef tail
+        return y
+
+    # the heading must not be left alone at the foot of a page: keep it with verse 1
+    y = page_h - m if y_start is None else y_start
+    if y_start is not None and groups:
+        first = groups[0][1]
+        need = (st.ascent + maxext(first[0]["marks"], "u") + (len(first) - 1) * pitch
+                + st.descent + maxext(first[-1]["marks"], "d"))
+        if header(y, False) - need < m:
+            c.showPage()
+            y = page_h - m
+    top_limit = header(y, True)
+
+    prev_base = None
     for v, rows, joined in groups:
         vg = 0 if joined else verse_gap * (3.6 if v.get("alternate") else 1.0)  # extra space before the Gloria
         def bases_from(pb, limit, vg=vg):
@@ -1286,6 +1306,9 @@ def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, ver
             c.setFillColorRGB(*ACCENT)
             c.drawString(m + indent, prev_base, rb)
             c.setFillGray(0)
+    if prev_base is None:
+        return top_limit
+    return prev_base - st.descent
 
 
 def render_pdf(meta, verses, out, size, step, mode, paper, font_path, spacing, verse_gap):
@@ -1297,13 +1320,17 @@ def render_pdf(meta, verses, out, size, step, mode, paper, font_path, spacing, v
 
 def render_combined_pdf(items, out, size, step, mode, paper, font_path, spacing, verse_gap,
                         title="Psalmen"):
-    """One PDF for many psalms; each starts on a fresh page. items = [(meta, verses), ...]."""
+    """One PDF for many psalms. A psalm follows the previous one on the same page
+    (no forced page break); it moves to a new page only when its heading and first
+    verse do not fit any more. items = [(meta, verses), ...]."""
     c = canvas.Canvas(out, pagesize=paper)
     c.setTitle(title)
-    for i, (meta, verses) in enumerate(items):
-        if i:
-            c.showPage()
-        _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, verse_gap)
+    y = None
+    for meta, verses in items:
+        if y is not None:
+            y -= size * 3.0                                  # white space between psalms
+        y = _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing,
+                       verse_gap, y)
     c.save()
 
 
