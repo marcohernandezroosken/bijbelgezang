@@ -18,12 +18,16 @@ psalmpoint.py      de zetter (zie uitvoerige docstring bovenin)
 build.py           bouwt de hele site naar docs/
 requirements.txt   reportlab (PDF+noten), music21 + showscore (notenbalk via OSMD, inline)
 bronnen/psalm<N>.txt   bronbestanden; <N> = LXX-nummer (bv. psalm11.txt = LXX 11 / MT 12)
+bronnen/<ode>.txt  hymnes/oden; bestandsnaam = 3e veld in `ODES` (build.py), bv. ode-kolossenzen
 latex/psalmen.tex  de LaTeX-versie van de gebruiker (bron van de vertaling, psalm 1–10)
-tools/tex2bron.py  zet latex/psalmen.tex om naar bronnen/psalm1–10.txt (TONEN-tabel =
-                   Sarum-keuzes van de gebruiker; vereist `pip install pyphen`)
+latex/cantica.tex  idem voor Kolossenzen 1, Filippenzen 2, Zaligsprekingen (nog zonder toon)
+tools/tex2bron.py  zet latex/*.tex om naar bronnen/ (TONEN = Sarum-keuzes van de gebruiker,
+                   CANTICA/CANTICA_TONEN voor de cantica; geen toon = recto tono;
+                   vereist `pip install pyphen`)
 docs/              GitHub Pages-root (committen!)
   index.html         landingspagina 'Bijbelgezang': rooster (151 psalmen) + lijst 'Hymnes en oden'
   psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
+  oden/<ode>.html         idem per hymne/ode (alleen als bronnen/<ode>.txt bestaat)
   psalmen.pdf        één gecombineerde PDF van alle psalmen
   .nojekyll
 ```
@@ -50,8 +54,10 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   de (laatste pauze-deel van de) halfregel en loopt van links naar rechts; houdt de tekst
   eerder op, dan vallen de slotnoten weg (abruptus impliciet). Scheidingstekens in de
   woorden van de intonatie splitsen alleen (`Ge|luk|zalig`).
-  Rollen binnen een vers van ACHTEREN geteld: laatste gemarkeerde regel = slot, de regel
-  ervoor = mediatie (krijgt `*`), enz. Ongemarkeerde regels = recitatie (psalm14 v.3/4).
+  Rollen wisselen af over het HELE gezang (ook over versnummers heen, bv. Kol. 1:19/20):
+  1e gemarkeerde halfregel = mediatie (krijgt `*`), 2e = slot, enz. Ongemarkeerde regels =
+  recitatie en tellen niet mee (psalm14 v.3/4). Zonder mediation/ending in de header:
+  recto tono (alles op de reciteertoon) en elke regel telt als halfregel.
 - `*` = pauze in de regel, `†` = extra pauze + nieuwe regel.
 - `~ Diapsalma` = rubriek (cursief na het vers erboven, niet gezongen).
 - Staff/formule bovenaan komt uit `mediation:`/`ending:` in de header als die er staan.
@@ -104,10 +110,10 @@ Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10
    X lettergrepen. Makkelijk te verschuiven als een cadens net anders moet vallen.
 2. **Doxologie Openb. 5:13** is bij elke nieuwe psalm toegevoegd (keuze, niet door gebruiker
    bevestigd).
-3. **Hymnes en oden**: 7 stuks in bijbelse volgorde (Mousés, Zaligsprekingen, Máriam,
-   Zacharías, Sumeón, Filippenzen, Kolossenzen) staan als lijst op index (`ODES` in `build.py`) maar hebben nog GEEN
-   bronbestanden/pagina's. `build.py` verwerkt nu alleen `psalm*.txt`; voor oden moet dat
-   uitgebreid worden.
+3. **Hymnes en oden**: 7 stuks in bijbelse volgorde (`ODES` in `build.py`). Zaligsprekingen,
+   Filippenzen en Kolossenzen hebben een pagina (recto tono; de gebruiker geeft de toon later;
+   in de LaTeX staan transpositie-hints `| -7` / `| -5`). Mousés, Máriam, Zacharías, Sumeón
+   hebben nog geen bron.
 
 ## Werkwijze / verificatie
 - Na wijzigingen: `python3 build.py`, visueel controleren met het voorgeïnstalleerde

@@ -21,16 +21,18 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "bronnen")
 OUT = os.path.join(ROOT, "docs")
 PSALM_DIR = os.path.join(OUT, "psalmen")
+ODE_DIR = os.path.join(OUT, "oden")
 
-# Hymnes en oden (alles uit de Schrift), in bijbelse volgorde.
+# Hymnes en oden (alles uit de Schrift), in bijbelse volgorde:
+# (nummer, naam, bestand)  ->  bronnen/<bestand>.txt  ->  docs/oden/<bestand>.html
 ODES = [
-    ("1", "Ode van Mousés"),
-    ("2", "Zaligsprekingen"),
-    ("3", "Ode van Máriam"),
-    ("4", "Ode van Zacharías"),
-    ("5", "Ode van Sumeón"),
-    ("6", "Ode uit Filippenzen"),
-    ("7", "Ode uit Kolossenzen"),
+    ("1", "Ode van Mousés", "ode-mouses"),
+    ("2", "Zaligsprekingen", "zaligsprekingen"),
+    ("3", "Ode van Máriam", "ode-mariam"),
+    ("4", "Ode van Zacharías", "ode-zacharias"),
+    ("5", "Ode van Sumeón", "ode-sumeon"),
+    ("6", "Ode uit Filippenzen", "ode-filippenzen"),
+    ("7", "Ode uit Kolossenzen", "ode-kolossenzen"),
 ]
 
 PAGE_CSS = """
@@ -59,7 +61,7 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
  border:1px solid var(--line);border-radius:8px;padding:.6em .9em;background:#fff}
 .odes .n{font-weight:700;color:var(--accent);min-width:1.4em}
 .odes .ref{color:#6b645a;font-size:.85em;margin-left:auto}
-.odes a{color:inherit;text-decoration:none}
+.odes a{color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:.5em;flex:1}
 .odes a:hover{color:var(--accent)}
 .odes li.off{color:#a69f92;background:#faf8f2}
 .tools{text-align:center;margin:1.6em 0 0}
@@ -77,6 +79,7 @@ def psalm_number(path):
 
 def build():
     os.makedirs(PSALM_DIR, exist_ok=True)
+    os.makedirs(ODE_DIR, exist_ok=True)
     extra = sys.argv[1:]
     # parse the extra psalmpoint options once (so build.py mirrors psalmpoint.py)
     import argparse
@@ -89,25 +92,30 @@ def build():
     ap.add_argument("--font")
     a = ap.parse_args(extra)
 
-    available = {}            # psalm number -> relative html path
+    available = {}            # psalm number / ode file -> html path relative to docs/
     pdf_items = []            # (number, meta, verses) for the combined PDF
-    parsed = []
+    songs = []                # (key, html path relative to docs/, name, meta, verses)
     for path in sorted(glob.glob(os.path.join(SRC, "psalm*.txt")), key=lambda p: psalm_number(p) or 0):
         num = psalm_number(path)
         meta, verses = pp.parse_file(path)
-        parsed.append((num, meta, verses))
-    # previous / next by name, in the order of the site: psalms 1..151, then the odes
-    order = [(f"psalm{num}.html", f"Psalm {num}") for num, _, _ in parsed]
-    for k, (num, meta, verses) in enumerate(parsed):
-        name = f"psalm{num}"
-        nav = {"prev": order[k - 1] if k else None,
-               "next": order[k + 1] if k + 1 < len(order) else None,
-               "home": ("../index.html", "Bijbelgezang")}
-        pp.render_sing_html(meta, verses, os.path.join(PSALM_DIR, name + ".html"),
-                            a.size, a.step, a.style, a.versegap, nav)
-        available[num] = f"psalmen/{name}.html"
+        songs.append((num, f"psalmen/psalm{num}.html", f"Psalm {num}", meta, verses))
         pdf_items.append((num, meta, verses))
-        print("gezet:", name)
+    for _, name, slug in ODES:
+        path = os.path.join(SRC, slug + ".txt")
+        if os.path.exists(path):
+            meta, verses = pp.parse_file(path)
+            songs.append((slug, f"oden/{slug}.html", name, meta, verses))
+    # previous / next by name, in the order of the site: psalms 1..151, then the odes
+    for k, (key, rel, name, meta, verses) in enumerate(songs):
+        prev = songs[k - 1] if k else None
+        nxt = songs[k + 1] if k + 1 < len(songs) else None
+        nav = {"prev": ("../" + prev[1], prev[2]) if prev else None,
+               "next": ("../" + nxt[1], nxt[2]) if nxt else None,
+               "home": ("../index.html", "Bijbelgezang")}
+        pp.render_sing_html(meta, verses, os.path.join(OUT, rel),
+                            a.size, a.step, a.style, a.versegap, nav)
+        available[key] = rel
+        print("gezet:", rel)
 
     if pdf_items:
         pdf_items.sort(key=lambda t: t[0])
@@ -132,9 +140,13 @@ def write_index(available):
     grid = "\n".join(cells)
 
     odes = []
-    for n, title in ODES:
-        odes.append(f'<li class="off"><span class="n">{n}</span>'
-                    f'<span class="t">{_html.escape(title)}</span></li>')
+    for n, title, slug in ODES:
+        inner = (f'<span class="n">{n}</span>'
+                 f'<span class="t">{_html.escape(title)}</span>')
+        if slug in available:
+            odes.append(f'<li><a href="{available[slug]}">{inner}</a></li>')
+        else:
+            odes.append(f'<li class="off">{inner}</li>')
     odes_html = "\n".join(odes)
 
     doc = f"""<!DOCTYPE html>

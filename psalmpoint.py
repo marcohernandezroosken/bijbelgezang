@@ -46,9 +46,11 @@ INPUT FILE   (see psalm14.txt)
 * (G-A) = several notes on ONE syllable (rising = podatus, falling = clivis).
   A letter is the nearest such note to the tenor; G' = octave up, F, = octave
   down.  A note equal to the tenor is not drawn but does use up a syllable.
-* Within a verse the marked half-lines alternate, counted back from the last:
-  the last = ending, the one before = mediation (printed with a '*'), and so on.
-  A half-line without separators is plain recitation.
+* The marked half-lines alternate through the whole song, also across verse
+  numbers: 1st = mediation (printed with a '*'), 2nd = ending, and so on.  A
+  half-line without separators is plain recitation and is not counted.  A song
+  without mediation / ending in the header is sung recto tono (all on the tenor);
+  then every line counts as a half-line.
 * The intonation notes go to the FIRST syllables of the first verse, marked or
   not (O = G, Heer = A, wie = C).  Separators inside the words of the
   intonation only split them (Ge|luk|zalig with FG: Ge = F, luk = G).
@@ -375,13 +377,21 @@ def parse_file(path):
     meta["tenor"] = (meta["tenor"].strip().upper() or "C")[0]
     if meta["tenor"] not in LETTERS:
         raise ValueError("tenor must be a letter A-G")
-    # The header's mediation / ending go on the marked (| = ||) half-lines.  Within a
-    # verse they alternate counted back from its last marked line: last = ending, the
-    # one before = mediation (it gets a printed '*'), and so on.  Unmarked lines are
-    # plain recitation.
+    # The header's mediation / ending go on the marked (| = ||) half-lines.  They
+    # alternate through the whole song, also across verse numbers (a half-verse may
+    # stand in a verse of its own): 1st = mediation (printed with a '*'), 2nd = ending
+    # ...  Unmarked lines are plain recitation and are not counted -- except in a song
+    # without mediation / ending (recto tono), where every line is a half-line.
+    formulas = bool(meta["mediation"] or meta["ending"])
+    k = 0
     for v in verses:
-        marked = [i for i, line in enumerate(v["lines"]) if SYLSEP.search(line[0])]
-        v["med"] = {i for k, i in enumerate(reversed(marked)) if k % 2 == 1}
+        marked = [i for i, line in enumerate(v["lines"])
+                  if SYLSEP.search(line[0]) or not formulas]
+        v["med"] = set()
+        for i in marked:
+            if k % 2 == 0:
+                v["med"].add(i)
+            k += 1
         for i in marked:
             formula = (meta["mediation"] if i in v["med"] else meta["ending"]) \
                 or meta["ending"] or meta["mediation"]
@@ -1553,7 +1563,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         for rb in v.get("rubrics", []):
             body.append(f'<p class="rubric">{esc(rb)}</p>')
     script = SING_JS % (json.dumps(seq), base_m)
-    title = f"Psalm {meta['chapter']}".strip() + " (meezingen)"
+    title = f"{meta['label']} {meta['chapter']}".strip() + " — Bijbelgezang"
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'

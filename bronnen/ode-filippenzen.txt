@@ -1,0 +1,34 @@
+label:         Ode uit Filippenzen
+chapter:       
+psalmtitle:    
+heading:       Filippenzen 2:6–11
+subtitle:      Recto tono
+reciting note: C
+transpose:     G
+
+# Omgezet uit latex/cantica.tex met tools/tex2bron.py.  Nog geen toon: recto tono.
+# Toon later toevoegen: intonation / mediation / ending in de header en de
+# halfregels markeren met | = || (zie psalm14.txt).
+
+6. Hij, Die in de gestaltenis van God zijnde,
+   Het niet beschouwd heeft als iets om vast te grijpen, * om aan God gelijk te zijn,
+
+7. maar Zichzelf heeft ontledigd, * de gestaltenis van een slaaf aannemende,
+   gemaakt wordende in de gelijkenis van de mensen,
+
+8. en gevonden in de gedaante van een mens, * zichzelf heeft vernederd,
+   gehoorzaam wordende tot aan de dood, * ja, de dood van het kruis.
+
+9. Daarom heeft God Hem ook uitermate verhoogd,
+   en Hem een Naam gegeven, die boven elke naam is,
+
+10. opdat in de Naam van Jesóus elke knie zich buigen zou:
+   van degenen, die in de hemel, en die op het land, * en die onder het land zijn;
+
+11. en iedere tong zou belijden: * ``Jesóus de gezalfde is Heer'',
+   tot de glorie van God de Vader.
+
+Op. 5:13 Aan Hem die op de troon zit en aan het Lam
+   zij de zegen en de eer
+   en de glorie en de kracht
+   tot in de eeuwen der eeuwen. Amen!

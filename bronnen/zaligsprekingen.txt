@@ -1,0 +1,45 @@
+label:         Zaligsprekingen
+chapter:       
+psalmtitle:    
+heading:       Matthaios 5:3–12
+subtitle:      Recto tono
+reciting note: C
+transpose:     G
+
+# Omgezet uit latex/cantica.tex met tools/tex2bron.py.  Nog geen toon: recto tono.
+# Toon later toevoegen: intonation / mediation / ending in de header en de
+# halfregels markeren met | = || (zie psalm14.txt).
+
+3. Gelukzalig zijn de armen van geest,
+   want van hen is het koninkrijk van de hemelen.
+
+4. Gelukzalig zijn zij die treuren,
+   want zij zullen getroost worden.
+
+5. Gelukzalig zijn de zachtmoedigen,
+   want zij zullen het land beërven.
+
+7. Gelukzalig zijn zij die hongeren en dorsten naar rechtvaardigheid,
+   want zij zullen verzadigd worden.
+
+8. Gelukzalig zijn de genadigen,
+   want zij zullen genade ontvangen.
+
+9. Gelukzalig zijn de reinen van hart,
+   want zij zullen God zien.
+
+10. Gelukzalig zijn de vredestichters,
+   want zij zullen kinderen van God genoemd worden.
+
+11. Gelukzalig zijn zij die vervolg worden omwille van de rechtvaardigheid,
+   want van hen is het koninkrijk van de hemelen.
+
+12. Gelukzalig zijn ulieden, wanneer zij ulieden verwijten en vervolgen
+   en allerlei kwaad tegen ulieden spreken omwille van Mij.
+   Verblijd u en verheug u,
+   want zo hebben zij ook de profeten vervolgd * die er voor ulieden waren.
+
+Op. 5:13 Aan Hem die op de troon zit en aan het Lam
+   zij de zegen en de eer
+   en de glorie en de kracht
+   tot in de eeuwen der eeuwen. Amen!

@@ -13,7 +13,7 @@ voetnoten en kruisverwijzingen verdwijnen.  De pointering volgt de opgegeven too
   * \\chantpauze = *  (met \\chantpar... = †);  \\diapsalma = rubriek '~ Diapsalma'.
   * \\gloria wordt de bijbelse doxologie Op. 5:13 (zoals in de andere psalmen).
 
-Gebruik:  python3 tools/tex2bron.py latex/psalmen.tex      (vereist: pip install pyphen)
+Gebruik:  python3 tools/tex2bron.py      (latex/psalmen.tex + latex/cantica.tex; pip install pyphen)
 De TONEN-tabel hieronder bevat per psalm: toon, intonatie, reciteertoon, mediatie, slot.
 """
 import os
@@ -40,6 +40,14 @@ TONEN = {
     10: ("III.1", "GA", "C", "DCBC", "(C-B)(A-B)A(G-A)"),
 }
 CHAPTER = {9: "9 (9–10)", 10: "10 (11)"}
+# Cantica (latex/cantica.tex): begin van de \alineatitel -> (bestand, naam, opschrift).
+# Zonder toon in CANTICA_TONEN: recto tono (alles op de reciteertoon).
+CANTICA = {
+    "Kolossenzenhymne": ("ode-kolossenzen", "Ode uit Kolossenzen", "Kolossenzen 1:15–20"),
+    "Filippenzenhymne": ("ode-filippenzen", "Ode uit Filippenzen", "Filippenzen 2:6–11"),
+    "De zaligsprekingen": ("zaligsprekingen", "Zaligsprekingen", "Matthaios 5:3–12"),
+}
+CANTICA_TONEN = {}            # bestand -> (toon, intonatie, reciteertoon, mediatie, slot)
 RUBRIEK = {"diapsalma": "Diapsalma", "odediapsalma": "Ode van diapsalma"}
 DOXOLOGIE = [
     "Aan Hem die op de troon zit en aan het Lam",
@@ -142,7 +150,8 @@ def parse_tex(path):
             c, j = group(t, j)
             args.append(c)
         if name == "alineatitel":
-            cur = {"title": clean(args[0]), "intro": "", "verses": []}
+            cur = {"title": clean(args[0]), "intro": "", "verses": [],
+                   "src": "latex/" + os.path.basename(path)}
             if pending:
                 cur["num"], pending = pending, None
             psalms.append(cur)
@@ -154,7 +163,10 @@ def parse_tex(path):
         elif name == "psalmintroverse":
             cur["intro"] = clean(args[2])
         elif name in ("vers", "versstart"):
-            cur["verses"].append({"number": args[-1].strip() or "1", "halves": []})
+            num = args[-1].strip().split(":")[-1]          # "1:15" -> "15"
+            if not num and cur["verses"]:                  # \vers{} = vervolg van het vorige vers
+                continue
+            cur["verses"].append({"number": num or "1", "halves": []})
         elif name.startswith("chant"):
             cur["verses"][-1]["halves"].append((name[-1], clean(args[0])))
         elif name in RUBRIEK:
@@ -276,37 +288,38 @@ def point_intro(text, k):
     return " ".join(words)
 
 
-def write_psalm(p, outdir):
-    n = p["num"]
-    tone, intro, tenor, med, end = TONEN[n]
-    heading = re.sub(r"^Psalm[^:]*:\s*", "", p["title"]).split("|")[0].strip()
-    L = [f"label:         Psalm",
-         f"chapter:       {CHAPTER.get(n, str(n))}",
-         f"psalmtitle:    {p['intro']}",
-         f"heading:       {heading}",
-         f"subtitle:      Toon {tone}",
-         f"intonation:    {intro}",
-         f"reciting note: {tenor}",
-         f"mediation:     {med}",
-         f"ending:        {end}",
-         f"transpose:     G",
-         "",
-         "# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).",
-         "# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.",
-         "# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)",
-         "# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)",
-         ""]
+def write_song(p, path, label, chapter, heading, tone, what):
+    """Schrijf een bronbestand.  tone = (toon, intonatie, reciteertoon, mediatie, slot)
+    of None: recto tono, dan geen markeringen."""
+    if tone:
+        name, intro, tenor, med, end = tone
+        head = [f"subtitle:      Toon {name}", f"intonation:    {intro}",
+                f"reciting note: {tenor}", f"mediation:     {med}", f"ending:        {end}"]
+        note = [f"# Omgezet uit {p['src']} met tools/tex2bron.py (Sarum-psalter).",
+                "# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.",
+                "# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)",
+                "# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)"]
+    else:
+        head = ["subtitle:      Recto tono", "reciting note: C"]
+        note = [f"# Omgezet uit {p['src']} met tools/tex2bron.py.  Nog geen toon: recto tono.",
+                "# Toon later toevoegen: intonation / mediation / ending in de header en de",
+                "# halfregels markeren met | = || (zie psalm14.txt)."]
+    L = ["label:         " + label, "chapter:       " + chapter,
+         "psalmtitle:    " + p.get("intro", ""), "heading:       " + heading,
+         *head, "transpose:     G", "", *note, ""]
+    k = 0                                     # rollen wisselen af over het hele gezang
     for vi, v in enumerate(p["verses"]):
         lines = []
-        for i, (kind, text) in enumerate(v["halves"]):
-            formula = med if kind in "ac" else end
-            # psalmpoint telt de rollen van achteren: laatste halfregel = slot
-            auto = end if (len(v["halves"]) - 1 - i) % 2 == 0 else med
-            if formula != auto:
-                WARN.append(f"psalm {n} vers {v['number']}: halfregel {kind} krijgt in "
-                            f"psalmpoint de andere formule; controleer")
-            lines.append(point_line(text, formula, tenor, f"psalm {n} vers {v['number']}"))
-        if vi == 0 and lines:
+        for kind, text in v["halves"]:
+            if (kind in "ac") != (k % 2 == 0):
+                WARN.append(f"{what} vers {v['number']}: halfregel {kind} krijgt in "
+                            f"psalmpoint de andere rol; controleer")
+            k += 1
+            if tone:
+                text = point_line(text, med if kind in "ac" else end, tenor,
+                                  f"{what} vers {v['number']}")
+            lines.append(text)
+        if tone and vi == 0 and lines:
             lines[0] = point_intro(lines[0], len(pp.parse_notes(intro, tenor)))
         for i, t in enumerate(lines):
             L.append((f"{v['number']}. " if i == 0 else "   ") + t)
@@ -315,19 +328,41 @@ def write_psalm(p, outdir):
         L.append("")
     if p.get("gloria"):
         for i, t in enumerate(DOXOLOGIE):
-            t = point_line(t, med if i % 2 == 0 else end, tenor, f"psalm {n} doxologie")
+            if tone:
+                t = point_line(t, med if i % 2 == 0 else end, tenor, f"{what} doxologie")
             L.append(("Op. 5:13 " if i == 0 else "   ") + t)
-    path = os.path.join(outdir, f"psalm{n}.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(L).rstrip() + "\n")
     return path
 
 
+def write_psalm(p, outdir):
+    n = p["num"]
+    heading = re.sub(r"^Psalm[^:]*:\s*", "", p["title"]).split("|")[0].strip()
+    return write_song(p, os.path.join(outdir, f"psalm{n}.txt"), "Psalm",
+                      CHAPTER.get(n, str(n)), heading, TONEN[n], f"psalm {n}")
+
+
+def write_canticum(p, outdir):
+    key = next((k for k in CANTICA if p["title"].startswith(k)), None)
+    if key is None:
+        WARN.append(f"onbekend canticum: {p['title']!r} (voeg toe aan CANTICA)")
+        return None
+    slug, label, heading = CANTICA[key]
+    return write_song(p, os.path.join(outdir, slug + ".txt"), label, "", heading,
+                      CANTICA_TONEN.get(slug), label)
+
+
 def main():
-    src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "latex", "psalmen.tex")
-    for p in parse_tex(src):
-        if p.get("num") in TONEN:
-            print("geschreven:", write_psalm(p, os.path.join(ROOT, "bronnen")))
+    srcs = sys.argv[1:] or [os.path.join(ROOT, "latex", "psalmen.tex"),
+                            os.path.join(ROOT, "latex", "cantica.tex")]
+    out = os.path.join(ROOT, "bronnen")
+    for src in srcs:
+        for p in parse_tex(src):
+            if any(p["title"].startswith(k) for k in CANTICA):
+                print("geschreven:", write_canticum(p, out))
+            elif p.get("num") in TONEN:
+                print("geschreven:", write_psalm(p, out))
     for w in WARN:
         print("LET OP:", w)
 
