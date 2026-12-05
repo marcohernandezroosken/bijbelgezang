@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       8
 psalmtitle:    Ten einde toe; over de wijnvaten; een psalm van Dauíd.
-heading:       O Heer, onze Heer, hoe wonderlijk is Uw Naam
+heading:       O Heer, onze Heer, hoe wonderbaar is Uw Naam
 subtitle:      Toon VIII.2
 intonation:    GA
 reciting note: C

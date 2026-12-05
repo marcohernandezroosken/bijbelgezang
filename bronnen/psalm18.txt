@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       18 (19)
-psalmtitle:    Tot het uiterste: een psalm van David.
+psalmtitle:    Tot het uiterste: een psalm van Dauíd.
 heading:       auto
 subtitle:      Recto tono
 reciting note: C

@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       11 (12)
-psalmtitle:    Ten einde toe; over de achtste dag: een psalm van David.
+psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.
 heading:       auto
 subtitle:      Toon I.2
 intonation:    FG
@@ -14,21 +14,21 @@ transpose:     G
 # syllables carry the formula; no '=>' is needed.
 
 1. Red Mij, o Heer, want de vrome is |ver|gaan;
-   want waarheden zijn zeldzaam geworden onder de zo|nen |der |men|sen.
+   want waarheden zijn zeldzaam geworden onder de zo|nen |van de |men|sen.
 
-2. Een ieder heeft ijdelheid tegen zijn naaste ge|spro|ken;
+2. Eenieder heeft ijdelheid tegen zijn naaste ge|spro|ken;
    hij heeft met bedrieglijke lippen en een dubbel |hart |ge|spro|ken.
 
 3. Moge de Heer alle bedrieglijke lippen ten einde toe vernie|ti|gen;
    de |tong |die |zeer |roemt;
 
-4. hen, die gezegd hebben: "Wij maken onze |tong |groot;
-   onze lippen zijn van ons: wie |is |on|ze |Heer?"
+4. hen, die gezegd hebben: “Wij maken onze |tong |groot;
+   onze lippen zijn van ons: wie |is |on|ze |Heer?”
 
-5. "Vanwege de ellende van de Arme en vanwege het kreunen van de Po|ve|re,
+5. “Vanwege de ellende van de Arme en vanwege het kreunen van de Po|ve|re,
    zal Ik nu op|staan, |zegt |de |Heer:
    Ik zal Hem in de redding |plaat|sen;
-   Ik zal vrijmoedig |voor |Hem |spre|ken."
+   Ik zal vrijmoedig |voor |Hem |spre|ken.”
 
 6. De orakelen van de Heer zijn zuivere orakelen: zilver dat gelouterd is in |het |vuur;
    beproefd op de aarde: zeven|maal |ge|rei|nigd.

@@ -28,7 +28,7 @@ ODE_DIR = os.path.join(OUT, "oden")
 ODES = [
     ("1", "Ode van Mousés", "ode-mouses"),
     ("2", "Zaligsprekingen", "zaligsprekingen"),
-    ("3", "Ode van Máriam", "ode-mariam"),
+    ("3", "Ode van Mariám", "ode-mariam"),
     ("4", "Ode van Zacharías", "ode-zacharias"),
     ("5", "Ode van Sumeón", "ode-sumeon"),
     ("6", "Ode uit Filippenzen", "ode-filippenzen"),

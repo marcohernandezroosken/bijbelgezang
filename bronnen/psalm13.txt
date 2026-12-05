@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       13 (14)
-psalmtitle:    Ten einde toe: een psalm van Dauíd.
+psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       auto
 subtitle:      Toon IV.6
 intonation:    AG
@@ -9,7 +9,7 @@ mediation:     GABA
 ending:        B
 transpose:     G
 
-1. De dwaas heeft in zijn hart gezegd: "|Er |is |geen |God";
+1. De dwaas heeft in zijn hart gezegd: “|Er |is |geen |God”;
    zij hebben verdorven en zijn gruwelijk geworden in hun da|den.
    Er is niemand die lief|da|dig|heid |toont;
    er is er zelfs niet |één.
@@ -19,20 +19,20 @@ transpose:     G
 
 3. Zij zijn allen |af|ge|we|ken;
    samen zijn zij nutteloos gewor|den.
-   "er is niemand die lief|da|dig|heid |toont;"
-   "er is er zelfs niet |één."
+   “er is niemand die lief|da|dig|heid |toont;”
+   “er is er zelfs niet |één.”
 
-4. "hun keel is een geo|pen|de |tom|be;"
-   "met hun tong hebben zij bedro|gen."
+4. “hun keel is een geo|pen|de |tom|be;”
+   “met hun tong hebben zij bedro|gen.”
 
-5. "addergif is |op |hun |lip|pen,"
-   "zij, wiens mond vol is van vloeken en bitter|heid."
+5. “addergif is |op |hun |lip|pen,”
+   “zij, wiens mond vol is van vloeken en bitter|heid.”
 
-6. "hun voeten zijn snel om bloed |te |ver|gie|ten;"
-   "verbrijzeling en ellende zijn op hun we|gen,"
+6. “hun voeten zijn snel om bloed |te |ver|gie|ten;”
+   “verbrijzeling en ellende zijn op hun we|gen,”
 
-7. "en de weg van de vrede hebben |zij |niet |ge|kend;"
-   "er is geen vreze voor God vóór hun o|gen."
+7. “en de weg van de vrede hebben |zij |niet |ge|kend;”
+   “er is geen vreze voor God vóór hun o|gen.”
 
 8. Zullen alle werkers van ongerechtigheid niet leren; zij die Mijn volk op|e|ten |als |brood?
    Zij hebben de Heer niet aangeroe|pen.

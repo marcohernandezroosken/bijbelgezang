@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       12 (13)
-psalmtitle:    Ten einde toe: een psalm van Dauíd.
+psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       auto
 subtitle:      Toon II.1
 intonation:    CD
@@ -18,8 +18,8 @@ transpose:     G
 4. Zie toe, luister naar Mij, o Heer, |Mijn |God;
    verlicht Mijn ogen zodat Ik niet tot de |dood |toe |slaap;
 
-5. zodat Mijn vijand niet zegt "Ik heb Hem over|mach|tigd";
-   zodat degene die Mij vervolgen niet jubelen, wanneer Ik be|wo|gen |wordt.
+5. zodat Mijn vijand niet zegt “Ik heb Hem over|mach|tigd”;
+   zodat degenen die Mij vervolgen niet jubelen, wanneer Ik be|wo|gen |wordt.
 
 6. Maar Ik heb gehoopt op Uw ge|na|de;
    Mijn hart zal zich verheugen in |Uw |red|ding!

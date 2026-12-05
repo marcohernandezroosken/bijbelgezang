@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       17 (18)
-psalmtitle:    Ten einde toe; van de dienaar van God, David; hetgene wat hij sprak tot de Heere; de woorden van deze ode, op de dag waarop de Heere hem verloste uit de hand van al zijn vijanden en van Saül, en hij zei:
+psalmtitle:    Ten einde toe; van de dienaar van God, Dauíd; hetgene wat hij sprak tot de Heere; de woorden van deze ode, op de dag waarop de Heere hem verloste uit de hand van al zijn vijanden en van Saül, en hij zei:
 heading:       auto
 subtitle:      Recto tono
 reciting note: C

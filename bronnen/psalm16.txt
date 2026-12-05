@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       16 (17)
-psalmtitle:    Een gebed van David.
+psalmtitle:    Een gebed van Dauíd.
 heading:       auto
 subtitle:      Recto tono
 reciting note: C

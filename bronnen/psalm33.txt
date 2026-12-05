@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       33 (34)
-psalmtitle:    Een psalm van David, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
+psalmtitle:    Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
 heading:       auto
 subtitle:      Recto tono
 reciting note: C
@@ -69,7 +69,7 @@ transpose:     G
 21. Hij bewaart al hun beenderen;
    niet één daarvan zal gebroken worden.
 
-22. De dood van de| zondaren is boos;
+22. De dood van de| zondaars is boos;
    en die de rechtvaardige haten, zullen misdoen.
 
 23. De Heere zal de ziel van zijn slaven loskopen;

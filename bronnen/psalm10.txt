@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       10 (11)
-psalmtitle:    Ten einde toe: een psalm van Dauíd.
+psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       Op de Heer heb Ik Mijn vertrouwen gesteld
 subtitle:      Toon III.1
 intonation:    GA
@@ -15,7 +15,7 @@ transpose:     G
 # || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
 1. Op de Heer heb Ik Mijn ver|trou|wen |ge|steld,
-   hoe zullen Jullie tot Mijn ziel zeggen: † “Vlucht naar de bergen |als |een |mus|je”?
+   hoe zullen ulieden tot Mijn ziel zeggen: † “Vlucht naar de bergen |als |een |mus|je”?
 
 2. Want zie, de zondaars hebben de |boog |ge|span|nen;
    zij hebben pijlen in de koker geplaatst, † om de oprechten van hart neer te schieten in de |maan|lo|ze |nacht.
@@ -26,7 +26,7 @@ transpose:     G
 4. De Heer is in Zijn hei|lig |hei|lig|dom;
    de Heer: † in de he|mel |is |Zijn |troon.
    Zijn ogen kijken aandachtig naar |de |po|ve|re;
-   Zijn oogleden onderzoeken de zo|nen |van |men|sen.
+   Zijn oogleden onderzoeken de zo|nen |van de |men|sen.
 
 5. De Heer onderzoekt de rechtvaardige en de on|eer|bie|di|ge,
    en wie onrechtvaardigheid liefheeft, haat |zijn |ei|gen |ziel.

@@ -1,7 +1,7 @@
 label:         Zaligsprekingen
 chapter:       
 psalmtitle:    
-heading:       Matthaios 5:3–12
+heading:       Matthaíos 5:3–12
 subtitle:      Recto tono
 reciting note: C
 transpose:     G
@@ -19,24 +19,25 @@ transpose:     G
 5. Gelukzalig zijn de zachtmoedigen,
    want zij zullen het land beërven.
 
-7. Gelukzalig zijn zij die hongeren en dorsten naar rechtvaardigheid,
+6. Gelukzalig zijn zij die hongeren en dorsten naar rechtvaardigheid,
    want zij zullen verzadigd worden.
 
-8. Gelukzalig zijn de genadigen,
+7. Gelukzalig zijn de genadigen,
    want zij zullen genade ontvangen.
 
-9. Gelukzalig zijn de reinen van hart,
+8. Gelukzalig zijn de reinen van hart,
    want zij zullen God zien.
 
-10. Gelukzalig zijn de vredestichters,
+9. Gelukzalig zijn de vredestichters,
    want zij zullen kinderen van God genoemd worden.
 
-11. Gelukzalig zijn zij die vervolg worden omwille van de rechtvaardigheid,
+10. Gelukzalig zijn zij die vervolgd worden omwille van de rechtvaardigheid,
    want van hen is het koninkrijk van de hemelen.
 
-12. Gelukzalig zijn ulieden, wanneer zij ulieden verwijten en vervolgen
+11. Gelukzalig zijn ulieden, wanneer zij ulieden verwijten en vervolgen
    en allerlei kwaad tegen ulieden spreken omwille van Mij.
-   Verblijd u en verheug u,
+
+12. Verblijd u en verheug u,
    want zo hebben zij ook de profeten vervolgd * die er voor ulieden waren.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het Lam

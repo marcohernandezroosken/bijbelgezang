@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       15 (16)
-psalmtitle:    Een inscriptie van David.
+psalmtitle:    Een inscriptie van Dauíd.
 heading:       auto
 subtitle:      Toon I.1
 intonation:    FG

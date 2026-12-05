@@ -1,6 +1,6 @@
-label:         Ode van Máriam
+label:         Ode van Mariám
 chapter:       
-psalmtitle:    En Maria zei:
+psalmtitle:    En Mariám zei:
 heading:       Lukas 1:46–55
 subtitle:      Recto tono
 reciting note: C
