@@ -1,0 +1,42 @@
+label:         Ode van Máriam
+chapter:       
+psalmtitle:    En Maria zei:
+heading:       Lukas 1:46–55
+subtitle:      Recto tono
+reciting note: C
+transpose:     G
+
+# Nog geen toon: recto tono.  Toon later toevoegen: intonation / mediation / ending in
+# de header en de halfregels markeren met | = || (zie psalm14.txt).
+
+46. “Mijn ziel maakt de Heere groot,
+47. en mijn geest heeft zich verheugd in God mijn Redder,
+
+48. omdat Hij de nederigheid van zijn slavin heeft aangezien;
+   want, zie, van nu aan zullen alle geslachten mij zalig spreken,
+
+49. want de Machtige heeft grote dingen aan mij gedaan,
+   en heilig is Zijn Naam,
+
+50. en Zijn genade is van geslacht tot geslacht
+   over degenen, die Hem vrezen.
+
+51. Hij heeft een machtige daad verricht door Zijn arm;
+   Hij heeft de hoogmoedigen verstrooid in de gedachten van hun harten.
+
+52. Hij heeft machtigen van de tronen afgetrokken,
+   en nederigen heeft Hij verhoogd.
+
+53. Hongerigen heeft Hij vervuld met goede dingen,
+   en rijken heeft Hij leeghandig weggezonden.
+
+54. Hij heeft Israël, Zijn dienaar, ondersteund,
+   om Zijn genade te gedenken.
+
+55. Zoals Hij gesproken heeft tot onze vaderen:
+   tot Abraham, en zijn zaad tot in eeuwigheid.”
+
+Op. 5:13 Aan Hem die op de troon zit en aan het Lam
+   zij de zegen en de eer
+   en de glorie en de kracht
+   tot in de eeuwen der eeuwen. Amen!

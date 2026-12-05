@@ -57,7 +57,8 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   Rollen wisselen af over het HELE gezang (ook over versnummers heen, bv. Kol. 1:19/20):
   1e gemarkeerde halfregel = mediatie (krijgt `*`), 2e = slot, enz. Ongemarkeerde regels =
   recitatie en tellen niet mee (psalm14 v.3/4). Zonder mediation/ending in de header:
-  recto tono (alles op de reciteertoon) en elke regel telt als halfregel.
+  recto tono (alles op de reciteertoon) en elke regel telt als halfregel, behalve een regel
+  die eindigt op `*`/`†`: die loopt door in de volgende (ook over een versnummer, Luk. 1:73/74).
 - `*` = pauze in de regel, `†` = extra pauze + nieuwe regel.
 - `~ Diapsalma` = rubriek (cursief na het vers erboven, niet gezongen).
 - Staff/formule bovenaan komt uit `mediation:`/`ending:` in de header als die er staan.
@@ -113,7 +114,7 @@ Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10
 3. **Hymnes en oden**: 7 stuks in bijbelse volgorde (`ODES` in `build.py`). Zaligsprekingen,
    Filippenzen en Kolossenzen hebben een pagina (recto tono; de gebruiker geeft de toon later;
    in de LaTeX staan transpositie-hints `| -7` / `| -5`). Mousés, Máriam, Zacharías, Sumeón
-   hebben nog geen bron.
+   (Máriam, Zacharías, Sumeón inmiddels ook toegevoegd, recto tono; Mousés heeft nog geen bron).
 
 ## Werkwijze / verificatie
 - Na wijzigingen: `python3 build.py`, visueel controleren met het voorgeïnstalleerde

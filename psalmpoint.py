@@ -50,7 +50,8 @@ INPUT FILE   (see psalm14.txt)
   numbers: 1st = mediation (printed with a '*'), 2nd = ending, and so on.  A
   half-line without separators is plain recitation and is not counted.  A song
   without mediation / ending in the header is sung recto tono (all on the tenor);
-  then every line counts as a half-line.
+  then every line counts as a half-line, except a line ending in a pause (* or †):
+  that half-line goes on in the next line (also across a verse number).
 * The intonation notes go to the FIRST syllables of the first verse, marked or
   not (O = G, Heer = A, wie = C).  Separators inside the words of the
   intonation only split them (Ge|luk|zalig with FG: Ge = F, luk = G).
@@ -106,6 +107,7 @@ DAGGER = "\u00a0†"            # pause inside a half-line + new display line
 MEDIANT = " *"                # after the mediation
 SYMS = (PAUSE, DAGGER, MEDIANT)
 SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
+TRAIL_PAUSE = re.compile(r"(\*|†|(?<!\S)\+)\s*$")   # line goes on in the next line
 SYLSEP = re.compile(r"(\|\||\||=)")   # syllable separators | = || ('||' first)
 
 # ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
@@ -386,7 +388,7 @@ def parse_file(path):
     k = 0
     for v in verses:
         marked = [i for i, line in enumerate(v["lines"])
-                  if SYLSEP.search(line[0]) or not formulas]
+                  if SYLSEP.search(line[0]) or not (formulas or TRAIL_PAUSE.search(line[0]))]
         v["med"] = set()
         for i in marked:
             if k % 2 == 0:

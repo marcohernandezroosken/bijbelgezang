@@ -1,0 +1,53 @@
+label:         Ode van Zacharías
+chapter:       
+psalmtitle:    En Zacharias, zijn vader, werd vervuld met de Heilige Geest en profeteerde, zeggende:
+heading:       Lukas 1:68–79
+subtitle:      Recto tono
+reciting note: C
+transpose:     G
+
+# Nog geen toon: recto tono.  Toon later toevoegen: intonation / mediation / ending in
+# de header en de halfregels markeren met | = || (zie psalm14.txt).
+# Een regel die eindigt op † loopt door in de volgende (zelfde halfregel).
+
+68. “Gezegend zij de Heere, de God van Israël, †
+   want Hij heeft ons bezocht,
+   en loskoping teweeggebracht voor Zijn volk,
+
+69. en Hij heeft een hoorn van redding opgegeven
+   in het huis van David Zijn dienaar,
+
+70. zoals Hij gesproken heeft tot Zijn heilige profeten,
+   die er vanaf de eeuwigheid geweest zijn:
+
+71. redding van onze vijanden,
+   en uit de hand van allen die ons haten,
+
+72. om genade te betonen aan onze vaderen,
+   en om Zijn heilig testament te gedenken;
+
+73. de eed die Hij gezworen heeft
+   aan Abraham, onze vader;
+   om ons te geven dat wij, †
+
+74. gered zijnde uit de hand van onze vijanden,
+   Hem zouden dienen zonder vreze,
+
+75. met heiligheid en rechtvaardigheid voor Hem,
+   al de dagen van ons leven.
+
+76. En u nu, kindertje, zult een profeet van de Allerhoogste genoemd worden;
+   u zult voor Hem uit gaan om zijn wegen voor te bereiden,
+   om kennis van de redding te schenken aan zijn volk,
+   in de vergeving van hun zonden,
+
+77. door het genadige medelijden van onze God,
+   waarin ons de Zonsopgang uit de hoogte heeft bezocht;
+
+78. om te schijnen op hen die gezeten zijn in de duisternis en de schaduw van de dood;
+   om onze voeten te richten in de weg van de vrede.”
+
+Op. 5:13 Aan Hem die op de troon zit en aan het Lam
+   zij de zegen en de eer
+   en de glorie en de kracht
+   tot in de eeuwen der eeuwen. Amen!

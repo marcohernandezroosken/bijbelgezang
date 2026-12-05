@@ -1,0 +1,24 @@
+label:         Ode van Sumeón
+chapter:       
+psalmtitle:    
+heading:       Lukas 2:29–32
+subtitle:      Recto tono
+reciting note: C
+transpose:     G
+
+# Nog geen toon: recto tono.  Toon later toevoegen: intonation / mediation / ending in
+# de header en de halfregels markeren met | = || (zie psalm14.txt).
+
+29. “Nu laat U, o Meester, Uw slaaf gaan
+   in vrede, naar Uw woord,
+
+30. want mijn ogen hebben Uw Redding gezien,
+   Die U voor het aangezicht van heel het volk heeft voorbereid:
+
+31. een Licht tot openbaring voor de natiën,
+   en de Glorie van Uw volk, Israël!”
+
+Op. 5:13 Aan Hem die op de troon zit en aan het Lam
+   zij de zegen en de eer
+   en de glorie en de kracht
+   tot in de eeuwen der eeuwen. Amen!
