@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       24 (25)
-psalmtitle:    
+psalmtitle:    Een psalm van Dauíd.
 heading:       auto
 toon:          II.1
 transpose:     G
@@ -11,12 +11,12 @@ transpose:     G
 1. Tot U, o Heer, hef Ik Mijn ziel op, Mijn God.
 
 2. Op U heb Ik vertrouwd;
-   Laat Mij niet beschaamd |wor|den,
+   laat Mij niet beschaamd |wor|den,
    noch Mijn vijanden spottend om |Mij |la|chen.
 
 3. Want allen die volharden |in |U
    zullen ook beslist niet be|schaamd |wor|den;
-   laat hun be schaamd |wor|den,
+   laat hen beschaamd |wor|den,
    allen die wetteloosheid bedrijven zon|der |oor|zaak.
 
 4. O Heer, maak Mij Uw wegen |be|kend,
@@ -37,7 +37,7 @@ transpose:     G
    daarom zal Hij de zondaars een wet stellen |voor |de |weg.
 
 9. Hij zal de zachtmoedigen leiden in het |oor|deel;
-   hij zal de zachtmoedigen Zijn |weg |le|ren.
+   Hij zal de zachtmoedigen Zijn |weg |le|ren.
 
 10. Alle wegen van de Heer zijn genade en |waar|heid,
    voor degenen die naar Zijn testament en Zijn getuigenis|sen |zoe|ken.
@@ -53,9 +53,9 @@ transpose:     G
 13. Zijn Ziel zal overnachten in het |goe|de,
    en Zijn zaad zal de aarde |be|ër|ven.
 
-14. De Heer is een Kracht voor degene die Hem vrezen, *
-   en zijn Naam is voor degene die Hem |vre|zen,
-   en zijn testament, om hen die bekend |te |ma|ken.
+14. De Heer is een Kracht voor degenen die Hem vrezen, *
+   en Zijn Naam is voor degenen die Hem |vre|zen,
+   en Zijn testament, om hen die bekend |te |ma|ken.
 
 15. Mijn ogen zijn voortdurend op |de |Heer,
    omdat Hij Mijn voeten uit de valstrik |zal |trek|ken.
@@ -72,7 +72,7 @@ transpose:     G
 19. Zie Mijn vijanden, want zij zijn vermenig|vul|digd,
    en hebben Mij gehaat met een onrechtvaar|di|ge |haat.
 
-20. Bewaak Mij ziel en ver|los |Mij;
+20. Bewaak Mijn ziel en ver|los |Mij;
    laat Mij niet beschaamd worden, want Ik heb op |U |ge|hoopt.
 
 21. De onschuldigen en oprechten sluiten zich bij |Mij |aan,
