@@ -1385,7 +1385,10 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
  padding:.3em 1em;white-space:nowrap}
 .pnav a:hover{background:var(--accent);color:#fff}
-.pnav .home{border-color:transparent;font-size:.9em}
+.pnav a.home{border:1px solid #d9cfbe;border-radius:4px;color:var(--accent);font-size:.9em;
+ -webkit-tap-highlight-color:transparent}
+.pnav a.home:hover,.pnav a.home:active,.pnav a.home:focus{background:transparent;color:var(--accent);
+ border-color:var(--accent)}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
 .sing{position:sticky;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
  flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper);

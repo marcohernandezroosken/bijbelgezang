@@ -22,7 +22,7 @@ latex/psalmen.tex  de LaTeX-versie van de gebruiker (bron van de vertaling, psal
 tools/tex2bron.py  zet latex/psalmen.tex om naar bronnen/psalm1–10.txt (TONEN-tabel =
                    Sarum-keuzes van de gebruiker; vereist `pip install pyphen`)
 docs/              GitHub Pages-root (committen!)
-  index.html         landingspagina 'Bijbelse gezangen': rooster (151 psalmen) + lijst 'Hymnes en oden'
+  index.html         landingspagina 'Bijbelgezang': rooster (151 psalmen) + lijst 'Hymnes en oden'
   psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
   psalmen.pdf        één gecombineerde PDF van alle psalmen
   .nojekyll

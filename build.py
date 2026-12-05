@@ -102,7 +102,7 @@ def build():
         name = f"psalm{num}"
         nav = {"prev": order[k - 1] if k else None,
                "next": order[k + 1] if k + 1 < len(order) else None,
-               "home": ("../index.html", "Bijbelse gezangen")}
+               "home": ("../index.html", "Bijbelgezang")}
         pp.render_sing_html(meta, verses, os.path.join(PSALM_DIR, name + ".html"),
                             a.size, a.step, a.style, a.versegap, nav)
         available[num] = f"psalmen/{name}.html"
@@ -114,7 +114,7 @@ def build():
         pp.render_combined_pdf([(m, v) for _, m, v in pdf_items],
                                os.path.join(OUT, "psalmen.pdf"),
                                a.size, a.step, a.style, A4, a.font, a.spacing,
-                               a.versegap * a.size * 1.2, title="Psalmen — Bijbelse gezangen")
+                               a.versegap * a.size * 1.2, title="Psalmen — Bijbelgezang")
         print("gezet: psalmen.pdf")
 
     write_index(available)
@@ -142,13 +142,13 @@ def write_index(available):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bijbelse gezangen</title>
+<title>Bijbelgezang</title>
 <style>{PAGE_CSS}</style>
 </head>
 <body>
 <div class="wrap">
   <header class="site">
-    <h1>Bijbelse gezangen</h1>
+    <h1>Bijbelgezang</h1>
   </header>
 
   <h2>Psalmen</h2>
