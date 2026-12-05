@@ -226,11 +226,17 @@ def transpose_target(meta):
 
 
 def effective_on_line(meta):
-    """Ledger-line parity for the text notation, flipped when transposing to a
-    reciting note that sits in a space (e.g. C on a line -> F in a space)."""
-    base = yes(meta["tenor_on_line"])
-    _, flip = transpose_target(meta)
-    return (not base) if flip else base
+    """Ledger-line parity for the text notation: does the reciting note sit ON a line?
+    Without transposition: 'tenor_on_line' (default yes).  With 'transpose', the
+    rendered reciting note decides, as it sits on the treble staff (G clef): E G B D
+    are on a line, F A C in a space -- so after 'transpose: G' the tenor is always on a
+    line and the notes one step above / below it never get a ledger line, whatever
+    the mode's own reciting note is (F of mode II, D of mode VII ...)."""
+    letter, _ = transpose_target(meta)
+    if letter == meta["tenor"] and not (meta.get("transpose") or "").strip():
+        return yes(meta["tenor_on_line"])
+    dia = _anchor_octave(letter) * 7 + LETTERS.index(letter)   # E4 = line 1 of the staff
+    return (dia - (4 * 7 + LETTERS.index("E"))) % 2 == 0
 
 
 PITCH_CLASS = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
