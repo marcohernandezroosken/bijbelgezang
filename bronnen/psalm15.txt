@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       15 (16)
 psalmtitle:    Een inscriptie van Dauíd.
 heading:       auto
-subtitle:      Toon I.1
-intonation:    FG
-reciting note: A
-mediation:     GA
-ending:        GFGED,
+toon:          I.1
 transpose:     G
 
 # Toon I.1 (Sarum, slot op D): mediatie GA, slot G F G E D (D, = de D onder de tenor).

@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       3
 psalmtitle:    Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalóm.
 heading:       O Heer, waarom zijn zij vermenigvuldigd
-subtitle:      Toon VII
-intonation:    BC
-reciting note: D
-mediation:     FEDE
-ending:        EDC(B-A)
+toon:          VII.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

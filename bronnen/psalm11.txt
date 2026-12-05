@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       11 (12)
 psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.
 heading:       auto
-subtitle:      Toon I.2
-intonation:    FG
-reciting note: A
-mediation:     GA
-ending:        GF(G-A)G
+toon:          I.2
 transpose:     G
 
 # Within each verse the half-lines alternate: 1st = mediation (GA),

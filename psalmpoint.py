@@ -33,6 +33,8 @@ INPUT FILE   (see psalm14.txt)
        en Hij heeft geen geschenk ontvangen tegen |de |on|schul=di|ge.
 
 * The tone is written ONCE, in the header; the text only says where it goes.
+  Usually just 'toon: VIII.5': the intonation, reciting note, mediation and
+  ending then come from modi.txt (next to the source file, else bronnen/).
   A separator starts a syllable that carries a note (the text up to the next
   separator or space), also in the middle of a word (taber|na|kel):
       |    the next note of the formula
@@ -339,11 +341,57 @@ def auto_pointing(text, formula):
     return out
 
 
+MODE_FIELDS = ("intonation", "reciting note", "mediation", "ending")
+
+
+def load_modes(path):
+    """modi.txt -> {modus: {intonation, reciting note, mediation, ending}}.
+    One mode per line: name, intonation, reciting note, mediation, ending
+    (whitespace-separated); '#' starts a comment."""
+    modes = {}
+    with open(path, encoding="utf-8") as f:
+        for ln, line in enumerate(f, 1):
+            line = line.split("#", 1)[0].strip()
+            if not line:
+                continue
+            parts = line.split()
+            if len(parts) != 5:
+                raise ValueError(f"{path}:{ln}: expected 'modus intonatie reciteertoon "
+                                 f"mediatie slot', got {line!r}")
+            modes[parts[0]] = dict(zip(MODE_FIELDS, parts[1:]))
+    return modes
+
+
+def modes_file(src):
+    """modi.txt next to the source file, else bronnen/modi.txt beside this script."""
+    for d in (os.path.dirname(os.path.abspath(src)),
+              os.path.join(os.path.dirname(os.path.abspath(__file__)), "bronnen")):
+        p = os.path.join(d, "modi.txt")
+        if os.path.exists(p):
+            return p
+    raise FileNotFoundError("modi.txt not found (needed for 'toon:')")
+
+
+def apply_mode(meta, src):
+    """Fill intonation / reciting note / mediation / ending from the mode named in
+    'toon:'. The header may not give them as well (one place for every mode)."""
+    name = meta["toon"].split()[-1]               # 'III.1' (also accepts 'Toon III.1')
+    modes = load_modes(modes_file(src))
+    if name not in modes:
+        raise ValueError(f"{src}: toon {name!r} staat niet in modi.txt")
+    for k in MODE_FIELDS:            # (the reciting note from the mode wins over 'tenor:')
+        if meta.get(k):
+            raise ValueError(f"{src}: '{k}:' en 'toon:' samen; zet de noten alleen in modi.txt")
+    meta.update(modes[name])
+    if not meta["subtitle"]:
+        meta["subtitle"] = f"Toon {name}"
+
+
 def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
             "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no",
             "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
-            "mediation": "", "ending": ""}
+            "mediation": "", "ending": "", "toon": ""}
     keys = "|".join(sorted(meta, key=len, reverse=True))
     key_re = re.compile(rf"^({keys})\s*:\s*(.*)$", re.I)
     num_re = re.compile(r"^\s*(\d+)\.?\s+(.*)$")
@@ -375,6 +423,8 @@ def parse_file(path):
             raise ValueError(f"line {ln}: '=>' is no longer used: put the mediation and "
                              f"ending in the header and point with | = ||")
         verses[-1]["lines"].append([line.strip(), "", ln])
+    if meta["toon"]:                           # "toon: III.1" -> the mode from modi.txt
+        apply_mode(meta, path)
     if meta["reciting note"].strip():          # "reciting note:" is an alias for "tenor:"
         meta["tenor"] = meta["reciting note"]
     meta["tenor"] = (meta["tenor"].strip().upper() or "C")[0]

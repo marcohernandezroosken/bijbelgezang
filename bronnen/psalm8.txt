@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       8
 psalmtitle:    Ten einde toe; over de wijnvaten; een psalm van Dauíd.
 heading:       O Heer, onze Heer, hoe wonderbaar is Uw Naam
-subtitle:      Toon VIII.2
-intonation:    GA
-reciting note: C
-mediation:     DC
-ending:        ACDC
+toon:          VIII.2
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

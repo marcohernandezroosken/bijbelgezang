@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       10 (11)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       Op de Heer heb Ik Mijn vertrouwen gesteld
-subtitle:      Toon III.1
-intonation:    GA
-reciting note: C
-mediation:     DCBC
-ending:        (C-B)(A-B)A(G-A)
+toon:          III.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

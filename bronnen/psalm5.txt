@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       5
 psalmtitle:    Ten einde toe; voor de erfgename; een psalm van Dauíd.
 heading:       Geef gehoor aan Mijn uitspraken
-subtitle:      Toon II.2
-intonation:    CD
-reciting note: F
-mediation:     GD
-ending:        (E-D)(F-E)CD
+toon:          II.2
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

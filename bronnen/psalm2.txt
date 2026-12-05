@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       2
 psalmtitle:    
 heading:       Waarom hebben de natiën gebriesd
-subtitle:      Toon III.4
-intonation:    GA
-reciting note: C
-mediation:     DCBC
-ending:        ACB
+toon:          III.4
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

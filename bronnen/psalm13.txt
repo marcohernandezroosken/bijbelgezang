@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       13 (14)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       auto
-subtitle:      Toon IV.6
-intonation:    AG
-reciting note: A
-mediation:     GABA
-ending:        B
+toon:          IV.6
 transpose:     G
 
 1. De dwaas heeft in zijn hart gezegd: “|Er |is |geen |God”;

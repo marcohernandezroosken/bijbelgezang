@@ -18,10 +18,11 @@ psalmpoint.py      de zetter (zie uitvoerige docstring bovenin)
 build.py           bouwt de hele site naar docs/
 requirements.txt   reportlab (PDF+noten), music21 + showscore (notenbalk via OSMD, inline)
 bronnen/psalm<N>.txt   bronbestanden; <N> = LXX-nummer (bv. psalm11.txt = LXX 11 / MT 12)
+bronnen/modi.txt   de modi (psalmtonen) centraal: modus, intonatie, reciteertoon, mediatie, slot
 bronnen/<ode>.txt  hymnes/oden; bestandsnaam = 3e veld in `ODES` (build.py), bv. ode-kolossenzen
 latex/psalmen.tex  de LaTeX-versie van de gebruiker (bron van de vertaling, psalm 1–10)
 latex/cantica.tex  idem voor Kolossenzen 1, Filippenzen 2, Zaligsprekingen (nog zonder toon)
-tools/tex2bron.py  zet latex/*.tex om naar bronnen/ (TONEN = Sarum-keuzes van de gebruiker,
+tools/tex2bron.py  zet latex/*.tex om naar bronnen/ (TONEN = Sarum-keuzes (modusnamen) van de gebruiker,
                    CANTICA/CANTICA_TONEN voor de cantica; geen toon = recto tono;
                    vereist `pip install pyphen`)
 docs/              GitHub Pages-root (committen!)
@@ -45,7 +46,12 @@ de meezing-versie is de hoofdvorm. `render_html`/enkel-`render_pdf` bestaan nog 
 
 ## Invoerformaat (kort; volledige uitleg in psalmpoint.py)
 Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt`.
-- `reciting note:` (= `tenor:`) de eigen reciteertoon van de toon; `transpose: G` voor alle psalmen.
+- `toon: III.1` = de modus; intonatie, reciteertoon, mediatie en slot komen dan uit
+  `bronnen/modi.txt` (en de ondertitel wordt "Toon III.1"). Zo staan de noten van elke modus
+  op één plek. `toon:` samen met `intonation:`/`mediation:`/`ending:`/`reciting note:` geeft
+  een fout; een onbekende modus ook. Overzicht van Palmers modus-suggesties per psalm: het
+  Claude-document "Modi-overzicht Bijbelgezang (Sarum, Palmer)".
+- Zonder `toon:` kan het nog los: `reciting note:` (= `tenor:`) de eigen reciteertoon van de toon; `transpose: G` voor alle psalmen.
 - `intonation:` noten op de EERSTE lettergrepen van vers 1.
 - `mediation:` / `ending:` de formules, ALLEEN in de header (geen `=>` meer; geeft een fout).
   In de tekst alleen scheidingstekens (nooit afgedrukt), ook midden in een woord:

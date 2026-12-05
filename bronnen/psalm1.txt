@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       1
 psalmtitle:    
 heading:       Gelukzalig is de Man
-subtitle:      Toon I.4
-intonation:    FG
-reciting note: A
-mediation:     GA
-ending:        GFGA
+toon:          I.4
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

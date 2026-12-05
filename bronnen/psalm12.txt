@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       12 (13)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       auto
-subtitle:      Toon II.1
-intonation:    CD
-reciting note: F
-mediation:     GF
-ending:        ECD
+toon:          II.1
 transpose:     G
 
 2. Hoe lang, o Heer, zult U Mij ten einde toe ver|la|ten?

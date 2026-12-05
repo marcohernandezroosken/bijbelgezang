@@ -1,0 +1,29 @@
+# modi.txt - de psalmtonen (modi), centraal genoteerd.
+#
+# Een psalm of ode noemt in de header alleen zijn modus:   toon: III.1
+# De zetter (psalmpoint.py) vult dan intonatie, reciteertoon, mediatie en slot
+# uit deze tabel in, en zet "Toon III.1" als ondertitel boven de psalm.
+#
+# Notatie als in de bronbestanden: letters = noten, dichtstbij de reciteertoon;
+# (G-A) = groep op één lettergreep; D, = octaaf lager; G' = octaaf hoger.
+# Bron: Sarum-tonale volgens G. H. Palmer (1916). Psalm(en) = waar de modus vandaan komt.
+#
+# modus    intonatie  reciteertoon  mediatie  slot                psalm(en)
+I.1        FG         A             GA        GFGED,              # 15
+I.2        FG         A             GA        GF(G-A)G            # 11
+I.3        FG         A             GA        GFG(G-A-G)          # 7
+I.4        FG         A             GA        GFGA                # 1
+II.1       CD         F             GF        ECD                 # 6, 12
+II.2       CD         F             GD        (E-D)(F-E)CD        # 5  (mediatie wijkt af van II.1: controleren)
+III.1      GA         C             DCBC      (C-B)(A-B)A(G-A)    # 10
+III.4      GA         C             DCBC      ACB                 # 2
+IV.6       AG         A             GABA      B                   # 13
+VII.1      BC         D             FEDE      EDC(B-A)            # 3
+VII.7      BC         D             FEDE      EDCD                # 9
+VIII.1     GA         C             DC        BCAG                # 4
+VIII.2     GA         C             DC        ACDC                # 8
+VIII.5     GAC        C             DC        BCA(G-A)            # 14 (intonatie GAC, bij VIII.1/2 GA: controleren)
+#
+# Nog te noteren (Palmer noemt ze als optie, de noten ontbreken nog):
+# I.5 I.6 I.8 I.10 I.11 · III.2 III.5 III.6 · IV.1 IV.4 IV.5 IV.7 IV.11
+# V.1 V.2 · VI · VII.2 VII.5 VII.6 VII.8

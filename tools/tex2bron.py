@@ -14,7 +14,7 @@ voetnoten en kruisverwijzingen verdwijnen.  De pointering volgt de opgegeven too
   * \\gloria wordt de bijbelse doxologie Op. 5:13 (zoals in de andere psalmen).
 
 Gebruik:  python3 tools/tex2bron.py      (latex/psalmen.tex + latex/cantica.tex; pip install pyphen)
-De TONEN-tabel hieronder bevat per psalm: toon, intonatie, reciteertoon, mediatie, slot.
+De TONEN-tabel hieronder bevat per psalm de modus (bv. III.1); de noten staan in bronnen/modi.txt.
 """
 import os
 import re
@@ -26,19 +26,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import psalmpoint as pp  # noqa: E402
 
-# Sarum-psalter: psalm -> (toon, intonatie, reciteertoon, mediatie, slot)
-TONEN = {
-    1: ("I.4", "FG", "A", "GA", "GFGA"),
-    2: ("III.4", "GA", "C", "DCBC", "ACB"),
-    3: ("VII", "BC", "D", "FEDE", "EDC(B-A)"),
-    4: ("VIII.1", "GA", "C", "DC", "BCAG"),
-    5: ("II.2", "CD", "F", "GD", "(E-D)(F-E)CD"),
-    6: ("II.1", "CD", "F", "GF", "ECD"),
-    7: ("I.3", "FG", "A", "GA", "GFG(G-A-G)"),
-    8: ("VIII.2", "GA", "C", "DC", "ACDC"),
-    9: ("VII.7", "BC", "D", "FEDE", "EDCD"),
-    10: ("III.1", "GA", "C", "DCBC", "(C-B)(A-B)A(G-A)"),
-}
+# Sarum-psalter: psalm -> modus. De noten van elke modus staan centraal in
+# bronnen/modi.txt; de bronbestanden krijgen alleen 'toon: <modus>'.
+TONEN = {1: "I.4", 2: "III.4", 3: "VII.1", 4: "VIII.1", 5: "II.2",
+         6: "II.1", 7: "I.3", 8: "VIII.2", 9: "VII.7", 10: "III.1"}
 CHAPTER = {9: "9 (9–10)", 10: "10 (11)"}
 # Cantica (latex/cantica.tex): begin van de \alineatitel -> (bestand, naam, opschrift).
 # Zonder toon in CANTICA_TONEN: recto tono (alles op de reciteertoon).
@@ -47,7 +38,7 @@ CANTICA = {
     "Filippenzenhymne": ("ode-filippenzen", "Ode uit Filippenzen", "Filippenzen 2:6–11"),
     "De zaligsprekingen": ("zaligsprekingen", "Zaligsprekingen", "Matthaíos 5:3–12"),
 }
-CANTICA_TONEN = {}            # bestand -> (toon, intonatie, reciteertoon, mediatie, slot)
+CANTICA_TONEN = {}            # bestand -> modus (bv. "VIII.1"), zie bronnen/modi.txt
 RUBRIEK = {"diapsalma": "Diapsalma", "odediapsalma": "Ode van diapsalma"}
 DOXOLOGIE = [
     "Aan Hem die op de troon zit en aan het Lam",
@@ -290,12 +281,14 @@ def point_intro(text, k):
 
 
 def write_song(p, path, label, chapter, heading, tone, what):
-    """Schrijf een bronbestand.  tone = (toon, intonatie, reciteertoon, mediatie, slot)
+    """Schrijf een bronbestand.  tone = modus (bv. "III.1", noten uit bronnen/modi.txt)
     of None: recto tono, dan geen markeringen."""
     if tone:
-        name, intro, tenor, med, end = tone
-        head = [f"subtitle:      Toon {name}", f"intonation:    {intro}",
-                f"reciting note: {tenor}", f"mediation:     {med}", f"ending:        {end}"]
+        name = tone
+        mode = pp.load_modes(os.path.join(ROOT, "bronnen", "modi.txt"))[name]
+        intro, tenor = mode["intonation"], mode["reciting note"]
+        med, end = mode["mediation"], mode["ending"]
+        head = [f"toon:          {name}"]
         note = [f"# Omgezet uit {p['src']} met tools/tex2bron.py (Sarum-psalter).",
                 "# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.",
                 "# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)",

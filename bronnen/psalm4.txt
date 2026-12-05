@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       4
 psalmtitle:    Ten einde toe; een ode van Dauíd onder de psalmen.
 heading:       Toen Ik Hem aanriep
-subtitle:      Toon VIII.1
-intonation:    GA
-reciting note: C
-mediation:     DC
-ending:        BCAG
+toon:          VIII.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

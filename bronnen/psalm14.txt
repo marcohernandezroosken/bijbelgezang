@@ -2,11 +2,7 @@ label:         Psalm
 chapter:       14
 psalmtitle:    Een psalm van Dauíd.
 heading:       auto
-subtitle:      Toon VIII.5
-intonation:    GAC
-reciting note: C
-mediation:     DC
-ending:        BCA(G-A)
+toon:          VIII.5
 transpose:     G
 
 # |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
