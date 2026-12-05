@@ -21,37 +21,48 @@ INPUT FILE   (see psalm14.txt)
     heading_words: 5
     subtitle:    Toon VIII.5
     tenor:       C                (reciting note, default C)
-    intonation:  GAC              (first lines of the FIRST verse only)
+    intonation:  GAC              (first syllables of the FIRST verse only)
     intonation_each_verse: no     (yes = at the start of every verse)
+    mediation:   DC               (first half of each verse)
+    ending:      BCA(G-A)         (second half of each verse)
     tenor_on_line: yes
 
-    1. O |Heer, |wie |zal verblijven in Uw taber|na|kel?   => DC
-       En wie zal zich legeren in Uw |hei|li|ge |berg?     => BC(G-A)
+    1. O Heer, wie zal verblijven in Uw taber|na|kel?
+       En wie zal zich legeren in Uw |hei|li|ge |berg?
+    5. Zijn goud heeft Hij niet gegeven tegen |ren|te,
+       en Hij heeft geen geschenk ontvangen tegen |de |on|schul=di|ge.
 
-* A pipe '|' marks a syllable that carries a note: the text from the pipe to
-  the next pipe or space.  Write the pipe where the syllable begins, also in
-  the middle of a word (taber|na|kel).  The pipe is never printed.
-* The notes after '=>' are given, in order, to the LAST marked syllables of the
-  line.  A note equal to the tenor (C) is not drawn but does use up a syllable.
-  If the line has more marked syllables than notes, the first ones are plain
-  recitation.  (G-A) = several notes on ONE syllable (rising = podatus, falling
-  = clivis).  A letter is the nearest such note to the tenor; G' = octave up,
-  F, = octave down.
-* The intonation notes go to the FIRST marked syllables of the first line of
-  the verse (in the example above: Heer = G, wie = A, zal = C).
-* A line without notes after '=>' is plain recitation.
+* The tone is written ONCE, in the header; the text only says where it goes.
+  A separator starts a syllable that carries a note (the text up to the next
+  separator or space), also in the middle of a word (taber|na|kel):
+      |    the next note of the formula
+      =    the same note as the syllable before: the formula is lengthened
+           (schul=di: schul = A, di = A again)
+      ||   skip one note of the formula, then the next note
+  The separators are never printed.
+* The formula starts at the first separator of the half-line and runs left to
+  right.  When the text ends before the formula, its final notes are left out:
+  the abruptus is implicit ('|berg' gets only B C A, without (G-A)).
+* (G-A) = several notes on ONE syllable (rising = podatus, falling = clivis).
+  A letter is the nearest such note to the tenor; G' = octave up, F, = octave
+  down.  A note equal to the tenor is not drawn but does use up a syllable.
+* Within a verse the marked half-lines alternate, counted back from the last:
+  the last = ending, the one before = mediation (printed with a '*'), and so on.
+  A half-line without separators is plain recitation.
+* The intonation notes go to the FIRST syllables of the first verse, marked or
+  not (O = G, Heer = A, wie = C).  Separators inside the words of the
+  intonation only split them (Ge|luk|zalig with FG: Ge = F, luk = G).
 * A line starting with a number (or a reference such as "Op. 5:13") starts a
   new verse; the lines below it (without a number) are the next lines of the
   same verse.  Lines starting with # are comments.  The 2nd, 3rd ... line of a
   verse is indented a little.
 * A line starting with '~' is a rubric (e.g. '~ Diapsalma'): printed in italics
   after the verse above it, not sung.
-* Pauses inside a line:   *   = pause, the line goes on       (printed as †)
-                          †   = pause, followed by a new line  (printed as †,
-                                the new line keeps the same indentation)
-  Every mediation (first half of a verse) is followed by a printed '*'.
-  (a lone + is accepted in place of †).  Write them in the text and give each
-  part its own notes:   ... |werk|en * ... |hart   =>   DC * BCA
+* Pauses inside a half-line:  *  = pause, the line goes on       (printed as †)
+                              †  = pause, followed by a new line  (printed as †,
+                                   the new line keeps the same indentation)
+  (a lone + is accepted in place of †).  The formula goes on the part after the
+  last pause.  Every mediation is followed by a printed '*'.
 
 USAGE
 -----
@@ -93,6 +104,7 @@ DAGGER = "\u00a0†"            # pause inside a half-line + new display line
 MEDIANT = " *"                # after the mediation
 SYMS = (PAUSE, DAGGER, MEDIANT)
 SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
+SYLSEP = re.compile(r"(\|\||\||=)")   # syllable separators | = || ('||' first)
 
 # ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
 LONG, SHORT, TILT = 1.18, 0.74, 20     # semi-axes of the oval, tilt in degrees (slanted like engraved note heads)
@@ -311,7 +323,7 @@ def auto_pointing(text, formula):
     '=>'-style pointing string aligned to the segment's pauses (* / †)."""
     parts = SEP.split(text)
     segs, seps = parts[0::2], parts[1::2]
-    idx = next((k for k in range(len(segs) - 1, -1, -1) if "|" in segs[k]), None)
+    idx = next((k for k in range(len(segs) - 1, -1, -1) if SYLSEP.search(segs[k])), None)
     if idx is None:
         return ""
     pseg = ["" for _ in segs]
@@ -354,36 +366,27 @@ def parse_file(path):
             line = m.group(2)
         if not verses:
             verses.append({"number": None, "lines": []})
-        text, _, pointing = line.partition("=>")
-        verses[-1]["lines"].append([text.strip(), pointing.strip(), ln])
+        if "=>" in line:
+            raise ValueError(f"line {ln}: '=>' is no longer used: put the mediation and "
+                             f"ending in the header and point with | = ||")
+        verses[-1]["lines"].append([line.strip(), "", ln])
     if meta["reciting note"].strip():          # "reciting note:" is an alias for "tenor:"
         meta["tenor"] = meta["reciting note"]
     meta["tenor"] = (meta["tenor"].strip().upper() or "C")[0]
     if meta["tenor"] not in LETTERS:
         raise ValueError("tenor must be a letter A-G")
-    # A tone with a fixed mediation / ending: a half-line with marked (|) syllables
-    # but no explicit '=> ...' pointing gets the tone's formula automatically.  Within
-    # a verse the half-lines alternate: 1st = mediation, 2nd = ending, 3rd = mediation ...
-    # (no duplicated or podatus notes are added -- the formula is used exactly as given).
-    # Which lines are mediations (they get a '*' at the end)?  Explicitly pointed
-    # lines alternate ending/mediation counted back from the verse's last pointed line.
+    # The header's mediation / ending go on the marked (| = ||) half-lines.  Within a
+    # verse they alternate counted back from its last marked line: last = ending, the
+    # one before = mediation (it gets a printed '*'), and so on.  Unmarked lines are
+    # plain recitation.
     for v in verses:
-        pointed = [i for i, line in enumerate(v["lines"]) if line[1].strip()]
-        v["med"] = {i for k, i in enumerate(reversed(pointed)) if k % 2 == 1}
-    if meta["ending"] or meta["mediation"]:
-        for v in verses:
-            for i, line in enumerate(v["lines"]):
-                if line[1].strip():                       # explicit pointing wins
-                    continue
-                if "|" not in line[0]:                    # nothing marked -> plain recitation
-                    continue
-                formula = (meta["ending"] if i % 2 == 1 else meta["mediation"]) \
-                    or meta["ending"] or meta["mediation"]
-                line[1] = auto_pointing(line[0], formula)
-                if i % 2 == 0 and meta["mediation"]:
-                    v["med"].add(i)
-                else:
-                    v["med"].discard(i)
+        marked = [i for i, line in enumerate(v["lines"]) if SYLSEP.search(line[0])]
+        v["med"] = {i for k, i in enumerate(reversed(marked)) if k % 2 == 1}
+        for i in marked:
+            formula = (meta["mediation"] if i in v["med"] else meta["ending"]) \
+                or meta["ending"] or meta["mediation"]
+            if formula:
+                v["lines"][i][1] = auto_pointing(v["lines"][i][0], formula)
     if meta["intonation"]:
         for vi, v in enumerate(verses):
             if vi == 0 or yes(meta["intonation_each_verse"]):
@@ -393,36 +396,57 @@ def parse_file(path):
 
 def build_words(text, notes, intro, ln, raw=False):
     """-> list of words; word = list of (syllable_text, neume_or_None).
-    A '|' marks a syllable that carries a note: the piece of text from the pipe
-    to the next pipe or space.
-    * The intonation ('intro') runs over the FIRST syllables of the line, one
-      note per syllable, counting every syllable whether it is marked or not
-      (so 'O Heer wie' with GAC -> O=G, Heer=A, wie=C).  The reciting note (C)
-      draws nothing but still uses up its syllable.
-    * The ending/mediation ('notes') goes on the LAST marked syllables.
-    Marked syllables left over, and all unmarked text, are recitation."""
-    words, order, marked = [], [], []
+    A separator starts a new syllable (the piece of text up to the next separator
+    or space) and says how it is sung:
+        |   the next note of the formula
+        =   the SAME note as the syllable before (the formula is lengthened)
+        ||  skip one note of the formula, then the next note
+    * The intonation ('intro') runs over the FIRST syllables of the line, one note
+      per syllable, marked or not ('O Heer wie' with GAC -> O=G, Heer=A, wie=C);
+      separators inside the words of the intonation only split them.
+    * The mediation/ending ('notes') starts at the first separator after the
+      intonation and runs left to right.  When the text ends before the formula,
+      the remaining (final) notes are left out: the abruptus is implicit.
+    Unmarked text is recitation."""
+    words, order, marks = [], [], []
     for tok in text.split():
-        pieces = [(p, k > 0) for k, p in enumerate(tok.split("|")) if p]
+        parts = SYLSEP.split(tok)
+        pieces = [(parts[0], None)] if parts[0] else []
+        for k in range(1, len(parts), 2):
+            if parts[k + 1]:
+                pieces.append((parts[k + 1], parts[k]))
         if not pieces:
             continue
         wi = len(words)
         words.append([p for p, _ in pieces])
-        for si, (_, mk) in enumerate(pieces):
+        for si, (_, sep) in enumerate(pieces):
+            if sep:
+                marks.append((len(order), (wi, si), sep))
             order.append((wi, si))                    # every syllable, in order
-            if mk:
-                marked.append((wi, si))
     if len(intro) > len(order):
         raise ValueError(f"line {ln}: intonation has {len(intro)} notes but the line "
                          f"has only {len(order)} syllables")
-    if len(notes) > len(marked):
-        raise ValueError(f"line {ln}: {len(notes)} notes but only {len(marked)} "
-                         f"marked syllables (mark them with |)")
     assign = {}
     for k, nm in enumerate(intro):                     # intonation: first syllables
         assign[order[k]] = nm
-    for k, nm in enumerate(notes):                     # ending: last marked syllables
-        assign[marked[len(marked) - len(notes) + k]] = nm
+    if notes:
+        ni, prev = 0, None
+        intro_words = {order[k][0] for k in range(len(intro))}
+        for idx, pos, sep in marks:
+            if idx < len(intro) or pos[0] in intro_words:   # only splits an intonation word
+                continue
+            if sep == "=":
+                if prev is None:
+                    raise ValueError(f"line {ln}: '=' needs a note before it")
+                assign[pos] = [prev[-1]]
+                continue
+            if sep == "||":
+                ni += 1
+            if ni >= len(notes):
+                raise ValueError(f"line {ln}: more marked syllables than notes in the "
+                                 f"formula ({len(notes)}); use '=' to repeat a note")
+            assign[pos] = prev = notes[ni]
+            ni += 1
     def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
         a = assign.get(pos)
         return a if raw else clean(a, ln)

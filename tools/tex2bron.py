@@ -292,18 +292,20 @@ def write_psalm(p, outdir):
          f"transpose:     G",
          "",
          "# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).",
-         "# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule",
-         "# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.",
+         "# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.",
+         "# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)",
+         "# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)",
          ""]
     for vi, v in enumerate(p["verses"]):
         lines = []
         for i, (kind, text) in enumerate(v["halves"]):
             formula = med if kind in "ac" else end
-            auto = med if i % 2 == 0 else end
-            t = point_line(text, formula, tenor, f"psalm {n} vers {v['number']}")
-            if formula != auto:                # wijkt af van de automatische afwisseling
-                t += "   => " + pp.auto_pointing(t, formula).strip()
-            lines.append(t)
+            # psalmpoint telt de rollen van achteren: laatste halfregel = slot
+            auto = end if (len(v["halves"]) - 1 - i) % 2 == 0 else med
+            if formula != auto:
+                WARN.append(f"psalm {n} vers {v['number']}: halfregel {kind} krijgt in "
+                            f"psalmpoint de andere formule; controleer")
+            lines.append(point_line(text, formula, tenor, f"psalm {n} vers {v['number']}"))
         if vi == 0 and lines:
             lines[0] = point_intro(lines[0], len(pp.parse_notes(intro, tenor)))
         for i, t in enumerate(lines):

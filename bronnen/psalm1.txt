@@ -10,8 +10,9 @@ ending:        GFGA
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
-# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
+# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
+# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
 1. Ge|luk|zalig is de Man Die niet voortgegaan is in de raad van de oneerbie|di|gen,
    en in de weg van de zondaren niet gestaan heeft, † en op de zetel van de plagen niet |ge|ze|ten |heeft.

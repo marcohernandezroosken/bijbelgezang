@@ -10,8 +10,9 @@ ending:        ECD
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
-# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
+# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
+# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
 2. O Heer, bestraf Mij niet in Uw |woe|de,
    noch tuchtig Mij |in |Uw |toorn.

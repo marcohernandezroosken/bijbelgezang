@@ -10,8 +10,9 @@ ending:        (C-B)(A-B)A(G-A)
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot; de formule
-# staat op de laatste X lettergrepen, zonder noten te herhalen of weg te laten.
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
+# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
+# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
 1. Op de Heer heb Ik Mijn ver|trou|wen |ge|steld,
    hoe zullen Jullie tot Mijn ziel zeggen: † “Vlucht naar de bergen |als |een |mus|je”?

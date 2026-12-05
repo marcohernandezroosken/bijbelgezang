@@ -43,18 +43,24 @@ de meezing-versie is de hoofdvorm. `render_html`/enkel-`render_pdf` bestaan nog 
 Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt`.
 - `reciting note:` (= `tenor:`) de eigen reciteertoon van de toon; `transpose: G` voor alle psalmen.
 - `intonation:` noten op de EERSTE lettergrepen van vers 1.
-- `mediation:` / `ending:` de formules; `|` markeert de LAATSTE X lettergrepen van een
-  halfregel (X = aantal noten). Zonder `=> ...` worden mediatie/slot automatisch toegepast:
-  binnen een vers wisselen de halfregels af (even index = mediatie, oneven = slot),
-  zie `auto_pointing`. Expliciete `=> ...` heeft voorrang (zo blijft psalm14 ongewijzigd).
+- `mediation:` / `ending:` de formules, ALLEEN in de header (geen `=>` meer; geeft een fout).
+  In de tekst alleen scheidingstekens (nooit afgedrukt), ook midden in een woord:
+  `|` = volgende noot van de formule, `=` = zelfde noot als de vorige (verlenging),
+  `||` = sla een formulenoot over. De formule begint bij het eerste scheidingsteken van
+  de (laatste pauze-deel van de) halfregel en loopt van links naar rechts; houdt de tekst
+  eerder op, dan vallen de slotnoten weg (abruptus impliciet). Scheidingstekens in de
+  woorden van de intonatie splitsen alleen (`Ge|luk|zalig`).
+  Rollen binnen een vers van ACHTEREN geteld: laatste gemarkeerde regel = slot, de regel
+  ervoor = mediatie (krijgt `*`), enz. Ongemarkeerde regels = recitatie (psalm14 v.3/4).
 - `*` = pauze in de regel, `†` = extra pauze + nieuwe regel.
 - `~ Diapsalma` = rubriek (cursief na het vers erboven, niet gezongen).
 - Staff/formule bovenaan komt uit `mediation:`/`ending:` in de header als die er staan.
 
 ## Psalm 1–10 (uit LaTeX)
 Tekst letterlijk uit `latex/psalmen.tex` (geen vertaalwijzigingen). Pointering volgens de
-Sarum-keuzes van de gebruiker: chanta/chantc = mediatie, chantb/chantd = slot, formule op
-de LAATSTE X lettergrepen (X = aantal neumen), nooit noten herhaald of weggelaten.
+Sarum-keuzes van de gebruiker: chanta/chantc = mediatie, chantb/chantd = slot; tex2bron
+markeert de laatste X lettergrepen (X = aantal neumen) met `|`, dus precies één noot per
+lettergreep; `=`/`||` voegt de gebruiker zelf toe waar nodig.
 `\chantpauze` = `*`, met `\chantparlong/short` = `†`; `\gloria` -> doxologie Op. 5:13.
 Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10.txt!).
 
