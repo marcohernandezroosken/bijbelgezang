@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       97 (98)
-psalmtitle:    Een psalm van David.
+psalmtitle:    Een psalm van Dauíd.
 heading:       auto
 subtitle:      Recto tono
 reciting note: C

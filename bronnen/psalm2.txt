@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       2
 psalmtitle:    
-heading:       Waarom hebben de natiën gebriest
+heading:       Waarom hebben de natiën gebriesd
 subtitle:      Toon III.4
 intonation:    GA
 reciting note: C
@@ -14,7 +14,7 @@ transpose:     G
 # |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
 # || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
-1. Waar|om hebben de na|ti|ën |ge|briest,
+1. Waar|om hebben de na|ti|ën |ge|briesd,
    en hebben de volken zich toegewijd aan ij|del|he|den?
 
 2. De koningen van het land hebben |zich |op|ge|steld,
@@ -30,11 +30,11 @@ transpose:     G
 5. Dan zal Hij tot hen spre|ken |in |Zijn |toorn,
    en in Zijn woede zal Hij hen ver|ont|rus|ten:
 
-6. “Ik echter ben door Hem aangesteld tot Koning † op Sion, Zijn |Hei|li|ge |berg,
+6. “Ik echter ben door Hem aangesteld tot Koning † op Sion, Zijn |hei|li|ge |berg,
    verkondigende het besluit |van |de |Heer:
 
 7. de Heer heeft |tot |Mij |ge|zegd:
-   ‘U bent Mijn Zoon; † vandaag heb ik U |voort|ge|bracht.
+   ‘U bent Mijn Zoon; † vandaag heb Ik U |voort|ge|bracht.
 
 8. Vraag het van Mij, en Ik zal U de natiën geven |tot |Uw |erf|deel,
    en de einden van het land tot Uw |be|zit|ting.
@@ -49,7 +49,7 @@ transpose:     G
    en verheug u |met |be|ving.
 
 12. Grijp de tucht aan, * zodat de Heer |niet |toor|nig |wordt,
-   en Jullie vergaan van de rechtvaardige weg, † wanneer Zijn toorn wel|dra |ont|brandt.
+   en ulieden vergaan van de rechtvaardige weg, † wanneer Zijn toorn wel|dra |ont|brandt.
    Gelukza|lig |zijn |al|len,
    die hun vertrouwen op Hem ge|steld |heb|ben!
 

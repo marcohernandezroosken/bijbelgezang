@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       3
-psalmtitle:    Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalom.
+psalmtitle:    Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalóm.
 heading:       O Heer, waarom zijn zij vermenigvuldigd
 subtitle:      Toon VII
 intonation:    BC
@@ -24,12 +24,12 @@ transpose:     G
 4. Maar U, o Heer, bent Mijn |On|der|steu|ner;
    Mijn Eer en Degene die |Mijn |hoofd |op|heft.
 
-5. Met Mijn stem riep ik |uit |tot |de |Heer,
-   en Hij verhoorde Mij van Zijn |Hei|li|ge |berg.
+5. Met Mijn stem riep Ik |uit |tot |de |Heer,
+   en Hij verhoorde Mij van Zijn |hei|li|ge |berg.
 ~ Diapsalma
 
 6. Ik |lag |neer |en |sliep;
-   Ik ontwaakte want de Heer zal Mij |on|der|steu|nen.
+   Ik ontwaakte, want de Heer zal Mij |on|der|steu|nen.
 
 7. Ik zal niet vrezen voor tienduizen|den |van |het |volk,
    die zich rondom tegen |Mij |op|stel|len.

@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       39 (40)
-psalmtitle:    Ten einde toe: een psalm van David.
+psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       auto
 subtitle:      Recto tono
 reciting note: C
@@ -68,7 +68,7 @@ transpose:     G
    die van Mij zeggen: “Goed, goed!”
 
 17. Laten zij zich allen verheugen en vrolijk zijn,
-   die Uw naam zoeken, o Heere,
+   die Uw Naam zoeken, o Heere,
    en laten zij die Uw redding liefhebben voortdurend zeggen:
    “Moge de Heere groot gemaakt worden.”
 

@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       7
-psalmtitle:    Een psalm van Dauíd, die hij zong tot de Heer vanwege de woorden van Choúsi, de zoon van Ieminí.
+psalmtitle:    Een psalm van Dauíd, die hij zong tot de Heer vanwege de woorden van Choúsi, de zoon van Iemení.
 heading:       O Heer, Mijn God, op U heb ik gehoopt
 subtitle:      Toon I.3
 intonation:    FG
@@ -27,9 +27,9 @@ transpose:     G
    laat Mij dan leeghandig vallen vanwege |Mijn |vij|an|den;
 
 5. laat de vijand Mijn ziel dan achtervolgen en |van|gen,
-   en Mijn leven vertrappen op de aarde, † en Mij eer zich doen lege|ren |in |het |stof.
+   en Mijn leven vertrappen op de aarde, † en Mijn eer zich doen lege|ren |in |het |stof.
 
-6. Sta op, o Heer, in Uw toorn; † wordt verhoogd binnen de grenzen van Mijn vij|an|den,
+6. Sta op, o Heer, in Uw toorn; † word verhoogd binnen de grenzen van Mijn vij|an|den,
    naar de verordening, die U |be|vo|len |heeft,
 
 7. en de vergadering van de volken zal U om|rin|gen,
@@ -47,7 +47,7 @@ transpose:     G
 11. De Heer is een rechtvaardige, sterke en geduldige |Rech|ter,
    Die niet elke |dag |toorn |be|zoekt.
 
-12. Als Jullie niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
+12. Als ulieden niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
    Hij heeft Zijn boog gespannen en |het |voor|be|reid,
 
 13. en heeft daarin de middelen van de dood voor|be|reid;
@@ -63,7 +63,7 @@ transpose:     G
    en zijn onrechtvaardigheid zal neerkomen op zijn |ei|gen |sche|del!
 
 17. Ik zal de Heer openlijk belijden naar Zijn rechtvaar|dig|heid,
-   en zal psalmzingen voor de naam van de Heer, de |Al|ler|hoog|ste!
+   en zal psalmzingen voor de Naam van de Heer, de |Al|ler|hoog|ste!
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
    zij de ze|gen |en |de |eer

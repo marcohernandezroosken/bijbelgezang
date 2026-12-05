@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       4
 psalmtitle:    Ten einde toe; een ode van Dauíd onder de psalmen.
-heading:       Toen ik Hem aanriep
+heading:       Toen Ik Hem aanriep
 subtitle:      Toon VIII.1
 intonation:    GA
 reciting note: C
@@ -14,11 +14,11 @@ transpose:     G
 # |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
 # || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
-2. Toen ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid |naar |Mij.
+2. Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid |naar |Mij.
    In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister |naar |Mijn |ge|bed.
 
-3. O zonen van mensen, hoe lang zullen Jullie traag van |hart |zijn?
-   Waarom hebben Jullie de ijdelheid lief, † en zoeken ulie|den |de |leu|gen?
+3. O zonen van de mensen, hoe lang zullen ulieden traag van |hart |zijn?
+   Waarom hebben ulieden de ijdelheid lief, † en zoeken ulie|den |de |leu|gen?
 ~ Diapsalma
 
 4. Weet ook, dat de Heer Zijn Vrome wonderlijk ge|maakt |heeft;
@@ -37,7 +37,7 @@ transpose:     G
 8. U heeft vrolijkheid in Mijn hart ge|ge|ven;
    Vanaf de tijd van hun graan, wijn en olie † zijn zij ver|me|nig|vul|digd.
 
-9. In vrede zal ik tesamen neerliggen en |sla|pen,
+9. In vrede zal Ik tezamen neerliggen en |sla|pen,
    want U, o Heer, alleen heeft Mij op hoop |doen |le|ge|ren.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam

@@ -45,7 +45,7 @@ CHAPTER = {9: "9 (9–10)", 10: "10 (11)"}
 CANTICA = {
     "Kolossenzenhymne": ("ode-kolossenzen", "Ode uit Kolossenzen", "Kolossenzen 1:15–20"),
     "Filippenzenhymne": ("ode-filippenzen", "Ode uit Filippenzen", "Filippenzen 2:6–11"),
-    "De zaligsprekingen": ("zaligsprekingen", "Zaligsprekingen", "Matthaios 5:3–12"),
+    "De zaligsprekingen": ("zaligsprekingen", "Zaligsprekingen", "Matthaíos 5:3–12"),
 }
 CANTICA_TONEN = {}            # bestand -> (toon, intonatie, reciteertoon, mediatie, slot)
 RUBRIEK = {"diapsalma": "Diapsalma", "odediapsalma": "Ode van diapsalma"}
@@ -118,6 +118,7 @@ def unwrap_macro(t, name, sep=""):
 
 def clean(t):
     t = t.replace("\\&", "&")
+    t = t.replace("``", "“").replace("''", "”")                # LaTeX-aanhalingstekens
     t = re.sub(r"\\chant[abcd]\{.*", "", t, flags=re.S)        # geneste halfregel: apart
     for mac in ("bfootnote", "footnoteV", "footnote", "ntrefb", "ntref"):
         t = drop_macro(t, mac)
