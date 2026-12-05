@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       7
 psalmtitle:    Een psalm van Dauíd, die hij zong tot de Heer vanwege de woorden van Choúsi, de zoon van Iemení.
-heading:       O Heer, Mijn God, op U heb ik gehoopt
+heading:       O Heer, Mijn God, op U heb Ik gehoopt
 subtitle:      Toon I.3
 intonation:    FG
 reciting note: A
@@ -39,7 +39,7 @@ transpose:     G
    naar Mijn rechtvaardigheid en naar Mijn |on|schuld |in |Mij.
 
 9. O, laat het kwaad van de zondaars toch voleindigd |wor|den,
-   en dan zult U de rechtvaardige richten, † o God, die harten en |nie|ren |door|zoekt.
+   en dan zult U de rechtvaardige richten, † o God, Die harten en |nie|ren |door|zoekt.
 
 10. Rechtvaardig is Mijn hulp van|uit |God,
    Die de oprech|ten |van |hart |redt.
@@ -48,7 +48,7 @@ transpose:     G
    Die niet elke |dag |toorn |be|zoekt.
 
 12. Als ulieden niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
-   Hij heeft Zijn boog gespannen en |het |voor|be|reid,
+   Hij heeft Zijn boog gespannen en |hem |voor|be|reid,
 
 13. en heeft daarin de middelen van de dood voor|be|reid;
    Zijn pijlen heeft Hij gesmeed voor |de |bran|den|den.

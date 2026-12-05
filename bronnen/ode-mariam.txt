@@ -9,10 +9,10 @@ transpose:     G
 # Nog geen toon: recto tono.  Toon later toevoegen: intonation / mediation / ending in
 # de header en de halfregels markeren met | = || (zie psalm14.txt).
 
-46. “Mijn ziel maakt de Heere groot,
+46. “Mijn ziel maakt de Heer groot,
 47. en mijn geest heeft zich verheugd in God mijn Redder,
 
-48. omdat Hij de nederigheid van zijn slavin heeft aangezien;
+48. omdat Hij de nederigheid van Zijn slavin heeft aangezien;
    want, zie, van nu aan zullen alle geslachten mij zalig spreken,
 
 49. want de Machtige heeft grote dingen aan mij gedaan,
