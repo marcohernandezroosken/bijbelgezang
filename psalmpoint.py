@@ -1468,7 +1468,7 @@ def html_line_sing(words, st, meta, ctr):
             if s == MEDIANT:                          # just a sign; the line's breath follows
                 inner.append('<span class="pause">&nbsp;*</span>')
             elif s in SYMS:
-                inner.append(add(s, None, 1.0, "syl rest")
+                inner.append(add(s, None, 1.4, "syl rest")
                              + f'<span class="pause">&nbsp;{s[-1]}</span></span>')
             elif rn is not None:                      # a pointed note (mediation / ending)
                 drawn = rn if any(x != 0 for x in rn) else None    # don't draw an oval for the tenor
@@ -1672,7 +1672,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
             num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
             html, entries = html_line_sing(words, st, meta, ctr)
             seq.extend(entries)
-            seq.append([-1, None, 1.6])            # a breath at the end of each line
+            seq.append([-1, None, 2.2])            # a breath at the end of each line
             halves.append(f'<span class="{cls}">{num}{html}</span>')
         vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')

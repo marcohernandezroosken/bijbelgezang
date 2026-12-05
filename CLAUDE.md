@@ -111,7 +111,7 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 - **Timing** (`html_line_sing`): recitatie via `syllable_beats` (medeklinker-gewogen,
   basis 0,55 — medeklinkerrijke lettergrepen als "bloedverwant" duren langer); gemarkeerde
   noot = 1,0 tel per noot (podatus dus 2 tellen); slothoud = 2,6 (enkel) / 3,4 (podatus);
-  ademhaling na elke regel = 1,6 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
+  ademhaling na elke regel = 2,2 tel; rust bij een †-teken = 1,4 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
   niet vóór een ademhaling; nog steeds losse tonen per noot (geen glijdende oscillator). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
