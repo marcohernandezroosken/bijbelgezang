@@ -1470,7 +1470,21 @@ def html_line_sing(words, st, meta, ctr):
     return " ".join(html), entries
 
 
+def site_footer():
+    """The licence notice + feedback link at the bottom of every page (also used by build.py)."""
+    return ('<footer class="site-foot">'
+            '<p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik '
+            'onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, '
+            'met naamsvermelding.</p>'
+            '<p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p>'
+            '</footer>')
+
+
 SING_CSS = """
+.site-foot{margin:3em 0 1em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
 .pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
 main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
@@ -1646,7 +1660,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
-           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav)
+           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + site_footer()
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)

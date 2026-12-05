@@ -68,7 +68,10 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tools a{display:inline-block;color:var(--accent);text-decoration:none;border:1px solid var(--accent);
  border-radius:999px;padding:.35em 1.2em;font-size:.9em}
 .tools a:hover{background:var(--accent);color:#fff}
-footer{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
 """
 
 
@@ -173,6 +176,7 @@ def write_index(available):
   <ul class="odes">
 {odes_html}
   </ul>
+  {pp.site_footer()}
 </div>
 </body>
 </html>
