@@ -93,7 +93,9 @@ De TOONKEUZE per psalm voor 1–15 is van de gebruiker zelf: niet aanpassen.
 `alternatief:` = Palmers andere optie(s), tussen haakjes op de pagina; kiest de gebruiker een
 toon die Palmer niet noemt, dan `alternatief: Palmer: II.1 of VIII.2` (psalm 5).
 Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze;
-psalm 39 en de oden zijn nog recto tono (Palmer onleesbaar / geen suggestie).
+psalm 39 is nog recto tono (Palmer onleesbaar). Oden (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
+Zacharías II.1, Sumeón III.1, Filippenzen VI, Kolossenzen I.4, Zaligsprekingen I.1
+(cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
@@ -110,7 +112,9 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
   noot = 1,0 tel; slothoud = 2,0 (enkel) / 2,6 (podatus). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
-- **Meezing-speler** (`SING_JS`/`SING_CSS`): bediening is *sticky* (altijd kunnen pauzeren);
+- **Meezing-speler** (`SING_JS`/`SING_CSS`): tonen worden steeds ~8 s vooruit ingepland
+  (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange
+  psalm (104) startte anders duizenden oscillatoren en bleef op mobiel stil. Bediening is *sticky* (altijd kunnen pauzeren);
   pauze/hervatten bewaart de plek (`curIdx`); klik op een lettergreep om te springen;
   tempo (slider 1–7 met uitlezing `x/7`) en toonhoogte passen tijdens het zingen live toe;
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd).

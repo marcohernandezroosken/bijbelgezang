@@ -2,33 +2,33 @@ label:         Ode uit Filippenzen
 chapter:       
 psalmtitle:    
 heading:       Filippenzen 2:6–11
-subtitle:      Recto tono
-reciting note: C
+toon:          VI
 transpose:     G
 
-# Omgezet uit latex/cantica.tex met tools/tex2bron.py.  Nog geen toon: recto tono.
-# Toon later toevoegen: intonation / mediation / ending in de header en de
-# halfregels markeren met | = || (zie psalm14.txt).
+# Omgezet uit latex/cantica.tex met tools/tex2bron.py (Sarum-psalter).
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
+# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
+# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
-6. Hij, Die in de gestaltenis van God zijnde,
-   het niet beschouwd heeft als iets om vast te grijpen, * om aan God gelijk te zijn,
+6. Hij, Die in de gestaltenis van God |zijn|de,
+   het niet beschouwd heeft als iets om vast te grijpen, * om aan God |ge|lijk |te |zijn,
 
-7. maar Zichzelf heeft ontledigd, * de gestaltenis van een slaaf aannemende,
-   gemaakt wordende in de gelijkenis van de mensen,
+7. maar Zichzelf heeft ontledigd, * de gestaltenis van een slaaf aanne|men|de,
+   gemaakt wordende in de gelijkenis |van |de |men|sen,
 
-8. en gevonden in de gedaante van een mens, * Zichzelf heeft vernederd,
-   gehoorzaam wordende tot aan de dood, * ja, de dood van het kruis.
+8. en gevonden in de gedaante van een mens, * Zichzelf heeft ver|ne|derd,
+   gehoorzaam wordende tot aan de dood, * ja, de |dood |van |het |kruis.
 
-9. Daarom heeft God Hem ook uitermate verhoogd,
-   en Hem een Naam gegeven, die boven elke naam is,
+9. Daarom heeft God Hem ook uitermate |ver|hoogd,
+   en Hem een Naam gegeven, die boven |el|ke |naam |is,
 
-10. opdat in de Naam van Iesóus elke knie zich buigen zou:
-   van degenen, die in de hemel, en die op het land, * en die onder het land zijn;
+10. opdat in de Naam van Iesóus elke knie zich bui|gen |zou:
+   van degenen, die in de hemel, en die op het land, * en die on|der |het |land |zijn;
 
-11. en iedere tong zou belijden: * “Iesóus de Gezalfde is Heer”,
-   tot de glorie van God de Vader.
+11. en iedere tong zou belijden: * “Iesóus de Gezalfde |is |Heer”,
+   tot de glorie van |God |de |Va|der.
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen van de eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!

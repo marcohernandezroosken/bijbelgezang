@@ -2,41 +2,40 @@ label:         Ode van Mariám
 chapter:       
 psalmtitle:    En Mariám zei:
 heading:       Lukas 1:46–55
-subtitle:      Recto tono
-reciting note: C
+toon:          VIII.1
 transpose:     G
 
-# Nog geen toon: recto tono.  Toon later toevoegen: intonation / mediation / ending in
-# de header en de halfregels markeren met | = || (zie psalm14.txt).
+# Modus VIII.1. Pointering mechanisch gezet met tools/punteer.py
+# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
 
 46. “Mijn ziel maakt de Heer groot,
 47. en mijn geest heeft zich verheugd in God mijn Redder,
 
-48. omdat Hij de nederigheid van Zijn slavin heeft aangezien;
-   want, zie, van nu aan zullen alle geslachten mij zalig spreken,
+48. omdat Hij de nederigheid van Zijn slavin heeft aan|ge|zien;
+   want, zie, van nu aan zullen alle geslachten mij |za|lig |spre|ken,
 
-49. want de Machtige heeft grote dingen aan mij gedaan,
-   en heilig is Zijn Naam,
+49. want de Machtige heeft grote dingen aan mij |ge|daan,
+   en hei|lig |is |Zijn |Naam,
 
-50. en Zijn genade is van geslacht tot geslacht
-   over degenen, die Hem vrezen.
+50. en Zijn genade is van geslacht tot |ge|slacht
+   over degenen, |die |Hem |vre|zen.
 
-51. Hij heeft een machtige daad verricht door Zijn arm;
-   Hij heeft de hoogmoedigen verstrooid in de gedachten van hun harten.
+51. Hij heeft een machtige daad verricht door |Zijn |arm;
+   Hij heeft de hoogmoedigen verstrooid in de gedachten |van |hun |har|ten.
 
-52. Hij heeft machtigen van de tronen afgetrokken,
-   en nederigen heeft Hij verhoogd.
+52. Hij heeft machtigen van de tronen afge|trok|ken,
+   en nederigen |heeft |Hij |ver|hoogd.
 
-53. Hongerigen heeft Hij vervuld met goede dingen,
-   en rijken heeft Hij leeghandig weggezonden.
+53. Hongerigen heeft Hij vervuld met goede |din|gen,
+   en rijken heeft Hij leeghandig |weg|ge|zon|den.
 
-54. Hij heeft Israël, Zijn dienaar, ondersteund,
-   om Zijn genade te gedenken.
+54. Hij heeft Israël, Zijn dienaar, on|der|steund,
+   om Zijn genade |te |ge|den|ken.
 
-55. Zoals Hij gesproken heeft tot onze vaderen:
-   tot Abraám, en zijn zaad tot in eeuwigheid.”
+55. Zoals Hij gesproken heeft tot onze va|de|ren:
+   tot Abraám, en zijn zaad tot |in |eeu|wig|heid.”
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen van de eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!

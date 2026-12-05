@@ -2,53 +2,53 @@ label:         Ode van Zacharías
 chapter:       
 psalmtitle:    En Zacharías, zijn vader, werd vervuld met de Heilige Geest en profeteerde, zeggende:
 heading:       Lukas 1:68–79
-subtitle:      Recto tono
-reciting note: C
+toon:          II.1
 transpose:     G
 
-# Nog geen toon: recto tono.  Toon later toevoegen: intonation / mediation / ending in
-# de header en de halfregels markeren met | = || (zie psalm14.txt).
+# Modus II.1. Pointering mechanisch gezet met tools/punteer.py
+# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
+
 # Een regel die eindigt op † loopt door in de volgende (zelfde halfregel).
 
 68. “Gezegend zij de Heer, de God van Israël, †
-   want Hij heeft ons bezocht,
-   en loskoping teweeggebracht voor Zijn volk,
+   want Hij heeft ons |be|zocht,
+   en loskoping teweeggebracht |voor |Zijn |volk,
 
-69. en Hij heeft een hoorn van redding opgeheven
-   in het huis van Dauíd, Zijn dienaar,
+69. en Hij heeft een hoorn van redding opge|he|ven
+   in het huis van Dauíd, |Zijn |die|naar,
 
-70. zoals Hij gesproken heeft tot Zijn heilige profeten,
-   die er vanaf de eeuwigheid geweest zijn:
+70. zoals Hij gesproken heeft tot Zijn heilige pro|fe|ten,
+   die er vanaf de eeuwigheid |ge|weest |zijn:
 
-71. redding van onze vijanden,
-   en uit de hand van allen die ons haten,
+71. redding van onze vij|an|den,
+   en uit de hand van allen die |ons |ha|ten,
 
-72. om genade te betonen aan onze vaderen,
-   en om Zijn heilig testament te gedenken;
+72. om genade te betonen aan onze va|de|ren,
+   en om Zijn heilig testament te |ge|den|ken;
 
-73. de eed die Hij gezworen heeft
-   aan Abraám, onze vader;
+73. de eed die Hij gezwo|ren |heeft
+   aan Abraám, on|ze |va|der;
    om ons te geven dat wij, †
 
-74. gered zijnde uit de hand van onze vijanden,
-   Hem zouden dienen zonder vreze,
+74. gered zijnde uit de hand van onze vij|an|den,
+   Hem zouden dienen zon|der |vre|ze,
 
-75. met heiligheid en rechtvaardigheid voor Hem,
-   al de dagen van ons leven.
+75. met heiligheid en rechtvaardigheid |voor |Hem,
+   al de dagen van |ons |le|ven.
 
-76. En u nu, kindertje, zult een profeet van de Allerhoogste genoemd worden;
-   u zult voor Hem uitgaan om Zijn wegen voor te bereiden,
+76. En u nu, kindertje, zult een profeet van de Allerhoogste genoemd |wor|den;
+   u zult voor Hem uitgaan om Zijn wegen voor te |be|rei|den,
 
-77. om kennis van de redding te schenken aan Zijn volk,
-   in de vergeving van hun zonden,
+77. om kennis van de redding te schenken aan |Zijn |volk,
+   in de vergeving van |hun |zon|den,
 
-78. door het genadige medelijden van onze God,
-   waarin ons de Zonsopgang uit de hoogte heeft bezocht;
+78. door het genadige medelijden van on|ze |God,
+   waarin ons de Zonsopgang uit de hoogte |heeft |be|zocht;
 
-79. om te schijnen op hen die gezeten zijn in de duisternis en de schaduw van de dood;
-   om onze voeten te richten in de weg van de vrede.”
+79. om te schijnen op hen die gezeten zijn in de duisternis en de schaduw van |de |dood;
+   om onze voeten te richten in de weg van |de |vre|de.”
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen van de eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen van de eeu|wen. |A|men!

@@ -9,7 +9,8 @@ Gebruik:  python3 tools/punteer.py bronnen/psalm16.txt III.5 [VII.7]
 * Elke halfregel krijgt de formule op de LAATSTE X lettergrepen (X = aantal noten), zoals
   tools/tex2bron.py dat doet: mechanisch, zonder op de klemtoon te letten.
 * Een regel die eindigt op * of † loopt door in de volgende (samen één halfregel).
-* Per vers wisselen mediatie en slot af. Heeft een vers een oneven aantal halfregels,
+* Per vers wisselen mediatie en slot af (eindigt een vers op een pauze, dan telt het
+  volgende vers mee, bv. Luk. 1:73/74). Heeft een vers een oneven aantal halfregels,
   dan blijft de EERSTE ongemarkeerd (recitatie, als een flexa), zodat elk vers op een
   slot eindigt.
 * De intonatie komt op de eerste lettergrepen van vers 1.
@@ -70,9 +71,19 @@ def punteer(path, name, alt=""):
             cur.append([i, ind, line.strip()])
 
     warn = []
-    for vi, v in enumerate(verses):
+    # verzen die op een pauze eindigen lopen door in het volgende vers (Luk. 1:73/74):
+    # die vormen samen één reeks halfregels
+    runs, run = [], []
+    for v in verses:
+        run.append(v)
+        if not pp.TRAIL_PAUSE.search(v[-1][2]):
+            runs.append(run)
+            run = []
+    if run:
+        runs.append(run)
+    for run in runs:
         groups, g = [], []
-        for item in v:                        # halfregels: regel op * of † loopt door
+        for item in (it for v in run for it in v):   # halfregels: regel op * of † loopt door
             g.append(item)
             if not pp.TRAIL_PAUSE.search(item[2]):
                 groups.append(g)
@@ -84,18 +95,22 @@ def punteer(path, name, alt=""):
             last = grp[-1]
             formula = med if gi % 2 == 0 else end
             last[2] = tb.point_line(last[2], formula, tenor, f"{os.path.basename(path)} {last[1].strip()}")
-        if vi == 0:
-            first = v[0]
-            if pp.SYLSEP.search(first[2]) is None:   # recitatie- of doorloopregel
-                warn.append("vers 1 begint met een ongemarkeerde regel: intonatie zonder splitsing")
-            else:
-                first[2] = tb.point_intro(first[2], len(pp.parse_notes(intro, tenor)))
+    if verses:
+        first = verses[0][0]
+        if pp.SYLSEP.search(first[2]) is None:   # recitatie- of doorloopregel
+            warn.append("vers 1 begint met een ongemarkeerde regel: intonatie zonder splitsing")
+        else:
+            first[2] = tb.point_intro(first[2], len(pp.parse_notes(intro, tenor)))
+    for v in verses:
         for i, pre, text in v:
             body[i] = pre + text
 
     # het oude 'recto tono'-commentaar vervangen
-    body = [b for b in body if not b.startswith("# Recto tono")]
-    note = (f"# Modus {name} uit de Sarum-psalter (Palmer)"
+    body = [b for b in body if not b.startswith("# Recto tono")
+            and not b.startswith("# Nog geen toon") and not b.startswith("# de header en de halfregels")
+            and not b.startswith("# Omgezet uit latex/cantica.tex")
+            and not b.startswith("# Toon later toevoegen") and not b.startswith("# halfregels markeren")]
+    note = (f"# Modus {name}" + (" uit de Sarum-psalter (Palmer)" if path.split(os.sep)[-1].startswith("psalm") else "")
             + (f"; tweede keuze {alt}" if alt else "")
             + ". Pointering mechanisch gezet met tools/punteer.py\n"
             "# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.")

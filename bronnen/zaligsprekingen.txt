@@ -2,45 +2,45 @@ label:         Zaligsprekingen
 chapter:       
 psalmtitle:    
 heading:       Matthaíos 5:3–12
-subtitle:      Recto tono
-reciting note: C
+toon:          I.1
 transpose:     G
 
-# Omgezet uit latex/cantica.tex met tools/tex2bron.py.  Nog geen toon: recto tono.
-# Toon later toevoegen: intonation / mediation / ending in de header en de
-# halfregels markeren met | = || (zie psalm14.txt).
+# Omgezet uit latex/cantica.tex met tools/tex2bron.py (Sarum-psalter).
+# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
+# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
+# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
-3. Gelukzalig zijn de armen van geest,
-   want van hen is het koninkrijk van de hemelen.
+3. Ge|luk|zalig zijn de armen |van |geest,
+   want van hen is het koninkrijk van |de |he|me|len.
 
-4. Gelukzalig zijn zij die treuren,
-   want zij zullen getroost worden.
+4. Gelukzalig zijn zij die |treu|ren,
+   want zij zullen |ge|troost |wor|den.
 
-5. Gelukzalig zijn de zachtmoedigen,
-   want zij zullen het land beërven.
+5. Gelukzalig zijn de zachtmoe|di|gen,
+   want zij zullen het |land |be|ër|ven.
 
-6. Gelukzalig zijn zij die hongeren en dorsten naar rechtvaardigheid,
-   want zij zullen verzadigd worden.
+6. Gelukzalig zijn zij die hongeren en dorsten naar rechtvaar|dig|heid,
+   want zij zullen ver|za|digd |wor|den.
 
-7. Gelukzalig zijn de genadigen,
-   want zij zullen genade ontvangen.
+7. Gelukzalig zijn de gena|di|gen,
+   want zij zullen gena|de |ont|van|gen.
 
-8. Gelukzalig zijn de reinen van hart,
-   want zij zullen God zien.
+8. Gelukzalig zijn de reinen |van |hart,
+   want zij |zul|len |God |zien.
 
-9. Gelukzalig zijn de vredestichters,
-   want zij zullen kinderen van God genoemd worden.
+9. Gelukzalig zijn de vrede|stich|ters,
+   want zij zullen kinderen van God |ge|noemd |wor|den.
 
-10. Gelukzalig zijn zij die vervolgd worden omwille van de rechtvaardigheid,
-   want van hen is het koninkrijk van de hemelen.
+10. Gelukzalig zijn zij die vervolgd worden omwille van de rechtvaar|dig|heid,
+   want van hen is het koninkrijk van |de |he|me|len.
 
-11. Gelukzalig zijn ulieden, wanneer zij ulieden verwijten en vervolgen
-   en allerlei kwaad tegen ulieden spreken omwille van Mij.
+11. Gelukzalig zijn ulieden, wanneer zij ulieden verwijten en ver|vol|gen
+   en allerlei kwaad tegen ulieden spreken om|wil|le |van |Mij.
 
-12. Verblijd u en verheug u,
-   want zo hebben zij ook de profeten vervolgd * die er voor ulieden waren.
+12. Verblijd u en ver|heug |u,
+   want zo hebben zij ook de profeten vervolgd * die er voor u|lie|den |wa|ren.
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen van de eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!
