@@ -2,80 +2,81 @@ label:         Psalm
 chapter:       33 (34)
 psalmtitle:    Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
 heading:       auto
-subtitle:      Recto tono
-reciting note: C
+toon:          V.2
+alternatief:   VIII.1
 transpose:     G
 
-# Recto tono (geen toon aangegeven).  Tekst letterlijk van de vertaler.
+# Modus V.2 uit de Sarum-psalter (Palmer); tweede keuze VIII.1. Pointering mechanisch gezet met tools/punteer.py
+# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
 
-2. Ik zal de Heer zegenen te allen tijde;
-   Zijn lof zal voortdurend in Mijn mond zijn.
+2. Ik zal de Heer zegenen te allen |tij|de;
+   Zijn lof zal voortdurend |in |Mijn |mond |zijn.
 
-3. Mijn ziel zal zich beroemen in de Heer;
-   laat de zachtmoedigen het horen en zich verblijden!
+3. Mijn ziel zal zich beroemen in |de |Heer;
+   laat de zachtmoedigen het horen en |zich |ver|blij|den!
 
-4. Maak de Heer met Mij groot,
-   en laat ons Zijn Naam samen verhogen.
+4. Maak de Heer met |Mij |groot,
+   en laat ons Zijn Naam sa|men |ver|ho|gen.
 
-5. Ik zocht de Heer ijverig, en Hij luisterde naar Mij,
-   en verloste Mij uit al Mijn bijwonerschappen.
+5. Ik zocht de Heer ijverig, en Hij luisterde |naar |Mij,
+   en verloste Mij uit al Mijn bij|wo|ner|schap|pen.
 
-6. Nader tot Hem en word verlicht,
-   en uw aangezicht zal zeker niet beschaamd worden.
+6. Nader tot Hem en word |ver|licht,
+   en uw aangezicht zal zeker niet |be|schaamd |wor|den.
 
-7. Deze arme man riep en de Heer luisterde naar hem,
-   en verloste hem uit al zijn verdrukking.
+7. Deze arme man riep en de Heer luisterde |naar |hem,
+   en verloste hem uit al |zijn |ver|druk|king.
 
-8. De Engel van de Heer zal zich legeren rondom degenen die Hem vrezen,
-   en zal hen verlossen.
+8. De Engel van de Heer zal zich legeren rondom degenen die Hem |vre|zen,
+   en zal |hen |ver|los|sen.
 
-9. Proef en zie dat de Heer milddadig is;
-   welzalig is de man die op Hem vertrouwt.
+9. Proef en zie dat de Heer mildda|dig |is;
+   welzalig is de man die |op |Hem |ver|trouwt.
 
-10. Vrees de Heer, al zijn heiligen!
-   Want wie Hem vrezen, hebben geen gebrek.
+10. Vrees de Heer, al zijn hei|li|gen!
+   Want wie Hem vrezen, heb|ben |geen |ge|brek.
 
-11. De rijken zijn arm en hongerig geworden,
-   maar wie de Heer ijverig zoeken, zullen geen enkel goed tekortkomen.
+11. De rijken zijn arm en hongerig ge|wor|den,
+   maar wie de Heer ijverig zoeken, zullen geen enkel goed |te|kort|ko|men.
 ~ Tussenspel
 
-12. Kom, kinderen, luister naar Mij:
-   Ik zal ulieden de vreze van de Heer leren.
+12. Kom, kinderen, luister |naar |Mij:
+   Ik zal ulieden de vreze van |de |Heer |le|ren.
 
-13. Wie is de man, die wil leven,
-   het liefhebbende om goede dagen te zien?
+13. Wie is de man, die wil |le|ven,
+   het liefhebbende om goede |da|gen |te |zien?
 
-14. Bewaar uw tong van het kwaad,
-   en uw lippen, opdat u geen bedrog spreekt.
+14. Bewaar uw tong van |het |kwaad,
+   en uw lippen, opdat u |geen |be|drog |spreekt.
 
-15. Vermijd het kwaad, en doe het goede;
-   zoek de vrede, en jaag haar na.
+15. Vermijd het kwaad, en doe het |goe|de;
+   zoek de vrede, |en |jaag |haar |na.
 
-16. De ogen van de Heer zijn op de rechtvaardigen,
-   en Zijn oren tot hun gebed.
+16. De ogen van de Heer zijn op de rechtvaar|di|gen,
+   en Zijn oren |tot |hun |ge|bed.
 
-17. Maar het aangezicht van de Heer is tegen degenen, die kwaad doen,
-   om hun gedachtenis van de aarde uit te roeien.
+17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
+   om hun gedachtenis van de aarde |uit |te |roei|en.
 
-18. De rechtvaardigen riepen, en de Heer luisterde naar hen,
-   en redde hen uit al hun verdrukkingen.
+18. De rechtvaardigen riepen, en de Heer luisterde |naar |hen,
+   en redde hen uit al hun |ver|druk|kin|gen.
 
-19. De Heer is nabij de gebrokenen van harte,
-   en Hij zal de nederigen van geest redden.
+19. De Heer is nabij de gebrokenen van |har|te,
+   en Hij zal de nederigen |van |geest |red|den.
 
-20. Vele zijn de verdrukkingen van de rechtvaardigen,
-   maar uit die allen zal de Heer hen redden.
+20. Vele zijn de verdrukkingen van de rechtvaar|di|gen,
+   maar uit die allen zal de |Heer |hen |red|den.
 
-21. Hij bewaart al hun beenderen;
-   niet één daarvan zal gebroken worden.
+21. Hij bewaart al hun been|de|ren;
+   niet één daarvan zal ge|bro|ken |wor|den.
 
-22. De dood van de| zondaars is boos;
-   en die de rechtvaardige haten, zullen misdoen.
+22. De dood van de zondaars |is |boos;
+   en die de rechtvaardige haten, |zul|len |mis|doen.
 
-23. De Heer zal de ziel van zijn slaven loskopen;
-   en allen, die op Hem betrouwen, zullen zeker niet misdoen
+23. De Heer zal de ziel van zijn slaven los|ko|pen;
+   en allen, die op Hem betrouwen, zullen ze|ker |niet |mis|doen
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen der eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen der |eeu|wen. |A|men!

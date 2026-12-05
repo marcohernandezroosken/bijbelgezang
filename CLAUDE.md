@@ -22,6 +22,8 @@ bronnen/modi.txt   de modi (psalmtonen) centraal: modus, intonatie, reciteertoon
 bronnen/<ode>.txt  hymnes/oden; bestandsnaam = 3e veld in `ODES` (build.py), bv. ode-kolossenzen
 latex/psalmen.tex  de LaTeX-versie van de gebruiker (bron van de vertaling, psalm 1–10)
 latex/cantica.tex  idem voor Kolossenzen 1, Filippenzen 2, Zaligsprekingen (nog zonder toon)
+tools/punteer.py   geeft een recto-tono-bron een modus + mechanische pointering
+                   (`python3 tools/punteer.py bronnen/psalm16.txt III.5 VII.7`)
 tools/tex2bron.py  zet latex/*.tex om naar bronnen/ (TONEN = Sarum-keuzes (modusnamen) van de gebruiker,
                    CANTICA/CANTICA_TONEN voor de cantica; geen toon = recto tono;
                    vereist `pip install pyphen`)
@@ -48,7 +50,8 @@ de meezing-versie is de hoofdvorm. `render_html`/enkel-`render_pdf` bestaan nog 
 Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt`.
 - `toon: III.1` = de modus; intonatie, reciteertoon, mediatie en slot komen dan uit
   `bronnen/modi.txt` (en de ondertitel wordt "Toon III.1"). Zo staan de noten van elke modus
-  op één plek. `toon:` samen met `intonation:`/`mediation:`/`ending:`/`reciting note:` geeft
+  op één plek. `alternatief: VII.7` (optioneel) = Palmers tweede keuze, op de pagina
+  als "Toon III.5 (of VII.7)". `toon:` samen met `intonation:`/`mediation:`/`ending:`/`reciting note:` geeft
   een fout; een onbekende modus ook. Overzicht van Palmers modus-suggesties per psalm: het
   Claude-document "Modi-overzicht Bijbelgezang (Sarum, Palmer)".
 - Zonder `toon:` kan het nog los: `reciting note:` (= `tenor:`) de eigen reciteertoon van de toon; `transpose: G` voor alle psalmen.
@@ -81,6 +84,13 @@ markeert de laatste X lettergrepen (X = aantal neumen) met `|`, dus precies éé
 lettergreep; `=`/`||` voegt de gebruiker zelf toe waar nodig.
 `\chantpauze` = `*`, met `\chantparlong/short` = `†`; `\gloria` -> doxologie Op. 5:13.
 Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10.txt!).
+
+## Sarum-modi (Palmer) en open keuzes
+`bronnen/modi.txt` bevat alle modi uit Palmers Table of Tones (neumen-extractie dec. 2026).
+`CONFLICT` = Palmer leest anders dan de eerdere invoer van de gebruiker (I.1, I.2, II.2, IV.6):
+daar staat nog de versie van de gebruiker tot hij kiest. `⚠` = onzekere lezing.
+Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze (tweede in `alternatief:`);
+psalm 39 en de oden zijn nog recto tono (Palmer onleesbaar / geen suggestie).
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
 - **Transpositie = echte transpositie in halve tonen** (`transpose_delta`, `step_to_midi`,

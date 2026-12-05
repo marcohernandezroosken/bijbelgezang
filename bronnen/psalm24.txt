@@ -2,86 +2,86 @@ label:         Psalm
 chapter:       24 (25)
 psalmtitle:    
 heading:       auto
-subtitle:      Recto tono
-reciting note: C
+toon:          II.1
 transpose:     G
 
-# Recto tono (geen toon aangegeven).  Tekst letterlijk van de vertaler.
+# Modus II.1 uit de Sarum-psalter (Palmer). Pointering mechanisch gezet met tools/punteer.py
+# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
 
 1. Tot U, o Heer, hef Ik Mijn ziel op, Mijn God.
 
 2. Op U heb Ik vertrouwd;
-   Laat Mij niet beschaamd worden,
-   noch Mijn vijanden spottend om Mij lachen.
+   Laat Mij niet beschaamd |wor|den,
+   noch Mijn vijanden spottend om |Mij |la|chen.
 
-3. Want allen die volharden in U
-   zullen ook beslist niet beschaamd worden;
-   laat hun be schaamd worden,
-   allen die wetteloosheid bedrijven zonder oorzaak.
+3. Want allen die volharden |in |U
+   zullen ook beslist niet be|schaamd |wor|den;
+   laat hun be schaamd |wor|den,
+   allen die wetteloosheid bedrijven zon|der |oor|zaak.
 
-4. O Heer, maak Mij Uw wegen bekend,
-   en leer Mij Uw paden.
+4. O Heer, maak Mij Uw wegen |be|kend,
+   en leer Mij |Uw |pa|den.
 
 5. Leid Mij in Uw waarheid, en leer Mij,
-   want U bent Mijn God en Redder,
-   en in U heb Ik de hele dag volhard.
+   want U bent Mijn God en |Red|der,
+   en in U heb Ik de hele |dag |vol|hard.
 
-6. Gedenk Uw barmhartigheden, o Heer, en Uw genade,
-   want die zijn van eeuwigheid.
+6. Gedenk Uw barmhartigheden, o Heer, en Uw ge|na|de,
+   want die zijn van |eeu|wig|heid.
 
 7. Gedenk de zonden van Mijn jeugd niet, noch Mijn onwetendheid;
-   gedenk Mij naar Uw genade,
-   omwille van Uw milddadigheid, o Heer.
+   gedenk Mij naar Uw ge|na|de,
+   omwille van Uw milddadig|heid, |o |Heer.
 
-8. Milddadig en oprecht is de Heer;
-   daarom zal Hij de zondaars een wet stellen voor de weg.
+8. Milddadig en oprecht is |de |Heer;
+   daarom zal Hij de zondaars een wet stellen |voor |de |weg.
 
-9. Hij zal de zachtmoedigen leiden in het oordeel;
-   hij zal de zachtmoedigen Zijn weg leren.
+9. Hij zal de zachtmoedigen leiden in het |oor|deel;
+   hij zal de zachtmoedigen Zijn |weg |le|ren.
 
-10. Alle wegen van de Heer zijn genade en waarheid,
-   voor degenen die naar Zijn testament en Zijn getuigenissen zoeken.
+10. Alle wegen van de Heer zijn genade en |waar|heid,
+   voor degenen die naar Zijn testament en Zijn getuigenis|sen |zoe|ken.
 
 11. Omwille van Uw Naam, o Heer,
-   maak toch verzoening voor Mijn zonden,
-   want die zijn groot.
+   maak toch verzoening voor Mijn |zon|den,
+   want |die |zijn |groot.
 
 12. Wie is de Man die de Heer vreest?
-   Hij zal Hem een wet stellen
-   voor de weg die Hij gekozen heeft.
+   Hij zal Hem een wet |stel|len
+   voor de weg die Hij ge|ko|zen |heeft.
 
-13. Zijn Ziel zal overnachten in het goede,
-   en Zijn zaad zal de aarde beërven.
+13. Zijn Ziel zal overnachten in het |goe|de,
+   en Zijn zaad zal de aarde |be|ër|ven.
 
 14. De Heer is een Kracht voor degene die Hem vrezen, *
-   en zijn Naam is voor degene die Hem vrezen,
-   en zijn testament, om hen die bekend te maken.
+   en zijn Naam is voor degene die Hem |vre|zen,
+   en zijn testament, om hen die bekend |te |ma|ken.
 
-15. Mijn ogen zijn voortdurend op de Heer,
-   omdat Hij Mijn voeten uit de valstrik zal trekken.
+15. Mijn ogen zijn voortdurend op |de |Heer,
+   omdat Hij Mijn voeten uit de valstrik |zal |trek|ken.
 
-16. Aanzie Mij en toon Mij genade,
-   want Ik ben een eniggeboren Zoon en arm.
+16. Aanzie Mij en toon Mij ge|na|de,
+   want Ik ben een eniggeboren |Zoon |en |arm.
 
-17. De verdrukkingen van Mijn hart zijn vergroot;
-   leid Mij uit Mijn nooddruft.
+17. De verdrukkingen van Mijn hart zijn |ver|groot;
+   leid Mij uit |Mijn |nood|druft.
 
-18. Zie Mijn nederigheid en Mijn zwoegen,
-   en vergeef al Mijn zonden.
+18. Zie Mijn nederigheid en Mijn |zwoe|gen,
+   en vergeef al |Mijn |zon|den.
 
-19. Zie Mijn vijanden, want zij zijn vermenigvuldigd,
-   en hebben Mij gehaat met een onrechtvaardige haat.
+19. Zie Mijn vijanden, want zij zijn vermenig|vul|digd,
+   en hebben Mij gehaat met een onrechtvaar|di|ge |haat.
 
-20. Bewaak Mij ziel en verlos Mij;
-   laat Mij niet beschaamd worden, want Ik heb op U gehoopt.
+20. Bewaak Mij ziel en ver|los |Mij;
+   laat Mij niet beschaamd worden, want Ik heb op |U |ge|hoopt.
 
-21. De onschuldigen en oprechten sluiten zich bij Mij aan,
-   want Ik heb in U volhard, o Heer.
+21. De onschuldigen en oprechten sluiten zich bij |Mij |aan,
+   want Ik heb in U vol|hard, |o |Heer.
 
-22. Verlos Israël, o God,
-   uit al zijn verdrukkingen.
+22. Verlos Israël, |o |God,
+   uit al zijn ver|druk|kin|gen.
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen der eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen der eeu|wen. |A|men!

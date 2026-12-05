@@ -1,29 +1,73 @@
 # modi.txt - de psalmtonen (modi), centraal genoteerd.
 #
 # Een psalm of ode noemt in de header alleen zijn modus:   toon: III.1
+# (en eventueel Palmers tweede keuze:   alternatief: VII.7  -> "Toon III.1 (of VII.7)").
 # De zetter (psalmpoint.py) vult dan intonatie, reciteertoon, mediatie en slot
-# uit deze tabel in, en zet "Toon III.1" als ondertitel boven de psalm.
+# uit deze tabel in.
 #
-# Notatie als in de bronbestanden: letters = noten, dichtstbij de reciteertoon;
-# (G-A) = groep op één lettergreep; D, = octaaf lager; G' = octaaf hoger.
-# Bron: Sarum-tonale volgens G. H. Palmer (1916). Psalm(en) = waar de modus vandaan komt.
+# Notatie: letters = noot dichtst bij de reciteertoon; (G-A) = groep op één lettergreep;
+# D, = octaaf lager; G' = octaaf hoger. Het slot = de noten na de reciteertoon.
+# Bron: Palmer (1916), Table of Tones p. iii-viii, gelezen uit de notatieplaten
+# (neumen-extractie, december 2026). ⚠ = lezing onzeker. CONFLICT = Palmer leest
+# het anders dan jouw eerdere invoer; jouw versie staat er nog, keuze volgt.
 #
-# modus    intonatie  reciteertoon  mediatie  slot                psalm(en)
-I.1        FG         A             GA        GFGED,              # 15
-I.2        FG         A             GA        GF(G-A)G            # 11
-I.3        FG         A             GA        GFG(G-A-G)          # 7
-I.4        FG         A             GA        GFGA                # 1
-II.1       CD         F             GF        ECD                 # 6, 12
-II.2       CD         F             GD        (E-D)(F-E)CD        # 5  (mediatie wijkt af van II.1: controleren)
-III.1      GA         C             DCBC      (C-B)(A-B)A(G-A)    # 10
-III.4      GA         C             DCBC      ACB                 # 2
-IV.6       AG         A             GABA      B                   # 13
-VII.1      BC         D             FEDE      EDC(B-A)            # 3
-VII.7      BC         D             FEDE      EDCD                # 9
-VIII.1     GA         C             DC        BCAG                # 4
-VIII.2     GA         C             DC        ACDC                # 8
-VIII.5     GAC        C             DC        BCA(G-A)            # 14 (intonatie GAC, bij VIII.1/2 GA: controleren)
+# modus    intonatie  reciteertoon  mediatie  slot
+I.1        FG         A             GA        GFGED,                  # CONFLICT, jouw invoer behouden; Palmer leest: FG A GA GF(G-A)G
+I.2        FG         A             GA        GF(G-A)G                # CONFLICT, jouw invoer behouden; Palmer leest: FG A GA GF(G-A)(G-F)
+I.3        FG         A             GA        GFG(G-A-G)
+I.4        FG         A             GA        GFGA
+I.5        FG         A             GA        GFG(G-F-E-D,)
+I.6        FG         A             GA        GFG(G-F-E-D,-F)         # ⚠ laatste F: mogelijk aparte lettergreep
+I.7        FG         A             GA        GFG(G-F-E-D,-G)         # ⚠ idem, laatste G
+I.8        FG         A             GA        GF(G-F)FD,              # ⚠ 6 noten op 5 lettergrepen: (G-F)F mogelijk één groep
+I.9        FG         A             GA        GF(G-A)(G-A)            # bij Palmer tussen haken
+I.10       FG         A             GA        GFAG
+I.11       FG         A             GA        GFG(F-A)
+I.12       FG         A             GA        GFG(G-A-D,)             # ⚠ 'Sarum'; A met lange staart naar D
+II.1       CD         F             GF        ECD
+II.2       CD         F             GD        (E-D)(F-E)CD            # CONFLICT, jouw invoer behouden; Palmer leest: CD F GF (E-D)(F-E)CD
+III.1      GA         C             DCBC      (C-B)(A-B)A(G-A)
+III.2      GA         C             DCBC      (C-B)(A-B)AG
+III.3      GA         C             DCBC      (C-B)(A-B-A)(G-F,-E,)(E,-F,-D,)
+III.4      GA         C             DCBC      ACB
+III.5      GA         C             DCBC      AC(B-A)A                # ⚠ laatste A mogelijk bij (B-A)
+III.6      GA         C             DCBC      ACBAG                   # 'and this IS the ending': 6 lettergrepen
+III.7      GA         C             DCBC      (C-B)(A-B-A)(G-F,-E,)E,
+III.8      GA         C             DCBC      AC(B-C)
+IV.1       AG         A             GABA      GA(B-A)(G-F-E)E
+IV.2       AG         A             GABA      GA(B-A)(G-F-E)(E-D,-D,) # ⚠ laatste groep klein gedrukt
+IV.3       AG         A             GABA      GA(B-A)(G-F-E)(E-F)
+IV.4       AG         A             GABA      GABGE
+IV.5       AG         A             GABA      GABG(E-G)
+IV.6       AG         A             GABA      B                       # CONFLICT, jouw invoer behouden; Palmer leest: AG A GABA G
+IV.7       AG         A             GABA      GA
+IV.8       AG         A             GABA      (G-B)A
+IV.9       AG         A             GABA      G(G-A-G)                # Palmer-notitie: voorlaatste lettergreep
+IV.10      AG         A             GABA      GABGA
+IV.11      AG         A             GABA      GAB(G-A)G
+IV.12      AG         A             GABA      GABG(G-A)
+IV.13      AG         A             GABA      GABG(G-A-G)
+IV.14      AG         A             GABA      GAB(G-A)(E-F)
+V.1        F,A        C             DC        DBCA
+V.2        F,A        C             DC        DBC(A-C)
+VI         FG         A             GA        F(G-A)GF
+VII.1      BC         D             FEDE      EDC(B-A)
+VII.2      BC         D             FEDE      EDC(B-C)
+VII.3      BC         D             FEDE      EDCB
+VII.4      BC         D             FEDE      EDC(B-D)
+VII.5      BC         D             FEDE      ED(C-D)C
+VII.6      BC         D             FEDE      EDC(D-C)
+VII.7      BC         D             FEDE      EDCD
+VII.8      BC         D             FEDE      BCAG
+VII.9      BC         D             FEDE      ED(C-D)B
+VIII.1     GA         C             DC        BCAG
+VIII.2     GA         C             DC        ACDC
+VIII.3     GA         C             DC        BACC
+VIII.4     GA         C             DC        BCA(A-G-F,)             # ⚠ gestapelde A/G + ruitjes: vorm onzeker
+VIII.5     GAC        C             DC        BCA(G-A)                # jouw intonatie GAC; Palmer GA (klinkt gelijk)
+VIII.6     GA         C             DC        BCA(G-A-G)
 #
-# Nog te noteren (Palmer noemt ze als optie, de noten ontbreken nog):
-# I.5 I.6 I.8 I.10 I.11 · III.2 III.5 III.6 · IV.1 IV.4 IV.5 IV.7 IV.11
-# V.1 V.2 · VI · VII.2 VII.5 VII.6 VII.8
+# Niet opgenomen:
+# IV.4t    DC D CDED CDECA   -- niet opgenomen: = IV.4 een kwart hoger; klinkt gelijk na transpositie
+# V.3      F,A C DC AB♭GF,   -- niet opgenomen: ♭ (B-mol) wordt nog niet ondersteund
+# PER      (A-B♭) A GF AGFD,F(E-D,)   -- niet opgenomen: twee reciteertonen + ♭, past niet in dit formaat

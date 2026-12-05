@@ -2,58 +2,58 @@ label:         Psalm
 chapter:       18 (19)
 psalmtitle:    Tot het uiterste: een psalm van Dauíd.
 heading:       auto
-subtitle:      Recto tono
-reciting note: C
+toon:          III.5
 transpose:     G
 
-# Recto tono (geen toon aangegeven).  Tekst letterlijk van de vertaler.
+# Modus III.5 uit de Sarum-psalter (Palmer). Pointering mechanisch gezet met tools/punteer.py
+# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
 
-2. De hemelen vermelden de glorie van God;
-   en de standvastigheid verkondigt het werk van Zijn handen.
+2. De he|melen vermelden de |glo|rie |van |God;
+   en de standvastigheid verkondigt het werk |van |Zijn |han|den.
 
-3. Dag na dag stort woorden uit;
-   en nacht na nacht verkondigt kennis.
+3. Dag na dag |stort |woor|den |uit;
+   en nacht na nacht ver|kon|digt |ken|nis.
 
-4. Er zijn geen gesprekken noch woorden,
-   waarin hun stemmen niet gehoord worden.
+4. Er zijn geen gesprek|ken |noch |woor|den,
+   waarin hun stemmen niet |ge|hoord |wor|den.
 
-5. Tot de hele aarde is hun toon uitgegaan;
-   en hun uitspraken tot de einden van het rijk.
+5. Tot de hele aarde is hun |toon |uit|ge|gaan;
+   en hun uitspraken tot de ein|den |van |het |rijk.
 
 6. In de zon heeft Hij Zijn tent gezet;
-   en als een bruidegom voortgaande uit Zijn kamer,
-   zal Hij zich verblijden als een reus om Zijn weg te rennen.
+   en als een bruidegom voortgaande |uit |Zijn |ka|mer,
+   zal Hij zich verblijden als een reus om Zijn |weg |te |ren|nen.
 
 7. Zijn exodus is uit het hoogste van de hemel,
-   en Zijn bestemming weer in het hoogste van de hemel.
-   Er is niets wat verborgen zal zijn voor Zijn warmte.
+   en Zijn bestemming weer in het hoogste |van |de |he|mel.
+   Er is niets wat verborgen zal zijn |voor |Zijn |warm|te.
 
-8. De wet van de Heer is onbevlekt, bekerende zielen;
-   het getuigenis van de Heer is getrouw, onderwijzende pasgeborenen;
+8. De wet van de Heer is onbevlekt, beke|ren|de |zie|len;
+   het getuigenis van de Heer is getrouw, onderwijzende pas|ge|bo|re|nen;
 
-9. de inzettingen van de Heer zijn oprecht, verblijdende het hart;
-   het gebod van de Heer is stralend, verlichtende de ogen;
+9. de inzettingen van de Heer zijn oprecht, verblij|den|de |het |hart;
+   het gebod van de Heer is stralend, verlichten|de |de |o|gen;
 
-10. de vreze van de Heer is zuiver, blijvende in eeuwen der eeuwen;
-   de oordelen van de Heer zijn waarachtig, volkomen gerechtvaardigd;
+10. de vreze van de Heer is zuiver, blijvende in eeu|wen |der |eeu|wen;
+   de oordelen van de Heer zijn waarachtig, volkomen |ge|recht|vaar|digd;
 
-11. begeerlijker dan goud en edelstenen,
-   en veel zoeter dan honing, ja, dan de honingraad,
-   want ook Uw slaaf bewaart die;
-   In het bewaren daarvan ligt grote beloning.
+11. begeerlijker dan goud en |e|del|ste|nen,
+   en veel zoeter dan honing, ja, dan |de |ho|ning|raad,
+   want ook Uw |slaaf |be|waart |die;
+   In het bewaren daarvan ligt gro|te |be|lo|ning.
 
-12. Wie zal zijn overtredingen bevatten?
-   Reinig Mij van Mijn verborgen zonden.
+12. Wie zal zijn overtredin|gen |be|vat|ten?
+   Reinig Mij van Mijn ver|bor|gen |zon|den.
 
-13. En spaar uw slaaf van de vreemdelingen,
-   opdat die niet heersen over Mij.
+13. En spaar uw slaaf van de |vreem|de|lin|gen,
+   opdat die niet heer|sen |o|ver |Mij.
 
-14. Dan zal Ik vlekkeloos zijn, en gereinigd van grote zonden,
-   en dan zullen de woorden van Mijn mond en gedachten van Mijn hart
-   voortdurend behaaglijk zijn voor Uw aangezicht,
-   o Heer, Mijn Helper en Mijn Loskoper!
+14. Dan zal Ik vlekkeloos zijn, en gereinigd van |gro|te |zon|den,
+   en dan zullen de woorden van Mijn mond en gedach|ten |van |Mijn |hart
+   voortdurend behaaglijk zijn voor |Uw |aan|ge|zicht,
+   o Heer, Mijn Helper en |Mijn |Los|ko|per!
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen der eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glo|rie |en |de |kracht
+   tot in de eeuwen der |eeu|wen. |A|men!

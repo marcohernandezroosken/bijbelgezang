@@ -2,148 +2,149 @@ label:         Psalm
 chapter:       104 (105)
 psalmtitle:    Alleluja!
 heading:       auto
-subtitle:      Recto tono
-reciting note: C
+toon:          III.1
+alternatief:   III.5
 transpose:     G
 
-# Recto tono (geen toon aangegeven).  Tekst letterlijk van de vertaler.
+# Modus III.1 uit de Sarum-psalter (Palmer); tweede keuze III.5. Pointering mechanisch gezet met tools/punteer.py
+# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
 
-1. Belijd de Heer openlijk en roep Zijn Naam aan;
-   verkondig Zijn werken onder de natiën.
+1. Be|lijd de Heer openlijk en |roep |Zijn |Naam |aan;
+   verkondig Zijn werken onder |de |na|ti|ën.
 
-2. Zing voor Hem en psalmzing voor Hem;
-   vermeld al Zijn wonderen.
+2. Zing voor Hem en |psalm|zing |voor |Hem;
+   vermeld al |Zijn |won|de|ren.
 
-3. Beroem u in Zijn heilige Naam;
-   laat het hart van wie hem zoeken vrolijk zijn.
+3. Beroem u in Zijn |hei|li|ge |Naam;
+   laat het hart van wie hem zoe|ken |vro|lijk |zijn.
 
-4. Zoek de Heer en word versterkt;
-   zoek Zijn aangezicht voortdurend.
+4. Zoek de Heer |en |word |ver|sterkt;
+   zoek Zijn aange|zicht |voort|du|rend.
 
-5. Gedenk Zijn wonderen, die Hij verricht heeft;
-   Zijn verbijsteringen en de oordelen van Zijn mond,
+5. Gedenk Zijn wonderen, die |Hij |ver|richt |heeft;
+   Zijn verbijsteringen en de oorde|len |van |Zijn |mond,
 
-6. o zaad van Abraham, Zijn slaven;
-   o zonen van Jakob, Zijn uitverkorenen!
+6. o zaad van Abra|ham, |Zijn |sla|ven;
+   o zonen van Jakob, Zijn uit|ver|ko|re|nen!
 
-7. Hij is de Heer, onze God;
-   Zijn oordelen zijn in heel de aarde.
+7. Hij is de |Heer, |on|ze |God;
+   Zijn oordelen zijn in |heel |de |aar|de.
 
-8. Hij heeft Zijn testament tot in eeuwigheid gedacht;
-   het Woord dat Hij bevolen heeft tot in duizend generaties,
+8. Hij heeft Zijn testament tot in eeu|wig|heid |ge|dacht;
+   het Woord dat Hij bevolen heeft tot in duizend |ge|ne|ra|ties,
 
-9. dat hij gemaakt heeft met Abraham,
-   en Zijn eed aan Izaäk,
+9. dat hij gemaakt heeft |met |Ab|ra|ham,
+   en Zijn eed |aan |I|za|äk,
 
-10. en hij heeft het Jakob gesteld tot bevel,
-   en aan Israël tot eeuwig testament,
+10. en hij heeft het Jakob ge|steld |tot |be|vel,
+   en aan Israël tot eeu|wig |tes|ta|ment,
 
-11. zeggende: “Aan u geef Ik het land van Chanaän,
-   het gebied van ulieder erfdeel.”
+11. zeggende: “Aan u geef Ik het land |van |Cha|na|än,
+   het gebied van u|lie|der |erf|deel.”
 
-12. Toen zij klein van aantal waren,
-   zeer weinigen en bijwoners daarin,
+12. Toen zij klein van |aan|tal |wa|ren,
+   zeer weinigen en bij|wo|ners |daar|in,
 
-13. en zij trokken van natie tot natie,
-   van het ene koninkrijk tot het andere volk,
+13. en zij trokken van na|tie |tot |na|tie,
+   van het ene koninkrijk tot het |an|de|re |volk,
 
-14. stond Hij niet toe dat enig mens hun onrecht aandeed,
-   en Hij bestrafte koningen vanwege hen:
+14. stond Hij niet toe dat enig mens hun |on|recht |aan|deed,
+   en Hij bestrafte koningen |van|we|ge |hen:
 
-15. “Raak Mijn ge zalfden niet aan,
-   en doe geen kwaad aan Mijn profeten!”
+15. “Raak Mijn ge |zalf|den |niet |aan,
+   en doe geen kwaad aan |Mijn |pro|fe|ten!”
 
-16. En hij riep een hongersnood uit over het land;
-   alle zekerheid van het brood verbrijzelde Hij.
+16. En hij riep een hongersnood uit |o|ver |het |land;
+   alle zekerheid van het brood ver|brij|zel|de |Hij.
 
-17. Hij zond een mens uit voor Zijn aangezicht;
-   Jozef werd verkocht als slaaf.
+17. Hij zond een mens uit voor |Zijn |aan|ge|zicht;
+   Jozef werd |ver|kocht |als |slaaf.
 
-18. Zij vernederden zijn voeten met boeien;
-   zijn ziel ging door het ijzer.
+18. Zij vernederden zijn voe|ten |met |boei|en;
+   zijn ziel ging |door |het |ij|zer.
 
-19. Totdat Zijn woord was uitgekomen;
-   het orakel van de Heer zuiverde hem met vuur.
+19. Totdat Zijn woord was |uit|ge|ko|men;
+   het orakel van de Heer zuiver|de |hem |met |vuur.
 
-20. De koning zond een bode uit,
-   en de heerser van de volken bevrijdde hem, en liet hem gaan.
+20. De koning zond |een |bo|de |uit,
+   en de heerser van de volken bevrijdde hem, |en |liet |hem |gaan.
 
-21. Hij stelde hem aan als heer van zijn huis,
-   en als heerser van heel zijn eigendom,
+21. Hij stelde hem aan als |heer |van |zijn |huis,
+   en als heerser van heel |zijn |ei|gen|dom,
 
-22. om zijn heersers te tuchtigen als zichzelf,
-   en om zijn oudsten wijs te maken.
+22. om zijn heersers te tuchti|gen |als |zich|zelf,
+   en om zijn oudsten |wijs |te |ma|ken.
 
-23. En Israël kwam in Egypte,
-   en Jakob verbleef als bijwoner in het land van Cham,
+23. En Israël kwam |in |E|gyp|te,
+   en Jakob verbleef als bijwoner in |het |land |van |Cham,
 
-24. en Hij vermeerderde Zijn volk overvloedig,
-   en maakte hen krachtiger dan hun vijanden.
+24. en Hij vermeerderde Zijn volk |o|ver|vloe|dig,
+   en maakte hen krachtiger dan |hun |vij|an|den.
 
-25. Hij veranderde hun hart om Zijn volk te haten;
-   om bedrieglijk om te gaan met Zijn slaven.
+25. Hij veranderde hun hart om Zijn |volk |te |ha|ten;
+   om bedrieglijk om te gaan |met |Zijn |sla|ven.
 
-26. Hij zond Moÿzes, zijn slaaf, uit;
-   Aäron, die hij uitverkoren had.
+26. Hij zond Moÿ|zes, |zijn |slaaf, |uit;
+   Aäron, die hij uit|ver|ko|ren |had.
 
-27. Hij stelde Zijn woorden en tekenen in hun midden,
-   en Zijn wonderen in het land van Cham.
+27. Hij stelde Zijn woorden en tekenen |in |hun |mid|den,
+   en Zijn wonderen in |het |land |van |Cham.
 
-28. Hij zond duisternis uit, en het werd duister,
-   en toch verachtten zij Zijn woorden.
+28. Hij zond duisternis uit, en |het |werd |duis|ter,
+   en toch verachtten |zij |Zijn |woor|den.
 
-29. Hij veranderde het water in bloed,
-   en doodde hun vissen.
+29. Hij veranderde het |wa|ter |in |bloed,
+   en dood|de |hun |vis|sen.
 
-30. De grond krioelde van de kikkers,
-   in de binnenkamers van hun koning.
+30. De grond krioelde |van |de |kik|kers,
+   in de binnenkamers |van |hun |ko|ning.
 
-31. Hij sprak, en de stalvlieg kwam,
-   en vlooien in heel hun gebied.
+31. Hij sprak, en |de |stal|vlieg |kwam,
+   en vlooien in |heel |hun |ge|bied.
 
-32. Hij stelde hun regen tot hagel;
-   een verslindend vuur in hun land.
+32. Hij stelde hun re|gen |tot |ha|gel;
+   een verslindend |vuur |in |hun |land.
 
-33. En Hij sloeg hun wijnrank en hun vijgenbomen,
-   en verbrijzelde alle bomen van hun gebied.
+33. En Hij sloeg hun wijnrank en hun |vij|gen|bo|men,
+   en verbrijzelde alle bomen |van |hun |ge|bied.
 
-34. Hij sprak, en de sprinkhaan kwam,
-   en de treksprinkhaan, die zonder getal is,
+34. Hij sprak, en |de |sprink|haan |kwam,
+   en de treksprinkhaan, die zon|der |ge|tal |is,
 
-35. en hij vrat al het gras van het land op,
-   en vrat alle vruchten van hun land op.
+35. en hij vrat al het gras |van |het |land |op,
+   en vrat alle vruchten |van |hun |land |op.
 
-36. En Hij sloeg de eerstgeborene van het land;
-   de eersteling van hun baringspijn.
+36. En Hij sloeg de eerstgebore|ne |van |het |land;
+   de eersteling van |hun |ba|rin|gspijn.
 
-37. En Hij leidde hen uit met zilver en goud,
-   en er was niemand in hun stam die ziek was.
+37. En Hij leidde hen uit met |zil|ver |en |goud,
+   en er was niemand in hun |stam |die |ziek |was.
 
-38. De Egyptenaren verblijdde zich vanwege hun exodus,
-   want hun vreze was op hen gevallen.
+38. De Egyptenaren verblijdde zich vanwege |hun |e|xo|dus,
+   want hun vreze was op |hen |ge|val|len.
 
-39. Hij spreidde een wolk uit voor hun bedekking,
-   en vuur om hen ‘s nachts te verlichten.
+39. Hij spreidde een wolk uit voor |hun |be|dek|king,
+   en vuur om hen ‘s nachts |te |ver|lich|ten.
 
-40. Zij vroegen en de kwartelkoning kwam,
-   en Hij vulde hen met brood van de hemel.
+40. Zij vroegen en de kwar|tel|ko|ning |kwam,
+   en Hij vulde hen met brood |van |de |he|mel.
 
-41. Hij brak de rots doormidden en het water stroomde;
-   er gingen rivieren door het droge,
+41. Hij brak de rots doormidden en het |wa|ter |stroom|de;
+   er gingen rivieren |door |het |dro|ge,
 
-42. omdat hij zijn heilig woord gedacht,
-   aan Abraäm, Zijn slaaf.
+42. omdat hij zijn hei|lig |woord |ge|dacht,
+   aan Ab|ra|äm, |Zijn |slaaf.
 
-43. En hij leidde Zijn volk uit met vreugde,
-   en Zijn uitverkorenen met vrolijkheid.
+43. En hij leidde Zijn volk |uit |met |vreug|de,
+   en Zijn uitverkorenen |met |vro|lijk|heid.
 
-44. En hij gaf hun de gebieden van de natiën,
-   en zij erfden het zwoegen van de volken,
+44. En hij gaf hun de gebieden van |de |na|ti|ën,
+   en zij erfden het zwoegen |van |de |vol|ken,
 
-45. opdat Zij zijn inzettingen in acht zouden nemen,
-   en zijn wet ijverig zouden zoeken.
+45. opdat Zij zijn inzettingen in acht |zou|den |ne|men,
+   en zijn wet ijverig |zou|den |zoe|ken.
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen der eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glo|rie |en |de |kracht
+   tot in de eeuwen der |eeu|wen. |A|men!

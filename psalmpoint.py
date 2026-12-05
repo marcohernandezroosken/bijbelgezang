@@ -35,6 +35,7 @@ INPUT FILE   (see psalm14.txt)
 * The tone is written ONCE, in the header; the text only says where it goes.
   Usually just 'toon: VIII.5': the intonation, reciting note, mediation and
   ending then come from modi.txt (next to the source file, else bronnen/).
+  'alternatief: VII.7' adds a second choice to the subtitle: "Toon III.5 (of VII.7)".
   A separator starts a syllable that carries a note (the text up to the next
   separator or space), also in the middle of a word (taber|na|kel):
       |    the next note of the formula
@@ -390,14 +391,15 @@ def apply_mode(meta, src):
             raise ValueError(f"{src}: '{k}:' en 'toon:' samen; zet de noten alleen in modi.txt")
     meta.update(modes[name])
     if not meta["subtitle"]:
-        meta["subtitle"] = f"Toon {name}"
+        alt = meta["alternatief"].strip()
+        meta["subtitle"] = f"Toon {name}" + (f" (of {alt})" if alt else "")
 
 
 def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
             "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no",
             "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
-            "mediation": "", "ending": "", "toon": ""}
+            "mediation": "", "ending": "", "toon": "", "alternatief": ""}
     keys = "|".join(sorted(meta, key=len, reverse=True))
     key_re = re.compile(rf"^({keys})\s*:\s*(.*)$", re.I)
     num_re = re.compile(r"^\s*(\d+)\.?\s+(.*)$")
