@@ -91,12 +91,20 @@ def build():
 
     available = {}            # psalm number -> relative html path
     pdf_items = []            # (number, meta, verses) for the combined PDF
+    parsed = []
     for path in sorted(glob.glob(os.path.join(SRC, "psalm*.txt")), key=lambda p: psalm_number(p) or 0):
         num = psalm_number(path)
         meta, verses = pp.parse_file(path)
+        parsed.append((num, meta, verses))
+    # previous / next by name, in the order of the site: psalms 1..151, then the odes
+    order = [(f"psalm{num}.html", f"Psalm {num}") for num, _, _ in parsed]
+    for k, (num, meta, verses) in enumerate(parsed):
         name = f"psalm{num}"
+        nav = {"prev": order[k - 1] if k else None,
+               "next": order[k + 1] if k + 1 < len(order) else None,
+               "home": ("../index.html", "Bijbelse gezangen")}
         pp.render_sing_html(meta, verses, os.path.join(PSALM_DIR, name + ".html"),
-                            a.size, a.step, a.style, a.versegap)
+                            a.size, a.step, a.style, a.versegap, nav)
         available[num] = f"psalmen/{name}.html"
         pdf_items.append((num, meta, verses))
         print("gezet:", name)

@@ -82,6 +82,9 @@ Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10
   pauze/hervatten bewaart de plek (`curIdx`); klik op een lettergreep om te springen;
   tempo (slider 1–7 met uitlezing `x/7`) en toonhoogte passen tijdens het zingen live toe;
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd).
+- **Vorige/volgende**: boven en onder elke pagina knoppen met de naam van het vorige/volgende
+  gezang ("‹ Psalm 12", "Psalm 14 ›") en in het midden een link naar de beginpagina
+  (`nav_html`; volgorde in `build.py`: psalmen oplopend, daarna de oden zodra die pagina's hebben).
 - **Voorkeuren in `localStorage`**: `bg_tempo` (1–7) en `bg_pitch` (verschuiving −4..+4,
   niet absoluut, zodat het per psalm past). Gedeeld over alle pagina's (zelfde domein).
 

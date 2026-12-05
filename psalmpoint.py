@@ -1380,6 +1380,13 @@ def html_line_sing(words, st, meta, ctr):
 
 
 SING_CSS = """
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav .home{border-color:transparent;font-size:.9em}
+.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
 .sing{position:sticky;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
  flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper);
  box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
@@ -1465,9 +1472,24 @@ SING_JS = """(function(){
 })();"""
 
 
-def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
+def nav_html(nav):
+    """nav = {"prev": (href, label) | None, "next": ..., "home": (href, label) | None}
+    -> a bar with the previous / next song by name."""
+    if not nav:
+        return ""
+    def link(key, cls, fmt):
+        it = nav.get(key)
+        if not it:
+            return f'<span class="{cls}"></span>'
+        return f'<a class="{cls}" href="{esc(it[0])}">{fmt % esc(it[1])}</a>'
+    return ('<nav class="pnav">' + link("prev", "prev", "‹&nbsp;%s") + link("home", "home", "%s")
+            + link("next", "next", "%s&nbsp;›") + '</nav>')
+
+
+def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=None):
     """A karaoke version: the chant plays at a steady pace per syllable while each
-    syllable lights up; the reciting note sounds continuously over a run."""
+    syllable lights up; the reciting note sounds continuously over a run.
+    nav: previous / next song (see nav_html), shown above and below the psalm."""
     import json
     st = {"mode": mode, "on_line": effective_on_line(meta), "step": step_pt / size,
           "gap_a": -0.04, "gap_b": 0.02}
@@ -1534,7 +1556,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
-           f'<body><main class="psalm">\n' + "\n".join(body) + f'\n</main><script>{script}</script></body></html>\n')
+           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav)
+           + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
 
