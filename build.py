@@ -24,15 +24,15 @@ PSALM_DIR = os.path.join(OUT, "psalmen")
 
 # The nine Biblical Odes (geestelijke liederen), all taken straight from Scripture.
 ODES = [
-    ("1", "De lofzang van Mozes", "Exodus 15:1–19"),
-    ("2", "De lofzang van Mozes", "Deuteronomium 32:1–43"),
-    ("3", "Het gebed van Anna", "1 Koningen 2:1–10"),
-    ("4", "Het gebed van Habakuk", "Habakuk 3:1–19"),
-    ("5", "Het gebed van Jesaja", "Jesaja 26:9–20"),
-    ("6", "Het gebed van Jona", "Jona 2:3–10"),
-    ("7", "Het gebed van de drie jongelingen", "Daniël 3:26–56"),
-    ("8", "De lofzang van de drie jongelingen", "Daniël 3:57–88"),
-    ("9", "De lofzang van de Moeder Gods en van Zacharias", "Lucas 1:46–55, 68–79"),
+    ("1", "Lied van Mozes"),
+    ("2", "Lied van Mozes"),
+    ("3", "Lied van Hanna"),
+    ("4", "Lied van Habakuk"),
+    ("5", "Lied van Jesaja"),
+    ("6", "Lied van Jona"),
+    ("7", "Gebed van Azarja"),
+    ("8", "Lied van de drie jongemannen"),
+    ("9", "Magnificat en Benedictus"),
 ]
 
 PAGE_CSS = """
@@ -108,7 +108,7 @@ def build():
         pp.render_combined_pdf([(m, v) for _, m, v in pdf_items],
                                os.path.join(OUT, "psalmen.pdf"),
                                a.size, a.step, a.style, A4, a.font, a.spacing,
-                               a.versegap * a.size * 1.2, title="Psalmen — Bijbelgezang")
+                               a.versegap * a.size * 1.2, title="Psalmen — Bijbelse gezangen")
         print("gezet: psalmen.pdf")
 
     write_index(available)
@@ -126,10 +126,9 @@ def write_index(available):
     grid = "\n".join(cells)
 
     odes = []
-    for n, title, ref in ODES:
+    for n, title in ODES:
         odes.append(f'<li class="off"><span class="n">{n}</span>'
-                    f'<span class="t">{_html.escape(title)}</span>'
-                    f'<span class="ref">{_html.escape(ref)}</span></li>')
+                    f'<span class="t">{_html.escape(title)}</span></li>')
     odes_html = "\n".join(odes)
 
     doc = f"""<!DOCTYPE html>
@@ -137,28 +136,25 @@ def write_index(available):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bijbelgezang</title>
+<title>Bijbelse gezangen</title>
 <style>{PAGE_CSS}</style>
 </head>
 <body>
 <div class="wrap">
   <header class="site">
-    <h1>Bijbelgezang</h1>
-    <p>De psalmen en de geestelijke liederen, om mee te zingen &mdash; alles uit de Schrift.</p>
+    <h1>Bijbelse gezangen</h1>
   </header>
 
-  <h2>De 151 psalmen</h2>
+  <h2>Psalmen</h2>
   <div class="grid">
 {grid}
   </div>
   <div class="tools"><a href="psalmen.pdf">Alle psalmen als PDF</a></div>
 
-  <h2>Geestelijke liederen (de oden)</h2>
+  <h2>Oden</h2>
   <ul class="odes">
 {odes_html}
   </ul>
-
-  <footer>Septuaginta-telling &middot; gezet met psalmpoint</footer>
 </div>
 </body>
 </html>

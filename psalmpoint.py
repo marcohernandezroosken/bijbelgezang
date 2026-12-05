@@ -46,8 +46,10 @@ INPUT FILE   (see psalm14.txt)
   verse is indented a little.
 * A line starting with '~' is a rubric (e.g. '~ Diapsalma'): printed in italics
   after the verse above it, not sung.
-* Pauses inside a line:   *   = pause, the line goes on
-                          †   = extra pause, followed by a new line
+* Pauses inside a line:   *   = pause, the line goes on       (printed as †)
+                          †   = pause, followed by a new line  (printed as †,
+                                the new line keeps the same indentation)
+  Every mediation (first half of a verse) is followed by a printed '*'.
   (a lone + is accepted in place of †).  Write them in the text and give each
   part its own notes:   ... |werk|en * ... |hart   =>   DC * BCA
 
@@ -83,9 +85,13 @@ ACCENT = (0.55, 0.17, 0.12)
 ACCENT_HEX = "#8c2b1f"
 NOTE = (0.29, 0.29, 0.28)          # charcoal for the note heads / slurs (not pure black)
 NOTE_HEX = "#49494b"
-PAUSE = "\u00a0*"            # glued to the last word before a pause
-DAGGER = "\u00a0†"           # glued to the last word before an extra pause
-SYMS = (PAUSE, DAGGER)
+# Symbols glued to the last word as an extra 'syllable'.  PAUSE and DAGGER look the
+# same (a dagger: a pause inside a half-line); DAGGER also starts a new display line.
+# MEDIANT is the asterisk printed after every mediation (the end of the first half).
+PAUSE = " †"                  # pause inside a half-line, the line goes on
+DAGGER = "\u00a0†"            # pause inside a half-line + new display line
+MEDIANT = " *"                # after the mediation
+SYMS = (PAUSE, DAGGER, MEDIANT)
 SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
 
 # ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
@@ -359,6 +365,11 @@ def parse_file(path):
     # but no explicit '=> ...' pointing gets the tone's formula automatically.  Within
     # a verse the half-lines alternate: 1st = mediation, 2nd = ending, 3rd = mediation ...
     # (no duplicated or podatus notes are added -- the formula is used exactly as given).
+    # Which lines are mediations (they get a '*' at the end)?  Explicitly pointed
+    # lines alternate ending/mediation counted back from the verse's last pointed line.
+    for v in verses:
+        pointed = [i for i, line in enumerate(v["lines"]) if line[1].strip()]
+        v["med"] = {i for k, i in enumerate(reversed(pointed)) if k % 2 == 1}
     if meta["ending"] or meta["mediation"]:
         for v in verses:
             for i, line in enumerate(v["lines"]):
@@ -369,6 +380,10 @@ def parse_file(path):
                 formula = (meta["ending"] if i % 2 == 1 else meta["mediation"]) \
                     or meta["ending"] or meta["mediation"]
                 line[1] = auto_pointing(line[0], formula)
+                if i % 2 == 0 and meta["mediation"]:
+                    v["med"].add(i)
+                else:
+                    v["med"].discard(i)
     if meta["intonation"]:
         for vi, v in enumerate(verses):
             if vi == 0 or yes(meta["intonation_each_verse"]):
@@ -439,21 +454,26 @@ def build_line(text, pointing, tenor, ln, intro="", raw=False):
 
 def display_lines(meta, v, raw=False):
     out = []
-    for line in v["lines"]:
+    for i, line in enumerate(v["lines"]):
         text, pointing, ln = line[:3]
         intro = line[3] if len(line) > 3 else ""
-        out.extend(build_line(text, pointing, meta["tenor"], ln, intro, raw))
+        disp = build_line(text, pointing, meta["tenor"], ln, intro, raw)
+        if i in v.get("med", ()) and disp and disp[-1] and disp[-1][-1][-1][0] not in SYMS:
+            disp[-1][-1].append((MEDIANT, None))          # '*' after the mediation
+        out.extend(disp)
     return out
 
 
 def ends_with_pause(line):
-    return bool(line) and bool(line[-1]) and line[-1][-1][0] == PAUSE
+    """A line ending in a dagger (pause inside a half-line): the next display line
+    continues the same half-line and keeps its indentation."""
+    return bool(line) and bool(line[-1]) and line[-1][-1][0] in (PAUSE, DAGGER)
 
 
 def indent_levels(disp, alternate):
     """Indent level (0 = flush, 1 = tab) for each display line.
     The first line is flush; later lines are indented, except that a line ending
-    in a pause '*' keeps the NEXT line at the same level (aligned with it).
+    in a dagger (pause inside a half-line) keeps the NEXT line at the same level (aligned with it).
     An 'alternate' verse (a doxology) alternates flush / tab, as if two verses."""
     levels, prev_pause = [], False
     for i, line in enumerate(disp):
@@ -1317,7 +1337,9 @@ def html_line_sing(words, st, meta, ctr):
     for w in words:
         inner = []
         for s, rn in w:                               # rn = raw neume (kept even if tenor-pitch)
-            if s in SYMS:
+            if s == MEDIANT:                          # just a sign; the line's breath follows
+                inner.append('<span class="pause">&nbsp;*</span>')
+            elif s in SYMS:
                 inner.append(add(s, None, 1.0, "syl rest")
                              + f'<span class="pause">&nbsp;{s[-1]}</span></span>')
             elif rn is not None:                      # a pointed note (mediation / ending)
