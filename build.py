@@ -80,6 +80,30 @@ def psalm_number(path):
     return int(m.group(1)) if m else None
 
 
+STAFF_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "notenbalk")
+
+
+def refresh_staffs(pages):
+    """Read the engraved tone formula (OSMD) from the built pages with Playwright and
+    store it as notenbalk/psalm<N>.svg for the PDF. Without node/Playwright the SVGs
+    already in notenbalk/ are used (and the PDF falls back to its own staff if none)."""
+    import shutil, subprocess
+    node = shutil.which("node")
+    if not node:
+        print("let op: geen node; notenbalk/ niet ververst")
+        return
+    env = dict(os.environ)
+    try:
+        root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
+        env["NODE_PATH"] = os.pathsep.join(p for p in (env.get("NODE_PATH"), root) if p)
+    except OSError:
+        pass
+    tool = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools", "notenbalk.js")
+    r = subprocess.run([node, tool, STAFF_DIR, *pages], env=env)
+    if r.returncode:
+        print("let op: notenbalk/ niet ververst (Playwright?)")
+
+
 def build():
     os.makedirs(PSALM_DIR, exist_ok=True)
     os.makedirs(ODE_DIR, exist_ok=True)
@@ -122,6 +146,10 @@ def build():
 
     if pdf_items:
         pdf_items.sort(key=lambda t: t[0])
+        refresh_staffs([os.path.join(OUT, f"psalmen/psalm{n}.html") for n, _, _ in pdf_items])
+        for n, m, _ in pdf_items:                    # the website's engraved staff, if any
+            svg = os.path.join(STAFF_DIR, f"psalm{n}.svg")
+            m["staff_svg"] = svg if os.path.exists(svg) else None
         pp.render_combined_pdf([(m, v) for _, m, v in pdf_items],
                                os.path.join(OUT, "psalmen.pdf"),
                                a.size, a.step, a.style, A4, a.font, a.spacing,

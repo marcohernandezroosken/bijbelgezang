@@ -3,3 +3,4 @@
 reportlab>=4.0          # PDF-uitvoer + de noten
 music21>=9.0            # de gegraveerde toonformule-notenbalk bovenaan de meezing-pagina
 showscore>=0.1.4        # rendert die notenbalk met OpenSheetMusicDisplay (inline in de HTML)
+svglib>=1.5           # zet de notenbalk van de website (notenbalk/*.svg) als vector in de PDF

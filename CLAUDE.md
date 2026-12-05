@@ -31,7 +31,10 @@ docs/              GitHub Pages-root (committen!)
   index.html         landingspagina 'Bijbelgezang': rooster (151 psalmen) + lijst 'Hymnes en oden'
   psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
   oden/<ode>.html         idem per hymne/ode (alleen als bronnen/<ode>.txt bestaat)
-  psalmen.pdf        één gecombineerde PDF van alle psalmen
+  psalmen.pdf        één gecombineerde PDF van alle psalmen (doorlopend, geen pagina-einde per psalm)
+notenbalk/psalm<N>.svg  de OSMD-notenbalk van de website, uitgelezen door tools/notenbalk.js
+                   (Playwright) tijdens build.py; de PDF zet die als vector (svglib) bovenaan
+                   elke psalm. Zonder Playwright: bestaande SVG's; zonder SVG: de eigen PDF-notenbalk.
   .nojekyll
 ```
 

@@ -92,6 +92,7 @@ import os
 import re
 import sys
 
+from reportlab.graphics import renderPDF
 from reportlab.lib.pagesizes import A4, A5
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
@@ -1182,6 +1183,26 @@ def draw_row(c, st, x_left, base_y, row):
         pdf_mark(c, st, x_left + cx, base_y, nm)
 
 
+OSMD_LS = 7.5          # staff-line distance of the OSMD svg after svglib (10 px = 7.5 pt)
+_STAFF_CACHE = {}
+
+
+def load_staff_svg(path):
+    """The engraved tone formula of the website (notenbalk/psalm<N>.svg, written by
+    tools/notenbalk.js) as a reportlab drawing + its bounds; None if unavailable."""
+    if not path:
+        return None
+    if path not in _STAFF_CACHE:
+        try:
+            from svglib.svglib import svg2rlg
+            d = svg2rlg(path)
+            _STAFF_CACHE[path] = (d, d.getBounds()) if d is not None else None
+        except Exception as e:                              # svglib missing / bad file
+            print("let op: notenbalk niet gelezen:", path, e)
+            _STAFF_CACHE[path] = None
+    return _STAFF_CACHE[path]
+
+
 def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, verse_gap,
                y_start=None):
     """Draw one psalm on canvas c, starting at y_start (default: top of the current
@@ -1255,7 +1276,20 @@ def _pdf_psalm(c, meta, verses, size, step, mode, paper, font_path, spacing, ver
             if draw:
                 centered(meta["psalmtitle"], italic, size * 1.1, y - size * 0.88, ACCENT)
             y -= size * 0.88 + size * 0.7
-        if secs:
+        svg = load_staff_svg(meta.get("staff_svg"))
+        if svg is not None:                                    # the website's engraving
+            ls_m = size * 0.7
+            d, (bx0, by0, bx1, by1) = svg
+            k = min(ls_m / OSMD_LS, (page_w - 2 * m) / (bx1 - bx0))
+            wd, hd = (bx1 - bx0) * k, (by1 - by0) * k
+            if draw:
+                c.saveState()
+                c.translate((page_w - wd) / 2 - bx0 * k, y - hd - by0 * k)
+                c.scale(k, k)
+                renderPDF.draw(d, c, 0, 0)
+                c.restoreState()
+            y -= hd + size * 0.9
+        elif secs:
             ls_m = size * 0.7
             _, wmus = tf_layout(secs, ls_m)
             yb = y - 4 * ls_m                                  # bottom staff line
