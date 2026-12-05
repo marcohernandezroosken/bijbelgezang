@@ -124,8 +124,8 @@ Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10
    bevestigd).
 3. **Hymnes en oden**: 7 stuks in bijbelse volgorde (`ODES` in `build.py`). Zaligsprekingen,
    Filippenzen en Kolossenzen hebben een pagina (recto tono; de gebruiker geeft de toon later;
-   in de LaTeX staan transpositie-hints `| -7` / `| -5`). Mousés, Máriam, Zacharías, Sumeón
-   (Máriam, Zacharías, Sumeón inmiddels ook toegevoegd, recto tono; Mousés heeft nog geen bron).
+   in de LaTeX staan transpositie-hints `| -7` / `| -5`). Moüsés, Máriam, Zacharías, Sumeón
+   (Máriam, Zacharías, Sumeón inmiddels ook toegevoegd, recto tono; Moüsés heeft nog geen bron).
 
 ## Werkwijze / verificatie
 - Na wijzigingen: `python3 build.py`, visueel controleren met het voorgeïnstalleerde
