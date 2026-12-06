@@ -2,82 +2,83 @@ label:         Psalm
 chapter:       39 (40)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       Ik heb wachtend gewacht op de Heer
-subtitle:      Recto tono
-reciting note: C
+toon:          VI
+pointering:    palmer
 transpose:     G
 
-# Recto tono (geen toon aangegeven).  Tekst letterlijk van de vertaler.
+# Toon VI volgens Palmer (opgegeven door Marco, 6 dec. 2026). Pointering volgens Palmer met
+# tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
-2. Ik heb wachtend gewacht op de Heer,
-   en Hij heeft op Mij gelet en geluisterd naar Mijn gebed,
+2. Ik heb wachtend gewacht op |de |Heer,
+   en Hij heeft op Mij gelet en geluisterd naar |Mijn |ge|bed,
 
-3. en Hij heeft Mij uit de put van ellende geleid,
-   en uit het modderige slijk,
-   en Mijn voeten op de rots gezet
-   en Mijn treden gericht,
+3. en Hij heeft Mij uit de put van ellende |ge|leid,
+   en uit het modde|ri|ge |slijk,
+   en Mijn voeten op de rots |ge|zet
+   en Mijn tre|den |ge|richt,
 
-4. en Hij heeft een nieuw lied in Mijn mond geplaatst:
-   een hymne aan onze God;
-   velen zullen het zien en vrezen
-   en hopen op de Heer.
+4. en Hij heeft een nieuw lied in Mijn mond |ge|plaatst:
+   een hymne aan |on|ze |God;
+   velen zullen het zien en |vre|zen
+   en hopen |op |de |Heer.
 
-5. Zalig is de Man Wiens hoop op de Naam van de Heer is,
-   en Die niet gezien heeft op de ijdelheid van leugenachtige waanzinnen.
+5. Zalig is de Man Wiens hoop op de Naam van de |Heer |is,
+   en Die niet gezien heeft op de ijdelheid van leugenach|ti|ge |waan|zin=nen.
 
-6. U heeft Uw wonderen vele gemaakt, o Heer Mijn God,
-   en wat Uw gedachten betreft is er niemand die met U vergeleken zal worden.
-   Ik zal ze verkondigen en ervan spreken;
-   zij zijn boven getal vermenigvuldigd.
+6. U heeft Uw wonderen vele gemaakt, o Heer |Mijn |God,
+   en wat Uw gedachten betreft is er niemand die met U vergele|ken |zal |wor|den.
+   Ik zal ze verkondigen en ervan |spre|ken;
+   zij zijn boven getal ver|me|nig|vul|digd.
 
-7. Offerande en offergave heeft U niet gewild,
-   maar U heeft voor Mij een lichaam toegerust.
-   Brandoffer en schuldoffer
-   heeft U niet verzocht.
+7. Offerande en offergave heeft U niet |ge|wild,
+   maar U heeft voor Mij een |li|chaam |toe|ge=rust.
+   Brandoffer en schul|dof|fer
+   heeft U |niet |ver|zocht.
 
-8. Toen zei Ik: “Zie, Ik kom:
-   in het hoofdstuk van de boekrol is er over Mij geschreven.”
+8. Toen zei Ik: “Zie, |Ik |kom:
+   in het hoofdstuk van de boekrol is er over |Mij |ge|schre|ven.”
 
-9. Om Uw wil te doen, Mijn God, heb Ik verlangd,
-   en Uw wet is in het midden van Mijn buik.
+9. Om Uw wil te doen, Mijn God, heb Ik |ver|langd,
+   en Uw wet is in het midden |van |Mijn |buik.
 
-10. Ik heb het evangelie van rechtvaardigheid verkondigd in de grote kerk;
-   zie, Mijn lippen heb Ik zeker niet gesloten: o Heer, U weet het!
+10. Ik heb het evangelie van rechtvaardigheid verkondigd in de gro|te |kerk;
+   zie, Mijn lippen heb Ik zeker niet gesloten: o |Heer, |U |weet |het!
 
-11. Uw rechtvaardigheid heb Ik niet verborgen in Mijn hart;
-   van Uw waarheid en Uw redding heb Ik gesproken;
-   Uw genade en Uw waarheid heb Ik niet verborgen
-   in vele synagogen.
+11. Uw rechtvaardigheid heb Ik niet verborgen in |Mijn |hart;
+   van Uw waarheid en Uw redding heb |Ik |ge|spro|ken;
+   Uw genade en Uw waarheid heb Ik niet ver|bor|gen
+   in vele |sy|na|go|gen.
 
-12. En U, o Heer, houdt Uw barmhartigheden niet ver van Mij;
-   Uw genade en Uw waarheid hebben Mij voortdurend ondersteund,
+12. En U, o Heer, houdt Uw barmhartigheden niet ver |van |Mij;
+   Uw genade en Uw waarheid hebben Mij voortdurend |on|der|steund,
 
-13. want kwaden hebben Mij omringd, die zonder getal zijn;
-   Mijn wetteloosheden hebben Mij gegrepen en Ik kon niet zien;
-   zij zijn vermenigvuldigd meer dan de haren op Mijn hoofd,
-   en Mijn hart heeft Mij verlaten.
+13. want kwaden hebben Mij omringd, die zonder ge|tal |zijn;
+   Mijn wetteloosheden hebben Mij gegrepen en Ik |kon |niet |zien;
+   zij zijn vermenigvuldigd meer dan de haren op |Mijn |hoofd,
+   en Mijn hart heeft |Mij |ver|la|ten.
 
-14. Moge het U behagen, o Heer, om Mij te verlossen;
-   o Heer, let op om Mij te helpen.
+14. Moge het U behagen, o Heer, om Mij te ver|los|sen;
+   o Heer, let op om |Mij |te |hel|pen.
 
-15. Laten zij samen beschaamd en vernederd worden,
-   die Mijn ziel zoeken om haar weg te dragen;
-   laten zij achterwaarts gekeerd en vernederd worden
-   die Mij kwaad toewensen.
+15. Laten zij samen beschaamd en vernederd |wor|den,
+   die Mijn ziel zoeken om haar |weg |te |dra|gen;
+   laten zij achterwaarts gekeerd en vernederd |wor|den
+   die |Mij |kwaad |toe|wen=sen.
 
-16. Mogen zij ter plekke met schaamte beloond worden,
-   die van Mij zeggen: “Goed, goed!”
+16. Mogen zij ter plekke met schaamte beloond |wor|den,
+   die van Mij zeg|gen: |“Goed, |goed!”
 
-17. Laten zij zich allen verheugen en vrolijk zijn,
-   die Uw Naam zoeken, o Heer,
-   en laten zij die Uw redding liefhebben voortdurend zeggen:
-   “Moge de Heer groot gemaakt worden.”
+17. Laten zij zich allen verheugen en vro|lijk |zijn,
+   die Uw Naam zoe|ken, |o |Heer,
+   en laten zij die Uw redding liefhebben voortdurend |zeg|gen:
+   “Moge de Heer groot |ge|maakt |wor|den.”
 
-18. Maar Ik ben arm en pover;
-   de Heer zal aan Mij denken;
-   U bent Mijn Helper en Mijn Verdediger,
-   Mijn God, stel niet uit!
+18. Maar Ik ben arm en |po|ver;
+   de Heer zal |aan |Mij |den|ken;
+   U bent Mijn Helper en Mijn Verde|di|ger,
+   Mijn |God, |stel |niet |uit!
 
-Op. 5:13 Aan Hem die op de troon zit en aan het Lam
-   zij de zegen en de eer
-   en de glorie en de kracht
-   tot in de eeuwen van de eeuwen. Amen!
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!

@@ -222,7 +222,7 @@ De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x
 
 ## 9. Stand van zaken (6 december 2026)
 
-* **Volgens Palmer gepointeerd met `tools/palmer.py`:** psalm 1–10, 15–18, 24, 33, 94, 97, 104,
+* **Volgens Palmer gepointeerd met `tools/palmer.py`:** psalm 1–10, 15–18, 24, 33, 39, 94, 97, 104,
   116 en 118, de Ode van Sumeón, de Zaligsprekingen en de belijdenissen uit Filippenzen
   (VII.1) en Kolossenzen (VIII.1), keuze Marco. De Ode van Mariám en de Ode van Zacharías zijn met de
   hand gepointeerd in de plechtige vorm (§ 6).
