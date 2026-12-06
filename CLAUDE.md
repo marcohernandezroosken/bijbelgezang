@@ -139,7 +139,7 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Meezing-speler** (`SING_JS`/`SING_CSS`): tonen worden steeds ~8 s vooruit ingepland
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange
-  psalm (104) startte anders duizenden oscillatoren en bleef op mobiel stil. Bediening is *sticky* (altijd kunnen pauzeren);
+  psalm (104) startte anders duizenden oscillatoren en bleef op mobiel stil. Bediening wordt *sticky* zodra er afgespeeld is (`.sing.on`; daarvoor scrollt de balk gewoon mee met de pagina);
   pauze/hervatten bewaart de plek (`curIdx`); klik op een lettergreep om te springen;
   tempo (slider 1–7 met uitlezing `x/7`) en toonhoogte passen tijdens het zingen live toe;
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd).

@@ -1659,9 +1659,9 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
 .pnav.stack{flex-wrap:wrap;row-gap:.5em}
 .pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
-.sing{position:sticky;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
- flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper);
- box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
+.sing{position:relative;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
+ flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper)}
+.sing.on{position:sticky;box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
 .sing .tempo{font-size:.8em;color:var(--note)}
 .sing .tempo input{vertical-align:middle;margin-left:.3em}
 .sing .auto{font-size:.8em;color:var(--note);cursor:pointer;user-select:none}
@@ -1746,7 +1746,7 @@ SING_JS = """(function(){
   if(playing && e<total+0.3){ raf=requestAnimationFrame(stepUI); }
   else if(playing){ playing=false; curIdx=0; killVoices();   // reached the end
     if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; label(); songEnd(); } }
- function playFrom(i){ if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
+ function playFrom(i){ var bar=document.querySelector(".sing"); if(bar) bar.classList.add("on"); if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
   killVoices(); if(raf)cancelAnimationFrame(raf); recompute();
   if(i<0||i>=seq.length) i=0; curIdx=i;
   startT=ac.currentTime+0.12-cum[i]; schedule(i);            // so entry i sounds now
