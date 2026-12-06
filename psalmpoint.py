@@ -565,8 +565,8 @@ class Acc(str):
 
 
 class Mov(str):
-    """A syllable on which the note changes (its own formula or intonation note, also
-    a return to the reciting tone) that is not an accent. Printed italic."""
+    """A syllable of the intonation, mediation or ending that is not an accent
+    (also one on '=' or on the reciting tone). Printed italic."""
 
 
 def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
@@ -629,17 +629,10 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
     def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
         a = assign.get(pos)
         return a if raw else clean(a, ln)
-    moving, cur = set(), 0                             # cur = pitch sung so far (tenor = 0)
-    for pos in order:
-        a = assign.get(pos)
-        if not a:
-            cur = 0                                    # recitation: back on the tenor
-            continue
-        if pos not in dups and (a[0] != cur or len(a) > 1):
-            moving.add(pos)                            # the note changes (also back to the tenor)
-        cur = a[-1]
+    moving = {pos for pos in order if assign.get(pos)}   # every syllable of the intonation,
+                                                       # mediation or ending (keuze Marco 6 dec.)
 
-    def kind(pos, s):                                  # bold accent / italic changing note
+    def kind(pos, s):                                  # bold accent / italic formula syllable
         if pos in accented:
             return Acc(s)
         if pos in moving:
@@ -1222,7 +1215,7 @@ def sw(st, text):
 
 
 def syl_font(st, syl):
-    """Accented syllables (Acc) are set in bold, moving notes (Mov) in italic."""
+    """Accented syllables (Acc) are set in bold, the other formula syllables (Mov) in italic."""
     return st.bold if isinstance(syl, Acc) else st.italic if isinstance(syl, Mov) else st.font
 
 

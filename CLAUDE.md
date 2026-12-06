@@ -154,8 +154,8 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
 - **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
-  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`); een lettergreep
-  waarop de noot verandert (ook terug naar de reciteertoon; geen `=`, geen accent) wordt `Mov`: cursief (`.mov`). Weergave-
+  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`); elke andere lettergreep
+  van intonatie, mediatie of slot (ook op `=`) wordt `Mov`: cursief (`.mov`; keuze Marco 6 dec., eerder alleen verspringende noten). Weergave-
   schakelaar op de meezing-pagina: Noten / Klemtonen (noten verborgen, vet blijft) / Tekst;
   bewaard als `bg_view` in localStorage. Weergave en Autoplay zitten in een uitklapper `<details class="more">`
   ("Meer"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
