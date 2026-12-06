@@ -57,7 +57,7 @@ twee bronnen geeft een bouwfout. De vertaling pas je dus aan in het bronbestand:
 importbron; tex2bron/tex2bijbel opnieuw draaien overschrijft de bronnen, dus wijzig dan ook de LaTeX.
 **Voorlezen:** `tools/voorlezen.py <stem.onnx> "<bronvermelding>"` spreekt per hoofdstuk een mp3 in met Piper
 (`docs/bijbel/audio/`, alleen gewijzigde hoofdstukken, hash in `index.json`; bronvermelding in `STEM.txt`); een
-hoofdstuk met mp3 krijgt een speler onder de titel. Gekozen stem (6 dec. 2026): Piper nl_NL mls_5809 (low), CC BY 4.0, bronvermelding "Stem: Piper (mls_5809), getraind op Multilingual LibriSpeech, CC BY 4.0"; modelbestand nog op te halen.
+hoofdstuk met mp3 krijgt een speler onder de titel. Gekozen stem (6 dec. 2026): Piper nl_NL ronnie (medium), model in de GitHub-release `stem-ronnie` (mls_5809 haperde). Namen worden voor de stem fonetisch gespeld (`UITSPRAAK` in voorlezen.py), de titel wordt niet voorgelezen.
 Elke psalm- en odepagina linkt onder de toon naar zijn bijbelplaats ("Lees in de Voorleesbijbel", `nav["read"]` uit build.py).
 
 ## Bouwen

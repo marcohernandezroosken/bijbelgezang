@@ -1,1 +1,1 @@
-Stem: Piper (mls_5809), getraind op Multilingual LibriSpeech, CC BY 4.0
+Stem: Piper (ronnie)
