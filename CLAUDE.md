@@ -167,7 +167,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange
   psalm (104) startte anders duizenden oscillatoren en bleef op mobiel stil. Bediening wordt *sticky* zodra er afgespeeld is (`.sing.on`; daarvoor scrollt de balk gewoon mee met de pagina);
   pauze/hervatten bewaart de plek (`curIdx`); klik op een lettergreep om te springen;
-  tempo (slider 1–7 met uitlezing `x/7`) en toonhoogte passen tijdens het zingen live toe;
+  tempo (slider 1–7 met uitlezing `x/7`; `slotLen` = 0,47 × 1,08^(4−stap), kleine stappen op verzoek van Marco 6 dec.) en toonhoogte passen tijdens het zingen live toe;
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd), en niet binnen 8 s nadat de
   gebruiker zelf scrolde (`userScroll`: wheel/touchmove/pijltjes), anders trekt de pagina terug en schokt hij.
 - **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang

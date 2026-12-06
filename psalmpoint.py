@@ -1797,7 +1797,7 @@ SING_JS = """(function(){
    if(autoChk) autoChk.checked = localStorage.getItem("bg_autoplay")==="1";   // standaard uit
  }catch(e){}
  showTempo();
- function slotLen(){ return 0.72-((+tempo.value)-1)*((0.72-0.22)/6); }    // step 1=slow .. 7=fast
+ function slotLen(){ return 0.47*Math.pow(1.08, 4-(+tempo.value)); }    // 1=traag .. 7=snel; factor 1,08 per stap, 4 = als vroeger
  function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
  var IC_PLAY='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>',
      IC_PAUSE='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/></svg>';
