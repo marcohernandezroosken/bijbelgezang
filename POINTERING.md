@@ -224,7 +224,7 @@ De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x
 
 * **Volgens Palmer gepointeerd met `tools/palmer.py`:** psalm 1–10, 15–18, 24, 33, 94, 97, 104,
   116 en 118, de Ode van Sumeón, de Zaligsprekingen en de belijdenissen uit Filippenzen
-  (VI) en Kolossenzen (I.4); hun toon kiest Marco nog. De Ode van Mariám en de Ode van Zacharías zijn met de
+  (VII.1) en Kolossenzen (VIII.1), keuze Marco. De Ode van Mariám en de Ode van Zacharías zijn met de
   hand gepointeerd in de plechtige vorm (§ 6).
 * **Mediatie van toon I zonder accent:** het `^` is uit de mediatie van I.1–I.12 in `modi.txt`
   gehaald (p. xj). Daar wordt geen lettergreep meer vet gezet.

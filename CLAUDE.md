@@ -122,8 +122,8 @@ Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze; psalm 118 (uit
 `latex/psalm17-118.tex`, v. 1–24, letterkoppen als rubriek `~ 2 Beth`; `~` vóór vers 1 = `lead_rubrics`)
 heeft voorlopig Palmers keuze III.5 (TONEN[118] in tex2bron; de afdelingen hebben bij Palmer eigen, onleesbare suggesties);
 psalm 39 is nog recto tono (Palmer onleesbaar). Oden (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
-Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Belijdenis uit Filippenzen' VI en 'Belijdenis uit Kolossenzen'
-I.4 (de oude tonen; Marco vindt ze niet passend en kiest zelf uit voorstellen, niet zelf doorvoeren)
+Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Belijdenis uit Filippenzen' VII.1 en 'Belijdenis uit Kolossenzen'
+VIII.1 (keuze Marco 6 dec. uit voorstellen; tonen nooit zelf doorvoeren, eerst voorstellen)
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 **Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Grenzen (6 dec.): kort woordje op het accent mag, hooguit één extra lettergreep per noot (POINTERING.md § 4.4). Alle bronnen behalve

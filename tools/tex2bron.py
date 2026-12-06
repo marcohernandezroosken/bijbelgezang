@@ -41,7 +41,7 @@ CANTICA = {
     "Filippenzenhymne": ("ode-filippenzen", "Belijdenis uit Filippenzen", "Filippenzen 2:6–11"),
     "De zaligsprekingen": ("zaligsprekingen", "Zaligsprekingen", "Matthaíos 5:3–12"),
 }
-CANTICA_TONEN = {"ode-kolossenzen": "I.4", "ode-filippenzen": "VI", "zaligsprekingen": "I.1"}  # bestand -> modus, zie bronnen/modi.txt
+CANTICA_TONEN = {"ode-kolossenzen": "VIII.1", "ode-filippenzen": "VII.1", "zaligsprekingen": "I.1"}  # bestand -> modus, zie bronnen/modi.txt
 RUBRIEK = {"diapsalma": "Diapsalma", "odediapsalma": "Ode van diapsalma"}
 DOXOLOGIE = [
     "Aan Hem die op de troon zit en aan het Lam",
