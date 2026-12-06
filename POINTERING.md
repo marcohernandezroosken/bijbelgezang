@@ -204,7 +204,7 @@ dezelfde. De klemtoon schat het script per woord:
   en gebruik je de gewone vorm;
 * een woord met een onbeklemtoond voorvoegsel (*be-, ge-, ver-, ont-, her-, er-, te-*) heeft de
   klemtoon op de lettergreep erna; verder op de eerste lettergreep;
-* Griekse namen met een accent of trema worden per klinker gesplitst: *Da-u-íd*, *A-bra-ä́m*,
+* Griekse namen met een accent of trema worden per klinker gesplitst, behalve tweeklanken (au eu ou ai ei oi; een trema splitst wel): *Dau-íd*, *A-bra-ä́m*,
   *I-a-kób*, *Al-le-lóu-i-a* (`grieks` in psalmpoint.py; ook voor het oplichten bij het meezingen);
 * de uitzonderingen staan in `tools/klemtoon.txt`, met de beklemtoonde lettergreep in hoofdletters
   (`recht-VAAR-dig`). **Klopt een klemtoon niet, zet het woord daar en draai het script opnieuw.**

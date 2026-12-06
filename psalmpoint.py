@@ -1650,14 +1650,15 @@ def syllable_beats(sub, base=0.55):
 
 
 GRIEKS_KLINKER = "aeiouy"
+GRIEKS_TWEEKLANK = ("au", "eu", "ou", "ai", "ei", "oi")   # one syllable, unless a trema splits
 GRIEKS_SAMEN = ("th", "ch", "ph", "rh")              # one consonant
 GRIEKS_VAST = ("br", "bl", "kr", "kl", "gr", "gl", "pr", "pl", "tr", "dr", "chr", "thr", "phr")
 
 
 def grieks(core):
     """Greek names with an accent or diaeresis (Dauíd, Abraä́m, Iakób, Allelóuia, Aäron):
-    every vowel is its own syllable (Da-u-íd, A-bra-ä́m, I-a-kób), except 'ou' and a
-    doubled vowel. One consonant goes to the next syllable, muta cum liquida stays
+    every vowel is its own syllable (A-bra-ä́m, I-a-kób), except a diphthong (au eu ou ai
+    ei oi: Dau-íd, Mat-thaí-os) and a doubled vowel; a trema always splits (Mo-ü-sés). One consonant goes to the next syllable, muta cum liquida stays
     together (A-bra-), other clusters split (Mat-tha-í-os, A-bes-sa-lóm)."""
     base = ["" if unicodedata.combining(c) else unicodedata.normalize("NFD", c)[0].lower()
             for c in core]
@@ -1670,7 +1671,7 @@ def grieks(core):
             j = i + 1
             while j < n and base[j] == "":
                 j += 1
-            if j < n and not trema[j] and (base[i] + base[j] == "ou" or base[j] == base[i]):
+            if j < n and not trema[j] and (base[i] + base[j] in GRIEKS_TWEEKLANK or base[j] == base[i]):
                 j += 1
                 while j < n and base[j] == "":
                     j += 1
@@ -1702,7 +1703,7 @@ def is_grieks(core):
 
 
 def syllabify(piece):
-    """Greek names with an accent or diaeresis go by `grieks` (Da-u-íd, A-bra-ä́m).
+    """Greek names with an accent or diaeresis go by `grieks` (Dau-íd, A-bra-ä́m).
     Split a word (or word-piece) into syllables by a vowel-group heuristic, keeping
     every character. A single consonant between vowels starts the next syllable; a
     cluster leaves one consonant with the previous syllable (so bloedverwant -> bloed,
