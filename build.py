@@ -47,7 +47,6 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .wrap{max-width:52em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
 header.site{text-align:center;margin:0 0 1.8em}
 header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
-header.site p{margin:.3em 0 0;color:#6b645a;font-style:italic}
 h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
  border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
 .grid{display:grid;grid-template-columns:repeat(10,1fr);gap:.4em}
@@ -67,9 +66,9 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .odes a:hover{color:var(--accent)}
 .odes li.off{color:#a69f92;background:#faf8f2}
 .tools{text-align:center;margin:1.6em 0 0}
-.toplink{text-align:center;margin:-.6em 0 0}
-.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
-.toplink a:hover{text-decoration-thickness:2px}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:none}
+.toplink a:hover{opacity:.7}
 .tools a{display:inline-block;color:var(--accent);text-decoration:none;border:1px solid var(--accent);
  border-radius:999px;padding:.35em 1.2em;font-size:.9em}
 .tools a:hover{background:var(--accent);color:#fff}
@@ -198,8 +197,8 @@ def write_index(available):
 <div class="wrap">
   <header class="site">
     <h1>Bijbelgezang</h1>
+    <p class="toplink"><a href="bijbel/index.html">Lees de Septuaginta Bijbel</a></p>
   </header>
-  <p class="toplink"><a href="bijbel/index.html">Lees de Septuaginta Bijbel</a></p>
 
   <h2>Psalmen</h2>
   <div class="grid">

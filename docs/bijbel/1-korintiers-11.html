@@ -13,9 +13,11 @@ body{margin:0;background:var(--paper);color:var(--ink);
  font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
 .wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
 .wide{max-width:52em}
-header.site{text-align:center;margin:0 0 1.6em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
 header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
-header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:none}
+.toplink a:hover{opacity:.7}
 h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
  border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
 .pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
@@ -26,6 +28,8 @@ h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--ac
 .pnav a.home{border-color:transparent}
 .pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
 .book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
 .book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
 .book summary::-webkit-details-marker{display:none}
@@ -77,6 +81,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 <body>
 <div class="wrap">
 <nav class="pnav "><a class="prev" href="johannes-6.html">‹&nbsp;Johannes 6</a><a class="home" href="index.html#1-korintiers">Bijbel</a><a class="next" href="jakobus-1.html">Jakobus 1&nbsp;›</a></nav><h1 class="ch">1 Korintiërs 11</h1><p class="range">verzen 23–26</p><article class="text"><p class="poem"><span class="ln"><sup class="v" id="v23">23</sup>ik heb van de Heer ontvangen, wat ik ook u allen overgeleverd heb: dat de Heer, in de nacht waarin Hij werd verraden, brood nam,</span><span class="ln"><sup class="v" id="v24">24</sup>en gedankt hebbende, brak Hij het en zei: “Neem, eet. Dit is Mijn lichaam dat voor u allen gebroken wordt. Doe dit tot Mijn gedachtenis.”</span><span class="ln"><sup class="v" id="v25">25</sup>Zo ook de drinkbeker na de maaltijd, zeggende: “Deze drinkbeker is het Nieuwe Testament in Mijn bloed. Doe dit, zo vaak als u allen het drinken, tot Mijn gedachtenis.”</span><span class="ln"><sup class="v" id="v26">26</sup>Want zo vaak als u allen het brood eten en de drinkbeker drinken, verkondigen u allen de dood van de Heer, totdat Hij komt.</span></p></article><nav class="pnav bottom"><a class="prev" href="johannes-6.html">‹&nbsp;Johannes 6</a><a class="home" href="index.html#1-korintiers">Bijbel</a><a class="next" href="jakobus-1.html">Jakobus 1&nbsp;›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
 <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p></footer>
 </div>
 </body>

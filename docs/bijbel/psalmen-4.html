@@ -13,9 +13,11 @@ body{margin:0;background:var(--paper);color:var(--ink);
  font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
 .wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
 .wide{max-width:52em}
-header.site{text-align:center;margin:0 0 1.6em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
 header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
-header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:none}
+.toplink a:hover{opacity:.7}
 h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
  border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
 .pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
@@ -26,6 +28,8 @@ h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--ac
 .pnav a.home{border-color:transparent}
 .pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
 .book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
 .book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
 .book summary::-webkit-details-marker{display:none}
@@ -77,6 +81,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 <body>
 <div class="wrap">
 <nav class="pnav "><a class="prev" href="psalmen-3.html">‹&nbsp;Psalm 3</a><a class="home" href="index.html#psalmen">Bijbel</a><a class="next" href="psalmen-5.html">Psalm 5&nbsp;›</a></nav><h1 class="ch">Psalm 4</h1><nav class="strip"><a class="cell" href="psalmen-1.html">1</a><a class="cell" href="psalmen-2.html">2</a><a class="cell" href="psalmen-3.html">3</a><span class="cell cur">4</span><a class="cell" href="psalmen-5.html">5</a><a class="cell" href="psalmen-6.html">6</a><a class="cell" href="psalmen-7.html">7</a><a class="cell" href="psalmen-8.html">8</a><a class="cell" href="psalmen-9.html">9</a><a class="cell" href="psalmen-10.html">10</a><a class="cell" href="psalmen-11.html">11</a><a class="cell" href="psalmen-12.html">12</a><a class="cell" href="psalmen-13.html">13</a><a class="cell" href="psalmen-14.html">14</a><a class="cell" href="psalmen-15.html">15</a><a class="cell" href="psalmen-16.html">16</a><a class="cell" href="psalmen-17.html">17</a><a class="cell" href="psalmen-18.html">18</a><a class="cell" href="psalmen-24.html">24</a><a class="cell" href="psalmen-33.html">33</a><a class="cell" href="psalmen-39.html">39</a><a class="cell" href="psalmen-94.html">94</a><a class="cell" href="psalmen-97.html">97</a><a class="cell" href="psalmen-104.html">104</a><a class="cell" href="psalmen-116.html">116</a><a class="cell" href="psalmen-118.html">118</a></nav><p class="sing"><a href="../psalmen/psalm4.html">Zing mee</a></p><article class="text"><p class=""><span class="ln"><i>Ten einde toe; een ode van Dauíd onder de psalmen.</i></span></p><p class="poem"><span class="ln"><sup class="v" id="v2">2</sup>Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid naar Mij.</span><span class="ln in">In verdrukking heeft U Mij verbreed; ontferm U over Mij en luister naar Mijn gebed.</span></p><p class="poem"><span class="ln"><sup class="v" id="v3">3</sup>O zonen van de mensen, hoe lang zullen u allen traag van hart zijn?</span><span class="ln in">Waarom hebben u allen de ijdelheid lief, en zoeken u allen de leugen?</span></p><p class=""><span class="ln"><i>Diapsalma</i></span></p><p class="poem"><span class="ln"><sup class="v" id="v4">4</sup>Weet ook, dat de Heer Zijn Vrome wonderlijk gemaakt heeft;</span><span class="ln in">de Heer zal naar Mij luisteren, wanneer Ik tot Hem uitroep.</span></p><p class="poem"><span class="ln"><sup class="v" id="v5">5</sup>Wees toornig en zondig niet;</span><span class="ln in">spreek in uw harten en wees op uw bedden doorstoken.</span></p><p class=""><span class="ln"><i>Diapsalma</i></span></p><p class="poem"><span class="ln"><sup class="v" id="v6">6</sup>Offer een offerande van rechtvaardigheid,</span><span class="ln in">en hoop op de Heer.</span></p><p class="poem"><span class="ln"><sup class="v" id="v7">7</sup>Velen zeggen: “Wie zal ons goede dingen doen zien?”</span><span class="ln in">Het licht van Uw aangezicht is op ons gestempeld, o Heer!</span></p><p class="poem"><span class="ln"><sup class="v" id="v8">8</sup>U heeft vrolijkheid in Mijn hart gegeven;</span><span class="ln in">vanaf de tijd van hun graan, wijn en olie zijn zij vermenigvuldigd.</span></p><p class="poem"><span class="ln"><sup class="v" id="v9">9</sup>In vrede zal Ik tezamen neerliggen en slapen,</span><span class="ln in">want U, o Heer, alleen heeft Mij op hoop doen legeren.</span></p></article><nav class="pnav bottom"><a class="prev" href="psalmen-3.html">‹&nbsp;Psalm 3</a><a class="home" href="index.html#psalmen">Bijbel</a><a class="next" href="psalmen-5.html">Psalm 5&nbsp;›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
 <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p></footer>
 </div>
 </body>

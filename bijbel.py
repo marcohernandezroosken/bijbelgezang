@@ -204,9 +204,11 @@ body{margin:0;background:var(--paper);color:var(--ink);
  font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
 .wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
 .wide{max-width:52em}
-header.site{text-align:center;margin:0 0 1.6em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
 header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
-header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:none}
+.toplink a:hover{opacity:.7}
 h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
  border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
 .pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
@@ -217,6 +219,8 @@ h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--ac
 .pnav a.home{border-color:transparent}
 .pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
 .book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
 .book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
 .book summary::-webkit-details-marker{display:none}
@@ -278,6 +282,7 @@ def page(title, body, wide=False):
 <body>
 <div class="wrap{' wide' if wide else ''}">
 {body}
+{pp.PNAV_JS}
 {pp.site_footer()}
 </div>
 </body>
@@ -371,8 +376,7 @@ def render_index(chs):
                          f'<div class="grid">{"".join(cells)}</div></details>')
         if items:
             sections.append(f'<h2>{label}</h2>' + "".join(items))
-    body = f"""<nav class="pnav"><span class="prev"></span><a class="home" href="../index.html">Bijbelgezang</a><span class="next"></span></nav>
-<header class="site"><h1>Bijbel</h1></header>
+    body = f"""<header class="site"><h1>Bijbel</h1><p class="toplink"><a href="../index.html">Bijbelgezang</a></p></header>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek"></div>
 {"".join(sections)}
 <p class="empty" id="none" hidden>—</p>

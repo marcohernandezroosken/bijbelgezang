@@ -1657,6 +1657,8 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .pnav a.home,.pnav a.home:hover,.pnav a.home:active,.pnav a.home:focus{border-color:transparent;
  background:transparent;color:var(--accent);font-size:1em;outline:none;-webkit-tap-highlight-color:transparent}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
 .sing{position:sticky;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
  flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper);
  box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
@@ -1791,6 +1793,11 @@ SING_JS = """(function(){
 })();"""
 
 
+# Past de rij vorige/beginpagina/volgende niet (lange namen, zoals bij de oden), dan komt de
+# beginpagina-link een regel hoger en staan de knoppen eronder.
+PNAV_JS = "<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>"
+
+
 def nav_html(nav):
     """nav = {"prev": (href, label) | None, "next": ..., "home": (href, label) | None}
     -> a bar with the previous / next song by name."""
@@ -1882,7 +1889,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
-           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + site_footer()
+           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
