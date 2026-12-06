@@ -117,6 +117,10 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
   ademhaling na elke regel = 2,2 tel; rust bij een †-teken = 1,4 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
   niet vóór een ademhaling; nog steeds losse tonen per noot (geen glijdende oscillator). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
+- **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
+  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`). Weergave-
+  schakelaar op de meezing-pagina: Noten / Klemtonen (noten verborgen, vet blijft) / Tekst;
+  bewaard als `bg_view` in localStorage.
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Meezing-speler** (`SING_JS`/`SING_CSS`): tonen worden steeds ~8 s vooruit ingepland
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange

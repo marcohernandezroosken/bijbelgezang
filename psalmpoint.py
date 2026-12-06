@@ -492,7 +492,12 @@ def parse_file(path):
     return meta, verses
 
 
-def build_words(text, notes, intro, ln, raw=False):
+class Acc(str):
+    """A syllable on an accented note of the formula (Palmer's '^' in modi.txt): the
+    stressed syllable of the cadence. Printed bold (PDF and website)."""
+
+
+def build_words(text, notes, intro, ln, raw=False, acc=()):
     """-> list of words; word = list of (syllable_text, neume_or_None).
     A separator starts a new syllable (the piece of text up to the next separator
     or space) and says how it is sung:
@@ -524,7 +529,7 @@ def build_words(text, notes, intro, ln, raw=False):
     if len(intro) > len(order):
         raise ValueError(f"line {ln}: intonation has {len(intro)} notes but the line "
                          f"has only {len(order)} syllables")
-    assign = {}
+    assign, accented = {}, set()
     for k, nm in enumerate(intro):                     # intonation: first syllables
         assign[order[k]] = nm
     if notes:
@@ -544,12 +549,14 @@ def build_words(text, notes, intro, ln, raw=False):
                 raise ValueError(f"line {ln}: more marked syllables than notes in the "
                                  f"formula ({len(notes)}); use '=' to repeat a note")
             assign[pos] = prev = notes[ni]
+            if ni in acc:
+                accented.add(pos)
             ni += 1
     def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
         a = assign.get(pos)
         return a if raw else clean(a, ln)
-    return [[(s, neume_for((wi, si))) for si, s in enumerate(w)]
-            for wi, w in enumerate(words)]
+    return [[(Acc(s) if (wi, si) in accented else s, neume_for((wi, si)))
+             for si, s in enumerate(w)] for wi, w in enumerate(words)]
 
 
 def build_line(text, pointing, tenor, ln, intro="", raw=False):
@@ -569,7 +576,8 @@ def build_line(text, pointing, tenor, ln, intro="", raw=False):
                 lines[-1][-1].append((PAUSE if sym == "*" else DAGGER, None))
             lines.append([])                               # every pause ends the display line
         lines[-1].extend(build_words(t, parse_notes(p, tenor),
-                                     parse_notes(intro, tenor) if k == 0 else [], ln, raw))
+                                     parse_notes(intro, tenor) if k == 0 else [], ln, raw,
+                                     accents(p)))
     return [l for l in lines if l]
 
 
@@ -1100,12 +1108,27 @@ def sw(st, text):
     return pdfmetrics.stringWidth(text.replace("\u00a0", " "), st.font, st.size)
 
 
+def syl_font(st, syl):
+    """Accented syllables (Acc) are set in bold."""
+    return st.bold if isinstance(syl, Acc) else st.font
+
+
+def ssw(st, syl):
+    """Width of one syllable in its own font."""
+    return pdfmetrics.stringWidth(syl.replace("\u00a0", " "), syl_font(st, syl), st.size)
+
+
+def wsw(st, word):
+    """Width of a word (list of (syllable, neume)), accented syllables bold."""
+    return sum(ssw(st, s) for s, _ in word)
+
+
 def layout_rows(words, st, first_avail, next_avail):
     """Wrap whole words into rows -> [[(x, word), ...], ...]"""
     space = sw(st, " ")
     rows, cur, x, avail = [], [], 0.0, first_avail
     for w in words:
-        ww = sw(st, "".join(s for s, _ in w))
+        ww = wsw(st, w)
         if cur and x + ww > avail:
             rows.append(cur)
             cur, x, avail = [], 0.0, next_avail
@@ -1120,7 +1143,7 @@ def row_text_width(st, row):
     if not row:
         return 0.0
     x, word = row[-1]
-    return x + sw(st, "".join(s for s, _ in word))
+    return x + wsw(st, word)
 
 
 def row_marks(st, row):
@@ -1131,8 +1154,10 @@ def row_marks(st, row):
             if nm:
                 core = syl.strip(PUNCT) or syl
                 lead = len(syl) - len(syl.lstrip(PUNCT))
-                out.append((pos + sw(st, syl[:lead]) + sw(st, core) / 2, nm))
-            pos += sw(st, syl)
+                f = syl_font(st, syl)
+                w = lambda t: pdfmetrics.stringWidth(t, f, st.size)
+                out.append((pos + w(syl[:lead]) + w(core) / 2, nm))
+            pos += ssw(st, syl)
     return out
 
 
@@ -1205,13 +1230,17 @@ def pdf_music(c, secs, ls, x0, yb):
 def draw_row(c, st, x_left, base_y, row):
     for x, word in row:
         wx = x_left + x
-        main = "".join(s for s, _ in word if s not in SYMS)
-        c.setFont(st.font, st.size)
         c.setFillGray(0)
-        c.drawString(wx, base_y, main)
+        for syl, _ in word:                                   # syllable by syllable: bold accents
+            if syl in SYMS:
+                continue
+            c.setFont(syl_font(st, syl), st.size)
+            c.drawString(wx, base_y, syl)
+            wx += ssw(st, syl)
         if word and word[-1][0] in SYMS:
+            c.setFont(st.font, st.size)
             c.setFillColorRGB(*ACCENT)
-            c.drawString(wx + sw(st, main), base_y, word[-1][0].replace("\u00a0", " "))
+            c.drawString(wx, base_y, word[-1][0].replace("\u00a0", " "))
             c.setFillGray(0)
     for cx, nm in row_marks(st, row):
         pdf_mark(c, st, x_left + cx, base_y, nm)
@@ -1567,7 +1596,8 @@ def html_line_sing(words, st, meta, ctr):
                              + f'<span class="pause">&nbsp;{s[-1]}</span></span>')
             elif rn is not None:                      # a pointed note (mediation / ending)
                 drawn = rn if any(x != 0 for x in rn) else None    # don't draw an oval for the tenor
-                inner.append(add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)))  # a podatus: one beat per note
+                inner.append(add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),  # a podatus: one beat per note
+                                 "syl acc" if isinstance(s, Acc) else "syl")
                              + html_syllable(s, drawn, st) + "</span>")
             else:                                     # recitation: brisk, weighted by consonants
                 for sub in syllabify(s):
@@ -1612,6 +1642,14 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .syl.lit{background:rgba(140,43,31,.16);color:var(--accent)}
 .syl.lit .s svg{fill:var(--accent)}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
+.acc{font-weight:700}
+.view{display:inline-flex;border:1px solid var(--note);border-radius:999px;overflow:hidden;font-size:.8em}
+.view button{font:inherit;color:var(--note);background:transparent;border:0;padding:.25em .75em;cursor:pointer}
+.view button+button{border-left:1px solid var(--note)}
+.view button[aria-pressed="true"]{background:var(--note);color:var(--paper)}
+body.v-klem .s svg,body.v-klem .num,body.v-tekst .s svg,body.v-tekst .num{display:none}
+body.v-tekst .acc{font-weight:inherit}
+body.v-klem .half,body.v-tekst .half{line-height:1.6}
 """
 
 SING_JS = """(function(){
@@ -1690,6 +1728,14 @@ SING_JS = """(function(){
    if(playing){ if(reTimer)clearTimeout(reTimer); reTimer=setTimeout(function(){ if(playing) playFrom(curIdx); },60); } });
  if(sel) sel.addEventListener("change", function(){ save("bg_pitch", sel.selectedIndex-4);  // live pitch
    if(playing) playFrom(curIdx); });
+ var views=Array.prototype.slice.call(document.querySelectorAll(".view button"));
+ function setView(v){ document.body.classList.remove("v-noten","v-klem","v-tekst");   // noten / klemtonen / tekst
+   document.body.classList.add("v-"+v);
+   views.forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-v")===v ? "true" : "false"); }); }
+ var v0="noten"; try{ var vs=localStorage.getItem("bg_view"); if(vs==="klem"||vs==="tekst") v0=vs; }catch(e){}
+ setView(v0);
+ views.forEach(function(b){ b.addEventListener("click", function(){ var v=b.getAttribute("data-v");
+   setView(v); save("bg_view", v); }); });
  els.forEach(function(node, ix){ node.addEventListener("click", function(){   // click a word to jump
    var k=elToSeq[ix]; if(k===undefined) return; curIdx=k;
    if(playing){ playFrom(k); } else { litNow(ix); label(); } }); });
@@ -1757,7 +1803,12 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '<datalist id="tempoticks">'
                 + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
                 + '</datalist>'
-                '<output id="tempoVal">4 / 7</output></label></div>')
+                '<output id="tempoVal">4 / 7</output></label>'
+                '<span class="view" role="group" aria-label="Weergave">'
+                '<button type="button" data-v="noten" aria-pressed="true">Noten</button>'
+                '<button type="button" data-v="klem" aria-pressed="false">Klemtonen</button>'
+                '<button type="button" data-v="tekst" aria-pressed="false">Tekst</button>'
+                '</span></div>')
     seq = []
     ctr = [0]
     for v, (disp, levels, joined) in zip(verses, song_layout(meta, verses, raw=True)):  # raw: keep tenor-pitch cadence notes
