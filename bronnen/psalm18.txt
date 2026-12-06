@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       18 (19)
 psalmtitle:    Tot het uiterste: een psalm van Dauíd.
-heading:       auto
+heading:       De hemelen vermelden de glorie van God
 toon:          III.5
 pointering:    palmer
 transpose:     G

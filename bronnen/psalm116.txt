@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       116 (117)
 psalmtitle:    Allelóuia!
-heading:       auto
+heading:       Prijs de Heer, alle natiën
 toon:          V.1
 pointering:    palmer
 alternatief:   VII.5

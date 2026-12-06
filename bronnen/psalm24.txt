@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       24 (25)
 psalmtitle:    Een psalm van Dauíd.
-heading:       auto
+heading:       Tot U, o Heer, hef Ik Mijn ziel op
 toon:          II.1
 pointering:    palmer
 transpose:     G

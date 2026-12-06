@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       14 (15)
 psalmtitle:    Een psalm van Dauíd.
-heading:       auto
+heading:       O Heer, wie zal verblijven in Uw tabernakel
 toon:          VIII.5
 alternatief:   V.2
 transpose:     G

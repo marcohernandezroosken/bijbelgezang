@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       39 (40)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
-heading:       auto
+heading:       Ik heb wachtend gewacht op de Heer
 subtitle:      Recto tono
 reciting note: C
 transpose:     G

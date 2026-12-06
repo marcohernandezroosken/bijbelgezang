@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       11 (12)
 psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.
-heading:       auto
+heading:       Red Mij, o Heer
 toon:          I.2
 alternatief:   VII.1
 transpose:     G

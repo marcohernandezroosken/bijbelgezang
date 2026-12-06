@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       104 (105)
 psalmtitle:    Allelóuia!
-heading:       auto
+heading:       Belijd de Heer openlijk en roep Zijn Naam aan
 toon:          III.1
 pointering:    palmer
 alternatief:   III.5

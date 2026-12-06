@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       15 (16)
 psalmtitle:    Een inscriptie van Dauíd.
-heading:       auto
+heading:       Bewaak Mij, o Heer
 toon:          I.1
 pointering:    palmer
 transpose:     G

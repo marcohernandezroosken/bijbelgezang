@@ -1,7 +1,7 @@
 label:         Psalm
 chapter:       97 (98)
 psalmtitle:    Een psalm van Dauíd.
-heading:       auto
+heading:       Zing een nieuw lied voor de Heer
 toon:          I.4
 pointering:    palmer
 alternatief:   VI
