@@ -138,6 +138,8 @@ def tidy(text):
     # vertaalkeuzes van de site
     text = re.sub(r"\bjullie\b", "u allen", text)
     text = re.sub(r"\bJullie\b", "U allen", text)
+    # na een voorzetsel dat al meervoud aangeeft volstaat 'u' (keuze gebruiker)
+    text = re.sub(r"\b(één van|onder|tussen) u allen\b", r"\1 u", text)
     for a, b in (("Heere", "Heer"), ("Jezus", "Iesóus"), ("David", "Dauíd"),
                  ("Zoon der mensen", "Zoon van de mensen")):
         text = re.sub(r"\b%s\b" % a, b, text)
