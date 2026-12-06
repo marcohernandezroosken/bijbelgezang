@@ -1,6 +1,6 @@
 label:         Psalm
 chapter:       118 (119)
-psalmtitle:    Allelouia.
+psalmtitle:    Allelóuia.
 heading:       Gelukzalig zijn de onbevlekten van weg
 toon:          III.5
 transpose:     G
@@ -27,7 +27,7 @@ transpose:     G
    om Uw inzettingen in acht |te |ne|men!
 
 6. Dan zou Ik nooit |be|schaamd |wor|den,
-   terwijl Ik al Uw gebo|den |aan |schouw.
+   terwijl Ik al Uw gebo|den |aan|schouw.
 
 7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
    wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.
@@ -49,7 +49,7 @@ transpose:     G
    leer Mij Uw in|zet|tin|gen.
 
 13. |Met |Mijn |lip|pen
-   heb Ik al de oordelen van Uw Mond |ver|kon|digd.
+   heb Ik al de oordelen van Uw mond |ver|kon|digd.
 
 14. In de weg van Uw getuigenissen heb Ik een ge|noe|gen |ge|had,
    zoals in vele |rijk|dom|men.
@@ -59,7 +59,7 @@ transpose:     G
 
 16. Aan Uw inzettingen heb Ik |Mij |toe|ge|wijd;
    Ik ben Uw woorden niet |ver|ge|ten.
-~ 3 Gimal
+~ 3 Gimel
 
 17. |Ver|geld |Uw |slaaf;
    Ik zal leven en Uw woorden in |acht |ne|men.
