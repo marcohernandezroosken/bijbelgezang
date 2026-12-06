@@ -1,0 +1,350 @@
+#!/usr/bin/env python3
+"""De Bijbel-pagina: gewone (niet gezongen) bijbelteksten met een hoofdstukbrowser.
+
+  bronnen/bijbel/<slug>-<hoofdstuk>.txt  ->  docs/bijbel/<slug>-<hoofdstuk>.html
+  overzicht van boeken en hoofdstukken   ->  docs/bijbel/index.html
+
+Bronformaat (zie bronnen/bijbel/jakobus-1.txt, spreuken-1.txt):
+  boek: Jakobus            boeknaam zoals in BOOKS hieronder
+  hoofdstuk: 1             psalmen LXX-genummerd: `hoofdstuk: 116 (117)`
+  bron: ...                (optioneel, niet getoond)
+  <lege regel>
+  tekst:  elke bronregel = een weergaveregel; lege regel = nieuwe alinea;
+          een regel die met een tab/spaties begint springt in (poëzie).
+  [12]       versnummer (overal in een regel)
+  *woorden*  cursief (toegevoegde woorden)
+  {woorden}  citaat uit het OT (kleinkapitaal)
+  [^tekst]   voetnoot        [@tekst]  kruisverwijzing (ook als voetnoot)
+
+Gebruikt door build.py; tools/tex2bijbel.py maakt bronnen uit de LaTeX van de gebruiker.
+"""
+import glob
+import html
+import os
+import re
+
+import psalmpoint as pp
+
+# (naam, slug, aantal hoofdstukken) in canonieke volgorde; psalmen in LXX-telling (151)
+OT = [
+    ("Genesis", "genesis", 50), ("Exodus", "exodus", 40), ("Leviticus", "leviticus", 27),
+    ("Numeri", "numeri", 36), ("Deuteronomium", "deuteronomium", 34), ("Jozua", "jozua", 24),
+    ("Richteren", "richteren", 21), ("Ruth", "ruth", 4), ("1 Samuël", "1-samuel", 31),
+    ("2 Samuël", "2-samuel", 24), ("1 Koningen", "1-koningen", 22), ("2 Koningen", "2-koningen", 25),
+    ("1 Kronieken", "1-kronieken", 29), ("2 Kronieken", "2-kronieken", 36), ("Ezra", "ezra", 10),
+    ("Nehemia", "nehemia", 13), ("Esther", "esther", 10), ("Job", "job", 42),
+    ("Psalmen", "psalmen", 151), ("Spreuken", "spreuken", 31), ("Prediker", "prediker", 12),
+    ("Hooglied", "hooglied", 8), ("Jesaja", "jesaja", 66), ("Jeremia", "jeremia", 52),
+    ("Klaagliederen", "klaagliederen", 5), ("Ezechiël", "ezechiel", 48), ("Daniël", "daniel", 12),
+    ("Hosea", "hosea", 14), ("Joël", "joel", 3), ("Amos", "amos", 9), ("Obadja", "obadja", 1),
+    ("Jona", "jona", 4), ("Micha", "micha", 7), ("Nahum", "nahum", 3), ("Habakuk", "habakuk", 3),
+    ("Sefanja", "sefanja", 3), ("Haggaï", "haggai", 2), ("Zacharia", "zacharia", 14),
+    ("Maleachi", "maleachi", 4),
+]
+NT = [
+    ("Matteüs", "matteus", 28), ("Marcus", "marcus", 16), ("Lucas", "lucas", 24),
+    ("Johannes", "johannes", 21), ("Handelingen", "handelingen", 28), ("Romeinen", "romeinen", 16),
+    ("1 Korintiërs", "1-korintiers", 16), ("2 Korintiërs", "2-korintiers", 13),
+    ("Galaten", "galaten", 6), ("Efeziërs", "efeziers", 6), ("Filippenzen", "filippenzen", 4),
+    ("Kolossenzen", "kolossenzen", 4), ("1 Tessalonicenzen", "1-tessalonicenzen", 5),
+    ("2 Tessalonicenzen", "2-tessalonicenzen", 3), ("1 Timoteüs", "1-timoteus", 6),
+    ("2 Timoteüs", "2-timoteus", 4), ("Titus", "titus", 3), ("Filemon", "filemon", 1),
+    ("Hebreeën", "hebreeen", 13), ("Jakobus", "jakobus", 5), ("1 Petrus", "1-petrus", 5),
+    ("2 Petrus", "2-petrus", 3), ("1 Johannes", "1-johannes", 5), ("2 Johannes", "2-johannes", 1),
+    ("3 Johannes", "3-johannes", 1), ("Judas", "judas", 1), ("Openbaring", "openbaring", 22),
+]
+BOOKS = OT + NT
+BY_SLUG = {s: (n, s, c) for n, s, c in BOOKS}
+BY_NAME = {n: (n, s, c) for n, s, c in BOOKS}
+ORDER = {s: i for i, (_, s, _) in enumerate(BOOKS)}
+
+
+def parse(path):
+    meta, body = {}, []
+    with open(path, encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    i = 0
+    while i < len(lines) and lines[i].strip():
+        k, _, v = lines[i].partition(":")
+        meta[k.strip().lower()] = v.strip()
+        i += 1
+    body = lines[i + 1:]
+    book = BY_NAME.get(meta.get("boek", ""))
+    if not book:
+        raise SystemExit(f"{path}: onbekend boek {meta.get('boek')!r} (zie BOOKS in bijbel.py)")
+    label = meta.get("hoofdstuk", "")
+    num = int(re.match(r"\d+", label).group(0))
+    paras, cur = [], []
+    for ln in body:
+        if not ln.strip():
+            if cur:
+                paras.append(cur)
+                cur = []
+            continue
+        cur.append((bool(re.match(r"[ \t]", ln)), ln.strip()))
+    if cur:
+        paras.append(cur)
+    verses = [int(v) for v in re.findall(r"\[(\d+)\]", "\n".join(body))]
+    return {"book": book, "num": num, "label": label, "paras": paras, "verses": verses,
+            "path": path}
+
+
+def verse_range(verses):
+    """[1,2,3,5,6] -> '1–3, 5–6'"""
+    out, start, prev = [], None, None
+    for v in sorted(set(verses)):
+        if start is None:
+            start = prev = v
+        elif v == prev + 1:
+            prev = v
+        else:
+            out.append((start, prev))
+            start = prev = v
+    if start is not None:
+        out.append((start, prev))
+    return ", ".join(f"{a}" if a == b else f"{a}–{b}" for a, b in out)
+
+
+def inline(text, notes):
+    """Markeringen -> HTML; voetnoten worden aan notes toegevoegd."""
+    out, i = [], 0
+    while i < len(text):
+        if text.startswith("[^", i) or text.startswith("[@", i):
+            depth, j = 0, i
+            while j < len(text):
+                if text[j] == "[":
+                    depth += 1
+                elif text[j] == "]":
+                    depth -= 1
+                    if depth == 0:
+                        break
+                j += 1
+            kind = "ref" if text[i + 1] == "@" else "note"
+            notes.append((kind, inline(text[i + 2:j].strip(), [])))
+            n = len(notes)
+            out.append(f'<sup class="fn" id="fnr{n}"><a href="#fn{n}">{n}</a></sup>')
+            i = j + 1
+            continue
+        m = re.match(r"\[(\d+)\]\s*", text[i:])
+        if m:
+            v = m.group(1)
+            out.append(f'<sup class="v" id="v{v}">{v}</sup>')
+            i += len(m.group(0))
+            continue
+        out.append(text[i])
+        i += 1
+    s = "".join(out)
+    # escape the text parts (not our tags): do it on the pieces outside <...>
+    parts = re.split(r"(<[^>]+>)", s)
+    s = "".join(p if p.startswith("<") else html.escape(p, quote=False) for p in parts)
+    s = re.sub(r"\*([^*]+)\*", r"<i>\1</i>", s)
+    s = re.sub(r"\{([^{}]+)\}", r'<span class="cit">\1</span>', s)
+    return s
+
+
+CSS = """
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.6em}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+"""
+
+
+def page(title, body, wide=False):
+    return f"""<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{html.escape(title)}</title>
+<style>{CSS}</style>
+</head>
+<body>
+<div class="wrap{' wide' if wide else ''}">
+{body}
+{pp.site_footer()}
+</div>
+</body>
+</html>
+"""
+
+
+def href(ch):
+    return f"{ch['book'][1]}-{ch['num']}.html"
+
+
+def title(ch):
+    name = ch["book"][0]
+    if ch["book"][1] == "psalmen":
+        return f"Psalm {ch['label']}"
+    return f"{name} {ch['label']}"
+
+
+def render_chapter(ch, all_chs, prev, nxt):
+    notes = []
+    blocks = []
+    last_v = None
+    for para in ch["paras"]:
+        text = " ".join(t for _, t in para)
+        first = re.search(r"\[(\d+)\]", text)
+        if first and last_v is not None and int(first.group(1)) > last_v + 1:
+            blocks.append('<p class="gap">…</p>')
+        vs = [int(v) for v in re.findall(r"\[(\d+)\]", text)]
+        if vs:
+            last_v = vs[-1]
+        poem = any(ind for ind, _ in para) or len(para) > 1
+        lines = "".join(f'<span class="ln{" in" if ind else ""}">{inline(t, notes)}</span>'
+                        for ind, t in para)
+        blocks.append(f'<p class="{"poem" if poem else ""}">{lines}</p>')
+    mine = sorted((c for c in all_chs if c["book"] == ch["book"]), key=lambda c: c["num"])
+    have = {c["num"]: c for c in mine}
+    strip = []
+    for n in range(1, ch["book"][2] + 1):
+        if n == ch["num"]:
+            strip.append(f'<span class="cell cur">{n}</span>')
+        elif n in have:
+            strip.append(f'<a class="cell" href="{href(have[n])}">{n}</a>')
+    strip_html = ""
+    if len(mine) > 1:
+        strip_html = '<nav class="strip">' + "".join(strip) + "</nav>"
+
+    def nav(cls=""):
+        p = f'<a class="prev" href="{href(prev)}">‹&nbsp;{html.escape(title(prev))}</a>' if prev else '<span class="prev"></span>'
+        n = f'<a class="next" href="{href(nxt)}">{html.escape(title(nxt))}&nbsp;›</a>' if nxt else '<span class="next"></span>'
+        return f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{ch["book"][1]}">Bijbel</a>{n}</nav>'
+
+    notes_html = ""
+    if notes:
+        items = "".join(
+            f'<li id="fn{k}">{"<span class=kind>Zie </span>" if kind == "ref" else ""}{t}'
+            f'<a class="back" href="#fnr{k}" aria-label="terug">↩</a></li>'
+            for k, (kind, t) in enumerate(notes, 1))
+        notes_html = f'<section class="notes"><ol>{items}</ol></section>'
+    body = (nav() + f'<h1 class="ch">{html.escape(title(ch))}</h1>'
+            + f'<p class="range">{"vers" if len(set(ch["verses"])) == 1 else "verzen"} {verse_range(ch["verses"])}</p>'
+            + strip_html + '<article class="text">' + "".join(blocks) + "</article>"
+            + notes_html + nav("bottom"))
+    return page(f"{title(ch)} — Bijbelgezang", body)
+
+
+def render_index(chs):
+    by_book = {}
+    for c in chs:
+        by_book.setdefault(c["book"][1], {})[c["num"]] = c
+    sections = []
+    for label, books in (("Oude Testament", OT), ("Nieuwe Testament", NT)):
+        items = []
+        for name, slug, count in books:
+            if slug not in by_book:
+                continue
+            have = by_book[slug]
+            cells = []
+            for n in range(1, count + 1):
+                if n in have:
+                    c = have[n]
+                    tip = f'{title(c)}: {"vers" if len(set(c["verses"])) == 1 else "verzen"} {verse_range(c["verses"])}'
+                    cells.append(f'<a class="cell" href="{href(c)}" title="{html.escape(tip)}">{n}</a>')
+                else:
+                    cells.append(f'<span class="cell off">{n}</span>')
+            cnt = f'{len(have)} van {count} hoofdstuk{"" if count == 1 else "ken"}'
+            items.append(f'<details class="book" id="{slug}" open data-name="{html.escape(name.lower())}">'
+                         f'<summary><span class="t">{html.escape(name)}</span><span class="cnt">{cnt}</span></summary>'
+                         f'<div class="grid">{"".join(cells)}</div></details>')
+        if items:
+            sections.append(f'<h2>{label}</h2>' + "".join(items))
+    body = f"""<nav class="pnav"><span class="prev"></span><a class="home" href="../index.html">Bijbelgezang</a><span class="next"></span></nav>
+<header class="site"><h1>Bijbel</h1><p>Vertaling in wording: de beschikbare hoofdstukken</p></header>
+<div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek"></div>
+<p class="legend">Klik op een rood hoofdstuknummer om het te lezen; grijze hoofdstukken zijn nog niet vertaald.</p>
+{"".join(sections)}
+<p class="empty" id="none" hidden>Geen boek gevonden.</p>
+<script>
+(function(){{var q=document.getElementById('q'),none=document.getElementById('none');
+q.addEventListener('input',function(){{var v=q.value.trim().toLowerCase(),n=0;
+document.querySelectorAll('.book').forEach(function(b){{var hit=!v||b.dataset.name.indexOf(v)>=0;
+b.hidden=!hit;if(hit)n++;}});
+document.querySelectorAll('h2').forEach(function(h){{var e=h.nextElementSibling,any=false;
+while(e&&e.classList.contains('book')){{if(!e.hidden)any=true;e=e.nextElementSibling;}}h.hidden=!any;}});
+none.hidden=n>0;}});}})();
+</script>"""
+    return page("Bijbel — Bijbelgezang", body, wide=True)
+
+
+def build(src_dir, out_dir):
+    """Bouw docs/bijbel/. Geeft het aantal hoofdstukken terug."""
+    chs = [parse(p) for p in glob.glob(os.path.join(src_dir, "*.txt"))]
+    chs.sort(key=lambda c: (ORDER[c["book"][1]], c["num"]))
+    os.makedirs(out_dir, exist_ok=True)
+    for old in glob.glob(os.path.join(out_dir, "*.html")):
+        os.remove(old)
+    for k, c in enumerate(chs):
+        prev = chs[k - 1] if k else None
+        nxt = chs[k + 1] if k + 1 < len(chs) else None
+        with open(os.path.join(out_dir, href(c)), "w", encoding="utf-8") as f:
+            f.write(render_chapter(c, chs, prev, nxt))
+        print("gezet:", "bijbel/" + href(c))
+    with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(render_index(chs))
+    print("gezet: bijbel/index.html")
+    return len(chs)

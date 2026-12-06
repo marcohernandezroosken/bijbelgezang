@@ -1,0 +1,8 @@
+boek: Psalmen
+hoofdstuk: 116 (117)
+bron: De Liturgie (votum)
+
+[1] Alleluja! Prijs de Heere, alle natiën;
+	loof Hem, alle volken,
+[2] want Hij heeft zijn genade krachtig over ons gemaakt,
+	en de waarheid van de Heere blijft tot in eeuwigheid.

@@ -1,0 +1,5 @@
+boek: Jakobus
+hoofdstuk: 4
+bron: jacobus.tex
+
+[1] Waar komen oorlogen vandaan, en waar komen gevechten vandaan onder jullie? Komen zij niet hiervandaan: uw genoegens die oorlog voeren in uw lichaamsdelen?

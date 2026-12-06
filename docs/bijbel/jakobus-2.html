@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jakobus 2 — Bijbelgezang</title>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.6em}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="pnav "><a class="prev" href="jakobus-1.html">‹&nbsp;Jakobus 1</a><a class="home" href="index.html#jakobus">Bijbel</a><a class="next" href="jakobus-3.html">Jakobus 3&nbsp;›</a></nav><h1 class="ch">Jakobus 2</h1><p class="range">verzen 1–23, 26</p><nav class="strip"><a class="cell" href="jakobus-1.html">1</a><span class="cell cur">2</span><a class="cell" href="jakobus-3.html">3</a><a class="cell" href="jakobus-4.html">4</a></nav><article class="text"><p class=""><span class="ln"><sup class="v" id="v1">1</sup>Mijn broers, beoefen<sup class="fn" id="fnr1"><a href="#fn1">1</a></sup> uw geloof in de onze Heer Iesóus de Gezalfde van de glorie niet met aanzien des persoons. <sup class="v" id="v2">2</sup>Want als een man met een gouden ring uw vergadering<sup class="fn" id="fnr2"><a href="#fn2">2</a></sup> binnenkomt in sierlijke kleren, en er ook en arme binnenkomt in vuile kleren, <sup class="v" id="v3">3</sup>en jullie opkijken tegen degene die sierlijke kleren draagt en zeggen: “gaat u maar hier zitten, op de mooie plaats,” en tegen de arme zeggen: “gaat u maar daar staan,” of: “gaat u maar zitten onder mijn voetrust,” <sup class="v" id="v4">4</sup>hebben jullie <i>dan</i> geen onderscheid onder uzelf gemaakt, en zijn jullie <i>dan geen</i> rechters geworden van kwade gedachten?</span></p><p class=""><span class="ln"><sup class="v" id="v5">5</sup>Luister, mijn geliefde broers! Heeft de Heer de armen van de wereld niet uitverkoren om rijk te zijn in geloof en erfgenamen van het koninkrijk dat hij beloofd heeft aan wie hem liefhebben? <sup class="v" id="v6">6</sup>Maar jullie hebben de arme onteerd! Onderdrukken de rijken jullie niet, en zijn zij het niet die <i>jullie</i> naar de rechtbank slepen? <sup class="v" id="v7">7</sup>Zijn zij het niet die de Goede Naam lasteren, waarnaar jullie vernoemd zijn?</span></p><p class=""><span class="ln"><sup class="v" id="v8">8</sup>Als jullie echter de koninklijke wet vervullen, die naar de schrift is: “<span class="cit">u zult uw naaste liefhebben als uzelf</span>,” dan doen jullie wel. <sup class="v" id="v9">9</sup>Maar als jullie aanzien des persoons tonen, werken jullie de zonde, bestraft wordende door de wet als overtreders. <sup class="v" id="v10">10</sup>Want wie heel de wet houdt, maar struikelt op één punt, is schuldig aan alle geworden. <sup class="v" id="v11">11</sup>Want Hij die gezegd heeft “<span class="cit">u zult geen overspel plegen</span>,” heeft ook gezegd “<span class="cit">u zult geen moord plegen</span>,” en als u geen overspel pleegt maar <i>wel</i> moord pleegt, bent u een overtreder van de wet geworden.</span></p><p class=""><span class="ln"><sup class="v" id="v12">12</sup>Spreek zo en handel zo: als <i>zij</i> die op het punt staan door de wet van de vrijheid geoordeeld te worden. <sup class="v" id="v13">13</sup>Want het oordeel zal genadeloos zijn voor wie geen genade getoond<sup class="fn" id="fnr3"><a href="#fn3">3</a></sup> heeft; de genade roemt tegen het oordeel.</span></p><p class=""><span class="ln"><sup class="v" id="v14">14</sup>Wat is het nut, mijn broers, als iemand zegt dat hij geloof heeft, maar geen werken heeft? Kan dat geloof kan hem redden? <sup class="v" id="v15">15</sup>Als een broer of zus naakt is en gebrek heeft aan dagelijks eten, <sup class="v" id="v16">16</sup>en één van jullie zegt tegen hen: “Vertrek in vrede; wordt opgewarmd en verzadigd!” maar jullie geven hen niet de nodige dingen voor het lichaam, wat is <i>dan</i> het nut <i>daarvan</i>? <sup class="v" id="v17">17</sup>Zo is ook het geloof dood, als het geen werken heeft, op zichzelf staande.</span></p><p class=""><span class="ln"><sup class="v" id="v18">18</sup>Maar iemand zal zeggen: “U heeft geloof, en ik heb werken.”<sup class="fn" id="fnr4"><a href="#fn4">4</a></sup> Toon mij uw geloof zonder werken! En ik zal u het geloof tonen door mijn werken. <sup class="v" id="v19">19</sup>U gelooft dat God één is? U doet wel; de daimonen<sup class="fn" id="fnr5"><a href="#fn5">5</a></sup> geloven het ook, en zij beven. Wilt u weten, o nutteloos mens, dat geloof zonder werken dood is? <sup class="v" id="v20">20</sup>Is Abraä́m onze vader niet uit werken rechtvaardig verklaard toen hij Isaä́k, zijn zoon, aanbood op het altaar? <sup class="v" id="v21">21</sup>U ziet dus, dat het geloof samenwerkte met zijn werken, en uit zijn werken is zijn geloof volmaakt, en de schrift werd vervuld, die zegt: “<span class="cit">Abraä́m geloofde God, en het werd hem tot rechtvaardigheid gerekend</span>.”</span></p><p class=""><span class="ln"><sup class="v" id="v22">22</sup>Jullie zien dus dat de mens uit werken rechtvaardig verklaard wordt, en niet uit geloof alleen. <sup class="v" id="v23">23</sup>Zo is ook Raä́b, de hoer, uit werken rechtvaardig verklaard, toen zij de boodschappers ontving en via een andere weg wegstuurde. <sup class="v" id="v26">26</sup>Want zoals het lichaam zonder ziel dood is, zo is ook het geloof zonder werken dood.</span></p></article><section class="notes"><ol><li id="fn1">Let. <i>houd</i><a class="back" href="#fnr1" aria-label="terug">↩</a></li><li id="fn2">Gr. <i>synagoge</i><a class="back" href="#fnr2" aria-label="terug">↩</a></li><li id="fn3">Let. <i>gedaan</i><a class="back" href="#fnr3" aria-label="terug">↩</a></li><li id="fn4">Mogelijk loopt dit citaat aan het einde van het vers.<a class="back" href="#fnr4" aria-label="terug">↩</a></li><li id="fn5">Of <i>demonen</i>. Een woord uit de Griekse mythologie voor wijze <i>demigoden</i>, maar in de LXX: <i>kwade geesten</i><a class="back" href="#fnr5" aria-label="terug">↩</a></li></ol></section><nav class="pnav bottom"><a class="prev" href="jakobus-1.html">‹&nbsp;Jakobus 1</a><a class="home" href="index.html#jakobus">Bijbel</a><a class="next" href="jakobus-3.html">Jakobus 3&nbsp;›</a></nav>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p></footer>
+</div>
+</body>
+</html>

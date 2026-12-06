@@ -29,10 +29,11 @@ import psalmpoint as pp  # noqa: E402
 # Sarum-psalter: psalm -> modus. De noten van elke modus staan centraal in
 # bronnen/modi.txt; de bronbestanden krijgen alleen 'toon: <modus>'.
 TONEN = {1: "I.4", 2: "III.4", 3: "VII.1", 4: "VIII.1", 5: "II.2",
-         6: "II.1", 7: "I.3", 8: "VIII.2", 9: "VII.7", 10: "III.1"}
+         6: "II.1", 7: "I.3", 8: "VIII.2", 9: "VII.7", 10: "III.1",
+         118: None}  # None = nog geen toon (recto tono); latex/psalm17-118.tex
 # Palmers andere keuze(s), tussen haakjes op de pagina ('alternatief:')
 ALTERNATIEF = {1: "I.1", 2: "VIII.1", 3: "VI", 5: "Palmer: II.1 of VIII.2", 7: "I.1", 9: "I.4"}
-CHAPTER = {9: "9 (9–10)", 10: "10 (11)"}
+CHAPTER = {9: "9 (9–10)", 10: "10 (11)", 118: "118 (119)"}
 # Cantica (latex/cantica.tex): begin van de \alineatitel -> (bestand, naam, opschrift).
 # Zonder toon in CANTICA_TONEN: recto tono (alles op de reciteertoon).
 CANTICA = {
@@ -128,16 +129,22 @@ def clean(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+LETTER = re.compile(r"\\vers\{\}\{\s*(?:\\chanta\{|\\chantparshort\{\}\{\}\{\})?\s*\\chantit\{"
+                    r"\\(?:chantsc|textsc)\{([^{}]*)\}\}\}?\s*\}")
+
+
 def parse_tex(path):
     t = strip_comments(open(path, encoding="utf-8").read())
+    # Hebreeuwse letterkoppen in Ps. 118 (\vers{}{\chanta{\chantit{\chantsc{2 Beth:}}}}) -> rubriek
+    t = LETTER.sub(lambda m: "\\letter{" + m.group(1).strip().rstrip(":") + "}", t)
     tok = re.compile(r"\\(alineatitel|hoofdstuk|psalmintroverse|versstart|vers|chant[abcd]|"
-                     r"odediapsalma|diapsalma|gloria)(?![A-Za-z])")
+                     r"odediapsalma|diapsalma|gloria|letter)(?![A-Za-z])")
     psalms, cur, pending = [], None, None
     for m in tok.finditer(t):
         name, j = m.group(1), m.end()
         args = []
         nargs = {"alineatitel": 1, "hoofdstuk": 1, "psalmintroverse": 3, "versstart": 2,
-                 "vers": 1}.get(name, 1 if name.startswith("chant") else 0)
+                 "vers": 1, "letter": 1}.get(name, 1 if name.startswith("chant") else 0)
         for _ in range(nargs):
             while j < len(t) and t[j] in " \n":
                 j += 1
@@ -156,6 +163,15 @@ def parse_tex(path):
                 cur["num"] = int(args[0])
         elif name == "psalmintroverse":
             cur["intro"] = clean(args[2])
+        elif name == "letter":
+            if cur["verses"]:
+                cur["verses"][-1].setdefault("rubrics", []).append(args[0])
+            else:
+                cur.setdefault("lead", []).append(args[0])
+        elif name in ("vers", "versstart") and cur is None:
+            # vervolg van een psalm uit een eerder bestand (bv. Ps. 17:30): met de hand
+            WARN.append(f"vers {args[-1]} van psalm {pending} overgeslagen (geen \\alineatitel)")
+            pending = None
         elif name in ("vers", "versstart"):
             num = args[-1].strip().split(":")[-1]          # "1:15" -> "15"
             if not num and cur["verses"]:                  # \vers{} = vervolg van het vorige vers
@@ -305,6 +321,7 @@ def write_song(p, path, label, chapter, heading, tone, what, alt=""):
     L = ["label:         " + label, "chapter:       " + chapter,
          "psalmtitle:    " + p.get("intro", ""), "heading:       " + heading,
          *head, "transpose:     G", "", *note, ""]
+    L += [f"~ {rb}" for rb in p.get("lead", [])]
     k = 0                                     # rollen wisselen af over het hele gezang
     for vi, v in enumerate(p["verses"]):
         lines = []

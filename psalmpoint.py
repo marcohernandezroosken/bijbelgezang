@@ -440,6 +440,8 @@ def parse_file(path):
         if line.lstrip().startswith("~"):              # rubric after the verse above
             if verses:
                 verses[-1].setdefault("rubrics", []).append(line.strip()[1:].strip())
+            else:                                      # before verse 1 (e.g. '1 Alf')
+                meta.setdefault("lead_rubrics", []).append(line.strip()[1:].strip())
             continue
         m = key_re.match(line.strip())
         if m and not verses:
@@ -1490,6 +1492,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .verse.join{margin-top:-__VGAP__em}
 .half[class*=" ind"]>.vnum{position:absolute;transform:translateX(calc(-100% - .35em))}
 .rubric{font-style:italic;color:var(--accent);margin:-.3em 0 __VGAP__em 2.2em;font-size:.95em}
+.rubric.lead{margin:0 0 .5em}
 .w{white-space:nowrap}
 .s{position:relative;display:inline-block;line-height:1}
 .s svg{position:absolute;left:50%;overflow:visible;fill:var(--note);pointer-events:none}
@@ -1857,6 +1860,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '</span>'
                 '<label class="auto" title="Na het einde automatisch verder met het volgende gezang">'
                 '<input id="autoplay" type="checkbox"> Autoplay</label></div>')
+    for rb in meta.get("lead_rubrics", []):
+        body.append(f'<p class="rubric lead">{esc(rb)}</p>')
     seq = []
     ctr = [0]
     for v, (disp, levels, joined) in zip(verses, song_layout(meta, verses, raw=True)):  # raw: keep tenor-pitch cadence notes

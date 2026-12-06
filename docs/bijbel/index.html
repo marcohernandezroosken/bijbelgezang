@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bijbel — Bijbelgezang</title>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.6em}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap wide">
+<nav class="pnav"><span class="prev"></span><a class="home" href="../index.html">Bijbelgezang</a><span class="next"></span></nav>
+<header class="site"><h1>Bijbel</h1><p>Vertaling in wording: de beschikbare hoofdstukken</p></header>
+<div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek"></div>
+<p class="legend">Klik op een rood hoofdstuknummer om het te lezen; grijze hoofdstukken zijn nog niet vertaald.</p>
+<h2>Oude Testament</h2><details class="book" id="numeri" open data-name="numeri"><summary><span class="t">Numeri</span><span class="cnt">1 van 36 hoofdstukken</span></summary><div class="grid"><span class="cell off">1</span><span class="cell off">2</span><span class="cell off">3</span><span class="cell off">4</span><span class="cell off">5</span><a class="cell" href="numeri-6.html" title="Numeri 6: verzen 24–26">6</a><span class="cell off">7</span><span class="cell off">8</span><span class="cell off">9</span><span class="cell off">10</span><span class="cell off">11</span><span class="cell off">12</span><span class="cell off">13</span><span class="cell off">14</span><span class="cell off">15</span><span class="cell off">16</span><span class="cell off">17</span><span class="cell off">18</span><span class="cell off">19</span><span class="cell off">20</span><span class="cell off">21</span><span class="cell off">22</span><span class="cell off">23</span><span class="cell off">24</span><span class="cell off">25</span><span class="cell off">26</span><span class="cell off">27</span><span class="cell off">28</span><span class="cell off">29</span><span class="cell off">30</span><span class="cell off">31</span><span class="cell off">32</span><span class="cell off">33</span><span class="cell off">34</span><span class="cell off">35</span><span class="cell off">36</span></div></details><details class="book" id="psalmen" open data-name="psalmen"><summary><span class="t">Psalmen</span><span class="cnt">2 van 151 hoofdstukken</span></summary><div class="grid"><span class="cell off">1</span><span class="cell off">2</span><span class="cell off">3</span><span class="cell off">4</span><span class="cell off">5</span><span class="cell off">6</span><span class="cell off">7</span><span class="cell off">8</span><span class="cell off">9</span><span class="cell off">10</span><span class="cell off">11</span><span class="cell off">12</span><span class="cell off">13</span><span class="cell off">14</span><span class="cell off">15</span><span class="cell off">16</span><span class="cell off">17</span><span class="cell off">18</span><span class="cell off">19</span><span class="cell off">20</span><span class="cell off">21</span><span class="cell off">22</span><span class="cell off">23</span><span class="cell off">24</span><span class="cell off">25</span><span class="cell off">26</span><span class="cell off">27</span><span class="cell off">28</span><span class="cell off">29</span><span class="cell off">30</span><span class="cell off">31</span><span class="cell off">32</span><span class="cell off">33</span><span class="cell off">34</span><span class="cell off">35</span><span class="cell off">36</span><span class="cell off">37</span><span class="cell off">38</span><span class="cell off">39</span><span class="cell off">40</span><span class="cell off">41</span><span class="cell off">42</span><span class="cell off">43</span><span class="cell off">44</span><span class="cell off">45</span><span class="cell off">46</span><span class="cell off">47</span><span class="cell off">48</span><span class="cell off">49</span><span class="cell off">50</span><span class="cell off">51</span><span class="cell off">52</span><span class="cell off">53</span><span class="cell off">54</span><span class="cell off">55</span><span class="cell off">56</span><span class="cell off">57</span><span class="cell off">58</span><span class="cell off">59</span><span class="cell off">60</span><span class="cell off">61</span><span class="cell off">62</span><span class="cell off">63</span><span class="cell off">64</span><span class="cell off">65</span><span class="cell off">66</span><span class="cell off">67</span><span class="cell off">68</span><span class="cell off">69</span><span class="cell off">70</span><span class="cell off">71</span><span class="cell off">72</span><span class="cell off">73</span><span class="cell off">74</span><span class="cell off">75</span><span class="cell off">76</span><span class="cell off">77</span><span class="cell off">78</span><span class="cell off">79</span><span class="cell off">80</span><span class="cell off">81</span><span class="cell off">82</span><span class="cell off">83</span><span class="cell off">84</span><span class="cell off">85</span><span class="cell off">86</span><span class="cell off">87</span><span class="cell off">88</span><span class="cell off">89</span><span class="cell off">90</span><span class="cell off">91</span><span class="cell off">92</span><span class="cell off">93</span><span class="cell off">94</span><span class="cell off">95</span><span class="cell off">96</span><span class="cell off">97</span><span class="cell off">98</span><span class="cell off">99</span><span class="cell off">100</span><span class="cell off">101</span><span class="cell off">102</span><span class="cell off">103</span><span class="cell off">104</span><a class="cell" href="psalmen-105.html" title="Psalm 105 (106): vers 48">105</a><span class="cell off">106</span><span class="cell off">107</span><span class="cell off">108</span><span class="cell off">109</span><span class="cell off">110</span><span class="cell off">111</span><span class="cell off">112</span><span class="cell off">113</span><span class="cell off">114</span><span class="cell off">115</span><a class="cell" href="psalmen-116.html" title="Psalm 116 (117): verzen 1–2">116</a><span class="cell off">117</span><span class="cell off">118</span><span class="cell off">119</span><span class="cell off">120</span><span class="cell off">121</span><span class="cell off">122</span><span class="cell off">123</span><span class="cell off">124</span><span class="cell off">125</span><span class="cell off">126</span><span class="cell off">127</span><span class="cell off">128</span><span class="cell off">129</span><span class="cell off">130</span><span class="cell off">131</span><span class="cell off">132</span><span class="cell off">133</span><span class="cell off">134</span><span class="cell off">135</span><span class="cell off">136</span><span class="cell off">137</span><span class="cell off">138</span><span class="cell off">139</span><span class="cell off">140</span><span class="cell off">141</span><span class="cell off">142</span><span class="cell off">143</span><span class="cell off">144</span><span class="cell off">145</span><span class="cell off">146</span><span class="cell off">147</span><span class="cell off">148</span><span class="cell off">149</span><span class="cell off">150</span><span class="cell off">151</span></div></details><details class="book" id="spreuken" open data-name="spreuken"><summary><span class="t">Spreuken</span><span class="cnt">1 van 31 hoofdstukken</span></summary><div class="grid"><a class="cell" href="spreuken-1.html" title="Spreuken 1: verzen 1–8">1</a><span class="cell off">2</span><span class="cell off">3</span><span class="cell off">4</span><span class="cell off">5</span><span class="cell off">6</span><span class="cell off">7</span><span class="cell off">8</span><span class="cell off">9</span><span class="cell off">10</span><span class="cell off">11</span><span class="cell off">12</span><span class="cell off">13</span><span class="cell off">14</span><span class="cell off">15</span><span class="cell off">16</span><span class="cell off">17</span><span class="cell off">18</span><span class="cell off">19</span><span class="cell off">20</span><span class="cell off">21</span><span class="cell off">22</span><span class="cell off">23</span><span class="cell off">24</span><span class="cell off">25</span><span class="cell off">26</span><span class="cell off">27</span><span class="cell off">28</span><span class="cell off">29</span><span class="cell off">30</span><span class="cell off">31</span></div></details><h2>Nieuwe Testament</h2><details class="book" id="matteus" open data-name="matteüs"><summary><span class="t">Matteüs</span><span class="cnt">1 van 28 hoofdstukken</span></summary><div class="grid"><span class="cell off">1</span><span class="cell off">2</span><span class="cell off">3</span><span class="cell off">4</span><span class="cell off">5</span><a class="cell" href="matteus-6.html" title="Matteüs 6: verzen 9–13">6</a><span class="cell off">7</span><span class="cell off">8</span><span class="cell off">9</span><span class="cell off">10</span><span class="cell off">11</span><span class="cell off">12</span><span class="cell off">13</span><span class="cell off">14</span><span class="cell off">15</span><span class="cell off">16</span><span class="cell off">17</span><span class="cell off">18</span><span class="cell off">19</span><span class="cell off">20</span><span class="cell off">21</span><span class="cell off">22</span><span class="cell off">23</span><span class="cell off">24</span><span class="cell off">25</span><span class="cell off">26</span><span class="cell off">27</span><span class="cell off">28</span></div></details><details class="book" id="johannes" open data-name="johannes"><summary><span class="t">Johannes</span><span class="cnt">1 van 21 hoofdstukken</span></summary><div class="grid"><span class="cell off">1</span><span class="cell off">2</span><span class="cell off">3</span><span class="cell off">4</span><span class="cell off">5</span><a class="cell" href="johannes-6.html" title="Johannes 6: verzen 52–58">6</a><span class="cell off">7</span><span class="cell off">8</span><span class="cell off">9</span><span class="cell off">10</span><span class="cell off">11</span><span class="cell off">12</span><span class="cell off">13</span><span class="cell off">14</span><span class="cell off">15</span><span class="cell off">16</span><span class="cell off">17</span><span class="cell off">18</span><span class="cell off">19</span><span class="cell off">20</span><span class="cell off">21</span></div></details><details class="book" id="1-korintiers" open data-name="1 korintiërs"><summary><span class="t">1 Korintiërs</span><span class="cnt">1 van 16 hoofdstukken</span></summary><div class="grid"><span class="cell off">1</span><span class="cell off">2</span><span class="cell off">3</span><span class="cell off">4</span><span class="cell off">5</span><span class="cell off">6</span><span class="cell off">7</span><span class="cell off">8</span><span class="cell off">9</span><span class="cell off">10</span><a class="cell" href="1-korintiers-11.html" title="1 Korintiërs 11: verzen 23–26">11</a><span class="cell off">12</span><span class="cell off">13</span><span class="cell off">14</span><span class="cell off">15</span><span class="cell off">16</span></div></details><details class="book" id="jakobus" open data-name="jakobus"><summary><span class="t">Jakobus</span><span class="cnt">4 van 5 hoofdstukken</span></summary><div class="grid"><a class="cell" href="jakobus-1.html" title="Jakobus 1: verzen 1–26">1</a><a class="cell" href="jakobus-2.html" title="Jakobus 2: verzen 1–23, 26">2</a><a class="cell" href="jakobus-3.html" title="Jakobus 3: verzen 1–15">3</a><a class="cell" href="jakobus-4.html" title="Jakobus 4: vers 1">4</a><span class="cell off">5</span></div></details>
+<p class="empty" id="none" hidden>Geen boek gevonden.</p>
+<script>
+(function(){var q=document.getElementById('q'),none=document.getElementById('none');
+q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;
+document.querySelectorAll('.book').forEach(function(b){var hit=!v||b.dataset.name.indexOf(v)>=0;
+b.hidden=!hit;if(hit)n++;});
+document.querySelectorAll('h2').forEach(function(h){var e=h.nextElementSibling,any=false;
+while(e&&e.classList.contains('book')){if(!e.hidden)any=true;e=e.nextElementSibling;}h.hidden=!any;});
+none.hidden=n>0;});})();
+</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p></footer>
+</div>
+</body>
+</html>

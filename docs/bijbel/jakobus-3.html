@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jakobus 3 — Bijbelgezang</title>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.6em}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="pnav "><a class="prev" href="jakobus-2.html">‹&nbsp;Jakobus 2</a><a class="home" href="index.html#jakobus">Bijbel</a><a class="next" href="jakobus-4.html">Jakobus 4&nbsp;›</a></nav><h1 class="ch">Jakobus 3</h1><p class="range">verzen 1–15</p><nav class="strip"><a class="cell" href="jakobus-1.html">1</a><a class="cell" href="jakobus-2.html">2</a><span class="cell cur">3</span><a class="cell" href="jakobus-4.html">4</a></nav><article class="text"><p class=""><span class="ln"><sup class="v" id="v1">1</sup>Word niet vele leraars, mijn broers, wetende dat wij een zwaarder oordeel zullen ontvangen. <sup class="v" id="v2">2</sup>Want wij allen struikelen in vele <i>opzichten</i>. Als iemand niet in woord struikelt, is deze volmaakt; bij machte om ook heel het lichaam in toom te houden.</span></p><p class=""><span class="ln"><sup class="v" id="v3">3</sup>Als wij nu bitten in de mond van paarden leggen zodat zij ons gehoorzamen, sturen wij ook heel hun lichaam. <sup class="v" id="v4">4</sup>Zie, zelfs het schip, zo groot zijnde en gedreven door de wind, wordt door het allerkleinste roer gestuurd, waar de neiging van de stuurman ook heen wil. <sup class="v" id="v5">5</sup>Zo is ook de tong een klein lichaamsdeel, en roemt het van grote dingen. Zie hoe klein een vuurtje zo groot een bos in de brand steekt!</span></p><p class=""><span class="ln"><sup class="v" id="v6">6</sup>Ja, de tong is een vuur; de wereld van onrechtvaardigheid. De tong zit tussen onze lichaamsdelen. Het vervuilt heel het lichaam en zet de levensloop<sup class="fn" id="fnr1"><a href="#fn1">1</a></sup> in de brand, en wordt <i>zelf</i> in de brand gezet door Géënna<sup class="fn" id="fnr2"><a href="#fn2">2</a></sup>.</span></p><p class=""><span class="ln"><sup class="v" id="v7">7</sup>Want elk soort beest en vogel, reptiel en zeedier wordt getemd en is getemd door de menselijke soort, <sup class="v" id="v8">8</sup>maar de tong kan geen mens temmen. <i>Het is</i> een onstabiel kwaad; vol van dodelijk gif. <sup class="v" id="v9">9</sup>Daarmee zegenen wij de Heer en Vader, en daarmee vervloeken wij de mens die naar het beeld van God ontstaan is. <sup class="v" id="v10">10</sup>Uit dezelfde mond komt zegen en vloek voort. Dit hoort, mijn broers, niet zo te gebeuren! <sup class="v" id="v11">11</sup>Een bron spuit toch niet uit dezelfde ader zowel zoet als bitter water? <sup class="v" id="v12">12</sup>Een vijgenboom kan toch, mijn broers, geen olijven voortbrengen, of een wijnstok vijgen – noch een zoute <i>waterbron</i> zoetwater?</span></p><p class=""><span class="ln"><sup class="v" id="v13">13</sup>Wie onder jullie is wijs en bedreven? Laat hem door zijn goede levenswandel zijn werken vertonen met mildheid van wijsheid. <sup class="v" id="v14">14</sup>Maar als jullie ijver en ambitie in uw hart dragen, roem en lieg dan niet tegen de waarheid! <sup class="v" id="v15">15</sup>Dat is niet de wijsheid die van boven neerdaalt, maar het is van op het land; natuurlijk; daimonisch. Want waar er ijver en ambitie is, daar zijn er wanorde en allerlei waardeloze daden. Maar de wijsheid van boven is ten eerste zuiver, dan vredelievend, zachtmoedig, gehoorzaam<sup class="fn" id="fnr3"><a href="#fn3">3</a></sup>, vol van genade en goede werken, onpartijdig, niet huichelachtig. En de vrucht van rechtvaardigheid wordt in vrede gezaaid aan hen die de vrede beoefenen.</span></p></article><section class="notes"><ol><li id="fn1">Letterlijk <i>het circuit van de geboorte</i><a class="back" href="#fnr1" aria-label="terug">↩</a></li><li id="fn2">Ofwel <i>de hel</i><a class="back" href="#fnr2" aria-label="terug">↩</a></li><li id="fn3">of <i>voor rede vatbaar</i><a class="back" href="#fnr3" aria-label="terug">↩</a></li></ol></section><nav class="pnav bottom"><a class="prev" href="jakobus-2.html">‹&nbsp;Jakobus 2</a><a class="home" href="index.html#jakobus">Bijbel</a><a class="next" href="jakobus-4.html">Jakobus 4&nbsp;›</a></nav>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p></footer>
+</div>
+</body>
+</html>

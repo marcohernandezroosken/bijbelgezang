@@ -1,0 +1,20 @@
+boek: Spreuken
+hoofdstuk: 1
+
+[1] De spreuken van Salomon, de zoon van David, die regeerde in Israël,
+[2] om wijsheid en onderwijs te kennen,
+	woorden van verstand in te zien,
+[3] ingewikkelde woorden te ontvangen,
+	ware rechtvaardigheid in te zien,
+	en oordeel te richten;
+[4] zodat hij de onschuldigen sluwheid zou geven;
+	het kind en de jongeling, verstand en inzicht.
+[5] Want ook de wijze, die ze gehoord heeft, zal wijzer worden,
+	en de inzichtvolle zal het bestuur verkrijgen,
+[6] en hij zal een gelijkenis en een duister woord inzien;
+	wijze uitspraken en raadselen.
+
+[7] Het begin van de wijsheid is de vreze van God,
+	en verstand is goed voor die haar betrachten,
+[8] en ontzag voor God is het begin van onderscheiding;
+	maar de ontzagloze veracht wijsheid en tucht.
