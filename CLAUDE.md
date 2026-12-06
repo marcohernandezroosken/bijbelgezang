@@ -55,6 +55,9 @@ Mariám + Zacharías), met per stuk een link "Zing mee: <naam>". **Eén bron per
 twee bronnen geeft een bouwfout. De vertaling pas je dus aan in het bronbestand: `bronnen/psalm<N>.txt`,
 `bronnen/<ode>.txt` (zang + Bijbel) of `bronnen/bijbel/*.txt` (alleen Bijbel). De `latex/*.tex` zijn de
 importbron; tex2bron/tex2bijbel opnieuw draaien overschrijft de bronnen, dus wijzig dan ook de LaTeX.
+**Voorlezen:** `tools/voorlezen.py <stem.onnx> "<bronvermelding>"` spreekt per hoofdstuk een mp3 in met Piper
+(`docs/bijbel/audio/`, alleen gewijzigde hoofdstukken, hash in `index.json`; bronvermelding in `STEM.txt`); een
+hoofdstuk met mp3 krijgt een speler onder de titel. Gekozen stem: Piper nl_NL ronnie (medium), nog op te halen.
 
 ## Bouwen
 ```bash
@@ -143,7 +146,8 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
   wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`); een lettergreep
   waarop de noot verandert (ook terug naar de reciteertoon; geen `=`, geen accent) wordt `Mov`: cursief (`.mov`). Weergave-
   schakelaar op de meezing-pagina: Noten / Klemtonen (noten verborgen, vet blijft) / Tekst;
-  bewaard als `bg_view` in localStorage.
+  bewaard als `bg_view` in localStorage. Weergave en Autoplay zitten in een uitklapper `<details class="more">`
+  ("Weergave"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Meezing-speler** (`SING_JS`/`SING_CSS`): tonen worden steeds ~8 s vooruit ingepland
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange

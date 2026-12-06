@@ -314,6 +314,9 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .cit{font-variant:small-caps;letter-spacing:.02em}
 .sing{text-align:center;margin:-.8em 0 1.4em}
 .sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
 .gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
 .notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
 .notes ol{padding-left:1.6em;margin:0}
@@ -356,6 +359,14 @@ def title(ch):
     if ch["book"][1] == "psalmen":
         return f"Psalm {ch['label']}"
     return f"{name} {ch['label']}"
+
+
+def audio_html(ch):
+    if not AUDIO["dir"] or not os.path.exists(os.path.join(AUDIO["dir"], audio_name(ch))):
+        return ""
+    cred = f'<p class="cred">{html.escape(AUDIO["credit"])}</p>' if AUDIO["credit"] else ""
+    return (f'<div class="listen"><audio controls preload="none" src="audio/{audio_name(ch)}">'
+            f'</audio>{cred}</div>')
 
 
 def render_chapter(ch, all_chs, prev, nxt):
@@ -410,7 +421,7 @@ def render_chapter(ch, all_chs, prev, nxt):
     body = (nav() + f'<h1 class="ch">{html.escape(title(ch))}</h1>'
             + (f'<p class="range">{"vers" if len(set(ch["verses"])) == 1 else "verzen"} {verse_range(ch["verses"])}</p>'
                if ch["partial"] else "")
-            + strip_html
+            + strip_html + audio_html(ch)
             + '<article class="text">' + "".join(blocks) + "</article>"
             + notes_html + nav("bottom"))
     return page(f"{title(ch)} — Bijbelgezang", body)
@@ -457,15 +468,43 @@ none.hidden=n>0;}});}})();
     return page("Bijbel — Bijbelgezang", body, wide=True)
 
 
-def build(src_dir, out_dir, odes=()):
-    """Bouw docs/bijbel/. odes = [(pad, slug, naam)] uit build.ODES. Geeft het aantal
-    hoofdstukken terug."""
+def load_chapters(src_dir, odes=()):
+    """Alle hoofdstukken: bronnen/bijbel/*.txt + gezongen psalmen + oden, samengevoegd."""
     chs = [parse(p) for p in glob.glob(os.path.join(src_dir, "*.txt"))]
     psalter = os.path.join(os.path.dirname(src_dir), "")
     chs += [from_psalter(p) for p in glob.glob(os.path.join(psalter, "psalm[0-9]*.txt"))]
     chs += [from_ode(p, slug, name) for p, slug, name in odes if os.path.exists(p)]
     chs = merge(chs)
     chs.sort(key=lambda c: (ORDER[c["book"][1]], c["num"]))
+    return chs
+
+
+def plain_text(ch):
+    """De leestekst om voor te lezen: zonder versnummers, voetnoten en opmaaktekens."""
+    out = [title(ch) + "."]
+    for part in ch["parts"]:
+        for para in part["paras"]:
+            t = " ".join(x for _, x in para)
+            t = re.sub(r"\[[\^@][^\[\]]*(?:\[[^\]]*\][^\[\]]*)*\]", "", t)   # voetnoten
+            t = re.sub(r"\[\d+\]\s*", "", t).replace("*", "").replace("{", "").replace("}", "")
+            out.append(re.sub(r"\s+", " ", t).strip())
+    return "\n\n".join(x for x in out if x)
+
+
+def audio_name(ch):
+    return href(ch)[:-5] + ".mp3"
+
+
+AUDIO = {"dir": None, "credit": ""}
+
+
+def build(src_dir, out_dir, odes=()):
+    """Bouw docs/bijbel/. odes = [(pad, slug, naam)] uit build.ODES. Geeft het aantal
+    hoofdstukken terug. Voorgelezen mp3's (tools/voorlezen.py) staan in docs/bijbel/audio/."""
+    chs = load_chapters(src_dir, odes)
+    AUDIO["dir"] = os.path.join(out_dir, "audio")
+    cred = os.path.join(AUDIO["dir"], "STEM.txt")
+    AUDIO["credit"] = open(cred, encoding="utf-8").read().strip() if os.path.exists(cred) else ""
     os.makedirs(out_dir, exist_ok=True)
     for old in glob.glob(os.path.join(out_dir, "*.html")):
         os.remove(old)

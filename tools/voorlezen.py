@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""voorlezen.py - maakt per Bijbel-hoofdstuk een mp3 met Piper (docs/bijbel/audio/<hoofdstuk>.mp3).
+
+  python3 tools/voorlezen.py pad/naar/nl_NL-ronnie-medium.onnx ["Stem: Piper, ronnie (...)"]
+
+Alleen hoofdstukken waarvan de tekst veranderd is worden opnieuw ingesproken (hash in
+docs/bijbel/audio/index.json). Daarna `python3 build.py`: een hoofdstuk met mp3 krijgt een
+speler onder de titel, met de bronvermelding uit docs/bijbel/audio/STEM.txt.
+Vereist: pip install piper-tts, en ffmpeg.
+"""
+import hashlib
+import json
+import os
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import bijbel  # noqa: E402
+import build  # noqa: E402
+
+
+def main():
+    model = sys.argv[1]
+    out = os.path.join(ROOT, "docs", "bijbel", "audio")
+    os.makedirs(out, exist_ok=True)
+    if len(sys.argv) > 2:
+        open(os.path.join(out, "STEM.txt"), "w", encoding="utf-8").write(sys.argv[2] + "\n")
+    idx_path = os.path.join(out, "index.json")
+    idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
+    odes = [(os.path.join(build.SRC, slug + ".txt"), slug, name) for _, name, slug in build.ODES]
+    chs = bijbel.load_chapters(os.path.join(build.SRC, "bijbel"), odes)
+    keep = set()
+    for ch in chs:
+        text = bijbel.plain_text(ch)
+        name = bijbel.audio_name(ch)
+        keep.add(name)
+        key = hashlib.sha256((os.path.basename(model) + "\n" + text).encode()).hexdigest()
+        mp3 = os.path.join(out, name)
+        if idx.get(name) == key and os.path.exists(mp3):
+            continue
+        with tempfile.TemporaryDirectory() as tmp:
+            wav = os.path.join(tmp, "a.wav")
+            subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", wav,
+                            "--sentence-silence", "0.35"], input=text.encode(), check=True,
+                           stderr=subprocess.DEVNULL)
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-ac", "1",
+                            "-b:a", "48k", mp3], check=True)
+        idx[name] = key
+        print("ingesproken:", name)
+    for name in list(idx):                      # hoofdstukken die niet meer bestaan
+        if name not in keep:
+            idx.pop(name)
+            if os.path.exists(os.path.join(out, name)):
+                os.remove(os.path.join(out, name))
+    json.dump(idx, open(idx_path, "w"), indent=1, sort_keys=True)
+
+
+if __name__ == "__main__":
+    main()

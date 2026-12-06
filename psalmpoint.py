@@ -1664,6 +1664,15 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .sing.on{position:sticky;box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
 .sing .tempo{font-size:.8em;color:var(--note)}
 .sing .tempo input{vertical-align:middle;margin-left:.3em}
+.playbtn .ic{width:.8em;height:.8em;fill:currentColor;vertical-align:-.05em;margin-right:.45em}
+.more{font-size:.8em;color:var(--note)}
+.more summary{cursor:pointer;list-style:none;user-select:none;padding:.15em .2em}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"";display:inline-block;width:.38em;height:.38em;margin-left:.45em;
+ border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.2em) rotate(45deg);transition:transform .15s}
+.more[open] summary::after{transform:translateY(.05em) rotate(-135deg)}
+.more[open]{flex-basis:100%;text-align:center}
+.more-in{display:inline-flex;flex-wrap:wrap;gap:.7em;align-items:center;justify-content:center;margin-top:.4em;font-size:1.25em}
 .sing .auto{font-size:.8em;color:var(--note);cursor:pointer;user-select:none}
 .sing .auto input{vertical-align:middle;margin:0 .2em 0 0;accent-color:var(--accent)}
 .sing .tempo output{margin-left:.45em;font-variant-numeric:tabular-nums;color:var(--accent)}
@@ -1705,7 +1714,9 @@ SING_JS = """(function(){
  showTempo();
  function slotLen(){ return 0.72-((+tempo.value)-1)*((0.72-0.22)/6); }    // step 1=slow .. 7=fast
  function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
- function label(){ btn.textContent = playing ? "⏸ Pauze" : (curIdx>0 ? "▶ Verder" : "▶ Zing mee");
+ var IC_PLAY='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>',
+     IC_PAUSE='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/></svg>';
+ function label(){ btn.innerHTML = playing ? IC_PAUSE+"Pauze" : IC_PLAY+(curIdx>0 ? "Verder" : "Zing mee");
   btn.classList.toggle("playing", playing); }
  function clearLit(){ if(lastEl>=0&&els[lastEl]) els[lastEl].classList.remove("lit"); }
  var userScroll=0;   // de gebruiker scrolt zelf: niet terugtrekken naar de oplichtende regel (8 s)
@@ -1772,7 +1783,7 @@ SING_JS = """(function(){
  // (zodat de browser het geluid niet blokkeert, zoals bij een nieuwe pagina wel gebeurt) ---
  function songEnd(){ if(!autoChk || !autoChk.checked) return;
   var nx=document.querySelector(".pnav a.next"); if(!nx) return;
-  btn.textContent="⏭ "+nx.textContent.replace(/\\s*›\\s*$/,"")+"…";
+  btn.textContent="Volgende: "+nx.textContent.replace(/\\s*›\\s*$/,"")+"…";
   setTimeout(function(){ if(!playing && autoChk.checked) loadNext(nx.href); },1800); }
  function loadNext(href){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
    var d=new DOMParser().parseFromString(h,"text/html"), st=d.querySelector("head style");
@@ -1858,7 +1869,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         body.append(frag)
     options, base_m = transpose_options(meta)
     body.append('<div class="sing">'
-                '<button id="singBtn" class="playbtn">▶ Zing mee</button>'
+                '<button id="singBtn" class="playbtn"><svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>Zing mee</button>'
                 f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
                 '<label class="tempo">Tempo '
                 '<input id="tempo" type="range" min="1" max="7" step="1" value="4" list="tempoticks">'
@@ -1866,13 +1877,14 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
                 + '</datalist>'
                 '<output id="tempoVal">4 / 7</output></label>'
+                '<details class="more"><summary>Weergave</summary><span class="more-in">'
                 '<span class="view" role="group" aria-label="Weergave">'
                 '<button type="button" data-v="noten" aria-pressed="true">Noten</button>'
                 '<button type="button" data-v="klem" aria-pressed="false">Klemtonen</button>'
                 '<button type="button" data-v="tekst" aria-pressed="false">Tekst</button>'
                 '</span>'
                 '<label class="auto" title="Na het einde automatisch verder met het volgende gezang">'
-                '<input id="autoplay" type="checkbox"> Autoplay</label></div>')
+                '<input id="autoplay" type="checkbox"> Autoplay</label></span></details></div>')
     for rb in meta.get("lead_rubrics", []):
         body.append(f'<p class="rubric lead">{esc(rb)}</p>')
     seq = []
