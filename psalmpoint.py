@@ -1592,29 +1592,6 @@ def syllabify(piece):
     return [s for s in syls if s]
 
 
-VOICE_VOWELS = [("oe", "u"), ("ie", "i"), ("ui", "ui"), ("eu", "eu"), ("ei", "ei"), ("ij", "ei"),
-                ("au", "au"), ("ou", "au"), ("aa", "a"), ("ee", "e"), ("oo", "o"), ("uu", "y"),
-                ("a", "a"), ("e", "E"), ("o", "o"), ("u", "y"), ("i", "I"), ("y", "i")]
-
-
-def voice_code(syl):
-    """'klinker|inzet' for the sung voice: the vowel of the syllable (a, e, E, i, I, o, u, y,
-    eu, ei, ui, au) and how it starts: s (s/z/c: hiss), f (f/v/g/ch: soft noise),
-    p (plosive: short gap) or nothing."""
-    import unicodedata
-    low = "".join(c for c in unicodedata.normalize("NFD", syl.lower())
-                  if not unicodedata.combining(c) and c.isalpha())
-    m = re.search(r"ij|[aeiouy]+", low)
-    if not m:
-        return "E|"
-    grp, onset = m.group(0), low[:m.start()]
-    vow = next((code for key, code in VOICE_VOWELS if grp.startswith(key)), "E")
-    first = onset[:1]
-    kind = ("s" if first in ("s", "z", "c") else "f" if first in ("f", "v", "g", "x") else
-            "p" if first in ("t", "k", "p", "d", "b", "q") else "")
-    return vow + "|" + kind
-
-
 def html_line_sing(words, st, meta, ctr):
     """-> (html, entries). Every syllable is a highlightable <span class="syl">; entries
     are [elementIndex, pitches_or_null, beats]. Reciting text is split into syllables
@@ -1626,7 +1603,7 @@ def html_line_sing(words, st, meta, ctr):
         nonlocal last_real
         ei = ctr[0]
         ctr[0] += 1
-        entries.append([ei, pitches, beats] + ([voice_code(text)] if pitches is not None else []))
+        entries.append([ei, pitches, beats])
         if pitches is not None:
             last_real = len(entries) - 1
         return f'<span class="{cls}" data-i="{ei}">'
@@ -1708,25 +1685,19 @@ SING_JS = """(function(){
  var cum=[], durs=[], total=0;
  var btn=document.getElementById("singBtn"), sel=document.getElementById("trSel"),
      tempo=document.getElementById("tempo"), tout=document.getElementById("tempoVal"),
-     klank=document.getElementById("klank"), autoChk=document.getElementById("autoplay"),
-     bar=document.querySelector(".sing");
+     autoChk=document.getElementById("autoplay"), bar=document.querySelector(".sing");
  var els=Array.prototype.slice.call(document.querySelectorAll(".syl"));
  var elToSeq={};                                             // element index -> position in seq
  for(var q=0;q<seq.length;q++){ if(seq[q][0]>=0 && elToSeq[seq[q][0]]===undefined) elToSeq[seq[q][0]]=q; }
- var SPEECH=!!(window.speechSynthesis && window.SpeechSynthesisUtterance);
- if(!SPEECH && klank){ var so=klank.querySelector('option[value="spraak"]'); if(so) so.disabled=true; }
  function showTempo(){ if(tout) tout.textContent = tempo.value + " / 7"; }
  function save(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
  try{ var t0=localStorage.getItem("bg_tempo");               // bewaarde voorkeuren terugzetten
    if(t0!==null && tempo) tempo.value=t0;
    var p0=localStorage.getItem("bg_pitch");                  // verschuiving -4..+4 (per psalm passend)
    if(p0!==null && sel){ var ix=(+p0)+4; if(ix>=0 && ix<sel.options.length) sel.selectedIndex=ix; }
-   var k0=localStorage.getItem("bg_klank");                  // orgel (standaard) / stem / spraak
-   if(klank && (k0==="stem" || (k0==="spraak" && SPEECH))) klank.value=k0;
    if(autoChk) autoChk.checked = localStorage.getItem("bg_autoplay")==="1";   // standaard uit
  }catch(e){}
  showTempo();
- function mode(){ return klank ? klank.value : "orgel"; }
  function slotLen(){ return 0.72-((+tempo.value)-1)*((0.72-0.22)/6); }    // step 1=slow .. 7=fast
  function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
  function label(){ btn.textContent = playing ? "⏸ Pauze" : (curIdx>0 ? "▶ Verder" : "▶ Zing mee");
@@ -1745,44 +1716,6 @@ SING_JS = """(function(){
    o.type="sine"; o.frequency.value=f*h[0]; var gg=ac.createGain(); gg.gain.value=h[1];
    o.connect(gg); gg.connect(g); o.start(t); o.stop(t+dur); voices.push(o);
    o.onended=function(){ var x=voices.indexOf(o); if(x>=0) voices.splice(x,1); g.disconnect(); }; }); }
- // --- zangstem: zaagtand + drie formantfilters (klinker per lettergreep), met vibrato ---
- var FORM={a:[800,1200,2600],e:[420,2050,2650],E:[560,1750,2550],i:[300,2300,3000],I:[420,1950,2650],
-  o:[480,860,2500],u:[330,760,2350],y:[320,1700,2300],eu:[420,1450,2350],ei:[600,1750,2550],
-  ui:[540,1350,2400],au:[650,1000,2450]};
- var FGAIN=[1,0.55,0.3], noiseBuf=null;
- function vowelOf(e){ var c=(e&&e[3])||"E|"; return c.split("|"); }
- function noise(){ if(!noiseBuf){ var n=Math.floor(ac.sampleRate*0.2);
-   noiseBuf=ac.createBuffer(1,n,ac.sampleRate); var d=noiseBuf.getChannelData(0);
-   for(var x=0;x<n;x++) d[x]=Math.random()*2-1; } return noiseBuf; }
- function track(o, extra){ voices.push(o); o.onended=function(){ var x=voices.indexOf(o);
-   if(x>=0) voices.splice(x,1); extra.forEach(function(n){ try{n.disconnect();}catch(e){} }); }; }
- function hiss(t,kind){ var s=ac.createBufferSource(); s.buffer=noise();
-  var bp=ac.createBiquadFilter(); bp.type="bandpass"; bp.frequency.value=(kind==="s"?6000:2200); bp.Q.value=1.2;
-  var g=ac.createGain(); var lvl=(kind==="s"?0.05:0.03);
-  g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(lvl,t+0.02); g.gain.linearRampToValueAtTime(0,t+0.08);
-  s.connect(bp); bp.connect(g); g.connect(ac.destination); s.start(t); s.stop(t+0.09); track(s,[bp,g]); }
- function sing(t,f,dur,segs){ dur=Math.max(0.1,dur);          // segs: [[start, [klinker,inzet]], ...]
-  var o=ac.createOscillator(); o.type="sawtooth"; o.frequency.value=f;
-  var lfo=ac.createOscillator(); lfo.frequency.value=5.3; var lg=ac.createGain();
-  lg.gain.setValueAtTime(0,t); lg.gain.linearRampToValueAtTime(f*0.007,t+Math.min(0.6,dur*0.6));
-  lfo.connect(lg); lg.connect(o.frequency);
-  var env=ac.createGain(), out=ac.createGain(); out.gain.value=0.9; env.connect(out); out.connect(ac.destination);
-  var lp=ac.createBiquadFilter(); lp.type="lowpass"; lp.frequency.value=3800; o.connect(lp);
-  var fl=[], nodes=[o,lfo,lg,env,out,lp], v0=FORM[segs[0][1][0]]||FORM.E;
-  for(var k=0;k<3;k++){ var bp=ac.createBiquadFilter(); bp.type="bandpass"; bp.Q.value=[6,9,11][k];
-   bp.frequency.setValueAtTime(v0[k],t); var bg=ac.createGain(); bg.gain.value=FGAIN[k]*[3.2,4.2,5][k];
-   lp.connect(bp); bp.connect(bg); bg.connect(env); fl.push(bp); nodes.push(bp,bg); }
-  var A=0.19;                                                // volume (gelijk aan het orgel)
-  env.gain.setValueAtTime(0,t); env.gain.linearRampToValueAtTime(A,t+0.06);
-  segs.forEach(function(sg,ix){ var ts=sg[0], vv=FORM[sg[1][0]]||FORM.E, kind=sg[1][1];
-   if(ix>0){ var dip=(kind==="p"?0.12:kind?0.35:0.6)*A;      // medeklinker: korte dip in volume
-     env.gain.setValueAtTime(A,Math.max(t,ts-0.05)); env.gain.linearRampToValueAtTime(dip,ts-0.01);
-     env.gain.linearRampToValueAtTime(A,ts+0.05);
-     for(var k=0;k<3;k++) fl[k].frequency.setTargetAtTime(vv[k],ts-0.03,0.025); }
-   if(kind==="s"||kind==="f") hiss(Math.max(t,ts-0.05),kind); });
-  env.gain.setValueAtTime(A,t+dur-0.08); env.gain.linearRampToValueAtTime(0,t+dur);
-  o.start(t); lfo.start(t); o.stop(t+dur+0.02); lfo.stop(t+dur+0.02);
-  voices.push(lfo); track(o,nodes); }
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
  function recompute(){ var slot=slotLen(), acc=0, k; cum=[]; durs=[];
   for(k=0;k<seq.length;k++){ cum.push(acc); durs.push(seq[k][2]*slot); acc+=durs[k]; } total=acc; }
@@ -1790,24 +1723,16 @@ SING_JS = """(function(){
  var LEG=0.05;                                               // legato: a note overlaps the next a little
  function tail(j){ var n=seq[j+1]; return (n && n[1]) ? LEG : -0.03; }   // (crossfade), not before a breath
  function schedule(from){ nextIdx=from; topUp(); }           // start scheduling at entry 'from'
- function topUp(){ var slot=slotLen(), i=nextIdx, k, limit=ac.currentTime-startT+AHEAD, vox=(mode()==="stem");
+ function topUp(){ var slot=slotLen(), i=nextIdx, k, limit=ac.currentTime-startT+AHEAD;
   while(i<seq.length && cum[i]<limit){ var p=seq[i][1];     // only the next few seconds: a long
    if(p===null){ i++; continue; }                            // psalm would else start thousands of
    if(p.length===1){ var j=i;                                // oscillators at once (mobile: silence)
      while(j+1<seq.length && seq[j+1][1] && seq[j+1][1].length===1 && seq[j+1][1][0]===p[0]) j++;
-     var d=(cum[j]+durs[j]-cum[i])+tail(j);
-     if(vox){ var segs=[]; for(k=i;k<=j;k++) segs.push([startT+cum[k], vowelOf(seq[k])]);
-       sing(startT+cum[i], freq(p[0]), d, segs); }
-     else tone(startT+cum[i], freq(p[0]), d);
-     i=j+1; }
+     tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])+tail(j)); i=j+1; }
    else { var nn=p.length, lead=slot, lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // podatus
      if(lastDur<0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
-     var vw=vowelOf(seq[i]), t1;
-     for(k=0;k<nn-1;k++){ t1=startT+cum[i]+k*lead;                       // legato inside the neume
-       if(vox) sing(t1, freq(p[k]), lead+LEG, [[t1, k ? [vw[0],""] : vw]]); else tone(t1, freq(p[k]), lead+LEG); }
-     t1=startT+cum[i]+lastStart;
-     if(vox) sing(t1, freq(p[nn-1]), lastDur+tail(i), [[t1, [vw[0],""]]]); else tone(t1, freq(p[nn-1]), lastDur+tail(i));
-     i++; } }
+     for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead+LEG);   // legato inside the neume
+     tone(startT+cum[i]+lastStart, freq(p[nn-1]), lastDur+tail(i)); i++; } }
   nextIdx=i; }
  function stepUI(){ var e=ac.currentTime-startT, idx=-1, k;
   for(k=0;k<seq.length;k++){ if(e>=cum[k] && e<cum[k]+durs[k]){ idx=k; break; } }
@@ -1816,67 +1741,21 @@ SING_JS = """(function(){
   if(playing && e<total+0.3){ raf=requestAnimationFrame(stepUI); }
   else if(playing){ playing=false; curIdx=0; killVoices();   // reached the end
     if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; label(); songEnd(); } }
- // --- spraak: de browser leest de tekst regel voor regel voor (geen toonhoogte) ---
- var lines=null, spTok=0, spTimer=null, spWait=null;
- function sylText(node){ var c=node.cloneNode(true);
-  Array.prototype.forEach.call(c.querySelectorAll(".pause,svg"),function(x){ x.parentNode.removeChild(x); });
-  return c.textContent.replace(/[ ]/g," ").normalize("NFD").replace(/[\\u0300\\u0301]/g,"").normalize("NFC"); }
- function buildLines(){ lines=[]; var cur=null;
-  for(var k=0;k<seq.length;k++){ var ei=seq[k][0];
-   if(ei<0){ if(cur&&cur.items.length) lines.push(cur); cur=null; continue; }
-   if(!seq[k][1]) continue;                                  // † (rest)
-   if(!cur) cur={items:[]};
-   cur.items.push({k:k, ei:ei, w:els[ei].closest(".w"), t:sylText(els[ei])}); }
-  if(cur&&cur.items.length) lines.push(cur); }
- function lineOf(k){ for(var n=0;n<lines.length;n++){ var it=lines[n].items;
-   if(k<=it[it.length-1].k) return n; } return -1; }
- function nlVoice(){ var vs=speechSynthesis.getVoices(), best=null;
-  vs.forEach(function(v){ var l=(v.lang||"").toLowerCase().replace("_","-");
-   if(l.indexOf("nl")===0 && (!best || (l==="nl-nl" && best.lang.toLowerCase().replace("_","-")!=="nl-nl"))) best=v; });
-  return best; }
- function speakLine(n, fromK){ if(!playing) return;
-  if(n<0||n>=lines.length){ playing=false; curIdx=0; clearLit(); lastEl=-1; label(); songEnd(); return; }
-  var it=lines[n].items, s=0;
-  if(fromK!==undefined){ for(var a=0;a<it.length;a++) if(it[a].k>=fromK){ s=a; break; }
-   while(s>0 && it[s-1].w===it[s].w) s--; }                  // begin at the start of the word
-  var text="", starts=[], prevW=null;
-  for(var b=s;b<it.length;b++){ if(prevW && it[b].w!==prevW) text+=" ";
-   starts.push(text.length); text+=it[b].t.replace(/^\\s+|\\s+$/g,""); prevW=it[b].w; }
-  var tok=++spTok, u=new SpeechSynthesisUtterance(text), gotB=false, t0=Date.now();
-  u.lang="nl-NL"; var v=nlVoice(); if(v) u.voice=v;
-  u.rate=0.7+((+tempo.value)-1)*0.11;
-  function show(a){ var x=it[s+a]; if(x){ curIdx=x.k; litNow(x.ei); } }
-  u.onboundary=function(ev){ if(tok!==spTok) return; gotB=true; var c=ev.charIndex, a=0;
-   for(var z=0;z<starts.length;z++) if(starts[z]<=c) a=z; show(a); };
-  u.onend=function(){ if(tok!==spTok) return; clearInterval(spTimer);
-   spWait=setTimeout(function(){ if(tok===spTok) speakLine(n+1); }, 350/u.rate); };
-  u.onerror=u.onend;
-  show(0); clearInterval(spTimer);                           // zonder woordgrenzen: schatting
-  spTimer=setInterval(function(){ if(tok!==spTok||gotB) return;
-   var c=(Date.now()-t0)/1000*13*u.rate, a=0; for(var z=0;z<starts.length;z++) if(starts[z]<=c) a=z; show(a); },120);
-  speechSynthesis.speak(u); }
- function speechStop(){ spTok++; clearInterval(spTimer); clearTimeout(spWait);
-  try{ speechSynthesis.cancel(); }catch(e){} }
- function speakFrom(k){ if(!lines) buildLines(); speechStop(); playing=true; label();
-  var n=lineOf(k); speakLine(n<0?0:n, k); }
- function playFrom(i){ if(mode()==="spraak"){ if(i<0||i>=seq.length) i=0; curIdx=i; speakFrom(i); return; }
-  if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
+ function playFrom(i){ if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
   killVoices(); if(raf)cancelAnimationFrame(raf); recompute();
   if(i<0||i>=seq.length) i=0; curIdx=i;
   startT=ac.currentTime+0.12-cum[i]; schedule(i);            // so entry i sounds now
   if(feed) clearInterval(feed);                              // keeps feeding when the tab is hidden
   feed=setInterval(function(){ if(playing) topUp(); else { clearInterval(feed); feed=null; } },1000);
   playing=true; label(); raf=requestAnimationFrame(stepUI); }
- function pause(){ speechStop(); if(ac) killVoices(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false;
+ function pause(){ killVoices(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false;
   if(feed){ clearInterval(feed); feed=null; } label(); }
  btn.addEventListener("click", function(){ if(playing) pause(); else playFrom(curIdx); });
  var reTimer=null;                                           // live tempo change, coalesced
  if(tempo) tempo.addEventListener("input", function(){ showTempo(); save("bg_tempo",tempo.value);
-   if(playing){ if(reTimer)clearTimeout(reTimer); reTimer=setTimeout(function(){ if(playing) playFrom(curIdx); },mode()==="spraak"?400:60); } });
+   if(playing){ if(reTimer)clearTimeout(reTimer); reTimer=setTimeout(function(){ if(playing) playFrom(curIdx); },60); } });
  if(sel) sel.addEventListener("change", function(){ save("bg_pitch", sel.selectedIndex-4);  // live pitch
-   if(playing && mode()!=="spraak") playFrom(curIdx); });
- if(klank) klank.addEventListener("change", function(){ save("bg_klank", klank.value);
-   if(playing){ var at=curIdx; pause(); playFrom(at); } });
+   if(playing) playFrom(curIdx); });
  if(autoChk) autoChk.addEventListener("change", function(){ save("bg_autoplay", autoChk.checked ? "1" : "0"); });
  // --- autoplay: na het einde verder met het volgende gezang, op dezelfde pagina geladen
  // (zodat de browser het geluid niet blokkeert, zoals bij een nieuwe pagina wel gebeurt) ---
@@ -1965,9 +1844,6 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     body.append('<div class="sing">'
                 '<button id="singBtn" class="playbtn">▶ Zing mee</button>'
                 f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
-                '<label class="trsel" title="Orgel, een gesynthetiseerde zangstem op de klinkers, of de tekst laten voorlezen">'
-                'Klank <select id="klank"><option value="orgel" selected>Orgel</option>'
-                '<option value="stem">Zangstem</option><option value="spraak">Spraak</option></select></label>'
                 '<label class="tempo">Tempo '
                 '<input id="tempo" type="range" min="1" max="7" step="1" value="4" list="tempoticks">'
                 '<datalist id="tempoticks">'
