@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Psalm 104 (105) — Bijbelgezang</title>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.6em}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+header.site p{margin:.3em 0 0;color:var(--mute);font-style:italic}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="pnav "><a class="prev" href="psalmen-97.html">‹&nbsp;Psalm 97 (98)</a><a class="home" href="index.html#psalmen">Bijbel</a><a class="next" href="psalmen-116.html">Psalm 116 (117)&nbsp;›</a></nav><h1 class="ch">Psalm 104 (105)</h1><p class="range">verzen 1–45</p><nav class="strip"><a class="cell" href="psalmen-1.html">1</a><a class="cell" href="psalmen-2.html">2</a><a class="cell" href="psalmen-3.html">3</a><a class="cell" href="psalmen-4.html">4</a><a class="cell" href="psalmen-5.html">5</a><a class="cell" href="psalmen-6.html">6</a><a class="cell" href="psalmen-7.html">7</a><a class="cell" href="psalmen-8.html">8</a><a class="cell" href="psalmen-9.html">9</a><a class="cell" href="psalmen-10.html">10</a><a class="cell" href="psalmen-11.html">11</a><a class="cell" href="psalmen-12.html">12</a><a class="cell" href="psalmen-13.html">13</a><a class="cell" href="psalmen-14.html">14</a><a class="cell" href="psalmen-15.html">15</a><a class="cell" href="psalmen-16.html">16</a><a class="cell" href="psalmen-17.html">17</a><a class="cell" href="psalmen-18.html">18</a><a class="cell" href="psalmen-24.html">24</a><a class="cell" href="psalmen-33.html">33</a><a class="cell" href="psalmen-39.html">39</a><a class="cell" href="psalmen-94.html">94</a><a class="cell" href="psalmen-97.html">97</a><span class="cell cur">104</span><a class="cell" href="psalmen-116.html">116</a><a class="cell" href="psalmen-118.html">118</a></nav><p class="sing"><a href="../psalmen/psalm104.html">Zing mee</a></p><article class="text"><p class=""><span class="ln"><i>Allelóuia!</i></span></p><p class="poem"><span class="ln"><sup class="v" id="v1">1</sup>Belijd de Heer openlijk en roep Zijn Naam aan;</span><span class="ln in">verkondig Zijn werken onder de natiën.</span></p><p class="poem"><span class="ln"><sup class="v" id="v2">2</sup>Zing voor Hem en psalmzing voor Hem;</span><span class="ln in">vermeld al Zijn wonderen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v3">3</sup>Beroem u in Zijn heilige Naam;</span><span class="ln in">laat het hart van wie Hem zoeken vrolijk zijn.</span></p><p class="poem"><span class="ln"><sup class="v" id="v4">4</sup>Zoek de Heer en word versterkt;</span><span class="ln in">zoek Zijn aangezicht voortdurend.</span></p><p class="poem"><span class="ln"><sup class="v" id="v5">5</sup>Gedenk Zijn wonderen, die Hij verricht heeft;</span><span class="ln in">Zijn verbijsteringen en de oordelen van Zijn mond,</span></p><p class="poem"><span class="ln"><sup class="v" id="v6">6</sup>o zaad van Abraä́m, Zijn slaven;</span><span class="ln in">o zonen van Iakób, Zijn uitverkorenen!</span></p><p class="poem"><span class="ln"><sup class="v" id="v7">7</sup>Hij is de Heer, onze God;</span><span class="ln in">Zijn oordelen zijn in heel de aarde.</span></p><p class="poem"><span class="ln"><sup class="v" id="v8">8</sup>Hij heeft Zijn testament tot in eeuwigheid gedacht;</span><span class="ln in">het Woord dat Hij bevolen heeft tot in duizend generaties,</span></p><p class="poem"><span class="ln"><sup class="v" id="v9">9</sup>dat Hij gemaakt heeft met Abraä́m,</span><span class="ln in">en Zijn eed aan Izaä́k,</span></p><p class="poem"><span class="ln"><sup class="v" id="v10">10</sup>en Hij heeft het Iakób gesteld tot bevel,</span><span class="ln in">en aan Israël tot eeuwig testament,</span></p><p class="poem"><span class="ln"><sup class="v" id="v11">11</sup>zeggende: “Aan u geef Ik het land van Chanaä́n,</span><span class="ln in">het gebied van uw erfdeel.”</span></p><p class="poem"><span class="ln"><sup class="v" id="v12">12</sup>Toen zij klein van aantal waren,</span><span class="ln in">zeer weinigen en bijwoners daarin,</span></p><p class="poem"><span class="ln"><sup class="v" id="v13">13</sup>en zij trokken van natie tot natie,</span><span class="ln in">van het ene koninkrijk tot het andere volk,</span></p><p class="poem"><span class="ln"><sup class="v" id="v14">14</sup>stond Hij niet toe dat enig mens hun onrecht aandeed,</span><span class="ln in">en Hij bestrafte koningen vanwege hen:</span></p><p class="poem"><span class="ln"><sup class="v" id="v15">15</sup>“Raak Mijn gezalfden niet aan,</span><span class="ln in">en doe geen kwaad aan Mijn profeten!”</span></p><p class="poem"><span class="ln"><sup class="v" id="v16">16</sup>En Hij riep een hongersnood uit over het land;</span><span class="ln in">alle zekerheid van het brood verbrijzelde Hij.</span></p><p class="poem"><span class="ln"><sup class="v" id="v17">17</sup>Hij zond een mens uit voor Zijn aangezicht;</span><span class="ln in">Jozef werd verkocht als slaaf.</span></p><p class="poem"><span class="ln"><sup class="v" id="v18">18</sup>Zij vernederden zijn voeten met boeien;</span><span class="ln in">zijn ziel ging door het ijzer.</span></p><p class="poem"><span class="ln"><sup class="v" id="v19">19</sup>Totdat Zijn woord was uitgekomen;</span><span class="ln in">het orakel van de Heer zuiverde hem met vuur.</span></p><p class="poem"><span class="ln"><sup class="v" id="v20">20</sup>De koning zond een bode uit,</span><span class="ln in">en de heerser van de volken bevrijdde hem, en liet hem gaan.</span></p><p class="poem"><span class="ln"><sup class="v" id="v21">21</sup>Hij stelde hem aan als heer van zijn huis,</span><span class="ln in">en als heerser van heel zijn eigendom,</span></p><p class="poem"><span class="ln"><sup class="v" id="v22">22</sup>om zijn heersers te tuchtigen als zichzelf,</span><span class="ln in">en om zijn oudsten wijs te maken.</span></p><p class="poem"><span class="ln"><sup class="v" id="v23">23</sup>En Israël kwam in Egypte,</span><span class="ln in">en Iakób verbleef als bijwoner in het land van Cham,</span></p><p class="poem"><span class="ln"><sup class="v" id="v24">24</sup>en Hij vermeerderde Zijn volk overvloedig,</span><span class="ln in">en maakte hen krachtiger dan hun vijanden.</span></p><p class="poem"><span class="ln"><sup class="v" id="v25">25</sup>Hij veranderde hun hart om Zijn volk te haten;</span><span class="ln in">om bedrieglijk om te gaan met Zijn slaven.</span></p><p class="poem"><span class="ln"><sup class="v" id="v26">26</sup>Hij zond Moüsés, Zijn slaaf, uit;</span><span class="ln in">Aäron, die Hij uitverkoren had.</span></p><p class="poem"><span class="ln"><sup class="v" id="v27">27</sup>Hij stelde Zijn woorden en tekenen in hun midden,</span><span class="ln in">en Zijn wonderen in het land van Cham.</span></p><p class="poem"><span class="ln"><sup class="v" id="v28">28</sup>Hij zond duisternis uit, en het werd duister,</span><span class="ln in">en toch verachtten zij Zijn woorden.</span></p><p class="poem"><span class="ln"><sup class="v" id="v29">29</sup>Hij veranderde het water in bloed,</span><span class="ln in">en doodde hun vissen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v30">30</sup>De grond krioelde van de kikkers,</span><span class="ln in">in de binnenkamers van hun koning.</span></p><p class="poem"><span class="ln"><sup class="v" id="v31">31</sup>Hij sprak, en de stalvlieg kwam,</span><span class="ln in">en vlooien in heel hun gebied.</span></p><p class="poem"><span class="ln"><sup class="v" id="v32">32</sup>Hij stelde hun regen tot hagel;</span><span class="ln in">een verslindend vuur in hun land.</span></p><p class="poem"><span class="ln"><sup class="v" id="v33">33</sup>En Hij sloeg hun wijnrank en hun vijgenbomen,</span><span class="ln in">en verbrijzelde alle bomen van hun gebied.</span></p><p class="poem"><span class="ln"><sup class="v" id="v34">34</sup>Hij sprak, en de sprinkhaan kwam,</span><span class="ln in">en de treksprinkhaan, die zonder getal is,</span></p><p class="poem"><span class="ln"><sup class="v" id="v35">35</sup>en hij vrat al het gras van het land op,</span><span class="ln in">en vrat alle vruchten van hun land op.</span></p><p class="poem"><span class="ln"><sup class="v" id="v36">36</sup>En Hij sloeg de eerstgeborene van het land;</span><span class="ln in">de eersteling van hun baringspijn.</span></p><p class="poem"><span class="ln"><sup class="v" id="v37">37</sup>En Hij leidde hen uit met zilver en goud,</span><span class="ln in">en er was niemand in hun stam die ziek was.</span></p><p class="poem"><span class="ln"><sup class="v" id="v38">38</sup>De Egyptenaren verblijdden zich vanwege hun exodus,</span><span class="ln in">want hun vreze was op hen gevallen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v39">39</sup>Hij spreidde een wolk uit voor hun bedekking,</span><span class="ln in">en vuur om hen ’s nachts te verlichten.</span></p><p class="poem"><span class="ln"><sup class="v" id="v40">40</sup>Zij vroegen en de kwartelkoning kwam,</span><span class="ln in">en Hij vulde hen met brood van de hemel.</span></p><p class="poem"><span class="ln"><sup class="v" id="v41">41</sup>Hij brak de rots doormidden en het water stroomde;</span><span class="ln in">er gingen rivieren door het droge,</span></p><p class="poem"><span class="ln"><sup class="v" id="v42">42</sup>omdat Hij Zijn heilig woord gedacht,</span><span class="ln in">aan Abraä́m, Zijn slaaf.</span></p><p class="poem"><span class="ln"><sup class="v" id="v43">43</sup>En Hij leidde Zijn volk uit met vreugde,</span><span class="ln in">en Zijn uitverkorenen met vrolijkheid.</span></p><p class="poem"><span class="ln"><sup class="v" id="v44">44</sup>En Hij gaf hun de gebieden van de natiën,</span><span class="ln in">en zij erfden het zwoegen van de volken,</span></p><p class="poem"><span class="ln"><sup class="v" id="v45">45</sup>opdat zij Zijn inzettingen in acht zouden nemen,</span><span class="ln in">en Zijn wet ijverig zouden zoeken.</span></p></article><nav class="pnav bottom"><a class="prev" href="psalmen-97.html">‹&nbsp;Psalm 97 (98)</a><a class="home" href="index.html#psalmen">Bijbel</a><a class="next" href="psalmen-116.html">Psalm 116 (117)&nbsp;›</a></nav>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p></footer>
+</div>
+</body>
+</html>

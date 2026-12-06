@@ -47,7 +47,8 @@ bijbel.py (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronre
 lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` OT-citaat (kleinkapitaal),
 `[^..]` voetnoot, `[@..]` verwijzing. `tools/tex2bijbel.py latex/jacobus.tex jakobus Jakobus` zet de
 LaTeX van de gebruiker om (vervangt 'ulieden' en 'jullie' door 'u allen', Heere door Heer, Jezus door Iesóus, zoals overal op de site).
-Liturgie-fragmenten (Ps 116, Matt 6, Joh 6, 1 Kor 11, Num 6, Ps 105) staan er als losse hoofdstukken.
+Liturgie-fragmenten (Matt 6, Joh 6, 1 Kor 11, Num 6) staan er als losse hoofdstukken; Ps 116 (117) is een gezongen psalm
+(V.1, uit de liturgie). Alle gezongen psalmen staan ook als leestekst in de browser (`from_psalter`).
 
 ## Bouwen
 ```bash

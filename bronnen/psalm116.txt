@@ -1,0 +1,21 @@
+label:         Psalm
+chapter:       116 (117)
+psalmtitle:    Allelóuia!
+heading:       auto
+toon:          V.1
+alternatief:   VII.5
+transpose:     G
+
+# Modus V.1 uit de Sarum-psalter (Palmer); tweede keuze VII.5. Pointering mechanisch gezet met tools/punteer.py
+# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst uit De Liturgie (votum).
+
+1. Prijs de Heer, alle na|ti|ën;
+   loof Hem, |al|le |vol|ken,
+
+2. want Hij heeft Zijn genade krachtig over ons |ge|maakt,
+   en de waarheid van de Heer blijft tot |in |eeu|wig|heid.
+
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!

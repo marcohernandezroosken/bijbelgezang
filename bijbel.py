@@ -16,6 +16,8 @@ Bronformaat (zie bronnen/bijbel/jakobus-1.txt, spreuken-1.txt):
   {woorden}  citaat uit het OT (kleinkapitaal)
   [^tekst]   voetnoot        [@tekst]  kruisverwijzing (ook als voetnoot)
 
+Daarnaast komt elke gezongen psalm (bronnen/psalm<N>.txt) als leestekst in de browser
+(from_psalter: zonder pointering en doxologie, met een link 'Zing mee').
 Gebruikt door build.py; tools/tex2bijbel.py maakt bronnen uit de LaTeX van de gebruiker.
 """
 import glob
@@ -68,7 +70,50 @@ def parse(path):
         k, _, v = lines[i].partition(":")
         meta[k.strip().lower()] = v.strip()
         i += 1
-    body = lines[i + 1:]
+    return parse_body(meta, lines[i + 1:], path)
+
+
+def from_psalter(path):
+    """bronnen/psalm<N>.txt (meezing-bron) -> gewone leestekst: pointering (| = ||) en
+    pauzetekens (* †) weg, opschrift en rubrieken cursief, zonder de doxologie."""
+    meta, body, head, in_doxo = {"boek": "Psalmen"}, [], True, False
+    for line in open(path, encoding="utf-8").read().split("\n"):
+        if head:
+            if not line.strip():
+                head = False
+                continue
+            k, _, v = line.partition(":")
+            k, v = k.strip().lower(), v.strip()
+            if k == "chapter":
+                meta["hoofdstuk"] = v
+            elif k == "psalmtitle" and v:
+                body += [f"*{v}*", ""]
+            continue
+        if line.lstrip().startswith("#"):
+            continue
+        if re.match(r"^\s*(?:[1-3]\s?)?[A-Za-z]{1,6}\.\s?\d+[:,]\d+", line):   # Op. 5:13
+            in_doxo = True
+            continue
+        m = re.match(r"^\s*(\d+)\.?\s+(.*)$", line)
+        if m:
+            in_doxo = False
+            line = f"[{m.group(1)}] {m.group(2)}"
+        elif in_doxo:
+            continue
+        elif line.lstrip().startswith("~"):
+            body += ["", f"*{line.strip()[1:].strip()}*", ""]
+            continue
+        line = line.replace("|", "").replace("=", "")
+        line = re.sub(r"\s*[*†]\s*", " ", line).rstrip()
+        if line and line[0] in " \t" and not line.startswith("["):
+            line = "\t" + line.strip()
+        body.append(line)
+    ch = parse_body(meta, body, path)
+    ch["sung"] = os.path.basename(path)[:-4] + ".html"
+    return ch
+
+
+def parse_body(meta, body, path):
     book = BY_NAME.get(meta.get("boek", ""))
     if not book:
         raise SystemExit(f"{path}: onbekend boek {meta.get('boek')!r} (zie BOOKS in bijbel.py)")
@@ -198,6 +243,8 @@ sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
 sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
 .notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
 .notes ol{padding-left:1.6em;margin:0}
@@ -283,7 +330,9 @@ def render_chapter(ch, all_chs, prev, nxt):
         notes_html = f'<section class="notes"><ol>{items}</ol></section>'
     body = (nav() + f'<h1 class="ch">{html.escape(title(ch))}</h1>'
             + f'<p class="range">{"vers" if len(set(ch["verses"])) == 1 else "verzen"} {verse_range(ch["verses"])}</p>'
-            + strip_html + '<article class="text">' + "".join(blocks) + "</article>"
+            + strip_html
+            + (f'<p class="sing"><a href="../psalmen/{ch["sung"]}">Zing mee</a></p>' if ch.get("sung") else "")
+            + '<article class="text">' + "".join(blocks) + "</article>"
             + notes_html + nav("bottom"))
     return page(f"{title(ch)} — Bijbelgezang", body)
 
@@ -333,6 +382,12 @@ none.hidden=n>0;}});}})();
 def build(src_dir, out_dir):
     """Bouw docs/bijbel/. Geeft het aantal hoofdstukken terug."""
     chs = [parse(p) for p in glob.glob(os.path.join(src_dir, "*.txt"))]
+    have = {(c["book"][1], c["num"]) for c in chs}
+    psalter = os.path.join(os.path.dirname(src_dir), "")
+    for p in glob.glob(os.path.join(psalter, "psalm[0-9]*.txt")):
+        c = from_psalter(p)
+        if ("psalmen", c["num"]) not in have:   # een losse bijbeltekst gaat voor
+            chs.append(c)
     chs.sort(key=lambda c: (ORDER[c["book"][1]], c["num"]))
     os.makedirs(out_dir, exist_ok=True)
     for old in glob.glob(os.path.join(out_dir, "*.html")):
