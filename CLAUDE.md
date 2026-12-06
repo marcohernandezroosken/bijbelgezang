@@ -46,7 +46,7 @@ vorige/volgende, een hoofdstukstrook, voetnoten onderaan. Boeken en aantallen ho
 bijbel.py (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronregel = weergaveregel,
 lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` OT-citaat (kleinkapitaal),
 `[^..]` voetnoot, `[@..]` verwijzing. `tools/tex2bijbel.py latex/jacobus.tex jakobus Jakobus` zet de
-LaTeX van de gebruiker om (vervangt 'ulieden' door 'u allen', zoals overal op de site).
+LaTeX van de gebruiker om (vervangt 'ulieden' en 'jullie' door 'u allen', Heere door Heer, Jezus door Iesóus, zoals overal op de site).
 Liturgie-fragmenten (Ps 116, Matt 6, Joh 6, 1 Kor 11, Num 6, Ps 105) staan er als losse hoofdstukken.
 
 ## Bouwen
@@ -109,7 +109,7 @@ De TOONKEUZE per psalm voor 1–15 is van de gebruiker zelf: niet aanpassen.
 toon die Palmer niet noemt, dan `alternatief: Palmer: II.1 of VIII.2` (psalm 5).
 Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze; psalm 118 (uit
 `latex/psalm17-118.tex`, v. 1–24, letterkoppen als rubriek `~ 2 Beth`; `~` vóór vers 1 = `lead_rubrics`)
-is nog recto tono (TONEN[118] = None in tex2bron) totdat de gebruiker een toon kiest;
+heeft voorlopig Palmers keuze III.5 (TONEN[118] in tex2bron; de afdelingen hebben bij Palmer eigen, onleesbare suggesties);
 psalm 39 is nog recto tono (Palmer onleesbaar). Oden (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
 Zacharías II.1, Sumeón III.1, Filippenzen VI, Kolossenzen I.4, Zaligsprekingen I.1
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).

@@ -14,7 +14,7 @@ Omzetting:
   \\biblepar / \\biblenewline             -> nieuwe regel
   lege regel, \\\\                         -> nieuwe alinea
   ``..''  -> “..”,  --  -> –,  \\'{\\"a} -> ä́ (enz.)
-  'ulieden' -> 'u allen', Heere -> Heer, Jezus -> Iesóus, David -> Dauíd (zoals elders op de site)
+  'ulieden'/'jullie' -> 'u allen', Heere -> Heer, Jezus -> Iesóus, David -> Dauíd (zoals elders op de site)
 """
 import os
 import re
@@ -136,6 +136,8 @@ def tidy(text):
     text = re.sub(r"\bulieden\b", "u allen", text)
     text = re.sub(r"\bUlieden\b", "U allen", text)
     # vertaalkeuzes van de site
+    text = re.sub(r"\bjullie\b", "u allen", text)
+    text = re.sub(r"\bJullie\b", "U allen", text)
     for a, b in (("Heere", "Heer"), ("Jezus", "Iesóus"), ("David", "Dauíd"),
                  ("Zoon der mensen", "Zoon van de mensen")):
         text = re.sub(r"\b%s\b" % a, b, text)
