@@ -277,7 +277,7 @@ def render_chapter(ch, all_chs, prev, nxt):
     notes_html = ""
     if notes:
         items = "".join(
-            f'<li id="fn{k}">{"<span class=kind>Zie </span>" if kind == "ref" else ""}{t}'
+            f'<li id="fn{k}">{t}'
             f'<a class="back" href="#fnr{k}" aria-label="terug">↩</a></li>'
             for k, (kind, t) in enumerate(notes, 1))
         notes_html = f'<section class="notes"><ol>{items}</ol></section>'
@@ -314,11 +314,10 @@ def render_index(chs):
         if items:
             sections.append(f'<h2>{label}</h2>' + "".join(items))
     body = f"""<nav class="pnav"><span class="prev"></span><a class="home" href="../index.html">Bijbelgezang</a><span class="next"></span></nav>
-<header class="site"><h1>Bijbel</h1><p>Vertaling in wording: de beschikbare hoofdstukken</p></header>
+<header class="site"><h1>Bijbel</h1></header>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek"></div>
-<p class="legend">Klik op een rood hoofdstuknummer om het te lezen; grijze hoofdstukken zijn nog niet vertaald.</p>
 {"".join(sections)}
-<p class="empty" id="none" hidden>Geen boek gevonden.</p>
+<p class="empty" id="none" hidden>—</p>
 <script>
 (function(){{var q=document.getElementById('q'),none=document.getElementById('none');
 q.addEventListener('input',function(){{var v=q.value.trim().toLowerCase(),n=0;

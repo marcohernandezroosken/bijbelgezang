@@ -210,8 +210,7 @@ def write_index(available):
   </ul>
 
   <h2>Bijbel</h2>
-  <p class="intro">Gewone (niet gezongen) bijbelteksten uit dezelfde vertaling, per boek en hoofdstuk.</p>
-  <div class="tools"><a href="bijbel/index.html">Naar de Bijbel</a></div>
+  <div class="tools"><a href="bijbel/index.html">Bijbel</a></div>
   {pp.site_footer()}
 </div>
 </body>
