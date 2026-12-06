@@ -47,6 +47,27 @@ def voor_stem(text):
     return t
 
 
+def zinnen(text):
+    """Leesbaar voor de stem: aanhalingstekens en gedachtestreepjes weg, regels die midden in
+    een zin afbreken (poëzie) aan elkaar, elke alinea eindigt op een leesteken, en een kopje
+    als "2 Beth" (Ps 118) zonder nummer. Losse brokjes zonder zinseinde gaf onverstaanbare klanken."""
+    text = re.sub(r"[“”‘„«»\"]", "", text)
+    text = re.sub(r"’(?!\w)|(?<!\w)’", "", text)            # ’ als aanhalingsteken, niet in z’n
+    text = re.sub(r"\s+[–—]\s+", ", ", text)
+    out = []
+    for para in re.split(r"\n\s*\n", text):
+        para = re.sub(r"^\d+\s+(?=[A-Z])", "", re.sub(r"\s+", " ", para).strip())
+        if not para:
+            continue
+        if len(para.split()) <= 2 and not re.search(r"[.!?:;,]$", para):
+            para += "."                                    # rubriek: Diapsalma, Beth
+        if out and not re.search(r"[.!?:;]$", out[-1]):
+            out[-1] += " " + para
+        else:
+            out.append(para)
+    return "\n".join(p if re.search(r"[.!?:;]$", p) else p + "." for p in out)
+
+
 def main():
     model = sys.argv[1]
     out = os.path.join(ROOT, "docs", "bijbel", "audio")
@@ -61,7 +82,7 @@ def main():
     for ch in chs:
         # zonder de titel ("Psalm 1."): die staat al boven de speler, en de stem maakte er
         # aan het begin iets onverstaanbaars van
-        text = voor_stem(bijbel.plain_text(ch).split("\n\n", 1)[-1])
+        text = zinnen(voor_stem(bijbel.plain_text(ch).split("\n\n", 1)[-1]))
         name = bijbel.audio_name(ch)
         keep.add(name)
         key = hashlib.sha256((os.path.basename(model) + "\n" + text).encode()).hexdigest()
