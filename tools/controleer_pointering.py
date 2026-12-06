@@ -4,17 +4,19 @@
     python3 tools/controleer_pointering.py                 # alle bronnen, samenvatting
     python3 tools/controleer_pointering.py -v bronnen/psalm16.txt   # elke melding
 
-Twee soorten meldingen, beide alleen een aanwijzing (de klemtoon weet het script niet):
-  ACCENT  de lettergreep op een accentnoot (vet op de pagina) is een woordje of
-          voorvoegsel dat in het Nederlands vrijwel nooit de klemtoon heeft
-          (de, het, een, en, van, te, be-, ge-, ver-, ...).
+Drie soorten meldingen, alle alleen een aanwijzing (de klemtoon weet het script niet):
+  ACCENT  de lettergreep op een accentnoot (vet op de pagina) is een voorvoegsel dat
+          in het Nederlands vrijwel nooit de klemtoon heeft (be-, ge-, ver-, ...).
+          Een kort woordje (de, en, van) op het accent mag wel (keuze Marco, 6 dec.).
+  REKT    meer dan één extra lettergreep op één noot (twee '=' achter elkaar). Eén
+          extra is gewoon, twee zeldzaam, meer heel uitzonderlijk.
   OPEN    na een accentnoot staat '=': de overtollige lettergreep blijft op de
           accenttoon. Palmer zet zo'n lettergreep op zijn open noot, en die ligt
           meestal op de toon van de VOLGENDE noot (dan '|' op de lettergreep na het
           accent en '=' op de rest). Uitzonderingen waar de open noot wel op de
           accenttoon ligt: het tweede accent van toon VII en het slot van toon II.1.
 """
-import glob, os, sys
+import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import psalmpoint as pp
@@ -47,11 +49,14 @@ def toets(path):
                 for j, x in enumerate(w):
                     syl.append(x)
                     plaats.append((j, len([y for y in w if y[0] not in pp.SYMS])))
+            runs = re.findall(r"(?:=[^|=]*)+", re.sub(r"(?:\|\|)+|\|", "|", line[0]))
+            if any(r.count("=") >= 2 for r in runs):
+                uit.append(("REKT", v["number"], line[0]))
             accs = [k for k, x in enumerate(syl) if isinstance(x[0], pp.Acc)]
             for k in accs:
                 woord = kaal(syl[k][0])
                 j, n = plaats[k]
-                if (n == 1 and woord in ZWAK) or (j == 0 and n > 1 and woord in VOOR):
+                if j == 0 and n > 1 and woord in VOOR:
                     uit.append(("ACCENT", v["number"], line[0]))
                 nxt = syl[k + 1] if k + 1 < len(syl) else None
                 if (nxt and nxt[1] and not isinstance(nxt[0], (pp.Acc, pp.Mov))
@@ -67,7 +72,7 @@ def main(args):
     verbose = "-v" in args
     files = [a for a in args if a != "-v"] or sorted(
         glob.glob(os.path.join(ROOT, "bronnen", "*.txt")))
-    tot = {"ACCENT": 0, "OPEN": 0}
+    tot = {"ACCENT": 0, "REKT": 0, "OPEN": 0}
     for f in files:
         if os.path.basename(f) == "modi.txt":
             continue
@@ -77,11 +82,11 @@ def main(args):
         n = {s: sum(1 for u in uit if u[0] == s) for s in tot}
         for s in tot:
             tot[s] += n[s]
-        print(f"{os.path.relpath(f, ROOT)}: ACCENT {n['ACCENT']}, OPEN {n['OPEN']}")
+        print(f"{os.path.relpath(f, ROOT)}: " + ", ".join(f"{k} {n[k]}" for k in tot))
         if verbose:
             for soort, num, tekst in uit:
                 print(f"   {soort:6} v{num}: {tekst}")
-    print(f"totaal: ACCENT {tot['ACCENT']}, OPEN {tot['OPEN']}")
+    print("totaal: " + ", ".join(f"{k} {tot[k]}" for k in tot))
 
 
 if __name__ == "__main__":

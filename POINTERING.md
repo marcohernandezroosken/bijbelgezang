@@ -85,6 +85,26 @@ Tussen een accent en de volgende formulenoot kunnen zwakke lettergrepen staan: *
 * **Toon V:** staan er twee zwakke lettergrepen tussen de twee accenten, dan zing je de eerste
   op de tussennoot met de `*` erboven (p. xviij).
 
+### 4.4 Grenzen (keuze Marco, 6 december 2026)
+
+Palmer legt het accent strikt op de laatste klemtoon. In het Nederlands staat de klemtoon vaak
+vooraan in een lang woord (*NA-ti-ën*, *IJ-del-he-den*), en dan komen er veel lettergrepen
+op één noot. Dat rekt de toon te ver uit. Daarom gelden bij ons deze grenzen:
+
+* **Eén extra lettergreep op een noot** (één `=`) is gewoon.
+* **Twee extra** (`==`) is zeldzaam. **Meer dan twee** komt niet voor.
+* **Een kort woordje op het accent mag** (*de, en, van, Hem*). Dat is beter dan een uitgerekte noot.
+* Lukt het zo niet, dan mag het accent op een **bijklemtoon** (*AF-ge-BRO-ken*, *ij-del-HE-den*)
+  of op de laatste lettergreep van een woord (*na-ti-ËN*). Een voorvoegsel (*be-, ge-, ver-*)
+  krijgt het accent vrijwel nooit.
+
+Psalm 2:1 (III.4) wordt zo:
+
+```
+Waar/om hebben de nati|ën |ge|briesd,            (was: |na|ti=ën =ge|briesd)
+en hebben de volken zich toegewijd aan ij|del|he|den?   (was: |aan |ij|del=he=den)
+```
+
 ## 5. Het slot
 
 ### 5.1 Soorten (p. xiij)
@@ -163,6 +183,7 @@ afgebroken vorm. De korte verzen gebruiken de ingekorte intonatie, net als Palme
 4. **Zet `|` op de accentlettergreep.**
 5. **Overtollige lettergrepen** krijgen `|` op de eerste en `=` op de rest. Bij toon VII
    (tweede accent) en het slot van II.1 gebruik je in plaats daarvan direct `=` (§ 4.3).
+   Komen er meer dan twee op één noot, schuif het accent dan op (§ 4.4).
 6. **De slotnoot** valt op de laatste lettergreep. Bij de afgebroken vorm vervalt hij.
 7. **Controleer.** Draai `python3 tools/controleer_pointering.py -v bronnen/<bestand>.txt`, bouw de site,
    en kijk of de **vette** lettergrepen op de pagina de klemtonen zijn.
@@ -186,6 +207,14 @@ dezelfde. De klemtoon schat het script per woord:
 * de uitzonderingen staan in `tools/klemtoon.txt`, met de beklemtoonde lettergreep in hoofdletters
   (`recht-VAAR-dig`). **Klopt een klemtoon niet, zet het woord daar en draai het script opnieuw.**
 
+**Keuze van het accent (§ 4.4).** Het script probeert elke plaats voor het accent (of de twee
+accenten) en kiest de goedkoopste. Een lettergreep kost als accent: klemtoon 0, kort woordje 0,7,
+bijklemtoon (twee lettergrepen na de klemtoon) 1,5, laatste lettergreep van een woord 2,5, andere
+lettergreep 3, voorvoegsel 5. Extra lettergrepen op één noot kosten: één 1, twee 3,5, meer 10 per
+stuk. Een overgeslagen noot (`||`) kost 2. De afgebroken vorm kost niets op een echte klemtoon en
+veel op een onbeklemtoonde lettergreep. Bij gelijke kosten wint de laatste plaats. De bedragen
+staan bovenin `tools/palmer.py` (`KOST_ACCENT`, `KOST_OVERTOLLIG`).
+
 Een bron met `pointering: palmer` gebruikt `/` om woorden van de intonatie te splitsen.
 De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x, (d)).
 
@@ -200,9 +229,12 @@ De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x
 * **Psalm 11–14** zijn van de vertaler en ongewijzigd. De voorstellen staan in
   `suggesties-psalm-11-14.md` (projectbestanden). Je kunt ze opnieuw maken met
   `python3 tools/palmer.py --toon bronnen/psalm1[1-4].txt`.
-* **Controle:** `tools/controleer_pointering.py` meldt nu alleen nog die vier psalmen, plus twee
-  halfregels waar het accent op een zwak woord moet vallen omdat er geen ander is
-  (*Met Mijn lippen*, *Hij Die het begin is*).
+* **Controle:** `tools/controleer_pointering.py` meldt ACCENT (voorvoegsel op het accent), REKT
+  (twee of meer extra lettergrepen op één noot) en OPEN. Een kort woordje op het accent wordt niet
+  meer gemeld (§ 4.4). Alleen psalm 11–14 geven nog meldingen.
+* **Grenzen (§ 4.4):** na de nieuwe regels heeft geen enkele noot in de door het script gezette
+  bronnen meer dan één extra lettergreep (was: 201 noten met twee tot acht). Van de ongeveer 1050
+  accenten liggen er 225 op een kort woordje en 44 op een bijklemtoon of laatste lettergreep.
 
 **Hoe het eerder was.** Psalm 1–10 kwamen uit de LaTeX: de laatste X lettergrepen, één noot per
 lettergreep. De andere teksten waren mechanisch gezet, ook van achteren geteld. De controle vond

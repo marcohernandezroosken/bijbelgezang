@@ -120,9 +120,83 @@ def formule(s):
     return len(notes), acc
 
 
-def plaats(sylls, stress, n, acc, mech, open_op_accent):
-    """sylls: list of syllables of the (last segment of the) half-line, stress: set of
-    indices that carry phrase stress. Returns {syllable index: separator}."""
+# Limits (Marco, 6 Dec. 2026): an accent on a weak monosyllable is fine; more than one
+# extra syllable on one note should be rare, more than two very exceptional. Every
+# placement of the accents is scored and the cheapest is taken.
+KOST_ACCENT = {"klem": 0.0, "zwak": 0.7, "neven": 1.5, "eind": 2.5, "midden": 3.0, "voorvoegsel": 5.0}
+KOST_OVERTOLLIG = {0: 0.0, 1: 1.0, 2: 3.5}             # extra syllables on one note
+
+
+def kost_overtollig(r):
+    return KOST_OVERTOLLIG.get(r, 3.5 + 10 * (r - 2))
+
+
+def _zet(L, n, acc, pos, open_op_accent):
+    """Marks for accents at fixed positions pos {formula index: syllable}; also returns
+    (extra syllables per note, skipped notes, dropped final notes)."""
+    marks, extra = {}, []
+    a1, s1 = acc[0], pos[acc[0]]
+    have = min(a1, s1)                                 # preparatory notes
+    skip = a1 - have
+    for i in range(s1 - have, s1 + 1):
+        marks[i] = "|"
+    if skip:
+        marks[s1 - have] = "||" * skip
+    if len(acc) == 2:                                  # between the two accents
+        a2, s2 = acc[1], pos[acc[1]]
+        k_mid, g = a2 - a1 - 1, s2 - s1 - 1
+        i = s1 + 1
+        if g >= k_mid:
+            r = g - k_mid
+            if k_mid == 0:                             # stay on the first accent
+                for _ in range(r):
+                    marks[i] = "="; i += 1
+            else:
+                marks[i] = "|"; i += 1
+                for _ in range(r):
+                    marks[i] = "="; i += 1
+                for _ in range(k_mid - 1):
+                    marks[i] = "|"; i += 1
+            extra.append(r)
+            marks[s2] = "|"
+        else:
+            drop = k_mid - g
+            skip += drop
+            for j in range(g):
+                marks[i] = ("||" * drop) if j == 0 else "|"
+                i += 1
+            marks[s2] = "|" if g else "||" * drop
+    a_last, s_l = acc[-1], pos[acc[-1]]                # after the last accent
+    n_after, m = n - 1 - a_last, L - 1 - s_l
+    i, dropped = s_l + 1, 0
+    if m <= 0 or n_after <= 0:
+        for _ in range(max(0, m)):                     # no notes left: stay on the accent
+            marks[i] = "="; i += 1
+        extra.append(max(0, m))
+        dropped = n_after
+    elif m <= n_after:
+        for _ in range(m):
+            marks[i] = "|"; i += 1
+        dropped = n_after - m
+    else:
+        r = m - n_after
+        if open_op_accent:
+            for _ in range(r):
+                marks[i] = "="; i += 1
+            for _ in range(n_after):
+                marks[i] = "|"; i += 1
+        else:
+            for _ in range(n_after):
+                marks[i] = "|"; i += 1
+            for _ in range(r):
+                marks[i] = "="; i += 1
+        extra.append(r)
+    return marks, extra, skip, dropped
+
+
+def plaats(sylls, soort, n, acc, mech, open_op_accent):
+    """sylls: syllables of the (last segment of the) half-line; soort[i] = kind of syllable
+    i as an accent (see KOST_ACCENT). Returns {syllable index: separator}."""
     L = len(sylls)
     marks = {}
     if L == 0 or n == 0:
@@ -134,68 +208,35 @@ def plaats(sylls, stress, n, acc, mech, open_op_accent):
         if n - (L - first):
             marks[first] = "||" * (n - (L - first))
         return marks
-    st = sorted(stress)
-    s_last = st[-1] if st else L - 1
-    pos = {acc[-1]: s_last}
-    if len(acc) == 2:
-        prev = [i for i in st if i < s_last]
-        s1 = prev[-1] if prev else max(0, s_last - (acc[1] - acc[0]))
-        pos[acc[0]] = min(s1, max(0, s_last - 1))
-    a1 = acc[0]
-    s1 = pos[a1]
-    have = min(a1, s1)                                 # preparatory notes
-    skip = a1 - have
-    for i in range(s1 - have, s1 + 1):
-        marks[i] = "|"
-    if skip:
-        marks[s1 - have] = "||" * skip
-    # between the two accents
-    if len(acc) == 2:
-        a2, s2 = acc[1], pos[acc[1]]
-        k_mid, g = a2 - a1 - 1, s2 - s1 - 1
-        i = s1 + 1
-        if g >= k_mid:
-            r = g - k_mid
-            if k_mid == 0:
-                for _ in range(r):
-                    marks[i] = "="; i += 1
-            else:
-                marks[i] = "|"; i += 1
-                for _ in range(r):
-                    marks[i] = "="; i += 1
-                for _ in range(k_mid - 1):
-                    marks[i] = "|"; i += 1
-            marks[s2] = "|"
-        else:
-            drop = k_mid - g
-            for j in range(g):
-                marks[i] = ("||" * drop) if j == 0 else "|"
-                i += 1
-            marks[s2] = "|" if g else "||" * drop
-    # after the last accent
-    a_last, s_l = acc[-1], pos[acc[-1]]
-    n_after, m = n - 1 - a_last, L - 1 - s_l
-    i = s_l + 1
-    if m <= 0 or n_after <= 0:
-        for _ in range(max(0, m)):                     # no notes left: stay on the accent
-            marks[i] = "="; i += 1
-    elif m <= n_after:
-        for _ in range(m):
-            marks[i] = "|"; i += 1
+
+    def kost(pos):
+        _, extra, skip, dropped = _zet(L, n, acc, pos, open_op_accent)
+        c = sum(KOST_ACCENT[soort[s]] for s in pos.values())
+        c += sum(kost_overtollig(r) for r in extra) + 2.0 * skip
+        if dropped:                                    # abrupt form: only on a real accent
+            c += 0 if soort[pos[acc[-1]]] == "klem" else 3.0 + 0.3 * dropped
+        return c
+
+    if len(acc) == 1:
+        opties = [{acc[0]: s} for s in range(L)]
     else:
-        r = m - n_after
-        if open_op_accent:
-            for _ in range(r):
-                marks[i] = "="; i += 1
-            for _ in range(n_after):
-                marks[i] = "|"; i += 1
-        else:
-            for _ in range(n_after - 1):
-                marks[i] = "|"; i += 1
-            marks[i] = "|"; i += 1
-            for _ in range(r):
-                marks[i] = "="; i += 1
-    return marks
+        opties = [{acc[0]: s1, acc[1]: s2} for s2 in range(1, L) for s1 in range(s2)]
+    # ties: the latest placement (closest to Palmer's 'last accent')
+    best = min(reversed(opties), key=kost)
+    return _zet(L, n, acc, best, open_op_accent)[0]
+
+
+def soort(sy, k, j):
+    """How well syllable j of a word (stress index k, None = weak word) carries an accent."""
+    if k == j:
+        return "klem"
+    if k is None:
+        return "zwak" if len(sy) == 1 or j == 0 else "eind" if j == len(sy) - 1 else "midden"
+    if j < k:
+        return "voorvoegsel" if j == 0 and sy[0].lower() in ONBEKLEMTOOND_VOOR else "midden"
+    if j == k + 2 and j < len(sy) - 1:                 # secondary stress: AF-ge-BRO-ken
+        return "neven"
+    return "eind" if j == len(sy) - 1 else "midden"
 
 
 def strip(text):
@@ -244,10 +285,9 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
         words.append((ti, pre, sy, post, klemtoon(core, sy) if sy else None))
     allsyl = [(ti, j) for (ti, pre, sy, post, k) in words for j in range(len(sy))]
     intro_syl = set(allsyl[:intro_n])
-    flat = [(ti, j, k == j) for (ti, pre, sy, post, k) in words if segs[ti] == last
+    flat = [(ti, j, soort(sy, k, j)) for (ti, pre, sy, post, k) in words if segs[ti] == last
             for j in range(len(sy)) if (ti, j) not in intro_syl]
-    stress = {i for i, (_, _, st) in enumerate(flat) if st}
-    marks = plaats(flat, stress, n, acc, mech, open_op_accent)
+    marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent)
     kort = any(mk.startswith("||") for mk in marks.values())
     sep = {(flat[i][0], flat[i][1]): mk for i, mk in marks.items() if 0 <= i < len(flat)}
     out = []

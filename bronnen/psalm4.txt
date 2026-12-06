@@ -9,7 +9,7 @@ transpose:     G
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
-2. Toen Ik Hem aanriep, luisterde de God van Mijn recht|vaar|dig=heid =naar =Mij.
+2. Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid |naar |Mij.
    In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister naar |Mijn |ge|bed.
 
 3. O zonen van de mensen, hoe lang zullen u allen traag van |hart |zijn?
@@ -30,7 +30,7 @@ transpose:     G
    Het licht van Uw aangezicht is op ons gestem|peld, |o |Heer!
 
 8. U heeft vrolijkheid in Mijn hart ge|ge|ven;
-   vanaf de tijd van hun graan, wijn en olie † zijn |zij |ver|me|nig=vul=digd.
+   vanaf de tijd van hun graan, wijn en olie † zijn zij ver|me|nig|vul|digd.
 
 9. In vrede zal Ik tezamen neerliggen en |sla|pen,
    want U, o Heer, alleen heeft Mij op |hoop |doen |le|ge=ren.

@@ -126,7 +126,7 @@ Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Belijdenis uit Filippenzen
 VII.1 (voorstel 6 dec., keuze gebruiker open)
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
-**Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Alle bronnen behalve
+**Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Grenzen (6 dec.): kort woordje op het accent mag, hooguit één extra lettergreep per noot (POINTERING.md § 4.4). Alle bronnen behalve
 psalm 11–14 (pointering van de gebruiker, alleen suggesties) en Mariám/Zacharías (met de hand) zijn gezet met `tools/palmer.py`
 (`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). Daarnaast
 `tools/controleer_pointering.py` (meldt accent op zwakke woordjes en `=` waar Palmers open noot op de volgende noot ligt).
