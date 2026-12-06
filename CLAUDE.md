@@ -118,7 +118,8 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
   niet vóór een ademhaling; nog steeds losse tonen per noot (geen glijdende oscillator). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
 - **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
-  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`). Weergave-
+  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`); een lettergreep
+  op een eigen noot naast de reciteertoon (geen `=`, geen accent) wordt `Mov`: cursief (`.mov`). Weergave-
   schakelaar op de meezing-pagina: Noten / Klemtonen (noten verborgen, vet blijft) / Tekst;
   bewaard als `bg_view` in localStorage.
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.

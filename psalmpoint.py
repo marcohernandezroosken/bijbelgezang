@@ -497,6 +497,11 @@ class Acc(str):
     stressed syllable of the cadence. Printed bold (PDF and website)."""
 
 
+class Mov(str):
+    """A syllable on a moving note (its own formula or intonation note, off the reciting
+    tone) that is not an accent. Printed italic (PDF and website)."""
+
+
 def build_words(text, notes, intro, ln, raw=False, acc=()):
     """-> list of words; word = list of (syllable_text, neume_or_None).
     A separator starts a new syllable (the piece of text up to the next separator
@@ -529,7 +534,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=()):
     if len(intro) > len(order):
         raise ValueError(f"line {ln}: intonation has {len(intro)} notes but the line "
                          f"has only {len(order)} syllables")
-    assign, accented = {}, set()
+    assign, accented, dups = {}, set(), set()
     for k, nm in enumerate(intro):                     # intonation: first syllables
         assign[order[k]] = nm
     if notes:
@@ -542,6 +547,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=()):
                 if prev is None:
                     raise ValueError(f"line {ln}: '=' needs a note before it")
                 assign[pos] = [prev[-1]]
+                dups.add(pos)
                 continue
             if sep == "||":
                 ni += 1
@@ -555,7 +561,14 @@ def build_words(text, notes, intro, ln, raw=False, acc=()):
     def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
         a = assign.get(pos)
         return a if raw else clean(a, ln)
-    return [[(Acc(s) if (wi, si) in accented else s, neume_for((wi, si)))
+    def kind(pos, s):                                  # bold accent / italic moving note
+        if pos in accented:
+            return Acc(s)
+        a = assign.get(pos)
+        if a and pos not in dups and any(x != 0 for x in a):
+            return Mov(s)
+        return s
+    return [[(kind((wi, si), s), neume_for((wi, si)))
              for si, s in enumerate(w)] for wi, w in enumerate(words)]
 
 
@@ -1109,8 +1122,8 @@ def sw(st, text):
 
 
 def syl_font(st, syl):
-    """Accented syllables (Acc) are set in bold."""
-    return st.bold if isinstance(syl, Acc) else st.font
+    """Accented syllables (Acc) are set in bold, moving notes (Mov) in italic."""
+    return st.bold if isinstance(syl, Acc) else st.italic if isinstance(syl, Mov) else st.font
 
 
 def ssw(st, syl):
@@ -1597,7 +1610,8 @@ def html_line_sing(words, st, meta, ctr):
             elif rn is not None:                      # a pointed note (mediation / ending)
                 drawn = rn if any(x != 0 for x in rn) else None    # don't draw an oval for the tenor
                 inner.append(add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),  # a podatus: one beat per note
-                                 "syl acc" if isinstance(s, Acc) else "syl")
+                                 "syl acc" if isinstance(s, Acc) else
+                                 "syl mov" if isinstance(s, Mov) else "syl")
                              + html_syllable(s, drawn, st) + "</span>")
             else:                                     # recitation: brisk, weighted by consonants
                 for sub in syllabify(s):
@@ -1643,12 +1657,14 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .syl.lit .s svg{fill:var(--accent)}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
 .acc{font-weight:700}
+.mov{font-style:italic}
 .view{display:inline-flex;border:1px solid var(--note);border-radius:999px;overflow:hidden;font-size:.8em}
 .view button{font:inherit;color:var(--note);background:transparent;border:0;padding:.25em .75em;cursor:pointer}
 .view button+button{border-left:1px solid var(--note)}
 .view button[aria-pressed="true"]{background:var(--note);color:var(--paper)}
 body.v-klem .s svg,body.v-klem .num,body.v-tekst .s svg,body.v-tekst .num{display:none}
 body.v-tekst .acc{font-weight:inherit}
+body.v-tekst .mov{font-style:inherit}
 body.v-klem .half,body.v-tekst .half{line-height:1.6}
 """
 
