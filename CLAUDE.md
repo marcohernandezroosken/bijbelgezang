@@ -135,8 +135,9 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
   basis 0,55 — medeklinkerrijke lettergrepen als "bloedverwant" duren langer); gemarkeerde
   noot = 1,0 tel per noot (podatus dus 2 tellen); slothoud = 2,6 (enkel) / 3,4 (podatus);
   ademhaling na elke regel = 2,2 tel; rust bij een †-teken = 1,4 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
-  niet vóór een ademhaling; nog steeds losse tonen per noot (geen glijdende oscillator). Elke lettergreep is een
-  eigen noot: dezelfde toonhoogte na elkaar (recitatie, `=`) krijgt een onderbreking van 0,08 s (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
+  niet vóór een ademhaling; nog steeds losse tonen per noot (geen glijdende oscillator). Recitatie op de reciteertoon
+  klinkt als één doorlopende toon; een herhaalde noot in de formule (mediatie/slot, `=`; entry-veld 3 = `pointed`)
+  wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
 - **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
   wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`); een lettergreep

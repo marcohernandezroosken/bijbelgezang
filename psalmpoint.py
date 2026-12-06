@@ -1602,11 +1602,11 @@ def html_line_sing(words, st, meta, ctr):
     tenor_m = step_to_midi(meta, 0)
     html, entries, last_real = [], [], -1
 
-    def add(text, pitches, beats=1.0, cls="syl"):
+    def add(text, pitches, beats=1.0, cls="syl", pointed=0):
         nonlocal last_real
         ei = ctr[0]
         ctr[0] += 1
-        entries.append([ei, pitches, beats])
+        entries.append([ei, pitches, beats, pointed])   # pointed: 1 = formulenoot (mediatie/slot)
         if pitches is not None:
             last_real = len(entries) - 1
         return f'<span class="{cls}" data-i="{ei}">'
@@ -1623,7 +1623,7 @@ def html_line_sing(words, st, meta, ctr):
                 drawn = rn if any(x != 0 for x in rn) else None    # don't draw an oval for the tenor
                 inner.append(add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),  # a podatus: one beat per note
                                  "syl acc" if isinstance(s, Acc) else
-                                 "syl mov" if isinstance(s, Mov) else "syl")
+                                 "syl mov" if isinstance(s, Mov) else "syl", 1)
                              + html_syllable(s, drawn, st) + "</span>")
             else:                                     # recitation: brisk, weighted by consonants
                 for sub in syllabify(s):
@@ -1731,13 +1731,15 @@ SING_JS = """(function(){
  var LEG=0.05;                                               // legato: a note overlaps the next a little
  var GAP=0.08;                                               // herhaalde noot: duidelijke onderbreking
  function tail(j){ var n=seq[j+1], c=seq[j][1]; if(!(n && n[1])) return -0.03;   // (crossfade), not before a breath
-  return (n[1][0]===c[c.length-1]) ? -GAP : LEG; }          // zelfde toonhoogte: opnieuw aanzetten
+  return (n[1][0]===c[c.length-1] && (seq[j][3]||n[3])) ? -GAP : LEG; }   // herhaalde formulenoot: opnieuw aanzetten
  function schedule(from){ nextIdx=from; topUp(); }           // start scheduling at entry 'from'
  function topUp(){ var slot=slotLen(), i=nextIdx, k, limit=ac.currentTime-startT+AHEAD;
   while(i<seq.length && cum[i]<limit){ var p=seq[i][1];     // only the next few seconds: a long
    if(p===null){ i++; continue; }                            // psalm would else start thousands of
-   if(p.length===1){                                         // oscillators at once (mobile: silence)
-     tone(startT+cum[i], freq(p[0]), durs[i]+tail(i)); i++; }   // elke lettergreep een eigen noot
+   if(p.length===1){ var j=i;                                // oscillators at once (mobile: silence)
+     while(!seq[j][3] && j+1<seq.length && seq[j+1][1] && !seq[j+1][3] && seq[j+1][1].length===1
+           && seq[j+1][1][0]===p[0]) j++;                    // recitatie: één doorlopende toon
+     tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])+tail(j)); i=j+1; }
    else { var nn=p.length, lead=slot, lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // podatus
      if(lastDur<0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
      for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead+LEG);   // legato inside the neume
