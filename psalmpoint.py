@@ -115,8 +115,8 @@ MEDIANT = " *"                # after the mediation
 SYMS = (PAUSE, DAGGER, MEDIANT)
 SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
 TRAIL_PAUSE = re.compile(r"(\*|†|(?<!\S)\+)\s*$")   # line goes on in the next line
-SYLSEP = re.compile(r"(\|\||\||=|/)")   # syllable separators | = || / ('||' first)
-FORMSEP = re.compile(r"(\|\||\||=)")   # the ones that carry a formula note (not '/')
+SYLSEP = re.compile(r"((?:\|\|)+|\||=|/)")   # syllable separators | = || / ('||' first)
+FORMSEP = re.compile(r"((?:\|\|)+|\||=)")   # the ones that carry a formula note (not '/')
 
 # ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
 LONG, SHORT, TILT = 1.18, 0.74, 20     # semi-axes of the oval, tilt in degrees (slanted like engraved note heads)
@@ -433,7 +433,7 @@ def apply_mode(meta, src):
 
 def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
-            "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no",
+            "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no", "pointering": "",
             "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
             "mediation": "", "ending": "", "toon": "", "alternatief": ""}
     keys = "|".join(sorted(meta, key=len, reverse=True))
@@ -514,6 +514,14 @@ def parse_file(path):
                             if intro:
                                 sv["lines"][si] += [intro, True]   # True = strict (see build_words)
                         start = None
+        elif meta["pointering"].strip().lower() == "palmer":
+            # Palmer-pointed source (tools/palmer.py): '/' splits, every | = || is a
+            # formula note; the intonation only where it fits, else left out (Palmer
+            # p. x, (d)).
+            line = verses[0]["lines"][0]
+            intro = fit_intro(line[0], meta["intonation"], merge=False)
+            if intro:
+                line += [intro, True]
         else:
             verses[0]["lines"][0].append(meta["intonation"])  # 4th item = intonation notes
     return meta, verses
@@ -522,7 +530,7 @@ def parse_file(path):
 INTRO_TOK = re.compile(r"\^?\([^)]*\)|\^?[A-Ga-g][,']*")
 
 
-def fit_intro(text, intonation):
+def fit_intro(text, intonation, merge=True):
     """The intonation for a half-verse of a Benedictus / Magnificat (Palmer p. ix, 278):
     whole when the syllables before the formula (its first | = ||) hold it, with its
     first two notes on one syllable when one syllable short (Palmer's 'My soul'),
@@ -545,7 +553,7 @@ def fit_intro(text, intonation):
         count = 10 ** 6                                # no formula in this line
     if count >= len(toks):
         return intonation
-    if count == len(toks) - 1 and len(toks) >= 2:
+    if merge and count == len(toks) - 1 and len(toks) >= 2:
         a, b = (t.lstrip("^").strip("()") for t in toks[:2])
         return f"({a}-{b})" + "".join(toks[2:])
     return ""
@@ -609,8 +617,8 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 assign[pos] = [prev[-1]]
                 dups.add(pos)
                 continue
-            if sep == "||":
-                ni += 1
+            if sep.startswith("||"):                   # '||||' skips two notes, ...
+                ni += len(sep) // 2
             if ni >= len(notes):
                 raise ValueError(f"line {ln}: more marked syllables than notes in the "
                                  f"formula ({len(notes)}); use '=' to repeat a note")

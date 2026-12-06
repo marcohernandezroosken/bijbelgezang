@@ -15,18 +15,18 @@
 # vertaler beslist (5 december 2026).
 #
 # modus    intonatie  reciteertoon  mediatie  slot
-I.1        FG         A             G^A       GF^(G-A)G                   # gekozen: Palmer (1); was GFGED, ; mediatie: Palmers komma staat laag naast de laatste A ⚠
-I.2        FG         A             G^A       GF^(G-A)(G-F)               # gekozen: Palmer (2); was GF(G-A)G
-I.3        FG         A             G^A       GF^G(G-A-G)
-I.4        FG         A             G^A       GF^GA
-I.5        FG         A             G^A       GF^G(G-F-E-D,)
-I.6        FG         A             G^A       GF^G(G-F-E-D,-F)            # gekozen: eigen invoer GFG(G-F-E-D-F), D als D, gelezen
-I.7        FG         A             G^A       GF^G(G-F-E-D,-G)            # gekozen: zoals gelezen
-I.8        FG         A             G^A       GF^(G-F-F)D,                # gekozen: andere lezing ((G-F)F als één groep)
-I.9        FG         A             G^A       GF^(G-A)(G-A)               # bij Palmer tussen haken
-I.10       FG         A             G^A       GF^AG
-I.11       FG         A             G^A       GF^G(F-A)
-I.12       FG         A             G^A       GF^G(G-A-D,)                # gekozen: zoals gelezen
+I.1        FG         A             GA        GF^(G-A)G                   # gekozen: Palmer (1); was GFGED, ; mediatie zonder vast accent (Palmer p. xj: eerste noot op de voorlaatste lettergreep)
+I.2        FG         A             GA        GF^(G-A)(G-F)               # gekozen: Palmer (2); was GF(G-A)G
+I.3        FG         A             GA        GF^G(G-A-G)
+I.4        FG         A             GA        GF^GA
+I.5        FG         A             GA        GF^G(G-F-E-D,)
+I.6        FG         A             GA        GF^G(G-F-E-D,-F)            # gekozen: eigen invoer GFG(G-F-E-D-F), D als D, gelezen
+I.7        FG         A             GA        GF^G(G-F-E-D,-G)            # gekozen: zoals gelezen
+I.8        FG         A             GA        GF^(G-F-F)D,                # gekozen: andere lezing ((G-F)F als één groep)
+I.9        FG         A             GA        GF^(G-A)(G-A)               # bij Palmer tussen haken
+I.10       FG         A             GA        GF^AG
+I.11       FG         A             GA        GF^G(F-A)
+I.12       FG         A             GA        GF^G(G-A-D,)                # gekozen: zoals gelezen
 II.1       CD         F             ^GF       E^CD
 II.2       CD         F             ^GF       (E-D)(F-E)^CD               # gekozen: Palmer; mediatie was GD
 III.1      GA         C             ^DC^BC    (C-B)(A-B)^A(G-A)

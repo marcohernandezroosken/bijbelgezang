@@ -1,38 +1,37 @@
-label:         Ode uit Kolossenzen
+label:         Belijdenis uit Kolossenzen
 chapter:       
 psalmtitle:    
 heading:       Kolossenzen 1:15–20
-toon:          I.4
+toon:          VII.1
+pointering:    palmer
 transpose:     G
 
 # Omgezet uit latex/cantica.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
-# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
-# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
-15. Hij, Die het Beeld van de onzichtba|re |God =is;
+15. Hij, Die het Beeld van de on|zicht|ba=re |God |is;
    de Eerstgeborene van |heel |de |schep|ping,
 
-16. omdat alles in Hem geschapen is in de hemelen en op |het |land:
-   de zichtbare en onzicht|ba|re |we|zens,
-   hetzij tronen, hetzij heer|schap|pij=en,
-   hetzij oversten, hetzij |o|ver|he|den;
+16. omdat alles in Hem geschapen is in de |he|me=len =en =op =het |land:
+   de zichtbare en on|zicht|ba=re |we|zens,
+   hetzij tronen, het|zij |heer=schap|pij|en,
+   hetzij oversten, het|zij ||o=ver=he|den;
 
-17. alles is door Hem en tot Hem |ge|scha=pen,
-   en Hij is vóór alles, * en al|les |houdt |stand =in |Hem,
+17. |al|les =is =door =Hem =en =tot =Hem =ge|scha|pen,
+   en Hij is vóór alles, * en alles |houdt ||stand =in |Hem,
 
-18. en Hij is het Hoofd van de |ge|meen=te;
+18. en Hij is het |Hoofd |van =de =ge|meen|te;
    Hij Die |het |be|gin |is,
-   de Eerstgeborene uit |de |dood,
-   zodat Hij in alles de eerste |plaats |zou |heb|ben,
+   de Eerstge|bo|re=ne =uit =de |dood,
+   zodat Hij in alles de |eer|ste |plaats =zou =heb|ben,
 
-19. omdat het de Volheid behaagde om in Hem |te |wo=nen,
+19. omdat het de Volheid be|haag|de =om =in =Hem =te |wo|nen,
 
-20. en door Hem alles met Zichzelf |te |ver|zoe|nen,
-   vrede makende door het bloed van |Zijn |kruis, =door =Hem,
-   hetzij wezens op het land, hetzij |in |de |he|mel.
+20. en door Hem alles met Zich|zelf |te =ver|zoe|nen,
+   vrede makende door het |bloed |van =Zijn |kruis, =door |Hem,
+   hetzij wezens op het land, het|zij |in =de |he|mel.
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
-   en de glorie en |de |kracht
+Op. 5:13 Aan Hem die op de |troon |zit =en =aan =het |Lam
+   zij de |ze|gen =en =de |eer
+   en de glo|rie |en =de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

@@ -3,12 +3,11 @@ chapter:       6
 psalmtitle:    Ten einde toe; onder de hymnes; over de achtste; een psalm van Dauíd.
 heading:       O Heer, bestraf Mij niet
 toon:          II.1
+pointering:    palmer
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
-# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
-# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
 2. O Heer, bestraf Mij niet in Uw |woe|de,
    noch tuchtig Mij in |Uw |toorn.
@@ -34,13 +33,13 @@ transpose:     G
 9. Ga weg van Mij, allen die de wetteloosheid |wer|ken,
    want de Heer heeft naar de stem van Mijn geween |ge|luis|terd.
 
-10. De Heer heeft geluisterd naar Mijn smeek|be|de;
+10. De Heer heeft geluisterd naar Mijn |smeek|be=de;
    de Heer heeft Mijn gebed |ont|van|gen.
 
-11. Mogen al Mijn vijanden beschaamd * en hevig verontrust |wor|den;
-   mogen zij spoedig omgekeerd en diep be|schaamd |wor|den.
+11. Mogen al Mijn vijanden beschaamd * en hevig veront|rust |wor=den;
+   mogen zij spoedig omgekeerd en diep |be|schaamd =wor|den.
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de zegen |en |de |eer
-   en de glorie en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
+   zij de zegen en |de |eer
+   en de glorie en de |kracht
    tot in de eeuwen van de eeu|wen. |A|men!

@@ -167,34 +167,44 @@ afgebroken vorm. De korte verzen gebruiken de ingekorte intonatie, net als Palme
 7. **Controleer.** Draai `python3 tools/controleer_pointering.py -v bronnen/<bestand>.txt`, bouw de site,
    en kijk of de **vette** lettergrepen op de pagina de klemtonen zijn.
 
-## 8. Controle van de huidige pointering (december 2026)
+## 8. Automatisch pointeren: `tools/palmer.py`
 
-**Hoe de pointering is ontstaan.** Psalm 1–10 komen uit de LaTeX. `tex2bron` markeerde daar
-de laatste X lettergrepen, één per noot, en de vertaler voegde `=` en `||` toe. De andere psalmen
-en de oden zijn **mechanisch** gezet, door `tex2bron` of `tools/punteer.py`, ook op de laatste
-X lettergrepen. Bij de psalmen van `punteer.py` staat dat in de kop van het bestand.
-Die werkwijze telt lettergrepen van achteren. Palmer gaat juist uit van de **klemtoon**.
+```
+python3 tools/palmer.py bronnen/psalm16.txt          # herpointeert (zet 'pointering: palmer' in de kop)
+python3 tools/palmer.py --toon bronnen/psalm12.txt   # laat alleen zien wat er zou veranderen
+```
 
-**Wat de controle vindt** (`tools/controleer_pointering.py`, 31 gezongen teksten,
-978 gepointeerde halfregels, ongeveer 280 halfregels met een melding):
+Het script past § 4–7 toe op elke gemarkeerde halfregel. De lijnen met een formule blijven
+dezelfde. De klemtoon schat het script per woord:
 
-| melding | aantal | wat er mis is |
-|---|---|---|
-| `ACCENT` | 123 | de vette lettergreep is een woordje of voorvoegsel dat vrijwel nooit beklemtoond is (*de, het, en, van, ge-, be-, ver-*). Voorbeeld psalm 9:16 *dat zij \|ge\|maakt \|heb\|ben*: het eerste accent valt op *ge*. |
-| `OPEN` | 220 | een overtollige lettergreep blijft met `=` op de accenttoon, terwijl Palmer hem op de volgende noot zet. Voorbeeld psalm 16:5 *\|toe =voor \|Uw*. Dit is het systematische verschil tussen onze `=`-gewoonte en Palmers open noot. |
+* een woord met een accentteken in de vertaling (*Iakób*, *Abraä́m*) heeft daar de klemtoon;
+* lidwoorden, voorzetsels, voornaamwoorden, hulpwerkwoorden en *o*, *noch*, *geen* dragen geen
+  zinsklemtoon. Eindigt een halfregel op zo'n woord (*Hem*, *U*), dan valt het accent eerder
+  en gebruik je de gewone vorm;
+* een woord met een onbeklemtoond voorvoegsel (*be-, ge-, ver-, ont-, her-, er-, te-*) heeft de
+  klemtoon op de lettergreep erna; verder op de eerste lettergreep;
+* de uitzonderingen staan in `tools/klemtoon.txt`, met de beklemtoonde lettergreep in hoofdletters
+  (`recht-VAAR-dig`). **Klopt een klemtoon niet, zet het woord daar en draai het script opnieuw.**
 
-De controle kent de Nederlandse klemtoon niet. Een melding is dus een aanwijzing, geen oordeel.
-Een accent op een **zwaar** woord dat op de verkeerde lettergreep valt (*VER|heu|gen*),
-ziet het script ook niet altijd.
+Een bron met `pointering: palmer` gebruikt `/` om woorden van de intonatie te splitsen.
+De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x, (d)).
 
-**Wat al klopt.** De afgebroken vorm ontstaat vanzelf wanneer de tekst ophoudt, en de mechanische
-telling raakt bij woorden met de klemtoon vooraan (*VRE-zen, HAR-ten*) meestal precies het accent.
-Het slot van II.1 en het tweede accent van toon VII gebruiken `=` terecht.
+## 9. Stand van zaken (6 december 2026)
 
-**Al aangepast.** De Ode van Mariám en de Ode van Zacharías zijn volgens deze gids opnieuw
-gepointeerd, in de plechtige vorm. Daarbij zijn ook twee fouten in de doxologie hersteld:
-*zij de ze\|gen \|en \|de \|eer* legde het accent op *de*.
+* **Volgens Palmer gepointeerd met `tools/palmer.py`:** psalm 1–10, 15–18, 24, 33, 94, 97, 104,
+  116 en 118, de Ode van Sumeón, de Zaligsprekingen en de belijdenissen uit Filippenzen
+  (nu VIII.1) en Kolossenzen (nu VII.1). De Ode van Mariám en de Ode van Zacharías zijn met de
+  hand gepointeerd in de plechtige vorm (§ 6).
+* **Mediatie van toon I zonder accent:** het `^` is uit de mediatie van I.1–I.12 in `modi.txt`
+  gehaald (p. xj). Daar wordt geen lettergreep meer vet gezet.
+* **Psalm 11–14** zijn van de vertaler en ongewijzigd. De voorstellen staan in
+  `suggesties-psalm-11-14.md` (projectbestanden). Je kunt ze opnieuw maken met
+  `python3 tools/palmer.py --toon bronnen/psalm1[1-4].txt`.
+* **Controle:** `tools/controleer_pointering.py` meldt nu alleen nog die vier psalmen, plus twee
+  halfregels waar het accent op een zwak woord moet vallen omdat er geen ander is
+  (*Met Mijn lippen*, *Hij Die het begin is*).
 
-**Voorstel voor de rest.** Ga de meldingen per psalm na, te beginnen met de mechanisch gezette psalmen
-(16, 18, 33, 94, 104, 118). Psalm 1–15 en hun toonkeuze zijn van de vertaler: die pas ik niet aan
-zonder akkoord.
+**Hoe het eerder was.** Psalm 1–10 kwamen uit de LaTeX: de laatste X lettergrepen, één noot per
+lettergreep. De andere teksten waren mechanisch gezet, ook van achteren geteld. De controle vond
+toen in 978 halfregels 123 accenten op een zwak woord en 220 overtollige lettergrepen op de
+verkeerde toon.

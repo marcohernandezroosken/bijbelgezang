@@ -3,13 +3,12 @@ chapter:       7
 psalmtitle:    Een psalm van Dauíd, die hij zong tot de Heer vanwege de woorden van Choúsi, de zoon van Iemení.
 heading:       O Heer, Mijn God, op U heb Ik gehoopt
 toon:          I.3
+pointering:    palmer
 alternatief:   I.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
-# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
-# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
 2. O Heer, Mijn God, * op U heb Ik |ge|hoopt;
    red Mij van allen die Mij vervolgen, |en |ver|los |Mij,
@@ -17,40 +16,40 @@ transpose:     G
 3. zodat hij Mijn ziel niet grijpt als |een |leeuw,
    terwijl er niemand is om Mij los te kopen |of |te |red|den.
 
-4. O Heer, Mijn God, * als Ik dit |ge|daan =heb;
-   als er onrechtvaardigheid |in |Mijn |han=den |is;
+4. O Heer, Mijn God, * als Ik dit ge|daan |heb;
+   als er onrechtvaardigheid |in |Mijn |han|den =is;
 
-5. als Ik hem vergolden heb, die Mij kwaad |ver|gol=den =heeft,
-   laat Mij dan leeghandig vallen vanwe|ge |Mijn |vij=an|den;
+5. als Ik hem vergolden heb, die Mij kwaad vergol|den |heeft,
+   laat Mij dan leeghandig vallen vanwe|ge |Mijn |vij|an=den;
 
-6. laat de vijand Mijn ziel dan achtervolgen |en |van=gen,
+6. laat de vijand Mijn ziel dan achtervolgen en |van|gen,
    en Mijn leven vertrappen op de aarde, † en Mijn eer zich doen legeren |in |het |stof.
 
-7. Sta op, o Heer, in Uw toorn; † word verhoogd binnen de grenzen van |Mijn |vij=an=den,
-   naar de verordening, die |U |be|vo=len |heeft,
+7. Sta op, o Heer, in Uw toorn; † word verhoogd binnen de grenzen van Mijn vij|an|den,
+   naar de verordening, die |U |be|vo|len =heeft,
 
-8. en de vergadering van de volken zal U |om|rin=gen,
+8. en de vergadering van de volken zal U om|rin|gen,
    en keer hierom terug |naar |de |hoog|te.
 
 9. De Heer zal de volken oordelen: † oordeel Mij, |o |Heer,
-   naar Mijn rechtvaardigheid en naar |Mijn |on|schuld =in |Mij.
+   naar Mijn rechtvaardigheid en |naar |Mijn |on|schuld =in =Mij.
 
-10. O, laat het kwaad van de zondaars toch volein|digd |wor=den,
-   en dan zult U de rechtvaardige richten, † o God, Die harten en |nie|ren |door|zoekt.
+10. O, laat het kwaad van de zondaars toch voleindigd |wor|den,
+   en dan zult U de rechtvaardige richten, † o God, Die harten en nie|ren |door|zoekt.
 
 11. Rechtvaardig is Mijn hulp van|uit |God,
    Die de oprechten |van |hart |redt.
 
-12. De Heer is een rechtvaardige, sterke en geduldi|ge |Rech=ter,
+12. De Heer is een rechtvaardige, sterke en geduldige |Rech|ter,
    Die niet elke dag |toorn |be|zoekt.
 
-13. Als u allen niet terugkeren, zal Hij Zijn zwaard |doen |glim=men;
-   Hij heeft Zijn boog gespannen en hem |voor|be|reid,
+13. Als u allen niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
+   Hij heeft Zijn boog gespannen |en |hem |voor|be=reid,
 
 14. en heeft daarin de middelen van de dood voor|be|reid;
-   Zijn pijlen heeft Hij gesmeed |voor |de |bran=den|den.
+   Zijn pijlen heeft Hij gesmeed |voor |de |bran|den=den.
 
-15. Zie, hij was in barensnood met on|recht|vaar=dig=heid;
+15. Zie, hij was in barensnood met onrechtvaar|dig|heid;
    hij heeft zwoegen verkregen † en heeft wetteloos|heid |ge|baard.
 
 16. Hij groef een kuil en holde |het |uit,
@@ -59,10 +58,10 @@ transpose:     G
 17. Zijn zwoegen zal terugkeren op |zijn |hoofd,
    en zijn onrechtvaardigheid zal neerkomen op zijn |ei|gen |sche|del!
 
-18. Ik zal de Heer openlijk belijden naar Zijn |recht|vaar=dig=heid,
+18. Ik zal de Heer openlijk belijden naar Zijn rechtvaar|dig|heid,
    en zal psalmzingen voor de Naam van de Heer, de |Al|ler|hoog|ste!
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
+   zij de zegen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

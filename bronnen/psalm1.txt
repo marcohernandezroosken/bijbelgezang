@@ -3,35 +3,34 @@ chapter:       1
 psalmtitle:    
 heading:       Gelukzalig is de Man
 toon:          I.4
+pointering:    palmer
 alternatief:   I.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
-# |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)
-# || = sla een noot van de formule over   valt de tekst eerder af: abruptus (impliciet)
 
-1. Ge|luk|zalig is de Man Die niet voortgegaan is in de raad van de on|eer|bie=di=gen,
-   en in de weg van de zondaars niet gestaan heeft, † en op de zetel van de plagen |niet |ge|ze=ten |heeft.
+1. Ge/luk/zalig is de Man Die niet voortgegaan is in de raad van de oneerbie|di|gen,
+   en in de weg van de zondaars niet gestaan heeft, † en op de zetel van de plagen |niet |ge|ze|ten =heeft.
 
 2. Maar Zijn behagen is in de wet van |de |Heer,
    en aan Zijn wet wijdt Hij Zich dag |en |nacht |toe,
 
-3. en Hij zal zijn als een boom, geplant aan |de |wa=ter=be=ken,
+3. en Hij zal zijn als een boom, geplant aan de water|be|ken,
    Die Zijn vrucht zal geven |op |Zijn |tijd,
-   en Zijn bladeren zullen |niet |af=val=len,
-   en alles wat Hij doet |zal |voor|spoe=dig |zijn.
+   en Zijn bladeren zullen niet af|val|len,
+   en alles wat Hij doet |zal |voor|spoe|dig =zijn.
 
 4. Zo zijn de oneerbiedigen niet; * |zo |niet!
    Maar zij zijn als het stof, dat de wind wegvaagt † van het aangezicht |van |het |land.
 
 5. Daarom zullen de oneerbiedigen niet opstaan in het |oor|deel,
-   noch zondaars in de raad van |de |recht|vaar=di|gen.
+   noch zondaars in de raad van |de |recht|vaar|di=gen.
 
-6. Want de Heer kent de weg van de |recht|vaar=di=gen,
+6. Want de Heer kent de weg van de rechtvaar|di|gen,
    maar de weg van de oneerbiedigen |zal |ver|gaan.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
+   zij de zegen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

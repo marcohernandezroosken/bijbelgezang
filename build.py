@@ -33,8 +33,8 @@ ODES = [
     ("3", "Ode van Mariám", "ode-mariam"),
     ("4", "Ode van Zacharías", "ode-zacharias"),
     ("5", "Ode van Sumeón", "ode-sumeon"),
-    ("6", "Ode uit Filippenzen", "ode-filippenzen"),
-    ("7", "Ode uit Kolossenzen", "ode-kolossenzen"),
+    ("6", "Belijdenis uit Filippenzen", "ode-filippenzen"),
+    ("7", "Belijdenis uit Kolossenzen", "ode-kolossenzen"),
 ]
 
 PAGE_CSS = """

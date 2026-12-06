@@ -122,10 +122,13 @@ Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze; psalm 118 (uit
 `latex/psalm17-118.tex`, v. 1–24, letterkoppen als rubriek `~ 2 Beth`; `~` vóór vers 1 = `lead_rubrics`)
 heeft voorlopig Palmers keuze III.5 (TONEN[118] in tex2bron; de afdelingen hebben bij Palmer eigen, onleesbare suggesties);
 psalm 39 is nog recto tono (Palmer onleesbaar). Oden (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
-Zacharías II.1, Sumeón III.1, Filippenzen VI, Kolossenzen I.4, Zaligsprekingen I.1
+Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Belijdenis uit Filippenzen' VIII.1 en 'Belijdenis uit Kolossenzen'
+VII.1 (voorstel 6 dec., keuze gebruiker open)
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
-**Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle) en
+**Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Alle bronnen behalve
+psalm 11–14 (pointering van de gebruiker, alleen suggesties) en Mariám/Zacharías (met de hand) zijn gezet met `tools/palmer.py`
+(`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). Daarnaast
 `tools/controleer_pointering.py` (meldt accent op zwakke woordjes en `=` waar Palmers open noot op de volgende noot ligt).
 Máriam (Magnificat) en Zacharías (Benedictus) hebben `plechtig: ja`: intonatie en mediatie uit `II-plechtig` /
 `VIII-plechtig` in modi.txt (Palmer p. 276–278), intonatie in elk vers (begin van elke mediatie-halfregel); `fit_intro`

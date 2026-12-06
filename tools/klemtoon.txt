@@ -1,0 +1,35 @@
+# Klemtoon-uitzonderingen voor tools/palmer.py.
+# Eén woord per regel (of meerdere), lettergrepen met '-', de beklemtoonde lettergreep in HOOFDLETTERS.
+# Een woord dat hier staat, krijgt precies deze lettergrepen en deze klemtoon.
+A-men
+al-le-LU-ja
+pro-FE-ten pro-FEET
+recht-VAAR-dig recht-VAAR-di-ge recht-VAAR-di-gen recht-VAAR-dig-heid recht-VAAR-dig-he-den
+on-der-STEUND
+E-GYP-te
+ver-ont-RUST ver-ont-RUS-ten ver-ont-RUSTE
+on-be-VLEKT on-be-VLEK-ten
+on-eer-BIE-dig on-eer-BIE-di-ge on-eer-BIE-di-gen
+on-recht-VAAR-dig on-recht-VAAR-di-ge on-recht-VAAR-di-gen on-recht-VAAR-dig-heid
+al-MACH-tig al-MACH-ti-ge
+barm-HAR-tig barm-HAR-tig-heid
+waar-ACH-tig
+voor-SPOE-dig
+ge-LUK-za-lig
+on-der-STEU-nen on-der-STEU-ner on-der-ZOCHT on-der-ZOEKT on-der-ZOE-ken
+o-ver-TRE-din-gen o-ver-TRE-ding o-ver-VLOE-dig o-ver-WIN-nen o-ver-WON-nen
+om-SIN-geld om-SIN-gel-den om-SLO-ten om-VAT om-RIN-gen om-RING-den om-WIL-le
+door-STO-ken door-ZOEKT door-ZOE-ken door-GROND
+o-pen-BA-ring o-pen-BA-rin-gen
+op-RECHT op-RECH-te op-RECHT-heid
+vol-BRACHT vol-HAR-den vol-HARD vol-LE-dig vol-KO-men
+voor-TREF-fe-lijk voort-DU-rend
+stand-VAS-tig weer-STAAN rond-OM aan-DACH-tig
+te-KORT-ko-men te-gen-O-ver van-WE-ge
+uit-ver-KO-ren uit-ver-KO-re-nen uit-ver-KO-re-ne
+ge-ne-RA-tie ge-ne-RA-ties
+o-ver-MACH-tigd wel-ge-DAAN wel-be-HA-gen
+door-DREN-ken door-MID-den om-RING om-RINGD om-SIN-gel on-der-WIJ-zen on-der-WOR-pen
+o-ver-DAG o-ver-NACH-ten vol-BRENG vol-EIN-digd vol-HAR-ding vol-STREKT o-ver-BLIJF-se-len
+ta-ber-NA-kel ta-ber-NA-ke-len van-UIT on-SCHUL-dig on-SCHUL-di-ge on-SCHUL-di-gen
+het-ZIJ eerst-ge-BO-re-ne eerst-ge-BO-re-nen heer-schap-PIJ heer-schap-PIJ-en zich-ZELF on-ZICHT-baar on-ZICHT-ba-re

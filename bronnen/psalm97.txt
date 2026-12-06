@@ -3,11 +3,11 @@ chapter:       97 (98)
 psalmtitle:    Een psalm van Dauíd.
 heading:       auto
 toon:          I.4
+pointering:    palmer
 alternatief:   VI
 transpose:     G
 
-# Modus I.4 uit de Sarum-psalter (Palmer); tweede keuze VI. Pointering mechanisch gezet met tools/punteer.py
-# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
+# Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
 1. Zing een nieuw lied voor |de |Heer,
    want de Heer heeft wonde|ren |ver|richt.
@@ -15,12 +15,12 @@ transpose:     G
    en Zijn hei|li|ge |Arm.
 
 2. De Heer heeft Zijn redding bekend |ge|maakt;
-   tegenover de natiën heeft Hij Zijn rechtvaardig|heid |ge|o=pen|baard.
+   tegenover de natiën heeft Hij Zijn rechtvaardig|heid |ge|o|pen=baard.
 
-3. Hij heeft Zijn genade aan Iakób gedacht en Zijn waarheid aan het huis |van |Is=ra=ël;
+3. Hij heeft Zijn genade aan Iakób gedacht en Zijn waarheid aan het huis van Is|ra|ël;
    alle einden van de aarde hebben de redding van onze |God |ge|zien.
 
-4. Jubel voor God, heel |de |aar=de;
+4. Jubel voor God, heel de |aar|de;
    zing, spring op van vreug|de |en |psalm|zing.
 
 5. Psalmzing voor de Heer met |de |lier;
@@ -29,16 +29,16 @@ transpose:     G
 6. met bazuinen van zilverspar en de stem van een bazuin |van |hoorn.
    Jubel tegenover de Ko|ning, |de |Heer.
 
-7. Laat de zee beven met |haar |vol=heid;
+7. Laat de zee beven met haar |vol|heid;
    het rijk en degenen die |in |haar |wo|nen.
 
-8. De rivieren zullen samen hun han|den |klap=pen;
+8. De rivieren zullen samen hun handen |klap|pen;
    laten de bergen opsprin|gen |van |vreug|de,
 
-9. want Hij is gekomen om de aarde te |oor|de=len;
+9. want Hij is gekomen om de aarde te oor|de|len;
    het rijk met rechtvaardigheid en de volken |met |op|recht|heid.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
+   zij de zegen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

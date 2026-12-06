@@ -3,22 +3,22 @@ chapter:
 psalmtitle:    
 heading:       Lukas 2:29–32
 toon:          III.1
+pointering:    palmer
 transpose:     G
 
-# Modus III.1. Pointering mechanisch gezet met tools/punteer.py
-# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
+# Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
-29. “Nu laat U, o Mees|ter, |Uw |slaaf |gaan
+29. “Nu laat U, o Meester, Uw |slaaf ||gaan
    in vrede, |naar |Uw |woord,
 
-30. want mijn ogen hebben Uw |Red=ding |ge|zien,
+30. want mijn ogen hebben Uw |Red|ding =ge|zien,
 
-31. Die U voor het aangezicht van heel het volk heeft |voor|be|reid:
+31. Die U voor het aangezicht van heel het |volk |heeft |voor|be=reid:
 
-32. een Licht tot open|ba=ring =voor |de |na=ti|ën,
-   en de Glorie van |Uw |volk, |Is=ra|ël!”
+32. een Licht tot open|ba|ring =voor =de |na|ti=ën,
+   en de Glorie van |Uw |volk, |Is|ra=ël!”
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
-   zij de ze|gen |en |de |eer
-   en de glo|rie |en |de |kracht
+Op. 5:13 Aan Hem die op de |troon |zit =en =aan =het |Lam
+   zij de zegen |en |de |eer
+   en de glo|rie |en =de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!
