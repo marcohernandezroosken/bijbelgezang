@@ -1,0 +1,200 @@
+# Pointering: gids voor Bijbelgezang
+
+Hoe een halfregel op een psalmtoon wordt gezet. De regels komen uit Palmer,
+*The Psalms & Canticles … pointed to the eight Gregorian Tones* (Wantage 1916), p. ix–xxiii
+en p. 276–278. Hieronder staan ze in onze eigen notatie en met Nederlandse voorbeelden.
+Een controle van de bestaande pointering staat aan het eind (§ 8). Je kunt die altijd opnieuw
+draaien met `python3 tools/controleer_pointering.py`.
+
+## 1. De bouwstenen
+
+Elke toon heeft drie buigingen. Tussen die buigingen wordt op de **reciteertoon** gereciteerd.
+
+| buiging | waar | in `modi.txt` |
+|---|---|---|
+| **intonatie** | eerste lettergrepen van het eerste vers | kolom 2, bv. `GA` |
+| **mediatie** | einde van de eerste halfregel (vóór Palmers dubbelpunt, bij ons `*`) | kolom 4, bv. `^DC` |
+| **slot** (*ending*, *difference*) | einde van de tweede halfregel | kolom 5, bv. `BC^AG` |
+
+Palmer gebruikt drie tekens die wij overnemen:
+
+* **Cijfers 1–8** boven de tekst: hier begint de mediatie of het slot van die toon.
+  Bij ons is dat de eerste `|` van de halfregel.
+* **Komma** boven een noot: het **muzikale accent**. Daar hoort een woordklemtoon op te vallen.
+  In `modi.txt` schrijven we die als `^`, en op de pagina wordt de lettergreep **vet**.
+* **Open noot** (○): de plaats waar **overtollige lettergrepen** worden gezongen, dus de zwakke
+  lettergrepen tussen een accent en de volgende noot.
+
+## 2. Onze notatie in de bronnen
+
+| teken | betekenis |
+|---|---|
+| `\|` | volgende noot van de formule op deze lettergreep |
+| `=` | zelfde noot als de vorige lettergreep (overtollige lettergreep) |
+| `\|\|` | sla een formulenoot over, en neem dan de volgende |
+| `/` | splitst alleen een woord, zonder noot (voor de intonatie: `om/dat`) |
+| `*` `†` | pauze in de halfregel |
+| `~ tekst` | rubriek (wordt niet gezongen) |
+
+De formule begint bij de eerste `|`. Alles daarvóór is recitatie (of intonatie). Houdt de tekst
+op voordat de formule klaar is, dan vallen de laatste noten weg. Zo ontstaat de afgebroken vorm (§ 4.2).
+
+## 3. De intonatie
+
+* **Psalmen:** alleen in het eerste vers, één noot per lettergreep (*strictly syllabic*).
+  Is de eerste halfregel te kort voor intonatie én mediatie, dan doe je een van deze (Palmer p. ix–x):
+  (a) de mediatie weglaten, (b) de intonatie inkorten, (c) beide inkorten, of (d) de intonatie
+  helemaal weglaten. Bij toon IV is (d) altijd de oplossing.
+* **Magnificat en Benedictus** (bij ons de Ode van Mariám en de Ode van Zacharías): de intonatie
+  heeft een **sierlijker vorm** en komt in **elk vers** terug (p. ix). Zie § 6.
+* **Benedicite, Quicunque en Nunc dimittis** (Sumeón) behandel je als psalm.
+
+## 4. De mediatie
+
+### 4.1 Soorten (p. x–xij)
+
+| toon | accenten | regel |
+|---|---|---|
+| I, VI | geen vast accent | de eerste noot valt altijd op de **voorlaatste** lettergreep, met of zonder klemtoon |
+| II, IV, V, VIII | één accent | de accentnoot op de laatste beklemtoonde lettergreep |
+| III, VII | twee accenten | de twee laatste klemtonen |
+
+### 4.2 Gewone en afgebroken vorm
+
+* **Eén accent:** gebruik de **afgebroken vorm** (*abrupt*) als de laatste lettergreep vóór de `*`
+  een **nadrukkelijk eenlettergrepig woord** is, of de **slotlettergreep van een woord met de klemtoon
+  achteraan** (jambisch of anapestisch). Het accent valt dan op die laatste lettergreep en de slotnoot
+  vervalt. Voorbeelden: *aan mij ge|DAAN*, *Zijn |NAAM*, *ver|HOOGD*. Bij ons zet je dan gewoon
+  minder `|`: de slotnoot valt vanzelf weg.
+* **Twee accenten:** gebruik de afgebroken vorm bij **te weinig lettergrepen**, of als er een
+  **sterke klemtoon op de derde lettergreep van achteren** staat.
+* De afgebroken vorm bij een **zwak** eenlettergrepig slotwoord (*him*, *it*) en bij Hebreeuwse
+  eigennamen heeft Palmer afgeschaft: daar gebruik je de gewone vorm.
+
+### 4.3 Overtollige lettergrepen (de open noot)
+
+Tussen een accent en de volgende formulenoot kunnen zwakke lettergrepen staan: *VA-de-ren*,
+*VIJ-an-den*. Palmer zingt die op zijn open noot. Waar die open noot ligt, verschilt per formule:
+
+* **Meestal op de toon van de volgende noot.** Dat geldt voor de mediatie van II, IV, V en VIII,
+  het slot van I, IV en VIII, en het eerste accent van III, V en VII. In onze notatie:
+  `|ac|cent =...` wordt **`|VA|de=ren`**: `|` op de eerste overtollige lettergreep (die neemt de
+  volgende noot), `=` op de rest.
+* **Op de accenttoon zelf** bij het tweede accent van toon VII en bij het slot van II.1.
+  Daar is **`|VIJ=an|den`** juist goed.
+* **Toon V:** staan er twee zwakke lettergrepen tussen de twee accenten, dan zing je de eerste
+  op de tussennoot met de `*` erboven (p. xviij).
+
+## 5. Het slot
+
+### 5.1 Soorten (p. xiij)
+
+* **Eén accent:** I, II, III, IV (behalve 7 en 9), VI, VIII, plus V.3 en VII.8. De voorbereidende
+  noten vallen op de lettergrepen direct vóór de klemtoon, één noot per lettergreep.
+* **Twee accenten:** V (behalve 3) en VII (behalve 8).
+* **IV.7 en IV.9:** geen vast accent. De eerste noot valt op de voorlaatste lettergreep.
+
+### 5.2 Bijzondere gevallen
+
+* **Nadruk vlak vóór het accent** (II.1, III.4, III.5, III.8): staat er een nadrukkelijke lettergreep
+  direct vóór de lettergreep met het muzikale accent, dan krijgt die er de reciteertoon bij
+  (*thou art THÈRE al-so*: twee noten op *there*).
+* **Klemtoon op de vierde lettergreep van achteren** gevolgd door twee zwakke (IV, VI, VIII): het accent
+  schuift een noot naar voren, en de `*` boven de notenbalk wijst de plaats van de overtollige
+  noot aan (p. xvij, xix, xxj).
+* **Twee puntjes** boven een nadrukkelijke lettergreep direct vóór het accent (toon IV,
+  slot 4, 5 en 10 en verder): negeer het cijfer 4 en point zoals bij toon VI.
+* **Rijkere slotformules** passen vooral bij de evangeliecantica. Palmer raadt I.7, III.3, IV.2,
+  IV.3 en VIII.4 af voor algemeen gebruik, omdat ze niet afsluiten (p. xxiij).
+* **Toon VIII.3** is eigenlijk geen slot. Palmer gebruikt hem niet.
+
+## 6. Plechtige vorm: Magnificat en Benedictus (p. 276–278)
+
+Bij de Ode van Mariám en de Ode van Zacharías zet `plechtig: ja` in de header
+de intonatie en de mediatie op Palmers plechtige vorm (`<toon>-plechtig` in `modi.txt`).
+De intonatie klinkt dan in elk vers.
+
+**Noten** (tonen II en VIII hebben dezelfde vorm, elk op de eigen reciteertoon):
+
+| | intonatie | mediatie |
+|---|---|---|
+| VIII (reciteertoon C) | `G A (G-C)` | `(C-B) (C-D) D ^(C-D) ○C C` |
+| II (reciteertoon F) | `C D (C-F)` | `(F-E) (F-G) G ^(F-G) ○F F` |
+
+Tonen I, VI en IV hebben een eigen plechtige vorm. Die staat nog niet in `modi.txt`,
+omdat geen ode ze gebruikt.
+
+**Regels:**
+
+* **Intonatie, 3 lettergrepen.** De derde lettergreep is een podatus naar de reciteertoon
+  (*Bles-sed BE*). Heb je één lettergreep te weinig, dan zing je de eerste twee noten op één
+  lettergreep (Palmer: *Mÿ soul*). Heb je er nog minder, dan laat je de intonatie weg (Palmer
+  doet dat in Magnificat vers 2 en 3). De zetter beslist dit zelf (`fit_intro`). Splits woorden
+  van de intonatie met `/`.
+* **De mediatie volgt direct op de intonatie.** Een korte halfregel heeft dus geen recitatie.
+* **Mediatie: 3 voorbereidende noten, dan het accent als podatus, dan de slotnoot.** Overtollige
+  lettergrepen na het accent vallen op de slotnoot: `|VA|de=ren`. Bij een nadrukkelijk eenlettergrepig
+  slotwoord gebruik je de afgebroken vorm: het accent valt op dat woord en de halfregel eindigt
+  op de podatus.
+* **Het slot** blijft de gewone formule van de gekozen modus.
+* **Tweede halfregel:** Palmers voorbeeldbalken zetten ook een podatus op de eerste klemtoon
+  van de tweede halfregel (*and my SPÍ-rit*, *for he hath VÍ-sited*). In de uitgepointe verzen
+  staat daar geen teken voor. We hebben het dus niet overgenomen: dit is een open vraag.
+
+**Zo pakt het uit in het Nederlands.** Het Nederlands heeft veel eenlettergrepige slotwoorden en
+veel woorden met de klemtoon achteraan. Daardoor krijgt ongeveer de helft van de mediaties de
+afgebroken vorm. De korte verzen gebruiken de ingekorte intonatie, net als Palmers *My soul*.
+
+```
+46  Mijn(G-A) ziel(G-C) | maakt(C-B) de(C-D) Heer(D) GROOT(C-D)          afgebroken, ingekorte intonatie
+48  om dat Hij(G-C) ... Zijn | sla vin heeft AAN ge zien                 overtollig: ge, zien op C
+71  red(C-D) ding(C-F) | van on ze VIJ an den                         Zacharías, toon II
+75  met hei lig ... rechtvaar|dig heid voor HEM                       afgebroken
+```
+
+## 7. Werkwijze voor een nieuwe halfregel
+
+1. **Lees de halfregel hardop en zoek de laatste klemtoon.** Bij tonen met twee accenten zoek je
+   ook de voorlaatste. Bij I en VI (mediatie) en IV.7/IV.9 telt alleen de voorlaatste lettergreep.
+2. **Kies de vorm.** Eindigt de halfregel op een nadrukkelijk eenlettergrepig woord of een
+   eindbeklemtoond woord? Gebruik dan de afgebroken vorm (§ 4.2).
+3. **Zet `|` op de voorbereidende lettergrepen** direct vóór het accent, één per noot.
+   Splits woorden waar nodig: `ver|heugd`.
+4. **Zet `|` op de accentlettergreep.**
+5. **Overtollige lettergrepen** krijgen `|` op de eerste en `=` op de rest. Bij toon VII
+   (tweede accent) en het slot van II.1 gebruik je in plaats daarvan direct `=` (§ 4.3).
+6. **De slotnoot** valt op de laatste lettergreep. Bij de afgebroken vorm vervalt hij.
+7. **Controleer.** Draai `python3 tools/controleer_pointering.py -v bronnen/<bestand>.txt`, bouw de site,
+   en kijk of de **vette** lettergrepen op de pagina de klemtonen zijn.
+
+## 8. Controle van de huidige pointering (december 2026)
+
+**Hoe de pointering is ontstaan.** Psalm 1–10 komen uit de LaTeX. `tex2bron` markeerde daar
+de laatste X lettergrepen, één per noot, en de vertaler voegde `=` en `||` toe. De andere psalmen
+en de oden zijn **mechanisch** gezet, door `tex2bron` of `tools/punteer.py`, ook op de laatste
+X lettergrepen. Bij de psalmen van `punteer.py` staat dat in de kop van het bestand.
+Die werkwijze telt lettergrepen van achteren. Palmer gaat juist uit van de **klemtoon**.
+
+**Wat de controle vindt** (`tools/controleer_pointering.py`, 31 gezongen teksten,
+978 gepointeerde halfregels, ongeveer 280 halfregels met een melding):
+
+| melding | aantal | wat er mis is |
+|---|---|---|
+| `ACCENT` | 123 | de vette lettergreep is een woordje of voorvoegsel dat vrijwel nooit beklemtoond is (*de, het, en, van, ge-, be-, ver-*). Voorbeeld psalm 9:16 *dat zij \|ge\|maakt \|heb\|ben*: het eerste accent valt op *ge*. |
+| `OPEN` | 220 | een overtollige lettergreep blijft met `=` op de accenttoon, terwijl Palmer hem op de volgende noot zet. Voorbeeld psalm 16:5 *\|toe =voor \|Uw*. Dit is het systematische verschil tussen onze `=`-gewoonte en Palmers open noot. |
+
+De controle kent de Nederlandse klemtoon niet. Een melding is dus een aanwijzing, geen oordeel.
+Een accent op een **zwaar** woord dat op de verkeerde lettergreep valt (*VER|heu|gen*),
+ziet het script ook niet altijd.
+
+**Wat al klopt.** De afgebroken vorm ontstaat vanzelf wanneer de tekst ophoudt, en de mechanische
+telling raakt bij woorden met de klemtoon vooraan (*VRE-zen, HAR-ten*) meestal precies het accent.
+Het slot van II.1 en het tweede accent van toon VII gebruiken `=` terecht.
+
+**Al aangepast.** De Ode van Mariám en de Ode van Zacharías zijn volgens deze gids opnieuw
+gepointeerd, in de plechtige vorm. Daarbij zijn ook twee fouten in de doxologie hersteld:
+*zij de ze\|gen \|en \|de \|eer* legde het accent op *de*.
+
+**Voorstel voor de rest.** Ga de meldingen per psalm na, te beginnen met de mechanisch gezette psalmen
+(16, 18, 33, 94, 104, 118). Psalm 1–15 en hun toonkeuze zijn van de vertaler: die pas ik niet aan
+zonder akkoord.

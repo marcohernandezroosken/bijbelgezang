@@ -84,7 +84,7 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
 - `mediation:` / `ending:` de formules, ALLEEN in de header (geen `=>` meer; geeft een fout).
   In de tekst alleen scheidingstekens (nooit afgedrukt), ook midden in een woord:
   `|` = volgende noot van de formule, `=` = zelfde noot als de vorige (verlenging),
-  `||` = sla een formulenoot over. De formule begint bij het eerste scheidingsteken van
+  `||` = sla een formulenoot over, `/` = splits alleen (geen noot). De formule begint bij het eerste scheidingsteken van
   de (laatste pauze-deel van de) halfregel en loopt van links naar rechts; houdt de tekst
   eerder op, dan vallen de slotnoten weg (abruptus impliciet). Scheidingstekens in de
   woorden van de intonatie splitsen alleen (`Ge|luk|zalig`).
@@ -125,11 +125,13 @@ psalm 39 is nog recto tono (Palmer onleesbaar). Oden (keuze gebruiker 5 dec. 202
 Zacharías II.1, Sumeón III.1, Filippenzen VI, Kolossenzen I.4, Zaligsprekingen I.1
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
-Máriam (Magnificat) en Zacharías (Benedictus) hebben `intonation_each_verse: ja`: Palmer (p. ix) zingt daar de
-intonatie in elk vers, d.w.z. aan het begin van elke mediatie-halfregel (incl. de recitatieregels ervoor), behalve
-waar de halfregel daarvoor te kort is (`room_for_intro`). Palmers plechtige mediatie voor deze twee (Canticles,
-p. 276–278; tonen I&VI, II&VIII, IV) staat nog niet in modi.txt: de noten ontbreken in de tekstextractie.
-Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend (screenshot afgesneden).
+**Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle) en
+`tools/controleer_pointering.py` (meldt accent op zwakke woordjes en `=` waar Palmers open noot op de volgende noot ligt).
+Máriam (Magnificat) en Zacharías (Benedictus) hebben `plechtig: ja`: intonatie en mediatie uit `II-plechtig` /
+`VIII-plechtig` in modi.txt (Palmer p. 276–278), intonatie in elk vers (begin van elke mediatie-halfregel); `fit_intro`
+neemt de hele intonatie, of de eerste twee noten op één lettergreep als er één te weinig is, of laat hem weg.
+`/` splitst alleen een woord (geen noot); in die odes zijn alle `|` na de intonatie formulenoten (`strict`).
+Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend.
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
 - **Transpositie = echte transpositie in halve tonen** (`transpose_delta`, `step_to_midi`,

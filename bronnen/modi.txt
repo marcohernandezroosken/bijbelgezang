@@ -70,6 +70,16 @@ VIII.4     GA         C             ^DC       BC^A(G-A-G-F,)              # geko
 VIII.5     GA         C             ^DC       BC^A(G-A)                   # gekozen: Palmer; intonatie was GAC
 VIII.6     GA         C             ^DC       BC^A(G-A-G)
 #
+# Plechtige vorm voor het Magnificat en de Benedictus (Palmer p. 276 en 278, "Solemn
+# Mediations", tonen II & VIII; een bron kiest hem met 'plechtig: ja'). Alleen de
+# intonatie en de mediatie tellen: het slot komt uit de gekozen modus ('-').
+# Intonatie: 3 lettergrepen, de derde een podatus naar de reciteertoon ("Bles-sed be");
+# met één lettergreep te weinig krijgt de eerste twee noten ("My soul": ÿ = G A).
+# Mediatie: 3 voorbereidende noten, de klemtoon als podatus, dan de slotnoot; extra
+# lettergrepen na de klemtoon op de slotnoot (Palmers open noot).
+II-plechtig    CD(C-F)    F             (F-E)(F-G)G^(F-G)F   -
+VIII-plechtig  GA(G-C)    C             (C-B)(C-D)D^(C-D)C   -
+#
 # Niet opgenomen:
 # IV.4t    DC D CDED CDECA   -- niet opgenomen: = IV.4 een kwart hoger; klinkt gelijk na transpositie
 # V.3      F,A C DC AB♭GF,   -- niet opgenomen: ♭ (B-mol) wordt nog niet ondersteund

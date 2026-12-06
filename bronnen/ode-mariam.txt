@@ -3,40 +3,42 @@ chapter:
 psalmtitle:    En Mariám zei:
 heading:       Lukas 1:46–55
 toon:          VIII.1
-intonation_each_verse: ja
+plechtig:      ja
 transpose:     G
 
-# Modus VIII.1. Pointering mechanisch gezet met tools/punteer.py
-# (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
+# Plechtige vorm (Palmer p. 276-278): intonatie in elk vers, plechtige mediatie,
+# pointering op de klemtoon volgens POINTERING.md. Tekst letterlijk van de vertaler.
+# '/' splitst alleen een woord (voor de intonatie); een regel die eindigt op † loopt
+# door in de volgende (zelfde halfregel).
 
-46. “Mijn ziel maakt de |Heer |groot,
+46. “Mijn ziel |maakt |de |Heer |groot,
 47. en mijn geest heeft zich verheugd in |God |mijn |Red|der,
 
-48. omdat Hij de nederigheid van Zijn slavin heeft |aan=ge|zien;
+48. om/dat Hij de nederigheid van Zijn |sla|vin |heeft |aan|ge=zien;
    want, zie, van nu aan zullen alle geslachten mij |za|lig |spre|ken,
 
-49. want de Machtige heeft grote dingen aan mij ge|daan,
+49. want de Mach/tige heeft grote dingen |aan |mij |ge|daan,
    en heilig |is |Zijn |Naam,
 
-50. en Zijn genade is van geslacht tot ge|slacht
+50. en Zijn ge/nade is van ge|slacht |tot |ge|slacht
    over degenen, |die |Hem |vre|zen.
 
-51. Hij heeft een machtige daad verricht door Zijn |arm;
+51. Hij heeft een machtige daad ver|richt |door |Zijn |arm;
    Hij heeft de hoogmoedigen verstrooid in de gedachten |van |hun |har|ten.
 
-52. Hij heeft machtigen van de tronen |af=ge=trok|ken,
+52. Hij heeft mach/tigen van |de |tro|nen |af|ge=trok=ken,
    en nederigen heeft |Hij |ver|hoogd.
 
-53. Hongerigen heeft Hij vervuld met goede |din|gen,
-   en rijken heeft Hij leeg|han|dig |weg=ge=zon|den.
+53. Hon/ge/ri/gen heeft Hij vervuld |met |goe|de |din|gen,
+   en rijken heeft Hij leeg|han|dig |weg|ge=zon=den.
 
-54. Hij heeft Israël, Zijn dienaar, onder|steund,
+54. Hij heeft Is/raël, Zijn die|naar, |on|der|steund,
    om Zijn genade |te |ge|den|ken.
 
-55. Zoals Hij gesproken heeft tot onze va|de|ren:
-   tot Abraä́m, en zijn zaad |tot |in |eeu=wig|heid.”
+55. Zo/als Hij gesproken heeft |tot |on|ze |va|de=ren:
+   tot Abraä́m, en zijn zaad |tot |in |eeu|wig=heid.”
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
-   en de glorie en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

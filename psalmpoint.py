@@ -23,6 +23,7 @@ INPUT FILE   (see psalm14.txt)
     tenor:       C                (reciting note, default C)
     intonation:  GAC              (first syllables of the FIRST verse only)
     intonation_each_verse: no     (yes = every mediation half-verse: Benedictus, Magnificat)
+    plechtig:    no               (ja = Palmers plechtige vorm, modi.txt '<toon>-plechtig'; zie POINTERING.md)
     mediation:   DC               (first half of each verse)
     ending:      BCA(G-A)         (second half of each verse)
     tenor_on_line: yes
@@ -114,7 +115,8 @@ MEDIANT = " *"                # after the mediation
 SYMS = (PAUSE, DAGGER, MEDIANT)
 SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
 TRAIL_PAUSE = re.compile(r"(\*|†|(?<!\S)\+)\s*$")   # line goes on in the next line
-SYLSEP = re.compile(r"(\|\||\||=)")   # syllable separators | = || ('||' first)
+SYLSEP = re.compile(r"(\|\||\||=|/)")   # syllable separators | = || / ('||' first)
+FORMSEP = re.compile(r"(\|\||\||=)")   # the ones that carry a formula note (not '/')
 
 # ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
 LONG, SHORT, TILT = 1.18, 0.74, 20     # semi-axes of the oval, tilt in degrees (slanted like engraved note heads)
@@ -362,7 +364,7 @@ def auto_pointing(text, formula):
     '=>'-style pointing string aligned to the segment's pauses (* / †)."""
     parts = SEP.split(text)
     segs, seps = parts[0::2], parts[1::2]
-    idx = next((k for k in range(len(segs) - 1, -1, -1) if SYLSEP.search(segs[k])), None)
+    idx = next((k for k in range(len(segs) - 1, -1, -1) if FORMSEP.search(segs[k])), None)
     if idx is None:
         return ""
     pseg = ["" for _ in segs]
@@ -415,16 +417,23 @@ def apply_mode(meta, src):
         if meta.get(k):
             raise ValueError(f"{src}: '{k}:' en 'toon:' samen; zet de noten alleen in modi.txt")
     meta.update(modes[name])
+    if yes(meta["plechtig"]):           # Magnificat / Benedictus: Palmer's solemn form
+        sol = modes.get(name.split(".")[0] + "-plechtig")
+        if not sol:
+            raise ValueError(f"{src}: geen plechtige vorm voor toon {name} in modi.txt")
+        meta["intonation"], meta["mediation"] = sol["intonation"], sol["mediation"]
+        meta["intonation_each_verse"] = "ja"
     if not meta["subtitle"]:
         alt = meta["alternatief"].strip()
         if alt and not alt.lower().startswith("palmer"):
             alt = "of " + alt                     # Palmers andere keuze
-        meta["subtitle"] = f"Toon {name}" + (f" ({alt})" if alt else "")
+        meta["subtitle"] = f"Toon {name}" + (", plechtig" if yes(meta["plechtig"]) else "") \
+            + (f" ({alt})" if alt else "")
 
 
 def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
-            "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no",
+            "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no",
             "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
             "mediation": "", "ending": "", "toon": "", "alternatief": ""}
     keys = "|".join(sorted(meta, key=len, reverse=True))
@@ -476,7 +485,7 @@ def parse_file(path):
     k = 0
     for v in verses:
         marked = [i for i, line in enumerate(v["lines"])
-                  if SYLSEP.search(line[0]) or not (formulas or TRAIL_PAUSE.search(line[0]))]
+                  if FORMSEP.search(line[0]) or not (formulas or TRAIL_PAUSE.search(line[0]))]
         v["med"], v["marked"] = set(), set(marked)
         for i in marked:
             if k % 2 == 0:
@@ -493,7 +502,6 @@ def parse_file(path):
             # at the start of every mediation half-verse (with the recitation lines that
             # lead into it, also across a verse number).  Omitted where the half-verse
             # is too short for it (Palmer omits it there too, Magnificat v. 2-3).
-            n_int = len(parse_notes(meta["intonation"], meta["tenor"]))
             start = None
             for v in verses:
                 for i in range(len(v["lines"])):
@@ -501,20 +509,46 @@ def parse_file(path):
                         start = (v, i)
                     if i in v["marked"]:
                         sv, si = start
-                        if i in v["med"] and room_for_intro(sv["lines"][si][0], n_int):
-                            sv["lines"][si].append(meta["intonation"])
+                        if i in v["med"]:
+                            intro = fit_intro(sv["lines"][si][0], meta["intonation"])
+                            if intro:
+                                sv["lines"][si] += [intro, True]   # True = strict (see build_words)
                         start = None
         else:
             verses[0]["lines"][0].append(meta["intonation"])  # 4th item = intonation notes
     return meta, verses
 
 
-def room_for_intro(text, n):
-    """True when the line has at least n syllables before its first separator."""
-    first = SYLSEP.search(text)
-    head = text[:first.start()] if first else text
-    head = SEP.split(head)[0]
-    return sum(len(SYLSEP.split(w)) for w in head.split()) >= n + (1 if first else 0)
+INTRO_TOK = re.compile(r"\^?\([^)]*\)|\^?[A-Ga-g][,']*")
+
+
+def fit_intro(text, intonation):
+    """The intonation for a half-verse of a Benedictus / Magnificat (Palmer p. ix, 278):
+    whole when the syllables before the formula (its first | = ||) hold it, with its
+    first two notes on one syllable when one syllable short (Palmer's 'My soul'),
+    else left out ('' -- Palmer: 'The Intonation is omitted in these verses').
+    Syllables are words, split by any separator ('/' only splits)."""
+    toks = INTRO_TOK.findall(intonation)
+    count, found = 0, False
+    for tok in SEP.split(text)[0].split():
+        parts = SYLSEP.split(tok)
+        pieces = [(parts[0], None)] if parts[0] else []
+        pieces += [(parts[k + 1], parts[k]) for k in range(1, len(parts), 2) if parts[k + 1]]
+        for _, sep in pieces:
+            if sep and sep != "/":
+                found = True
+                break
+            count += 1
+        if found:
+            break
+    if not found:
+        count = 10 ** 6                                # no formula in this line
+    if count >= len(toks):
+        return intonation
+    if count == len(toks) - 1 and len(toks) >= 2:
+        a, b = (t.lstrip("^").strip("()") for t in toks[:2])
+        return f"({a}-{b})" + "".join(toks[2:])
+    return ""
 
 
 class Acc(str):
@@ -527,13 +561,14 @@ class Mov(str):
     a return to the reciting tone) that is not an accent. Printed italic."""
 
 
-def build_words(text, notes, intro, ln, raw=False, acc=()):
+def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
     """-> list of words; word = list of (syllable_text, neume_or_None).
     A separator starts a new syllable (the piece of text up to the next separator
     or space) and says how it is sung:
         |   the next note of the formula
         =   the SAME note as the syllable before (the formula is lengthened)
         ||  skip one note of the formula, then the next note
+        /   only splits the word (no note: recitation or an intonation note)
     * The intonation ('intro') runs over the FIRST syllables of the line, one note
       per syllable, marked or not ('O Heer wie' with GAC -> O=G, Heer=A, wie=C);
       separators inside the words of the intonation only split them.
@@ -553,7 +588,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=()):
         wi = len(words)
         words.append([p for p, _ in pieces])
         for si, (_, sep) in enumerate(pieces):
-            if sep:
+            if sep and sep != "/":                       # '/' only splits the word
                 marks.append((len(order), (wi, si), sep))
             order.append((wi, si))                    # every syllable, in order
     if len(intro) > len(order):
@@ -566,7 +601,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=()):
         ni, prev = 0, None
         intro_words = {order[k][0] for k in range(len(intro))}
         for idx, pos, sep in marks:
-            if idx < len(intro) or pos[0] in intro_words:   # only splits an intonation word
+            if idx < len(intro) or (pos[0] in intro_words and not strict):   # only splits an intonation word
                 continue
             if sep == "=":
                 if prev is None:
@@ -606,7 +641,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=()):
              for si, s in enumerate(w)] for wi, w in enumerate(words)]
 
 
-def build_line(text, pointing, tenor, ln, intro="", raw=False):
+def build_line(text, pointing, tenor, ln, intro="", raw=False, strict=False):
     """One line of the file -> list of DISPLAY lines (every pause, * or †, ends one).
     The pause symbol is glued to the last word before it as an extra 'syllable'."""
     tparts = SEP.split(text)
@@ -624,7 +659,7 @@ def build_line(text, pointing, tenor, ln, intro="", raw=False):
             lines.append([])                               # every pause ends the display line
         lines[-1].extend(build_words(t, parse_notes(p, tenor),
                                      parse_notes(intro, tenor) if k == 0 else [], ln, raw,
-                                     accents(p)))
+                                     accents(p), strict))
     return [l for l in lines if l]
 
 
@@ -632,7 +667,8 @@ def source_line_display(meta, v, i, raw=False):
     """Source line i of verse v -> its display lines ('*' glued after a mediation)."""
     text, pointing, ln = v["lines"][i][:3]
     intro = v["lines"][i][3] if len(v["lines"][i]) > 3 else ""
-    disp = build_line(text, pointing, meta["tenor"], ln, intro, raw)
+    strict = len(v["lines"][i]) > 4 and v["lines"][i][4]
+    disp = build_line(text, pointing, meta["tenor"], ln, intro, raw, strict)
     if i in v.get("med", ()) and disp and disp[-1] and disp[-1][-1][-1][0] not in SYMS:
         disp[-1][-1].append((MEDIANT, None))              # '*' after the mediation
     return disp
@@ -709,7 +745,7 @@ def clean(neume, ln):
 def heading_text(meta, verses):
     if meta["heading"].lower() != "auto":
         return meta["heading"]
-    words = [w for w in verses[0]["lines"][0][0].replace("|", "").split()
+    words = [w for w in verses[0]["lines"][0][0].replace("|", "").replace("/", "").split()
              if w not in ("*", "†", "+")]
     words = words[:int(meta["heading_words"])]
     return re.sub(r"[,.;:!?()\[\]«»“”‘’\"…*†]", "", " ".join(words)).strip()
