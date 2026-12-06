@@ -1708,7 +1708,10 @@ SING_JS = """(function(){
  function label(){ btn.textContent = playing ? "⏸ Pauze" : (curIdx>0 ? "▶ Verder" : "▶ Zing mee");
   btn.classList.toggle("playing", playing); }
  function clearLit(){ if(lastEl>=0&&els[lastEl]) els[lastEl].classList.remove("lit"); }
- function ensureVisible(node){ var r=node.getBoundingClientRect(),
+ var userScroll=0;   // de gebruiker scrolt zelf: niet terugtrekken naar de oplichtende regel (8 s)
+ ["wheel","touchmove"].forEach(function(t){ window.addEventListener(t,function(){ userScroll=Date.now(); },{passive:true}); });
+ window.addEventListener("keydown",function(e){ if(/^(Arrow|Page|Home|End| )/.test(e.key)) userScroll=Date.now(); });
+ function ensureVisible(node){ if(Date.now()-userScroll<8000) return; var r=node.getBoundingClientRect(),
    h=window.innerHeight||document.documentElement.clientHeight,
    toppad=(bar?bar.getBoundingClientRect().bottom:60)+12;
   if(r.top<toppad || r.bottom>h-24) node.scrollIntoView({block:"center"}); }
