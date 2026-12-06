@@ -205,7 +205,6 @@ def write_index(available):
   <div class="grid">
 {grid}
   </div>
-  <div class="tools"><a href="psalmen.pdf">Alle psalmen als PDF</a></div>
 
   <h2>Hymnes en oden</h2>
   <ul class="odes">
