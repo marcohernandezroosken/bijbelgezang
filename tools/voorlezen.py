@@ -59,7 +59,9 @@ def main():
     chs = bijbel.load_chapters(os.path.join(build.SRC, "bijbel"), odes)
     keep = set()
     for ch in chs:
-        text = voor_stem(bijbel.plain_text(ch))
+        # zonder de titel ("Psalm 1."): die staat al boven de speler, en de stem maakte er
+        # aan het begin iets onverstaanbaars van
+        text = voor_stem(bijbel.plain_text(ch).split("\n\n", 1)[-1])
         name = bijbel.audio_name(ch)
         keep.add(name)
         key = hashlib.sha256((os.path.basename(model) + "\n" + text).encode()).hexdigest()
