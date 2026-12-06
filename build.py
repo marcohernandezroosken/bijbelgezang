@@ -150,7 +150,7 @@ def build():
         nxt = songs[k + 1] if k + 1 < len(songs) else None
         nav = {"prev": ("../" + prev[1], prev[2]) if prev else None,
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
-               "home": ("../index.html", "Bijbelgezang"),
+               "home": ("../index.html", "Bijbelse gezangen"),
                "read": read.get(rel)}
         pp.render_sing_html(meta, verses, os.path.join(OUT, rel),
                             a.size, a.step, a.style, a.versegap, nav)
@@ -166,7 +166,7 @@ def build():
         pp.render_combined_pdf([(m, v) for _, m, v in pdf_items],
                                os.path.join(OUT, "psalmen.pdf"),
                                a.size, a.step, a.style, A4, a.font, a.spacing,
-                               a.versegap * a.size * 1.2, title="Psalmen — Bijbelgezang")
+                               a.versegap * a.size * 1.2, title="Psalmen — Bijbelse gezangen")
         print("gezet: psalmen.pdf")
 
     bijbel.build(os.path.join(SRC, "bijbel"), os.path.join(OUT, "bijbel"),
@@ -200,14 +200,14 @@ def write_index(available):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bijbelgezang</title>
+<title>Bijbelse gezangen</title>
 <style>{PAGE_CSS}</style>
 </head>
 <body>
 <div class="wrap">
   <header class="site">
-    <h1>Bijbelgezang</h1>
-    <p class="toplink"><a href="bijbel/index.html">Lees de Septuaginta Bijbel</a></p>
+    <h1>Bijbelse gezangen</h1>
+    <p class="toplink"><a href="bijbel/index.html">Septuaginta Voorleesbijbel</a></p>
   </header>
 
   <h2>Psalmen</h2>

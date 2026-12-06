@@ -1727,6 +1727,7 @@ def site_footer():
 
 
 SING_CSS = """
+.psalmtitle.intext{text-align:left;font-size:.85em;margin:1.4em 0 .9em}
 .readlink{text-align:center;margin:.2em 0 .8em;font-size:.85em}
 .readlink a{color:var(--accent);text-decoration:none}
 .readlink a:hover{text-decoration:underline;text-underline-offset:2px}
@@ -1942,16 +1943,13 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     if kind:
         top.append(f'<p class="kind">{esc(kind)}</p>')
     head = heading_text(meta, verses)
-    if head:
+    if head and meta["label"] != "Psalm":                # psalmen: geen ondertitel (keuze Marco 6 dec.)
         top.append(f'<p class="heading">{esc(head)}</p>')
     body = ['<header class="top">' + "".join(top) + '</header>']
-    if meta["psalmtitle"]:
-        body.append(f'<p class="psalmtitle">{esc(meta["psalmtitle"])}</p>')
     if meta["subtitle"]:
         body.append(f'<p class="tone">{esc(meta["subtitle"])}</p>')
     if nav and nav.get("read"):
-        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Lees in de Voorleesbijbel: '
-                    f'{esc(nav["read"][1])}</a></p>')
+        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')
     frag = osmd_fragment(meta, verses)
     if frag:
         body.append(frag)
@@ -1973,6 +1971,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '</span>'
                 '<label class="auto" title="Na het einde automatisch verder met het volgende gezang">'
                 '<input id="autoplay" type="checkbox"> Autoplay</label></span></details></div>')
+    if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein
+        body.append(f'<p class="psalmtitle intext">{esc(meta["psalmtitle"])}</p>')
     for rb in meta.get("lead_rubrics", []):
         body.append(f'<p class="rubric lead">{esc(rb)}</p>')
     seq = []
@@ -1991,7 +1991,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         for rb in v.get("rubrics", []):
             body.append(f'<p class="rubric">{esc(rb)}</p>')
     script = SING_JS % (json.dumps(seq), base_m)
-    title = f"{meta['label']} {meta['chapter']}".strip() + " — Bijbelgezang"
+    title = f"{meta['label']} {meta['chapter']}".strip() + " — Bijbelse gezangen"
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'

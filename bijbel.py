@@ -316,6 +316,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .listen{text-align:center;margin:-.6em 0 1.6em}
 .listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
 .listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
 .gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
 .notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
@@ -345,6 +346,7 @@ def page(title, body, wide=False):
 {pp.PNAV_JS}
 {pp.site_footer()}
 </div>
+{READ_JS if 'class="listen"' in body else ""}
 </body>
 </html>
 """
@@ -365,8 +367,28 @@ def audio_html(ch):
     if not AUDIO["dir"] or not os.path.exists(os.path.join(AUDIO["dir"], audio_name(ch))):
         return ""
     cred = f'<p class="cred">{html.escape(AUDIO["credit"])}</p>' if AUDIO["credit"] else ""
+    auto = ('<label class="auto" title="Na het einde automatisch verder met het volgende hoofdstuk">'
+            '<input id="readAuto" type="checkbox"> Autoplay</label>')
     return (f'<div class="listen"><audio controls preload="none" src="audio/{audio_name(ch)}">'
-            f'</audio>{cred}</div>')
+            f'</audio>{auto}{cred}</div>')
+
+
+# Autoplay: aan het eind van de mp3 wordt het volgende hoofdstuk (.pnav a.next) met fetch op
+# dezelfde pagina geladen en gestart, zoals op de meezing-pagina's; een echte paginawissel zou
+# het afspelen laten blokkeren (autoplay-beleid). Keuze bewaard als bg_read_autoplay.
+READ_JS = """<script>(function(){var K='bg_read_autoplay';
+function run(root){root.querySelectorAll('script').forEach(function(o){var s=document.createElement('script');
+s.textContent=o.textContent;o.replaceWith(s);});}
+function wire(){var a=document.querySelector('.listen audio'),cb=document.getElementById('readAuto');if(!a||!cb)return;
+try{cb.checked=localStorage.getItem(K)==='1';}catch(e){}
+cb.addEventListener('change',function(){try{localStorage.setItem(K,cb.checked?'1':'0');}catch(e){}});
+a.addEventListener('ended',function(){if(!cb.checked)return;var n=document.querySelector('.pnav a.next');if(!n)return;
+var url=n.href;fetch(url).then(function(r){return r.text();}).then(function(t){
+var d=new DOMParser().parseFromString(t,'text/html'),w=document.querySelector('.wrap'),nw=d.querySelector('.wrap');
+if(!nw||!nw.querySelector('.listen audio')){location.href=url;return;}
+w.innerHTML=nw.innerHTML;document.title=d.title;history.pushState({},'',url);window.scrollTo(0,0);run(w);wire();
+var b=document.querySelector('.listen audio');b.play().catch(function(){});}).catch(function(){location.href=url;});});}
+wire();addEventListener('popstate',function(){location.reload();});})();</script>"""
 
 
 def render_chapter(ch, all_chs, prev, nxt):
@@ -409,7 +431,7 @@ def render_chapter(ch, all_chs, prev, nxt):
     def nav(cls=""):
         p = f'<a class="prev" href="{href(prev)}">‹&nbsp;{html.escape(title(prev))}</a>' if prev else '<span class="prev"></span>'
         n = f'<a class="next" href="{href(nxt)}">{html.escape(title(nxt))}&nbsp;›</a>' if nxt else '<span class="next"></span>'
-        return f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{ch["book"][1]}">Bijbel</a>{n}</nav>'
+        return f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{ch["book"][1]}">Voorleesbijbel</a>{n}</nav>'
 
     notes_html = ""
     if notes:
@@ -424,7 +446,7 @@ def render_chapter(ch, all_chs, prev, nxt):
             + strip_html + audio_html(ch)
             + '<article class="text">' + "".join(blocks) + "</article>"
             + notes_html + nav("bottom"))
-    return page(f"{title(ch)} — Bijbelgezang", body)
+    return page(f"{title(ch)} — Septuaginta Voorleesbijbel", body)
 
 
 def render_index(chs):
@@ -452,7 +474,7 @@ def render_index(chs):
                          f'<div class="grid">{"".join(cells)}</div></details>')
         if items:
             sections.append(f'<h2>{label}</h2>' + "".join(items))
-    body = f"""<header class="site"><h1>Bijbel</h1><p class="toplink"><a href="../index.html">Bijbelgezang</a></p></header>
+    body = f"""<header class="site"><h1>Septuaginta Voorleesbijbel</h1><p class="toplink"><a href="../index.html">Bijbelse gezangen</a></p></header>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek"></div>
 {"".join(sections)}
 <p class="empty" id="none" hidden>—</p>
@@ -465,7 +487,7 @@ document.querySelectorAll('h2').forEach(function(h){{var e=h.nextElementSibling,
 while(e&&e.classList.contains('book')){{if(!e.hidden)any=true;e=e.nextElementSibling;}}h.hidden=!any;}});
 none.hidden=n>0;}});}})();
 </script>"""
-    return page("Bijbel — Bijbelgezang", body, wide=True)
+    return page("Septuaginta Voorleesbijbel", body, wide=True)
 
 
 def load_chapters(src_dir, odes=()):

@@ -58,7 +58,10 @@ importbron; tex2bron/tex2bijbel opnieuw draaien overschrijft de bronnen, dus wij
 **Voorlezen:** `tools/voorlezen.py <stem.onnx> "<bronvermelding>"` spreekt per hoofdstuk een mp3 in met Piper
 (`docs/bijbel/audio/`, alleen gewijzigde hoofdstukken, hash in `index.json`; bronvermelding in `STEM.txt`); een
 hoofdstuk met mp3 krijgt een speler onder de titel. Gekozen stem (6 dec. 2026): Piper nl_NL ronnie (medium), model in de GitHub-release `stem-ronnie` (mls_5809 haperde). Namen worden voor de stem fonetisch gespeld (`UITSPRAAK` in voorlezen.py), de titel wordt niet voorgelezen.
-Elke psalm- en odepagina linkt onder de toon naar zijn bijbelplaats ("Lees in de Voorleesbijbel", `nav["read"]` uit build.py).
+Elke psalm- en odepagina linkt onder de toon naar zijn bijbelplaats ("Luister in Voorleesbijbel", `nav["read"]` uit build.py).
+Namen (keuze Marco 6 dec.): beginpagina "Bijbelse gezangen", Bijbel-browser "Septuaginta Voorleesbijbel". Psalmpagina's hebben
+geen ondertitel (heading) meer; het bijbelse opschrift (`psalmtitle`) staat rood en klein boven vers 1 (`.psalmtitle.intext`).
+Autoplay in de Voorleesbijbel (`READ_JS` in bijbel.py, `#readAuto`, `bg_read_autoplay`): na de mp3 laadt het volgende hoofdstuk op dezelfde pagina en speelt verder.
 
 ## Bouwen
 ```bash
