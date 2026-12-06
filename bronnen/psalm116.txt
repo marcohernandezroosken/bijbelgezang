@@ -4,7 +4,6 @@ psalmtitle:    Allelóuia!
 heading:       Prijs de Heer, alle natiën
 toon:          V.1
 pointering:    palmer
-alternatief:   VII.5
 transpose:     G
 
 # Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst uit De Liturgie (votum).

@@ -4,7 +4,6 @@ psalmtitle:    Een gebed van Dauíd.
 heading:       Luister, o Heer, naar Mijn rechtvaardigheid
 toon:          III.5
 pointering:    palmer
-alternatief:   VII.7
 transpose:     G
 
 # Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.

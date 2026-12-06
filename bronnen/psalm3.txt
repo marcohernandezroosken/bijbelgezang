@@ -4,7 +4,6 @@ psalmtitle:    Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van
 heading:       O Heer, waarom zijn zij vermenigvuldigd
 toon:          VII.1
 pointering:    palmer
-alternatief:   VI
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

@@ -3,7 +3,6 @@ chapter:       14 (15)
 psalmtitle:    Een psalm van Dauíd.
 heading:       O Heer, wie zal verblijven in Uw tabernakel
 toon:          VIII.5
-alternatief:   V.2
 transpose:     G
 
 # |  = volgende noot van de formule      = = zelfde noot als de vorige (verlenging)

@@ -4,7 +4,6 @@ psalmtitle:    Een psalm van Dauíd.
 heading:       Zing een nieuw lied voor de Heer
 toon:          I.4
 pointering:    palmer
-alternatief:   VI
 transpose:     G
 
 # Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.

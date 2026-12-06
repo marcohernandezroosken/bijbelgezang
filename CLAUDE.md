@@ -78,8 +78,7 @@ de meezing-versie is de hoofdvorm. `render_html`/enkel-`render_pdf` bestaan nog 
 Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt`.
 - `toon: III.1` = de modus; intonatie, reciteertoon, mediatie en slot komen dan uit
   `bronnen/modi.txt` (en de ondertitel wordt "Toon III.1"). Zo staan de noten van elke modus
-  op één plek. `alternatief: VII.7` (optioneel) = Palmers tweede keuze, op de pagina
-  als "Toon III.5 (of VII.7)". `toon:` samen met `intonation:`/`mediation:`/`ending:`/`reciting note:` geeft
+  op één plek. Palmers andere toonkeuzes staan niet meer op de pagina (`alternatief:` weggehaald, Marco 6 dec.). `toon:` samen met `intonation:`/`mediation:`/`ending:`/`reciting note:` geeft
   een fout; een onbekende modus ook. Overzicht van Palmers modus-suggesties per psalm: het
   Claude-document "Modi-overzicht Bijbelgezang (Sarum, Palmer)".
 - Zonder `toon:` kan het nog los: `reciting note:` (= `tenor:`) de eigen reciteertoon van de toon; `transpose: G` voor alle psalmen.
@@ -119,14 +118,12 @@ Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10
 De gebruiker koos op 5 dec. 2026 per twijfelgeval (commentaar `gekozen:` in modi.txt): bij
 I.1, I.2, II.2, IV.6 en VIII.5 Palmers lezing (de oude eigen invoer staat erachter als "was").
 De TOONKEUZE per psalm voor 1–15 is van de gebruiker zelf: niet aanpassen.
-`alternatief:` = Palmers andere optie(s), tussen haakjes op de pagina; kiest de gebruiker een
-toon die Palmer niet noemt, dan `alternatief: Palmer: II.1 of VIII.2` (psalm 5).
 Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze; psalm 118 (uit
 `latex/psalm17-118.tex`, v. 1–24, letterkoppen als rubriek `~ 2 Beth`; `~` vóór vers 1 = `lead_rubrics`)
 heeft voorlopig Palmers keuze III.5 (TONEN[118] in tex2bron; de afdelingen hebben bij Palmer eigen, onleesbare suggesties);
 psalm 39 is nog recto tono (Palmer onleesbaar). Oden (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
-Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Belijdenis uit Filippenzen' VIII.1 en 'Belijdenis uit Kolossenzen'
-VII.1 (voorstel 6 dec., keuze gebruiker open)
+Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Belijdenis uit Filippenzen' VI en 'Belijdenis uit Kolossenzen'
+I.4 (de oude tonen; Marco vindt ze niet passend en kiest zelf uit voorstellen, niet zelf doorvoeren)
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 **Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Grenzen (6 dec.): kort woordje op het accent mag, hooguit één extra lettergreep per noot (POINTERING.md § 4.4). Alle bronnen behalve
@@ -134,7 +131,7 @@ psalm 11–14 (pointering van de gebruiker, alleen suggesties) en Mariám/Zachar
 (`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). Daarnaast
 `tools/controleer_pointering.py` (meldt accent op zwakke woordjes en `=` waar Palmers open noot op de volgende noot ligt).
 Máriam (Magnificat) en Zacharías (Benedictus) hebben `plechtig: ja`: intonatie en mediatie uit `II-plechtig` /
-`VIII-plechtig` in modi.txt (Palmer p. 276–278), intonatie in elk vers (begin van elke mediatie-halfregel); `fit_intro`
+`VIII-plechtig` in modi.txt (Palmer p. 276–278; het woord 'plechtig' staat niet op de pagina), intonatie in elk vers (begin van elke mediatie-halfregel); `fit_intro`
 neemt de hele intonatie, of de eerste twee noten op één lettergreep als er één te weinig is, of laat hem weg.
 `/` splitst alleen een woord (geen noot); in die odes zijn alle `|` na de intonatie formulenoten (`strict`).
 Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend.

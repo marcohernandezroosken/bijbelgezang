@@ -4,7 +4,6 @@ psalmtitle:    Een psalm van Dauíd, die hij zong tot de Heer vanwege de woorden
 heading:       O Heer, Mijn God, op U heb Ik gehoopt
 toon:          I.3
 pointering:    palmer
-alternatief:   I.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

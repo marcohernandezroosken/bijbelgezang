@@ -8,7 +8,9 @@ the syllable (higher than the tenor) or below it (lower than the tenor).  The
 height encodes the pitch.  Ledger lines work like those above or below a G
 clef: with C on a line, D and B are in a space (no line), E and A are ON a
 line, G sits below the A line, F is on a line with another line above it -
-every line between the tenor and the note is drawn.  Notes sung on one
+every line between the tenor and the note is drawn.  A formula note ON the
+tenor (often one note of a podatus or clivis) gets a short line through it when
+the tenor sits on a line.  Notes sung on one
 syllable (podatus = rising, clivis = falling) are two note heads joined by a
 slur (legato).  No stems.
 
@@ -36,8 +38,7 @@ INPUT FILE   (see psalm14.txt)
 * The tone is written ONCE, in the header; the text only says where it goes.
   Usually just 'toon: VIII.5': the intonation, reciting note, mediation and
   ending then come from modi.txt (next to the source file, else bronnen/).
-  'alternatief: VII.7' adds a second choice to the subtitle: "Toon III.5 (of VII.7)";
-  'alternatief: Palmer: II.1 of VIII.2' is shown as is: "Toon II.2 (Palmer: II.1 of VIII.2)".
+  'alternatief:' (Palmer's other choices) is no longer used or shown.
   A separator starts a syllable that carries a note (the text up to the next
   separator or space), also in the middle of a word (taber|na|kel):
       |    the next note of the formula
@@ -90,7 +91,7 @@ Requires:  pip install reportlab      (HTML output needs nothing)
 import argparse
 import html
 import os
-import re
+import re, unicodedata
 import sys
 
 from reportlab.graphics import renderPDF
@@ -137,6 +138,9 @@ def neume_geometry(steps, on_line):
     below = min(steps) < 0
     shapes = []
     for x, s in zip(xs, steps):                       # ledger lines
+        if s == 0 and on_line:                         # a note ON the tenor line (often in a
+            shapes.append(("line", x - HALF_W - LINE_OVER, 0, x + HALF_W + LINE_OVER))  # podatus)
+            continue
         d = 1 if s > 0 else -1
         for m in range(1, abs(s) + 1):
             if (m % 2 == 0) == on_line:
@@ -424,11 +428,7 @@ def apply_mode(meta, src):
         meta["intonation"], meta["mediation"] = sol["intonation"], sol["mediation"]
         meta["intonation_each_verse"] = "ja"
     if not meta["subtitle"]:
-        alt = meta["alternatief"].strip()
-        if alt and not alt.lower().startswith("palmer"):
-            alt = "of " + alt                     # Palmers andere keuze
-        meta["subtitle"] = f"Toon {name}" + (", plechtig" if yes(meta["plechtig"]) else "") \
-            + (f" ({alt})" if alt else "")
+        meta["subtitle"] = f"Toon {name}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
 
 
 def parse_file(path):
@@ -1649,11 +1649,70 @@ def syllable_beats(sub, base=0.55):
     return base + min(0.45, 0.09 * max(0, cons - 1))
 
 
+GRIEKS_KLINKER = "aeiouy"
+GRIEKS_SAMEN = ("th", "ch", "ph", "rh")              # one consonant
+GRIEKS_VAST = ("br", "bl", "kr", "kl", "gr", "gl", "pr", "pl", "tr", "dr", "chr", "thr", "phr")
+
+
+def grieks(core):
+    """Greek names with an accent or diaeresis (Dauíd, Abraä́m, Iakób, Allelóuia, Aäron):
+    every vowel is its own syllable (Da-u-íd, A-bra-ä́m, I-a-kób), except 'ou' and a
+    doubled vowel. One consonant goes to the next syllable, muta cum liquida stays
+    together (A-bra-), other clusters split (Mat-tha-í-os, A-bes-sa-lóm)."""
+    base = ["" if unicodedata.combining(c) else unicodedata.normalize("NFD", c)[0].lower()
+            for c in core]
+    trema = [("\u0308" in unicodedata.normalize("NFD", c)) or
+             (k + 1 < len(core) and core[k + 1] == "\u0308") for k, c in enumerate(core)]
+    n = len(core)
+    nuclei, i = [], 0
+    while i < n:
+        if base[i] in GRIEKS_KLINKER:
+            j = i + 1
+            while j < n and base[j] == "":
+                j += 1
+            if j < n and not trema[j] and (base[i] + base[j] == "ou" or base[j] == base[i]):
+                j += 1
+                while j < n and base[j] == "":
+                    j += 1
+            nuclei.append((i, j))
+            i = j
+        else:
+            i += 1
+    if len(nuclei) < 2:
+        return [core]
+    cuts = []
+    for (a, b), (c, d) in zip(nuclei, nuclei[1:]):
+        cons = "".join(base[b:c])
+        if len(cons) <= 1 or cons in GRIEKS_SAMEN or cons in GRIEKS_VAST:
+            cuts.append(b)
+        elif cons[-2:] in GRIEKS_SAMEN or cons[-2:] in GRIEKS_VAST:
+            cuts.append(c - 2)
+        else:
+            cuts.append(c - 1)
+    out, prev = [], 0
+    for k in cuts:
+        out.append(core[prev:k]); prev = k
+    out.append(core[prev:])
+    return out
+
+
+def is_grieks(core):
+    nfd = unicodedata.normalize("NFD", core)
+    return core[:1].isupper() and ("\u0301" in nfd or "\u0308" in nfd)
+
+
 def syllabify(piece):
-    """Split a word (or word-piece) into syllables by a vowel-group heuristic, keeping
+    """Greek names with an accent or diaeresis go by `grieks` (Da-u-íd, A-bra-ä́m).
+    Split a word (or word-piece) into syllables by a vowel-group heuristic, keeping
     every character. A single consonant between vowels starts the next syllable; a
     cluster leaves one consonant with the previous syllable (so bloedverwant -> bloed,
     ver, want; verblijven -> ver, blij, ven)."""
+    core = piece.strip(".,;:!?“”‘’'\"()[]")
+    if core and is_grieks(core):
+        i = piece.index(core)
+        sy = grieks(core)
+        sy[0], sy[-1] = piece[:i] + sy[0], sy[-1] + piece[i + len(core):]
+        return sy
     low = piece.lower()
     groups, i, n = [], 0, len(piece)
     while i < n:

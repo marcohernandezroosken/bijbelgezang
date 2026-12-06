@@ -4,7 +4,6 @@ psalmtitle:
 heading:       Votum
 toon:          III.5
 pointering:    palmer
-alternatief:   VI
 transpose:     G
 
 # Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.

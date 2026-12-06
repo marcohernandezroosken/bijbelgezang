@@ -60,6 +60,8 @@ def kern(tok):
 def lettergrepen(core):
     if not core:
         return []
+    if pp.is_grieks(core) and unicodedata.normalize("NFC", core).lower() not in LEX:
+        return pp.grieks(core)
     key = unicodedata.normalize("NFC", core).lower()
     if key in LEX:
         sy, _ = LEX[key]

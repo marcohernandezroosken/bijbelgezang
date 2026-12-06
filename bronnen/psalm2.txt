@@ -4,7 +4,6 @@ psalmtitle:
 heading:       Waarom hebben de natiën gebriesd
 toon:          III.4
 pointering:    palmer
-alternatief:   VIII.1
 transpose:     G
 
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).

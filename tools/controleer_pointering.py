@@ -59,7 +59,7 @@ def toets(path):
                 if j == 0 and n > 1 and woord in VOOR:
                     uit.append(("ACCENT", v["number"], line[0]))
                 nxt = syl[k + 1] if k + 1 < len(syl) else None
-                if (nxt and nxt[1] and not isinstance(nxt[0], (pp.Acc, pp.Mov))
+                if (nxt and nxt[1] and nxt[1] == syl[k][1] and not isinstance(nxt[0], pp.Acc)
                         and nxt[0] not in pp.SYMS):
                     laatste = k == accs[-1]
                     goed = laatste and (fam == "VII" or (toon == "II.1" and slot))

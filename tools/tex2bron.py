@@ -32,7 +32,7 @@ TONEN = {1: "I.4", 2: "III.4", 3: "VII.1", 4: "VIII.1", 5: "II.2",
          6: "II.1", 7: "I.3", 8: "VIII.2", 9: "VII.7", 10: "III.1",
          118: "III.5"}  # 118: Palmers enige keuze (afdelingen onleesbaar), voorlopig
 # Palmers andere keuze(s), tussen haakjes op de pagina ('alternatief:')
-ALTERNATIEF = {1: "I.1", 2: "VIII.1", 3: "VI", 5: "Palmer: II.1 of VIII.2", 7: "I.1", 9: "I.4"}
+ALTERNATIEF = {}  # weggehaald op verzoek van Marco (6 dec. 2026): alleen de gekozen toon
 CHAPTER = {9: "9 (9–10)", 10: "10 (11)", 118: "118 (119)"}
 # Cantica (latex/cantica.tex): begin van de \alineatitel -> (bestand, naam, opschrift).
 # Zonder toon in CANTICA_TONEN: recto tono (alles op de reciteertoon).
@@ -41,7 +41,7 @@ CANTICA = {
     "Filippenzenhymne": ("ode-filippenzen", "Belijdenis uit Filippenzen", "Filippenzen 2:6–11"),
     "De zaligsprekingen": ("zaligsprekingen", "Zaligsprekingen", "Matthaíos 5:3–12"),
 }
-CANTICA_TONEN = {"ode-kolossenzen": "VII.1", "ode-filippenzen": "VIII.1", "zaligsprekingen": "I.1"}  # bestand -> modus, zie bronnen/modi.txt
+CANTICA_TONEN = {"ode-kolossenzen": "I.4", "ode-filippenzen": "VI", "zaligsprekingen": "I.1"}  # bestand -> modus, zie bronnen/modi.txt
 RUBRIEK = {"diapsalma": "Diapsalma", "odediapsalma": "Ode van diapsalma"}
 DOXOLOGIE = [
     "Aan Hem die op de troon zit en aan het Lam",

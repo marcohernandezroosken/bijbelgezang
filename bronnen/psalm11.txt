@@ -3,7 +3,6 @@ chapter:       11 (12)
 psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.
 heading:       Red Mij, o Heer
 toon:          I.2
-alternatief:   VII.1
 transpose:     G
 
 # Within each verse the half-lines alternate: 1st = mediation (GA),

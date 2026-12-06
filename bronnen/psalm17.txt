@@ -4,7 +4,6 @@ psalmtitle:    Ten einde toe; van de dienaar van God, Dauíd; hetgene wat hij sp
 heading:       Ik zal U liefhebben, o Heer, Mijn Kracht
 toon:          I.2
 pointering:    palmer
-alternatief:   V.2
 transpose:     G
 
 # Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.

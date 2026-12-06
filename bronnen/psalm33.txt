@@ -4,7 +4,6 @@ psalmtitle:    Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor
 heading:       Ik zal de Heer zegenen te allen tijde
 toon:          V.2
 pointering:    palmer
-alternatief:   VIII.1
 transpose:     G
 
 # Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.

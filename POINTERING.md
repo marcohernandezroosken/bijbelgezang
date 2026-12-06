@@ -204,6 +204,8 @@ dezelfde. De klemtoon schat het script per woord:
   en gebruik je de gewone vorm;
 * een woord met een onbeklemtoond voorvoegsel (*be-, ge-, ver-, ont-, her-, er-, te-*) heeft de
   klemtoon op de lettergreep erna; verder op de eerste lettergreep;
+* Griekse namen met een accent of trema worden per klinker gesplitst: *Da-u-íd*, *A-bra-ä́m*,
+  *I-a-kób*, *Al-le-lóu-i-a* (`grieks` in psalmpoint.py; ook voor het oplichten bij het meezingen);
 * de uitzonderingen staan in `tools/klemtoon.txt`, met de beklemtoonde lettergreep in hoofdletters
   (`recht-VAAR-dig`). **Klopt een klemtoon niet, zet het woord daar en draai het script opnieuw.**
 
@@ -222,7 +224,7 @@ De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x
 
 * **Volgens Palmer gepointeerd met `tools/palmer.py`:** psalm 1–10, 15–18, 24, 33, 94, 97, 104,
   116 en 118, de Ode van Sumeón, de Zaligsprekingen en de belijdenissen uit Filippenzen
-  (nu VIII.1) en Kolossenzen (nu VII.1). De Ode van Mariám en de Ode van Zacharías zijn met de
+  (VI) en Kolossenzen (I.4); hun toon kiest Marco nog. De Ode van Mariám en de Ode van Zacharías zijn met de
   hand gepointeerd in de plechtige vorm (§ 6).
 * **Mediatie van toon I zonder accent:** het `^` is uit de mediatie van I.1–I.12 in `modi.txt`
   gehaald (p. xj). Daar wordt geen lettergreep meer vet gezet.
