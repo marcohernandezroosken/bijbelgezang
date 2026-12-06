@@ -129,6 +129,10 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
   pauze/hervatten bewaart de plek (`curIdx`); klik op een lettergreep om te springen;
   tempo (slider 1–7 met uitlezing `x/7`) en toonhoogte passen tijdens het zingen live toe;
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd).
+- **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang
+  (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
+  uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren
+  (autoplay-beleid). AudioContext wordt gedeeld via `window.__bgAC`. Terug-knop = herladen.
 - **Vorige/volgende**: boven en onder elke pagina knoppen met de naam van het vorige/volgende
   gezang ("‹ Psalm 12", "Psalm 14 ›") en in het midden een link naar de beginpagina
   (`nav_html`; volgorde in `build.py`: psalmen oplopend, daarna de oden zodra die pagina's hebben).

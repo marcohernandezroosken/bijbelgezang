@@ -1659,6 +1659,8 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
  box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
 .sing .tempo{font-size:.8em;color:var(--note)}
 .sing .tempo input{vertical-align:middle;margin-left:.3em}
+.sing .auto{font-size:.8em;color:var(--note);cursor:pointer;user-select:none}
+.sing .auto input{vertical-align:middle;margin:0 .2em 0 0;accent-color:var(--accent)}
 .sing .tempo output{margin-left:.45em;font-variant-numeric:tabular-nums;color:var(--accent)}
 .syl{border-radius:4px;cursor:pointer;transition:background .12s ease,color .12s ease}
 .syl:hover{background:rgba(140,43,31,.09)}
@@ -1683,7 +1685,7 @@ SING_JS = """(function(){
  var cum=[], durs=[], total=0;
  var btn=document.getElementById("singBtn"), sel=document.getElementById("trSel"),
      tempo=document.getElementById("tempo"), tout=document.getElementById("tempoVal"),
-     bar=document.querySelector(".sing");
+     autoChk=document.getElementById("autoplay"), bar=document.querySelector(".sing");
  var els=Array.prototype.slice.call(document.querySelectorAll(".syl"));
  var elToSeq={};                                             // element index -> position in seq
  for(var q=0;q<seq.length;q++){ if(seq[q][0]>=0 && elToSeq[seq[q][0]]===undefined) elToSeq[seq[q][0]]=q; }
@@ -1693,6 +1695,7 @@ SING_JS = """(function(){
    if(t0!==null && tempo) tempo.value=t0;
    var p0=localStorage.getItem("bg_pitch");                  // verschuiving -4..+4 (per psalm passend)
    if(p0!==null && sel){ var ix=(+p0)+4; if(ix>=0 && ix<sel.options.length) sel.selectedIndex=ix; }
+   if(autoChk) autoChk.checked = localStorage.getItem("bg_autoplay")==="1";   // standaard uit
  }catch(e){}
  showTempo();
  function slotLen(){ return 0.72-((+tempo.value)-1)*((0.72-0.22)/6); }    // step 1=slow .. 7=fast
@@ -1737,8 +1740,8 @@ SING_JS = """(function(){
   if(playing) topUp();
   if(playing && e<total+0.3){ raf=requestAnimationFrame(stepUI); }
   else if(playing){ playing=false; curIdx=0; killVoices();   // reached the end
-    if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; label(); } }
- function playFrom(i){ if(!ac) ac=new (window.AudioContext||window.webkitAudioContext)(); ac.resume();
+    if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; label(); songEnd(); } }
+ function playFrom(i){ if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
   killVoices(); if(raf)cancelAnimationFrame(raf); recompute();
   if(i<0||i>=seq.length) i=0; curIdx=i;
   startT=ac.currentTime+0.12-cum[i]; schedule(i);            // so entry i sounds now
@@ -1753,6 +1756,23 @@ SING_JS = """(function(){
    if(playing){ if(reTimer)clearTimeout(reTimer); reTimer=setTimeout(function(){ if(playing) playFrom(curIdx); },60); } });
  if(sel) sel.addEventListener("change", function(){ save("bg_pitch", sel.selectedIndex-4);  // live pitch
    if(playing) playFrom(curIdx); });
+ if(autoChk) autoChk.addEventListener("change", function(){ save("bg_autoplay", autoChk.checked ? "1" : "0"); });
+ // --- autoplay: na het einde verder met het volgende gezang, op dezelfde pagina geladen
+ // (zodat de browser het geluid niet blokkeert, zoals bij een nieuwe pagina wel gebeurt) ---
+ function songEnd(){ if(!autoChk || !autoChk.checked) return;
+  var nx=document.querySelector(".pnav a.next"); if(!nx) return;
+  btn.textContent="⏭ "+nx.textContent.replace(/\\s*›\\s*$/,"")+"…";
+  setTimeout(function(){ if(!playing && autoChk.checked) loadNext(nx.href); },1800); }
+ function loadNext(href){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
+   var d=new DOMParser().parseFromString(h,"text/html"), st=d.querySelector("head style");
+   if(st && document.querySelector("head style")) document.querySelector("head style").textContent=st.textContent;
+   document.title=d.title; history.pushState({bg:1},"",href);
+   document.body.innerHTML=d.body.innerHTML; window.scrollTo(0,0); window.__bgAutoGo=true;
+   Array.prototype.forEach.call(document.body.querySelectorAll("script"),function(o){
+    var s=document.createElement("script"); s.textContent=o.textContent; o.parentNode.replaceChild(s,o); });
+  }).catch(function(){ location.href=href; }); }
+ if(!window.__bgPop){ window.__bgPop=true;                   // terug-knop na autoplay: echte pagina
+  window.addEventListener("popstate", function(){ location.reload(); }); }
  var views=Array.prototype.slice.call(document.querySelectorAll(".view button"));
  function setView(v){ document.body.classList.remove("v-noten","v-klem","v-tekst");   // noten / klemtonen / tekst
    document.body.classList.add("v-"+v);
@@ -1764,6 +1784,7 @@ SING_JS = """(function(){
  els.forEach(function(node, ix){ node.addEventListener("click", function(){   // click a word to jump
    var k=elToSeq[ix]; if(k===undefined) return; curIdx=k;
    if(playing){ playFrom(k); } else { litNow(ix); label(); } }); });
+ if(window.__bgAutoGo){ window.__bgAutoGo=false; setTimeout(function(){ playFrom(0); },400); }
 })();"""
 
 
@@ -1833,7 +1854,9 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '<button type="button" data-v="noten" aria-pressed="true">Noten</button>'
                 '<button type="button" data-v="klem" aria-pressed="false">Klemtonen</button>'
                 '<button type="button" data-v="tekst" aria-pressed="false">Tekst</button>'
-                '</span></div>')
+                '</span>'
+                '<label class="auto" title="Na het einde automatisch verder met het volgende gezang">'
+                '<input id="autoplay" type="checkbox"> Autoplay</label></div>')
     seq = []
     ctr = [0]
     for v, (disp, levels, joined) in zip(verses, song_layout(meta, verses, raw=True)):  # raw: keep tenor-pitch cadence notes
