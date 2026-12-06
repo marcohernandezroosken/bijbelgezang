@@ -160,7 +160,8 @@ def build():
                                a.versegap * a.size * 1.2, title="Psalmen — Bijbelgezang")
         print("gezet: psalmen.pdf")
 
-    bijbel.build(os.path.join(SRC, "bijbel"), os.path.join(OUT, "bijbel"))
+    bijbel.build(os.path.join(SRC, "bijbel"), os.path.join(OUT, "bijbel"),
+                 [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES])
     write_index(available)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")

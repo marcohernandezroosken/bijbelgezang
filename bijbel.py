@@ -77,10 +77,38 @@ def parse(path):
     return parse_body(meta, lines[i + 1:], path)
 
 
+ALIAS = {"Lukas": "Lucas", "Matthaíos": "Matteüs", "Mattheüs": "Matteüs", "Markos": "Marcus",
+         "Ioannes": "Johannes"}
+
+
 def from_psalter(path):
-    """bronnen/psalm<N>.txt (meezing-bron) -> gewone leestekst: pointering (| = ||) en
-    pauzetekens (* †) weg, opschrift en rubrieken cursief, zonder de doxologie."""
-    meta, body, head, in_doxo = {"boek": "Psalmen"}, [], True, False
+    """bronnen/psalm<N>.txt (meezing-bron) -> gewone leestekst."""
+    return from_song(path, "Psalmen", None, "../psalmen/" + os.path.basename(path)[:-4] + ".html", None)
+
+
+def from_ode(path, slug, name):
+    """bronnen/<ode>.txt -> leestekst op de bijbelplaats uit 'heading:' (bv. Lukas 1:46–55)."""
+    head = {}
+    for line in open(path, encoding="utf-8"):
+        if not line.strip():
+            break
+        k, _, v = line.partition(":")
+        head[k.strip().lower()] = v.strip()
+    m = re.match(r"^(.*?)\s+(\d+):\d+", head.get("heading", ""))
+    if not m:
+        raise SystemExit(f"{path}: geen bijbelplaats in 'heading:' (bv. Lukas 1:46–55)")
+    book = ALIAS.get(m.group(1), m.group(1))
+    ch = from_song(path, book, m.group(2), f"../oden/{slug}.html", name)
+    ch["partial"] = True                       # een ode is een stuk van het hoofdstuk
+    return ch
+
+
+def from_song(path, book, chapter, sung_href, sung_label):
+    """Meezing-bron -> gewone leestekst: pointering (| = ||) en pauzetekens (* †) weg,
+    opschrift en rubrieken cursief, zonder de doxologie. Zo is er één bron voor beide."""
+    meta, body, head, in_doxo = {"boek": book}, [], True, False
+    if chapter:
+        meta["hoofdstuk"] = chapter
     for line in open(path, encoding="utf-8").read().split("\n"):
         if head:
             if not line.strip():
@@ -88,7 +116,7 @@ def from_psalter(path):
                 continue
             k, _, v = line.partition(":")
             k, v = k.strip().lower(), v.strip()
-            if k == "chapter":
+            if k == "chapter" and v:
                 meta["hoofdstuk"] = v
             elif k == "psalmtitle" and v:
                 body += [f"*{v}*", ""]
@@ -113,7 +141,7 @@ def from_psalter(path):
             line = "\t" + line.strip()
         body.append(line)
     ch = parse_body(meta, body, path)
-    ch["sung"] = os.path.basename(path)[:-4] + ".html"
+    ch["parts"][0]["sung"] = (sung_href, sung_label)
     return ch
 
 
@@ -138,8 +166,37 @@ def parse_body(meta, body, path):
     partial = (meta.get("onvolledig", "").lower() in ("ja", "1", "true")
                or num in ONVOLLEDIG.get(book[1], ())
                or (vs and vs[-1] - vs[0] + 1 != len(vs)))
-    return {"book": book, "num": num, "label": label, "paras": paras, "verses": verses,
-            "path": path, "partial": partial}
+    return {"book": book, "num": num, "label": label, "verses": verses, "path": path,
+            "partial": partial, "parts": [{"paras": paras, "sung": None, "first": vs[0] if vs else 0}]}
+
+
+def merge(chs):
+    """Meerdere bronnen voor één hoofdstuk (bv. Lucas 1: Mariám en Zacharías) -> één pagina.
+    Hetzelfde vers in twee bronnen is een fout: elke tekst heeft precies één bron."""
+    groups = {}
+    for c in chs:
+        groups.setdefault((c["book"][1], c["num"]), []).append(c)
+    out = []
+    for group in groups.values():
+        if len(group) == 1:
+            out.append(group[0])
+            continue
+        seen = {}
+        for c in group:
+            for v in set(c["verses"]):
+                if v in seen:
+                    raise SystemExit(f"{c['book'][0]} {c['num']}:{v} staat in twee bronnen: "
+                                     f"{seen[v]} en {c['path']} (houd één bron per tekst)")
+                seen[v] = c["path"]
+        group.sort(key=lambda c: c["parts"][0]["first"])
+        m = dict(group[0])
+        m["parts"] = [p for c in group for p in c["parts"]]
+        m["verses"] = sorted(seen)
+        vs = m["verses"]
+        m["partial"] = any(c["partial"] for c in group) or vs[-1] - vs[0] + 1 != len(vs)
+        m["path"] = ", ".join(c["path"] for c in group)
+        out.append(m)
+    return out
 
 
 def verse_range(verses):
@@ -305,18 +362,27 @@ def render_chapter(ch, all_chs, prev, nxt):
     notes = []
     blocks = []
     last_v = None
-    for para in ch["paras"]:
-        text = " ".join(t for _, t in para)
-        first = re.search(r"\[(\d+)\]", text)
-        if first and last_v is not None and int(first.group(1)) > last_v + 1:
+    prev_end = None
+    for part in ch["parts"]:
+        if prev_end is not None and part["first"] > prev_end + 1:
             blocks.append('<p class="gap">…</p>')
-        vs = [int(v) for v in re.findall(r"\[(\d+)\]", text)]
-        if vs:
-            last_v = vs[-1]
-        poem = any(ind for ind, _ in para) or len(para) > 1
-        lines = "".join(f'<span class="ln{" in" if ind else ""}">{inline(t, notes)}</span>'
-                        for ind, t in para)
-        blocks.append(f'<p class="{"poem" if poem else ""}">{lines}</p>')
+        last_v = None                          # binnen een bron telt de eigen volgorde
+        if part["sung"]:
+            h, lab = part["sung"]
+            lab = ": " + html.escape(lab) if lab else ""
+            blocks.append(f'<p class="sing"><a href="{h}">Zing mee{lab}</a></p>')
+        for para in part["paras"]:
+            text = " ".join(t for _, t in para)
+            first = re.search(r"\[(\d+)\]", text)
+            if first and last_v is not None and int(first.group(1)) > last_v + 1:
+                blocks.append('<p class="gap">…</p>')
+            vs = [int(v) for v in re.findall(r"\[(\d+)\]", text)]
+            if vs:
+                last_v = prev_end = vs[-1]
+            poem = any(ind for ind, _ in para) or len(para) > 1
+            lines = "".join(f'<span class="ln{" in" if ind else ""}">{inline(t, notes)}</span>'
+                            for ind, t in para)
+            blocks.append(f'<p class="{"poem" if poem else ""}">{lines}</p>')
     mine = sorted((c for c in all_chs if c["book"] == ch["book"]), key=lambda c: c["num"])
     have = {c["num"]: c for c in mine}
     strip = []
@@ -345,7 +411,6 @@ def render_chapter(ch, all_chs, prev, nxt):
             + (f'<p class="range">{"vers" if len(set(ch["verses"])) == 1 else "verzen"} {verse_range(ch["verses"])}</p>'
                if ch["partial"] else "")
             + strip_html
-            + (f'<p class="sing"><a href="../psalmen/{ch["sung"]}">Zing mee</a></p>' if ch.get("sung") else "")
             + '<article class="text">' + "".join(blocks) + "</article>"
             + notes_html + nav("bottom"))
     return page(f"{title(ch)} — Bijbelgezang", body)
@@ -392,15 +457,14 @@ none.hidden=n>0;}});}})();
     return page("Bijbel — Bijbelgezang", body, wide=True)
 
 
-def build(src_dir, out_dir):
-    """Bouw docs/bijbel/. Geeft het aantal hoofdstukken terug."""
+def build(src_dir, out_dir, odes=()):
+    """Bouw docs/bijbel/. odes = [(pad, slug, naam)] uit build.ODES. Geeft het aantal
+    hoofdstukken terug."""
     chs = [parse(p) for p in glob.glob(os.path.join(src_dir, "*.txt"))]
-    have = {(c["book"][1], c["num"]) for c in chs}
     psalter = os.path.join(os.path.dirname(src_dir), "")
-    for p in glob.glob(os.path.join(psalter, "psalm[0-9]*.txt")):
-        c = from_psalter(p)
-        if ("psalmen", c["num"]) not in have:   # een losse bijbeltekst gaat voor
-            chs.append(c)
+    chs += [from_psalter(p) for p in glob.glob(os.path.join(psalter, "psalm[0-9]*.txt"))]
+    chs += [from_ode(p, slug, name) for p, slug, name in odes if os.path.exists(p)]
+    chs = merge(chs)
     chs.sort(key=lambda c: (ORDER[c["book"][1]], c["num"]))
     os.makedirs(out_dir, exist_ok=True)
     for old in glob.glob(os.path.join(out_dir, "*.html")):

@@ -49,6 +49,12 @@ lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` O
 LaTeX van de gebruiker om (vervangt 'ulieden' en 'jullie' door 'u allen', Heere door Heer, Jezus door Iesóus, zoals overal op de site).
 Liturgie-fragmenten (Matt 6, Joh 6, 1 Kor 11, Num 6) staan er als losse hoofdstukken; Ps 116 (117) is een gezongen psalm
 (V.1, uit de liturgie). Alle gezongen psalmen staan ook als leestekst in de browser (`from_psalter`).
+De oden/cantica (`ODES` in build.py) staan ook op hun bijbelplaats (`from_ode`, plaats uit `heading:`,
+bv. Lukas 1:46–55 -> Lucas 1); meerdere bronnen voor één hoofdstuk worden samengevoegd (`merge`, Lucas 1 =
+Mariám + Zacharías), met per stuk een link "Zing mee: <naam>". **Eén bron per tekst:** hetzelfde vers in
+twee bronnen geeft een bouwfout. De vertaling pas je dus aan in het bronbestand: `bronnen/psalm<N>.txt`,
+`bronnen/<ode>.txt` (zang + Bijbel) of `bronnen/bijbel/*.txt` (alleen Bijbel). De `latex/*.tex` zijn de
+importbron; tex2bron/tex2bijbel opnieuw draaien overschrijft de bronnen, dus wijzig dan ook de LaTeX.
 
 ## Bouwen
 ```bash
