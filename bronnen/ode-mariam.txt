@@ -3,13 +3,14 @@ chapter:
 psalmtitle:    En Mariám zei:
 heading:       Lukas 1:46–55
 toon:          VIII.1
+intonation_each_verse: ja
 transpose:     G
 
 # Modus VIII.1. Pointering mechanisch gezet met tools/punteer.py
 # (laatste lettergrepen, niet op klemtoon gecontroleerd). Tekst letterlijk van de vertaler.
 
-46. “Mijn ziel maakt de Heer groot,
-47. en mijn geest heeft zich verheugd in God mijn Redder,
+46. “Mijn ziel maakt de |Heer |groot,
+47. en mijn geest heeft zich verheugd in |God |mijn |Red|der,
 
 48. omdat Hij de nederigheid van Zijn slavin heeft |aan=ge|zien;
    want, zie, van nu aan zullen alle geslachten mij |za|lig |spre|ken,

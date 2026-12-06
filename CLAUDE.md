@@ -124,6 +124,11 @@ psalm 39 is nog recto tono (Palmer onleesbaar). Oden (keuze gebruiker 5 dec. 202
 Zacharías II.1, Sumeón III.1, Filippenzen VI, Kolossenzen I.4, Zaligsprekingen I.1
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
+Máriam (Magnificat) en Zacharías (Benedictus) hebben `intonation_each_verse: ja`: Palmer (p. ix) zingt daar de
+intonatie in elk vers, d.w.z. aan het begin van elke mediatie-halfregel (incl. de recitatieregels ervoor), behalve
+waar de halfregel daarvoor te kort is (`room_for_intro`). Palmers plechtige mediatie voor deze twee (Canticles,
+p. 276–278; tonen I&VI, II&VIII, IV) staat nog niet in modi.txt: de noten ontbreken in de tekstextractie.
+Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend (screenshot afgesneden).
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
 - **Transpositie = echte transpositie in halve tonen** (`transpose_delta`, `step_to_midi`,

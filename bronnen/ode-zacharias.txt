@@ -3,6 +3,7 @@ chapter:
 psalmtitle:    En Zacharías, zijn vader, werd vervuld met de Heilige Geest en profeteerde, zeggende:
 heading:       Lukas 1:68–79
 toon:          II.1
+intonation_each_verse: ja
 transpose:     G
 
 # Modus II.1. Pointering mechanisch gezet met tools/punteer.py

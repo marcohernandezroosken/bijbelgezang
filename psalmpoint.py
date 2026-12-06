@@ -22,7 +22,7 @@ INPUT FILE   (see psalm14.txt)
     subtitle:    Toon VIII.5
     tenor:       C                (reciting note, default C)
     intonation:  GAC              (first syllables of the FIRST verse only)
-    intonation_each_verse: no     (yes = at the start of every verse)
+    intonation_each_verse: no     (yes = every mediation half-verse: Benedictus, Magnificat)
     mediation:   DC               (first half of each verse)
     ending:      BCA(G-A)         (second half of each verse)
     tenor_on_line: yes
@@ -488,10 +488,33 @@ def parse_file(path):
             if formula:
                 v["lines"][i][1] = auto_pointing(v["lines"][i][0], formula)
     if meta["intonation"]:
-        for vi, v in enumerate(verses):
-            if vi == 0 or yes(meta["intonation_each_verse"]):
-                v["lines"][0].append(meta["intonation"])      # 4th item = intonation notes
+        if yes(meta["intonation_each_verse"]):
+            # Benedictus / Magnificat (Palmer p. ix): the intonation in every verse, i.e.
+            # at the start of every mediation half-verse (with the recitation lines that
+            # lead into it, also across a verse number).  Omitted where the half-verse
+            # is too short for it (Palmer omits it there too, Magnificat v. 2-3).
+            n_int = len(parse_notes(meta["intonation"], meta["tenor"]))
+            start = None
+            for v in verses:
+                for i in range(len(v["lines"])):
+                    if start is None:
+                        start = (v, i)
+                    if i in v["marked"]:
+                        sv, si = start
+                        if i in v["med"] and room_for_intro(sv["lines"][si][0], n_int):
+                            sv["lines"][si].append(meta["intonation"])
+                        start = None
+        else:
+            verses[0]["lines"][0].append(meta["intonation"])  # 4th item = intonation notes
     return meta, verses
+
+
+def room_for_intro(text, n):
+    """True when the line has at least n syllables before its first separator."""
+    first = SYLSEP.search(text)
+    head = text[:first.start()] if first else text
+    head = SEP.split(head)[0]
+    return sum(len(SYLSEP.split(w)) for w in head.split()) >= n + (1 if first else 0)
 
 
 class Acc(str):
