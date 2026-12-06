@@ -67,7 +67,7 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .odes a:hover{color:var(--accent)}
 .odes li.off{color:#a69f92;background:#faf8f2}
 .tools{text-align:center;margin:1.6em 0 0}
-.intro{color:#6b645a;font-style:italic;text-align:center;margin:0}
+.tools.top{margin:-.6em 0 0}
 .tools a{display:inline-block;color:var(--accent);text-decoration:none;border:1px solid var(--accent);
  border-radius:999px;padding:.35em 1.2em;font-size:.9em}
 .tools a:hover{background:var(--accent);color:#fff}
@@ -197,6 +197,7 @@ def write_index(available):
   <header class="site">
     <h1>Bijbelgezang</h1>
   </header>
+  <div class="tools top"><a href="bijbel/index.html">Lees de Septuaginta Bijbel</a></div>
 
   <h2>Psalmen</h2>
   <div class="grid">
@@ -208,9 +209,6 @@ def write_index(available):
   <ul class="odes">
 {odes_html}
   </ul>
-
-  <h2>Bijbel</h2>
-  <div class="tools"><a href="bijbel/index.html">Bijbel</a></div>
   {pp.site_footer()}
 </div>
 </body>
