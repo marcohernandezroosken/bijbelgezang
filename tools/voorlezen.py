@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """voorlezen.py - maakt per Bijbel-hoofdstuk een mp3 met Piper (docs/bijbel/audio/<hoofdstuk>.mp3).
 
-  python3 tools/voorlezen.py pad/naar/nl_NL-ronnie-medium.onnx ["Stem: Piper, ronnie (...)"]
+  python3 tools/voorlezen.py pad/naar/nl_NL-mls_5809-low.onnx "Stem: Piper (mls_5809), getraind op Multilingual LibriSpeech, CC BY 4.0"
 
 Alleen hoofdstukken waarvan de tekst veranderd is worden opnieuw ingesproken (hash in
 docs/bijbel/audio/index.json). Daarna `python3 build.py`: een hoofdstuk met mp3 krijgt een

@@ -924,6 +924,28 @@ def formula_sequence(meta, verses):
     return measures
 
 
+def key_fifths_of(meta, measures):
+    """The key signature that the true transposition implies (C-tone -> G: one sharp,
+    A-tone -> G: two flats), so the sharps/flats stand next to the clef instead of at the
+    notes. Not imposed on the music: the pitches stay those of true_pitch_name. Falls back
+    to 0 (accidentals at the notes) if a note of the formula contradicts the signature."""
+    fifths = (transpose_delta(meta) * 7) % 12
+    fifths = fifths - 12 if fifths > 6 else fifths
+    if not fifths:
+        return 0
+    order = "FCGDAEB" if fifths > 0 else "BEADGCF"
+    in_key = {c: (1 if fifths > 0 else -1) for c in order[:abs(fifths)]}
+    for events in measures:
+        for ev in events:
+            steps = [ev[1]] if ev[0] == "n" else ev[1] if ev[0] == "p" else []
+            for st in steps:
+                nm = true_pitch_name(meta, st)[:-1]
+                alt = nm.count("#") - nm.count("-")
+                if in_key.get(nm[0], 0) != alt:
+                    return 0
+    return fifths
+
+
 def build_formula_xml(meta, verses):
     """MusicXML for the tone formula. Notes come from the intonation header and
     verse 1. Raises if music21 is absent."""
@@ -967,7 +989,7 @@ def build_formula_xml(meta, verses):
                 slurs.append((ns[0], ns[-1]))
         built.append(m)
     built[0].insert(0, clef.TrebleClef())
-    built[0].insert(0, key.KeySignature(0))     # no imposed key; accidentals come from the true transposition
+    built[0].insert(0, key.KeySignature(key_fifths_of(meta, measures)))   # voortekening na de sleutel
     for i, m in enumerate(built):
         beats = sum(e.quarterLength for e in m.notesAndRests)
         m.insert(0, meter.TimeSignature(f"{int(beats)}/4"))
@@ -1668,6 +1690,9 @@ def site_footer():
 
 
 SING_CSS = """
+.readlink{text-align:center;margin:.2em 0 .8em;font-size:.85em}
+.readlink a{color:var(--accent);text-decoration:none}
+.readlink a:hover{text-decoration:underline;text-underline-offset:2px}
 .site-foot{margin:3em 0 1em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
 .site-foot p{margin:.3em 0}
 .site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
@@ -1887,6 +1912,9 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         body.append(f'<p class="psalmtitle">{esc(meta["psalmtitle"])}</p>')
     if meta["subtitle"]:
         body.append(f'<p class="tone">{esc(meta["subtitle"])}</p>')
+    if nav and nav.get("read"):
+        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Lees in de Voorleesbijbel: '
+                    f'{esc(nav["read"][1])}</a></p>')
     frag = osmd_fragment(meta, verses)
     if frag:
         body.append(frag)
@@ -1900,7 +1928,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
                 + '</datalist>'
                 '<output id="tempoVal">4 / 7</output></label>'
-                '<details class="more"><summary>Weergave</summary><span class="more-in">'
+                '<details class="more"><summary>Meer</summary><span class="more-in">'
                 '<span class="view" role="group" aria-label="Weergave">'
                 '<button type="button" data-v="noten" aria-pressed="true">Noten</button>'
                 '<button type="button" data-v="klem" aria-pressed="false">Klemtonen</button>'

@@ -57,7 +57,8 @@ twee bronnen geeft een bouwfout. De vertaling pas je dus aan in het bronbestand:
 importbron; tex2bron/tex2bijbel opnieuw draaien overschrijft de bronnen, dus wijzig dan ook de LaTeX.
 **Voorlezen:** `tools/voorlezen.py <stem.onnx> "<bronvermelding>"` spreekt per hoofdstuk een mp3 in met Piper
 (`docs/bijbel/audio/`, alleen gewijzigde hoofdstukken, hash in `index.json`; bronvermelding in `STEM.txt`); een
-hoofdstuk met mp3 krijgt een speler onder de titel. Gekozen stem: Piper nl_NL ronnie (medium), nog op te halen.
+hoofdstuk met mp3 krijgt een speler onder de titel. Gekozen stem (6 dec. 2026): Piper nl_NL mls_5809 (low), CC BY 4.0, bronvermelding "Stem: Piper (mls_5809), getraind op Multilingual LibriSpeech, CC BY 4.0"; modelbestand nog op te halen.
+Elke psalm- en odepagina linkt onder de toon naar zijn bijbelplaats ("Lees in de Voorleesbijbel", `nav["read"]` uit build.py).
 
 ## Bouwen
 ```bash
@@ -132,9 +133,9 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
 - **Transpositie = echte transpositie in halve tonen** (`transpose_delta`, `step_to_midi`,
-  `true_pitch_name`). GEEN opgelegde toonsoort (`KeySignature(0)`). Intervallen blijven
+  `true_pitch_name`). GEEN opgelegde toonsoort. Intervallen blijven
   exact behouden, dus het klinkt gelijk aan het origineel, alleen hoger/lager. Voortekens
-  volgen uit de transpositie (C-toon→G houdt F♯; A-toon→G krijgt natuurlijke F + een E♭).
+  volgen uit de transpositie en staan als voortekening na de G-sleutel (`key_fifths_of`, keuze gebruiker 6 dec.; botst een noot ermee, dan weer bij de noten) (C-toon→G houdt F♯; A-toon→G krijgt natuurlijke F + een E♭).
   De oude `key_fifths`/`alteration` worden niet meer gebruikt (reden: ze sharpten modale
   tonen waarvan de reciteertoon niet de grondtoon is). Toonhoogte-selector: diatonische
   opties −4..+4, `baseM` = getransponeerde reciteertoon; de optie die terug op de
@@ -152,7 +153,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   waarop de noot verandert (ook terug naar de reciteertoon; geen `=`, geen accent) wordt `Mov`: cursief (`.mov`). Weergave-
   schakelaar op de meezing-pagina: Noten / Klemtonen (noten verborgen, vet blijft) / Tekst;
   bewaard als `bg_view` in localStorage. Weergave en Autoplay zitten in een uitklapper `<details class="more">`
-  ("Weergave"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
+  ("Meer"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Meezing-speler** (`SING_JS`/`SING_CSS`): tonen worden steeds ~8 s vooruit ingepland
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange

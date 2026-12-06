@@ -136,13 +136,22 @@ def build():
         if os.path.exists(path):
             meta, verses = pp.parse_file(path)
             songs.append((slug, f"oden/{slug}.html", name, meta, verses))
+    # each song also on its place in the reading Bible (bijbel.py): sung page -> chapter + verse
+    read = {}
+    odes_src = [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES]
+    for ch in bijbel.load_chapters(os.path.join(SRC, "bijbel"), odes_src):
+        for part in ch["parts"]:
+            if part["sung"]:
+                anchor = f"#v{part['first']}" if ch.get("partial") and part.get("first") else ""
+                read[part["sung"][0][3:]] = ("../bijbel/" + bijbel.href(ch) + anchor, bijbel.title(ch))
     # previous / next by name, in the order of the site: psalms 1..151, then the odes
     for k, (key, rel, name, meta, verses) in enumerate(songs):
         prev = songs[k - 1] if k else None
         nxt = songs[k + 1] if k + 1 < len(songs) else None
         nav = {"prev": ("../" + prev[1], prev[2]) if prev else None,
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
-               "home": ("../index.html", "Bijbelgezang")}
+               "home": ("../index.html", "Bijbelgezang"),
+               "read": read.get(rel)}
         pp.render_sing_html(meta, verses, os.path.join(OUT, rel),
                             a.size, a.step, a.style, a.versegap, nav)
         available[key] = rel
