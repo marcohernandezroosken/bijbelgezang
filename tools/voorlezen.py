@@ -11,14 +11,40 @@ Vereist: pip install piper-tts, en ffmpeg.
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import bijbel  # noqa: E402
 import build  # noqa: E402
+
+
+# Uitspraak voor de stem: alleen in de voorleestekst, niet op de site. Eerst gaan de
+# klemtoontekens (accent aigu) van de namen af, daarna worden deze namen fonetisch gespeld.
+UITSPRAAK = {
+    "Iesous": "Jesoes",
+    "Dauid": "Dawied",
+    "Iakob": "Jakob",
+    "Iakobos": "Jakobos",
+    "Allelouia": "Alleloeja",
+    "Chousi": "Choesie",
+    "Iemeni": "Jemenie",
+    "Moüses": "Mo-oesees",
+}
+
+
+def voor_stem(text):
+    def kaal(m):                     # alleen in namen (hoofdletter): één en vóór blijven
+        return unicodedata.normalize("NFC", unicodedata.normalize("NFD", m.group(0)).replace("\u0301", ""))
+    t = re.sub(r"\b[A-Z][\w\u0300-\u036f]*", kaal, unicodedata.normalize("NFD", text))
+    t = unicodedata.normalize("NFC", t)
+    for naam, klank in UITSPRAAK.items():
+        t = re.sub(r"\b" + naam + r"\b", klank, t)
+    return t
 
 
 def main():
@@ -33,7 +59,7 @@ def main():
     chs = bijbel.load_chapters(os.path.join(build.SRC, "bijbel"), odes)
     keep = set()
     for ch in chs:
-        text = bijbel.plain_text(ch)
+        text = voor_stem(bijbel.plain_text(ch))
         name = bijbel.audio_name(ch)
         keep.add(name)
         key = hashlib.sha256((os.path.basename(model) + "\n" + text).encode()).hexdigest()
