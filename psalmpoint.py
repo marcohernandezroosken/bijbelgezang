@@ -1729,14 +1729,15 @@ SING_JS = """(function(){
   for(k=0;k<seq.length;k++){ cum.push(acc); durs.push(seq[k][2]*slot); acc+=durs[k]; } total=acc; }
  var nextIdx=0, AHEAD=8, feed=null;                          // seconds of audio scheduled in advance
  var LEG=0.05;                                               // legato: a note overlaps the next a little
- function tail(j){ var n=seq[j+1]; return (n && n[1]) ? LEG : -0.03; }   // (crossfade), not before a breath
+ var GAP=0.08;                                               // herhaalde noot: duidelijke onderbreking
+ function tail(j){ var n=seq[j+1], c=seq[j][1]; if(!(n && n[1])) return -0.03;   // (crossfade), not before a breath
+  return (n[1][0]===c[c.length-1]) ? -GAP : LEG; }          // zelfde toonhoogte: opnieuw aanzetten
  function schedule(from){ nextIdx=from; topUp(); }           // start scheduling at entry 'from'
  function topUp(){ var slot=slotLen(), i=nextIdx, k, limit=ac.currentTime-startT+AHEAD;
   while(i<seq.length && cum[i]<limit){ var p=seq[i][1];     // only the next few seconds: a long
    if(p===null){ i++; continue; }                            // psalm would else start thousands of
-   if(p.length===1){ var j=i;                                // oscillators at once (mobile: silence)
-     while(j+1<seq.length && seq[j+1][1] && seq[j+1][1].length===1 && seq[j+1][1][0]===p[0]) j++;
-     tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])+tail(j)); i=j+1; }
+   if(p.length===1){                                         // oscillators at once (mobile: silence)
+     tone(startT+cum[i], freq(p[0]), durs[i]+tail(i)); i++; }   // elke lettergreep een eigen noot
    else { var nn=p.length, lead=slot, lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // podatus
      if(lastDur<0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
      for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead+LEG);   // legato inside the neume
