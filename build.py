@@ -49,9 +49,9 @@ header.site{text-align:center;margin:0 0 1.8em}
 header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
 h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
  border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
-.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:.4em}
-@media(max-width:620px){.grid{grid-template-columns:repeat(8,1fr)}}
-@media(max-width:430px){.grid{grid-template-columns:repeat(6,1fr)}}
+.grid{display:grid;grid-template-columns:repeat(13,1fr);gap:.35em}
+@media(max-width:620px){.grid{grid-template-columns:repeat(10,1fr)}}
+@media(max-width:430px){.grid{grid-template-columns:repeat(8,1fr);gap:.3em}.cell{font-size:.85em}}
 .cell{display:flex;align-items:center;justify-content:center;aspect-ratio:1;
  border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
  color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
