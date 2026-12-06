@@ -1728,9 +1728,8 @@ def site_footer():
 
 SING_CSS = """
 .psalmtitle.intext{text-align:left;font-size:.85em;margin:1.4em 0 .9em}
-.readlink{text-align:center;margin:.2em 0 .8em;font-size:.85em}
-.readlink a{color:var(--accent);text-decoration:none}
-.readlink a:hover{text-decoration:underline;text-underline-offset:2px}
+.readlink{text-align:center;margin:1.6em 0 .4em}
+.readlink a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .site-foot{margin:3em 0 1em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
 .site-foot p{margin:.3em 0}
 .site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
@@ -1948,8 +1947,6 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     body = ['<header class="top">' + "".join(top) + '</header>']
     if meta["subtitle"]:
         body.append(f'<p class="tone">{esc(meta["subtitle"])}</p>')
-    if nav and nav.get("read"):
-        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')
     frag = osmd_fragment(meta, verses)
     if frag:
         body.append(frag)
@@ -1971,6 +1968,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '</span>'
                 '<label class="auto" title="Na het einde automatisch verder met het volgende gezang">'
                 '<input id="autoplay" type="checkbox"> Autoplay</label></span></details></div>')
+    if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
+        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')
     if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein
         body.append(f'<p class="psalmtitle intext">{esc(meta["psalmtitle"])}</p>')
     for rb in meta.get("lead_rubrics", []):
