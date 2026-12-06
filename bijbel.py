@@ -56,6 +56,10 @@ NT = [
     ("3 Johannes", "3-johannes", 1), ("Judas", "judas", 1), ("Openbaring", "openbaring", 22),
 ]
 BOOKS = OT + NT
+# hoofdstukken die nog niet helemaal vertaald zijn: alleen daar staat "verzen 1–8" onder de titel
+# (ook als de bron `onvolledig: ja` heeft, of als er verzen ontbreken)
+ONVOLLEDIG = {"spreuken": {1}, "matteus": {6}, "johannes": {6}, "1-korintiers": {11},
+              "numeri": {6}, "jakobus": {4}, "psalmen": {17, 118}}
 BY_SLUG = {s: (n, s, c) for n, s, c in BOOKS}
 BY_NAME = {n: (n, s, c) for n, s, c in BOOKS}
 ORDER = {s: i for i, (_, s, _) in enumerate(BOOKS)}
@@ -130,8 +134,12 @@ def parse_body(meta, body, path):
     if cur:
         paras.append(cur)
     verses = [int(v) for v in re.findall(r"\[(\d+)\]", "\n".join(body))]
+    vs = sorted(set(verses))
+    partial = (meta.get("onvolledig", "").lower() in ("ja", "1", "true")
+               or num in ONVOLLEDIG.get(book[1], ())
+               or (vs and vs[-1] - vs[0] + 1 != len(vs)))
     return {"book": book, "num": num, "label": label, "paras": paras, "verses": verses,
-            "path": path}
+            "path": path, "partial": partial}
 
 
 def verse_range(verses):
@@ -329,7 +337,8 @@ def render_chapter(ch, all_chs, prev, nxt):
             for k, (kind, t) in enumerate(notes, 1))
         notes_html = f'<section class="notes"><ol>{items}</ol></section>'
     body = (nav() + f'<h1 class="ch">{html.escape(title(ch))}</h1>'
-            + f'<p class="range">{"vers" if len(set(ch["verses"])) == 1 else "verzen"} {verse_range(ch["verses"])}</p>'
+            + (f'<p class="range">{"vers" if len(set(ch["verses"])) == 1 else "verzen"} {verse_range(ch["verses"])}</p>'
+               if ch["partial"] else "")
             + strip_html
             + (f'<p class="sing"><a href="../psalmen/{ch["sung"]}">Zing mee</a></p>' if ch.get("sung") else "")
             + '<article class="text">' + "".join(blocks) + "</article>"
