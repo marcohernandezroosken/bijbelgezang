@@ -43,7 +43,7 @@ notenbalk/psalm<N>.svg  de OSMD-notenbalk van de website, uitgelezen door tools/
 `docs/bijbel/<slug>-<hoofdstuk>.html` plus `docs/bijbel/index.html`: een browser per boek met alle
 hoofdstuknummers (beschikbare rood en klikbaar, de rest grijs), zoekveld op boeknaam, per hoofdstuk
 vorige/volgende, een hoofdstukstrook, voetnoten onderaan. Boeken en aantallen hoofdstukken: `BOOKS` in
-bijbel.py (Griekse boeknamen Matthaíos, Márkos, Lóukas, Ioánnes, Iákobos, keuze Marco 7 dec.; slugs/URL's ongewijzigd; oude namen werken via `ALIAS` en in het zoekveld; Korintiërs enz. blijven) (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronregel = weergaveregel,
+bijbel.py (Griekse boeknamen Matthaíos, Márkos, Lóukas, Ioánnes, Iákobos, Pétros, Ióudas, Timótheos, Títos, Filémon, keuze Marco 7 dec.; slugs/URL's ongewijzigd; oude namen werken via `ALIAS` en in het zoekveld; Korintiërs enz. blijven) (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronregel = weergaveregel,
 lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` OT-citaat (kleinkapitaal),
 `[^..]` voetnoot, `[@..]` verwijzing. `tools/tex2bijbel.py latex/jacobus.tex jakobus Iákobos` zet de
 LaTeX van de gebruiker om (vervangt 'ulieden' en 'jullie' door 'u allen', Heere door Heer, Jezus door Iesóus, zoals overal op de site).

@@ -50,11 +50,11 @@ NT = [
     ("1 Korintiërs", "1-korintiers", 16), ("2 Korintiërs", "2-korintiers", 13),
     ("Galaten", "galaten", 6), ("Efeziërs", "efeziers", 6), ("Filippenzen", "filippenzen", 4),
     ("Kolossenzen", "kolossenzen", 4), ("1 Tessalonicenzen", "1-tessalonicenzen", 5),
-    ("2 Tessalonicenzen", "2-tessalonicenzen", 3), ("1 Timoteüs", "1-timoteus", 6),
-    ("2 Timoteüs", "2-timoteus", 4), ("Titus", "titus", 3), ("Filemon", "filemon", 1),
-    ("Hebreeën", "hebreeen", 13), ("Iákobos", "jakobus", 5), ("1 Petrus", "1-petrus", 5),
-    ("2 Petrus", "2-petrus", 3), ("1 Ioánnes", "1-johannes", 5), ("2 Ioánnes", "2-johannes", 1),
-    ("3 Ioánnes", "3-johannes", 1), ("Judas", "judas", 1), ("Openbaring", "openbaring", 22),
+    ("2 Tessalonicenzen", "2-tessalonicenzen", 3), ("1 Timótheos", "1-timoteus", 6),
+    ("2 Timótheos", "2-timoteus", 4), ("Títos", "titus", 3), ("Filémon", "filemon", 1),
+    ("Hebreeën", "hebreeen", 13), ("Iákobos", "jakobus", 5), ("1 Pétros", "1-petrus", 5),
+    ("2 Pétros", "2-petrus", 3), ("1 Ioánnes", "1-johannes", 5), ("2 Ioánnes", "2-johannes", 1),
+    ("3 Ioánnes", "3-johannes", 1), ("Ióudas", "judas", 1), ("Openbaring", "openbaring", 22),
 ]
 BOOKS = OT + NT
 # hoofdstukken die nog niet helemaal vertaald zijn: alleen daar staat "verzen 1–8" onder de titel
@@ -78,14 +78,16 @@ def parse(path):
     return parse_body(meta, lines[i + 1:], path)
 
 
-# Griekse boeknamen (keuze Marco 7 dec. 2026); de oude namen werken nog in 'boek:' en 'heading:'.
+# Griekse boeknamen (keuze Marco 7 dec. 2026; Timótheos en Filémon met de Griekse klemtoon); de oude namen werken nog in 'boek:' en 'heading:'.
 # De slugs (URL's) blijven dezelfde.
 ALIAS = {"Lukas": "Lóukas", "Lucas": "Lóukas", "Matteüs": "Matthaíos", "Mattheüs": "Matthaíos",
          "Marcus": "Márkos", "Markos": "Márkos", "Johannes": "Ioánnes", "Ioannes": "Ioánnes",
-         "Jakobus": "Iákobos", "Jacobus": "Iákobos", "Iakobos": "Iákobos"}
+         "Jakobus": "Iákobos", "Jacobus": "Iákobos", "Iakobos": "Iákobos",
+         "Petrus": "Pétros", "Judas": "Ióudas", "Timoteüs": "Timótheos", "Timotheüs": "Timótheos",
+         "Titus": "Títos", "Filemon": "Filémon"}
 for _k, _v in list(ALIAS.items()):
     for _n in "123":
-        if _v == "Ioánnes":
+        if _v in ("Ioánnes", "Pétros", "Timótheos"):
             ALIAS[f"{_n} {_k}"] = f"{_n} {_v}"
 
 

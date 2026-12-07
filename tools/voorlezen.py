@@ -33,6 +33,8 @@ UITSPRAAK = {
     "Ioannes": "Jo-annes",
     "Loukas": "Loekas",
     "Matthaios": "Mattaajos",
+    "Ioudas": "Joedas",
+    "Timotheos": "Timotte-os",
     "Allelouia": "Alleloeja",
     "Chousi": "Choesie",
     "Iemeni": "Jemenie",
