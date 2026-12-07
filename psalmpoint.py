@@ -1839,9 +1839,9 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
             toks.append((" ", " "))
         for s, rn in w:
             if s == MEDIANT:
-                toks.append(("o", '<span class="pause">&nbsp;*</span>'))
+                toks.append(("p", '<span class="pause">&nbsp;*</span>'))
             elif s in SYMS:
-                toks.append(("o", add(s, None, 1.4, "syl rest")
+                toks.append(("p", add(s, None, 1.4, "syl rest")
                              + f'<span class="pause">&nbsp;{s[-1]}</span></span>'))
             elif rn is not None:
                 if fresh:
@@ -1855,6 +1855,9 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                 for sub in syllabify(s):
                     toks.append(("r", (add(sub, [tenor_m], syllable_beats(sub)), sub)))
                     fresh = True
+    tail = []                                         # a closing * or † stays off the line
+    while toks and toks[-1][0] in ("p", " "):
+        tail.insert(0, toks.pop()[1])
     out, k, n = [], 0, len(toks)
     while k < n:
         if toks[k][0] != "r":
@@ -1875,7 +1878,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     last_real = get_last()
     if last_real >= 0:
         entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
-    return html_clef(st) + '<span class="ln">' + "".join(out) + "</span>", entries
+    return html_clef(st) + '<span class="ln">' + "".join(out) + "</span>" + "".join(tail), entries
 
 
 LIJN_CSS = """
