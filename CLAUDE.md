@@ -160,7 +160,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   **Weergave** op de meezing-pagina (Marco 7 dec.): alleen een schakelaar "Toon noten" (`#showNotes`, `bg_noten`
   in localStorage), standaard UIT = tekstweergave (`body.v-tekst`). Het menu "Meer", de Klemtonen-knop en Autoplay
   zijn weg (de autoplay-code in SING_JS blijft, maar zonder knop doet hij niets). In de tekstweergave staat een rood
-  `-` (`.sep`) op elke overgang recitatie <-> melodie (binnen een woord: ver-trouwen; tussen woorden: "die - Mij").
+  `|` (`.sep`) op elke overgang recitatie <-> melodie (binnen een woord: ver|trouwen; tussen woorden: "die | Mij"; Marco 7 dec.).
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Notatie met één lijn** (meezing-HTML, keuze Marco 7 dec.; `NOTATIE_LIJN`, uit met `NOTATIE=oud`; de PDF
   heeft nog de oude notatie): de lijn = de reciteertoon, boven de tekst, in de hele psalm op dezelfde afstand

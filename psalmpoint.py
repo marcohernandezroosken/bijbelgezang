@@ -1883,7 +1883,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
         while 0 <= i < len(kinds) and kinds[i] is None:
             i += d
         return kinds[i] if 0 <= i < len(kinds) else None
-    def turn(a, b):                                   # recitation <-> melody: a '-' in the text views
+    def turn(a, b):                                   # recitation <-> melody: a '|' in the text views
         return {a, b} == {"o", "r"}
     def look(i, d):                                   # next syllable (skipping spaces): None / mel?
         i += d
@@ -1896,13 +1896,13 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
             out.append('<span class="w">' + "".join(word) + "</span>"); word = []
             a_, b_ = look(i, -1), look(i, 1)
             if turn(kind_at(i, -1), kind_at(i, 1)):
-                out.append('<span class="sep">&nbsp;-</span>')
+                out.append('<span class="sep">&nbsp;|</span>')
             out.append('<span class="mel"> </span>' if (a_ and b_) else
                        '<span class="rc"> </span>' if (a_ is False and b_ is False) else " ")
             continue
         h, m = it
         if i and items[i - 1] is not None and turn(kinds[i - 1], kinds[i]):
-            word.append('<span class="sep">-</span>')      # the turn inside a word: ver-trouwen
+            word.append('<span class="sep">|</span>')      # the turn inside a word: ver|trouwen
         if not m:
             word.append(f'<span class="rc">{h}</span>'); continue
         cls = "mel"                                   # s0 / s1 = first / last syllable of a melody, with
