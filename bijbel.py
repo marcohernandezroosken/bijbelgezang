@@ -283,7 +283,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
 header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
 .toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
-.toplink a{color:var(--accent);text-decoration:none}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 .toplink a:hover{opacity:.7}
 h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
  border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
@@ -493,7 +493,7 @@ def render_index(chs):
                          f'<div class="grid">{"".join(cells)}</div></details>')
         if items:
             sections.append(f'<h2>{label}</h2>' + "".join(items))
-    body = f"""<header class="site"><h1>Septuaginta Voorleesbijbel</h1><p class="toplink"><a href="../index.html">Bijbelse gezangen</a></p></header>
+    body = f"""<header class="site"><h1>Septuaginta Voorleesbijbel</h1><p class="toplink">Zie ook: <a href="../index.html">Bijbelse gezangen</a></p></header>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek"></div>
 {"".join(sections)}
 <p class="empty" id="none" hidden>—</p>
