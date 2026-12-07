@@ -1648,7 +1648,10 @@ def html_syllable(syl, neume, st):
         return esc(syl)
     core = syl.strip(PUNCT) or syl
     i = syl.find(core)
-    return (esc(syl[:i]) + f'<span class="s">{esc(core)}{html_mark(neume, st)}</span>'
+    mw = ""                                       # 'één lijn': the syllable is at least as wide as its
+    if st.get("lijn"):                            # notes, so neighbouring groups (slurs) never overlap
+        mw = f' style="--mw:{((len(neume) - 1) * PITCH + 2 * HALF_W) * st["step"] + 0.14:.3f}em"'
+    return (esc(syl[:i]) + f'<span class="s"{mw}>{esc(core)}{html_mark(neume, st)}</span>'
             + esc(syl[i + len(core):]))
 
 
@@ -1973,7 +1976,7 @@ html[data-rec=stiplicht] .ln{background:radial-gradient(circle,rgba(73,73,75,.45
 html[data-rec=vaag] .ln{background:linear-gradient(rgba(73,73,75,.2),rgba(73,73,75,.2)) 0 var(--ly)/100% __LW__em no-repeat}
 html[data-rec=stip] .mel,html[data-rec=stiplicht] .mel,html[data-rec=vaag] .mel{background:linear-gradient(var(--note),var(--note)) 0 var(--ly)/100% __LW__em no-repeat,linear-gradient(var(--paper),var(--paper)) 0 calc(var(--ly) - .07em)/100% calc(__LW__em + .14em) no-repeat}
 html .half:not(.mh) .ln{background:none!important}
-html[data-rec=fade] .half.mh .ln{background:linear-gradient(rgba(73,73,75,var(--fa,.2)),rgba(73,73,75,var(--fa,.2))) 0 var(--ly)/100% __LW__em no-repeat}
+html[data-rec=fade] .half.mh .ln{background:linear-gradient(rgba(73,73,75,var(--fa,.7)),rgba(73,73,75,var(--fa,.7))) 0 var(--ly)/100% __LW__em no-repeat}
 html[data-rec=fade] .mel.s0{margin-left:-1.6em;padding-left:1.6em;background-image:linear-gradient(90deg,transparent,var(--note) 1.6em)}
 html[data-rec=fade] .mel.s1{margin-right:-1.6em;padding-right:1.6em;background-image:linear-gradient(90deg,var(--note) calc(100% - 1.6em),transparent)}
 html[data-rec=fade] .mel.s0.s1{background-image:linear-gradient(90deg,transparent,var(--note) 1.6em,var(--note) calc(100% - 1.6em),transparent)}
@@ -1985,6 +1988,7 @@ body.v-klem .clef,body.v-tekst .clef{display:none}
 .half{line-height:__LH__}
 body.v-klem .verse .half,body.v-tekst .verse .half{padding-top:0!important;margin-bottom:0!important;line-height:1.6!important}
 .sep{color:var(--accent)}
+body.v-noten .s{min-width:var(--mw,0);text-align:center}
 .lgx{position:absolute;background:var(--note);pointer-events:none;z-index:5}
 body.v-klem .lgx,body.v-tekst .lgx{display:none}
 body.v-klem .mel,body.v-tekst .mel,body.v-klem .ln,body.v-tekst .ln{background:none!important}
