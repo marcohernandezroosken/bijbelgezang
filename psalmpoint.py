@@ -1782,6 +1782,19 @@ def html_line_sing(words, st, meta, ctr):
     return " ".join(html), entries
 
 
+def html_whole(st):
+    """A whole note (4/4) on the reciting line: an open oval with a slanted hole."""
+    u = st["step"]
+    rx, ry = LONG * 1.45, SHORT * 1.35
+    x0, y1 = -rx - 0.1, ry + 0.1
+    inner = (f'<ellipse cx="0" cy="0" rx="{rx:.3f}" ry="{ry:.3f}"/>'
+             f'<ellipse cx="0" cy="0" rx="{rx * 0.48:.3f}" ry="{ry * 0.62:.3f}" '
+             f'transform="rotate(-55)" style="fill:var(--paper)"/>')
+    return (f'<svg class="whole" viewBox="{x0:.3f} {-y1:.3f} {-2 * x0:.3f} {2 * y1:.3f}" '
+            f'style="top:{-st["L"] - y1 * u:.3f}em;margin-left:{x0 * u:.3f}em;'
+            f'width:{-2 * x0 * u:.3f}em;height:{2 * y1 * u:.3f}em" aria-hidden="true">{inner}</svg>')
+
+
 def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     """Experiment 'één lijn': the reciting note is ONE line above the text (span.ln);
     recitation is drawn as one long note on that line (span.rec over the whole run,
@@ -1804,7 +1817,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                              + html_syllable(s, list(rn), st) + "</span>"))
             else:
                 for sub in syllabify(s):
-                    toks.append(("r", add(sub, [tenor_m], syllable_beats(sub)) + esc(sub) + "</span>"))
+                    toks.append(("r", (add(sub, [tenor_m], syllable_beats(sub)), sub)))
     out, k, n = [], 0, len(toks)
     while k < n:
         if toks[k][0] != "r":
@@ -1812,7 +1825,15 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
         j = k
         while j < n and (toks[j][0] == "r" or (toks[j][0] == " " and j + 1 < n and toks[j + 1][0] == "r")):
             j += 1
-        out.append('<span class="rec">' + "".join(t[1] for t in toks[k:j]) + "</span>")
+        parts = []
+        for m, t in enumerate(toks[k:j]):
+            if t[0] == " ":
+                parts.append(" ")
+            elif m == 0:                              # the reciting note: one whole note at the start
+                parts.append(t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span>')
+            else:
+                parts.append(t[1][0] + esc(t[1][1]) + "</span>")
+        out.append('<span class="rec">' + "".join(parts) + "</span>")
         k = j
     last_real = get_last()
     if last_real >= 0:
@@ -1823,7 +1844,6 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
 LIJN_CSS = """
 .ln,.rec{-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ln{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L))/100% __LW__em no-repeat}
-.rec{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) .08em calc(var(--lnD,0em) - var(--L) - __RB2__em)/calc(100% - .16em) __RB__em no-repeat;border-radius:0}
 .half{line-height:__LH__}
 .verse .half{padding-top:.1em}
 body.v-klem .half,body.v-tekst .half{padding-top:0}
@@ -1885,6 +1905,7 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .syl:hover{background:rgba(140,43,31,.09)}
 .syl.lit{background:rgba(140,43,31,.16);color:var(--accent)}
 .syl.lit .s svg{fill:var(--accent)}
+.syl.lit .s svg.whole ellipse+ellipse{fill:var(--paper)}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
 .acc{font-weight:700}
 .mov{font-style:italic}
