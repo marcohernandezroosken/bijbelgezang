@@ -1807,8 +1807,8 @@ def html_clef(st):
     st["clef_done"] = True
     k = CLEF_SIZE * (2 * VK * st["step"]) / 10       # em per VexFlow unit (CLEF_SIZE x a real staff space)
     x0, x1, y0, y1 = 24.97, 49.4, 0.8, 69.2          # the glyph's own outline: the line starts at x1
-    return (f'<span class="s clef" style="width:{(x1 - x0) * k:.3f}em">&#8203;'
-            f'<svg viewBox="{x0} {y0} {x1 - x0:.2f} {y1 - y0:.1f}" style="left:0;top:{-st["L"] - (44 - y0) * k:.3f}em;'
+    return (f'<span class="s clef">&#8203;'               # takes no width: hangs left of the line
+            f'<svg viewBox="{x0} {y0} {x1 - x0:.2f} {y1 - y0:.1f}" style="left:auto;right:0;top:{-st["L"] - (44 - y0) * k:.3f}em;'
             f'width:{(x1 - x0) * k:.3f}em;height:{(y1 - y0) * k:.3f}em" aria-hidden="true">'
             f'<path d="{G_CLEF}"/></svg></span>')
 
@@ -1858,37 +1858,35 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     tail = []                                         # a closing * or † stays off the line
     while toks and toks[-1][0] in ("p", " "):
         tail.insert(0, toks.pop()[1])
-    out, k, n = [], 0, len(toks)
-    while k < n:
-        if toks[k][0] != "r":
-            out.append(toks[k][1]); k += 1; continue
-        j = k
-        while j < n and (toks[j][0] == "r" or (toks[j][0] == " " and j + 1 < n and toks[j + 1][0] == "r")):
-            j += 1
-        parts = []
-        for m, t in enumerate(toks[k:j]):
-            if t[0] == " ":
-                parts.append(" ")
-            elif m == 0:                              # the reciting note: one whole note at the start
-                parts.append(t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span>')
+    out, word, prev = [], [], None                    # words stay unbroken (span.w, nowrap)
+    for t in toks:
+        if t[0] == " ":
+            out.append('<span class="w">' + "".join(word) + "</span>"); word = []
+            continue
+        if t[0] == "r":
+            if prev != "r":                           # the reciting note: one whole note at the start
+                word.append(t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span>')
             else:
-                parts.append(t[1][0] + esc(t[1][1]) + "</span>")
-        out.append('<span class="rec">' + "".join(parts) + "</span>")
-        k = j
+                word.append(t[1][0] + esc(t[1][1]) + "</span>")
+        else:
+            word.append(t[1])
+        prev = t[0]                                   # after a pause (†) the whole note comes again
+    if word:
+        out.append('<span class="w">' + "".join(word) + "</span>")
+    if tail:
+        tail = ['<span class="w">' + "".join(x for x in tail if x != " ") + "</span>"]
     last_real = get_last()
     if last_real >= 0:
         entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
-    return html_clef(st) + '<span class="ln">' + "".join(out) + "</span>" + "".join(tail), entries
+    return html_clef(st) + '<span class="ln">' + " ".join(out) + "</span>" + "".join(tail), entries
 
 
 LIJN_CSS = """
 .ln,.rec{-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ln{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L) - __LW2__em)/100% __LW__em no-repeat}
-.ln{padding-left:.2em}
 .verse .half.hasclef{padding-top:1.1em}
 body.v-klem .clef,body.v-tekst .clef{display:none}
 .half{line-height:__LH__}
-.verse .half{padding-top:.1em}
 body.v-klem .half,body.v-tekst .half{padding-top:0}
 body.v-klem .ln,body.v-klem .rec,body.v-tekst .ln,body.v-tekst .rec{background:none}
 """
@@ -2190,7 +2188,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                         if rn:
                             _, bb = neume_geometry(list(rn), True)
                             hu, hd = max(hu, bb[3] * u), max(hd, -bb[1] * u)
-                st["L"] = 0.16 + hd
+                st["L"] = 0.12 + hd
                 sty = f' style="--L:{st["L"]:.3f}em"'
             first_clef = st.get("lijn") and not st.get("clef_done")
             html, entries = html_line_sing(words, st, meta, ctr)
