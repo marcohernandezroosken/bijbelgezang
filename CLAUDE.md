@@ -161,13 +161,17 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   ("Meer"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Notatie met één lijn** (meezing-HTML, keuze Marco 7 dec.; `NOTATIE_LIJN`, uit met `NOTATIE=oud`; de PDF
-  heeft nog de oude notatie): boven elke regel één lijn = de reciteertoon (`span.ln`, CSS-achtergrond, hoogte
-  per regel via `--L`, uitgelijnd door `LIJN_JS`). De recitatie = één hele noot (`html_whole`) op de eerste
-  gereciteerde lettergreep; elke formulenoot (ook op de reciteertoon) is een kop op/boven/onder de lijn. Hulplijnen
-  (`neume_geometry(..., skip_tenor=True)`) alleen op ±2, ±4..., binnen één groep doorgetrokken van eerste tot laatste
-  noot die hem raakt, nooit over lettergrepen heen; geen hulplijn op de reciteertoon. Hoofdlijn en hulplijnen even
-  dik (`LINE_W_LIJN`). G-sleutel (VexFlow-glyph, `G_CLEF`, `CLEF_SIZE`) alleen aan het begin van het gezang; de lijn
-  begint precies aan zijn rechterkant. De lijn eindigt bij de tekst: een afsluitend † of * staat erbuiten.
+  heeft nog de oude notatie): de lijn = de reciteertoon, boven de tekst, in de hele psalm op dezelfde afstand
+  (`st["L"]`, net genoeg voor de laagste noot; uitgelijnd door `LIJN_JS`). De lijn staat ALLEEN onder de melodieën
+  (`span.mel`: intonatie/mediatie/slot, van eerste tot laatste noot) en aan het begin van elke regel, waar de
+  reciteertoon als hele noot (`html_whole`) staat; tijdens de recitatie geen lijn: de lijn faadt in/uit (`.mel.s0`/`.s1`,
+  `html[data-rec=fade]`; andere geteste varianten stip/stiplicht/vaag staan nog in de CSS). Elke formulenoot (ook op
+  de reciteertoon) is een kop op/boven/onder de lijn. Hulplijnen (`neume_geometry(..., skip_tenor=True)`) alleen op
+  ±2, ±4..., binnen één groep doorgetrokken, nooit over lettergrepen heen. Hoofdlijn en hulplijnen even dik
+  (`LINE_W_LIJN`). G-sleutel (VexFlow-glyph, `G_CLEF`, `CLEF_SIZE`) alleen aan het begin van het gezang, hangt links
+  (neemt geen breedte); de lijn begint aan zijn rechterkant. Woorden blijven heel (`span.w`, nowrap); een afsluitend
+  † of * staat buiten de lijn. Regels met noten krijgen ruimte via `.half.mh` (`--LH`, `--PT`), binnen een vers
+  0,45em extra zodat de lijn bij de tekst eronder hoort; regels zonder noten gewone regelafstand.
 - **Meezing-speler** (`SING_JS`/`SING_CSS`): tonen worden steeds ~8 s vooruit ingepland
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange
   psalm (104) startte anders duizenden oscillatoren en bleef op mobiel stil. Bediening wordt *sticky* zodra er afgespeeld is (`.sing.on`; daarvoor scrollt de balk gewoon mee met de pagina);
