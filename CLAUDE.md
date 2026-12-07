@@ -148,7 +148,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Timing** (`html_line_sing`): recitatie via `syllable_beats` (medeklinker-gewogen,
   basis 0,55 — medeklinkerrijke lettergrepen als "bloedverwant" duren langer); gemarkeerde
   noot = 1,0 tel per noot (podatus dus 2 tellen); slothoud = 2,6 (enkel) / 3,4 (podatus);
-  ademhaling na elke regel = 2,2 tel; rust bij een †-teken = 1,4 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
+  ademhaling na elke regel = 2,2 tel; de eerste klemtoon in de recitatie aan het begin van een regel (niet als de regel met de intonatie begint) duurt ×1,7 (min. 0,9 tel; `OPSTART`, `opstart_klemtoon` met klemtoonregels uit tools/palmer.py), zodat de zanger kan opstarten (Marco 7 dec.); rust bij een †-teken = 1,4 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
   niet vóór een ademhaling; nog steeds losse tonen per noot (geen glijdende oscillator). Recitatie op de reciteertoon
   klinkt als één doorlopende toon; een herhaalde noot in de formule (mediatie/slot, `=`; entry-veld 3 = `pointed`)
   wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals

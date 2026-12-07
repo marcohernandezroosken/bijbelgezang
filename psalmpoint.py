@@ -1755,6 +1755,38 @@ def syllabify(piece):
     return [s for s in syls if s]
 
 
+OPSTART = 1.7                                      # eerste klemtoon van een regel iets langer (Marco 7 dec.)
+
+
+def opstart_klemtoon(words):
+    """(woord-index, lettergreep-index binnen syllabify) van de eerste beklemtoonde lettergreep
+    in de recitatie aan het begin van een regel, zodat de zanger kan opstarten; None als de regel
+    met noten begint (intonatie) of geen sterk woord heeft vóór de formule."""
+    try:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+        import palmer
+    except Exception:
+        return None
+    for wi, w in enumerate(words):
+        if any(rn is not None for s, rn in w):
+            return None                               # intonatie of formule bereikt
+        if all(s in SYMS or s == MEDIANT for s, rn in w):
+            continue
+        text = "".join(s for s, rn in w if not (s in SYMS or s == MEDIANT))
+        _, core, _ = palmer.kern(text)
+        sy = palmer.lettergrepen(core)
+        k = palmer.klemtoon(core, sy) if sy else None
+        if k is None:
+            continue
+        subs = [x for s, rn in w if not (s in SYMS or s == MEDIANT) for x in syllabify(s)]
+        if not subs:
+            continue
+        if len(subs) != len(sy):                      # andere lettergreepgrens: evenredig schatten
+            k = min(len(subs) - 1, round(k * len(subs) / len(sy)))
+        return wi, k
+    return None
+
+
 def html_line_sing(words, st, meta, ctr):
     """-> (html, entries). Every syllable is a highlightable <span class="syl">; entries
     are [elementIndex, pitches_or_null, beats]. Reciting text is split into syllables
@@ -1835,7 +1867,9 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     toks = []                                         # (kind, html): r = recited, o = other, " " = space
     st["seg"] = st.get("seg", 0) + 1                  # a segment = one run of formula notes (ledger lines join)
     fresh = False
+    opstart = opstart_klemtoon(words)
     for wi, w in enumerate(words):
+        nsub = [0]
         if wi:
             toks.append((" ", " "))
         for s, rn in w:
@@ -1854,7 +1888,11 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                              + html_syllable(s, list(rn), st) + "</span>"))
             else:
                 for sub in syllabify(s):
-                    toks.append(("r", (add(sub, [tenor_m], syllable_beats(sub)), sub)))
+                    b = syllable_beats(sub)
+                    if opstart and opstart[0] == wi and opstart[1] == nsub[0]:
+                        b = max(b * OPSTART, 0.9)
+                    nsub[0] += 1
+                    toks.append(("r", (add(sub, [tenor_m], b), sub)))
                     fresh = True
     tail = []                                         # a closing * or † stays off the line
     while toks and toks[-1][0] in ("p", " "):
