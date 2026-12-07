@@ -1861,12 +1861,13 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     # experiment: the line only under the melodies (formula notes); the reciting note is shown
     # once, as a whole note at the start of the song, and recitation has no line at all
     items = []                                        # (html, is_mel) per syllable, None = space
+    whole_here = False                                # the reciting note: a whole note at the start of every line
     for t in toks:
         if t[0] == " ":
             items.append(None)
         elif t[0] == "r":
-            if not st.get("whole_done"):
-                st["whole_done"] = True
+            if not whole_here:
+                whole_here = True
                 items.append((t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span>', "first"))
             else:
                 items.append((t[1][0] + esc(t[1][1]) + "</span>", False))
