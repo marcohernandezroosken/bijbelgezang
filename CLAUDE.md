@@ -154,7 +154,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
 - **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
-  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`, alleen in de notenweergave).
+  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`, in alle weergaven).
   Cursief (`.slur`) alleen voor een lettergreep met meer noten (slur/podatus), keuze Marco 7 dec.; de oude
   `.mov` (alle formulelettergrepen cursief) geldt alleen nog voor de PDF/oude notatie.
   **Weergave** op de meezing-pagina (Marco 7 dec.): alleen een schakelaar "Toon noten" (`#showNotes`, `bg_noten`

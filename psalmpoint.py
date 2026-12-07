@@ -2023,7 +2023,7 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .view button+button{border-left:1px solid var(--note)}
 .view button[aria-pressed="true"]{background:var(--note);color:var(--paper)}
 body.v-klem .s svg,body.v-klem .num,body.v-tekst .s svg,body.v-tekst .num{display:none}
-body.v-tekst .acc{font-weight:inherit}
+
 body.v-tekst .mov{font-style:inherit}
 body.v-klem .half,body.v-tekst .half{line-height:1.6}
 """
