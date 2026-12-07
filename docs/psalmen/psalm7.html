@@ -237,11 +237,11 @@ h();if(document.fonts)document.fonts.ready.then(h);addEventListener('resize',h);
  try{ var t0=localStorage.getItem("bg_tempo");               // bewaarde voorkeuren terugzetten
    if(t0!==null && tempo) tempo.value=t0;
    var p0=localStorage.getItem("bg_pitch");                  // verschuiving -4..+4 (per psalm passend)
-   if(p0!==null && sel){ var ix=(+p0)+4; if(ix>=0 && ix<sel.options.length) sel.selectedIndex=ix; }
+   if(sel){ var ix=(p0!==null ? +p0 : -2)+4; if(ix>=0 && ix<sel.options.length) sel.selectedIndex=ix; }   // nieuwe bezoekers: -2
    if(autoChk) autoChk.checked = localStorage.getItem("bg_autoplay")==="1";   // standaard uit
  }catch(e){}
  showTempo();
- function slotLen(){ return 0.47*Math.pow(1.08, 4-(+tempo.value)); }    // 1=traag .. 7=snel; factor 1,08 per stap, 4 = als vroeger
+ function slotLen(){ return 0.47*Math.pow(1.08, 5-(+tempo.value)); }    // 1=traag .. 7=snel; factor 1,08 per stap, 4 = vroegere 3 (Marco 7 dec.)
  function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
  var IC_PLAY='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>',
      IC_PAUSE='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/></svg>';
