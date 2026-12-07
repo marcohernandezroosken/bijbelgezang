@@ -127,6 +127,7 @@ LINE_OVER = 0.75                       # ledger line overhang
 LINE_W, SLUR_W = 0.2, 0.22
 SLUR_GAP, SLUR_BULGE = 0.2, 0.9
 VK = 0.72                              # vertical compression of the pitch steps
+NOTATIE_LIJN = os.environ.get("NOTATIE", "lijn") == "lijn"   # experiment: één reciteerlijn boven de tekst
 
 
 def neume_geometry(steps, on_line):
@@ -1593,7 +1594,10 @@ def html_neume(neume, st):
     shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"])
     u = st["step"]                              # em per step
     below = min(neume) < 0
-    top = (1 + st["gap_b"] - y1 * u) if below else (-st["gap_a"] - y1 * u)
+    if st.get("lijn"):                          # experiment: all notes above the text, around ONE line
+        top = -st["L"] - y1 * u
+    else:
+        top = (1 + st["gap_b"] - y1 * u) if below else (-st["gap_a"] - y1 * u)
     inner = []
     for sh in shapes:
         if sh[0] == "line":
@@ -1753,6 +1757,8 @@ def html_line_sing(words, st, meta, ctr):
             last_real = len(entries) - 1
         return f'<span class="{cls}" data-i="{ei}">'
 
+    if st.get("lijn"):
+        return _html_line_lijn(words, st, meta, add, entries, tenor_m, lambda: last_real)
     for w in words:
         inner = []
         for s, rn in w:                               # rn = raw neume (kept even if tenor-pitch)
@@ -1774,6 +1780,60 @@ def html_line_sing(words, st, meta, ctr):
     if last_real >= 0:                                # hold the line's last syllable (cadence)
         entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
     return " ".join(html), entries
+
+
+def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
+    """Experiment 'één lijn': the reciting note is ONE line above the text (span.ln);
+    recitation is drawn as one long note on that line (span.rec over the whole run,
+    spaces included), every formula note is an oval on / above / below the line with
+    short ledger lines -- also a formula note on the reciting note itself."""
+    toks = []                                         # (kind, html): r = recited, o = other, " " = space
+    for wi, w in enumerate(words):
+        if wi:
+            toks.append((" ", " "))
+        for s, rn in w:
+            if s == MEDIANT:
+                toks.append(("o", '<span class="pause">&nbsp;*</span>'))
+            elif s in SYMS:
+                toks.append(("o", add(s, None, 1.4, "syl rest")
+                             + f'<span class="pause">&nbsp;{s[-1]}</span></span>'))
+            elif rn is not None:
+                toks.append(("o", add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),
+                                      "syl acc" if isinstance(s, Acc) else
+                                      "syl mov" if isinstance(s, Mov) else "syl", 1)
+                             + html_syllable(s, list(rn), st) + "</span>"))
+            else:
+                for sub in syllabify(s):
+                    toks.append(("r", add(sub, [tenor_m], syllable_beats(sub)) + esc(sub) + "</span>"))
+    out, k, n = [], 0, len(toks)
+    while k < n:
+        if toks[k][0] != "r":
+            out.append(toks[k][1]); k += 1; continue
+        j = k
+        while j < n and (toks[j][0] == "r" or (toks[j][0] == " " and j + 1 < n and toks[j + 1][0] == "r")):
+            j += 1
+        out.append('<span class="rec">' + "".join(t[1] for t in toks[k:j]) + "</span>")
+        k = j
+    last_real = get_last()
+    if last_real >= 0:
+        entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
+    return '<span class="ln">' + "".join(out) + "</span>", entries
+
+
+LIJN_CSS = """
+.ln,.rec{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ln{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L))/100% __LW__em no-repeat}
+.rec{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) .08em calc(var(--lnD,0em) - var(--L) - __RB2__em)/calc(100% - .16em) __RB__em no-repeat;border-radius:0}
+.half{line-height:__LH__}
+.verse .half{padding-top:.1em}
+body.v-klem .half,body.v-tekst .half{padding-top:0}
+body.v-klem .ln,body.v-klem .rec,body.v-tekst .ln,body.v-tekst .rec{background:none}
+"""
+
+LIJN_JS = """<script>(function(){function f(){var l=document.querySelector('.ln'),s=document.querySelector('.ln .syl');if(!l||!s)return;
+var fs=parseFloat(getComputedStyle(l).fontSize),cs=document.createElement('span');cs.className='s';cs.textContent='x';s.parentNode.insertBefore(cs,s);
+var y=(cs.getBoundingClientRect().top-l.getClientRects()[0].top)/fs;cs.remove();document.documentElement.style.setProperty('--lnD',y.toFixed(3)+'em');}
+f();if(document.fonts)document.fonts.ready.then(f);addEventListener('resize',f);})();</script>"""
 
 
 def site_footer():
@@ -1983,7 +2043,17 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
           "gap_a": -0.04, "gap_b": 0.02}
     u = st["step"]
     up = down = 0.0
-    for nm in all_neumes(meta, verses):
+    if NOTATIE_LIJN and mode != "numbers":
+        st["lijn"], st["on_line"] = True, True          # the line IS the reciting note
+        for nm in all_neumes(meta, verses):
+            _, bb = neume_geometry(nm, True)
+            up, down = max(up, bb[3] * u), max(down, -bb[1] * u)
+        down = max(down, SHORT * u)
+        st["L"] = 0.16 + down                          # text top -> line, in em (per line: see below)
+        lh = 1 + st["L"] + up + 0.15
+        lp = st["L"] + up + 0.1
+        rb = 2 * SHORT * u * 0.45                     # the long note: a bit thinner than a note head
+    for nm in all_neumes(meta, verses) if not st.get("lijn") else []:
         if mode == "numbers":
             ext = 0.55
             up, down = (up, max(down, ext)) if min(nm) < 0 else (max(up, ext), down)
@@ -1993,9 +2063,14 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
             down = max(down, st["gap_b"] - bb[1] * u)
         else:
             up = max(up, st["gap_a"] + bb[3] * u)
-    lh = max(1.3, 1 + up + down + 0.08)
+    if not st.get("lijn"):
+        lh = max(1.3, 1 + up + down + 0.08)
     css = (CSS.replace("__ACCENT__", ACCENT_HEX).replace("__NOTE__", NOTE_HEX)
            .replace("__LH__", f"{lh:.3f}").replace("__VGAP__", f"{verse_gap_em:g}") + SING_CSS)
+    if st.get("lijn"):
+        css += (LIJN_CSS.replace("__LP__", f"{lp:.3f}").replace("__LW__", f"{LINE_W * u:.3f}")
+                .replace("__RB2__", f"{rb / 2:.3f}").replace("__RB__", f"{rb:.3f}")
+                .replace("__LH__", f"{lh:.3f}"))
 
     kind = f"{meta['label']} {meta['chapter']}".strip().upper()
     top = []
@@ -2041,10 +2116,20 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         for k, words in enumerate(disp):
             cls = "half" + (f" ind{levels[k]}" if levels[k] else "")
             num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
+            sty = ""
+            if st.get("lijn"):                     # per line: the line sits just above its own notes
+                hu = hd = SHORT * u
+                for w in words:
+                    for _s, rn in w:
+                        if rn:
+                            _, bb = neume_geometry(list(rn), True)
+                            hu, hd = max(hu, bb[3] * u), max(hd, -bb[1] * u)
+                st["L"] = 0.16 + hd
+                sty = f' style="--L:{st["L"]:.3f}em"'
             html, entries = html_line_sing(words, st, meta, ctr)
             seq.extend(entries)
             seq.append([-1, None, 2.2])            # a breath at the end of each line
-            halves.append(f'<span class="{cls}">{num}{html}</span>')
+            halves.append(f'<span class="{cls}"{sty}>{num}{html}</span>')
         vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
         for rb in v.get("rubrics", []):
@@ -2055,6 +2140,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
+           + (LIJN_JS if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
