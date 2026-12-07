@@ -9,13 +9,13 @@ transpose:     G
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
-2. O Heer, Mijn God, * op U heb Ik |ge|hoopt;
+2. O Heer, Mijn God, op U heb Ik |ge|hoopt;
    red Mij van allen die Mij vervolgen, |en |ver|los |Mij,
 
 3. zodat hij Mijn ziel niet grijpt als |een |leeuw,
    terwijl er niemand is om Mij los te kopen |of |te |red|den.
 
-4. O Heer, Mijn God, * als Ik dit ge|daan |heb;
+4. O Heer, Mijn God, als Ik dit ge|daan |heb;
    als er onrechtvaardigheid |in |Mijn |han|den =is;
 
 5. als Ik hem vergolden heb, die Mij kwaad vergol|den |heeft,
@@ -49,7 +49,7 @@ transpose:     G
    Zijn pijlen heeft Hij gesmeed |voor |de |bran|den=den.
 
 15. Zie, hij was in barensnood met onrechtvaar|dig|heid;
-   hij heeft zwoegen verkregen † en heeft wetteloos|heid |ge|baard.
+   hij heeft zwoegen verkregen en heeft wetteloos|heid |ge|baard.
 
 16. Hij groef een kuil en holde |het |uit,
    en zal vallen in het gat dat |hij |ge|maakt |heeft.
