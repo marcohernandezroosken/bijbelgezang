@@ -1849,8 +1849,8 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                     st["seg"] += 1
                     fresh = False
                 toks.append(("o", add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),
-                                      "syl acc" if isinstance(s, Acc) else
-                                      "syl mov" if isinstance(s, Mov) else "syl", 1)
+                                      ("syl acc" if isinstance(s, Acc) else "syl")
+                                      + (" slur" if len(rn) > 1 else ""), 1)
                              + html_syllable(s, list(rn), st) + "</span>"))
             else:
                 for sub in syllabify(s):
@@ -1877,6 +1877,14 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
         else:
             items.append((t[1], False))
     flags = [it[1] if it else None for it in items]
+    kinds = [None if t[0] == " " else t[0] for t in toks]   # o = melody, r = recitation, p = pause
+    def kind_at(i, d):                                # next syllable kind (skipping spaces)
+        i += d
+        while 0 <= i < len(kinds) and kinds[i] is None:
+            i += d
+        return kinds[i] if 0 <= i < len(kinds) else None
+    def turn(a, b):                                   # recitation <-> melody: a '-' in the text views
+        return {a, b} == {"o", "r"}
     def look(i, d):                                   # next syllable (skipping spaces): None / mel?
         i += d
         while 0 <= i < len(flags) and flags[i] is None:
@@ -1887,10 +1895,14 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
         if it is None:
             out.append('<span class="w">' + "".join(word) + "</span>"); word = []
             a_, b_ = look(i, -1), look(i, 1)
+            if turn(kind_at(i, -1), kind_at(i, 1)):
+                out.append('<span class="sep">&nbsp;-</span>')
             out.append('<span class="mel"> </span>' if (a_ and b_) else
                        '<span class="rc"> </span>' if (a_ is False and b_ is False) else " ")
             continue
         h, m = it
+        if i and items[i - 1] is not None and turn(kinds[i - 1], kinds[i]):
+            word.append('<span class="sep">-</span>')      # the turn inside a word: ver-trouwen
         if not m:
             word.append(f'<span class="rc">{h}</span>'); continue
         cls = "mel"                                   # s0 / s1 = first / last syllable of a melody, with
@@ -1930,7 +1942,9 @@ html[data-rec=fade] .mel.s0.s1{background-image:linear-gradient(90deg,transparen
 .verse .half.hasclef{padding-top:1.1em}
 body.v-klem .clef,body.v-tekst .clef{display:none}
 .half{line-height:__LH__}
-body.v-klem .half,body.v-tekst .half{padding-top:0}
+body.v-klem .verse .half,body.v-tekst .verse .half{padding-top:0!important;margin-bottom:0!important;line-height:1.6!important}
+.sep{display:none}
+body.v-klem .sep,body.v-tekst .sep{display:inline;color:var(--accent)}
 body.v-klem .mel,body.v-tekst .mel,body.v-klem .ln,body.v-tekst .ln{background:none!important}
 body.v-klem .half,body.v-tekst .half{padding-top:0}
 """
@@ -1996,6 +2010,14 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
 .acc{font-weight:700}
 .mov{font-style:italic}
+.slur{font-style:italic}
+.toggle{display:inline-flex;align-items:center;gap:.45em;font-size:.8em;color:var(--note);cursor:pointer;user-select:none}
+.toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.toggle .sw{position:relative;width:2.1em;height:1.2em;border-radius:999px;background:#cfc9bf;transition:background .15s}
+.toggle .sw::after{content:"";position:absolute;top:.15em;left:.15em;width:.9em;height:.9em;border-radius:50%;background:var(--paper);transition:transform .15s;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.toggle input:checked+.sw{background:var(--accent)}
+.toggle input:checked+.sw::after{transform:translateX(.9em)}
+.toggle input:focus-visible+.sw{outline:2px solid var(--accent);outline-offset:2px}
 .view{display:inline-flex;border:1px solid var(--note);border-radius:999px;overflow:hidden;font-size:.8em}
 .view button{font:inherit;color:var(--note);background:transparent;border:0;padding:.25em .75em;cursor:pointer}
 .view button+button{border-left:1px solid var(--note)}
@@ -2108,14 +2130,13 @@ SING_JS = """(function(){
   }).catch(function(){ location.href=href; }); }
  if(!window.__bgPop){ window.__bgPop=true;                   // terug-knop na autoplay: echte pagina
   window.addEventListener("popstate", function(){ location.reload(); }); }
- var views=Array.prototype.slice.call(document.querySelectorAll(".view button"));
- function setView(v){ document.body.classList.remove("v-noten","v-klem","v-tekst");   // noten / klemtonen / tekst
-   document.body.classList.add("v-"+v);
-   views.forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-v")===v ? "true" : "false"); }); }
- var v0="noten"; try{ var vs=localStorage.getItem("bg_view"); if(vs==="klem"||vs==="tekst") v0=vs; }catch(e){}
+ var notesChk=document.getElementById("showNotes");          // "Toon noten": aan = noten, uit = tekst (standaard)
+ function setView(v){ document.body.classList.remove("v-noten","v-klem","v-tekst");
+   document.body.classList.add("v-"+v); if(notesChk) notesChk.checked=(v==="noten"); }
+ var v0="tekst"; try{ if(localStorage.getItem("bg_noten")==="1") v0="noten"; }catch(e){}
  setView(v0);
- views.forEach(function(b){ b.addEventListener("click", function(){ var v=b.getAttribute("data-v");
-   setView(v); save("bg_view", v); }); });
+ if(notesChk) notesChk.addEventListener("change", function(){ setView(notesChk.checked ? "noten" : "tekst");
+   save("bg_noten", notesChk.checked ? "1" : "0"); });
  els.forEach(function(node, ix){ node.addEventListener("click", function(){   // click a word to jump
    var k=elToSeq[ix]; if(k===undefined) return; curIdx=k;
    if(playing){ playFrom(k); } else { litNow(ix); label(); } }); });
@@ -2204,14 +2225,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
                 + '</datalist>'
                 '<output id="tempoVal">4 / 7</output></label>'
-                '<details class="more"><summary>Meer</summary><span class="more-in">'
-                '<span class="view" role="group" aria-label="Weergave">'
-                '<button type="button" data-v="noten" aria-pressed="true">Noten</button>'
-                '<button type="button" data-v="klem" aria-pressed="false">Klemtonen</button>'
-                '<button type="button" data-v="tekst" aria-pressed="false">Tekst</button>'
-                '</span>'
-                '<label class="auto" title="Na het einde automatisch verder met het volgende gezang">'
-                '<input id="autoplay" type="checkbox"> Autoplay</label></span></details></div>')
+                '<label class="toggle"><input id="showNotes" type="checkbox" role="switch">'   # standaard uit (Marco 7 dec.)
+                '<span class="sw" aria-hidden="true"></span>Toon noten</label></div>')
     if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
         body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')
     if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein

@@ -154,12 +154,13 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
 - **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
-  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`); elke andere lettergreep
-  van intonatie, mediatie of slot (ook op `=`) wordt `Mov`: cursief (`.mov`; keuze Marco 6 dec., eerder alleen verspringende noten). Weergave-
-  schakelaar op de meezing-pagina: Noten / Klemtonen (noten verborgen, vet blijft) / Tekst;
-  bewaard als `bg_view` in localStorage. Weergave en Autoplay zitten in een uitklapper `<details class="more">`
-  ("Meer"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
-- **Liggende telefoon**: `@media (orientation:landscape) and (max-height:500px)` zet de body op max. 17px (anders gaf `1.5vw` daar 21px; Marco 7 dec.), in psalmpoint.py, bijbel.py en build.py.
+  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`, alleen in de notenweergave).
+  Cursief (`.slur`) alleen voor een lettergreep met meer noten (slur/podatus), keuze Marco 7 dec.; de oude
+  `.mov` (alle formulelettergrepen cursief) geldt alleen nog voor de PDF/oude notatie.
+  **Weergave** op de meezing-pagina (Marco 7 dec.): alleen een schakelaar "Toon noten" (`#showNotes`, `bg_noten`
+  in localStorage), standaard UIT = tekstweergave (`body.v-tekst`). Het menu "Meer", de Klemtonen-knop en Autoplay
+  zijn weg (de autoplay-code in SING_JS blijft, maar zonder knop doet hij niets). In de tekstweergave staat een rood
+  `-` (`.sep`) op elke overgang recitatie <-> melodie (binnen een woord: ver-trouwen; tussen woorden: "die - Mij").
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Notatie met één lijn** (meezing-HTML, keuze Marco 7 dec.; `NOTATIE_LIJN`, uit met `NOTATIE=oud`; de PDF
   heeft nog de oude notatie): de lijn = de reciteertoon, boven de tekst, in de hele psalm op dezelfde afstand
