@@ -1943,8 +1943,7 @@ html[data-rec=fade] .mel.s0.s1{background-image:linear-gradient(90deg,transparen
 body.v-klem .clef,body.v-tekst .clef{display:none}
 .half{line-height:__LH__}
 body.v-klem .verse .half,body.v-tekst .verse .half{padding-top:0!important;margin-bottom:0!important;line-height:1.6!important}
-.sep{display:none}
-body.v-klem .sep,body.v-tekst .sep{display:inline;color:var(--accent)}
+.sep{color:var(--accent)}
 body.v-klem .mel,body.v-tekst .mel,body.v-klem .ln,body.v-tekst .ln{background:none!important}
 body.v-klem .half,body.v-tekst .half{padding-top:0}
 """
