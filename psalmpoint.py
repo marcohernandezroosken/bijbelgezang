@@ -1935,14 +1935,14 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
         if it is None:
             out.append('<span class="w">' + "".join(word) + "</span>"); word = []
             a_, b_ = look(i, -1), look(i, 1)
-            if turn(kind_at(i, -1), kind_at(i, 1)):
-                out.append('<span class="sep">&nbsp;|</span>')
+            if turn(kind_at(i, -1), kind_at(i, 1)):          # between a melody and the whole note: the line runs on
+                out.append(f'<span class="sep{" mel" if (a_ and b_) else ""}">&nbsp;|</span>')
             out.append('<span class="mel"> </span>' if (a_ and b_) else
                        '<span class="rc"> </span>' if (a_ is False and b_ is False) else " ")
             continue
         h, m = it
         if i and items[i - 1] is not None and turn(kinds[i - 1], kinds[i]):
-            word.append('<span class="sep">|</span>')      # the turn inside a word: ver|trouwen
+            word.append(f'<span class="sep{" mel" if (flags[i - 1] and m) else ""}">|</span>')      # the turn inside a word: ver|trouwen
         if not m:
             word.append(f'<span class="rc">{h}</span>'); continue
         cls = "mel"                                   # s0 / s1 = first / last syllable of a melody, with
