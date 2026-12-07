@@ -11,6 +11,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);
  font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
  font-size:clamp(16px,1.3vw+11px,20px);line-height:1.5}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
 .wrap{max-width:52em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
 header.site{text-align:center;margin:0 0 1.8em}
 header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}

@@ -159,6 +159,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   schakelaar op de meezing-pagina: Noten / Klemtonen (noten verborgen, vet blijft) / Tekst;
   bewaard als `bg_view` in localStorage. Weergave en Autoplay zitten in een uitklapper `<details class="more">`
   ("Meer"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
+- **Liggende telefoon**: `@media (orientation:landscape) and (max-height:500px)` zet de body op max. 17px (anders gaf `1.5vw` daar 21px; Marco 7 dec.), in psalmpoint.py, bijbel.py en build.py.
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
 - **Notatie met één lijn** (meezing-HTML, keuze Marco 7 dec.; `NOTATIE_LIJN`, uit met `NOTATIE=oud`; de PDF
   heeft nog de oude notatie): de lijn = de reciteertoon, boven de tekst, in de hele psalm op dezelfde afstand

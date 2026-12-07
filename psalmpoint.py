@@ -1594,6 +1594,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .num{position:absolute;left:50%;transform:translateX(-50%);font-size:.5em;line-height:1}
 .num.u{top:-.55em}.num.d{top:1.35em}
 @media print{body{background:#fff}.psalm{padding:0}}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
 """
 
 
