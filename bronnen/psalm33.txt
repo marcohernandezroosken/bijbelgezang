@@ -1,14 +1,14 @@
 label:         Psalm
 chapter:       33 (34)
 psalmtitle:    Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
-heading:       Ik zal de Heer zegenen te allen tijde
+heading:       Ik zal de Heer zegenen altijd
 toon:          V.2
 pointering:    palmer
 transpose:     G
 
 # Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
-2. Ik zal de Heer zegenen te allen |tij|de;
+2. Ik zal de Heer zegenen |al|tijd;
    Zijn lof zal voortdurend |in |Mijn |mond |zijn.
 
 3. Mijn ziel zal zich beroemen in de |Heer;
