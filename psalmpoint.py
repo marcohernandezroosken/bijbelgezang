@@ -128,6 +128,7 @@ LINE_W, SLUR_W = 0.2, 0.22
 LINE_W_LIJN = 0.32                     # experiment 'één lijn': hoofdlijn en hulplijnen even dik
 SLUR_GAP, SLUR_BULGE = 0.2, 0.9
 VK = 0.72                              # vertical compression of the pitch steps
+VK_LIJN = float(os.environ.get("VK_LIJN", "0.9"))   # idem in de notatie met één lijn (iets ruimer, Marco 7 dec.)
 NOTATIE_LIJN = os.environ.get("NOTATIE", "lijn") == "lijn"   # experiment: één reciteerlijn boven de tekst
 
 
@@ -136,6 +137,7 @@ def neume_geometry(steps, on_line, skip_tenor=False):
     -> (shapes, (x0, y0, x1, y1)).
     shapes: ('line',xa,y,xb) | ('head',x,y) | ('slur',x0,y0,x1,y1,bulge)"""
     n = len(steps)
+    VK = VK_LIJN if skip_tenor else globals()["VK"]
     xs = [(k - (n - 1) / 2) * PITCH for k in range(n)]
     below = min(steps) < 0
     shapes = []
@@ -1613,7 +1615,7 @@ def html_neume(neume, st):
     inner = []
     for sh in shapes:
         if sh[0] == "line":
-            lv = f' class="lg" data-lv="{round(sh[2] / VK)}"' if st.get("lijn") else ""
+            lv = f' class="lg" data-lv="{round(sh[2] / VK_LIJN)}"' if st.get("lijn") else ""
             inner.append(f'<line{lv} x1="{sh[1]:.3f}" x2="{sh[3]:.3f}" y1="{-sh[2]:g}" y2="{-sh[2]:g}" '
                          f'stroke="var(--note)" stroke-width="{LINE_W_LIJN if st.get("lijn") else LINE_W}"/>')
         elif sh[0] == "head":
@@ -1646,7 +1648,10 @@ def html_syllable(syl, neume, st):
         return esc(syl)
     core = syl.strip(PUNCT) or syl
     i = syl.find(core)
-    return (esc(syl[:i]) + f'<span class="s">{esc(core)}{html_mark(neume, st)}</span>'
+    mw = ""                                       # 'één lijn': the syllable is at least as wide as its
+    if st.get("lijn"):                            # notes, so neighbouring groups (slurs) never overlap
+        mw = f' style="--mw:{((len(neume) - 1) * PITCH + 2 * HALF_W) * st["step"] + 0.14:.3f}em"'
+    return (esc(syl[:i]) + f'<span class="s"{mw}>{esc(core)}{html_mark(neume, st)}</span>'
             + esc(syl[i + len(core):]))
 
 
@@ -1933,14 +1938,14 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
         if it is None:
             out.append('<span class="w">' + "".join(word) + "</span>"); word = []
             a_, b_ = look(i, -1), look(i, 1)
-            if turn(kind_at(i, -1), kind_at(i, 1)):
-                out.append('<span class="sep">&nbsp;|</span>')
+            if turn(kind_at(i, -1), kind_at(i, 1)):          # between a melody and the whole note: the line runs on
+                out.append(f'<span class="sep{" mel" if (a_ and b_) else ""}">&nbsp;|</span>')
             out.append('<span class="mel"> </span>' if (a_ and b_) else
                        '<span class="rc"> </span>' if (a_ is False and b_ is False) else " ")
             continue
         h, m = it
         if i and items[i - 1] is not None and turn(kinds[i - 1], kinds[i]):
-            word.append('<span class="sep">|</span>')      # the turn inside a word: ver|trouwen
+            word.append(f'<span class="sep{" mel" if (flags[i - 1] and m) else ""}">|</span>')      # the turn inside a word: ver|trouwen
         if not m:
             word.append(f'<span class="rc">{h}</span>'); continue
         cls = "mel"                                   # s0 / s1 = first / last syllable of a melody, with
@@ -1971,6 +1976,7 @@ html[data-rec=stiplicht] .ln{background:radial-gradient(circle,rgba(73,73,75,.45
 html[data-rec=vaag] .ln{background:linear-gradient(rgba(73,73,75,.2),rgba(73,73,75,.2)) 0 var(--ly)/100% __LW__em no-repeat}
 html[data-rec=stip] .mel,html[data-rec=stiplicht] .mel,html[data-rec=vaag] .mel{background:linear-gradient(var(--note),var(--note)) 0 var(--ly)/100% __LW__em no-repeat,linear-gradient(var(--paper),var(--paper)) 0 calc(var(--ly) - .07em)/100% calc(__LW__em + .14em) no-repeat}
 html .half:not(.mh) .ln{background:none!important}
+html[data-rec=fade] .half.mh .ln{background:linear-gradient(rgba(73,73,75,var(--fa,.7)),rgba(73,73,75,var(--fa,.7))) 0 var(--ly)/100% __LW__em no-repeat}
 html[data-rec=fade] .mel.s0{margin-left:-1.6em;padding-left:1.6em;background-image:linear-gradient(90deg,transparent,var(--note) 1.6em)}
 html[data-rec=fade] .mel.s1{margin-right:-1.6em;padding-right:1.6em;background-image:linear-gradient(90deg,var(--note) calc(100% - 1.6em),transparent)}
 html[data-rec=fade] .mel.s0.s1{background-image:linear-gradient(90deg,transparent,var(--note) 1.6em,var(--note) calc(100% - 1.6em),transparent)}
@@ -1982,6 +1988,9 @@ body.v-klem .clef,body.v-tekst .clef{display:none}
 .half{line-height:__LH__}
 body.v-klem .verse .half,body.v-tekst .verse .half{padding-top:0!important;margin-bottom:0!important;line-height:1.6!important}
 .sep{color:var(--accent)}
+body.v-noten .s{min-width:var(--mw,0);text-align:center}
+.lgx{position:absolute;background:var(--note);pointer-events:none;z-index:5}
+body.v-klem .lgx,body.v-tekst .lgx{display:none}
 body.v-klem .mel,body.v-tekst .mel,body.v-klem .ln,body.v-tekst .ln{background:none!important}
 body.v-klem .half,body.v-tekst .half{padding-top:0}
 """
@@ -1990,8 +1999,20 @@ LIJN_JS = """<script>(function(){function f(){var l=document.querySelector('.ln'
 var fs=parseFloat(getComputedStyle(l).fontSize),cs=document.createElement('span');cs.className='s';cs.textContent='x';s.parentNode.insertBefore(cs,s);
 var y=(cs.getBoundingClientRect().top-l.getClientRects()[0].top)/fs;cs.remove();document.documentElement.style.setProperty('--lnD',y.toFixed(3)+'em');}
 
-function h(){f();}
-h();if(document.fonts)document.fonts.ready.then(h);addEventListener('resize',h);addEventListener('load',h);})();</script>"""
+function g(){Array.prototype.forEach.call(document.querySelectorAll('.lgx'),function(e){e.remove();});
+Array.prototype.forEach.call(document.querySelectorAll('svg[data-seg] line.lg'),function(e){e.style.visibility='';});
+if(document.body.classList.contains('v-tekst'))return;
+var l=document.querySelector('.ln');if(!l)return;var th=__LW__*parseFloat(getComputedStyle(l).fontSize),G={};
+Array.prototype.forEach.call(document.querySelectorAll('svg[data-seg] line.lg'),function(e){var r=e.getBoundingClientRect();if(!r.width)return;
+var y=r.top+r.height/2,k0=e.closest('svg').getAttribute('data-seg')+'|'+e.getAttribute('data-lv'),k=null;
+for(var q in G)if(G[q].k0===k0&&Math.abs(G[q].y-y)<6){k=q;break;}
+if(!k)k=k0+'|'+Object.keys(G).length;var o=G[k];if(!o)o=G[k]={k0:k0,a:r.left,b:r.right,y:y,n:0,e:[]};o.a=Math.min(o.a,r.left);o.b=Math.max(o.b,r.right);o.n++;o.e.push(e);});
+for(var k in G){var o=G[k];if(o.n<2)continue;o.e.forEach(function(e){e.style.visibility='hidden';});var d=document.createElement('div');d.className='lgx';
+d.style.left=(o.a+scrollX)+'px';d.style.width=(o.b-o.a)+'px';d.style.top=(o.y+scrollY-th/2)+'px';d.style.height=th+'px';document.body.appendChild(d);}}
+var tm;function h(){f();g();}function hl(){clearTimeout(tm);tm=setTimeout(h,60);}
+h();if(document.fonts)document.fonts.ready.then(h);addEventListener('resize',hl);addEventListener('load',h);
+document.addEventListener('change',function(e){if(e.target&&e.target.id==='showNotes')setTimeout(h,30);});
+if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeObserver(hl).observe(m);}})();</script>"""
 
 
 def site_footer():
@@ -2212,7 +2233,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     if NOTATIE_LIJN and mode != "numbers":
         st["lijn"], st["on_line"] = True, True          # the line IS the reciting note
         for nm in all_neumes(meta, verses):
-            _, bb = neume_geometry(nm, True)
+            _, bb = neume_geometry(nm, True, True)
             up, down = max(up, bb[3] * u), max(down, -bb[1] * u)
         down = max(down, SHORT * u)
         st["L"] = 0.02 + down                          # text top -> line, in em: the same for every line
@@ -2308,7 +2329,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
-           + (LIJN_JS if st.get("lijn") else "")
+           + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)

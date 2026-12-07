@@ -166,10 +166,14 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   heeft nog de oude notatie): de lijn = de reciteertoon, boven de tekst, in de hele psalm op dezelfde afstand
   (`st["L"]`, net genoeg voor de laagste noot; uitgelijnd door `LIJN_JS`). De lijn staat ALLEEN onder de melodieën
   (`span.mel`: intonatie/mediatie/slot, van eerste tot laatste noot) en aan het begin van elke regel, waar de
-  reciteertoon als hele noot (`html_whole`) staat; tijdens de recitatie geen lijn: de lijn faadt in/uit (`.mel.s0`/`.s1`,
-  `html[data-rec=fade]`; andere geteste varianten stip/stiplicht/vaag staan nog in de CSS). Elke formulenoot (ook op
+  reciteertoon als hele noot (`html_whole`) staat; tijdens de recitatie loopt de lijn door op 70% dekking (`--fa`, keuze
+  Marco 7 dec.), de volle lijn faadt daarin over (`.mel.s0`/`.s1`, `html[data-rec=fade]`; andere geteste varianten
+  stip/stiplicht/vaag staan nog in de CSS). De intonatie loopt zonder fade door naar de hele noot (`.sep.mel`). Elke formulenoot (ook op
   de reciteertoon) is een kop op/boven/onder de lijn. Hulplijnen (`neume_geometry(..., skip_tenor=True)`) alleen op
-  ±2, ±4..., binnen één groep doorgetrokken, nooit over lettergrepen heen. Hoofdlijn en hulplijnen even dik
+  ±2, ±4...; binnen één melodie loopt elke hulplijn van de eerste tot de laatste noot die hem raakt (Marco 7 dec.):
+  `LIJN_JS` tekent per segment (`data-seg`) en niveau (`data-lv`) één `div.lgx` en verbergt de losse stukjes. Verticale
+  afstand tussen de nootposities `VK_LIJN = 0.9` (ruimer dan `VK`). Een lettergreep met noten is minstens zo breed als
+  zijn noten (`--mw`, alleen als de noten aanstaan), zodat boogjes van buren niet overlappen ("maan|lo ze nacht"). Hoofdlijn en hulplijnen even dik
   (`LINE_W_LIJN`). G-sleutel (VexFlow-glyph, `G_CLEF`, `CLEF_SIZE`) alleen aan het begin van het gezang, hangt links
   (neemt geen breedte); de lijn begint aan zijn rechterkant. Woorden blijven heel (`span.w`, nowrap); een afsluitend
   † of * staat buiten de lijn. Regels met noten krijgen ruimte via `.half.mh` (`--LH`, `--PT`), binnen een vers
