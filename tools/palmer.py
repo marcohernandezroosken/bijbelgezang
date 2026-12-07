@@ -29,7 +29,7 @@ ZWAK = set("""de het een en of van te in op aan voor met tot om uit bij door naa
 tegen zonder als dat die wie wat dan zo ook nog al er is zijn was waren wordt
 worden werd werden zal zullen zou zouden heeft hebben had hadden heb ben bent kan kunnen mag
 moet wil hij zij ze wij we jij je u gij ik mij me hem haar hen hun ons onze zich mijn uw zijn
-want maar dus toch nu doch opdat omdat wanneer waar hoe welke wiens wier deze dit elk ieder
+want maar dus toch nu doch opdat zodat omdat wanneer waar hoe welke wiens wier deze dit elk ieder
 alle tot binnen uit o noch geen zit""".split())
 ONBEKLEMTOOND_VOOR = ("be", "ge", "ver", "ont", "her", "er")
 KLINKERS = "aeiouyáéíóúýäëïöüàèìòù"
