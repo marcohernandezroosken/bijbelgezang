@@ -130,7 +130,7 @@ VK = 0.72                              # vertical compression of the pitch steps
 NOTATIE_LIJN = os.environ.get("NOTATIE", "lijn") == "lijn"   # experiment: één reciteerlijn boven de tekst
 
 
-def neume_geometry(steps, on_line):
+def neume_geometry(steps, on_line, skip_tenor=False):
     """steps = pitch steps relative to the tenor, one neume.
     -> (shapes, (x0, y0, x1, y1)).
     shapes: ('line',xa,y,xb) | ('head',x,y) | ('slur',x0,y0,x1,y1,bulge)"""
@@ -139,6 +139,8 @@ def neume_geometry(steps, on_line):
     below = min(steps) < 0
     shapes = []
     for x, s in zip(xs, steps):                       # ledger lines
+        if s == 0 and skip_tenor:                      # experiment 'één lijn': the line is already there
+            continue
         if s == 0 and on_line:                         # a note ON the tenor line (often in a
             shapes.append(("line", x - HALF_W - LINE_OVER, 0, x + HALF_W + LINE_OVER))  # podatus)
             continue
@@ -1591,7 +1593,7 @@ def esc(s):
 
 
 def html_neume(neume, st):
-    shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"])
+    shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"], bool(st.get("lijn")))
     u = st["step"]                              # em per step
     below = min(neume) < 0
     if st.get("lijn"):                          # experiment: all notes above the text, around ONE line
@@ -1601,7 +1603,8 @@ def html_neume(neume, st):
     inner = []
     for sh in shapes:
         if sh[0] == "line":
-            inner.append(f'<line x1="{sh[1]:.3f}" x2="{sh[3]:.3f}" y1="{-sh[2]:g}" y2="{-sh[2]:g}" '
+            lv = f' class="lg" data-lv="{round(sh[2] / VK)}"' if st.get("lijn") else ""
+            inner.append(f'<line{lv} x1="{sh[1]:.3f}" x2="{sh[3]:.3f}" y1="{-sh[2]:g}" y2="{-sh[2]:g}" '
                          f'stroke="var(--note)" stroke-width="{LINE_W}"/>')
         elif sh[0] == "head":
             cx, cy = sh[1], -sh[2]
@@ -1612,7 +1615,8 @@ def html_neume(neume, st):
             inner.append(f'<path d="M{a:.3f} {-b:.3f}C{c1:.3f} {-d1:.3f} {c2:.3f} {-d2:.3f} '
                          f'{e:.3f} {-f:.3f}" fill="none" stroke="var(--note)" '
                          f'stroke-width="{SLUR_W}" stroke-linecap="round"/>')
-    return (f'<svg viewBox="{x0:.3f} {-y1:.3f} {x1 - x0:.3f} {y1 - y0:.3f}" '
+    seg = f'data-seg="{st["seg"]}" ' if st.get("lijn") else ""
+    return (f'<svg {seg}viewBox="{x0:.3f} {-y1:.3f} {x1 - x0:.3f} {y1 - y0:.3f}" '
             f'style="top:{top:.3f}em;margin-left:{x0 * u:.3f}em;'
             f'width:{(x1 - x0) * u:.3f}em;height:{(y1 - y0) * u:.3f}em" '
             f'aria-hidden="true">{"".join(inner)}</svg>')
@@ -1782,6 +1786,17 @@ def html_line_sing(words, st, meta, ctr):
     return " ".join(html), entries
 
 
+G_CLEF = "M39.05 0.83C39.11 0.8,39.17 0.8,39.26 0.8C39.6 0.8,40 1.09,40.58 1.81C42.91 4.49,44.56 9.15,44.56 12.95C44.56 13.24,44.5 13.47,44.5 13.76C44.24 18.28,42.4 22,38.74 25.51L37.76 26.46L37.41 26.84L37.41 26.95L37.61 27.81L37.93 29.37L38.25 30.81C38.68 32.77,38.85 33.78,38.85 33.78C38.85 33.78,38.85 33.78,38.85 33.78C38.85 33.78,38.97 33.78,39.11 33.75C39.26 33.75,39.72 33.69,40.21 33.69C40.55 33.69,40.9 33.75,41.07 33.75C45.13 34.27,48.27 37.17,49.16 41.26C49.34 41.93,49.39 42.65,49.39 43.37C49.39 47.25,47.06 50.97,43.17 52.73C42.94 52.87,42.86 52.9,42.86 52.9L42.86 52.93C42.86 52.93,43.03 53.59,43.17 54.34L43.6 56.53L44.01 58.28C44.24 59.41,44.35 60.21,44.35 60.93C44.35 61.57,44.27 62.14,44.12 62.81C43.14 66.81,39.66 69.2,36.03 69.2C34.24 69.2,32.4 68.62,30.79 67.33C29.35 66.12,28.72 65.02,28.72 63.58C28.72 61.05,30.76 59.26,32.89 59.26C33.64 59.26,34.39 59.49,35.11 59.93C36.32 60.76,36.87 62.03,36.87 63.27C36.87 65.17,35.54 67.04,33.27 67.18L33.04 67.18L33.21 67.3C34.16 67.7,35.11 67.9,36.03 67.9C38.36 67.9,40.55 66.72,41.88 64.68C42.63 63.53,43.03 62.17,43.03 60.82C43.03 60.3,42.94 59.78,42.83 59.21C42.83 59.15,42.74 58.69,42.63 58.26C41.99 55.15,41.62 53.33,41.62 53.33C41.62 53.33,41.62 53.33,41.62 53.33C41.56 53.33,41.44 53.33,41.36 53.39C41.07 53.45,40.47 53.59,40.21 53.62C39.57 53.71,38.97 53.73,38.39 53.73C32.75 53.73,27.51 49.93,25.69 44.32C25.23 42.82,24.97 41.32,24.97 39.82C24.97 36.83,25.92 33.89,27.76 31.27C29.78 28.42,31.8 25.97,34.27 23.44L35.14 22.54L34.94 21.48L34.56 19.72L34.07 17.48C33.93 16.64,33.76 15.83,33.73 15.66C33.58 14.71,33.5 13.79,33.5 12.84C33.5 9.21,34.68 5.72,36.89 2.93C37.56 2.07,38.74 0.92,39.05 0.83M40.81 6.53C40.75 6.53,40.67 6.53,40.58 6.53C39.4 6.53,37.87 7.63,36.84 9.24C35.77 10.82,35.22 12.92,35.22 15.08C35.22 15.66,35.25 16.27,35.34 16.87C35.43 17.3,35.45 17.59,35.68 18.63L36.09 20.44C36.2 20.99,36.29 21.42,36.29 21.48L36.29 21.48C36.32 21.48,37.21 20.5,37.5 20.15C40.38 16.9,42.11 13.47,42.48 10.45C42.51 10.16,42.51 9.93,42.51 9.64C42.51 8.75,42.4 7.88,42.19 7.42C41.96 6.96,41.44 6.59,40.81 6.53M36.46 28.79C36.4 28.39,36.32 28.07,36.32 28.02C36.32 28.02,36.32 28.02,36.29 28.02C36.23 28.02,34.99 29.46,34.13 30.46C32.66 32.25,31.11 34.38,30.47 35.42C29.26 37.46,28.66 39.74,28.66 41.98C28.66 43.45,28.95 44.86,29.46 46.22C31.02 50.22,34.59 52.73,38.48 52.73C38.94 52.73,39.46 52.7,39.95 52.61C40.58 52.5,41.36 52.27,41.36 52.18L41.36 52.18C41.36 52.18,41.3 51.89,41.21 51.57L40.38 47.46L39.72 44.37L39.28 42.24L38.82 40.17C38.59 38.93,38.51 38.61,38.51 38.61C38.51 38.61,38.51 38.59,38.48 38.59C38.31 38.59,37.38 39.05,36.98 39.33C35.48 40.37,34.71 42.01,34.71 43.63C34.71 45.15,35.45 46.68,36.89 47.57C37.21 47.77,37.33 47.95,37.33 48.15C37.33 48.18,37.33 48.26,37.33 48.29C37.27 48.64,37.07 48.78,36.78 48.78C36.66 48.78,36.52 48.75,36.35 48.67C33.7 47.51,31.91 44.78,31.91 41.78L31.91 41.78C31.91 38.33,34.07 35.33,37.38 34.15L37.56 34.09L37.27 32.65L36.46 28.79M40.78 38.41C40.55 38.38,40.32 38.38,40.15 38.38C40.09 38.38,40 38.38,39.95 38.38L39.8 38.38L39.92 38.9L40.52 41.72L40.9 43.57L41.3 45.38L42.11 49.39L42.42 50.91C42.54 51.32,42.6 51.66,42.63 51.66C42.63 51.66,42.63 51.66,42.63 51.66C42.65 51.66,43.14 51.37,43.46 51.14C44.93 50.11,46.02 48.49,46.43 46.82C46.57 46.28,46.63 45.7,46.63 45.15C46.63 41.81,44.15 38.79,40.78 38.41"   # VexFlow's G clef (as in the OSMD staff); staff lines y = 14..54, G line y = 44
+
+
+def html_clef(st):
+    """A small G clef at the start of the line; its curl sits on the reciting line (G)."""
+    k = 0.62 * (2 * VK * st["step"]) / 10            # em per VexFlow unit (0.62 x a real staff space)
+    return (f'<span class="s clef">&#8203;<svg viewBox="24 0 26 70" style="top:{-st["L"] - 44 * k:.3f}em;'
+            f'margin-left:{-37 * k:.3f}em;width:{26 * k:.3f}em;height:{70 * k:.3f}em" aria-hidden="true">'
+            f'<path d="{G_CLEF}"/></svg></span>')
+
+
 def html_whole(st):
     """A whole note (4/4) on the reciting line: an open oval with a slanted hole."""
     u = st["step"]
@@ -1801,6 +1816,8 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     spaces included), every formula note is an oval on / above / below the line with
     short ledger lines -- also a formula note on the reciting note itself."""
     toks = []                                         # (kind, html): r = recited, o = other, " " = space
+    st["seg"] = st.get("seg", 0) + 1                  # a segment = one run of formula notes (ledger lines join)
+    fresh = False
     for wi, w in enumerate(words):
         if wi:
             toks.append((" ", " "))
@@ -1811,6 +1828,9 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                 toks.append(("o", add(s, None, 1.4, "syl rest")
                              + f'<span class="pause">&nbsp;{s[-1]}</span></span>'))
             elif rn is not None:
+                if fresh:
+                    st["seg"] += 1
+                    fresh = False
                 toks.append(("o", add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),
                                       "syl acc" if isinstance(s, Acc) else
                                       "syl mov" if isinstance(s, Mov) else "syl", 1)
@@ -1818,6 +1838,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
             else:
                 for sub in syllabify(s):
                     toks.append(("r", (add(sub, [tenor_m], syllable_beats(sub)), sub)))
+                    fresh = True
     out, k, n = [], 0, len(toks)
     while k < n:
         if toks[k][0] != "r":
@@ -1838,12 +1859,15 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     last_real = get_last()
     if last_real >= 0:
         entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
-    return '<span class="ln">' + "".join(out) + "</span>", entries
+    return '<span class="ln">' + html_clef(st) + "".join(out) + "</span>", entries
 
 
 LIJN_CSS = """
 .ln,.rec{-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.ln{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L))/100% __LW__em no-repeat}
+.ln{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L) - __LW2__em)/100% __LW__em no-repeat}
+.clef{width:.8em}
+.lgx{position:absolute;background:var(--note);pointer-events:none}
+body.v-klem .clef,body.v-tekst .clef,body.v-klem .lgx,body.v-tekst .lgx{display:none}
 .half{line-height:__LH__}
 .verse .half{padding-top:.1em}
 body.v-klem .half,body.v-tekst .half{padding-top:0}
@@ -1853,7 +1877,16 @@ body.v-klem .ln,body.v-klem .rec,body.v-tekst .ln,body.v-tekst .rec{background:n
 LIJN_JS = """<script>(function(){function f(){var l=document.querySelector('.ln'),s=document.querySelector('.ln .syl');if(!l||!s)return;
 var fs=parseFloat(getComputedStyle(l).fontSize),cs=document.createElement('span');cs.className='s';cs.textContent='x';s.parentNode.insertBefore(cs,s);
 var y=(cs.getBoundingClientRect().top-l.getClientRects()[0].top)/fs;cs.remove();document.documentElement.style.setProperty('--lnD',y.toFixed(3)+'em');}
-f();if(document.fonts)document.fonts.ready.then(f);addEventListener('resize',f);})();</script>"""
+
+function g(){Array.prototype.forEach.call(document.querySelectorAll('.lgx'),function(e){e.remove();});
+var l=document.querySelector('.ln');if(!l)return;var th=__LW__*parseFloat(getComputedStyle(l).fontSize),G={};
+Array.prototype.forEach.call(document.querySelectorAll('svg[data-seg] line.lg'),function(e){var r=e.getBoundingClientRect();if(!r.width)return;
+var y=r.top+r.height/2,k=e.closest('svg').getAttribute('data-seg')+'|'+e.getAttribute('data-lv')+'|'+Math.round(y/4);
+var o=G[k];if(!o)o=G[k]={a:r.left,b:r.right,y:y,n:0};o.a=Math.min(o.a,r.left);o.b=Math.max(o.b,r.right);o.n++;});
+for(var k in G){var o=G[k];if(o.n<2)continue;var d=document.createElement('div');d.className='lgx';
+d.style.left=(o.a+scrollX)+'px';d.style.width=(o.b-o.a)+'px';d.style.top=(o.y+scrollY-th/2)+'px';d.style.height=th+'px';document.body.appendChild(d);}}
+function h(){f();g();}
+h();if(document.fonts)document.fonts.ready.then(h);addEventListener('resize',h);addEventListener('load',h);})();</script>"""
 
 
 def site_footer():
@@ -2089,7 +2122,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     css = (CSS.replace("__ACCENT__", ACCENT_HEX).replace("__NOTE__", NOTE_HEX)
            .replace("__LH__", f"{lh:.3f}").replace("__VGAP__", f"{verse_gap_em:g}") + SING_CSS)
     if st.get("lijn"):
-        css += (LIJN_CSS.replace("__LP__", f"{lp:.3f}").replace("__LW__", f"{LINE_W * u:.3f}")
+        css += (LIJN_CSS.replace("__LP__", f"{lp:.3f}").replace("__LW__", f"{LINE_W * u:.3f}").replace("__LW2__", f"{LINE_W * u / 2:.4f}")
                 .replace("__RB2__", f"{rb / 2:.3f}").replace("__RB__", f"{rb:.3f}")
                 .replace("__LH__", f"{lh:.3f}"))
 
@@ -2161,7 +2194,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
-           + (LIJN_JS if st.get("lijn") else "")
+           + (LIJN_JS.replace("__LW__", f"{LINE_W * u:.4f}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
