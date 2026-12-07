@@ -39,6 +39,7 @@ UITSPRAAK = {
     "Chousi": "Choesie",
     "Iemeni": "Jemenie",
     "Moüses": "Mo-oesees",
+    "Saoul": "Sa-oel",
 }
 
 
