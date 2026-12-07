@@ -1858,37 +1858,56 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
     tail = []                                         # a closing * or † stays off the line
     while toks and toks[-1][0] in ("p", " "):
         tail.insert(0, toks.pop()[1])
-    out, word, prev = [], [], None                    # words stay unbroken (span.w, nowrap)
+    # experiment: the line only under the melodies (formula notes); the reciting note is shown
+    # once, as a whole note at the start of the song, and recitation has no line at all
+    words_out, word, wmel = [], [], []               # per word: html pieces + (first, last) is-mel
     for t in toks:
         if t[0] == " ":
-            out.append('<span class="w">' + "".join(word) + "</span>"); word = []
+            words_out.append((word, wmel)); word, wmel = [], []
             continue
         if t[0] == "r":
-            if prev != "r":                           # the reciting note: one whole note at the start
-                word.append(t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span>')
+            if not st.get("whole_done"):
+                st["whole_done"] = True
+                word.append('<span class="mel">' + t[1][0]
+                            + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span></span>')
+                wmel.append(True)
             else:
                 word.append(t[1][0] + esc(t[1][1]) + "</span>")
+                wmel.append(False)
+        elif t[0] == "o":
+            word.append('<span class="mel">' + t[1] + "</span>")
+            wmel.append(True)
         else:
-            word.append(t[1])
-        prev = t[0]                                   # after a pause (†) the whole note comes again
+            word.append(t[1]); wmel.append(False)
     if word:
-        out.append('<span class="w">' + "".join(word) + "</span>")
+        words_out.append((word, wmel))
+    out = []
+    for i, (wd, m) in enumerate(words_out):
+        if i:
+            pm = words_out[i - 1][1]
+            out.append('<span class="mel"> </span>' if (pm and m and pm[-1] and m[0]) else " ")
+        out.append('<span class="w">' + "".join(wd) + "</span>")
     if tail:
         tail = ['<span class="w">' + "".join(x for x in tail if x != " ") + "</span>"]
+    st["has_mel"] = any(any(m) for _, m in words_out)
     last_real = get_last()
     if last_real >= 0:
         entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
-    return html_clef(st) + '<span class="ln">' + " ".join(out) + "</span>" + "".join(tail), entries
+    return html_clef(st) + '<span class="ln">' + "".join(out) + "</span>" + "".join(tail), entries
 
 
 LIJN_CSS = """
 .ln,.rec{-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.ln{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L) - __LW2__em)/100% __LW__em no-repeat}
+.ln,.mel{padding-top:__LP__em}
+.mel{-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L) - __LW2__em)/100% __LW__em no-repeat}
+.half.mh{line-height:var(--LH)}
+.verse .half.mh{padding-top:var(--PT);margin-bottom:calc(0em - var(--PT))}
 .verse .half.hasclef{padding-top:1.1em}
 body.v-klem .clef,body.v-tekst .clef{display:none}
 .half{line-height:__LH__}
 body.v-klem .half,body.v-tekst .half{padding-top:0}
-body.v-klem .ln,body.v-klem .rec,body.v-tekst .ln,body.v-tekst .rec{background:none}
+body.v-klem .mel,body.v-tekst .mel{background:none}
+body.v-klem .half,body.v-tekst .half{padding-top:0}
 """
 
 LIJN_JS = """<script>(function(){function f(){var l=document.querySelector('.ln'),s=document.querySelector('.ln .syl');if(!l||!s)return;
@@ -2114,7 +2133,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
             up, down = max(up, bb[3] * u), max(down, -bb[1] * u)
         down = max(down, SHORT * u)
         st["L"] = 0.16 + down                          # text top -> line, in em (per line: see below)
-        lh = 1 + st["L"] + up + 0.15
+        lh = 1.5                                        # plain recitation: ordinary leading
         lp = st["L"] + up + 0.1
         rb = 2 * SHORT * u * 0.45                     # the long note: a bit thinner than a note head
     for nm in all_neumes(meta, verses) if not st.get("lijn") else []:
@@ -2189,11 +2208,14 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                             _, bb = neume_geometry(list(rn), True)
                             hu, hd = max(hu, bb[3] * u), max(hd, -bb[1] * u)
                 st["L"] = 0.12 + hd
-                sty = f' style="--L:{st["L"]:.3f}em"'
+                room = st["L"] + hu + 0.15
+                sty = f' style="--L:{st["L"]:.3f}em;--LH:{1 + room:.3f};--PT:{room / 2:.3f}em"'
             first_clef = st.get("lijn") and not st.get("clef_done")
             html, entries = html_line_sing(words, st, meta, ctr)
             if first_clef and st.get("clef_done"):
                 cls += " hasclef"
+            if st.get("lijn") and st.get("has_mel"):
+                cls += " mh"                       # a line with melody: room for its notes
             seq.extend(entries)
             seq.append([-1, None, 2.2])            # a breath at the end of each line
             halves.append(f'<span class="{cls}"{sty}>{num}{html}</span>')
