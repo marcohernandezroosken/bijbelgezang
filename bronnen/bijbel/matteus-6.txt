@@ -1,4 +1,4 @@
-boek: Matteüs
+boek: Matthaíos
 hoofdstuk: 6
 bron: De Liturgie (Onze Vader)
 

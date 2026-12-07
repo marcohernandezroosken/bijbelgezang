@@ -1,7 +1,7 @@
 label:         Ode van Mariám
 chapter:       
 psalmtitle:    En Mariám zei:
-heading:       Lukas 1:46–55
+heading:       Lóukas 1:46–55
 toon:          VIII.1
 plechtig:      ja
 transpose:     G

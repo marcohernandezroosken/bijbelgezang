@@ -1,4 +1,4 @@
-boek: Jakobus
+boek: Iákobos
 hoofdstuk: 3
 bron: jacobus.tex
 

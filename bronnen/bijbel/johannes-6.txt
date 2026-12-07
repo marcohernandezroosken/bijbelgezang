@@ -1,4 +1,4 @@
-boek: Johannes
+boek: Ioánnes
 hoofdstuk: 6
 bron: De Liturgie (Heilig Avondmaal)
 

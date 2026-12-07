@@ -1,7 +1,7 @@
 label:         Ode van Sumeón
 chapter:       
 psalmtitle:    
-heading:       Lukas 2:29–32
+heading:       Lóukas 2:29–32
 toon:          III.1
 pointering:    palmer
 transpose:     G

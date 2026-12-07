@@ -3,7 +3,7 @@
 \\bfootnote, \\textit, ...) om naar bronnen/bijbel/<slug>-<hoofdstuk>.txt
 (het leesformaat van bijbel.py).
 
-  python3 tools/tex2bijbel.py latex/jacobus.tex jakobus Jakobus
+  python3 tools/tex2bijbel.py latex/jacobus.tex jakobus Iákobos
 
 Omzetting:
   \\versstart{h}{v}{..} / \\vers{v}{..}   -> [v]

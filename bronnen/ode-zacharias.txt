@@ -1,7 +1,7 @@
 label:         Ode van Zacharías
 chapter:       
 psalmtitle:    En Zacharías, zijn vader, werd vervuld met de Heilige Geest en profeteerde, zeggende:
-heading:       Lukas 1:68–79
+heading:       Lóukas 1:68–79
 toon:          II.1
 plechtig:      ja
 transpose:     G

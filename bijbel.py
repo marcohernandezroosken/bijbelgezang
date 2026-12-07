@@ -24,6 +24,7 @@ import glob
 import html
 import os
 import re
+import unicodedata
 
 import psalmpoint as pp
 
@@ -44,16 +45,16 @@ OT = [
     ("Maleachi", "maleachi", 4),
 ]
 NT = [
-    ("Matteüs", "matteus", 28), ("Marcus", "marcus", 16), ("Lucas", "lucas", 24),
-    ("Johannes", "johannes", 21), ("Handelingen", "handelingen", 28), ("Romeinen", "romeinen", 16),
+    ("Matthaíos", "matteus", 28), ("Márkos", "marcus", 16), ("Lóukas", "lucas", 24),
+    ("Ioánnes", "johannes", 21), ("Handelingen", "handelingen", 28), ("Romeinen", "romeinen", 16),
     ("1 Korintiërs", "1-korintiers", 16), ("2 Korintiërs", "2-korintiers", 13),
     ("Galaten", "galaten", 6), ("Efeziërs", "efeziers", 6), ("Filippenzen", "filippenzen", 4),
     ("Kolossenzen", "kolossenzen", 4), ("1 Tessalonicenzen", "1-tessalonicenzen", 5),
     ("2 Tessalonicenzen", "2-tessalonicenzen", 3), ("1 Timoteüs", "1-timoteus", 6),
     ("2 Timoteüs", "2-timoteus", 4), ("Titus", "titus", 3), ("Filemon", "filemon", 1),
-    ("Hebreeën", "hebreeen", 13), ("Jakobus", "jakobus", 5), ("1 Petrus", "1-petrus", 5),
-    ("2 Petrus", "2-petrus", 3), ("1 Johannes", "1-johannes", 5), ("2 Johannes", "2-johannes", 1),
-    ("3 Johannes", "3-johannes", 1), ("Judas", "judas", 1), ("Openbaring", "openbaring", 22),
+    ("Hebreeën", "hebreeen", 13), ("Iákobos", "jakobus", 5), ("1 Petrus", "1-petrus", 5),
+    ("2 Petrus", "2-petrus", 3), ("1 Ioánnes", "1-johannes", 5), ("2 Ioánnes", "2-johannes", 1),
+    ("3 Ioánnes", "3-johannes", 1), ("Judas", "judas", 1), ("Openbaring", "openbaring", 22),
 ]
 BOOKS = OT + NT
 # hoofdstukken die nog niet helemaal vertaald zijn: alleen daar staat "verzen 1–8" onder de titel
@@ -77,8 +78,23 @@ def parse(path):
     return parse_body(meta, lines[i + 1:], path)
 
 
-ALIAS = {"Lukas": "Lucas", "Matthaíos": "Matteüs", "Mattheüs": "Matteüs", "Markos": "Marcus",
-         "Ioannes": "Johannes"}
+# Griekse boeknamen (keuze Marco 7 dec. 2026); de oude namen werken nog in 'boek:' en 'heading:'.
+# De slugs (URL's) blijven dezelfde.
+ALIAS = {"Lukas": "Lóukas", "Lucas": "Lóukas", "Matteüs": "Matthaíos", "Mattheüs": "Matthaíos",
+         "Marcus": "Márkos", "Markos": "Márkos", "Johannes": "Ioánnes", "Ioannes": "Ioánnes",
+         "Jakobus": "Iákobos", "Jacobus": "Iákobos", "Iakobos": "Iákobos"}
+for _k, _v in list(ALIAS.items()):
+    for _n in "123":
+        if _v == "Ioánnes":
+            ALIAS[f"{_n} {_k}"] = f"{_n} {_v}"
+
+
+def zoeknaam(name):
+    """Zoektekst van een boek: de naam zonder accenten, plus de oude Nederlandse namen
+    (Johannes vindt Ioánnes)."""
+    namen = [name] + [k for k, v in ALIAS.items() if v == name]
+    kaal = lambda t: "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c))
+    return " | ".join(dict.fromkeys(kaal(n).lower() for n in namen))
 
 
 def from_psalter(path):
@@ -146,7 +162,7 @@ def from_song(path, book, chapter, sung_href, sung_label):
 
 
 def parse_body(meta, body, path):
-    book = BY_NAME.get(meta.get("boek", ""))
+    book = BY_NAME.get(ALIAS.get(meta.get("boek", ""), meta.get("boek", "")))
     if not book:
         raise SystemExit(f"{path}: onbekend boek {meta.get('boek')!r} (zie BOOKS in bijbel.py)")
     label = meta.get("hoofdstuk", "")
@@ -469,7 +485,7 @@ def render_index(chs):
                 else:
                     cells.append(f'<span class="cell off">{n}</span>')
             cnt = f'{len(have)} van {count} hoofdstuk{"" if count == 1 else "ken"}'
-            items.append(f'<details class="book" id="{slug}" open data-name="{html.escape(name.lower())}">'
+            items.append(f'<details class="book" id="{slug}" open data-name="{html.escape(zoeknaam(name))}">'
                          f'<summary><span class="t">{html.escape(name)}</span><span class="cnt">{cnt}</span></summary>'
                          f'<div class="grid">{"".join(cells)}</div></details>')
         if items:
@@ -480,7 +496,7 @@ def render_index(chs):
 <p class="empty" id="none" hidden>—</p>
 <script>
 (function(){{var q=document.getElementById('q'),none=document.getElementById('none');
-q.addEventListener('input',function(){{var v=q.value.trim().toLowerCase(),n=0;
+q.addEventListener('input',function(){{var v=q.value.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''),n=0;
 document.querySelectorAll('.book').forEach(function(b){{var hit=!v||b.dataset.name.indexOf(v)>=0;
 b.hidden=!hit;if(hit)n++;}});
 document.querySelectorAll('h2').forEach(function(h){{var e=h.nextElementSibling,any=false;
