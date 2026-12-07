@@ -1620,7 +1620,8 @@ def html_neume(neume, st):
                          f'stroke="var(--note)" stroke-width="{LINE_W_LIJN if st.get("lijn") else LINE_W}"/>')
         elif sh[0] == "head":
             cx, cy = sh[1], -sh[2]
-            inner.append(f'<ellipse cx="{cx:.3f}" cy="{cy:g}" rx="{LONG}" ry="{SHORT}" '
+            hd = f'class="hd" data-lv="{round(sh[2] / VK_LIJN)}" ' if st.get("lijn") else ""
+            inner.append(f'<ellipse {hd}cx="{cx:.3f}" cy="{cy:g}" rx="{LONG}" ry="{SHORT}" '
                          f'transform="rotate({-TILT:g} {cx:.3f} {cy:g})"/>')
         else:
             (a, b), (c1, d1), (c2, d2), (e, f) = slur_points(sh)
@@ -2007,7 +2008,11 @@ Array.prototype.forEach.call(document.querySelectorAll('svg[data-seg] line.lg'),
 var y=r.top+r.height/2,k0=e.closest('svg').getAttribute('data-seg')+'|'+e.getAttribute('data-lv'),k=null;
 for(var q in G)if(G[q].k0===k0&&Math.abs(G[q].y-y)<6){k=q;break;}
 if(!k)k=k0+'|'+Object.keys(G).length;var o=G[k];if(!o)o=G[k]={k0:k0,a:r.left,b:r.right,y:y,n:0,e:[]};o.a=Math.min(o.a,r.left);o.b=Math.max(o.b,r.right);o.n++;o.e.push(e);});
-for(var k in G){var o=G[k];if(o.n<2)continue;o.e.forEach(function(e){e.style.visibility='hidden';});var d=document.createElement('div');d.className='lgx';
+var H=[];Array.prototype.forEach.call(document.querySelectorAll('svg[data-seg] ellipse.hd'),function(e){var r=e.getBoundingClientRect();if(!r.width)return;
+var s=e.closest('svg'),pp=s.getBoundingClientRect().width/s.viewBox.baseVal.width;H.push({k:s.getAttribute('data-seg'),lv:+e.getAttribute('data-lv'),x:(r.left+r.right)/2,y:(r.top+r.bottom)/2,h:__OV__*pp});});
+for(var k in G){var o=G[k],a0=o.a,b0=o.b,p=o.k0.split('|'),lv=+p[1];
+H.forEach(function(q){if(q.k===p[0]&&Math.abs(q.lv-lv)<=1&&Math.abs(q.y-o.y)<15){o.a=Math.min(o.a,q.x-q.h);o.b=Math.max(o.b,q.x+q.h);}});
+if(o.n<2&&o.a>a0-.5&&o.b<b0+.5)continue;o.e.forEach(function(e){e.style.visibility='hidden';});var d=document.createElement('div');d.className='lgx';
 d.style.left=(o.a+scrollX)+'px';d.style.width=(o.b-o.a)+'px';d.style.top=(o.y+scrollY-th/2)+'px';d.style.height=th+'px';document.body.appendChild(d);}}
 var tm;function h(){f();g();}function hl(){clearTimeout(tm);tm=setTimeout(h,60);}
 h();if(document.fonts)document.fonts.ready.then(h);addEventListener('resize',hl);addEventListener('load',h);
@@ -2329,7 +2334,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
-           + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}") if st.get("lijn") else "")
+           + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}").replace("__OV__", f"{HALF_W + LINE_OVER:g}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
