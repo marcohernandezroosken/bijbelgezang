@@ -125,11 +125,13 @@ HALF_W, HALF_H = LONG, SHORT           # visual half size of the oval
 PITCH = 3.0                            # distance between notes of one neume
 LINE_OVER = 0.75                       # ledger line overhang
 LINE_W, SLUR_W = 0.2, 0.22
+LINE_W_LIJN = 0.32                     # experiment 'één lijn': hoofdlijn en hulplijnen even dik
 SLUR_GAP, SLUR_BULGE = 0.2, 0.9
 VK = 0.72                              # vertical compression of the pitch steps
+NOTATIE_LIJN = os.environ.get("NOTATIE", "lijn") == "lijn"   # experiment: één reciteerlijn boven de tekst
 
 
-def neume_geometry(steps, on_line):
+def neume_geometry(steps, on_line, skip_tenor=False):
     """steps = pitch steps relative to the tenor, one neume.
     -> (shapes, (x0, y0, x1, y1)).
     shapes: ('line',xa,y,xb) | ('head',x,y) | ('slur',x0,y0,x1,y1,bulge)"""
@@ -137,7 +139,17 @@ def neume_geometry(steps, on_line):
     xs = [(k - (n - 1) / 2) * PITCH for k in range(n)]
     below = min(steps) < 0
     shapes = []
-    for x, s in zip(xs, steps):                       # ledger lines
+    if skip_tenor:                                    # 'één lijn': one ledger line per level, joined
+        levels = {}                                   # within the slurred group (first..last note on it)
+        for x, s in zip(xs, steps):
+            d = 1 if s > 0 else -1
+            for m in range(2, abs(s) + 1, 2):
+                levels.setdefault(d * m, []).append(x)
+        for lv, lx in sorted(levels.items()):
+            shapes.append(("line", min(lx) - HALF_W - LINE_OVER, lv * VK, max(lx) + HALF_W + LINE_OVER))
+    for x, s in zip(xs, steps) if not skip_tenor else []:   # ledger lines
+        if s == 0 and skip_tenor:                      # experiment 'één lijn': the line is already there
+            continue
         if s == 0 and on_line:                         # a note ON the tenor line (often in a
             shapes.append(("line", x - HALF_W - LINE_OVER, 0, x + HALF_W + LINE_OVER))  # podatus)
             continue
@@ -1590,15 +1602,19 @@ def esc(s):
 
 
 def html_neume(neume, st):
-    shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"])
+    shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"], bool(st.get("lijn")))
     u = st["step"]                              # em per step
     below = min(neume) < 0
-    top = (1 + st["gap_b"] - y1 * u) if below else (-st["gap_a"] - y1 * u)
+    if st.get("lijn"):                          # experiment: all notes above the text, around ONE line
+        top = -st["L"] - y1 * u
+    else:
+        top = (1 + st["gap_b"] - y1 * u) if below else (-st["gap_a"] - y1 * u)
     inner = []
     for sh in shapes:
         if sh[0] == "line":
-            inner.append(f'<line x1="{sh[1]:.3f}" x2="{sh[3]:.3f}" y1="{-sh[2]:g}" y2="{-sh[2]:g}" '
-                         f'stroke="var(--note)" stroke-width="{LINE_W}"/>')
+            lv = f' class="lg" data-lv="{round(sh[2] / VK)}"' if st.get("lijn") else ""
+            inner.append(f'<line{lv} x1="{sh[1]:.3f}" x2="{sh[3]:.3f}" y1="{-sh[2]:g}" y2="{-sh[2]:g}" '
+                         f'stroke="var(--note)" stroke-width="{LINE_W_LIJN if st.get("lijn") else LINE_W}"/>')
         elif sh[0] == "head":
             cx, cy = sh[1], -sh[2]
             inner.append(f'<ellipse cx="{cx:.3f}" cy="{cy:g}" rx="{LONG}" ry="{SHORT}" '
@@ -1608,7 +1624,8 @@ def html_neume(neume, st):
             inner.append(f'<path d="M{a:.3f} {-b:.3f}C{c1:.3f} {-d1:.3f} {c2:.3f} {-d2:.3f} '
                          f'{e:.3f} {-f:.3f}" fill="none" stroke="var(--note)" '
                          f'stroke-width="{SLUR_W}" stroke-linecap="round"/>')
-    return (f'<svg viewBox="{x0:.3f} {-y1:.3f} {x1 - x0:.3f} {y1 - y0:.3f}" '
+    seg = f'data-seg="{st["seg"]}" ' if st.get("lijn") else ""
+    return (f'<svg {seg}viewBox="{x0:.3f} {-y1:.3f} {x1 - x0:.3f} {y1 - y0:.3f}" '
             f'style="top:{top:.3f}em;margin-left:{x0 * u:.3f}em;'
             f'width:{(x1 - x0) * u:.3f}em;height:{(y1 - y0) * u:.3f}em" '
             f'aria-hidden="true">{"".join(inner)}</svg>')
@@ -1753,6 +1770,8 @@ def html_line_sing(words, st, meta, ctr):
             last_real = len(entries) - 1
         return f'<span class="{cls}" data-i="{ei}">'
 
+    if st.get("lijn"):
+        return _html_line_lijn(words, st, meta, add, entries, tenor_m, lambda: last_real)
     for w in words:
         inner = []
         for s, rn in w:                               # rn = raw neume (kept even if tenor-pitch)
@@ -1774,6 +1793,112 @@ def html_line_sing(words, st, meta, ctr):
     if last_real >= 0:                                # hold the line's last syllable (cadence)
         entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
     return " ".join(html), entries
+
+
+CLEF_SIZE = 1.0                                    # G clef size, relative to a real staff
+G_CLEF = "M39.05 0.83C39.11 0.8,39.17 0.8,39.26 0.8C39.6 0.8,40 1.09,40.58 1.81C42.91 4.49,44.56 9.15,44.56 12.95C44.56 13.24,44.5 13.47,44.5 13.76C44.24 18.28,42.4 22,38.74 25.51L37.76 26.46L37.41 26.84L37.41 26.95L37.61 27.81L37.93 29.37L38.25 30.81C38.68 32.77,38.85 33.78,38.85 33.78C38.85 33.78,38.85 33.78,38.85 33.78C38.85 33.78,38.97 33.78,39.11 33.75C39.26 33.75,39.72 33.69,40.21 33.69C40.55 33.69,40.9 33.75,41.07 33.75C45.13 34.27,48.27 37.17,49.16 41.26C49.34 41.93,49.39 42.65,49.39 43.37C49.39 47.25,47.06 50.97,43.17 52.73C42.94 52.87,42.86 52.9,42.86 52.9L42.86 52.93C42.86 52.93,43.03 53.59,43.17 54.34L43.6 56.53L44.01 58.28C44.24 59.41,44.35 60.21,44.35 60.93C44.35 61.57,44.27 62.14,44.12 62.81C43.14 66.81,39.66 69.2,36.03 69.2C34.24 69.2,32.4 68.62,30.79 67.33C29.35 66.12,28.72 65.02,28.72 63.58C28.72 61.05,30.76 59.26,32.89 59.26C33.64 59.26,34.39 59.49,35.11 59.93C36.32 60.76,36.87 62.03,36.87 63.27C36.87 65.17,35.54 67.04,33.27 67.18L33.04 67.18L33.21 67.3C34.16 67.7,35.11 67.9,36.03 67.9C38.36 67.9,40.55 66.72,41.88 64.68C42.63 63.53,43.03 62.17,43.03 60.82C43.03 60.3,42.94 59.78,42.83 59.21C42.83 59.15,42.74 58.69,42.63 58.26C41.99 55.15,41.62 53.33,41.62 53.33C41.62 53.33,41.62 53.33,41.62 53.33C41.56 53.33,41.44 53.33,41.36 53.39C41.07 53.45,40.47 53.59,40.21 53.62C39.57 53.71,38.97 53.73,38.39 53.73C32.75 53.73,27.51 49.93,25.69 44.32C25.23 42.82,24.97 41.32,24.97 39.82C24.97 36.83,25.92 33.89,27.76 31.27C29.78 28.42,31.8 25.97,34.27 23.44L35.14 22.54L34.94 21.48L34.56 19.72L34.07 17.48C33.93 16.64,33.76 15.83,33.73 15.66C33.58 14.71,33.5 13.79,33.5 12.84C33.5 9.21,34.68 5.72,36.89 2.93C37.56 2.07,38.74 0.92,39.05 0.83M40.81 6.53C40.75 6.53,40.67 6.53,40.58 6.53C39.4 6.53,37.87 7.63,36.84 9.24C35.77 10.82,35.22 12.92,35.22 15.08C35.22 15.66,35.25 16.27,35.34 16.87C35.43 17.3,35.45 17.59,35.68 18.63L36.09 20.44C36.2 20.99,36.29 21.42,36.29 21.48L36.29 21.48C36.32 21.48,37.21 20.5,37.5 20.15C40.38 16.9,42.11 13.47,42.48 10.45C42.51 10.16,42.51 9.93,42.51 9.64C42.51 8.75,42.4 7.88,42.19 7.42C41.96 6.96,41.44 6.59,40.81 6.53M36.46 28.79C36.4 28.39,36.32 28.07,36.32 28.02C36.32 28.02,36.32 28.02,36.29 28.02C36.23 28.02,34.99 29.46,34.13 30.46C32.66 32.25,31.11 34.38,30.47 35.42C29.26 37.46,28.66 39.74,28.66 41.98C28.66 43.45,28.95 44.86,29.46 46.22C31.02 50.22,34.59 52.73,38.48 52.73C38.94 52.73,39.46 52.7,39.95 52.61C40.58 52.5,41.36 52.27,41.36 52.18L41.36 52.18C41.36 52.18,41.3 51.89,41.21 51.57L40.38 47.46L39.72 44.37L39.28 42.24L38.82 40.17C38.59 38.93,38.51 38.61,38.51 38.61C38.51 38.61,38.51 38.59,38.48 38.59C38.31 38.59,37.38 39.05,36.98 39.33C35.48 40.37,34.71 42.01,34.71 43.63C34.71 45.15,35.45 46.68,36.89 47.57C37.21 47.77,37.33 47.95,37.33 48.15C37.33 48.18,37.33 48.26,37.33 48.29C37.27 48.64,37.07 48.78,36.78 48.78C36.66 48.78,36.52 48.75,36.35 48.67C33.7 47.51,31.91 44.78,31.91 41.78L31.91 41.78C31.91 38.33,34.07 35.33,37.38 34.15L37.56 34.09L37.27 32.65L36.46 28.79M40.78 38.41C40.55 38.38,40.32 38.38,40.15 38.38C40.09 38.38,40 38.38,39.95 38.38L39.8 38.38L39.92 38.9L40.52 41.72L40.9 43.57L41.3 45.38L42.11 49.39L42.42 50.91C42.54 51.32,42.6 51.66,42.63 51.66C42.63 51.66,42.63 51.66,42.63 51.66C42.65 51.66,43.14 51.37,43.46 51.14C44.93 50.11,46.02 48.49,46.43 46.82C46.57 46.28,46.63 45.7,46.63 45.15C46.63 41.81,44.15 38.79,40.78 38.41"   # VexFlow's G clef (as in the OSMD staff); staff lines y = 14..54, G line y = 44
+
+
+def html_clef(st):
+    """The G clef, only at the very beginning of the song; its curl sits on the reciting line (G)
+    and the line starts exactly at its right side."""
+    if st.get("clef_done"):
+        return ""
+    st["clef_done"] = True
+    k = CLEF_SIZE * (2 * VK * st["step"]) / 10       # em per VexFlow unit (CLEF_SIZE x a real staff space)
+    x0, x1, y0, y1 = 24.97, 49.4, 0.8, 69.2          # the glyph's own outline: the line starts at x1
+    return (f'<span class="s clef" style="width:{(x1 - x0) * k:.3f}em">&#8203;'
+            f'<svg viewBox="{x0} {y0} {x1 - x0:.2f} {y1 - y0:.1f}" style="left:0;top:{-st["L"] - (44 - y0) * k:.3f}em;'
+            f'width:{(x1 - x0) * k:.3f}em;height:{(y1 - y0) * k:.3f}em" aria-hidden="true">'
+            f'<path d="{G_CLEF}"/></svg></span>')
+
+
+def html_whole(st):
+    """A whole note (4/4) on the reciting line: an open oval with a slanted hole."""
+    u = st["step"]
+    rx, ry = LONG * 1.45, SHORT * 1.35
+    x0, y1 = -rx - 0.1, ry + 0.1
+    inner = (f'<ellipse cx="0" cy="0" rx="{rx:.3f}" ry="{ry:.3f}"/>'
+             f'<ellipse cx="0" cy="0" rx="{rx * 0.48:.3f}" ry="{ry * 0.62:.3f}" '
+             f'transform="rotate(-55)" style="fill:var(--paper)"/>')
+    return (f'<svg class="whole" viewBox="{x0:.3f} {-y1:.3f} {-2 * x0:.3f} {2 * y1:.3f}" '
+            f'style="top:{-st["L"] - y1 * u:.3f}em;margin-left:{x0 * u:.3f}em;'
+            f'width:{-2 * x0 * u:.3f}em;height:{2 * y1 * u:.3f}em" aria-hidden="true">{inner}</svg>')
+
+
+def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
+    """Experiment 'één lijn': the reciting note is ONE line above the text (span.ln);
+    recitation is drawn as one long note on that line (span.rec over the whole run,
+    spaces included), every formula note is an oval on / above / below the line with
+    short ledger lines -- also a formula note on the reciting note itself."""
+    toks = []                                         # (kind, html): r = recited, o = other, " " = space
+    st["seg"] = st.get("seg", 0) + 1                  # a segment = one run of formula notes (ledger lines join)
+    fresh = False
+    for wi, w in enumerate(words):
+        if wi:
+            toks.append((" ", " "))
+        for s, rn in w:
+            if s == MEDIANT:
+                toks.append(("p", '<span class="pause">&nbsp;*</span>'))
+            elif s in SYMS:
+                toks.append(("p", add(s, None, 1.4, "syl rest")
+                             + f'<span class="pause">&nbsp;{s[-1]}</span></span>'))
+            elif rn is not None:
+                if fresh:
+                    st["seg"] += 1
+                    fresh = False
+                toks.append(("o", add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),
+                                      "syl acc" if isinstance(s, Acc) else
+                                      "syl mov" if isinstance(s, Mov) else "syl", 1)
+                             + html_syllable(s, list(rn), st) + "</span>"))
+            else:
+                for sub in syllabify(s):
+                    toks.append(("r", (add(sub, [tenor_m], syllable_beats(sub)), sub)))
+                    fresh = True
+    tail = []                                         # a closing * or † stays off the line
+    while toks and toks[-1][0] in ("p", " "):
+        tail.insert(0, toks.pop()[1])
+    out, k, n = [], 0, len(toks)
+    while k < n:
+        if toks[k][0] != "r":
+            out.append(toks[k][1]); k += 1; continue
+        j = k
+        while j < n and (toks[j][0] == "r" or (toks[j][0] == " " and j + 1 < n and toks[j + 1][0] == "r")):
+            j += 1
+        parts = []
+        for m, t in enumerate(toks[k:j]):
+            if t[0] == " ":
+                parts.append(" ")
+            elif m == 0:                              # the reciting note: one whole note at the start
+                parts.append(t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span>')
+            else:
+                parts.append(t[1][0] + esc(t[1][1]) + "</span>")
+        out.append('<span class="rec">' + "".join(parts) + "</span>")
+        k = j
+    last_real = get_last()
+    if last_real >= 0:
+        entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
+    return html_clef(st) + '<span class="ln">' + "".join(out) + "</span>" + "".join(tail), entries
+
+
+LIJN_CSS = """
+.ln,.rec{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ln{padding-top:__LP__em;background:linear-gradient(var(--note),var(--note)) 0 calc(var(--lnD,0em) - var(--L) - __LW2__em)/100% __LW__em no-repeat}
+.ln{padding-left:.2em}
+.verse .half.hasclef{padding-top:1.1em}
+body.v-klem .clef,body.v-tekst .clef{display:none}
+.half{line-height:__LH__}
+.verse .half{padding-top:.1em}
+body.v-klem .half,body.v-tekst .half{padding-top:0}
+body.v-klem .ln,body.v-klem .rec,body.v-tekst .ln,body.v-tekst .rec{background:none}
+"""
+
+LIJN_JS = """<script>(function(){function f(){var l=document.querySelector('.ln'),s=document.querySelector('.ln .syl');if(!l||!s)return;
+var fs=parseFloat(getComputedStyle(l).fontSize),cs=document.createElement('span');cs.className='s';cs.textContent='x';s.parentNode.insertBefore(cs,s);
+var y=(cs.getBoundingClientRect().top-l.getClientRects()[0].top)/fs;cs.remove();document.documentElement.style.setProperty('--lnD',y.toFixed(3)+'em');}
+
+function h(){f();}
+h();if(document.fonts)document.fonts.ready.then(h);addEventListener('resize',h);addEventListener('load',h);})();</script>"""
 
 
 def site_footer():
@@ -1825,6 +1950,7 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .syl:hover{background:rgba(140,43,31,.09)}
 .syl.lit{background:rgba(140,43,31,.16);color:var(--accent)}
 .syl.lit .s svg{fill:var(--accent)}
+.syl.lit .s svg.whole ellipse+ellipse{fill:var(--paper)}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
 .acc{font-weight:700}
 .mov{font-style:italic}
@@ -1983,7 +2109,17 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
           "gap_a": -0.04, "gap_b": 0.02}
     u = st["step"]
     up = down = 0.0
-    for nm in all_neumes(meta, verses):
+    if NOTATIE_LIJN and mode != "numbers":
+        st["lijn"], st["on_line"] = True, True          # the line IS the reciting note
+        for nm in all_neumes(meta, verses):
+            _, bb = neume_geometry(nm, True)
+            up, down = max(up, bb[3] * u), max(down, -bb[1] * u)
+        down = max(down, SHORT * u)
+        st["L"] = 0.16 + down                          # text top -> line, in em (per line: see below)
+        lh = 1 + st["L"] + up + 0.15
+        lp = st["L"] + up + 0.1
+        rb = 2 * SHORT * u * 0.45                     # the long note: a bit thinner than a note head
+    for nm in all_neumes(meta, verses) if not st.get("lijn") else []:
         if mode == "numbers":
             ext = 0.55
             up, down = (up, max(down, ext)) if min(nm) < 0 else (max(up, ext), down)
@@ -1993,9 +2129,14 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
             down = max(down, st["gap_b"] - bb[1] * u)
         else:
             up = max(up, st["gap_a"] + bb[3] * u)
-    lh = max(1.3, 1 + up + down + 0.08)
+    if not st.get("lijn"):
+        lh = max(1.3, 1 + up + down + 0.08)
     css = (CSS.replace("__ACCENT__", ACCENT_HEX).replace("__NOTE__", NOTE_HEX)
            .replace("__LH__", f"{lh:.3f}").replace("__VGAP__", f"{verse_gap_em:g}") + SING_CSS)
+    if st.get("lijn"):
+        css += (LIJN_CSS.replace("__LP__", f"{lp:.3f}").replace("__LW__", f"{LINE_W_LIJN * u:.4f}").replace("__LW2__", f"{LINE_W_LIJN * u / 2:.4f}")
+                .replace("__RB2__", f"{rb / 2:.3f}").replace("__RB__", f"{rb:.3f}")
+                .replace("__LH__", f"{lh:.3f}"))
 
     kind = f"{meta['label']} {meta['chapter']}".strip().upper()
     top = []
@@ -2041,10 +2182,23 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         for k, words in enumerate(disp):
             cls = "half" + (f" ind{levels[k]}" if levels[k] else "")
             num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
+            sty = ""
+            if st.get("lijn"):                     # per line: the line sits just above its own notes
+                hu = hd = SHORT * u
+                for w in words:
+                    for _s, rn in w:
+                        if rn:
+                            _, bb = neume_geometry(list(rn), True)
+                            hu, hd = max(hu, bb[3] * u), max(hd, -bb[1] * u)
+                st["L"] = 0.16 + hd
+                sty = f' style="--L:{st["L"]:.3f}em"'
+            first_clef = st.get("lijn") and not st.get("clef_done")
             html, entries = html_line_sing(words, st, meta, ctr)
+            if first_clef and st.get("clef_done"):
+                cls += " hasclef"
             seq.extend(entries)
             seq.append([-1, None, 2.2])            # a breath at the end of each line
-            halves.append(f'<span class="{cls}">{num}{html}</span>')
+            halves.append(f'<span class="{cls}"{sty}>{num}{html}</span>')
         vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
         for rb in v.get("rubrics", []):
@@ -2055,6 +2209,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title><style>{css}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
+           + (LIJN_JS if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)

@@ -160,6 +160,14 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   bewaard als `bg_view` in localStorage. Weergave en Autoplay zitten in een uitklapper `<details class="more">`
   ("Meer"), zodat de balk rustig blijft; knoppen gebruiken SVG-iconen (`IC_PLAY`/`IC_PAUSE`), geen emoji.
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
+- **Notatie met één lijn** (meezing-HTML, keuze Marco 7 dec.; `NOTATIE_LIJN`, uit met `NOTATIE=oud`; de PDF
+  heeft nog de oude notatie): boven elke regel één lijn = de reciteertoon (`span.ln`, CSS-achtergrond, hoogte
+  per regel via `--L`, uitgelijnd door `LIJN_JS`). De recitatie = één hele noot (`html_whole`) op de eerste
+  gereciteerde lettergreep; elke formulenoot (ook op de reciteertoon) is een kop op/boven/onder de lijn. Hulplijnen
+  (`neume_geometry(..., skip_tenor=True)`) alleen op ±2, ±4..., binnen één groep doorgetrokken van eerste tot laatste
+  noot die hem raakt, nooit over lettergrepen heen; geen hulplijn op de reciteertoon. Hoofdlijn en hulplijnen even
+  dik (`LINE_W_LIJN`). G-sleutel (VexFlow-glyph, `G_CLEF`, `CLEF_SIZE`) alleen aan het begin van het gezang; de lijn
+  begint precies aan zijn rechterkant. De lijn eindigt bij de tekst: een afsluitend † of * staat erbuiten.
 - **Meezing-speler** (`SING_JS`/`SING_CSS`): tonen worden steeds ~8 s vooruit ingepland
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange
   psalm (104) startte anders duizenden oscillatoren en bleef op mobiel stil. Bediening wordt *sticky* zodra er afgespeeld is (`.sing.on`; daarvoor scrollt de balk gewoon mee met de pagina);
