@@ -1925,7 +1925,7 @@ html[data-rec=fade] .mel.s1{margin-right:-1.6em;padding-right:1.6em;background-i
 html[data-rec=fade] .mel.s0.s1{background-image:linear-gradient(90deg,transparent,var(--note) 1.6em,var(--note) calc(100% - 1.6em),transparent)}
 .half.mh{line-height:var(--LH)}
 .verse .half.mh{padding-top:var(--PT);margin-bottom:calc(0em - var(--PT))}
-.verse .half.mh:not(:first-child){padding-top:calc(var(--PT) + .8em)}
+.verse .half.mh:not(:first-child){padding-top:calc(var(--PT) + .45em)}
 .verse .half.hasclef{padding-top:1.1em}
 body.v-klem .clef,body.v-tekst .clef{display:none}
 .half{line-height:__LH__}
@@ -2156,7 +2156,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
             _, bb = neume_geometry(nm, True)
             up, down = max(up, bb[3] * u), max(down, -bb[1] * u)
         down = max(down, SHORT * u)
-        st["L"] = 0.12 + down                          # text top -> line, in em: the same for every line
+        st["L"] = 0.02 + down                          # text top -> line, in em: the same for every line
         L_all = st["L"]
         lh = 1.5                                        # plain recitation: ordinary leading
         lp = st["L"] + up + 0.1
