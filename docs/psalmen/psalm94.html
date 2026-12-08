@@ -296,12 +296,12 @@ document.addEventListener('change',function(e){if(e.target&&e.target.id==='showN
 if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeObserver(hl).observe(m);}})();</script>
 </main><script>window.BG_INSTR=(function(){
  // Klanken voor de meezing-speler (Web Audio, zonder geluidsbestanden).
- // pluck: elke lettergreep opnieuw aangeslagen (snaren/piano sterven uit); anders één doorlopende toon.
+ // pluck: snaren/piano sterven uit; de recitatie is één aanslag (Marco 8 dec.: niet opnieuw aanslaan).
  var LIST=[["orgel","Orgel (zacht)"],["piano","Piano"],["koor","Koor (aah)"],["lier","Lier"],
            ["kanun","Kanun"],["oud","Oud"],["ney","Ney (fluit)"]];
- var KS={lier:{soft:.6,pos:.22,S:.4,t60:5.5,len:6,gain:.53,rel:.35},
-         kanun:{soft:.16,pos:.27,S:.15,t60:4,len:5,gain:.56,rel:.3},
-         oud:{soft:.3,pos:.13,S:.3,t60:1.8,len:3,gain:.85,rel:.18}};
+ var KS={lier:{soft:.6,pos:.22,S:.4,t60:5.5,len:8,gain:.53,rel:.35},
+         kanun:{soft:.16,pos:.27,S:.15,t60:4,len:7,gain:.56,rel:.3},
+         oud:{soft:.3,pos:.13,S:.3,t60:1.8,len:4,gain:.85,rel:.18}};
  var INFO={orgel:{pluck:0},piano:{pluck:1},koor:{pluck:0},lier:{pluck:1},kanun:{pluck:1},oud:{pluck:1},ney:{pluck:0}};
  var cache={};
  function noise(ac){ if(ac.__bgNoise) return ac.__bgNoise; var n=ac.sampleRate*2, b=ac.createBuffer(1,n,ac.sampleRate),
@@ -457,9 +457,9 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
    if(p===null){ i++; continue; }                            // psalm would else start thousands of
    if(p.length===1){ var j=i, PL=BG_INSTR.pluck(INS);       // oscillators at once (mobile: silence)
      var again=PL && !seq[i][3] && i>0 && seq[i-1][1] && seq[i-1][1].length===1 && seq[i-1][1][0]===p[0];
-     while(!PL && !seq[j][3] && j+1<seq.length && seq[j+1][1] && !seq[j+1][3] && seq[j+1][1].length===1
+     while(!seq[j][3] && j+1<seq.length && seq[j+1][1] && !seq[j+1][3] && seq[j+1][1].length===1
            && seq[j+1][1][0]===p[0]) j++;                    // recitatie: één doorlopende toon
-     tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])+tail(j), again?0.72:1); i=j+1; }   // snaren: elke lettergreep aanslaan
+     tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])+tail(j), again?0.72:1); i=j+1; }   // recitatie: één aanslag, die uitsterft
    else { var nn=p.length, lead=slot, lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // podatus
      if(lastDur<0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
      for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead+LEG);   // legato inside the neume

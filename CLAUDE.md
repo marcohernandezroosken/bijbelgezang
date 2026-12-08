@@ -191,8 +191,8 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   uitsterven + hamertje), Koor (aah; zaagtanden door formantfilters, vibrato, vierde stem octaaf lager), Lier, Kanun en Oud
   (Karplus-Strong-snaar, verval via `t60`, stemming exact via playbackRate), Ney (fluit + adem). Alles zonder
   geluidsbestanden; alle klanken behalve orgel krijgen een kleine kerknagalm (ConvolverNode). Snaren en piano
-  (`pluck`) slaan elke lettergreep van de recitatie opnieuw aan (vervolg zachter, 0,72) en sterven natuurlijk uit;
-  de andere houden één doorlopende toon. Luidheid per klank gelijkgetrokken op ±-18 LUFS. Offline renderen (mp3-
+  sterven natuurlijk uit; de recitatie is bij alle klanken één aanslag/doorlopende toon (Marco 8 dec.: niet per
+  lettergreep opnieuw aanslaan). Luidheid per klank gelijkgetrokken op ±-18 LUFS. Offline renderen (mp3-
   voorbeelden): zet vóór het laden `window.__bgAC` = een OfflineAudioContext en `window.__bgAhead` groot, klik `#singBtn`
   en roep `startRendering()` aan (`tools/klankvoorbeeld.js`).
 - **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang
