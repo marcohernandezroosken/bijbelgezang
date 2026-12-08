@@ -1760,7 +1760,7 @@ def syllabify(piece):
     return [s for s in syls if s]
 
 
-OPSTART = 1.7                                      # eerste klemtoon van een regel iets langer (Marco 7 dec.)
+OPSTART = 2.3                                      # eerste klemtoon van een regel langer (Marco 7 dec. 1,7; 8 dec. nog wat meer)
 
 
 def opstart_klemtoon(words):
@@ -1895,7 +1895,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                 for sub in syllabify(s):
                     b = syllable_beats(sub)
                     if opstart and opstart[0] == wi and opstart[1] == nsub[0]:
-                        b = max(b * OPSTART, 0.9)
+                        b = max(b * OPSTART, 1.25)
                     nsub[0] += 1
                     toks.append(("r", (add(sub, [tenor_m], b), sub)))
                     fresh = True
@@ -2105,7 +2105,7 @@ SING_JS = """(function(){
    if(autoChk) autoChk.checked = localStorage.getItem("bg_autoplay")==="1";   // standaard uit
  }catch(e){}
  showTempo();
- function slotLen(){ return 0.47*Math.pow(1.08, 5-(+tempo.value)); }    // 1=traag .. 7=snel; factor 1,08 per stap, 4 = vroegere 3 (Marco 7 dec.)
+ function slotLen(){ return 0.47*Math.pow(1.08, 6-(+tempo.value)); }    // 1=traag .. 7=snel; factor 1,08 per stap; 7 dec. en 8 dec. telkens één stap trager
  function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
  var IC_PLAY='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>',
      IC_PAUSE='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/></svg>';

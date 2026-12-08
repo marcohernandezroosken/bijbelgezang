@@ -148,7 +148,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Timing** (`html_line_sing`): recitatie via `syllable_beats` (medeklinker-gewogen,
   basis 0,55 — medeklinkerrijke lettergrepen als "bloedverwant" duren langer); gemarkeerde
   noot = 1,0 tel per noot (podatus dus 2 tellen); slothoud = 2,6 (enkel) / 3,4 (podatus);
-  ademhaling na elke regel = 2,2 tel; de eerste klemtoon in de recitatie aan het begin van een regel (niet als de regel met de intonatie begint) duurt ×1,7 (min. 0,9 tel; `OPSTART`, `opstart_klemtoon` met klemtoonregels uit tools/palmer.py), zodat de zanger kan opstarten (Marco 7 dec.); rust bij een †-teken = 1,4 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
+  ademhaling na elke regel = 2,2 tel; de eerste klemtoon in de recitatie aan het begin van een regel (niet als de regel met de intonatie begint) duurt ×2,3 (min. 1,25 tel; 8 dec. verlengd; `OPSTART`, `opstart_klemtoon` met klemtoonregels uit tools/palmer.py), zodat de zanger kan opstarten (Marco 7 dec.); rust bij een †-teken = 1,4 tel. Legato: opeenvolgende noten overlappen 0,05 s (`LEG`),
   niet vóór een ademhaling; nog steeds losse tonen per noot (geen glijdende oscillator). Recitatie op de reciteertoon
   klinkt als één doorlopende toon; een herhaalde noot in de formule (mediatie/slot, `=`; entry-veld 3 = `pointed`)
   wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
@@ -182,7 +182,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   (`topUp`, ook via een 1-s-interval als het tabblad verborgen is), niet alles tegelijk: een lange
   psalm (104) startte anders duizenden oscillatoren en bleef op mobiel stil. Bediening wordt *sticky* zodra er afgespeeld is (`.sing.on`; daarvoor scrollt de balk gewoon mee met de pagina);
   pauze/hervatten bewaart de plek (`curIdx`); klik op een lettergreep om te springen;
-  tempo (slider 1–7 met uitlezing `x/7`; `slotLen` = 0,47 × 1,08^(5−stap), kleine stappen op verzoek van Marco 6 dec.; 7 dec. alles één stap trager: 4 = vroegere 3) en toonhoogte passen tijdens het zingen live toe;
+  tempo (slider 1–7 met uitlezing `x/7`; `slotLen` = 0,47 × 1,08^(6−stap), kleine stappen op verzoek van Marco 6 dec.; 7 dec. en 8 dec. telkens alles één stap trager: 4 = de 2 van vóór 7 dec.) en toonhoogte passen tijdens het zingen live toe;
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd), en niet binnen 8 s nadat de
   gebruiker zelf scrolde (`userScroll`: wheel/touchmove/pijltjes), anders trekt de pagina terug en schokt hij.
 - **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang
