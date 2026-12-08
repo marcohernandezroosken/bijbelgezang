@@ -190,8 +190,9 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
   uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren
   (autoplay-beleid). AudioContext wordt gedeeld via `window.__bgAC`. Terug-knop = herladen.
-- **Vorige/volgende**: boven en onder elke pagina knoppen met de naam van het vorige/volgende
-  gezang ("‹ Psalm 12", "Psalm 14 ›") en in het midden een link naar de beginpagina
+- **Vorige/volgende**: boven en onder elke pagina knoppen met alleen een pijl (‹ / ›, Marco 8 dec.: rustiger;
+  ook in de Voorleesbijbel), de naam van het vorige/volgende gezang staat in `title`/`aria-label`
+  (autoplay leest `title`), en in het midden een link naar de beginpagina
   (`nav_html`; volgorde in `build.py`: psalmen oplopend, daarna de oden zodra die pagina's hebben).
 - **Donkere modus** (Marco 8 dec.; `THEMA_HEAD`/`THEMA_CSS`/`THEMA_KNOP` in psalmpoint.py, gebruikt door alle pagina's
   via `site_footer()` en de `<head>`): keuze Licht/Donker/Automatisch onderaan elke pagina plus een rond icoontje

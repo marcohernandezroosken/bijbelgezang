@@ -2126,7 +2126,7 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .pnav a:hover{background:var(--accent);color:#fff}
 .pnav a.home,.pnav a.home:hover,.pnav a.home:active,.pnav a.home:focus{border-color:transparent;
  background:transparent;color:var(--accent);font-size:1em;outline:none;-webkit-tap-highlight-color:transparent}
-.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
 .pnav.stack{flex-wrap:wrap;row-gap:.5em}
 .keuze{display:none;justify-content:center;flex-wrap:wrap;gap:.4em;margin:.5em 0 .3em;font-size:.9em}
 .keuze a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
@@ -2268,7 +2268,7 @@ SING_JS = """(function(){
  // (zodat de browser het geluid niet blokkeert, zoals bij een nieuwe pagina wel gebeurt) ---
  function songEnd(){ if(!autoChk || !autoChk.checked) return;
   var nx=document.querySelector(".pnav a.next"); if(!nx) return;
-  btn.textContent="Volgende: "+nx.textContent.replace(/\\s*›\\s*$/,"")+"…";
+  btn.textContent="Volgende: "+(nx.title||"")+"…";
   setTimeout(function(){ if(!playing && autoChk.checked) loadNext(nx.href); },1800); }
  function loadNext(href,keep){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
    var d=new DOMParser().parseFromString(h,"text/html"), st=d.querySelector("head style");
@@ -2308,13 +2308,16 @@ def nav_html(nav):
     -> a bar with the previous / next song by name."""
     if not nav:
         return ""
-    def link(key, cls, fmt):
+    def link(key, cls, fmt, aria=None):
         it = nav.get(key)
         if not it:
             return f'<span class="{cls}"></span>'
+        if aria:   # vorige/volgende: alleen een pijl (Marco 8 dec.), de naam in title/aria-label
+            return (f'<a class="{cls}" href="{esc(it[0])}" title="{esc(it[1])}" '
+                    f'aria-label="{aria}: {esc(it[1])}">{fmt}</a>')
         return f'<a class="{cls}" href="{esc(it[0])}">{fmt % esc(it[1])}</a>'
-    return ('<nav class="pnav">' + link("prev", "prev", "‹&nbsp;%s") + link("home", "home", "%s")
-            + link("next", "next", "%s&nbsp;›") + '</nav>')
+    return ('<nav class="pnav">' + link("prev", "prev", "‹", "Vorige") + link("home", "home", "%s")
+            + link("next", "next", "›", "Volgende") + '</nav>')
 
 
 def keuze_html(k):

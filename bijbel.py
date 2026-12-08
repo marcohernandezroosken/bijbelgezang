@@ -294,7 +294,7 @@ h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--ac
 .pnav a:hover{background:var(--accent);color:#fff}
 .pnav a.home{border-color:transparent}
 .pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
-.pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
 .pnav.stack{flex-wrap:wrap;row-gap:.5em}
 .pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
 .book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
@@ -449,8 +449,11 @@ def render_chapter(ch, all_chs, prev, nxt):
         strip_html = '<nav class="strip">' + "".join(strip) + "</nav>"
 
     def nav(cls=""):
-        p = f'<a class="prev" href="{href(prev)}">‹&nbsp;{html.escape(title(prev))}</a>' if prev else '<span class="prev"></span>'
-        n = f'<a class="next" href="{href(nxt)}">{html.escape(title(nxt))}&nbsp;›</a>' if nxt else '<span class="next"></span>'
+        # alleen een pijl (Marco 8 dec.); de naam staat in title/aria-label
+        p = (f'<a class="prev" href="{href(prev)}" title="{html.escape(title(prev))}" '
+             f'aria-label="Vorige: {html.escape(title(prev))}">‹</a>') if prev else '<span class="prev"></span>'
+        n = (f'<a class="next" href="{href(nxt)}" title="{html.escape(title(nxt))}" '
+             f'aria-label="Volgende: {html.escape(title(nxt))}">›</a>') if nxt else '<span class="next"></span>'
         return f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{ch["book"][1]}">Voorleesbijbel</a>{n}</nav>'
 
     notes_html = ""
