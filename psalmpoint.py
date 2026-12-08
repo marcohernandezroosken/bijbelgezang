@@ -2054,25 +2054,15 @@ window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}
 pas();setInterval(pas,60000);addEventListener("pageshow",pas);
 addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script>"""
 
-# De keuzeknop (onderaan elke pagina, plus een klein rondje rechtsboven dat door de drie keuzes loopt).
+# De keuzeknop onderaan elke pagina: zon (licht), maan (donker), halve cirkel (automatisch); Marco 8 dec.
 THEMA_KNOP = ('<p class="thema"><span class="seg" role="group" aria-label="Weergave">'
-              '<button type="button" data-m="licht">Licht</button>'
-              '<button type="button" data-m="donker">Donker</button>'
-              '<button type="button" data-m="auto" title="Donker vanaf een uur voor zonsondergang tot zonsopkomst">'
-              'Automatisch</button></span></p>'
-              '<button type="button" class="themahoek" data-m="volgende" title="Licht, donker of automatisch" '
-              'aria-label="Weergave: licht, donker of automatisch">'
-              '<svg viewBox="0 0 24 24" aria-hidden="true"><g class="i-zon"><circle cx="12" cy="12" r="4.2"/>'
-              '<path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8'
-              'M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g>'
-              '<path class="i-maan" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>'
-              '<g class="i-auto"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z"/></g></svg></button>'
+              '<button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button>'
+              '<button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>'
+              '<button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" '
+              'aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p>'
               '<script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;'
-              'var V={auto:"donker",donker:"licht",licht:"auto"};'
-              'document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-m]");'
-              'if(!b||!window.bgThema||!b.closest(".thema,.themahoek"))return;var m=b.getAttribute("data-m");'
-              'if(m==="volgende")m=V[document.documentElement.getAttribute("data-thema")||"auto"];'
-              'window.bgThema.zet(m);});})();</script>')
+              'document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");'
+              'if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script>')
 
 # Kleuren in donker + de knopjes; gedeeld door alle pagina's (meezing, beginpagina, Voorleesbijbel).
 THEMA_CSS = """
@@ -2093,21 +2083,14 @@ html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
 html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
 .thema{margin:1.2em 0 .3em}
 .seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
-.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.2em .8em;cursor:pointer}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
 .seg button+button{border-left:1px solid currentColor}
 .seg button:hover{background:var(--accent);color:#fff}
 html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
 html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
-.themahoek{position:absolute;top:.35em;right:max(.35em,env(safe-area-inset-right));width:1.7em;height:1.7em;padding:.25em;
- border:0;border-radius:50%;background:transparent;color:var(--mute);cursor:pointer;opacity:.75;z-index:10}
-.themahoek:hover{opacity:1;color:var(--accent)}
-.themahoek svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
-.themahoek .i-maan{fill:currentColor;stroke:none}
-.themahoek .i-auto path{fill:currentColor;stroke:none}
-.themahoek .i-zon,.themahoek .i-maan,.themahoek .i-auto{display:none}
-html[data-thema=licht] .themahoek .i-zon,html[data-thema=donker] .themahoek .i-maan,
-html[data-thema=auto] .themahoek .i-auto,html:not([data-thema]) .themahoek .i-auto{display:inline}
-@media print{.thema,.themahoek{display:none}}
+@media print{.thema{display:none}}
 """
 
 

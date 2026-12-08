@@ -195,8 +195,8 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   (autoplay leest `title`), en in het midden een link naar de beginpagina
   (`nav_html`; volgorde in `build.py`: psalmen oplopend, daarna de oden zodra die pagina's hebben).
 - **Donkere modus** (Marco 8 dec.; `THEMA_HEAD`/`THEMA_CSS`/`THEMA_KNOP` in psalmpoint.py, gebruikt door alle pagina's
-  via `site_footer()` en de `<head>`): keuze Licht/Donker/Automatisch onderaan elke pagina plus een rond icoontje
-  rechtsboven dat door de drie loopt (`bg_thema`, standaard auto). Automatisch = donker vanaf een uur voor zonsondergang
+  via `site_footer()` en de `<head>`): keuze onderaan elke pagina als drie symbolen: zon (licht), maan (donker),
+  halve cirkel (automatisch); geen knop bovenaan (Marco 8 dec.) (`bg_thema`, standaard auto). Automatisch = donker vanaf een uur voor zonsondergang
   tot zonsopkomst, berekend voor Utrecht (buiten tijdzone Amsterdam/Brussel ruwe schatting uit de tijdzone; geen
   locatievraag), elke minuut opnieuw. `<html data-theme=dark|light>` = wat er getoond wordt; donkere kleuren via de
   CSS-variabelen (`--note-rgb`/`--accent-rgb` voor de rgba's; nieuwe kleuren dus altijd als variabele). De OSMD-notenbalk
