@@ -186,6 +186,15 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   tempo (slider 1–7 met uitlezing `x/7`; `slotLen` = 0,47 × 1,08^(6−stap), kleine stappen op verzoek van Marco 6 dec.; 7 dec. en 8 dec. telkens alles één stap trager: 4 = de 2 van vóór 7 dec.) en toonhoogte passen tijdens het zingen live toe;
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd), en niet binnen 8 s nadat de
   gebruiker zelf scrolde (`userScroll`: wheel/touchmove/pijltjes), anders trekt de pagina terug en schokt hij.
+- **Klank** (`#instrSel`, `bg_instr`, Marco 8 dec.; `INSTR_JS` = `window.BG_INSTR` in psalmpoint.py, vóór SING_JS in de
+  pagina): Orgel (zacht) = de oorspronkelijke sinus+boventonen (standaard, zonder nagalm), Piano (boventonen die elk
+  uitsterven + hamertje), Koor (aah; zaagtanden door formantfilters, vibrato, vierde stem octaaf lager), Lier, Kanun en Oud
+  (Karplus-Strong-snaar, verval via `t60`, stemming exact via playbackRate), Ney (fluit + adem). Alles zonder
+  geluidsbestanden; alle klanken behalve orgel krijgen een kleine kerknagalm (ConvolverNode). Snaren en piano
+  (`pluck`) slaan elke lettergreep van de recitatie opnieuw aan (vervolg zachter, 0,72) en sterven natuurlijk uit;
+  de andere houden één doorlopende toon. Luidheid per klank gelijkgetrokken op ±-18 LUFS. Offline renderen (mp3-
+  voorbeelden): zet vóór het laden `window.__bgAC` = een OfflineAudioContext en `window.__bgAhead` groot, klik `#singBtn`
+  en roep `startRendering()` aan (`tools/klankvoorbeeld.js`).
 - **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang
   (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
   uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren
