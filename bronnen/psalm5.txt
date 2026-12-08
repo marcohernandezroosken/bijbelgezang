@@ -1,3 +1,5 @@
+# controle: 8b6e1c1c42253f91
+# GEGENEREERD uit latex/boeken/psalmen/psalm005.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       5
 psalmtitle:    Ten einde toe; voor de erfgename; een psalm van Dauíd.
@@ -6,9 +8,6 @@ toon:          VIII.2
 alternatief:   II.2 II.1
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 2. Geef ge/hoor aan Mijn uitspraken, o |Heer;
    ver|sta |Mijn |uit|roep.
@@ -39,7 +38,7 @@ transpose:     G
    Hun keel is een geopende |tom|be;
    met hun tong hebben |zij |be|dro|gen.
 
-11. Oordeel hen, o God! * Laat hen vallen vanwege hun eigen |raad|sla=gen;
+11. Oordeel hen, o God! † Laat hen vallen vanwege hun eigen |raad|sla=gen;
    verdrijf hen, naar de menigte van hun oneerbiedigheden, † omdat zij U ver|bit|terd |heb|ben.
 
 12. En laat allen die op U hopen |vro|lijk =zijn;

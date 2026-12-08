@@ -1,3 +1,5 @@
+# controle: f004d72b059b45ef
+# GEGENEREERD uit latex/boeken/psalmen/psalm104.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
 psalmtitle:    Allelóuia!
@@ -6,8 +8,6 @@ toon:          III.1
 alternatief:   III.5
 pointering:    palmer
 transpose:     G
-
-# Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
 1. Be/lijd de Heer openlijk en |roep |Zijn |Naam |aan;
    verkondig Zijn werken on|der |de |na|ti=ën.

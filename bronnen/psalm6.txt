@@ -1,3 +1,5 @@
+# controle: 5b850c25eff637c6
+# GEGENEREERD uit latex/boeken/psalmen/psalm006.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       6
 psalmtitle:    Ten einde toe; onder de hymnes; over de achtste; een psalm van Dauíd.
@@ -5,9 +7,6 @@ heading:       O Heer, bestraf Mij niet
 toon:          II.1
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 2. O Heer, bestraf Mij niet in Uw |woe|de,
    noch tuchtig Mij in |Uw |toorn.

@@ -20,13 +20,20 @@ requirements.txt   reportlab (PDF+noten), music21 + showscore (notenbalk via OSM
 bronnen/psalm<N>.txt   bronbestanden; <N> = LXX-nummer (bv. psalm11.txt = LXX 11 / MT 12)
 bronnen/modi.txt   de modi (psalmtonen) centraal: modus, intonatie, reciteertoon, mediatie, slot
 bronnen/<ode>.txt  hymnes/oden; bestandsnaam = 3e veld in `ODES` (build.py), bv. ode-kolossenzen
-latex/psalmen.tex  de LaTeX-versie van de gebruiker (bron van de vertaling, psalm 1–10)
-latex/cantica.tex  idem voor Kolossenzen 1, Filippenzen 2, Zaligsprekingen (nog zonder toon)
+latex/             DE BRON VAN DE VERTALING (sinds 8 dec. 2026, zie latex/LEESMIJ.md):
+  boeken/<boek>.tex, boeken/psalmen/psalm<NNN>.tex   de tekst die Marco bewerkt (geen pointering)
+  bijbel.tex, psalmboek.tex, opmaak/   de twee PDF-documenten (LuaLaTeX)
+  gen/               gegenereerd voor het psalmboek (tools/psalmboek.py), niet bewerken
+  oud/               de oude Anglican-chant-LaTeX (psalmen.tex, cantica.tex, ...), alleen naslag
+tools/latex2bron.py  latex/boeken/ -> bronnen/*.txt + bronnen/bijbel/*.txt, met automatische pointering
+                   (palmer.py); build.py roept het zelf aan. Weigert als een bron met de hand is bewerkt
+                   (controleregel bovenaan elke bron).
+tools/psalmboek.py   bronnen -> latex/gen/gezangen.tex (vet/cursief/rode streep zoals de site) + notenbalk-PDF's
+tools/maak_pdf.py    alles: latex2bron, psalmboek, lualatex -> docs/bijbel.pdf, docs/psalmboek.pdf
+tools/bron2latex.py  de eenmalige omzetting bronnen -> latex/boeken/ (8 dec.); niet meer nodig
 tools/punteer.py   geeft een recto-tono-bron een modus + mechanische pointering
                    (`python3 tools/punteer.py bronnen/psalm16.txt III.5 VII.7`)
-tools/tex2bron.py  zet latex/*.tex om naar bronnen/ (TONEN = Sarum-keuzes (modusnamen) van de gebruiker,
-                   CANTICA/CANTICA_TONEN voor de cantica; geen toon = recto tono;
-                   vereist `pip install pyphen`)
+tools/tex2bron.py  VEROUDERD (oude LaTeX in latex/oud/); alleen nog als bibliotheek (point_line) gebruikt
 docs/              GitHub Pages-root (committen!)
   index.html         landingspagina 'Bijbelgezang': rooster (151 psalmen) + lijst 'Hymnes en oden'
   psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
@@ -45,16 +52,17 @@ hoofdstuknummers (beschikbare rood en klikbaar, de rest grijs), zoekveld op boek
 vorige/volgende, een hoofdstukstrook, voetnoten onderaan. Boeken en aantallen hoofdstukken: `BOOKS` in
 bijbel.py (Griekse boeknamen Matthaíos, Márkos, Lóukas, Ioánnes, Iákobos, Pétros, Ióudas, Timótheos, Títos, Filémon, keuze Marco 7 dec.; slugs/URL's ongewijzigd; oude namen werken via `ALIAS` en in het zoekveld; Korintiërs enz. blijven) (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronregel = weergaveregel,
 lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` OT-citaat (kleinkapitaal),
-`[^..]` voetnoot, `[@..]` verwijzing. `tools/tex2bijbel.py latex/jacobus.tex jakobus Iákobos` zet de
-LaTeX van de gebruiker om (vervangt 'ulieden' en 'jullie' door 'u allen', Heere door Heer, Jezus door Iesóus, zoals overal op de site).
+`[^..]` voetnoot, `[@..]` verwijzing. Dit formaat wordt nu gegenereerd uit latex/boeken/ (tools/latex2bron.py);
+het oude tools/tex2bijbel.py (vervangt 'ulieden'/'jullie' door 'u allen', Heere door Heer, Jezus door Iesóus) is verouderd.
 Liturgie-fragmenten (Matt 6, Joh 6, 1 Kor 11, Num 6) staan er als losse hoofdstukken; Ps 116 (117) is een gezongen psalm
 (V.1, uit de liturgie). Alle gezongen psalmen staan ook als leestekst in de browser (`from_psalter`).
 De oden/cantica (`ODES` in build.py) staan ook op hun bijbelplaats (`from_ode`, plaats uit `heading:`,
 bv. Lukas 1:46–55 -> Lucas 1); meerdere bronnen voor één hoofdstuk worden samengevoegd (`merge`, Lucas 1 =
 Mariám + Zacharías), met per stuk een link "Zing mee: <naam>". **Eén bron per tekst:** hetzelfde vers in
-twee bronnen geeft een bouwfout. De vertaling pas je dus aan in het bronbestand: `bronnen/psalm<N>.txt`,
-`bronnen/<ode>.txt` (zang + Bijbel) of `bronnen/bijbel/*.txt` (alleen Bijbel). De `latex/*.tex` zijn de
-importbron; tex2bron/tex2bijbel opnieuw draaien overschrijft de bronnen, dus wijzig dan ook de LaTeX.
+twee bronnen geeft een bouwfout. De vertaling pas je aan in **latex/boeken/** (Marco 8 dec.: de LaTeX is leidend); `bronnen/*.txt` en
+`bronnen/bijbel/*.txt` zijn gegenereerd door tools/latex2bron.py (niet met de hand bewerken; het script
+stopt als een bron na het genereren veranderd is). Kop-gegevens van een psalm/ode (toon, alternatief,
+pointering, plechtig, psalmgewijs, transpose) staan als `%@ sleutel: waarde` in de LaTeX.
 **Voorlezen:** `tools/voorlezen.py <stem.onnx> "<bronvermelding>"` spreekt per hoofdstuk een mp3 in met Piper
 (`docs/bijbel/audio/`, alleen gewijzigde hoofdstukken, hash in `index.json`; bronvermelding in `STEM.txt`); een
 hoofdstuk met mp3 krijgt een speler onder de titel. Gekozen stem (6 dec. 2026): Piper nl_NL ronnie (medium), model in de GitHub-release `stem-ronnie` (mls_5809 haperde). Namen worden voor de stem fonetisch gespeld (`UITSPRAAK` in voorlezen.py), de titel wordt niet voorgelezen.
@@ -64,6 +72,7 @@ geen ondertitel (heading) meer; het bijbelse opschrift (`psalmtitle`) staat rood
 Autoplay in de Voorleesbijbel (`READ_JS` in bijbel.py, `#readAuto`, `bg_read_autoplay`): na de mp3 laadt het volgende hoofdstuk op dezelfde pagina en speelt verder.
 
 ## Bouwen
+De PDF's (Bijbel + psalmboek): `python3 tools/maak_pdf.py` (LuaLaTeX, fonts-texgyre, librsvg2-bin).
 ```bash
 pip install -r requirements.txt
 python3 build.py            # extra opties worden doorgegeven: --style numbers --size 12 ...
@@ -111,7 +120,7 @@ Sarum-keuzes van de gebruiker: chanta/chantc = mediatie, chantb/chantd = slot; t
 markeert de laatste X lettergrepen (X = aantal neumen) met `|`, dus precies één noot per
 lettergreep; `=`/`||` voegt de gebruiker zelf toe waar nodig.
 `\chantpauze` = `*`, met `\chantparlong/short` = `†`; `\gloria` -> doxologie Op. 5:13.
-Opnieuw genereren: `python3 tools/tex2bron.py` (overschrijft bronnen/psalm1–10.txt!).
+(Historisch; nu komt alles uit latex/boeken/ via tools/latex2bron.py.)
 
 ## Sarum-modi (Palmer) en open keuzes
 `bronnen/modi.txt` bevat alle modi uit Palmers Table of Tones (neumen-extractie dec. 2026).

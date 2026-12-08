@@ -1,3 +1,5 @@
+# controle: 383f270f5ab15e5d
+# GEGENEREERD uit latex/boeken/psalmen/psalm012.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       12 (13)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.

@@ -1,0 +1,109 @@
+l\documentclass[12pt,twoside]{article}
+
+\usepackage{ragged2e}
+\usepackage[perpage,side,ragged]{footmisc}
+\usepackage[para, perpage]{manyfoot}
+
+% ======================
+% Layout marginale voetnoten
+% ======================
+
+\newlength{\sidenotemarkwidth}
+\setlength{\sidenotemarkwidth}{1.5em}
+
+\makeatletter
+
+\renewcommand{\@makefntext}[1]{%
+    \hangindent=\sidenotemarkwidth
+    \hangafter=1
+    \noindent
+    \makebox[\sidenotemarkwidth][l]{\@makefnmark}%
+    \ignorespaces#1%
+}
+
+\makeatother
+
+\usepackage{lmodern}% http://ctan.org/pkg/lmodern
+\usepackage{slantsc}% http://ctan.org/pkg/slantsc
+
+\usepackage{bbding}  % geeft \CrossMaltese, \Cross, etc.
+\usepackage{graphicx}
+\usepackage{needspace}
+
+\input{preamble-common}
+\input{preamble-bijbel}
+\usepackage{marginfix}
+
+
+\begin{document}
+\onecolumn
+
+% ======================
+% Title page
+% ======================
+\newgeometry{
+    textwidth=32em,
+    hcentering,
+    top=20mm,
+    bottom=20mm
+}
+\thispagestyle{empty}
+
+\vspace*{\fill}
+\begin{center}
+    {\Huge\bfseries DE SEPTUAGINTA BIJBEL}
+
+    {\Large met psalmen naar Anglican Chant}
+\end{center}
+
+\vspace*{\fill}
+
+\begin{center}
+    Vertaling van Marco Hernandez Roosken
+\end{center}
+\newpage 
+\vspace*{\fill}
+
+\textbf{Copyright © 2026 Marco Hernandez Roosken}
+
+De volledige Bijbelvertaling is gemaakt door Marco Hernandez Roosken en valt onder \textbf{CC BY 4.0}: vrij voor commercieel en niet-commercieel gebruik met naamsvermelding.\\{}
+
+De gebruikte psalm chants zijn werken waarvan de autheurs meer dan 70 jaar geleden zijn overleden en bevinden zich in Nederland in het publieke domein.\\{}
+
+Soli Deo Gloria.
+\newpage 
+
+% Ends the title page and restores Bible geometry
+\restoregeometry
+\tableofcontents
+
+
+% ======================
+% Bible
+% ======================
+\deel{HET OUDE TESTAMENT}
+
+\bijbelmodepoezie
+% \input{boeken/psalmen}
+% \input{boeken/psalmen_11_20}
+ 
+\bijbelmodeproza
+% \twocolumn
+
+\deel{HET NIEUWE TESTAMENT}
+\input{boeken/jacobus}
+
+\chantmode
+% \onecolumn
+\begin{chantboeklayout}
+    \input{preamble-chant}
+    \deel{CHANTBOEK}
+    \input{boeken/psalmen}
+    \input{boeken/psalmen_11_20}
+    \input{boeken/psalm 17-20}
+    \newpage{}
+    \input{boeken/canticles}
+    % \input{boeken/psalmen_11_20}
+\end{chantboeklayout}
+
+\end{document}

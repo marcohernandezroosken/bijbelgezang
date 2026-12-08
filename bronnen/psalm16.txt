@@ -1,3 +1,5 @@
+# controle: 97b68edc3f09e645
+# GEGENEREERD uit latex/boeken/psalmen/psalm016.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
 psalmtitle:    Een gebed van Dauíd.
@@ -6,8 +8,6 @@ toon:          III.5
 alternatief:   VII.7
 pointering:    palmer
 transpose:     G
-
-# Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
 1. Luis/ter, o Heer, naar |Mijn |recht|vaar|dig=heid;
    let op |Mijn |smeek|be=de.

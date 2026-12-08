@@ -1,3 +1,5 @@
+# controle: 894d27389b948e09
+# GEGENEREERD uit latex/boeken/psalmen/psalm033.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
 psalmtitle:    Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
@@ -6,8 +8,6 @@ toon:          V.2
 alternatief:   VIII.1
 pointering:    palmer
 transpose:     G
-
-# Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
 2. Ik zal de Heer altijd |ze|ge=nen;
    Zijn lof zal voortdurend |in |Mijn |mond |zijn.

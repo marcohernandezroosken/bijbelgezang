@@ -1,3 +1,5 @@
+# controle: fbecf4b94f749c6a
+# GEGENEREERD uit latex/boeken/matteus.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Zaligsprekingen
 chapter:       
 psalmtitle:    
@@ -5,9 +7,6 @@ heading:       Matthaíos 5:3–12
 toon:          I.1
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/cantica.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 3. Ge/luk/zalig zijn de armen |van |geest,
    want van hen is het koninkrijk |van |de |he|me=len.
@@ -37,7 +36,7 @@ transpose:     G
    en allerlei kwaad tegen u allen spreken om|wil|le |van |Mij.
 
 12. Verblijd u en ver|heug |u,
-   want zo hebben zij ook de profeten vervolgd * die er voor u |al|len |wa|ren.
+   want zo hebben zij ook de profeten vervolgd † die er voor u |al|len |wa|ren.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
    zij de zegen |en |de |eer

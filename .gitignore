@@ -3,3 +3,8 @@ __pycache__/
 .venv/
 venv/
 *.egg-info/
+latex/*.aux
+latex/*.log
+latex/*.toc
+latex/*.out
+latex/*.pdf

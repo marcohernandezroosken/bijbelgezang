@@ -1,3 +1,5 @@
+# controle: c1d3912082fa64f1
+# GEGENEREERD uit latex/boeken/1-korintiers.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 boek: 1 Korintiërs
 hoofdstuk: 11
 bron: De Liturgie (Heilig Avondmaal)

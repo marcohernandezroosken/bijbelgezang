@@ -1,3 +1,5 @@
+# controle: 1db3ea8b6acf61c9
+# GEGENEREERD uit latex/boeken/psalmen/psalm001.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       1
 psalmtitle:    
@@ -6,9 +8,6 @@ toon:          I.4
 alternatief:   I.1
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 1. Ge/luk/zalig is de Man Die niet voortgegaan is in de raad van de oneerbie|di|gen,
    en in de weg van de zondaars niet gestaan heeft, † en op de zetel van de plagen |niet |ge|ze|ten =heeft.

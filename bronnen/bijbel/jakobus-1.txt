@@ -1,3 +1,5 @@
+# controle: c7a4961703a1753e
+# GEGENEREERD uit latex/boeken/jakobus.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 boek: Iákobos
 hoofdstuk: 1
 bron: jacobus.tex

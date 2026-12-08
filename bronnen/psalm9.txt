@@ -1,3 +1,5 @@
+# controle: c87d89af2f583d52
+# GEGENEREERD uit latex/boeken/psalmen/psalm009.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
 psalmtitle:    Ten einde toe; over de verborgenheden van de Zoon; een psalm van Dauíd.
@@ -6,9 +8,6 @@ toon:          VII.7
 alternatief:   I.4
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 2. Ik zal U openlijk belijden, o Heer, met |heel |Mijn |hart;
    Ik zal al Uw wonde|ren |ver|mel|den.

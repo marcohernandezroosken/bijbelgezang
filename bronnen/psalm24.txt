@@ -1,3 +1,5 @@
+# controle: 8ae41c63d2b38fb7
+# GEGENEREERD uit latex/boeken/psalmen/psalm024.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
 psalmtitle:    Een psalm van Dauíd.
@@ -5,8 +7,6 @@ heading:       Tot U, o Heer, hef Ik Mijn ziel op
 toon:          II.1
 pointering:    palmer
 transpose:     G
-
-# Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
 1. Tot U, o Heer, hef Ik Mijn ziel op, Mijn |God.
 
@@ -53,7 +53,7 @@ transpose:     G
 13. Zijn Ziel zal overnachten in het |goe|de,
    en Zijn zaad zal het land |be|ër|ven.
 
-14. De Heer is een Kracht voor degenen die Hem vrezen, *
+14. De Heer is een Kracht voor degenen die Hem vrezen, †
    en Zijn Naam is voor degenen die Hem |vre|zen,
    en Zijn testament, om hen die bekend |te |ma|ken.
 

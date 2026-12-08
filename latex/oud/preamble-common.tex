@@ -1,0 +1,189 @@
+\usepackage[dutch]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xstring}
+\usepackage{tabto}
+\usepackage[
+  a4paper,
+  inner=20mm,
+  textwidth=32em,
+  marginparsep=5mm,
+  marginparwidth=38mm
+]{geometry}
+
+\normalmarginpar
+\setlength{\marginparpush}{0.8\baselineskip}
+
+\usepackage{tabularx}
+\usepackage{xparse}
+\usepackage{microtype}
+
+% ============================================================
+% Manyfoot-noten ook in de buitenmarge plaatsen
+% ============================================================
+
+\makeatletter
+
+% Typesetting van een manyfoot-noot in de marge.
+\newcommand{\MF@sidetext}[2]{%
+  \marginpar{%
+    \reset@font
+    \footnotesize
+    \footnotelayout
+    \def\@thefnmark{#1}%
+    \@makefntext{\ignorespaces#2}%
+  }%
+}
+
+% Bewaar de oorspronkelijke manyfoot-definitie.
+\let\MF@original@newfootnote\newfootnote
+
+% Iedere nieuwe manyfoot-reeks houdt zijn eigen teller en markering,
+% maar de tekst gaat naar de marge in plaats van onderaan de pagina.
+\RenewDocumentCommand{\newfootnote}{O{plain} m}{%
+  \MF@original@newfootnote[#1]{#2}%
+  \expandafter\renewcommand
+    \csname Footnotetext#2\endcsname[2]{%
+      \MF@sidetext{##1}{##2}%
+    }%
+}
+
+\makeatother
+
+\usepackage{fancyhdr}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+% Book name at top centre
+\fancyhead[C]{\boeknaam}
+
+% Page number at outer bottom corner:
+% even pages = left, odd pages = right
+% \fancyfoot[LE,RO]{\thepage}
+
+% Extend footer underneath the margin-note column
+\fancyfootoffset[LE,RO]{\dimexpr\marginparsep+\marginparwidth\relax}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\baselinestretch}{1.15}
+
+\setcounter{tocdepth}{2}
+
+\newcommand{\boeknaam}{}
+
+\newcommand{\boek}[1]{
+    % \clearpage
+    \renewcommand{\boeknaam}{#1}
+    % \thispagestyle{empty}
+    \addcontentsline{toc}{section}{#1}
+    \begin{center}
+        \Huge\textbf{#1}
+    \end{center}
+    % \vspace{2em}
+}
+
+\newcommand{\hfdst}{}
+\newcommand{\hoofdstuk}[1]{
+    \renewcommand{\hfdst}{#1}
+    \addcontentsline{toc}{subsection}{Hoofdstuk #1}
+    % \vspace{1em}
+}
+
+\newcommand{\alineatitel}[1]{
+    \needspace{.10\textheight}
+    % \vspace{1em}
+    \begin{center}
+        \textbf{#1}
+    \end{center}%
+    % \vspace{0.3em}
+}
+
+% ======================
+% Deel (onderverdeling bijbel / chant in de index)
+% ======================
+\newcommand{\deelnaam}{}
+\newcommand{\deel}[1]{%
+    \clearpage
+    \renewcommand{\deelnaam}{#1}
+    \addcontentsline{toc}{part}{#1}%   % part-niveau in de index
+    % \thispagestyle{empty}
+    % \vspace*{\fill}
+    \begin{center}
+        {\Huge\bfseries #1}
+    \end{center}
+    % \vspace*{\fill}
+    % \clearpage
+}
+
+\newcommand{\eolignore}{\catcode`\^^M=9\relax}
+\newcommand{\eolnormal}{\catcode`\^^M=5\relax}
+\newenvironment{bijbeltekst}{\eolignore}{\eolnormal}
+
+\newlength{\bijbelmarge}
+\setlength{\bijbelmarge}{0.0cm}     % extra marge t.o.v. chant, beide modi
+
+\newlength{\versprozamarge}
+\setlength{\versprozamarge}{0em}     % extra links, alleen poëzie
+
+% \newlength{\poezielinks}
+% \setlength{\poezielinks}{\bijbelmarge}
+% \addtolength{\poezielinks}{\versprozamarge}   % = bijbelmarge + versprozamarge
+
+\newif\ifbijbelproza
+\bijbelprozafalse
+\newif\ifadjustwidthopen
+\adjustwidthopenfalse
+
+\newcommand{\chantmode}{%
+    \setlength{\parindent}{0pt}
+
+  % \ifadjustwidthopen\endadjustwidth\global\adjustwidthopenfalse\fi
+  % \adjustwidth{0pt}{0pt}%
+  % \global\adjustwidthopentrue
+}
+
+\newcommand{\bijbelmodeproza}{%
+  % \ifadjustwidthopen\endadjustwidth\fi
+  \setlength{\parindent}{1.5em}
+  \bijbelprozatrue
+  % \adjustwidth{\bijbelmarge}{\bijbelmarge}%
+  % \global\adjustwidthopentrue
+}
+
+\newcommand{\bijbelmodepoezie}{%
+  % \ifadjustwidthopen\endadjustwidth\fi
+  \setlength{\parindent}{0pt}
+
+  \bijbelprozafalse
+  % \adjustwidth{\poezielinks}{\bijbelmarge}%
+  % \global\adjustwidthopentrue
+}
+
+% ============================================================
+% Afzonderlijke bladspiegel voor het chantboek
+% ============================================================
+
+\newenvironment{chantboeklayout}{%
+    \newgeometry{
+        textwidth=180mm,
+        hcentering,
+        top=20mm,
+        bottom=20mm
+    }%
+    \begingroup
+
+    % Chantbook has no marginal footnote column
+    \fancyfootoffset[LE,RO]{0pt}
+
+    \chantmode
+}{%
+    \par
+    \clearpage
+    \endgroup
+    \restoregeometry
+}

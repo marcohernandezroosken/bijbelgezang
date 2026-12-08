@@ -1,3 +1,5 @@
+# controle: b45f4466d3b405c8
+# GEGENEREERD uit latex/boeken/psalmen/psalm003.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       3
 psalmtitle:    Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalóm.
@@ -6,9 +8,6 @@ toon:          VII.1
 alternatief:   VI
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 2. O Heer, waarom zijn zij vermenigvuldigd die |Mij |ver|druk|ken?
    Velen staan |te|gen |Mij |op.

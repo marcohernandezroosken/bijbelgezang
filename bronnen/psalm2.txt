@@ -1,3 +1,5 @@
+# controle: a87be5044c45b689
+# GEGENEREERD uit latex/boeken/psalmen/psalm002.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       2
 psalmtitle:    
@@ -6,9 +8,6 @@ toon:          III.4
 alternatief:   VIII.1
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 1. Waar/om hebben de nati|ën |ge|briesd,
    en hebben de volken zich toegewijd aan ij|del|he|den?

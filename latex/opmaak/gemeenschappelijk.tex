@@ -1,0 +1,65 @@
+% Gemeenschappelijke opmaak van bijbel.tex en psalmboek.tex (LuaLaTeX).
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}[Renderer=HarfBuzz]   % HarfBuzz: ook Abraä́m (ä + accent) goed
+\setsansfont{TeX Gyre Heros}[Renderer=HarfBuzz, Scale=MatchLowercase]
+\usepackage[dutch]{babel}
+\usepackage[final]{microtype}
+\usepackage{xcolor}
+\definecolor{rood}{HTML}{8C2B1F}                    % de rode kleur van de site
+\definecolor{grijs}{HTML}{6B645A}
+\usepackage{newunicodechar}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage{fancyhdr}
+\usepackage{etoolbox}
+\usepackage[hidelinks,bookmarksnumbered=false]{hyperref}
+\usepackage{bookmark}
+
+\setlength{\parindent}{0pt}
+\frenchspacing
+
+% ---------------------------------------------------------------------------
+% Markering in de tekst (ook in latex/boeken/)
+% ---------------------------------------------------------------------------
+\newcommand{\citaat}[1]{\textsc{#1}}                % citaat uit het Oude Testament
+\providecommand{\noot}[1]{}                          % voetnoot van de vertaler
+\providecommand{\verw}[1]{}                          % kruisverwijzing
+\newcommand{\recitatie}{}                            % alleen voor de pointering (geen formule)
+\newcommand{\formule}{}                              % alleen voor de pointering (wel een formule)
+\newcommand{\inspr}{}                                % bijbeltekst: regel springt in (poëzie)
+
+% Titelpagina en tweede pagina
+\newcommand{\titelpagina}[2]{%
+  \begin{titlepage}
+    \centering
+    \vspace*{\fill}
+    {\Huge\color{rood}\scshape #1\par}
+    \vspace{1em}
+    {\Large\itshape #2\par}
+    \vspace{3em}
+    {\large Vertaling van Marco Hernandez Roosken\par}
+    \vspace*{\fill}
+  \end{titlepage}
+  \thispagestyle{empty}
+  \vspace*{\fill}
+  {\small
+  \textbf{© 2026 Marco Hernandez Roosken}\par\medskip
+  De vertaling is vrij beschikbaar voor niet-commercieel gebruik onder
+  \href{https://creativecommons.org/licenses/by-nc/4.0/deed.nl}{CC BY-NC 4.0}, met naamsvermelding.\par\medskip
+  De psalmtonen zijn de Gregoriaanse tonen van de Sarum-psalter (G.\,H.\ Palmer); ze bevinden
+  zich in het publieke domein.\par\medskip
+  Soli Deo Gloria.\par}
+  \rechts
+}
+
+% Deel (Oude / Nieuwe Testament, Psalmen / Oden)
+% naar een rechterbladzijde; een lege linkerbladzijde blijft echt leeg
+\newcommand{\rechts}{\clearpage\ifodd\value{page}\else\thispagestyle{empty}\hbox{}\clearpage\fi}
+\newcommand{\deel}[1]{%
+  \rechts\markright{}
+  \phantomsection\addcontentsline{toc}{part}{#1}%
+  \thispagestyle{empty}
+  \vspace*{.3\textheight}
+  \begin{center}{\Huge\color{rood}\scshape #1}\end{center}
+  \rechts
+}

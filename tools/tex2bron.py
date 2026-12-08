@@ -371,8 +371,8 @@ def write_canticum(p, outdir):
 
 
 def main():
-    srcs = sys.argv[1:] or [os.path.join(ROOT, "latex", "psalmen.tex"),
-                            os.path.join(ROOT, "latex", "cantica.tex")]
+    srcs = sys.argv[1:] or [os.path.join(ROOT, "latex", "oud", "psalmen.tex"),
+                            os.path.join(ROOT, "latex", "oud", "cantica.tex")]
     out = os.path.join(ROOT, "bronnen")
     for src in srcs:
         for p in parse_tex(src):
@@ -385,4 +385,10 @@ def main():
 
 
 if __name__ == "__main__":
+    # Verouderd (8 dec. 2026): de LaTeX in latex/boeken/ is nu de bron; tools/latex2bron.py maakt
+    # de bronnen. Dit script zette de oude LaTeX (nu in latex/oud/) om en zou de bronnen overschrijven.
+    if "--oud" not in sys.argv:
+        raise SystemExit("verouderd: bewerk latex/boeken/ en draai tools/latex2bron.py "
+                         "(met --oud kan dit script de oude LaTeX in latex/oud/ nog lezen)")
+    sys.argv.remove("--oud")
     main()

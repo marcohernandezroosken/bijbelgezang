@@ -1,3 +1,5 @@
+# controle: b90f3d8a643faf42
+# GEGENEREERD uit latex/boeken/psalmen/psalm004.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       4
 psalmtitle:    Ten einde toe; een ode van Dauíd onder de psalmen.
@@ -5,9 +7,6 @@ heading:       Toen Ik Hem aanriep
 toon:          VIII.1
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 2. Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid |naar |Mij.
    In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister naar |Mijn |ge|bed.

@@ -1,0 +1,23 @@
+% De Bijbel: alle vertaalde boeken uit latex/boeken/, in canonieke volgorde.
+% Bouwen (in latex/): lualatex bijbel.tex  (twee keer, voor de inhoudsopgave)
+% of alles tegelijk: python3 tools/maak_pdf.py
+\documentclass[11pt,twoside,openany]{article}
+\input{opmaak/gemeenschappelijk}
+\input{opmaak/bijbel}
+\directlua{dofile("opmaak/boeken.lua")}
+
+\begin{document}
+\pagenumbering{roman}
+\titelpagina{De Septuaginta Bijbel}{Het Oude en het Nieuwe Testament}
+\renewcommand{\contentsname}{Inhoud}
+\tableofcontents
+\rechts
+\pagenumbering{arabic}
+\let\\\bijbelregel
+
+\deel{Het Oude Testament}
+\directlua{bijbel_boeken("OT")}
+
+\deel{Het Nieuwe Testament}
+\directlua{bijbel_boeken("NT")}
+\end{document}

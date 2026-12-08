@@ -1,0 +1,52 @@
+% Opmaak van het psalmboek (psalmboek.tex): de psalmen en oden op de Gregoriaanse psalmtonen.
+% De gepointeerde tekst komt uit latex/gen/gezangen.tex (tools/psalmboek.py), met de notatie
+% van de site: \acc = lettergreep op het accent (vet), \slur = lettergreep met meer noten
+% (cursief), \sep = rode streep waar recitatie en melodie wisselen, \pauze = †, \med = *.
+\usepackage[a5paper,textwidth=112mm,hcentering,top=18mm,bottom=20mm,headsep=6mm]{geometry}
+\usepackage{adjustbox}
+\linespread{1.08}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\footnotesize\scshape\color{grijs}\rightmark}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\footnotesize\thepage}}
+
+\newlength{\versindent}\setlength{\versindent}{1.7em}   % kolom voor het versnummer
+\newlength{\niveau}\setlength{\niveau}{1.4em}            % inspringing van een slot-halfregel
+\newcommand{\acc}[1]{\textbf{#1}}
+\newcommand{\slur}[1]{\textit{#1}}
+\newcommand{\sep}{\textcolor{rood}{|}}
+\newcommand{\sepw}{\textcolor{rood}{|}}
+\newcommand{\pauze}{~\textcolor{rood}{†}}
+\newcommand{\med}{~\textcolor{rood}{*}}
+
+% een weergaveregel: #1 = niveau (0 = tegen de kantlijn), #2 = tekst; afgebroken regels springen verder in
+\newcommand{\halfregel}[2]{%
+  \hangindent=\dimexpr\versindent+#1\niveau+2\niveau\relax\hangafter=1
+  \hspace*{#1\niveau}#2\par}
+\newcommand{\versnummer}[1]{\llap{\textcolor{rood}{\sffamily\bfseries\scriptsize #1}\hspace{.5em}}}
+\newcommand{\vers}[3]{\par\addvspace{.45em}\needspace{2\baselineskip}\noindent\hspace*{\versindent}%
+  \versnummer{#1}\halfregel{#2}{#3}}
+\newcommand{\versaan}[3]{\par\noindent\hspace*{\versindent}\versnummer{#1}\halfregel{#2}{#3}}  % zang loopt door over het versnummer
+\newcommand{\versdox}[3]{\par\addvspace{1.1em}\needspace{4\baselineskip}\noindent\hspace*{\versindent}%
+  \versnummer{#1}\halfregel{#2}{#3}}
+\newcommand{\regel}[2]{\par\noindent\hspace*{\versindent}\halfregel{#1}{#2}}
+\newcommand{\rubriek}[1]{\par\addvspace{.45em}\noindent\hspace*{\versindent}{\itshape #1}\par}
+\newcommand{\opschrift}[1]{\par\noindent\hspace*{\versindent}%
+  \parbox[t]{\dimexpr\linewidth-\versindent}{\raggedright\small\color{rood}#1}\par\addvspace{.2em}}
+
+% een gezang: #1 = titel, #2 = beginwoorden, #3 = toon, #4 = notenbalk (PDF, of leeg)
+\newenvironment{gezang}[4]{%
+  \par\addvspace{1.6em}\needspace{.3\textheight}%
+  \phantomsection\addcontentsline{toc}{subsection}{#1\quad{\normalfont\itshape #2}}%
+  \markright{#1}%
+  \begin{center}
+    {\Large\color{rood}\scshape #1}\\[.15em]
+    {\itshape #2}\\[.1em]
+    {\footnotesize\color{grijs}#3}
+  \end{center}
+  \ifstrempty{#4}{}{\begin{center}\adjustbox{max width=\linewidth}{\includegraphics[scale=.62]{#4}}\end{center}}
+  \nopagebreak\vspace{.2em}
+}{\par}

@@ -1,0 +1,314 @@
+% ======================
+% Bijbelmodus: poëzie (vers-per-regel) vs proza (doorlopende tekst)
+% ======================
+\newif\ifbijbelproza
+\bijbelprozafalse   % default: poëzie-modus (psalmen)
+
+% ======================
+% Dynamische marge voor prozamodus (per-vers, zonder pagebreak)
+% ======================
+\usepackage{changepage}
+
+% \newif\ifadjustwidthopen
+% \adjustwidthopenfalse
+
+% \newlength{\bijbelmarge}
+% \setlength{\bijbelmarge}{1.25cm}     % extra marge t.o.v. chant, beide modi
+
+% \newlength{\versprozamarge}
+% \setlength{\versprozamarge}{1em}     % extra links, alleen poëzie
+
+% \newlength{\poezielinks}
+% \setlength{\poezielinks}{\bijbelmarge}
+% \addtolength{\poezielinks}{\versprozamarge}   % = bijbelmarge + versprozamarge
+
+% \newif\ifadjustwidthopen
+% \adjustwidthopenfalse
+
+
+% \newcommand{\bijbelmodeproza}{%
+%   \ifadjustwidthopen\endadjustwidth\fi
+%   \bijbelprozatrue
+%   \adjustwidth{\bijbelmarge}{\bijbelmarge}%
+%   \global\adjustwidthopentrue
+% }
+
+% \newcommand{\bijbelmodepoezie}{%
+%   \ifadjustwidthopen\endadjustwidth\fi
+%   \bijbelprozafalse
+%   \adjustwidth{\poezielinks}{\bijbelmarge}%
+%   \global\adjustwidthopentrue
+% }
+
+
+% ======================
+% Extra footnotes: versreferenties
+% ======================
+% \usepackage{footmisc}
+
+% Zet alle V-voetnoten inline naast elkaar
+\DeclareNewFootnote[para]{V}[alph]
+\DeclareNewFootnote[para]{B}[arabic]  % vertaalnoten
+% \renewcommand{\foottextfontV}{\footnotesize}
+% \SetFootnoteHook{V}{\noindent}
+\renewcommand{\thefootnoteB}{\textit{\arabic{footnoteB}}}
+
+% Herdefinieer hoe elke individuele V-voetnoot gezet wordt
+\long\def\@makeftnextV#1#2{%
+  \textsuperscript{#1}\,#2\quad
+}
+
+
+\renewcommand{\footnote}[1]{\footnoteB{#1}}
+\newcommand{\bfootnote}[1]{\footnoteB{#1}}
+\newcommand{\vref}[1]{\footnoteV{#1}}
+\newcommand{\citaat}[1]{\textsc{#1}}
+\newcommand{\directref}[1]{\footnoteV{\textbf{#1}}}
+\newcommand{\citaatref}[2]{\textsc{#1}\footnoteV{\textbf{#2}}}
+\newcommand{\vrefbold}[1]{%
+  \stepcounter{footnoteV}%
+  \textsuperscript{\textbf{\thefootnoteV}}%
+  \addtocounter{footnoteV}{-1}%
+  \footnoteV{\textbf{#1}}%
+}
+\newcommand{\ntref}[1]{%
+\footnoteV{\textsuperscript{\tiny\Cross}#1}\textsuperscript{\tiny\Cross}%
+}
+\newcommand{\ntrefb}[1]{%
+\ntref{\textbf{#1}}
+}
+\newcommand{\bfnsep}[0]{\textsuperscript{,}}
+
+
+
+% ======================
+% Vers layout: hangindent methode
+% ======================
+\newlength{\versnrwidth}
+\setlength{\versnrwidth}{1.8em}   % breedte van de nummerskolom
+\newlength{\versgap}
+\setlength{\versgap}{0.5  em}       % ruimte tussen nummer en tekst
+\newlength{\versindent}
+\setlength{\versindent}{\versnrwidth}
+\addtolength{\versindent}{\versgap}
+
+\newcommand{\vers}[2]{%
+  \ifbijbelproza{}\mbox{\textsuperscript{\footnotesize #1}{\,}}#2%
+  \else
+    \par\noindent
+    \hangindent=\versindent
+    \hangafter=1
+    \makebox[\versnrwidth][r]{\textsuperscript{\scriptsize #1}}\hspace{\versgap}#2\par
+  \fi
+}
+
+\newcommand{\versstart}[3]{%
+  \ifbijbelproza%
+    {\Large\bfseries #1}\,#3%
+    % \mbox{\textsuperscript{\footnotesize #1}{\,}}#2%
+  \else
+    % \par\noindent
+    % \hangindent=\versindent
+    % \hangafter=1
+    % \makebox[\versnrwidth][r]{\textbf{#1}}\hspace{\versgap}#3\par
+    \par\noindent
+    \hangindent=\versindent
+    \hangafter=1
+    \makebox[\versnrwidth][r]{\textbf #1}\hspace{\versgap}#3\par
+  \fi
+}
+\newcommand{\psalmintroverse}[3]{
+  \versstart{#1}{#2}{#3}
+}
+
+
+% Poëzieregel binnen een vers: zelfde indent, geen nummer, wrap werkt correct
+\newcommand{\biblepar}{%
+  \ifbijbelproza
+    \par\noindent
+  \else
+    \par\noindent
+    \hangindent=\versindent
+    \hangafter=1
+    \hspace{\versindent}%
+  \fi
+}
+
+\newcommand{\biblenewline}{%
+  \ifbijbelproza
+    \\{}\noindent
+  \else
+    \par\nobreak\vspace{\baselineskip}\noindent
+    \hangindent=\versindent
+    \hangafter=1
+    \hspace{\versindent}\ignorespaces
+    % \\{}\noindent
+    % \hangindent=\versindent
+    % \hangafter=1
+    % \hspace{\versindent}%
+  \fi
+}
+
+% Poëzie: zelfde indent, maar elke "zin" begint op nieuwe regel
+% Gebruik: \verspoez{3}{%
+%   eerste zin\poezregel
+%   tweede zin\poezregel
+%   derde zin%
+% }
+% \newcommand{\poezregel}{%
+%   \par\noindent\hspace{\versindent}%
+% }
+
+% \newcommand{\verspoez}[2]{%
+%   \par\noindent
+%   \hangindent=\versindent
+%   \hangafter=1
+%   \makebox[\versnrwidth][r]{\textsuperscript{\scriptsize #1}}\hspace{\versgap}#2\par
+% }
+
+% ======================
+% Chant commands (bijbelmodus: gewone tekst)
+% ======================
+\newcommand{\chanta}[1]{#1}
+\newcommand{\chantb}[1]{#1}
+\newcommand{\chantc}[1]{#1}
+\newcommand{\chantd}[1]{#1}
+
+\NewDocumentCommand{\shortpoint}{o m o m o}{#2#4}
+\NewDocumentCommand{\longpoint}{o m o m o m o m o}{#2#4#6#8}
+\NewDocumentCommand{\point}{m o}{#1}
+\newcommand{\duplicate}[1]{#1}
+
+\newcommand{\chantparlong}[1]{#1}
+\newcommand{\chantparshort}[0]{}
+
+\newcommand{\chantimage}[1]{}
+
+\newcommand{\double}[1]{}
+
+\newenvironment{chantminipage}{}{}
+
+\newcommand{\chantsecondhalf}{}
+\newcommand{\diapsalma}{\biblenewline{}
+
+\tabto{\versindent}{Overgang\bfootnote{Gr. \textit{diapsalma}}.}
+\biblenewline{}}
+
+\newcommand{\odediapsalma}{\biblenewline{}
+
+\tabto{\versindent}{Een ode als overgang\bfootnote{Gr. \textit{diapsalma}}.}
+\biblenewline{}}
+
+\newcommand{\chantbar}[0]{}
+\newcommand{\chantbull}[0]{}
+\newcommand{\ichantbar}[0]{}
+\newcommand{\ichantbull}[0]{}
+\newcommand{\dchantbull}[1]{#1}
+
+\newcommand{\bibleit}[1]{\textit{\textulc{#1}}}
+
+\newcommand{\gloria}[0]{}
+
+\newcommand{\startchant}[0]{}
+
+% % ======================
+% % Extra footnotes: versreferenties
+% % ======================
+% \usepackage[perpage]{footmisc} % reset normale footnotes per pagina
+% % preamble
+% \usepackage{manyfoot} % voor tweede footnote-stroom 
+% \usepackage[perpage]{footmisc} % reset normale footnotes per pagina 
+% \usepackage{footnote} 
+
+% \makesavenoteenv{tabular}
+
+% % nieuwe footnote-stroom voor versreferenties 
+% \DeclareNewFootnote{V}[alph] 
+% % letters a,b,c,..., reset per page % gewone versreferentie % 
+% \newcommand{\vref}[1]{\footnote\V{#1}} 
+% % gewone footnotes in de tekst 
+% \newcommand{\bfootnote}[1]{\footnote{#1}}
+
+
+% % gewone footnotes in de tekst
+% % \newcommand{\bfootnote}[1]{\footnote{#1}}
+
+% % \newcommand{\bfootnote}[1]{\footnote{#1}}
+
+% % Vers layout
+% % ----------------------
+
+% \newlength{\verseindent}
+% \setlength{\verseindent}{3em}
+
+% \newcommand{\versstart}[2]{%
+%   \noindent
+%   \hangindent=\verseindent
+%   \hangafter=1
+%   \llap{\makebox[\verseindent][r]{\textbf{#1}\hspace{0.5em}}}%
+%   #2\par
+% }
+
+% \newcommand{\vers}[2]{%
+%   \noindent
+%   \hangindent=\verseindent
+%   \hangafter=1
+%   \llap{\makebox[\verseindent][r]{\textsuperscript{\tiny #1}\hspace{0.5em}}}%
+%   #2\par
+% }
+
+% % \newcommand{\versstart}[2]{%
+% %   % \noindent
+% %   % \hangindent=\verseindent
+% %   % \hangafter=1
+% %   % \makebox[\verseindent][l]
+% %   % {\textbf{#1}}\tabto{1.5cm}#2\par
+% % }
+
+% % \newcommand{\versstart}[2]{%
+% %   \noindent
+% %   \makebox[0pt][r]{\hspace{\verseindent}\textbf{#1}\ }%
+% %   #2\par
+% % }
+
+% % \newcommand{\vers}[2]{%
+% %   \noindent
+% %   \makebox[0pt][r]{\hspace{\verseindent}\textsuperscript{\tiny #1}\ }%
+% %   #2\par
+% % }
+
+% % \newcommand{\vers}[2]{%
+% %  {\textsuperscript{\tiny #1}}\tabto{1.5cm}#2\par
+% % }
+% % \newcommand{\versstart}[2]{%
+% %   \begin{tabularx}{\textwidth}{@{}p{1.5em}X@{}}%
+% %     {\textbf{#1}} & #2 \\%
+% %   \end{tabularx}%
+% % }
+
+% % \newcommand{\vers}[2]{%
+% %   \begin{tabularx}{\textwidth}{@{}p{1.5em}X@{}}%
+% %     {\textsuperscript{\tiny #1}} & #2 \\%
+% %   \end{tabularx}%
+% % }
+
+% % Chant commands worden gewoon "platte tekst"
+% \newcommand{\chanta}[1]{#1}
+% \newcommand{\chantb}[1]{#1}
+% \newcommand{\chantc}[1]{#1}
+% \newcommand{\chantd}[1]{#1}
+
+% \NewDocumentCommand{\shortpoint}{o m o m o}{%
+%     #2#4%
+% }
+
+% \NewDocumentCommand{\longpoint}{o m o m o m o m o}{%
+%     #2#4#6#8%
+% }
+
+% \newcommand{\biblepar}{%
+% %\par\tabto{1.5cm}
+% }
+% \newcommand{\biblenewline}{}%{\\{}\tabto{1.5cm}}
+
+% \newcommand{\chantparlong}[1]{#1}

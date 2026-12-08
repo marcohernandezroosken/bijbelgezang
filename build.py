@@ -153,6 +153,13 @@ def refresh_staffs(pages):
 
 
 def build():
+    # de LaTeX (latex/boeken/) is de bron van de vertaling: eerst de bronnen daaruit maken
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import latex2bron
+    try:
+        latex2bron.main([])
+    except latex2bron.lb.TexFout as e:
+        raise SystemExit(f"fout in de LaTeX: {e}")
     os.makedirs(PSALM_DIR, exist_ok=True)
     os.makedirs(ODE_DIR, exist_ok=True)
     extra = sys.argv[1:]

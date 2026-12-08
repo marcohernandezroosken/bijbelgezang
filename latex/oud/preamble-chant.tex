@@ -1,0 +1,156 @@
+
+\renewcommand{\baselinestretch}{1.20} 
+
+
+\renewcommand{\footnote}[1]{}
+\renewcommand{\bfootnote}[1]{}
+\renewcommand{\vref}[1]{}
+\renewcommand{\citaat}[1]{#1}
+\renewcommand{\directref}[1]{}
+\renewcommand{\citaatref}[2]{#1}
+\renewcommand{\vrefbold}[1]{}
+\renewcommand{\ntref}[1]{%
+\footnoteV{\textsuperscript{\tiny\Cross} #1}\textsuperscript{\tiny\Cross}%
+}
+\renewcommand{\ntrefb}[1]{%
+% \ntref{\textbf{#1}}
+}
+\renewcommand{\bfnsep}[0]{}
+
+\renewcommand{\alineatitel}[1]{
+    % \newpage
+    % \vspace{1em}
+    \begin{center}
+        \textbf{#1}
+    \end{center}%
+    % \vspace{0.3em}
+}
+
+% ======================
+% Vers layout: hangindent methode
+% ======================
+% \newlength{\versnrwidth}
+\setlength{\versnrwidth}{0.15cm}   % breedte van de nummerskolom
+% \newlength{\versgap}
+\setlength{\versgap}{1.05cm}       % ruimte tussen nummer en tekst
+% \newlength{\versindent}
+\setlength{\versindent}{\versnrwidth}
+\addtolength{\versindent}{\versgap}
+
+\renewcommand{\psalmintroverse}[3]{%
+  \par
+  \begingroup
+    \leftskip=\versindent
+    \parindent=0pt
+    \noindent
+    \llap{%
+      \makebox[\versnrwidth][r]{%
+        \normalfont\textsuperscript{\scriptsize #2}%
+      }%
+      \hspace{\versgap}%
+    }%
+    \itshape
+    #3%
+    \par
+  \endgroup
+}
+
+% \renewcommand{\psalmit}{\textit{#1}}
+
+\renewcommand{\versstart}[3]{
+    \vers{#2}{#3}
+}
+
+\renewcommand{\vers}[2]{
+    \textsuperscript{\tiny #1} #2
+}
+
+\newcommand{\hyphenate}[1]{%
+    \IfValueT{#1}{- }%
+}
+
+\RenewDocumentCommand{\shortpoint}{o m o m o}{%
+    #2#4 
+}
+
+\RenewDocumentCommand{\longpoint}{o m o m o m o m o}{%
+    #2#4#6#8 
+}
+
+\RenewDocumentCommand{\point}{m o}{
+    #1
+}
+
+\renewcommand{\duplicate}[1]{#1- \textbullet{} #1}
+
+\renewcommand{\chanta}[1]{\tabto{1.25cm}#1\par}
+\renewcommand{\chantb}[1]{\tabto{2.5cm}#1\par}
+\renewcommand{\chantc}[1]{\tabto{1.25cm}#1\par}
+\renewcommand{\chantd}[1]{\tabto{2.5cm}#1\par\bigskip}
+
+\renewcommand{\biblepar}[0]{}
+\renewcommand{\biblenewline}[0]{}
+
+% \renewcommand{\chantpar}[0]{\par\tabto{1.25cm}}
+% \renewcommand{\chantnewline}[0]{\\{}\tabto{1.25cm}}
+
+\renewcommand{\chantparlong}[0]{\par\tabto{2.5cm}}
+\renewcommand{\chantparshort}[0]{\par\tabto{1.25cm}}
+\renewcommand{\chantpauze}[0]{* }
+% \renewcommand{\bfootnote}[1]{}
+
+\renewcommand{\footnoteV}[1]{}
+% \renewcommand{\ntrefb}[1]{}
+
+% In preamble-chant.tex
+\renewcommand{\chantimage}[1]{%
+  % \begin{center}
+    % \includegraphics[width=\textwidth]{#1}
+  % \end{center}%
+}
+
+\renewcommand{\double}[1]{#1}
+
+
+\renewcommand{\chantsecondhalf}{
+% \tabto{4.5cm}\textit{Tweede helft:}\par
+}
+\renewcommand{\diapsalma}[0]{\tabto{4.5cm}\textit{Overgang.}
+\\{}
+}
+\renewcommand{\odediapsalma}[0]{\tabto{4.5cm}\textit{Een ode als overgang.}
+\\{}
+}
+
+\renewcommand{\oo}[0]{}
+\renewcommand{\hoo}[0]{}
+
+\renewcommand{\ll}[0]{}
+\renewcommand{\llm}{}
+\renewcommand{\hll}[0]{}
+\renewcommand{\hllm}[0]{}
+\renewcommand{\chantbarr}[0]{}
+
+\renewcommand{\dchantbull}[1]{}
+\renewcommand{\chanthyphen}[0]{}
+\renewcommand{\bijbelit}[1]{}
+\renewcommand{\chantsc}[1]{#1}
+\renewcommand{\chantit}[1]{#1}
+
+\renewcommand{\chanttext}[1]{#1}
+
+\renewcommand{\gloria}[0]{%
+\vers{Op. 5:13}{%
+\chanta{Aan Hem die op de troon zit en \ll{}aan het \ll{}Lam}
+\chantb{zij de \ll{}ze{}gen \ll{}en de \ll{}eer}
+\chantc{en de \ll{}glorie \oo{}en de \ll{}kracht}
+\chantd{tot in de eeuwen der \ll{}eeuwen. \chantpauze{}\ll{}\textsc{A}\hll{}men!}
+}
+}
+
+\renewcommand{\startchant}[0]{
+% \needspace{.35\textheight}
+}
+
+\renewcommand{\ntref}[1]{}
+

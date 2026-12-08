@@ -1,3 +1,5 @@
+# controle: 6a8909aac13a1a1e
+# GEGENEREERD uit latex/boeken/lucas.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Ode van Mariám
 chapter:       
 psalmtitle:    En Mariám zei:
@@ -6,11 +8,6 @@ toon:          VIII.1
 plechtig:      ja
 psalmgewijs:   standaard
 transpose:     G
-
-# Plechtige vorm (Palmer p. 276-278): intonatie in elk vers, plechtige mediatie,
-# pointering op de klemtoon volgens POINTERING.md. Tekst letterlijk van de vertaler.
-# '/' splitst alleen een woord (voor de intonatie); een regel die eindigt op † loopt
-# door in de volgende (zelfde halfregel).
 
 46. “Mijn ziel |maakt |de |Heer |groot,
 47. en mijn geest heeft zich verheugd in |God |mijn |Red|der,

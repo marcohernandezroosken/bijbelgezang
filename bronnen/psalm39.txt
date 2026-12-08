@@ -1,3 +1,5 @@
+# controle: c0db63f842659f5b
+# GEGENEREERD uit latex/boeken/psalmen/psalm039.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       39 (40)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
@@ -5,9 +7,6 @@ heading:       Ik heb wachtend gewacht op de Heer
 toon:          VI
 pointering:    palmer
 transpose:     G
-
-# Toon VI volgens Palmer (opgegeven door Marco, 6 dec. 2026). Pointering volgens Palmer met
-# tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
 2. Ik heb wachtend gewacht op |de |Heer,
    en Hij heeft op Mij gelet en geluisterd naar |Mijn |ge|bed,

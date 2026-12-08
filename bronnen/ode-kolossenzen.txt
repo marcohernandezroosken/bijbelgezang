@@ -1,3 +1,5 @@
+# controle: af7a4ed787c56e62
+# GEGENEREERD uit latex/boeken/kolossenzen.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Belijdenis uit Kolossenzen
 chapter:       
 psalmtitle:    
@@ -5,9 +7,6 @@ heading:       Kolossenzen 1:15–20
 toon:          VIII.1
 pointering:    palmer
 transpose:     G
-
-# Omgezet uit latex/cantica.tex met tools/tex2bron.py (Sarum-psalter).
-# Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
 15. Hij, Die het Beeld van de onzichtbare |God |is;
    de Eerstgeborene van |heel |de |schep|ping,
@@ -18,7 +17,7 @@ transpose:     G
    hetzij oversten, hetzij |o|ver|he|den;
 
 17. alles is door Hem en tot Hem ge|scha|pen,
-   en Hij is vóór alles, * en alles |houdt |stand |in |Hem,
+   en Hij is vóór alles, † en alles |houdt |stand |in |Hem,
 
 18. en Hij is het Hoofd van de ge|meen|te;
    Hij Die |het |be|gin |is,

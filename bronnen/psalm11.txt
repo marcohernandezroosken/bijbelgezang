@@ -1,3 +1,5 @@
+# controle: 0ae7f39714699bd3
+# GEGENEREERD uit latex/boeken/psalmen/psalm011.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       11 (12)
 psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.
@@ -5,10 +7,6 @@ heading:       Red Mij, o Heer
 toon:          I.2
 alternatief:   VII.1
 transpose:     G
-
-# Within each verse the half-lines alternate: 1st = mediation (GA),
-# 2nd = ending (GF(G-A)G), 3rd = mediation, ...  The last marked (|)
-# syllables carry the formula; no '=>' is needed.
 
 2. Red Mij, o Heer, want de vrome is |ver|gaan;
    want waarheden zijn zeldzaam geworden onder de zonen |van |de |men|sen.

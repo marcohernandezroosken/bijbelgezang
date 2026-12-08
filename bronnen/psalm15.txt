@@ -1,3 +1,5 @@
+# controle: fcbd03bbad765cc8
+# GEGENEREERD uit latex/boeken/psalmen/psalm015.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       15 (16)
 psalmtitle:    Een inscriptie van Dauíd.
@@ -5,11 +7,6 @@ heading:       Bewaak Mij, o Heer
 toon:          I.1
 pointering:    palmer
 transpose:     G
-
-# Toon I.1 (Palmer (1)): mediatie GA, slot G F (G-A) G.
-# Afwisseling: 1e gemarkeerde halfregel = mediatie, 2e = slot.  |-markeringen op de
-# laatste lettergrepen (2 voor de mediatie, 4 voor het slot).
-# Vers 11: de eerste regel is recitatie (pauze), daarna mediatie en slot.
 
 1. Be/waak Mij, |o |Heer,
    want op U heb |Ik |ge|hoopt.
@@ -43,7 +40,7 @@ transpose:     G
 10. omdat U Mijn ziel niet tot Hades zal ver|la|ten,
    noch zult U toestaan dat Uw vrome ont|bin|ding |ziet.
 
-11. U heeft Mij de wegen van het leven bekendgemaakt; *
+11. U heeft Mij de wegen van het leven bekendgemaakt; †
    U heeft Mij vervuld met vrolijkheid voor Uw aan|ge|zicht.
    In Uw rechterhand zijn genoegens ten |ein|de |toe.
 

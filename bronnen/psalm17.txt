@@ -1,3 +1,5 @@
+# controle: ec5b2a530f65d503
+# GEGENEREERD uit latex/boeken/psalmen/psalm017.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
 psalmtitle:    Ten einde toe; van de knecht van de Heer, Dauíd; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saóul, en hij zei:
@@ -6,8 +8,6 @@ toon:          I.2
 alternatief:   V.2
 pointering:    palmer
 transpose:     G
-
-# Pointering volgens Palmer met tools/palmer.py (zie POINTERING.md); klemtoon geschat. Tekst letterlijk van de vertaler.
 
 2. Ik zal U liefhebben, o Heer, Mijn Kracht!
 
