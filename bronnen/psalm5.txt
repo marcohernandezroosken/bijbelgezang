@@ -2,8 +2,8 @@ label:         Psalm
 chapter:       5
 psalmtitle:    Ten einde toe; voor de erfgename; een psalm van Dauíd.
 heading:       Geef gehoor aan Mijn uitspraken
-toon:          II.2
-alternatief:   II.1 VIII.2
+toon:          VIII.2
+alternatief:   II.2 II.1
 pointering:    palmer
 transpose:     G
 

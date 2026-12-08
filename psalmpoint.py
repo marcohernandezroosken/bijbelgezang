@@ -2128,11 +2128,12 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
  background:transparent;color:var(--accent);font-size:1em;outline:none;-webkit-tap-highlight-color:transparent}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
 .pnav.stack{flex-wrap:wrap;row-gap:.5em}
-.keuze{display:flex;justify-content:center;flex-wrap:wrap;gap:.4em;margin:.5em 0 .3em;font-size:.9em}
+.keuze{display:none;justify-content:center;flex-wrap:wrap;gap:.4em;margin:.5em 0 .3em;font-size:.9em}
 .keuze a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
  padding:.2em .95em;white-space:nowrap;letter-spacing:.04em}
 .keuze a:hover{background:rgba(var(--accent-rgb),.12)}
 .keuze a.on{background:var(--accent);color:#fff;cursor:default}
+html.keuze-aan .keuze{display:flex}html.keuze-aan .tone.k{display:none}
 .pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
 .sing{position:relative;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
  flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper)}
@@ -2272,7 +2273,7 @@ SING_JS = """(function(){
  function loadNext(href,keep){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
    var d=new DOMParser().parseFromString(h,"text/html"), st=d.querySelector("head style");
    var kz=d.querySelector(".keuze[data-key]"), w=null;          // onthouden keuze (toon / psalmgewijs) van het volgende gezang
-   if(kz && !keep){ try{ w=localStorage.getItem("bg_keuze_"+kz.getAttribute("data-key")); }catch(e){}
+   if(kz && !keep){ try{ if(localStorage.getItem("bg_keuze_aan")==="1") w=localStorage.getItem("bg_keuze_"+kz.getAttribute("data-key")); }catch(e){}
     var a=w && kz.querySelector('a[data-f="'+w+'"]:not(.on)');
     if(a){ loadNext(new URL(a.getAttribute("href"),href).href,true); return; } }
    if(st && document.querySelector("head style")) document.querySelector("head style").textContent=st.textContent;
@@ -2329,12 +2330,16 @@ def keuze_html(k):
 
 
 def keuze_head(k):
-    """Op de standaardpagina: ga meteen naar de eerder gekozen variant."""
-    if not k or not k["items"][0][2]:
+    """De keuzeknop is verborgen voor gewone bezoekers (Marco 8 dec.): ?keuze=aan zet hem aan
+    (onthouden in bg_keuze_aan, op alle pagina's), ?keuze=uit weer uit. Alleen als hij aanstaat
+    gaat de standaardpagina meteen naar de eerder gekozen variant."""
+    if not k:
         return ""
-    files = [f for f, _, _ in k["items"][1:]]
-    return ("<script>(function(){try{var w=localStorage.getItem(%s);if(w&&%s.indexOf(w)>=0)"
-            "location.replace(w+location.hash);}catch(e){}})();</script>"
+    files = [f for f, _, _ in k["items"][1:]] if k["items"][0][2] else []
+    return ("<script>(function(){try{var q=/[?&]keuze=(aan|uit)/.exec(location.search);"
+            "if(q)localStorage.setItem('bg_keuze_aan',q[1]==='aan'?'1':'0');"
+            "if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('keuze-aan');"
+            "var w=localStorage.getItem(%s);if(w&&%s.indexOf(w)>=0)location.replace(w+location.hash);}catch(e){}})();</script>"
             % (json_dumps("bg_keuze_" + k["key"]), json_dumps(files)))
 
 
@@ -2392,9 +2397,9 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     body = ['<header class="top">' + "".join(top) + '</header>']
     keuze = (nav or {}).get("keuze")
     if keuze:                                            # keuzeknop: toon (Palmer / eigen keuze) of psalmgewijs / plechtig
-        body.append(keuze_html(keuze))
-    elif meta["subtitle"]:
-        body.append(f'<p class="tone">{esc(meta["subtitle"])}</p>')
+        body.append(keuze_html(keuze))                   # verborgen, behalve met ?keuze=aan (Marco 8 dec.)
+    if meta["subtitle"]:
+        body.append(f'<p class="tone{" k" if keuze else ""}">{esc(meta["subtitle"])}</p>')
     frag = osmd_fragment(meta, verses)
     if frag:
         body.append(frag)

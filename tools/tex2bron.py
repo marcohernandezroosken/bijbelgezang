@@ -28,12 +28,12 @@ import psalmpoint as pp  # noqa: E402
 
 # Sarum-psalter: psalm -> modus. De noten van elke modus staan centraal in
 # bronnen/modi.txt; de bronbestanden krijgen alleen 'toon: <modus>'.
-TONEN = {1: "I.4", 2: "III.4", 3: "VII.1", 4: "VIII.1", 5: "II.2",
+TONEN = {1: "I.4", 2: "III.4", 3: "VII.1", 4: "VIII.1", 5: "VIII.2",
          6: "II.1", 7: "I.3", 8: "VIII.2", 9: "VII.7", 10: "III.1",
          118: "III.5"}  # 118: Palmers enige keuze (afdelingen onleesbaar), voorlopig
 # Palmers andere keuze(s) ('alternatief:')
 # Weer terug als keuzeknop bovenaan de pagina (Marco 8 dec. 2026; build.py maakt per toon een pagina).
-ALTERNATIEF = {1: "I.1", 2: "VIII.1", 3: "VI", 5: "II.1 VIII.2", 7: "I.1", 9: "I.4"}
+ALTERNATIEF = {1: "I.1", 2: "VIII.1", 3: "VI", 5: "II.2 II.1", 7: "I.1", 9: "I.4"}
 CHAPTER = {9: "9 (9–10)", 10: "10 (11)", 118: "118 (119)"}
 # Cantica (latex/cantica.tex): begin van de \alineatitel -> (bestand, naam, opschrift).
 # Zonder toon in CANTICA_TONEN: recto tono (alles op de reciteertoon).
