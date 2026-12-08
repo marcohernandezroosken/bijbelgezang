@@ -3,6 +3,7 @@ chapter:       116 (117)
 psalmtitle:    Allelóuia!
 heading:       Prijs de Heer, alle natiën
 toon:          V.1
+alternatief:   VII.5
 pointering:    palmer
 transpose:     G
 

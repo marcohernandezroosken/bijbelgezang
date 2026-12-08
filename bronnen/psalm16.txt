@@ -3,6 +3,7 @@ chapter:       16 (17)
 psalmtitle:    Een gebed van Dauíd.
 heading:       Luister, o Heer, naar Mijn rechtvaardigheid
 toon:          III.5
+alternatief:   VII.7
 pointering:    palmer
 transpose:     G
 

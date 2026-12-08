@@ -3,6 +3,7 @@ chapter:       94 (95)
 psalmtitle:    
 heading:       Votum
 toon:          III.5
+alternatief:   VI
 pointering:    palmer
 transpose:     G
 

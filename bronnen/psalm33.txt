@@ -3,6 +3,7 @@ chapter:       33 (34)
 psalmtitle:    Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
 heading:       Ik zal de Heer altijd zegenen
 toon:          V.2
+alternatief:   VIII.1
 pointering:    palmer
 transpose:     G
 

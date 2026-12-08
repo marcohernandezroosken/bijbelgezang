@@ -3,6 +3,7 @@ chapter:       104 (105)
 psalmtitle:    Allelóuia!
 heading:       Belijd de Heer openlijk en roep Zijn Naam aan
 toon:          III.1
+alternatief:   III.5
 pointering:    palmer
 transpose:     G
 

@@ -4,6 +4,7 @@ psalmtitle:    En Mariám zei:
 heading:       Lóukas 1:46–55
 toon:          VIII.1
 plechtig:      ja
+psalmgewijs:   standaard
 transpose:     G
 
 # Plechtige vorm (Palmer p. 276-278): intonatie in elk vers, plechtige mediatie,

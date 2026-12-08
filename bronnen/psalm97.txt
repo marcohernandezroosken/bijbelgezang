@@ -3,6 +3,7 @@ chapter:       97 (98)
 psalmtitle:    Een psalm van Dauíd.
 heading:       Zing een nieuw lied voor de Heer
 toon:          I.4
+alternatief:   VI
 pointering:    palmer
 transpose:     G
 

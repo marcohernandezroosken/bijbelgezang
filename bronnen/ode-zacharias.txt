@@ -4,6 +4,7 @@ psalmtitle:    En Zacharías, zijn vader, werd vervuld met de Heilige Geest en p
 heading:       Lóukas 1:68–79
 toon:          II.1
 plechtig:      ja
+psalmgewijs:   standaard
 transpose:     G
 
 # Plechtige vorm (Palmer p. 276-278): intonatie in elk vers, plechtige mediatie,

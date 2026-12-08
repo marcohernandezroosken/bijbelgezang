@@ -80,6 +80,49 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 """
 
 
+def variant(path, toon=None, plechtig=None):
+    """Een andere melodie voor dezelfde bron (keuzeknop, Marco 8 dec.): kopie van de bron met
+    een andere 'toon:' of zonder 'plechtig:', opnieuw gepointeerd met tools/palmer.py
+    (Palmers regels, zie POINTERING.md). De bron zelf blijft ongewijzigd."""
+    import tempfile
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import palmer
+    txt = open(path, encoding="utf-8").read()
+    if toon:
+        txt = re.sub(r"^(toon\s*:\s*).*$", lambda m: m.group(1) + toon, txt, count=1, flags=re.M)
+    if plechtig is not None:
+        txt = re.sub(r"^plechtig\s*:.*$", "plechtig:      " + plechtig, txt, count=1, flags=re.M)
+    txt = re.sub(r"^(alternatief|psalmgewijs)\s*:.*\n", "", txt, flags=re.M)
+    with tempfile.TemporaryDirectory() as d:
+        tmp = os.path.join(d, os.path.basename(path))
+        with open(tmp, "w", encoding="utf-8") as f:
+            f.write(txt)
+        palmer.herpointeer(tmp)
+        return pp.parse_file(tmp)
+
+
+def melodieen(path, rel, meta, verses):
+    """[(rel, label, meta, verses)] met de standaard eerst: de toon uit de bron plus elke toon
+    uit 'alternatief:' (Palmers andere keuze of die van de vertaler), of bij de oden met
+    'psalmgewijs:' de gewone psalmtoon naast de plechtige vorm ('psalmgewijs: standaard' =
+    psalmgewijs is de standaardpagina)."""
+    base, ext = os.path.splitext(rel)
+    toon = meta["toon"].split()[-1] if meta["toon"] else ""
+    out = []
+    pg = meta["psalmgewijs"].strip().lower()
+    if pg and pp.yes(meta["plechtig"]):
+        gm, gv = variant(path, plechtig="no")
+        plecht = (f"{base}-plechtig{ext}", "Plechtig", meta, verses)
+        psalm = (rel if pg == "standaard" else f"{base}-psalmgewijs{ext}", "Psalmgewijs", gm, gv)
+        return [psalm, plecht] if pg == "standaard" else [(rel, "Plechtig", meta, verses), psalm]
+    out.append((rel, f"Toon {toon}", meta, verses))
+    for alt in meta["alternatief"].replace(",", " ").split():
+        if alt != toon:
+            am, av = variant(path, toon=alt)
+            out.append((f"{base}-{alt}{ext}", f"Toon {alt}", am, av))
+    return out
+
+
 def psalm_number(path):
     m = re.search(r"psalm0*(\d+)", os.path.basename(path), re.I)
     return int(m.group(1)) if m else None
@@ -153,8 +196,19 @@ def build():
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
                "home": ("../index.html", "Bijbelse gezangen"),
                "read": read.get(rel)}
-        pp.render_sing_html(meta, verses, os.path.join(OUT, rel),
-                            a.size, a.step, a.style, a.versegap, nav)
+        src = os.path.join(SRC, (f"psalm{key}" if isinstance(key, int) else key) + ".txt")
+        mel = melodieen(src, rel, meta, verses) if (meta["alternatief"] or meta["psalmgewijs"]) else []
+        if len(mel) > 1:
+            stem = os.path.splitext(os.path.basename(rel))[0]
+            for r, _lab, m, v in mel:
+                nav["keuze"] = {"key": stem, "items": [(os.path.basename(r2), l2, r2 == r)
+                                                       for r2, l2, _, _ in mel]}
+                pp.render_sing_html(m, v, os.path.join(OUT, r), a.size, a.step, a.style, a.versegap, nav)
+                if r != rel:
+                    print("gezet:", r)
+        else:
+            pp.render_sing_html(meta, verses, os.path.join(OUT, rel),
+                                a.size, a.step, a.style, a.versegap, nav)
         available[key] = rel
         print("gezet:", rel)
 

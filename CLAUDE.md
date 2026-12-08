@@ -78,7 +78,7 @@ de meezing-versie is de hoofdvorm. `render_html`/enkel-`render_pdf` bestaan nog 
 Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt`.
 - `toon: III.1` = de modus; intonatie, reciteertoon, mediatie en slot komen dan uit
   `bronnen/modi.txt` (en de ondertitel wordt "Toon III.1"). Zo staan de noten van elke modus
-  op één plek. Palmers andere toonkeuzes staan niet meer op de pagina (`alternatief:` weggehaald, Marco 6 dec.). `toon:` samen met `intonation:`/`mediation:`/`ending:`/`reciting note:` geeft
+  op één plek. **Keuzeknop bovenaan** (Marco 8 dec.): `alternatief: I.1` (of meer tonen) in de kop = Palmers andere keuze of de eigen keuze van Marco; build.py (`melodieen`/`variant`) maakt per extra toon een pagina `psalm<N>-<toon>.html`, opnieuw gepointeerd met tools/palmer.py (de bron blijft zoals hij is), en zet bovenaan knoppen "Toon I.4 | Toon I.1" (`keuze_html`). De keuze wordt onthouden (`bg_keuze_psalm<N>`): de standaardpagina springt meteen door (`keuze_head`), autoplay laadt ook de gekozen variant. Nu bij psalm 1, 2, 3, 5, 7, 9, 11, 12, 14, 16, 17, 33, 94, 97, 104, 116 (opties uit het modi-overzicht). `toon:` samen met `intonation:`/`mediation:`/`ending:`/`reciting note:` geeft
   een fout; een onbekende modus ook. Overzicht van Palmers modus-suggesties per psalm: het
   Claude-document "Modi-overzicht Bijbelgezang (Sarum, Palmer)".
 - Zonder `toon:` kan het nog los: `reciting note:` (= `tenor:`) de eigen reciteertoon van de toon; `transpose: G` voor alle psalmen.
@@ -134,6 +134,7 @@ Máriam (Magnificat) en Zacharías (Benedictus) hebben `plechtig: ja`: intonatie
 `VIII-plechtig` in modi.txt (Palmer p. 276–278; het woord 'plechtig' staat niet op de pagina), intonatie in elk vers (begin van elke mediatie-halfregel); `fit_intro`
 neemt de hele intonatie, of de eerste twee noten op één lettergreep als er één te weinig is, of laat hem weg.
 `/` splitst alleen een woord (geen noot); in die odes zijn alle `|` na de intonatie formulenoten (`strict`).
+`psalmgewijs: standaard` (Máriam, Zacharías; Marco 8 dec.): de standaardpagina is psalmgewijs (dezelfde toon zonder `plechtig`, gepointeerd met tools/palmer.py), de plechtige vorm staat op `<ode>-plechtig.html` (knop Psalmgewijs | Plechtig). `psalmgewijs: ja` = plechtig blijft standaard, psalmgewijs als tweede knop.
 Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend.
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)

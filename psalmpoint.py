@@ -449,7 +449,7 @@ def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
             "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no", "pointering": "",
             "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
-            "mediation": "", "ending": "", "toon": "", "alternatief": ""}
+            "mediation": "", "ending": "", "toon": "", "alternatief": "", "psalmgewijs": ""}
     keys = "|".join(sorted(meta, key=len, reverse=True))
     key_re = re.compile(rf"^({keys})\s*:\s*(.*)$", re.I)
     num_re = re.compile(r"^\s*(\d+)\.?\s+(.*)$")
@@ -2083,7 +2083,7 @@ html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
 html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
 html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
 html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
-html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover{color:var(--paper)}
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
 html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
 html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
 html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
@@ -2128,6 +2128,11 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
  background:transparent;color:var(--accent);font-size:1em;outline:none;-webkit-tap-highlight-color:transparent}
 .pnav .prev,.pnav .next{min-width:6em}.pnav .next{text-align:right}
 .pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.keuze{display:flex;justify-content:center;flex-wrap:wrap;gap:.4em;margin:.5em 0 .3em;font-size:.9em}
+.keuze a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.2em .95em;white-space:nowrap;letter-spacing:.04em}
+.keuze a:hover{background:rgba(var(--accent-rgb),.12)}
+.keuze a.on{background:var(--accent);color:#fff;cursor:default}
 .pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
 .sing{position:relative;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
  flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper)}
@@ -2264,8 +2269,12 @@ SING_JS = """(function(){
   var nx=document.querySelector(".pnav a.next"); if(!nx) return;
   btn.textContent="Volgende: "+nx.textContent.replace(/\\s*›\\s*$/,"")+"…";
   setTimeout(function(){ if(!playing && autoChk.checked) loadNext(nx.href); },1800); }
- function loadNext(href){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
+ function loadNext(href,keep){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
    var d=new DOMParser().parseFromString(h,"text/html"), st=d.querySelector("head style");
+   var kz=d.querySelector(".keuze[data-key]"), w=null;          // onthouden keuze (toon / psalmgewijs) van het volgende gezang
+   if(kz && !keep){ try{ w=localStorage.getItem("bg_keuze_"+kz.getAttribute("data-key")); }catch(e){}
+    var a=w && kz.querySelector('a[data-f="'+w+'"]:not(.on)');
+    if(a){ loadNext(new URL(a.getAttribute("href"),href).href,true); return; } }
    if(st && document.querySelector("head style")) document.querySelector("head style").textContent=st.textContent;
    document.title=d.title; history.pushState({bg:1},"",href);
    document.body.innerHTML=d.body.innerHTML; window.scrollTo(0,0); window.__bgAutoGo=true;
@@ -2305,6 +2314,33 @@ def nav_html(nav):
         return f'<a class="{cls}" href="{esc(it[0])}">{fmt % esc(it[1])}</a>'
     return ('<nav class="pnav">' + link("prev", "prev", "‹&nbsp;%s") + link("home", "home", "%s")
             + link("next", "next", "%s&nbsp;›") + '</nav>')
+
+
+def keuze_html(k):
+    """k = {"key": "psalm1", "items": [(file, label, current)]}: de keuzeknop bovenaan
+    (Marco 8 dec.): elke keuze is een eigen pagina; de keuze wordt onthouden (bg_keuze_<key>)."""
+    links = "".join(
+        f'<a href="{esc(f)}" data-f="{esc(f)}"' + (' class="on" aria-current="page"' if cur else "")
+        + f'>{esc(lab)}</a>' for f, lab, cur in k["items"])
+    js = ("<script>(function(){var g=document.querySelector('.keuze');if(!g)return;"
+          "g.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){"
+          "try{localStorage.setItem('bg_keuze_'+g.getAttribute('data-key'),a.getAttribute('data-f'));}catch(e){}});});})();</script>")
+    return f'<nav class="keuze" data-key="{esc(k["key"])}" aria-label="Kies de melodie">{links}</nav>{js}'
+
+
+def keuze_head(k):
+    """Op de standaardpagina: ga meteen naar de eerder gekozen variant."""
+    if not k or not k["items"][0][2]:
+        return ""
+    files = [f for f, _, _ in k["items"][1:]]
+    return ("<script>(function(){try{var w=localStorage.getItem(%s);if(w&&%s.indexOf(w)>=0)"
+            "location.replace(w+location.hash);}catch(e){}})();</script>"
+            % (json_dumps("bg_keuze_" + k["key"]), json_dumps(files)))
+
+
+def json_dumps(x):
+    import json
+    return json.dumps(x).replace("</", "<\\/")
 
 
 def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=None):
@@ -2354,7 +2390,10 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     if head and meta["label"] != "Psalm":                # psalmen: geen ondertitel (keuze Marco 6 dec.)
         top.append(f'<p class="heading">{esc(head)}</p>')
     body = ['<header class="top">' + "".join(top) + '</header>']
-    if meta["subtitle"]:
+    keuze = (nav or {}).get("keuze")
+    if keuze:                                            # keuzeknop: toon (Palmer / eigen keuze) of psalmgewijs / plechtig
+        body.append(keuze_html(keuze))
+    elif meta["subtitle"]:
         body.append(f'<p class="tone">{esc(meta["subtitle"])}</p>')
     frag = osmd_fragment(meta, verses)
     if frag:
@@ -2413,7 +2452,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     rec = ' data-rec="fade"' if st.get("lijn") else ""   # recitatie zonder lijn: variant (fade/stip/stiplicht/vaag)
     doc = (f'<!DOCTYPE html>\n<html lang="nl"{rec}><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-           f'<title>{esc(title)}</title>{THEMA_HEAD}<style>{css}{THEMA_CSS}</style></head>'
+           f'<title>{esc(title)}</title>{THEMA_HEAD}{keuze_head(keuze)}<style>{css}{THEMA_CSS}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
            + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')

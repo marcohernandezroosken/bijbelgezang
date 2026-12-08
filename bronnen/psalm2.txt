@@ -3,6 +3,7 @@ chapter:       2
 psalmtitle:    
 heading:       Waarom hebben de natiën gebriesd
 toon:          III.4
+alternatief:   VIII.1
 pointering:    palmer
 transpose:     G
 
