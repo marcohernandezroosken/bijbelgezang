@@ -610,7 +610,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
       intonation and runs left to right.  When the text ends before the formula,
       the remaining (final) notes are left out: the abruptus is implicit.
     Unmarked text is recitation."""
-    words, order, marks = [], [], []
+    words, order, marks, override = [], [], [], set()
     for tok in text.split():
         parts = SYLSEP.split(tok)
         pieces = [(parts[0], None)] if parts[0] else []
@@ -619,6 +619,10 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 pieces.append((parts[k + 1], parts[k]))
         if not pieces:
             continue
+        for si, (p, sep) in enumerate(pieces):         # '|^' = this syllable has the accent,
+            if sep and sep != "/" and p.startswith("^"):   # whatever the formula says
+                pieces[si] = (p[1:], sep)
+                override.add((len(words), si))
         wi = len(words)
         words.append([p for p, _ in pieces])
         for si, (_, sep) in enumerate(pieces):
@@ -655,9 +659,10 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 raise ValueError(f"line {ln}: more marked syllables than notes in the "
                                  f"formula ({len(notes)}); use '=' to repeat a note")
             assign[pos] = prev = notes[ni]
-            if ni in acc:
+            if ni in acc and not override:
                 accented.add(pos)
             ni += 1
+    accented |= override
     def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
         a = assign.get(pos)
         return a if raw else clean(a, ln)

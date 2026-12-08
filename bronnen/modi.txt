@@ -90,7 +90,7 @@ VIII-plechtig  GA(G-C)    C             (C-B)(C-D)D^(C-D)C   -
 # beklemtoonde lettergreep de hogere noot ervoor en valt de dalnoot weg (keuze Marco 8 dec.:
 # liever een noot minder dan een clivis). Zo daalt de toon na de klemtoon, zoals in gesproken Nederlands. psalmpoint.py
 # gebruikt '<modus>-nl' voor bronnen met 'pointering: palmer'.
-II.1-nl    CD         F             ^GF       ^ED
+II.1-nl    CD         F             ^GF       ^ECD                        # keuze Marco 8 dec.: C verplicht, D mag wegvallen
 III.1-nl   GA         C             ^D^CC (C-B)(A-B)^A(G-A)
 III.2-nl   GA         C             ^D^CC (C-B)(A-B)^AG
 III.3-nl   GA         C             ^D^CC (C-B)(A-B-A)^(G-F,-E,)(E,-F,-D,)

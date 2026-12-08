@@ -265,7 +265,7 @@ def soort(sy, k, j):
 
 
 def strip(text):
-    return re.sub(r"(?:\|\|)+|\||=|°|/", "", text)
+    return re.sub(r"(?:\|\|)+\^?|\|\^?|=|°|/", "", text)
 
 
 def pointeer_regel(text, meta, rol, intro_n=0, merge=False):
@@ -314,6 +314,14 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
             for j in range(len(sy)) if (ti, j) not in intro_syl]
     marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent,
                    pp.parse_notes(formula, meta["tenor"]))
+    # Slot met het accent op de eerste noot ('-nl', bv. II.1 ^ECD; keuze Marco 8 dec.): de tweede
+    # noot is verplicht, alleen de derde mag wegvallen. Eindigt de halfregel op de klemtoon, dan
+    # komt de eerste noot op de lettergreep ervoor en de tweede op de klemtoon, die het accent
+    # krijgt ('|^' in de bron).
+    if rol == "slot" and acc == [0] and n >= 3 and len(marks) == 1:
+        k = next(iter(marks))
+        if k >= 1 and marks[k] == "|":
+            marks = {k - 1: "|", k: "|^"}
     kort = any(mk.startswith("||") for mk in marks.values())
     sep = {(flat[i][0], flat[i][1]): mk for i, mk in marks.items() if 0 <= i < len(flat)}
     out = []
