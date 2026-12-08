@@ -172,7 +172,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   de reciteertoon) is een kop op/boven/onder de lijn. Hulplijnen (`neume_geometry(..., skip_tenor=True)`) alleen op
   ±2, ±4..., alleen binnen één boogje (slur-groep) doorgetrokken, niet over de hele melodie (Marco 7 dec., na proef met
   doortrekken per melodie; de code daarvoor, `g()` in `LIJN_JS` met `div.lgx`, staat er nog maar wordt niet aangeroepen). Verticale
-  afstand tussen de nootposities `VK_LIJN = 0.9` (ruimer dan `VK`). Een lettergreep met noten is minstens zo breed als
+  afstand tussen de nootposities `VK_LIJN = 1.1` (ruimer dan `VK`; 0,9 -> 1,1 op 8 dec.). Een lettergreep met noten is minstens zo breed als
   zijn noten (`--mw`, alleen als de noten aanstaan), zodat boogjes van buren niet overlappen ("maan|lo ze nacht"). Hoofdlijn en hulplijnen even dik
   (`LINE_W_LIJN`). G-sleutel (VexFlow-glyph, `G_CLEF`, `CLEF_SIZE`) alleen aan het begin van het gezang, hangt links
   (neemt geen breedte); de lijn begint aan zijn rechterkant. Woorden blijven heel (`span.w`, nowrap); een afsluitend

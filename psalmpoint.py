@@ -128,7 +128,7 @@ LINE_W, SLUR_W = 0.2, 0.22
 LINE_W_LIJN = 0.32                     # experiment 'één lijn': hoofdlijn en hulplijnen even dik
 SLUR_GAP, SLUR_BULGE = 0.2, 0.9
 VK = 0.72                              # vertical compression of the pitch steps
-VK_LIJN = float(os.environ.get("VK_LIJN", "0.9"))   # idem in de notatie met één lijn (iets ruimer, Marco 7 dec.)
+VK_LIJN = float(os.environ.get("VK_LIJN", "1.1"))   # idem in de notatie met één lijn (iets ruimer, Marco 7 dec.)
 NOTATIE_LIJN = os.environ.get("NOTATIE", "lijn") == "lijn"   # experiment: één reciteerlijn boven de tekst
 
 
