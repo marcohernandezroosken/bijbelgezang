@@ -242,3 +242,25 @@ De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x
 lettergreep. De andere teksten waren mechanisch gezet, ook van achteren geteld. De controle vond
 toen in 978 halfregels 123 accenten op een zwak woord en 220 overtollige lettergrepen op de
 verkeerde toon.
+
+## 10. Voorstel: Nederlandse klemtoonregels (branch `natuurlijke-klemtoon`, 8 december 2026)
+
+Palmers accentnoot staat in vier formules in een **dal**: de noot ervoor en erna zijn hoger
+(II.1 slot `E^CD`, mediatie van III `^DC^BC` en VII `^FE^DE`, slot VII.7 `^ED^CD`). De klemtoon
+krijgt dan de laagste noot en de lettergreep erna stijgt weer; in het Nederlands daalt de toon juist
+op en na de klemtoon. Onderbouwing en literatuur: het Claude-document "Nadruk in de psalmtonen:
+Palmer en het Nederlands".
+
+* **Regel A, de klemtoon draagt de val.** `modi.txt` heeft voor deze tonen een vorm `<modus>-nl`
+  met dezelfde noten, anders gegroepeerd: II.1 slot `^(E-C)D`, III-mediatie `^D^(C-B)C`,
+  VII-mediatie `^F^(E-D)E`, VII.7 slot `^E^(D-C)D`. De zetter neemt die vorm voor elke bron met
+  `pointering: palmer` (en voor de varianten van de keuzeknop). `BG_KLEMTOON=palmer python3 build.py`
+  bouwt met Palmers formules ter vergelijking (de bronnen moeten dan wel opnieuw gepointeerd zijn).
+* **Open noot `°`.** Nieuw scheidingsteken: de lettergreep krijgt de eerste toon van de *volgende*
+  formulenoot, zonder die te verbruiken (Palmers open noot). Nodig tussen twee accenten die nu
+  naast elkaar staan: `|DAG °stort |WOOR|den` = DAG op D, *stort* op C, WOOR op (C-B).
+* **Regel B, het eerste accent alleen op een echte klemtoon** (`tools/palmer.py`, `KOST_EERSTE`):
+  bij twee accenten kost een woordje of achtervoegsel op het eerste accent veel meer. Extra
+  lettergrepen *tussen* de accenten op een noot die de reciteertoon zelf is (toon III, slot VII.1)
+  kosten bijna niets (`KOST_OP_TENOR`): ze klinken als recitatie. `controleer_pointering.py` meldt
+  die nog als REKT.

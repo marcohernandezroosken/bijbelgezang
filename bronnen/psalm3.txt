@@ -10,33 +10,33 @@ transpose:     G
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
-2. O Heer, waarom zijn zij vermenigvuldigd die |Mij |ver|druk|ken?
-   Velen staan |te|gen |Mij |op.
+2. O Heer, waarom zijn zij vermenigvuldigd die |Mij °ver|druk|ken?
+   Velen |staan |te=gen |Mij |op.
 
-3. Velen zeggen |van |Mijn |ziel:
-   “Er is geen redding voor Hem |in |Zijn |God.”
+3. Velen zeggen van |Mijn |ziel:
+   “Er is geen |red|ding =voor =Hem =in =Zijn |God.”
 ~ Diapsalma
 
-4. Maar U, o Heer, bent |Mijn |On=der|steu|ner;
-   Mijn Glorie en Degene die |Mijn |hoofd |op|heft.
+4. Maar U, o Heer, bent Mijn On|der|steu|ner;
+   Mijn Glorie en |De|ge=ne =die =Mijn =hoofd |op|heft.
 
-5. Met Mijn stem riep Ik uit |tot |de |Heer,
+5. Met Mijn stem riep Ik uit tot |de |Heer,
    en Hij verhoorde Mij van Zijn |hei|li=ge |berg.
 ~ Diapsalma
 
 6. Ik lag |neer |en |sliep;
-   Ik ontwaakte, want de Heer zal |Mij |on=der|steu|nen.
+   Ik ontwaakte, want de |Heer |zal =Mij =on=der|steu|nen.
 
-7. Ik zal niet vrezen voor tienduizenden |van |het |volk,
-   die zich rondom |te|gen =Mij |op=stel|len.
+7. Ik zal niet vrezen voor tienduizenden van |het |volk,
+   die zich rond|om |te=gen =Mij |op=stel|len.
 
-8. Sta op, o Heer; red Mij, Mijn God! † Want U heeft allen geslagen die zonder reden Mijn |vij|an=den |wa|ren;
-   de tanden van de zondaars heeft |U |ver|bro|ken.
+8. Sta op, o Heer; red Mij, Mijn God! † Want U heeft allen geslagen die zonder reden Mijn vijan|den |wa|ren;
+   de tanden van de |zon|daars =heeft =U =ver|bro|ken.
 
-9. De redding is |van |de |Heer,
-   en Uw zegen is |o|ver |Uw |volk.
+9. De redding is van |de |Heer,
+   en Uw |ze|gen =is =o=ver =Uw |volk.
 
-Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
-   zij de zegen |en |de |eer
-   en de glorie |en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de |ze|gen =en =de |eer
+   en de glo|rie °en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

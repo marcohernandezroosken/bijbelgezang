@@ -84,3 +84,27 @@ VIII-plechtig  GA(G-C)    C             (C-B)(C-D)D^(C-D)C   -
 # IV.4t    DC D CDED CDECA   -- niet opgenomen: = IV.4 een kwart hoger; klinkt gelijk na transpositie
 # V.3      F,A C DC AB♭GF,   -- niet opgenomen: ♭ (B-mol) wordt nog niet ondersteund
 # PER      (A-B♭) A GF AGFD,F(E-D,)   -- niet opgenomen: twee reciteertonen + ♭, past niet in dit formaat
+
+# Nederlandse klemtoonregels (voorstel 8 dec. 2026, branch natuurlijke-klemtoon; POINTERING.md § 10).
+# Regel A: staat Palmers accentnoot in een dal (noot ervoor en erna hoger), dan zingt de
+# beklemtoonde lettergreep de hogere noot ervoor + de accentnoot als één groep (een val op de
+# klemtoon, zoals in gesproken Nederlands). Dezelfde noten, andere verdeling. psalmpoint.py
+# gebruikt '<modus>-nl' voor bronnen met 'pointering: palmer'.
+II.1-nl    CD         F             ^GF       ^(E-C)D
+III.1-nl   GA         C             ^D^(C-B)C (C-B)(A-B)^A(G-A)
+III.2-nl   GA         C             ^D^(C-B)C (C-B)(A-B)^AG
+III.3-nl   GA         C             ^D^(C-B)C (C-B)(A-B-A)^(G-F,-E,)(E,-F,-D,)
+III.4-nl   GA         C             ^D^(C-B)C A^CB
+III.5-nl   GA         C             ^D^(C-B)C A^C(B-A-A)
+III.6-nl   GA         C             ^D^(C-B)C AC^BAG
+III.7-nl   GA         C             ^D^(C-B)C (C-B)(A-B-A)^(G-F,-E,)E,
+III.8-nl   GA         C             ^D^(C-B)C A^C(B-C)
+VII.1-nl   BC         D             ^F^(E-D)E ^ED^C(B-A)
+VII.2-nl   BC         D             ^F^(E-D)E ^ED^C(B-C)
+VII.3-nl   BC         D             ^F^(E-D)E ^ED^CB
+VII.4-nl   BC         D             ^F^(E-D)E ^ED^C(B-D)
+VII.5-nl   BC         D             ^F^(E-D)E ^ED^(C-D)C
+VII.6-nl   BC         D             ^F^(E-D)E ^ED^C(D-C)
+VII.7-nl   BC         D             ^F^(E-D)E ^E^(D-C)D
+VII.8-nl   BC         D             ^F^(E-D)E BC^AG
+VII.9-nl   BC         D             ^F^(E-D)E ^ED^(C-D)B
