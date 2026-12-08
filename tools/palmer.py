@@ -138,6 +138,7 @@ def kost_overtollig(r):
 # Extra lettergrepen TUSSEN de accenten op een noot die de reciteertoon zelf is (toon III), klinken
 # als recitatie: bijna gratis.
 KOST_EERSTE = {"klem": 0.0, "zwak": 2.5, "neven": 1.5, "eind": 3.5, "midden": 4.0, "voorvoegsel": 6.0}
+KOST_TWEEDE_ZWAK = 2.0                                 # ... and a little more for the second one
 KOST_OP_TENOR = 0.3                                    # per extra syllable on the reciting note
 REGEL_B = KLEMTOON_NL = pp.KLEMTOON_NL
 
@@ -162,7 +163,9 @@ def _zet(L, n, acc, pos, open_op_accent):
             if k_mid == 0:                             # adjacent accents ('-nl' forms): Palmer's
                 for _ in range(r):                     # open note = the next note's pitch (°)
                     marks[i] = "°"; i += 1
-                extra.append((r, (a2, 0), True))
+                # the first such syllable takes the place of Palmer's passing note (C in
+                # ^DC^BC), so it is free; two stresses side by side cost a little
+                extra.append((r - 1 if r else -1, (a2, 0), True))
             else:
                 marks[i] = "|"; i += 1
                 for _ in range(r):
@@ -226,8 +229,13 @@ def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None):
         c = sum(KOST_ACCENT[soort[s]] for s in pos.values())
         if REGEL_B and len(acc) == 2:
             c += KOST_EERSTE[soort[pos[acc[0]]]] - KOST_ACCENT[soort[pos[acc[0]]]]
-        for r, (ni, k), tussen in extra:               # between the accents only
-            op_tenor = REGEL_B and tussen and neumen and r and neumen[ni][k] == 0
+            if soort[pos[acc[1]]] == "zwak":
+                c += KOST_TWEEDE_ZWAK - KOST_ACCENT["zwak"]
+        for r, (ni, k), tussen in extra:
+            if r < 0:                                  # adjacent accents, no syllable between
+                c += 1.0
+                continue
+            op_tenor = REGEL_B and tussen and neumen and r and neumen[ni][k] == 0   # between the accents only
             c += KOST_OP_TENOR * r if op_tenor else kost_overtollig(r)
         c += 2.0 * skip
         if dropped:                                    # abrupt form: only on a real accent
