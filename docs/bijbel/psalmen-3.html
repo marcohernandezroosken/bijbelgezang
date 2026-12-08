@@ -24,7 +24,7 @@ function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
 d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
 window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
 pas();setInterval(pas,60000);addEventListener("pageshow",pas);
-addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script>
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
 <style>
 :root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
 *{box-sizing:border-box}

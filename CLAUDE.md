@@ -187,7 +187,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd), en niet binnen 8 s nadat de
   gebruiker zelf scrolde (`userScroll`: wheel/touchmove/pijltjes), anders trekt de pagina terug en schokt hij.
 - **Klank** (`#instrSel`, `bg_instr`, Marco 8 dec.; `INSTR_JS` = `window.BG_INSTR` in psalmpoint.py, vóór SING_JS in de
-  pagina): Orgel (zacht) = de oorspronkelijke sinus+boventonen (standaard, zonder nagalm), Piano (boventonen die elk
+  pagina): **standaard Lier** en de keuzelijst alleen in devmodus (Marco 8 dec.; zie hieronder). Orgel (zacht) = de oorspronkelijke sinus+boventonen (zonder nagalm), Piano (boventonen die elk
   uitsterven + hamertje), Koor (aah; zaagtanden door formantfilters, vibrato, vierde stem octaaf lager), Lier, Kanun en Oud
   (Karplus-Strong-snaar, verval via `t60`, stemming exact via playbackRate), Ney (fluit + adem). Alles zonder
   geluidsbestanden; alle klanken behalve orgel krijgen een kleine kerknagalm (ConvolverNode). Snaren en piano
@@ -195,6 +195,10 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   lettergreep opnieuw aanslaan). Luidheid per klank gelijkgetrokken op ±-18 LUFS. Offline renderen (mp3-
   voorbeelden): zet vóór het laden `window.__bgAC` = een OfflineAudioContext en `window.__bgAhead` groot, klik `#singBtn`
   en roep `startRendering()` aan (`tools/klankvoorbeeld.js`).
+- **Devmodus** (Marco 8 dec.; `DEV_HEAD`, achter `THEMA_HEAD`, dus op elke pagina): `?dev=aan` (of `?keuze=aan`) achter
+  een willekeurige URL zet hem aan, onthouden in `bg_keuze_aan`, zodat hij blijft staan tijdens het browsen; `?dev=uit` of het
+  knopje "dev ×" linksonder zet hem uit. In devmodus (`html.dev`): klankkeuze (`.sing .instr`) en moduskeuzeknop zichtbaar;
+  buiten devmodus klinkt altijd de lier, ook als `bg_instr` iets anders bewaart.
 - **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang
   (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
   uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren

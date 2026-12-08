@@ -2055,6 +2055,11 @@ pas();setInterval(pas,60000);addEventListener("pageshow",pas);
 addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script>"""
 
 # De keuzeknop onderaan elke pagina: zon (licht), maan (donker), halve cirkel (automatisch); Marco 8 dec.
+DEV_HEAD = "<script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \\u00d7';document.body.appendChild(a);});}catch(e){}})();</script>"
+# devmodus (Marco 8 dec.): ?dev=aan (of ?keuze=aan) zet hem aan, onthouden in bg_keuze_aan; ?dev=uit of het
+# knopje "dev ×" linksonder zet hem uit. In devmodus: klankkeuze en moduskeuze zichtbaar.
+THEMA_HEAD = THEMA_HEAD + DEV_HEAD
+
 THEMA_KNOP = ('<p class="thema"><span class="seg" role="group" aria-label="Weergave">'
               '<button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button>'
               '<button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>'
@@ -2122,6 +2127,8 @@ html.keuze-aan .keuze{display:flex}html.keuze-aan .tone.k{display:none}
  flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper)}
 .sing.on{position:sticky;box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
 .sing .tempo{font-size:.8em;color:var(--note)}
+.sing .instr{display:none}html.dev .sing .instr{display:inline-block}
+.devbadge{position:fixed;left:.5em;bottom:.5em;z-index:9;font:12px/1 sans-serif;padding:.35em .6em;border-radius:1em;border:1px solid var(--accent);color:var(--accent);background:var(--paper);text-decoration:none;opacity:.8}
 .sing .tempo input{vertical-align:middle;margin-left:.3em}
 .playbtn .ic{width:.8em;height:.8em;fill:currentColor;vertical-align:-.05em;margin-right:.45em}
 .more{font-size:.8em;color:var(--note)}
@@ -2308,8 +2315,8 @@ SING_JS = """(function(){
   if(r.top<toppad || r.bottom>h-24) node.scrollIntoView({block:"center"}); }
  function litNow(el){ if(el===lastEl) return; clearLit();
   if(el>=0&&els[el]){ els[el].classList.add("lit"); ensureVisible(els[el]); } lastEl=el; }
- var isel=document.getElementById("instrSel"), INS="orgel";      // klank (bg_instr)
- try{ var i0=localStorage.getItem("bg_instr"); if(i0 && BG_INSTR.has(i0)) INS=i0; }catch(e){}
+ var isel=document.getElementById("instrSel"), INS="lier";       // klank: lier (Marco 8 dec.); keuze alleen in devmodus
+ if(document.documentElement.classList.contains("dev")){ try{ var i0=localStorage.getItem("bg_instr"); if(i0 && BG_INSTR.has(i0)) INS=i0; }catch(e){} }
  if(isel) isel.value=INS;
  function tone(t,f,dur,vel){ BG_INSTR.play(ac,INS,t,f,dur,vel,voices); }
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
@@ -2505,9 +2512,9 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     body.append('<div class="sing">'
                 '<button id="singBtn" class="playbtn"><svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>Zing mee</button>'
                 f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
-                '<label class="trsel">Klank <select id="instrSel">'
-                '<option value="orgel">Orgel (zacht)</option><option value="piano">Piano</option>'
-                '<option value="koor">Koor (aah)</option><option value="lier">Lier</option>'
+                '<label class="trsel instr">Klank <select id="instrSel">'
+                '<option value="lier">Lier</option><option value="orgel">Orgel (zacht)</option><option value="piano">Piano</option>'
+                '<option value="koor">Koor (aah)</option>'
                 '<option value="kanun">Kanun</option><option value="oud">Oud</option>'
                 '<option value="ney">Ney (fluit)</option></select></label>'
                 '<label class="tempo">Tempo '
