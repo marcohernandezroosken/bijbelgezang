@@ -202,7 +202,8 @@ def write_index(available):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbelse gezangen</title>
-<style>{PAGE_CSS}</style>
+{pp.THEMA_HEAD}
+<style>{PAGE_CSS}{pp.THEMA_CSS}</style>
 </head>
 <body>
 <div class="wrap">

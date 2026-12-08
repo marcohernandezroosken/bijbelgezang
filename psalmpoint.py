@@ -1556,7 +1556,7 @@ def render_combined_pdf(items, out, size, step, mode, paper, font_path, spacing,
 # ============================================================================
 CSS = """
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-:root{--ink:#26231f;--paper:#fefefb;--accent:__ACCENT__;--note:__NOTE__}
+:root{--ink:#26231f;--paper:#fefefb;--accent:__ACCENT__;--note:__NOTE__;--note-rgb:73,73,75;--accent-rgb:140,43,31;--mute:#6b645a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);
  font-family:"Crimson Text","Crimson Pro","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
@@ -1566,7 +1566,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .top{text-align:center;margin:0 0 1.1em}
 .kind{margin:0;font-size:1.5em;font-weight:700;letter-spacing:.14em;color:var(--accent)}
 .heading{margin:.15em 0 0;font-size:1.15em}
-.sub{margin:.2em 0 0;font-size:.85em;color:#6b645a}
+.sub{margin:.2em 0 0;font-size:.85em;color:var(--mute)}
 .psalmtitle{text-align:center;font-style:italic;color:var(--accent);font-size:1.1em;margin:0 0 .5em}
 .tone{text-align:center;color:var(--accent);font-size:.95em;letter-spacing:.08em;margin:.4em 0 .2em}
 .music{text-align:center;margin:.1em auto .4em;max-width:640px}
@@ -1972,11 +1972,11 @@ LIJN_CSS = """
 .mel{background:linear-gradient(var(--note),var(--note)) 0 var(--ly)/100% __LW__em no-repeat}
 /* varianten voor de recitatie (zonder lijn): html[data-rec=...] */
 html[data-rec=stip] .ln{background:radial-gradient(circle,var(--note) 45%,transparent 50%) 0 calc(var(--ly) - .03em)/.28em .14em repeat-x}
-html[data-rec=stiplicht] .ln{background:radial-gradient(circle,rgba(73,73,75,.45) 40%,transparent 48%) 0 calc(var(--ly) - .03em)/.4em .14em repeat-x}
-html[data-rec=vaag] .ln{background:linear-gradient(rgba(73,73,75,.2),rgba(73,73,75,.2)) 0 var(--ly)/100% __LW__em no-repeat}
+html[data-rec=stiplicht] .ln{background:radial-gradient(circle,rgba(var(--note-rgb),.45) 40%,transparent 48%) 0 calc(var(--ly) - .03em)/.4em .14em repeat-x}
+html[data-rec=vaag] .ln{background:linear-gradient(rgba(var(--note-rgb),.2),rgba(var(--note-rgb),.2)) 0 var(--ly)/100% __LW__em no-repeat}
 html[data-rec=stip] .mel,html[data-rec=stiplicht] .mel,html[data-rec=vaag] .mel{background:linear-gradient(var(--note),var(--note)) 0 var(--ly)/100% __LW__em no-repeat,linear-gradient(var(--paper),var(--paper)) 0 calc(var(--ly) - .07em)/100% calc(__LW__em + .14em) no-repeat}
 html .half:not(.mh) .ln{background:none!important}
-html[data-rec=fade] .half.mh .ln{background:linear-gradient(rgba(73,73,75,var(--fa,.7)),rgba(73,73,75,var(--fa,.7))) 0 var(--ly)/100% __LW__em no-repeat}
+html[data-rec=fade] .half.mh .ln{background:linear-gradient(rgba(var(--note-rgb),var(--fa,.7)),rgba(var(--note-rgb),var(--fa,.7))) 0 var(--ly)/100% __LW__em no-repeat}
 html[data-rec=fade] .mel.s0{margin-left:-1.6em;padding-left:1.6em;background-image:linear-gradient(90deg,transparent,var(--note) 1.6em)}
 html[data-rec=fade] .mel.s1{margin-right:-1.6em;padding-right:1.6em;background-image:linear-gradient(90deg,var(--note) calc(100% - 1.6em),transparent)}
 html[data-rec=fade] .mel.s0.s1{background-image:linear-gradient(90deg,transparent,var(--note) 1.6em,var(--note) calc(100% - 1.6em),transparent)}
@@ -2022,7 +2022,93 @@ def site_footer():
             'onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, '
             'met naamsvermelding.</p>'
             '<p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p>'
+            + THEMA_KNOP +
             '</footer>')
+
+
+# --- Donkere modus (Marco 8 dec.) -------------------------------------------------------------
+# Keuze in localStorage 'bg_thema': 'licht' | 'donker' | 'auto' (standaard). Automatisch = donker
+# vanaf een uur voor zonsondergang tot zonsopkomst, berekend voor Nederland (Utrecht); buiten de
+# tijdzone Amsterdam/Brussel een ruwe schatting uit de tijdzone (geen locatievraag). Het script
+# staat in <head> zodat de pagina meteen in de goede kleuren verschijnt, en kijkt elke minuut opnieuw.
+# <html data-theme="dark|light"> = wat er nu getoond wordt, data-thema = de keuze.
+THEMA_HEAD = """<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script>"""
+
+# De keuzeknop (onderaan elke pagina, plus een klein rondje rechtsboven dat door de drie keuzes loopt).
+THEMA_KNOP = ('<p class="thema"><span class="seg" role="group" aria-label="Weergave">'
+              '<button type="button" data-m="licht">Licht</button>'
+              '<button type="button" data-m="donker">Donker</button>'
+              '<button type="button" data-m="auto" title="Donker vanaf een uur voor zonsondergang tot zonsopkomst">'
+              'Automatisch</button></span></p>'
+              '<button type="button" class="themahoek" data-m="volgende" title="Licht, donker of automatisch" '
+              'aria-label="Weergave: licht, donker of automatisch">'
+              '<svg viewBox="0 0 24 24" aria-hidden="true"><g class="i-zon"><circle cx="12" cy="12" r="4.2"/>'
+              '<path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8'
+              'M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g>'
+              '<path class="i-maan" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>'
+              '<g class="i-auto"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z"/></g></svg></button>'
+              '<script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;'
+              'var V={auto:"donker",donker:"licht",licht:"auto"};'
+              'document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-m]");'
+              'if(!b||!window.bgThema||!b.closest(".thema,.themahoek"))return;var m=b.getAttribute("data-m");'
+              'if(m==="volgende")m=V[document.documentElement.getAttribute("data-thema")||"auto"];'
+              'window.bgThema.zet(m);});})();</script>')
+
+# Kleuren in donker + de knopjes; gedeeld door alle pagina's (meezing, beginpagina, Voorleesbijbel).
+THEMA_CSS = """
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.2em .8em;cursor:pointer}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+.themahoek{position:absolute;top:.35em;right:max(.35em,env(safe-area-inset-right));width:1.7em;height:1.7em;padding:.25em;
+ border:0;border-radius:50%;background:transparent;color:var(--mute);cursor:pointer;opacity:.75;z-index:10}
+.themahoek:hover{opacity:1;color:var(--accent)}
+.themahoek svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.themahoek .i-maan{fill:currentColor;stroke:none}
+.themahoek .i-auto path{fill:currentColor;stroke:none}
+.themahoek .i-zon,.themahoek .i-maan,.themahoek .i-auto{display:none}
+html[data-thema=licht] .themahoek .i-zon,html[data-thema=donker] .themahoek .i-maan,
+html[data-thema=auto] .themahoek .i-auto,html:not([data-thema]) .themahoek .i-auto{display:inline}
+@media print{.thema,.themahoek{display:none}}
+"""
 
 
 SING_CSS = """
@@ -2061,8 +2147,8 @@ main.psalm>.pnav:last-of-type{margin:2.4em 0 0}
 .sing .auto input{vertical-align:middle;margin:0 .2em 0 0;accent-color:var(--accent)}
 .sing .tempo output{margin-left:.45em;font-variant-numeric:tabular-nums;color:var(--accent)}
 .syl{border-radius:4px;cursor:pointer;transition:background .12s ease,color .12s ease}
-.syl:hover{background:rgba(140,43,31,.09)}
-.syl.lit{background:rgba(140,43,31,.16);color:var(--accent)}
+.syl:hover{background:rgba(var(--accent-rgb),.09)}
+.syl.lit{background:rgba(var(--accent-rgb),.16);color:var(--accent)}
 .syl.lit .s svg{fill:var(--accent)}
 .syl.lit .s svg.whole ellipse+ellipse{fill:var(--paper)}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
@@ -2327,7 +2413,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     rec = ' data-rec="fade"' if st.get("lijn") else ""   # recitatie zonder lijn: variant (fade/stip/stiplicht/vaag)
     doc = (f'<!DOCTYPE html>\n<html lang="nl"{rec}><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-           f'<title>{esc(title)}</title><style>{css}</style></head>'
+           f'<title>{esc(title)}</title>{THEMA_HEAD}<style>{css}{THEMA_CSS}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
            + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')

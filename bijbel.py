@@ -357,7 +357,8 @@ def page(title, body, wide=False):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{html.escape(title)}</title>
-<style>{CSS}</style>
+{pp.THEMA_HEAD}
+<style>{CSS}{pp.THEMA_CSS}</style>
 </head>
 <body>
 <div class="wrap{' wide' if wide else ''}">

@@ -4,6 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Psalm 118 (119) — Septuaginta Voorleesbijbel</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script>
 <style>
 :root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
 *{box-sizing:border-box}
@@ -81,13 +102,46 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .site-foot p{margin:.3em 0}
 .site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .site-foot a:hover{color:var(--accent)}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.2em .8em;cursor:pointer}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+.themahoek{position:absolute;top:.35em;right:max(.35em,env(safe-area-inset-right));width:1.7em;height:1.7em;padding:.25em;
+ border:0;border-radius:50%;background:transparent;color:var(--mute);cursor:pointer;opacity:.75;z-index:10}
+.themahoek:hover{opacity:1;color:var(--accent)}
+.themahoek svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.themahoek .i-maan{fill:currentColor;stroke:none}
+.themahoek .i-auto path{fill:currentColor;stroke:none}
+.themahoek .i-zon,.themahoek .i-maan,.themahoek .i-auto{display:none}
+html[data-thema=licht] .themahoek .i-zon,html[data-thema=donker] .themahoek .i-maan,
+html[data-thema=auto] .themahoek .i-auto,html:not([data-thema]) .themahoek .i-auto{display:inline}
+@media print{.thema,.themahoek{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav class="pnav "><a class="prev" href="psalmen-116.html">‹&nbsp;Psalm 116 (117)</a><a class="home" href="index.html#psalmen">Voorleesbijbel</a><a class="next" href="spreuken-1.html">Spreuken 1&nbsp;›</a></nav><h1 class="ch">Psalm 118 (119)</h1><p class="range">verzen 1–24</p><nav class="strip"><a class="cell" href="psalmen-1.html">1</a><a class="cell" href="psalmen-2.html">2</a><a class="cell" href="psalmen-3.html">3</a><a class="cell" href="psalmen-4.html">4</a><a class="cell" href="psalmen-5.html">5</a><a class="cell" href="psalmen-6.html">6</a><a class="cell" href="psalmen-7.html">7</a><a class="cell" href="psalmen-8.html">8</a><a class="cell" href="psalmen-9.html">9</a><a class="cell" href="psalmen-10.html">10</a><a class="cell" href="psalmen-11.html">11</a><a class="cell" href="psalmen-12.html">12</a><a class="cell" href="psalmen-13.html">13</a><a class="cell" href="psalmen-14.html">14</a><a class="cell" href="psalmen-15.html">15</a><a class="cell" href="psalmen-16.html">16</a><a class="cell" href="psalmen-17.html">17</a><a class="cell" href="psalmen-18.html">18</a><a class="cell" href="psalmen-24.html">24</a><a class="cell" href="psalmen-33.html">33</a><a class="cell" href="psalmen-39.html">39</a><a class="cell" href="psalmen-94.html">94</a><a class="cell" href="psalmen-97.html">97</a><a class="cell" href="psalmen-104.html">104</a><a class="cell" href="psalmen-116.html">116</a><span class="cell cur">118</span></nav><div class="listen"><audio controls preload="none" src="audio/psalmen-118.mp3"></audio><label class="auto" title="Na het einde automatisch verder met het volgende hoofdstuk"><input id="readAuto" type="checkbox"> Autoplay</label><p class="cred">Stem: Piper (ronnie)</p></div><article class="text"><p class="sing"><a href="../psalmen/psalm118.html">Zing mee</a></p><p class=""><span class="ln"><i>Allelóuia.</i></span></p><p class=""><span class="ln"><i>1 Alf</i></span></p><p class="poem"><span class="ln"><sup class="v" id="v1">1</sup>Gelukzalig zijn de onbevlekten van weg,</span><span class="ln in">die voortgaan in de wet van de Heer.</span></p><p class="poem"><span class="ln"><sup class="v" id="v2">2</sup>Gelukzalig zijn zij, die Zijn getuigenissen naspeuren;</span><span class="ln in">met heel hun hart zullen zij Hem zoeken.</span></p><p class="poem"><span class="ln"><sup class="v" id="v3">3</sup>Want de werkers van wetteloosheid</span><span class="ln in">zijn niet voortgegaan in Zijn wegen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v4">4</sup>U heeft ons bevolen</span><span class="ln in">om Uw geboden nauwlettend in acht te nemen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v5">5</sup>O, waren Mijn wegen toch recht gemaakt,</span><span class="ln in">om Uw inzettingen in acht te nemen!</span></p><p class="poem"><span class="ln"><sup class="v" id="v6">6</sup>Dan zou Ik nooit beschaamd worden,</span><span class="ln in">terwijl Ik al Uw geboden aanschouw.</span></p><p class="poem"><span class="ln"><sup class="v" id="v7">7</sup>Ik zal U openlijk belijden met oprechtheid van hart,</span><span class="ln in">wanneer Ik de oordelen van Uw rechtvaardigheid geleerd zal hebben.</span></p><p class="poem"><span class="ln"><sup class="v" id="v8">8</sup>Uw inzettingen zal Ik in acht nemen;</span><span class="ln in">verlaat Mij toch niet ten uiterste!</span></p><p class=""><span class="ln"><i>2 Beth</i></span></p><p class="poem"><span class="ln"><sup class="v" id="v9">9</sup>Waarmee zal een jongeman zijn pad recht maken?</span><span class="ln in">Door Uw woorden in acht te nemen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v10">10</sup>Met heel Mijn hart heb Ik U gezocht;</span><span class="ln in">verstoot Mij niet van Uw geboden.</span></p><p class="poem"><span class="ln"><sup class="v" id="v11">11</sup>In Mijn hart heb Ik Uw orakelen verborgen,</span><span class="ln in">zodat Ik niet tegen U zou zondigen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v12">12</sup>Gezegend bent U, o Heer;</span><span class="ln in">leer Mij Uw inzettingen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v13">13</sup>Met Mijn lippen</span><span class="ln in">heb Ik al de oordelen van Uw mond verkondigd.</span></p><p class="poem"><span class="ln"><sup class="v" id="v14">14</sup>In de weg van Uw getuigenissen heb Ik een genoegen gehad,</span><span class="ln in">zoals in vele rijkdommen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v15">15</sup>Ik heb over Uw geboden gesproken,</span><span class="ln in">en Ik heb Uw wegen waargenomen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v16">16</sup>Aan Uw inzettingen heb Ik Mij toegewijd;</span><span class="ln in">Ik ben Uw woorden niet vergeten.</span></p><p class=""><span class="ln"><i>3 Gimel</i></span></p><p class="poem"><span class="ln"><sup class="v" id="v17">17</sup>Vergeld Uw slaaf;</span><span class="ln in">Ik zal leven en Uw woorden in acht nemen.</span></p><p class="poem"><span class="ln"><sup class="v" id="v18">18</sup>Ontsluier Mijn ogen,</span><span class="ln in">en Ik zal Uw wonderen waarnemen in Uw wet.</span></p><p class="poem"><span class="ln"><sup class="v" id="v19">19</sup>Een bijwoner ben Ik op het land;</span><span class="ln in">verberg Uw geboden niet voor Mij.</span></p><p class="poem"><span class="ln"><sup class="v" id="v20">20</sup>Mijn ziel heeft ernaar verlangd</span><span class="ln in">om Uw oordelen altijd te begeren.</span></p><p class="poem"><span class="ln"><sup class="v" id="v21">21</sup>U heeft de hoogmoedigen bestraft;</span><span class="ln in">vervloekt zijn zij die afwijken van Uw geboden.</span></p><p class="poem"><span class="ln"><sup class="v" id="v22">22</sup>Neem schande en minachting van Mij weg,</span><span class="ln in">omdat Ik Uw getuigenissen gezocht heb.</span></p><p class="poem"><span class="ln"><sup class="v" id="v23">23</sup>Ja, want oversten hebben gezeten en kwaad over Mij gesproken,</span><span class="ln in">maar Uw slaaf heeft een genoegen in Uw wet.</span></p><p class="poem"><span class="ln"><sup class="v" id="v24">24</sup>Ja, want Uw getuigenissen zijn Mijn toewijding,</span><span class="ln in">en Uw inzettingen Mijn raad.</span></p></article><nav class="pnav bottom"><a class="prev" href="psalmen-116.html">‹&nbsp;Psalm 116 (117)</a><a class="home" href="index.html#psalmen">Voorleesbijbel</a><a class="next" href="spreuken-1.html">Spreuken 1&nbsp;›</a></nav>
 <script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
-<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p></footer>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht">Licht</button><button type="button" data-m="donker">Donker</button><button type="button" data-m="auto" title="Donker vanaf een uur voor zonsondergang tot zonsopkomst">Automatisch</button></span></p><button type="button" class="themahoek" data-m="volgende" title="Licht, donker of automatisch" aria-label="Weergave: licht, donker of automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="i-zon"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g><path class="i-maan" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><g class="i-auto"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z"/></g></svg></button><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;var V={auto:"donker",donker:"licht",licht:"auto"};document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-m]");if(!b||!window.bgThema||!b.closest(".thema,.themahoek"))return;var m=b.getAttribute("data-m");if(m==="volgende")m=V[document.documentElement.getAttribute("data-thema")||"auto"];window.bgThema.zet(m);});})();</script></footer>
 </div>
 <script>(function(){var K='bg_read_autoplay';
 function run(root){root.querySelectorAll('script').forEach(function(o){var s=document.createElement('script');
