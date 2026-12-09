@@ -1,11 +1,11 @@
-# controle: 337ee79e46dc4c5c
+# controle: 4c3a487480e26966
 # GEGENEREERD uit tekst/psalmen/psalm012.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm012.md, niet dit bestand
 label:         Psalm
 chapter:       12 (13)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       Hoe lang, o Heer, zult U Mij ten einde toe verlaten
 toon:          II.1
-alternatief:   III.5
+alternatief:   III.5 II.1-nl
 transpose:     G
 
 2. Hoe lang, o Heer, zult U Mij ten einde toe ver|la|ten?

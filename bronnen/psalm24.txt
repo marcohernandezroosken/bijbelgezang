@@ -1,10 +1,11 @@
-# controle: 4caa172ab93c1430
+# controle: a18f96d7d1167a20
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
 psalmtitle:    Een psalm van Dauíd.
 heading:       Tot U, o Heer, hef Ik Mijn ziel op
 toon:          II.1
+alternatief:   II.1-nl
 pointering:    palmer
 transpose:     G
 
