@@ -1,4 +1,4 @@
-# controle: 0a759f06d74e6fe7
+# controle: b1435c5dd070e4d1
 # GEGENEREERD uit tekst/psalmen/psalm008.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm008.md, niet dit bestand
 label:         Psalm
 chapter:       8
@@ -15,7 +15,7 @@ transpose:     G
    om de vijand en de wreker om|ver |te |wer|pen,
 
 4. want Ik zal de hemelen aanzien, de werken van Uw |vin|gers,
-   de maan en de sterren, die |U |ge|fun|deerd =heeft.
+   de maan en de sterren, die U |ge|fun|deerd |heeft.
 
 5. Wat is de Mens, dat U Hem ge|denkt,
    of de Zoon van de mens, dat U |Hem |be|zoekt?

@@ -1,10 +1,10 @@
-# controle: 8347109641d8b774
+# controle: a18bee35d0cf76c4
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Zacharías
 chapter:       
 psalmtitle:    En Zacharías, zijn vader, werd vervuld met de Heilige Geest en profeteerde, zeggende:
 heading:       Lóukas 1:68–79
-toon:          II.1
+toon:          II.1-nl
 plechtig:      ja
 psalmgewijs:   standaard
 transpose:     G
