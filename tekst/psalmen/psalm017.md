@@ -127,7 +127,7 @@ transpose: G
     en Mijn voetstappen zullen niet verzwakken.
 
 [38] Ik zal Mijn vijanden achtervolgen en inhalen,
-    en ik zal niet terugkeren tot ik hen verteerd heb.
+    en Ik zal niet terugkeren tot Ik hen verteerd heb.
 
 
 
