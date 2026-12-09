@@ -2329,7 +2329,7 @@ SING_JS = """(function(){
   if(r.top<toppad || r.bottom>h-24) node.scrollIntoView({block:"center"}); }
  function litNow(el){ if(el===lastEl) return; clearLit();
   if(el>=0&&els[el]){ els[el].classList.add("lit"); ensureVisible(els[el]); } lastEl=el; }
- var isel=document.getElementById("instrSel"), INS="lier";       // klank: lier (Marco 8 dec.); keuze alleen in devmodus
+ var isel=document.getElementById("instrSel"), INS="ney";       // klank: ney (Marco 9 dec.; was lier); keuze alleen in devmodus
  if(document.documentElement.classList.contains("dev")){ try{ var i0=localStorage.getItem("bg_instr"); if(i0 && BG_INSTR.has(i0)) INS=i0; }catch(e){} }
  if(isel) isel.value=INS;
  function tone(t,f,dur,vel){ BG_INSTR.play(ac,INS,t,f,dur,vel,voices); }
@@ -2400,13 +2400,13 @@ SING_JS = """(function(){
   }).catch(function(){ location.href=href; }); }
  if(!window.__bgPop){ window.__bgPop=true;                   // terug-knop na autoplay: echte pagina
   window.addEventListener("popstate", function(){ location.reload(); }); }
- var notesChk=document.getElementById("showNotes");          // "Toon noten": aan = noten, uit = tekst (standaard)
+ var notesChk=document.getElementById("showNotes");          // "Toon noten": aan = noten (standaard, Marco 9 dec.), uit = tekst
  function setView(v){ document.body.classList.remove("v-noten","v-klem","v-tekst");
    document.body.classList.add("v-"+v); if(notesChk) notesChk.checked=(v==="noten"); }
- var v0="tekst"; try{ if(localStorage.getItem("bg_noten")==="1") v0="noten"; }catch(e){}
+ var v0="noten"; try{ if(localStorage.getItem("bg_noten2")==="0") v0="tekst"; }catch(e){}
  setView(v0);
  if(notesChk) notesChk.addEventListener("change", function(){ setView(notesChk.checked ? "noten" : "tekst");
-   save("bg_noten", notesChk.checked ? "1" : "0"); });
+   save("bg_noten2", notesChk.checked ? "1" : "0"); });
  els.forEach(function(node, ix){ node.addEventListener("click", function(){   // click a word to jump
    var k=elToSeq[ix]; if(k===undefined) return; curIdx=k;
    if(playing){ playFrom(k); } else { litNow(ix); label(); } }); });
@@ -2527,17 +2527,16 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '<button id="singBtn" class="playbtn"><svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>Zing mee</button>'
                 f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
                 '<label class="trsel instr">Klank <select id="instrSel">'
-                '<option value="lier">Lier</option><option value="orgel">Orgel (zacht)</option><option value="piano">Piano</option>'
+                '<option value="ney">Ney (fluit)</option><option value="lier">Lier</option><option value="orgel">Orgel (zacht)</option><option value="piano">Piano</option>'
                 '<option value="koor">Koor (aah)</option>'
-                '<option value="kanun">Kanun</option><option value="oud">Oud</option>'
-                '<option value="ney">Ney (fluit)</option></select></label>'
+                '<option value="kanun">Kanun</option><option value="oud">Oud</option></select></label>'
                 '<label class="tempo">Tempo '
                 '<input id="tempo" type="range" min="1" max="7" step="1" value="4" list="tempoticks">'
                 '<datalist id="tempoticks">'
                 + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
                 + '</datalist>'
                 '<output id="tempoVal">4 / 7</output></label>'
-                '<label class="toggle"><input id="showNotes" type="checkbox" role="switch">'   # standaard uit (Marco 7 dec.)
+                '<label class="toggle"><input id="showNotes" type="checkbox" role="switch" checked>'   # standaard aan (Marco 9 dec.; was uit)
                 '<span class="sw" aria-hidden="true"></span>Toon noten</label></div>')
     if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
         body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')

@@ -144,6 +144,7 @@ Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Belijdenis uit Filippenzen
 VIII.1 (keuze Marco 6 dec. uit voorstellen; tonen nooit zelf doorvoeren, eerst voorstellen)
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
+**II.1-nl** (Marco 9 dec., POINTERING.md § 10): Nederlandse klemtoon in het slot van II.1 (bij G: F accent, D verplicht, E mag weg; eindklemtoon krijgt de E); standaard bij psalm 6, 24 en Zacharías psalmgewijs. III/VII-nl en de Byzantijnse tonen zijn teruggedraaid (branch `natuurlijke-klemtoon`). Psalm 12 (met de hand) en de plechtige vorm blijven Palmer.
 **Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Grenzen (6 dec.): kort woordje op het accent mag, hooguit één extra lettergreep per noot (POINTERING.md § 4.4). Alle bronnen behalve
 psalm 11–14 (pointering van de gebruiker, alleen suggesties) en Mariám/Zacharías (met de hand) zijn gezet met `tools/palmer.py`
 (`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). Daarnaast
@@ -176,8 +177,8 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`, in alle weergaven).
   Cursief (`.slur`) alleen voor een lettergreep met meer noten (slur/podatus), keuze Marco 7 dec.; de oude
   `.mov` (alle formulelettergrepen cursief) geldt alleen nog voor de PDF/oude notatie.
-  **Weergave** op de meezing-pagina (Marco 7 dec.): alleen een schakelaar "Toon noten" (`#showNotes`, `bg_noten`
-  in localStorage), standaard UIT = tekstweergave (`body.v-tekst`). Het menu "Meer", de Klemtonen-knop en Autoplay
+  **Weergave** op de meezing-pagina (Marco 7 dec.): alleen een schakelaar "Toon noten" (`#showNotes`, `bg_noten2`
+  in localStorage), standaard AAN (Marco 9 dec.; was uit, nieuwe sleutel zodat iedereen opnieuw begint); uit = tekstweergave (`body.v-tekst`). Het menu "Meer", de Klemtonen-knop en Autoplay
   zijn weg (de autoplay-code in SING_JS blijft, maar zonder knop doet hij niets). In beide weergaven staat een rood
   `|` (`.sep`) op elke overgang recitatie <-> melodie (binnen een woord: ver|trouwen; tussen woorden: "die | Mij"; Marco 7 dec.).
 - **Schuine nootkoppen**: `TILT = 20` (HTML + PDF), als in gegraveerde bladmuziek.
@@ -205,7 +206,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd), en niet binnen 8 s nadat de
   gebruiker zelf scrolde (`userScroll`: wheel/touchmove/pijltjes), anders trekt de pagina terug en schokt hij.
 - **Klank** (`#instrSel`, `bg_instr`, Marco 8 dec.; `INSTR_JS` = `window.BG_INSTR` in psalmpoint.py, vóór SING_JS in de
-  pagina): **standaard Lier** en de keuzelijst alleen in devmodus (Marco 8 dec.; zie hieronder). Orgel (zacht) = de oorspronkelijke sinus+boventonen (zonder nagalm), Piano (boventonen die elk
+  pagina): **standaard Ney** (Marco 9 dec.; was Lier) en de keuzelijst alleen in devmodus (Marco 8 dec.; zie hieronder). Orgel (zacht) = de oorspronkelijke sinus+boventonen (zonder nagalm), Piano (boventonen die elk
   uitsterven + hamertje), Koor (aah; zaagtanden door formantfilters, vibrato, vierde stem octaaf lager), Lier, Kanun en Oud
   (Karplus-Strong-snaar, verval via `t60`, stemming exact via playbackRate), Ney (fluit + adem). Alles zonder
   geluidsbestanden; alle klanken behalve orgel krijgen een kleine kerknagalm (ConvolverNode). Snaren en piano
@@ -216,7 +217,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Devmodus** (Marco 8 dec.; `DEV_HEAD`, achter `THEMA_HEAD`, dus op elke pagina): `?dev=aan` (of `?keuze=aan`) achter
   een willekeurige URL zet hem aan, onthouden in `bg_keuze_aan`, zodat hij blijft staan tijdens het browsen; `?dev=uit` of het
   knopje "dev ×" linksonder zet hem uit. In devmodus (`html.dev`): klankkeuze (`.sing .instr`) en moduskeuzeknop zichtbaar;
-  buiten devmodus klinkt altijd de lier, ook als `bg_instr` iets anders bewaart.
+  buiten devmodus klinkt altijd de ney, ook als `bg_instr` iets anders bewaart.
 - **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang
   (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
   uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren
