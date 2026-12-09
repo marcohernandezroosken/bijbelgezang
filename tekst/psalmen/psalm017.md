@@ -19,7 +19,7 @@ transpose: G
     en bergstromen van wetteloosheid verontrustten Mij;
 
 [6] barensnoden van Hades omsingelden Mij;
-    strikken van de dood achterhaaldenn Mij,
+    strikken van de dood achterhaalden Mij,
 
 [7] en in Mijn verdrukking riep Ik de Heer aan,
     en Ik riep uit tot Mijn God.
@@ -108,10 +108,10 @@ transpose: G
 [32] Want wie is God behalve de Heer?
     En wie is God behalve onze God?
 
-[33] God is het, Die Mij omgord met kracht,
+[33] God is het, Die Mij omgordt met kracht,
     en Mijn wegen onbevlekt maakt;
 
-[34] Die Mijn voeten toerust als die van een hert, 
+[34] Die Mijn voeten toerust als die van een hert,
     en Mij op de hoogtes doet staan;
 
 [35] Die Mijn handen leert om te strijden,
@@ -120,6 +120,6 @@ transpose: G
 [36] Ja, U heeft Mij de verdediging van Mijn redding gegeven,
     en Uw rechterhand heeft Mij ondersteund,
     en Uw tucht heeft Mij ten einde toe hersteld,
-    en Uw tucht: zij is het die Mij onderwijst. 
+    en Uw tucht: zij is het die Mij onderwijst.
 
 [doxologie]
