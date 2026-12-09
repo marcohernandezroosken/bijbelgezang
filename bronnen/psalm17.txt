@@ -1,4 +1,4 @@
-# controle: be879e03087e5fef
+# controle: 4659d4b688532e7d
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -22,7 +22,7 @@ transpose:     G
    en bergstromen van wetteloosheid ver|ont|rust|ten |Mij;
 
 6. barensnoden van Hades omsingel|den |Mij;
-   strikken van de dood ach|ter|haal|denn |Mij,
+   strikken van de dood ach|ter|haal|den |Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
    en Ik riep uit |tot |Mijn |God.
@@ -111,7 +111,7 @@ transpose:     G
 32. Want wie is God behalve |de |Heer?
    En wie is God behalve |on|ze |God?
 
-33. God is het, Die Mij omgord |met |kracht,
+33. God is het, Die Mij omgordt |met |kracht,
    en Mijn wegen on|be|vlekt |maakt;
 
 34. Die Mijn voeten toerust als die van |een |hert,
