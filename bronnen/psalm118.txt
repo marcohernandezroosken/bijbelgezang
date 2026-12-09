@@ -1,4 +1,4 @@
-# controle: 93a59f53f8ee6b03
+# controle: 43333c0778c6f0e3
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -9,81 +9,81 @@ pointering:    palmer
 transpose:     G
 
 ~ 1 Alf
-1. Ge/luk/zalig zijn de onbe|vlek|ten |van |weg,
+1. Ge/luk/zalig zijn de onbe|vlek°ten |van |^weg,
    die voortgaan in de wet van |de |Heer.
 
-2. Gelukzalig zijn zij, die Zijn getuige|nis|sen |na|speu=ren;
+2. Gelukzalig zijn zij, die Zijn ge|tui°ge°nis°sen |na|speu|ren;
    met heel hun hart zullen zij |Hem |zoe|ken.
 
-3. Want de werkers van |wet|te|loos|heid
+3. Want de |wer°kers °van |wet|te|loos=heid
    zijn niet voortgegaan in |Zijn |we|gen.
 
-4. U heeft |ons |be|vo|len
+4. U heeft |ons °be|vo|len
    om Uw geboden nauwlettend in acht |te |ne|men.
 
-5. O, waren Mijn wegen toch |recht |ge|maakt,
+5. O, waren Mijn wegen toch |recht |ge|^maakt,
    om Uw inzettingen in acht |te |ne|men!
 
-6. Dan zou Ik |nooit |be|schaamd |wor=den,
+6. Dan zou Ik |nooit °be|schaamd |wor|den,
    terwijl Ik al Uw gebo|den |aan|schouw.
 
-7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
+7. Ik zal U openlijk belijden met op|recht°heid |van |^hart,
    wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.
 
-8. Uw inzettingen zal Ik |in |acht |ne|men;
+8. Uw inzettingen zal Ik in |acht |ne|men;
    verlaat Mij toch niet |ten |ui|ter=ste!
 ~ 2 Beth
 
-9. Waarmee zal een jongeman zijn |pad |recht |ma|ken?
+9. Waarmee zal een jongeman zijn |pad °recht |ma|ken?
    Door Uw woorden in acht |te |ne|men.
 
-10. Met heel Mijn hart heb Ik |U |ge|zocht;
+10. Met heel Mijn |hart °heb °Ik °U |ge|^zocht;
    verstoot Mij niet van Uw |ge|bo|den.
 
-11. In Mijn hart heb Ik Uw orake|len |ver|bor|gen,
+11. In Mijn hart heb Ik Uw |ora°ke°len °ver|bor|gen,
    zodat Ik niet tegen U |zou |zon|di=gen.
 
-12. Gezegend bent |U, |o |Heer;
+12. Ge|ze°gend °bent °U, |o |^Heer;
    leer Mij Uw in|zet|tin|gen.
 
-13. |Met |Mijn |lip|pen
+13. |Met °Mijn |lip|pen
    heb Ik al de oordelen van Uw mond |ver|kon|digd.
 
-14. In de weg van Uw getuigenissen heb Ik een ge|noe|gen =ge|had,
+14. In de weg van Uw getuigenissen heb Ik een ge|noe°gen |ge|^had,
    zoals in ve|le |rijk|dom=men.
 
-15. Ik heb over Uw ge|bo|den =ge|spro|ken,
+15. Ik heb over Uw ge|bo°den °ge|spro|ken,
    en Ik heb Uw wegen waar|ge|no|men.
 
-16. Aan Uw inzettingen heb |Ik |Mij |toe|ge=wijd;
+16. Aan Uw |in°zet°tin°gen °heb °Ik °Mij |toe|ge|wijd;
    Ik ben Uw woorden niet |ver|ge|ten.
 ~ 3 Gimel
 
-17. Ver|geld |Uw |slaaf;
+17. Ver|geld |Uw |^slaaf;
    Ik zal leven en Uw woorden in |acht |ne|men.
 
-18. Ont|slui|er =Mijn |o|gen,
+18. Ont|slui°er °Mijn |o|gen,
    en Ik zal Uw wonderen waarnemen in |Uw |wet.
 
-19. Een bijwoner ben Ik |op |het |land;
+19. Een |bij°wo°ner °ben °Ik °op |het |^land;
    verberg Uw geboden |niet |voor |Mij.
 
-20. Mijn ziel heeft er|naar |ver|langd
+20. Mijn ziel heeft er|naar |ver|^langd
    om Uw oordelen altijd te |be|ge|ren.
 
-21. U heeft de hoogmoedi|gen |be|straft;
+21. U heeft de |hoog°moe°di°gen |be|^straft;
    vervloekt zijn zij die afwijken van Uw |ge|bo|den.
 
-22. Neem schande en minachting |van |Mij |weg,
+22. Neem schande en |min°ach°ting °van |Mij |^weg,
    omdat Ik Uw getuigenissen |ge|zocht |heb.
 
-23. Ja, want oversten hebben gezeten en kwaad over |Mij |ge|spro|ken,
+23. Ja, want oversten hebben gezeten en |kwaad °o°ver °Mij °ge|spro|ken,
    maar Uw slaaf heeft een genoegen in |Uw |wet.
 
-24. Ja, want Uw getuigenissen |zijn |Mijn |toe|wij=ding,
+24. Ja, want Uw ge|tui°ge°nis°sen °zijn °Mijn |toe|wij|ding,
    en Uw inzettingen |Mijn |raad.
 
-Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
+Op. 5:13 Aan Hem die op de |troon °zit °en °aan |het |^Lam
    zij de zegen en |de |eer
-   en de glorie |en |de |kracht
+   en de |glo°ri°e °en |de |^kracht
    tot in de eeuwen van de eeu|wen. |A|men!

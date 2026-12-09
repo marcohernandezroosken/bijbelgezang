@@ -1,4 +1,4 @@
-# controle: 0318eed2a24f3336
+# controle: b025cd5a76af8604
 # GEGENEREERD uit tekst/psalmen/psalm116.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm116.md, niet dit bestand
 label:         Psalm
 chapter:       116 (117)
@@ -13,7 +13,7 @@ transpose:     G
    loof Hem, |al|le |vol|ken,
 
 2. want Hij heeft Zijn genade krachtig over ons ge|maakt,
-   en de waarheid van de Heer blijft |tot |in |eeu|wig=heid.
+   en de waarheid van de Heer |blijft |tot =in |eeu|wig=heid.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de zegen |en |de |eer

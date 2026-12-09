@@ -1,4 +1,4 @@
-# controle: 9ce808fccebff627
+# controle: 75e0c5d020ddd765
 # GEGENEREERD uit tekst/psalmen/psalm006.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm006.md, niet dit bestand
 label:         Psalm
 chapter:       6
@@ -10,36 +10,36 @@ pointering:    palmer
 transpose:     G
 
 2. O Heer, bestraf Mij niet in Uw |woe|de,
-   noch tuchtig Mij in |Uw |toorn.
+   noch tuchtig Mij in |Uw |^toorn.
 
 3. Wees Mij genadig, want Ik ben |ziek;
-   genees Mij, o Heer, want Mijn botten zijn ver|ont|rust,
+   genees Mij, o Heer, want Mijn botten zijn ver|ont|^rust,
 
 4. en Mijn ziel is hevig veront|rust,
-   en U, o Heer: |hoe |lang |nog?
+   en U, o Heer: hoe |lang |nog?
 
 5. Keer terug, o Heer, verlos Mijn |ziel;
-   red Mij omwille van Uw |ge|na|de,
+   red Mij omwille van Uw ge|na|de,
 
 6. want in de dood is er niemand die U ge|denkt;
-   en wie zal U openlijk belijden |in |Ha|des?
+   en wie zal U openlijk belijden in |Ha|des?
 
 7. Ik ben uitgeput van Mijn kreunen; † elke nacht zal Ik Mijn bank |was|sen;
-   Ik zal Mijn beddengoed doordrenken |met |tra|nen.
+   Ik zal Mijn beddengoed doordrenken met |tra|nen.
 
 8. Mijn oog is verontrust van de |woe|de;
-   Ik ben oud geworden te midden van al |Mijn |vij=an|den.
+   Ik ben oud geworden te midden van al Mijn |vij|an|den.
 
 9. Ga weg van Mij, allen die de wetteloosheid |wer|ken,
-   want de Heer heeft naar de stem van Mijn geween |ge|luis|terd.
+   want de Heer heeft naar de stem van Mijn geween ge|luis|terd.
 
 10. De Heer heeft geluisterd naar Mijn |smeek|be=de;
-   de Heer heeft Mijn gebed |ont|van|gen.
+   de Heer heeft Mijn gebed ont|van|gen.
 
 11. Mogen al Mijn vijanden beschaamd en hevig verontrust |wor|den;
    mogen zij spoedig omgekeerd en diep be|schaamd |wor|den.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de zegen en |de |eer
+   zij de zegen en |de |^eer
    en de glorie en de |kracht
-   tot in de eeuwen van de eeu|wen. |A|men!
+   tot in de eeuwen van de eeuwen. |A|men!

@@ -1,4 +1,4 @@
-# controle: b44b4e1c29e96cbc
+# controle: e9cc757f62a2ac73
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -41,31 +41,31 @@ transpose:     G
 ~ Diapsalma
 
 12. Kom, kinderen, luister |naar |Mij:
-   Ik zal u allen de vreze van |de |Heer |le|ren.
+   Ik zal u allen de vreze van de |Heer ||le|ren.
 
 13. Wie is de man, die wil |le|ven,
-   het liefhebbende om goede |da|gen |te |zien?
+   het liefhebbende om goede |da|gen =te |zien?
 
 14. Bewaar uw tong van het |kwaad,
-   en uw lippen, zodat u |geen |be|drog |spreekt.
+   en uw lippen, zodat u geen be|drog ||spreekt.
 
 15. Vermijd het kwaad, en doe het |goe|de;
-   zoek de vrede, |en |jaag |haar |na.
+   zoek de |vre|de, =en |jaag |haar =na.
 
 16. De ogen van de Heer zijn op de recht|vaar|di=gen,
    en Zijn oren tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die kwaad |doen,
-   om hun gedachtenis van het land |uit |te |roei|en.
+   om hun gedachtenis van het |land |uit =te |roei|en.
 
 18. De rechtvaardigen riepen uit, en de Heer luisterde |naar |hen,
    en verloste hen uit al |hun |ver|druk|kin=gen.
 
 19. De Heer is nabij de gebrokenen van |har|te,
-   en Hij zal de nederigen |van |geest |red|den.
+   en Hij zal de nederigen van |geest ||red|den.
 
 20. Vele zijn de verdrukkingen van de recht|vaar|di=gen,
-   maar uit die allen zal de Heer |hen |ver|los|sen.
+   maar uit die allen zal de |Heer |hen =ver|los|sen.
 
 21. Hij bewaakt al hun |been|de=ren;
    niet één daarvan zal ge|bro|ken |wor|den.
