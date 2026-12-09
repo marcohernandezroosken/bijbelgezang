@@ -84,3 +84,23 @@ VIII-plechtig  GA(G-C)    C             (C-B)(C-D)D^(C-D)C   -
 # IV.4t    DC D CDED CDECA   -- niet opgenomen: = IV.4 een kwart hoger; klinkt gelijk na transpositie
 # V.3      F,A C DC AB♭GF,   -- niet opgenomen: ♭ (B-mol) wordt nog niet ondersteund
 # PER      (A-B♭) A GF AGFD,F(E-D,)   -- niet opgenomen: twee reciteertonen + ♭, past niet in dit formaat
+#
+# Byzantijnse psalmtonen (proef, Marco 9 dec. 2026): eenvoudige psalmodie ('stichologia') naar
+# Chr. Troelsgård, "Simple Psalmody in Byzantine Chant" (Cantus Planus 2004), Ex. 2, met de hand
+# uitgelezen uit een scan met lage resolutie: een noot kan een stap afwijken. Volgorde van de
+# Byzantijnse oktoëchos: 1-4 authentiek, 5 = plagaal 1, 6 = plagaal 2, 7 = barys, 8 = plagaal 4.
+# Geen mediatie: elke halfregel krijgt hetzelfde (mediatie = slot): voorbereiding, ^accent,
+# afloop (3 noten op de lettergrepen rond één klemtoon), dan recitatie, dan de cadens op de
+# laatste vier lettergrepen ("cursive cadence"). Gepointeerd met tools/byzantijns.py, niet palmer.py;
+# zonder ruimte voor het accent vallen de eerste drie noten weg (||||||). '-' = geen intonatie.
+# Facultatieve noten (tussen haken bij Troelsgård) zijn weggelaten. Barys: cadens (b), want (a) heeft
+# een B-mol. Byz.2 eindigt zoals gelezen op B (de reciteertoon).
+#
+Byz.1      (E-F)G     A             A^CB(B-C)A(G-A)A         A^CB(B-C)A(G-A)A
+Byz.2      G(A-B)     B             B^DCCABB                 B^DCCABB
+Byz.3      -          C             C^DCDCBA                 C^DCDCBA
+Byz.4      -          D             D^EDEBCD                 D^EDEBCD
+Byz.5      -          G             F^AGAFED                 F^AGAFED
+Byz.6      -          G             G^AGG(B-A)(A-G)E         G^AGG(B-A)(A-G)E
+Byz.7      -          A             A^CBAA(F-G-E)F           A^CBAA(F-G-E)F
+Byz.8      A(A-G)     G             B^CA(B-C)A(A-G)G         B^CA(B-C)A(A-G)G

@@ -1,6 +1,6 @@
 # Psalm 3 | O Heer, waarom zijn zij vermenigvuldigd
 toon: VII.1
-alternatief: VI
+alternatief: VI Byz.3
 pointering: palmer
 transpose: G
 
