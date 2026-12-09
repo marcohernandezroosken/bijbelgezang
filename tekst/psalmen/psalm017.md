@@ -7,8 +7,8 @@ transpose: G
 > Ten einde toe; van de knecht van de Heer, Dauíd; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saóul, en hij zei:
 
 [2] Ik zal U liefhebben, o Heer, Mijn Kracht!
-
 [3] De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
+
     Mijn God is Mijn Helper en Ik zal op Hem hopen;
     Mijn Verdediger, de Hoorn van Mijn redding en Mijn Ondersteuner.
 
@@ -115,11 +115,20 @@ transpose: G
     en Mij op de hoogten doet staan;
 
 [35] Die Mijn handen leert om te strijden,
-    en U heeft Mijn armen tot een bronzen boog gemaakt.
+    Ja, U heeft Mijn armen tot een bronzen boog gemaakt.
 
-[36] Ja, U heeft Mij de verdediging van Mijn redding gegeven,
+[36] En U heeft Mij verdediging tot Mijn redding gegeven,
     en Uw rechterhand heeft Mij ondersteund,
+
     en Uw tucht heeft Mij ten einde toe hersteld,
-    en Uw tucht: zij is het die Mij zal onderwijzen.
+    ja, Uw tucht: zij is het die Mij zal onderwijzen;
+
+[37] U heeft Mij voetsporen onder Mij verbreed,
+    en Mijn voestappen zullen niet verzwakken.
+
+[38] Ik zal Mijn vijanden achtervolgen en inhalen,
+    en ik zal niet terugkeren tot ik hen verteekd heb.
+
+
 
 [doxologie]
