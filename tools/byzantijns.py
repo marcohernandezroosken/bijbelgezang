@@ -11,9 +11,6 @@ Proef (Marco 9 dec. 2026) naar Troelsgård, "Simple Psalmody in Byzantine Chant"
     één lettergreep ervoor (voorbereiding) en één erna (afloop) vóór de cadens. Is er geen
     ruimte, dan vallen de drie accentnoten weg en is de halfregel recitatie + cadens. Van de
     passende klemtonen neemt hij de laatste (vlak vóór de cadens, zoals bij de voorbeelden);
-  * staat er een pauze (dagger) in de halfregel, dan mag elk deel ervóór ook één accent krijgen
-    (Marco 9 dec.: hooguit één per weergaveregel); psalmpoint geeft zo'n deel dan alleen de drie
-    accentnoten (de formule loopt af na de afloop, de cadens valt weg);
   * de intonatie (als de toon er een heeft) alleen in het eerste vers, zoals bij de andere tonen.
 De formule in modi.txt is dus altijd 3 accentnoten + 4 cadensnoten.
 """
@@ -48,13 +45,6 @@ def plaats(soort):
     return marks
 
 
-def plaats_deel(soort):
-    """A part before a pause: only the accent (prep, ^accent, lead-off), on the last stress
-    with a syllable before and after it inside the part."""
-    acc = [s for s in range(1, len(soort) - 1) if soort[s] == "klem"]
-    return {i: "|" for i in (acc[-1] - 1, acc[-1], acc[-1] + 1)} if acc else {}
-
-
 def pointeer_regel(text, intro_n=0):
     text = pa.strip(text)
     toks = text.split()
@@ -78,12 +68,6 @@ def pointeer_regel(text, intro_n=0):
             for j in range(len(sy)) if (ti, j) not in intro_syl]
     marks = plaats([x[2] for x in flat])
     sep = {(flat[i][0], flat[i][1]): mk for i, mk in marks.items()}
-    for d in range(last):                              # parts before a pause: one accent each
-        part = [(ti, j, pa.soort(sy, k, j)) for (ti, pre, sy, post, k) in words if segs[ti] == d
-                and not (sy and toks[ti] in ("*", "†", "+"))
-                for j in range(len(sy)) if (ti, j) not in intro_syl]
-        for i, mk in plaats_deel([x[2] for x in part]).items():
-            sep[(part[i][0], part[i][1])] = mk
     out = []
     for (ti, pre, sy, post, k) in words:
         if not sy:
