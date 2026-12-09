@@ -101,4 +101,25 @@ transpose: G
 [30] Want door U zal Ik verlost worden van de plaats van beproeving,
     en door de Heer zal Ik over een muur klimmen.
 
+[31] Wat Mijn God betreft: Zijn wegen zijn onbevlekt;
+    de orakelen van de Heer zijn beproefd met vuur;
+    Hij is een beschermer van allen die op Hem hopen.
+
+[32] Want wie is God behalve de Heer?
+    En wie is God behalve onze God?
+
+[33] God is het, Die Mij omgord met kracht,
+    en Mijn wegen onbevlekt maakt;
+
+[34] Die Mijn voeten toerust als die van een hert, 
+    en Mij op de hoogtes doet staan;
+
+[35] Die Mijn handen leert om te strijden,
+    en pijlen in Mijn koker plaatst voor Mijn armen.
+
+[36] Ja, U heeft Mij de verdediging van Mijn redding gegeven,
+    en Uw rechterhand heeft Mij ondersteund,
+    en Uw tucht heeft Mij ten einde toe hersteld,
+    en Uw tucht: zij is het die Mij onderwijst. 
+
 [doxologie]
