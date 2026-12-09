@@ -1,11 +1,11 @@
-# controle: 21b07c14d007937c
+# controle: 9e35767f27df7d39
 # GEGENEREERD uit latex/boeken/psalmen/psalm007.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       7
 psalmtitle:    Een psalm van Dauíd, die hij zong tot de Heer vanwege de woorden van Choúsi, de zoon van Iemení.
 heading:       O Heer, Mijn God, op U heb Ik gehoopt
 toon:          I.3
-alternatief:   I.1
+alternatief:   I.1 Byz.7
 pointering:    palmer
 transpose:     G
 

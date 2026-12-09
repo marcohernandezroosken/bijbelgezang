@@ -86,7 +86,7 @@ def variant(path, toon=None, plechtig=None):
     (Palmers regels, zie POINTERING.md). De bron zelf blijft ongewijzigd."""
     import tempfile
     sys.path.insert(0, os.path.join(ROOT, "tools"))
-    import palmer
+    import palmer, byzantijns
     txt = open(path, encoding="utf-8").read()
     if toon:
         txt = re.sub(r"^(toon\s*:\s*).*$", lambda m: m.group(1) + toon, txt, count=1, flags=re.M)
@@ -97,7 +97,7 @@ def variant(path, toon=None, plechtig=None):
         tmp = os.path.join(d, os.path.basename(path))
         with open(tmp, "w", encoding="utf-8") as f:
             f.write(txt)
-        palmer.herpointeer(tmp)
+        (byzantijns if toon and toon.startswith("Byz.") else palmer).herpointeer(tmp)
         return pp.parse_file(tmp)
 
 
@@ -115,11 +115,11 @@ def melodieen(path, rel, meta, verses):
         plecht = (f"{base}-plechtig{ext}", "Plechtig", meta, verses)
         psalm = (rel if pg == "standaard" else f"{base}-psalmgewijs{ext}", "Psalmgewijs", gm, gv)
         return [psalm, plecht] if pg == "standaard" else [(rel, "Plechtig", meta, verses), psalm]
-    out.append((rel, f"Toon {toon}", meta, verses))
+    out.append((rel, pp.toon_naam(toon), meta, verses))
     for alt in meta["alternatief"].replace(",", " ").split():
         if alt != toon:
             am, av = variant(path, toon=alt)
-            out.append((f"{base}-{alt}{ext}", f"Toon {alt}", am, av))
+            out.append((f"{base}-{alt}{ext}", pp.toon_naam(alt), am, av))
     return out
 
 

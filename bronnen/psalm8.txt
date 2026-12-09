@@ -1,10 +1,11 @@
-# controle: 3954e7fb44399a2c
+# controle: 3a79aaeb0222d4e1
 # GEGENEREERD uit latex/boeken/psalmen/psalm008.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       8
 psalmtitle:    Ten einde toe; over de wijnvaten; een psalm van Dauíd.
 heading:       O Heer, onze Heer, hoe wonderbaar is Uw Naam
 toon:          VIII.2
+alternatief:   Byz.8
 pointering:    palmer
 transpose:     G
 

@@ -1,11 +1,11 @@
-# controle: 8b6e1c1c42253f91
+# controle: ab723fbf0f727230
 # GEGENEREERD uit latex/boeken/psalmen/psalm005.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       5
 psalmtitle:    Ten einde toe; voor de erfgename; een psalm van Dauíd.
 heading:       Geef gehoor aan Mijn uitspraken
 toon:          VIII.2
-alternatief:   II.2 II.1
+alternatief:   II.2 II.1 Byz.5
 pointering:    palmer
 transpose:     G
 

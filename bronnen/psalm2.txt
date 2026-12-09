@@ -1,11 +1,11 @@
-# controle: a87be5044c45b689
+# controle: b8d03a4886628e87
 # GEGENEREERD uit latex/boeken/psalmen/psalm002.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       2
 psalmtitle:    
 heading:       Waarom hebben de natiën gebriesd
 toon:          III.4
-alternatief:   VIII.1
+alternatief:   VIII.1 Byz.2
 pointering:    palmer
 transpose:     G
 

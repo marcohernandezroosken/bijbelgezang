@@ -1,10 +1,11 @@
-# controle: b90f3d8a643faf42
+# controle: bd77f178b2e6fcb4
 # GEGENEREERD uit latex/boeken/psalmen/psalm004.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
 label:         Psalm
 chapter:       4
 psalmtitle:    Ten einde toe; een ode van Dauíd onder de psalmen.
 heading:       Toen Ik Hem aanriep
 toon:          VIII.1
+alternatief:   Byz.4
 pointering:    palmer
 transpose:     G
 
