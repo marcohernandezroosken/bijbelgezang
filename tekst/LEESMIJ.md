@@ -97,3 +97,14 @@ toon: VIII.1
 
 De ode loopt tot de volgende kop (of tot een regel `---`, als er daarna gewone tekst van hetzelfde
 hoofdstuk volgt). `ode-mariam` is de naam van de pagina op de site (`ODES` in `build.py`).
+
+## Taalcontrole
+
+Bij elke commit in `tekst/` kijkt GitHub ook de spelling en de vaste vertaalkeuzes na (workflow
+*Taalcontrole*, tab *Actions*, ongeveer een halve minuut). Het rapport staat in de samenvatting van die
+run; bij de gewijzigde bestanden verschijnen de meldingen ook als gele waarschuwingen. De controle
+verandert niets aan je tekst en houdt de bouw van de site niet tegen.
+
+- Een goed woord dat steeds gemeld wordt (een naam, een oude vorm): zet het in `tools/taalcontrole/woorden.txt`.
+- Vaste vertaalkeuzes (bv. ὑπερασπιστής = Verdediger, 'zodat' en niet 'opdat'): `tools/taalcontrole/regels.txt`.
+- Zelf draaien: `python3 tools/taalcontrole.py` (met `hunspell` en `hunspell-nl` geïnstalleerd).

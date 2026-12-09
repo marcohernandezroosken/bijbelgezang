@@ -1,0 +1,53 @@
+# Spelling- en vertaalcontrole van tekst/ (tools/taalcontrole.py).
+# Meldt alleen: het rapport staat in de samenvatting van de run (tab Actions) en als gele
+# waarschuwingen bij de regels van de gewijzigde bestanden. Verandert niets aan de tekst en
+# houdt de bouw (bouw.yml, een aparte workflow) nooit tegen.
+name: Taalcontrole
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tekst/**"
+      - "tools/taalcontrole.py"
+      - "tools/taalcontrole/**"
+      - ".github/workflows/taalcontrole.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  controle:
+    runs-on: ubuntu-24.04
+    steps:
+      # actions/checkout kan deze repo (sha256-objecten) niet ophalen: zelf clonen
+      - name: Ophalen
+        run: |
+          git clone --depth 50 --branch "${GITHUB_REF_NAME}" "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" .
+          git checkout --quiet "${GITHUB_SHA}" || true
+
+      - name: Woordenboek (hunspell, Nederlands)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends hunspell hunspell-nl
+
+      - name: Controleren
+        env:
+          VOOR: ${{ github.event.before }}
+        run: |
+          if [ -n "$VOOR" ] && git cat-file -e "$VOOR" 2>/dev/null; then
+            gewijzigd=$(git diff --name-only "$VOOR" HEAD -- tekst/)
+          else
+            gewijzigd=$(git diff --name-only HEAD~1 HEAD -- tekst/ 2>/dev/null || true)
+          fi
+          echo "Gewijzigd: $gewijzigd"
+          python3 tools/taalcontrole.py --github --uit taalcontrole.md --gewijzigd $gewijzigd
+
+      - name: Rapport bewaren
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: taalcontrole
+          path: taalcontrole.md
+          if-no-files-found: ignore

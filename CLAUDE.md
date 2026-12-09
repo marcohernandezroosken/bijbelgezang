@@ -22,6 +22,9 @@ bronnen/modi.txt   de modi (psalmtonen) centraal: modus, intonatie, reciteertoon
 bronnen/<ode>.txt  hymnes/oden; bestandsnaam = 3e veld in `ODES` (build.py), bv. ode-kolossenzen
 tekst/             DE BRON VAN DE VERTALING (Marco 9 dec. 2026; notatie in tekst/LEESMIJ.md, parser tools/tekstbron.py):
   <boek>.md, psalmen/psalm<NNN>.md   eenvoudige tekst die Marco bewerkt (ook op github.com), geen pointering
+.github/workflows/taalcontrole.yml  bij een push naar tekst/: tools/taalcontrole.py (hunspell-nl + woorden.txt/regels.txt in
+                   tools/taalcontrole/) meldt spelling, vaste vertaalkeuzes, accenten in namen, Die/die, d/t, opmaak en
+                   versnummers in de job summary; verandert niets, blokkeert niets (Marco 9 dec.)
 .github/workflows/bouw.yml  bij een push naar main (tekst/, tools/, *.py, latex-opmaak): build.py draaien en
                    bronnen/, docs/, latex/, notenbalk/ terugcommitten (github-actions[bot]); Pages publiceert daarna
 latex/             de PDF-documenten (LuaLaTeX):

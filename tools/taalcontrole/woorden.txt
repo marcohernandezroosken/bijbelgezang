@@ -1,0 +1,91 @@
+# Woorden die goed zijn maar niet in het Nederlandse woordenboek staan.
+# Eén woord per regel; hoofdletters maken niet uit. Na # mag uitleg.
+# Staat een woord hier, dan meldt de spellingcontrole het nooit meer: zet er dus geen tikfouten in.
+
+# --- God en titels
+Heer
+Loskoper
+
+# --- namen (Griekse vorm, keuze Marco)
+Abessalóm
+Abimelech
+Abraä́m
+Allelóuia
+Cham
+Chanaä́n
+Cherubin
+Choúsi
+Dauíd
+Géënna
+Iakób
+Iákobos
+Iemení
+Iesóus
+Ioánnes
+Izaä́k
+Judeeërs
+Lóukas
+Mariám
+Matthaíos
+Moüsés
+Raä́b
+Saóul
+Sumeón
+Zacharías
+
+# --- Hebreeuwse letters (rubrieken in psalm 118)
+Aleph
+Beth
+Gimel
+Daleth
+He
+Waw
+Zajin
+Cheth
+Teth
+Jod
+Kaph
+Lamed
+Mem
+Nun
+Samech
+Ajin
+Pe
+Tsade
+Koph
+Resj
+Sin
+Tau
+
+# --- rubrieken, afkortingen in voetnoten
+Diapsalma
+Gr
+Let
+LXX
+
+# --- oude of eigen vormen (bewust zo vertaald)
+barensnoden
+behagens
+bijwonerschappen
+bovenwezenlijk
+daimonen
+daimonisch
+dactylische
+gestaltenis
+hetgene
+honingraad
+inzichtvolle
+kindertje
+leeghandig
+loskoping
+oneerbiedigheden
+ontfermingen
+persoons
+psalmzing
+rechtvaardigheden
+verbijsteringen
+voortgeblazen
+waterbeken
+wetteloosheden
+gebrokenen
+pottenbakkersvat

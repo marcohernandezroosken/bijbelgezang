@@ -1,0 +1,44 @@
+# Vaste vertaalkeuzes en stijlregels voor de taalcontrole (tools/taalcontrole.py).
+# Pas dit bestand gerust aan; de controle leest het bij elke commit opnieuw.
+#
+#   mijd: <zoekpatroon> => <gebruik liever> | <uitleg>
+#       Meldt elke plek waar het patroon voorkomt. Het patroon is een reguliere expressie:
+#       \b = woordgrens, \w* = rest van het woord, (a|b) = a of b. Hoofdlettergevoelig;
+#       [Ee]ngel vindt zowel Engel als engel.
+#
+#   kies: vorm1 / vorm2 | <uitleg>
+#       Als beide vormen voorkomen, wordt elke plek met vorm2 (of een latere vorm) gemeld.
+#       De eerste vorm is de gekozen vorm.
+#
+# De keuzes hieronder komen uit eerdere controles (vertaalkeuzes/overzicht.md en psalm 17, 9 dec. 2026).
+
+# --- algemeen
+mijd: \bopdat\b => zodat | 'zodat', niet 'opdat'
+mijd: \bHeere\b => Heer
+mijd: \b(ulieden|jullie|Jullie)\b => u allen
+kies: hoogten / hoogtes
+
+# --- namen (Griekse vorm)
+mijd: \bDavid\b => Dauíd
+mijd: \bSaül\b => Saóul
+mijd: \bAbraham\b => Abraä́m
+mijd: \bIzaäk\b => Izaä́k
+mijd: \bJakob\b => Iakób
+mijd: \bJezus\b => Iesóus
+mijd: \b(Mozes|Moÿzes)\b => Moüsés
+mijd: \bMaria\b => Mariám
+
+# --- vaste weergaven van Griekse woorden
+mijd: \b[Bb]eschermer\w* => Verdediger | ὑπερασπιστής
+mijd: \b[Vv]lekkelo\w* => onbevlekt | ἄμωμος
+mijd: \bontstel\w* => verontrusten | ταράσσω
+mijd: \b[Ee]ngel(en)?\b => boodschapper | ἄγγελος
+mijd: \b[Hh]eerser(s)?\b => overste | ἄρχων
+mijd: \b[Oo]ntzag\w* => eerbied / oneerbiedig | ἀσεβής, εὐσέβεια
+mijd: \b[Oo]ngerechtigheid\w* => wetteloosheid (ἀνομία) of onrechtvaardigheid (ἀδικία)
+mijd: \b[Uu]itda(ag|gen|gend|ging)\w* => beproeving / op de proef stellen | πειρασμός, πειράζω
+mijd: \bTot het uiterste\b => Ten einde toe | εἰς τὸ τέλος
+mijd: \beeuwen (van de|der) eeuwen\b => tot in de eeuwigheid van de eeuwigheid
+mijd: \bhoeken van het land\b => einden van het land | πέρατα
+mijd: \bZoon van de mensen\b => Zoon van de mens | ὁ υἱὸς τοῦ ἀνθρώπου
+mijd: \b[Gg]eslacht(en)?\b => generatie | als het γενεά is
