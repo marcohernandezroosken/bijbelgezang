@@ -116,8 +116,8 @@ MEDIANT = " *"                # after the mediation
 SYMS = (PAUSE, DAGGER, MEDIANT)
 SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
 TRAIL_PAUSE = re.compile(r"(\*|†|(?<!\S)\+)\s*$")   # line goes on in the next line
-SYLSEP = re.compile(r"((?:\|\|)+|\||=|°|/)")   # syllable separators | = || / ('||' first)
-FORMSEP = re.compile(r"((?:\|\|)+|\||=|°)")   # the ones that carry a formula note (not '/')
+SYLSEP = re.compile(r"((?:\|\|)+|\||=|/)")   # syllable separators | = || / ('||' first)
+FORMSEP = re.compile(r"((?:\|\|)+|\||=)")   # the ones that carry a formula note (not '/')
 
 # ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
 LONG, SHORT, TILT = 1.18, 0.74, 20     # semi-axes of the oval, tilt in degrees (slanted like engraved note heads)
@@ -424,16 +424,9 @@ def modes_file(src):
     raise FileNotFoundError("modi.txt not found (needed for 'toon:')")
 
 
-# Nederlandse klemtoonregels (voorstel dec. 2026, zie POINTERING.md § 10): een bron die met
-# tools/palmer.py is gepointeerd krijgt de '-nl'-vorm van een modus als modi.txt die heeft.
-# BG_KLEMTOON=palmer in de omgeving zet dit uit (Palmers formules ongewijzigd, ter vergelijking).
-KLEMTOON_NL = os.environ.get("BG_KLEMTOON", "nl").lower() != "palmer"
-
-
-def apply_mode(meta, src, nl=None):
+def apply_mode(meta, src):
     """Fill intonation / reciting note / mediation / ending from the mode named in
-    'toon:'. The header may not give them as well (one place for every mode).
-    nl: use the mode's '-nl' form (default: when the source is pointed with tools/palmer.py)."""
+    'toon:'. The header may not give them as well (one place for every mode)."""
     name = meta["toon"].split()[-1]               # 'III.1' (also accepts 'Toon III.1')
     modes = load_modes(modes_file(src))
     if name not in modes:
@@ -442,11 +435,6 @@ def apply_mode(meta, src, nl=None):
         if meta.get(k):
             raise ValueError(f"{src}: '{k}:' en 'toon:' samen; zet de noten alleen in modi.txt")
     meta.update(modes[name])
-    if nl is None:
-        nl = meta["pointering"].strip().lower() == "palmer"
-    if nl and KLEMTOON_NL and name + "-nl" in modes and not yes(meta["plechtig"]):
-        nlm = modes[name + "-nl"]
-        meta["mediation"], meta["ending"] = nlm["mediation"], nlm["ending"]
     if yes(meta["plechtig"]):           # Magnificat / Benedictus: Palmer's solemn form
         sol = modes.get(name.split(".")[0] + "-plechtig")
         if not sol:
@@ -457,7 +445,7 @@ def apply_mode(meta, src, nl=None):
         meta["subtitle"] = f"Toon {name}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
 
 
-def parse_file(path, nl=None):
+def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
             "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no", "pointering": "",
             "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
@@ -496,7 +484,7 @@ def parse_file(path, nl=None):
                              f"ending in the header and point with | = ||")
         verses[-1]["lines"].append([line.strip(), "", ln])
     if meta["toon"]:                           # "toon: III.1" -> the mode from modi.txt
-        apply_mode(meta, path, nl)
+        apply_mode(meta, path)
     if meta["reciting note"].strip():          # "reciting note:" is an alias for "tenor:"
         meta["tenor"] = meta["reciting note"]
     meta["tenor"] = (meta["tenor"].strip().upper() or "C")[0]
@@ -610,7 +598,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
       intonation and runs left to right.  When the text ends before the formula,
       the remaining (final) notes are left out: the abruptus is implicit.
     Unmarked text is recitation."""
-    words, order, marks, override = [], [], [], set()
+    words, order, marks = [], [], []
     for tok in text.split():
         parts = SYLSEP.split(tok)
         pieces = [(parts[0], None)] if parts[0] else []
@@ -619,10 +607,6 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 pieces.append((parts[k + 1], parts[k]))
         if not pieces:
             continue
-        for si, (p, sep) in enumerate(pieces):         # '|^' = this syllable has the accent,
-            if sep and sep != "/" and p.startswith("^"):   # whatever the formula says
-                pieces[si] = (p[1:], sep)
-                override.add((len(words), si))
         wi = len(words)
         words.append([p for p, _ in pieces])
         for si, (_, sep) in enumerate(pieces):
@@ -647,22 +631,15 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 assign[pos] = [prev[-1]]
                 dups.add(pos)
                 continue
-            if sep == "°":                             # Palmer's open note: the first pitch
-                if ni >= len(notes):                   # of the NEXT note, which is not used up
-                    raise ValueError(f"line {ln}: '°' needs a note after it")
-                assign[pos] = [notes[ni][0]]
-                dups.add(pos)
-                continue
             if sep.startswith("||"):                   # '||||' skips two notes, ...
                 ni += len(sep) // 2
             if ni >= len(notes):
                 raise ValueError(f"line {ln}: more marked syllables than notes in the "
                                  f"formula ({len(notes)}); use '=' to repeat a note")
             assign[pos] = prev = notes[ni]
-            if ni in acc and not (override and ni == max(acc)):   # '|^' replaces the last accent
+            if ni in acc:
                 accented.add(pos)
             ni += 1
-    accented |= override
     def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
         a = assign.get(pos)
         return a if raw else clean(a, ln)
