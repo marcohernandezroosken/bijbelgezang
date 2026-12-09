@@ -1,4 +1,4 @@
-# controle: c9b70f0508709ed2
+# controle: 9bef7a0ec7ff4c8a
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -10,8 +10,8 @@ pointering:    palmer
 transpose:     G
 
 2. Ik zal U liefhebben, o Heer, Mijn Kracht!
-
 3. De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
+
    Mijn God is Mijn Helper en Ik zal op Hem |ho|pen;
    Mijn Verdediger, de Hoorn van Mijn redding en Mijn |On|der|steu|ner.
 
@@ -118,12 +118,19 @@ transpose:     G
    en Mij op de hoog|ten |doet |staan;
 
 35. Die Mijn handen leert om te |strij|den,
-   en U heeft Mijn armen tot een bronzen |boog |ge|maakt.
+   Ja, U heeft Mijn armen tot een bronzen |boog |ge|maakt.
 
-36. Ja, U heeft Mij de verdediging van Mijn redding ge|ge|ven,
+36. En U heeft Mij verdediging tot Mijn redding ge|ge|ven,
    en Uw rechterhand heeft Mij |on|der|steund,
+
    en Uw tucht heeft Mij ten einde toe |her|steld,
-   en Uw tucht: zij is het die Mij zal |on|der|wij|zen.
+   ja, Uw tucht: zij is het die Mij zal |on|der|wij|zen;
+
+37. U heeft Mij voetsporen onder Mij |ver|breed,
+   en Mijn voestappen zullen |niet |ver|zwak|ken.
+
+38. Ik zal Mijn vijanden achtervolgen en in|ha|len,
+   en ik zal niet terugkeren tot ik |hen |ver|teekd |heb.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
    zij de zegen |en |de |eer
