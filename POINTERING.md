@@ -250,9 +250,13 @@ Een eerste voorstel voor II.1, III en VII stond kort live en is teruggedraaid (b
 (`alternatief: II.1-nl` bij psalm 5, 6, 12 en 24); de standaardpagina's blijven Palmer.
 
 * `modi.txt`: `II.1-nl` = Palmers slot `E^CD`, maar het accent op E (in toonhoogte G: F D E,
-  accent op F). De C (bij G: D) is verplicht, alleen de laatste D (bij G: E) mag wegvallen:
-  *woe(E) de(C)*. Eindigt de halfregel op de klemtoon, dan krijgt de lettergreep ervoor de E en
-  de klemtoon de C, met het accent: `|Uw |^toorn` (`|^` = deze lettergreep krijgt het accent).
+  accent op F). De C (bij G: D) is verplicht, alleen de laatste D (bij G: E) mag wegvallen.
+  Regel (`slot_ii1_nl` in `tools/palmer.py`, naar Marco's voorbeeld psalm 6:2-7):
+  - de E op de laatste klemtoon, de C erna, de D op de lettergreep daarna als die er is:
+    `ge|na|de`, `|tra|nen`, `|lang |nog` (*nog* is zwak), `be|schaamd |wor|den`;
+  - eindigt de halfregel op een klemtoon, dan krijgt die de D, die dan ook een accent is, en de
+    twee lettergrepen ervoor E en C: `|in |Uw |^toorn`, `|ver|ont|^rust` (`|^` = vet op deze
+    lettergreep in plaats van op de E). Zo staat het vet altijd op de echte klemtoon, één per slot.
 * `°` = Palmers open noot (eerste toon van de volgende formulenoot, zonder die te verbruiken);
   alleen nodig bij twee accenten naast elkaar, bij II.1-nl niet gebruikt.
 * `tools/palmer.py` past deze regels (`toon_nl`, `REGEL_B`) alleen toe bij een modus die op

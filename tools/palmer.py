@@ -272,6 +272,30 @@ def toon_nl(meta):
     return name.endswith("-nl") and not pp.yes(meta["plechtig"])
 
 
+def slot_ii1_nl(soorten):
+    """Slot II.1-nl (Marco 9 dec., voorbeeld psalm 6): ^E C ^D (bij G: F D E). De E komt op de
+    laatste klemtoon, de C erna is verplicht, de laatste D mag wegvallen: 'ge|nade' = na(E) de(C).
+    Eindigt de halfregel op een klemtoon, dan krijgt die de laatste D, die ook een accent is, en
+    de twee lettergrepen ervoor E en C: '| in Uw toorn', '| verontrust'. Het vet (en '|^') staat
+    dan op de klemtoon, niet op de E. None = laat het aan plaats()."""
+    L = len(soorten)
+    if L < 2:
+        return None
+    if soorten[-1] == "klem" and L >= 3:
+        return {L - 3: "|", L - 2: "|", L - 1: "|^"}
+    for s in range(L - 2, max(-1, L - 5), -1):
+        if soorten[s] == "klem":
+            break
+    else:
+        s = L - 2
+    marks = {s: "|", s + 1: "|"}
+    if s + 2 < L:
+        marks[s + 2] = "|"
+    for i in range(s + 3, L):                          # (rare) more syllables: stay on the D
+        marks[i] = "="
+    return marks
+
+
 def strip(text):
     return re.sub(r"(?:\|\|)+\^?|\|\^?|=|°|/", "", text)
 
@@ -330,6 +354,9 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
     # VII.7 slot ^E^DCD). De noot na het accent (de dalnoot) is verplicht, alleen de laatste mag
     # wegvallen. Eindigt de halfregel op de klemtoon, dan komt de accentnoot op de lettergreep
     # ervoor en de dalnoot op de klemtoon, die dan het accent krijgt ('|^' in de bron).
+    if toon_nl(meta) and rol == "slot" and toon == "II.1":
+        marks = slot_ii1_nl([x[2] for x in flat]) or marks
+        plaats.pos = None
     pos = plaats.pos
     if pos and n - 1 - acc[-1] >= 2 and pos[acc[-1]] == len(flat) - 1 and toon_nl(meta):
         k = pos[acc[-1]]
