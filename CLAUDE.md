@@ -244,6 +244,9 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Git:** de repo heeft object-formaat **sha256** (de GitHub-repo is zo aangemaakt). Een
   verse clone van GitHub is automatisch sha256 — goed. De `push negotiation failed`-waar-
   schuwing bij pushen is onschuldig. Commit-/PR-attributieregels volgens de sessie-instructie.
+- **Geen Hebreeuws (regel van de gebruiker, 9 dec. 2026):** bij woordstudies, concordanties en
+  vertaaladvies géén Hebreeuws of MT-argumenten gebruiken, ook niet uit eigen kennis. Alleen de
+  Griekse tekst (LXX Rahlfs 1935, NT Nestle 1904) en de eigen vertaling tellen.
 - **GitHub Pages:** Deploy from a branch → `main` → map `/docs`.
 
 ## Nog te verifiëren met de gebruiker (aannames bij de toegevoegde psalmen 11–13)
