@@ -1,4 +1,4 @@
-# controle: 2fd12a15e2101f61
+# controle: 8d71eb02f3c8c77b
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -130,7 +130,7 @@ transpose:     G
    en Mijn voetstappen zullen |niet |ver|zwak|ken.
 
 38. Ik zal Mijn vijanden achtervolgen en in|ha|len,
-   en ik zal niet terugkeren tot ik |hen |ver|teerd |heb.
+   en Ik zal niet terugkeren tot Ik |hen |ver|teerd |heb.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
    zij de zegen |en |de |eer
