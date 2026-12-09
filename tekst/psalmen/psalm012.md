@@ -1,6 +1,6 @@
 # Psalm 12 (13) | Hoe lang, o Heer, zult U Mij ten einde toe verlaten
 toon: II.1
-alternatief: III.5
+alternatief: III.5 II.1-nl
 transpose: G
 
 > Ten einde toe; een psalm van Dauíd.

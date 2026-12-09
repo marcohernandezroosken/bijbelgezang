@@ -242,3 +242,18 @@ De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x
 lettergreep. De andere teksten waren mechanisch gezet, ook van achteren geteld. De controle vond
 toen in 978 halfregels 123 accenten op een zwak woord en 220 overtollige lettergrepen op de
 verkeerde toon.
+
+## 10. Proef: Nederlandse klemtoon bij II.1 (Marco 9 december 2026)
+
+Een eerste voorstel voor II.1, III en VII stond kort live en is teruggedraaid (bewaard op branch
+`natuurlijke-klemtoon`). Nu alleen een proef voor **II.1**, als extra keuze `II.1-nl` in devmodus
+(`alternatief: II.1-nl` bij psalm 5, 6, 12 en 24); de standaardpagina's blijven Palmer.
+
+* `modi.txt`: `II.1-nl` = Palmers slot `E^CD`, maar het accent op E (in toonhoogte G: F D E,
+  accent op F). De C (bij G: D) is verplicht, alleen de laatste D (bij G: E) mag wegvallen:
+  *woe(E) de(C)*. Eindigt de halfregel op de klemtoon, dan krijgt de lettergreep ervoor de E en
+  de klemtoon de C, met het accent: `|Uw |^toorn` (`|^` = deze lettergreep krijgt het accent).
+* `°` = Palmers open noot (eerste toon van de volgende formulenoot, zonder die te verbruiken);
+  alleen nodig bij twee accenten naast elkaar, bij II.1-nl niet gebruikt.
+* `tools/palmer.py` past deze regels (`toon_nl`, `REGEL_B`) alleen toe bij een modus die op
+  `-nl` eindigt; alle andere tonen houden Palmers pointering.

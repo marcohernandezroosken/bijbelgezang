@@ -116,8 +116,8 @@ MEDIANT = " *"                # after the mediation
 SYMS = (PAUSE, DAGGER, MEDIANT)
 SEP = re.compile(r"(\*|†|(?<!\S)\+(?!\S))")
 TRAIL_PAUSE = re.compile(r"(\*|†|(?<!\S)\+)\s*$")   # line goes on in the next line
-SYLSEP = re.compile(r"((?:\|\|)+|\||=|/)")   # syllable separators | = || / ('||' first)
-FORMSEP = re.compile(r"((?:\|\|)+|\||=)")   # the ones that carry a formula note (not '/')
+SYLSEP = re.compile(r"((?:\|\|)+|\||=|°|/)")   # syllable separators | = || / ('||' first)
+FORMSEP = re.compile(r"((?:\|\|)+|\||=|°)")   # the ones that carry a formula note (not '/')
 
 # ---- note geometry (unit = one pitch step; y up; y = 0 is the tenor level) --
 LONG, SHORT, TILT = 1.18, 0.74, 20     # semi-axes of the oval, tilt in degrees (slanted like engraved note heads)
@@ -426,7 +426,9 @@ def modes_file(src):
 
 def apply_mode(meta, src):
     """Fill intonation / reciting note / mediation / ending from the mode named in
-    'toon:'. The header may not give them as well (one place for every mode)."""
+    'toon:'. The header may not give them as well (one place for every mode).
+    A mode whose name ends in '-nl' (II.1-nl, proef Marco 9 dec.) is an ordinary mode here;
+    tools/palmer.py points it with the Dutch accent rule (POINTERING.md § 10)."""
     name = meta["toon"].split()[-1]               # 'III.1' (also accepts 'Toon III.1')
     modes = load_modes(modes_file(src))
     if name not in modes:
@@ -598,7 +600,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
       intonation and runs left to right.  When the text ends before the formula,
       the remaining (final) notes are left out: the abruptus is implicit.
     Unmarked text is recitation."""
-    words, order, marks = [], [], []
+    words, order, marks, override = [], [], [], set()
     for tok in text.split():
         parts = SYLSEP.split(tok)
         pieces = [(parts[0], None)] if parts[0] else []
@@ -607,6 +609,10 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 pieces.append((parts[k + 1], parts[k]))
         if not pieces:
             continue
+        for si, (p, sep) in enumerate(pieces):         # '|^' = this syllable has the accent,
+            if sep and sep != "/" and p.startswith("^"):   # whatever the formula says
+                pieces[si] = (p[1:], sep)
+                override.add((len(words), si))
         wi = len(words)
         words.append([p for p, _ in pieces])
         for si, (_, sep) in enumerate(pieces):
@@ -631,15 +637,22 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 assign[pos] = [prev[-1]]
                 dups.add(pos)
                 continue
+            if sep == "°":                             # Palmer's open note: the first pitch
+                if ni >= len(notes):                   # of the NEXT note, which is not used up
+                    raise ValueError(f"line {ln}: '°' needs a note after it")
+                assign[pos] = [notes[ni][0]]
+                dups.add(pos)
+                continue
             if sep.startswith("||"):                   # '||||' skips two notes, ...
                 ni += len(sep) // 2
             if ni >= len(notes):
                 raise ValueError(f"line {ln}: more marked syllables than notes in the "
                                  f"formula ({len(notes)}); use '=' to repeat a note")
             assign[pos] = prev = notes[ni]
-            if ni in acc:
+            if ni in acc and not (override and ni == max(acc)):   # '|^' replaces the last accent
                 accented.add(pos)
             ni += 1
+    accented |= override
     def neume_for(pos):                                # raw: keep tenor-pitch notes (not cleaned)
         a = assign.get(pos)
         return a if raw else clean(a, ln)

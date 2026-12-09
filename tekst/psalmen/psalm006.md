@@ -1,5 +1,6 @@
 # Psalm 6 | O Heer, bestraf Mij niet
 toon: II.1
+alternatief: II.1-nl
 pointering: palmer
 transpose: G
 

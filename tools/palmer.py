@@ -133,6 +133,16 @@ def kost_overtollig(r):
     return KOST_OVERTOLLIG.get(r, 3.5 + 10 * (r - 2))
 
 
+# Regel B (voorstel 8 dec. 2026, POINTERING.md § 10): bij twee accenten (III, V, VII) komt het
+# eerste accent alleen op een echte klemtoon; een woordje of achtervoegsel kost daar veel meer.
+# Extra lettergrepen TUSSEN de accenten op een noot die de reciteertoon zelf is (toon III), klinken
+# als recitatie: bijna gratis.
+KOST_EERSTE = {"klem": 0.0, "zwak": 2.5, "neven": 1.5, "eind": 3.5, "midden": 4.0, "voorvoegsel": 6.0}
+KOST_TWEEDE_ZWAK = 3.0                                 # ... and a little more for the second one
+KOST_OP_TENOR = 0.3                                    # per extra syllable on the reciting note
+REGEL_B = False                                        # on only while pointing an '-nl' mode
+
+
 def _zet(L, n, acc, pos, open_op_accent):
     """Marks for accents at fixed positions pos {formula index: syllable}; also returns
     (extra syllables per note, skipped notes, dropped final notes)."""
@@ -150,16 +160,19 @@ def _zet(L, n, acc, pos, open_op_accent):
         i = s1 + 1
         if g >= k_mid:
             r = g - k_mid
-            if k_mid == 0:                             # stay on the first accent
-                for _ in range(r):
-                    marks[i] = "="; i += 1
+            if k_mid == 0:                             # adjacent accents ('-nl' forms): Palmer's
+                for _ in range(r):                     # open note = the next note's pitch (°)
+                    marks[i] = "°"; i += 1
+                # the first such syllable takes the place of Palmer's passing note (C in
+                # ^DC^BC), so it is free; two stresses side by side cost a little
+                extra.append((r - 1 if r else -1, (a2, 0), True))
             else:
                 marks[i] = "|"; i += 1
                 for _ in range(r):
                     marks[i] = "="; i += 1
                 for _ in range(k_mid - 1):
                     marks[i] = "|"; i += 1
-            extra.append(r)
+                extra.append((r, (a1 + 1, -1), True))
             marks[s2] = "|"
         else:
             drop = k_mid - g
@@ -174,7 +187,7 @@ def _zet(L, n, acc, pos, open_op_accent):
     if m <= 0 or n_after <= 0:
         for _ in range(max(0, m)):                     # no notes left: stay on the accent
             marks[i] = "="; i += 1
-        extra.append(max(0, m))
+        extra.append((max(0, m), (a_last, -1), False))
         dropped = n_after
     elif m <= n_after:
         for _ in range(m):
@@ -192,14 +205,15 @@ def _zet(L, n, acc, pos, open_op_accent):
                 marks[i] = "|"; i += 1
             for _ in range(r):
                 marks[i] = "="; i += 1
-        extra.append(r)
+        extra.append((r, (a_last if open_op_accent else n - 1, -1), False))
     return marks, extra, skip, dropped
 
 
-def plaats(sylls, soort, n, acc, mech, open_op_accent):
+def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None):
     """sylls: syllables of the (last segment of the) half-line; soort[i] = kind of syllable
     i as an accent (see KOST_ACCENT). Returns {syllable index: separator}."""
     L = len(sylls)
+    plaats.pos = None
     marks = {}
     if L == 0 or n == 0:
         return marks
@@ -214,7 +228,17 @@ def plaats(sylls, soort, n, acc, mech, open_op_accent):
     def kost(pos):
         _, extra, skip, dropped = _zet(L, n, acc, pos, open_op_accent)
         c = sum(KOST_ACCENT[soort[s]] for s in pos.values())
-        c += sum(kost_overtollig(r) for r in extra) + 2.0 * skip
+        if REGEL_B and len(acc) == 2:
+            c += KOST_EERSTE[soort[pos[acc[0]]]] - KOST_ACCENT[soort[pos[acc[0]]]]
+            if soort[pos[acc[1]]] == "zwak":
+                c += KOST_TWEEDE_ZWAK - KOST_ACCENT["zwak"]
+        for r, (ni, k), tussen in extra:
+            if r < 0:                                  # adjacent accents, no syllable between
+                c += 1.0
+                continue
+            op_tenor = REGEL_B and tussen and neumen and r and neumen[ni][k] == 0   # between the accents only
+            c += KOST_OP_TENOR * r if op_tenor else kost_overtollig(r)
+        c += 2.0 * skip
         if dropped:                                    # abrupt form: only on a real accent
             c += 0 if soort[pos[acc[-1]]] == "klem" else 3.0 + 0.3 * dropped
         return c
@@ -225,6 +249,7 @@ def plaats(sylls, soort, n, acc, mech, open_op_accent):
         opties = [{acc[0]: s1, acc[1]: s2} for s2 in range(1, L) for s1 in range(s2)]
     # ties: the latest placement (closest to Palmer's 'last accent')
     best = min(reversed(opties), key=kost)
+    plaats.pos = best
     return _zet(L, n, acc, best, open_op_accent)[0]
 
 
@@ -241,8 +266,14 @@ def soort(sy, k, j):
     return "eind" if j == len(sy) - 1 else "midden"
 
 
+def toon_nl(meta):
+    """Is the source in a '-nl' mode (II.1-nl, proef Marco 9 dec.; POINTERING.md § 10)?"""
+    name = meta["toon"].split()[-1] if meta["toon"] else ""
+    return name.endswith("-nl") and not pp.yes(meta["plechtig"])
+
+
 def strip(text):
-    return re.sub(r"(?:\|\|)+|\||=|/", "", text)
+    return re.sub(r"(?:\|\|)+\^?|\|\^?|=|°|/", "", text)
 
 
 def pointeer_regel(text, meta, rol, intro_n=0, merge=False):
@@ -263,7 +294,10 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
     formula = meta["mediation"] if rol == "med" else meta["ending"]
     formula = formula or meta["ending"] or meta["mediation"]
     n, acc = formule(formula)
+    global REGEL_B
+    REGEL_B = toon_nl(meta)
     toon = meta["toon"].split()[-1] if meta["toon"] else ""
+    toon = toon[:-3] if toon.endswith("-nl") else toon
     fam = toon.split(".")[0]
     mech = (rol == "med" and fam in ("I", "VI")) or (rol == "slot" and toon in ("IV.7", "IV.9"))
     open_op_accent = (fam == "VII" and len(acc) == 2) or (toon == "II.1" and rol == "slot")
@@ -289,7 +323,19 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
     intro_syl = set(allsyl[:intro_n])
     flat = [(ti, j, soort(sy, k, j)) for (ti, pre, sy, post, k) in words if segs[ti] == last
             for j in range(len(sy)) if (ti, j) not in intro_syl]
-    marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent)
+    marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent,
+                   pp.parse_notes(formula, meta["tenor"]))
+    # '-nl'-vormen (keuze Marco 9 dec.): Palmers noten, het (laatste) accent een noot naar voren,
+    # op de hogere noot vóór Palmers dal (II.1 slot ^ECD, III-mediatie ^D^CBC, VII-mediatie ^F^EDE,
+    # VII.7 slot ^E^DCD). De noot na het accent (de dalnoot) is verplicht, alleen de laatste mag
+    # wegvallen. Eindigt de halfregel op de klemtoon, dan komt de accentnoot op de lettergreep
+    # ervoor en de dalnoot op de klemtoon, die dan het accent krijgt ('|^' in de bron).
+    pos = plaats.pos
+    if pos and n - 1 - acc[-1] >= 2 and pos[acc[-1]] == len(flat) - 1 and toon_nl(meta):
+        k = pos[acc[-1]]
+        if k >= 1 and marks.get(k) == "|" and marks.get(k - 1) in (None, "°"):
+            marks[k - 1] = "|"
+            marks[k] = "|^"
     kort = any(mk.startswith("||") for mk in marks.values())
     sep = {(flat[i][0], flat[i][1]): mk for i, mk in marks.items() if 0 <= i < len(flat)}
     out = []

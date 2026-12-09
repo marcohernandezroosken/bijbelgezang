@@ -28,6 +28,7 @@ I.10       FG         A             GA        GF^AG
 I.11       FG         A             GA        GF^G(F-A)
 I.12       FG         A             GA        GF^G(G-A-D,)                # gekozen: zoals gelezen
 II.1       CD         F             ^GF       E^CD
+II.1-nl    CD         F             ^GF       ^ECD      # proef Marco 9 dec.: accent op E (bij G: F), C verplicht, D mag wegvallen; alleen als 'alternatief:' (devmodus), POINTERING.md § 10
 II.2       CD         F             ^GF       (E-D)(F-E)^CD               # gekozen: Palmer; mediatie was GD
 III.1      GA         C             ^DC^BC    (C-B)(A-B)^A(G-A)
 III.2      GA         C             ^DC^BC    (C-B)(A-B)^AG
