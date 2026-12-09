@@ -376,7 +376,7 @@ def yes(v):
     return str(v).strip().lower() in ("yes", "ja", "true", "1")
 
 
-def auto_pointing(text, formula):
+def auto_pointing(text, formula, elk_deel=False):
     """Place a tone formula on the LAST pause-segment of a half-line that carries
     marked (|) syllables, leaving everything before it as recitation. Returns a
     '=>'-style pointing string aligned to the segment's pauses (* / †)."""
@@ -387,6 +387,10 @@ def auto_pointing(text, formula):
         return ""
     pseg = ["" for _ in segs]
     pseg[idx] = formula
+    if elk_deel:                         # Byzantijns: een deel vóór een pauze met eigen accent
+        for k in range(idx):
+            if FORMSEP.search(segs[k]):
+                pseg[k] = formula
     out = pseg[0]
     for k in range(len(seps)):
         out += " " + seps[k] + " " + pseg[k + 1]
@@ -520,7 +524,8 @@ def parse_file(path):
             formula = (meta["mediation"] if i in v["med"] else meta["ending"]) \
                 or meta["ending"] or meta["mediation"]
             if formula:
-                v["lines"][i][1] = auto_pointing(v["lines"][i][0], formula)
+                v["lines"][i][1] = auto_pointing(v["lines"][i][0], formula,
+                                                 meta["toon"].split()[-1].startswith("Byz.") if meta["toon"] else False)
     if meta["intonation"]:
         if yes(meta["intonation_each_verse"]):
             # Benedictus / Magnificat (Palmer p. ix): the intonation in every verse, i.e.

@@ -154,7 +154,7 @@ neemt de hele intonatie, of de eerste twee noten op één lettergreep als er é�
 (oktoëchos-volgorde: 1-4, plagaal 1, plagaal 2, barys, plagaal 4) naar Troelsgård, "Simple Psalmody in Byzantine Chant",
 Ex. 2. Als `alternatief:` bij psalm 1-8 in tekst/psalmen/ (psalm N = Byz.N, alleen zichtbaar in devmodus; live sinds 9 dec.). Pointering met `tools/byzantijns.py`
 (niet palmer.py; build.py `variant` kiest dat bij een toon `Byz.*`): mediatie = slot, cadens op de laatste 4 lettergrepen,
-hooguit één accent per halfregel (3 noten rond de laatste klemtoon die nog ruimte heeft), anders `||||||`.
+hooguit één accent per halfregel (3 noten rond de laatste klemtoon die nog ruimte heeft), anders `||||||`; een deel vóór een dagger krijgt ook één accent (Marco 9 dec.; `auto_pointing(..., elk_deel)`).
 Label via `pp.toon_naam` ("Byzantijns, plagale toon 1"). '-' in modi.txt = geen intonatie.
 Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend.
 
