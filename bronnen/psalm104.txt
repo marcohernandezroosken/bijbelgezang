@@ -1,4 +1,4 @@
-# controle: 4ad90c9759afa449
+# controle: 9a0949100c95da7a
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
@@ -58,7 +58,7 @@ transpose:     G
    alle zekerheid van het brood ver|brij|zel|de |Hij.
 
 17. Hij zond een mens uit |voor |Zijn |aan|ge=zicht;
-   Jozef werd ver|kocht |als |slaaf.
+   Ioséf werd ver|kocht |als |slaaf.
 
 18. Zij vernederden zijn |voe|ten =met |boei|en;
    zijn ziel ging |door |het |ij|zer.
