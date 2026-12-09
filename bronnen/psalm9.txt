@@ -1,4 +1,4 @@
-# controle: 44b2ea7d07693079
+# controle: b498d36ee34ddcfa
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
@@ -9,127 +9,127 @@ alternatief:   I.4
 pointering:    palmer
 transpose:     G
 
-2. Ik zal U openlijk belijden, o Heer, met |heel |Mijn |^hart;
-   Ik zal al Uw |won°de°ren °ver|mel|den.
+2. Ik zal U openlijk belijden, o Heer, met |heel |Mijn |hart;
+   Ik zal al Uw wonde|ren |ver|mel|den.
 
 3. Ik zal vrolijk zijn en Mij ver|heu|gen |in |U;
-   Ik zal voor Uw Naam |psalm°zin°gen, °o °Al°ler|hoog|ste!
+   Ik zal voor Uw Naam psalmzingen, |o |Al=ler|hoog|ste!
 
-4. Wanneer Mijn vijand te|rug°ge|dre|ven |wordt,
-   zullen zij ziek worden en sterven van|we°ge °Uw |aan|ge|zicht,
+4. Wanneer Mijn vijand te|rug|ge|dre=ven |wordt,
+   zullen zij ziek worden en sterven van|we|ge =Uw |aan=ge|zicht,
 
-5. omdat U Mijn oordeel en |recht°zaak °be|slecht|te;
-   U zat op de troon, o U die recht|vaar°dig |oor|deelt.
+5. omdat U Mijn oordeel en |recht|zaak =be|slecht|te;
+   U zat op de troon, o U die recht|vaar|dig |oor|deelt.
 
-6. U bestrafte de natiën en de oneer|bie°di|ge |ver|ging;
-   hun naam is uitgewist tot in eeuwigheid, † ja, tot in de |eeu°wig°heid °van °de |eeu|wig|heid.
+6. U bestrafte de natiën en de oneerbiedi|ge |ver|ging;
+   hun naam is uitgewist tot in eeuwigheid, † ja, tot in de eeuwigheid |van |de |eeu=wig|heid.
 
-7. De zwaarden van de vijanden hebben ten einde |toe |ge|^faald,
-   en U heeft steden afgebroken; † hun gedachtenis is ver|nie°tigd °met |ge|^raas.
+7. De zwaarden van de vijanden hebben ten einde |toe |ge|faald,
+   en U heeft steden afgebroken; † hun gedachtenis is vernietigd |met |ge|raas.
 
-8. En de Heer zal tot in |eeu°wig°heid |blij|ven;
-   Hij heeft Zijn troon be|reid °voor °het |oor|deel,
+8. En de Heer zal tot in |eeu|wig=heid |blij|ven;
+   Hij heeft Zijn troon bereid |voor |het |oor|deel,
 
-9. en Hij zal het rijk oordelen |met °recht|vaar|dig|heid;
-   Hij zal de volken |oor°de°len °met °op|recht|heid.
+9. en Hij zal het rijk oordelen |met |recht|vaar=dig|heid;
+   Hij zal de volken oordelen |met |op|recht|heid.
 
-10. En de Heer is een toevlucht geworden |voor °de |po|ve|re,
-   een Helper op de geschikte |tijd, °in °ver|druk|king.
+10. En de Heer is een toevlucht geworden |voor |de |po=ve|re,
+   een Helper op de geschikte tijd, |in |ver|druk|king.
 
-11. En laat wie Uw Naam kennen |op °U |ho|pen,
-   want U heeft hen niet verlaten, die U |zoe°ken, |o |^Heer.
+11. En laat wie Uw Naam kennen |op |U |ho|pen,
+   want U heeft hen niet verlaten, die U |zoe|ken, |o |Heer.
 
-12. Psalmzing voor de Heer, Die in |Si|on |^woont;
-   verkondig Zijn |han°de°len °on°der °de |na|ti|ën,
+12. Psalmzing voor de Heer, Die in |Si|on |woont;
+   verkondig Zijn handelen |on|der =de |na=ti|ën,
 
-13. omdat Hij hen gedacht, hun |bloed |wre|ken|de;
-   Hij vergat het geroep van de |po°ve|ren |^niet.
+13. omdat Hij hen gedacht, |hun |bloed |wre=ken|de;
+   Hij vergat het geroep van de |po|ve=ren |niet.
 
-14. Wees Mij genadig, o Heer: † zie Mijn vernedering |door °Mijn |vij|an|den,
-   o U, die Mij opheft uit de |poor°ten °van |de |^dood,
+14. Wees Mij genadig, o Heer: † zie Mijn vernedering |door |Mijn |vij=an|den,
+   o U, die Mij opheft uit de poorten |van |de |dood,
 
-15. zodat Ik al Uw lof zal verkondigen † in de poorten van de |doch°ters °van |Si|on;
-   Ik zal Mij ver|heu°gen °in °Uw |red|ding!
+15. zodat Ik al Uw lof zal verkondigen † in de poorten van de |doch|ters =van |Si|on;
+   Ik zal Mij verheugen |in |Uw |red|ding!
 
-16. De natiën zijn vastgeklemd in het verderf dat |zij °ge|maakt |heb|ben;
-   hun voet is gevangen in die |strik °die °zij °ver|bor=gen |had|den.
+16. De natiën zijn vastgeklemd in het verderf dat |zij |ge|maakt =heb|ben;
+   hun voet is gevangen in die strik die zij ver|bor|gen |had|den.
 
-17. De Heer wordt gekend, door hoe Hij |oor°de°len |uit|spreekt;
-   de zondaar is gevangen in de |wer°ken °van °zijn |han|den.
+17. De Heer wordt gekend, door hoe Hij |oor|de=len |uit|spreekt;
+   de zondaar is gevangen in de werken |van |zijn |han|den.
 ~ Ode van diapsalma
 
-18. De zondaars zullen teruggedreven worden |tot °aan |Ha|des;
-   alle natiën die |God °ver|ge|ten,
+18. De zondaars zullen teruggedreven worden |tot |aan |Ha|des;
+   alle natiën die |God |ver|ge|ten,
 
-19. want de armen zullen niet vol|le°dig °ver|ge=ten |wor|den;
-   de volharding van de poveren zal niet tot in |eeu°wig°heid |ver|^gaan.
+19. want de armen zullen niet volledig ver|ge|ten |wor|den;
+   de volharding van de poveren zal niet tot in eeuwig|heid |ver|gaan.
 
-20. Sta op, o Heer, laat de |mens °niet |ze=ge|vie|ren;
-   oordeel de |na°ti°ën °te°gen|o|ver |U!
+20. Sta op, o Heer, laat de mens niet |ze|ge|vie|ren;
+   oordeel de natiën tegen|o|ver |U!
 
-21. Stel een |Wet°ge°ver |aan =o|ver |hen;
-   laten de natiën be|sef°fen °dat °zij |men|sen |zijn.
+21. Stel een Wetgever |aan |o|ver |hen;
+   laten de natiën beseffen |dat |zij |men=sen |zijn.
 ~ Diapsalma
 
-22. Waarom, o Heer, heeft U Zich |ver °te|rug=ge|trok|ken;
-   kijkt U weg van ons op de geschikte |tijd, °in °ver|druk|king?
+22. Waarom, o Heer, heeft U Zich ver te|rug|ge|trok|ken;
+   kijkt U weg van ons op de geschikte tijd, |in |ver|druk|king?
 
-23. Terwijl de oneerbiedige hoogmoedig leeft, ont|brandt °de |ar|me;
-   zij worden gevangen in de |raad°sla°gen °die °zij °be|dacht |heb|ben.
+23. Terwijl de oneerbiedige hoogmoedig leeft, ont|brandt |de |ar|me;
+   zij worden gevangen in de raadslagen die |zij |be|dacht =heb|ben.
 
-24. Want de zondaar roemt in de begeertes |van |zijn |^ziel,
-   en wie onrecht pleegt, |ze°gent |zich|^zelf.
+24. Want de zondaar roemt in de begeertes |van |zijn |ziel,
+   en wie onrecht pleegt, |ze|gent =zich|zelf.
 
-25. De zondaar heeft de |Heer |ge|^tergd:
-   “Hij zal niet wreken naar de volheid van Zijn toorn”; † God is |niet °te°gen|o|ver |hem.
+25. De zondaar heeft de |Heer |ge|tergd:
+   “Hij zal niet wreken naar de volheid van Zijn toorn”; † God is |niet |te=gen|o=ver |hem.
 
-26. Zijn wegen zijn |al°tijd °ont|hei|ligd;
-   hij neemt Uw oordelen weg van voor zijn aangezicht; † hij zal |heer°sen °o°ver °al °zijn |vij|an|den.
+26. Zijn wegen zijn |al|tijd =ont|hei|ligd;
+   hij neemt Uw oordelen weg van voor zijn aangezicht; † hij zal heersen over |al |zijn |vij=an|den.
 
-27. Want hij heeft in zijn hart gezegd: † “Ik zal |nooit |wan|ke|len;
-   van generatie tot gene|ra°tie °zon|der |^kwaad.”
+27. Want hij heeft in zijn hart gezegd: † “Ik |zal |nooit |wan=ke|len;
+   van generatie tot generatie |zon|der |kwaad.”
 
-28. Hij, wiens mond vol is van vloeken, bitterheid |en |be|^drog;
-   onder zijn tong zijn |moei°te °en |zwoe|gen.
+28. Hij, wiens mond vol is van vloeken, bitterheid |en |be|drog;
+   onder zijn tong zijn |moei|te =en |zwoe|gen.
 
-29. Hij zit in de hinderlaag met de rijken, † om de onschuldige te doden op ver|bor°gen |plaat|sen;
-   zijn ogen |aan°schou°wen °de |po|ve|re.
+29. Hij zit in de hinderlaag met de rijken, † om de onschuldige te doden op ver|bor|gen |plaat|sen;
+   zijn ogen aanschou|wen |de |po=ve|re.
 
-30. Hij legt een hinderlaag in het verborgene als een |leeuw °in |zijn |^hol;
-   hij legt een hinderlaag om de arme te vangen: † om de arme te |van°gen °wan°neer °hij °hem |weg|sleept.
+30. Hij legt een hinderlaag in het verborgene als een leeuw |in |zijn |hol;
+   hij legt een hinderlaag om de arme te vangen: † om de arme te vangen wanneer |hij |hem |weg|sleept.
 
-31. In zijn eigen valstrik zal Hij |hem °ver|ne|de|ren;
-   hij zal buigen en vallen terwijl hij |heerst °o°ver °de |po|ve|re.
+31. In zijn eigen valstrik zal Hij |hem |ver|ne=de|ren;
+   hij zal buigen en vallen terwijl hij heerst |o|ver =de |po=ve|re.
 
-32. Hij heeft in zijn |hart |ge|^zegd:
-   |“God °is °het °ver|ge|ten;
-   Hij heeft Zijn |aan°ge°zicht |af|ge|wend,
-   zodat Hij het |nooit |zou |^zien.”
+32. Hij heeft in zijn |hart |ge|zegd:
+   “God is |het |ver|ge|ten;
+   Hij heeft Zijn |aan|ge=zicht |af=ge|wend,
+   zodat Hij het |nooit |zou |zien.”
 
-33. Sta op, o Heer God, laat Uw hand |op°ge|he=ven |wor|den;
-   vergeet de |po°ve|ren |^niet!
+33. Sta op, o Heer God, laat Uw hand opge|he|ven |wor|den;
+   vergeet de |po|ve=ren |niet!
 
-34. Waarom heeft de oneerbiedige |God |ge|^tergd?
-   Omdat hij in zijn hart gezegd heeft: † “Hij zal |niet |wre|ken.”
+34. Waarom heeft de oneerbiedige |God |ge|tergd?
+   Omdat hij in zijn hart gezegd heeft: † “Hij |zal |niet |wre|ken.”
 
-35. U ziet het, want U aanschouwt |zwoe°gen °en |woe|de,
-   om hen over te |le°ve°ren °in °Uw |han|den.
-   Daarom heeft de arme zich |toe°ver|trouwd |aan |U;
-   voor de wees bent U een |Hel°per |ge|^weest.
+35. U ziet het, want U aanschouwt |zwoe|gen =en |woe|de,
+   om hen over te leveren |in |Uw |han|den.
+   Daarom heeft de arme zich |toe|ver=trouwd |aan |U;
+   voor de wees bent U een |Hel|per =ge|weest.
 
-36. Verbrijzel de arm van de zondaar |en °de |bo|ze!
-   Zijn zonde zal gewroken worden, † en hij zal daarom nooit |meer °ge|von=den |wor|den.
+36. Verbrijzel de arm van de zondaar |en |de |bo|ze!
+   Zijn zonde zal gewroken worden, † en hij zal daarom nooit meer ge|von|den |wor|den.
 
-37. De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid |van °de |eeu|wig|heid;
-   U allen zullen vergaan van Zijn |land, °o |na|ti|ën!
+37. De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid |van |de |eeu=wig|heid;
+   U allen zullen vergaan van Zijn |land, |o |na=ti|ën!
 
-38. De Heer heeft geluisterd naar de begeerte |van °de |po|ve|ren;
-   Zijn oor was geneigd tot de be|reid°heid °van °hun |har|ten,
+38. De Heer heeft geluisterd naar de begeerte |van |de |po=ve|ren;
+   Zijn oor was geneigd tot de bereidheid |van |hun |har|ten,
 
-39. om te oordelen voor de |wees °en °de |ne=de|ri|ge,
-   zodat de mens niet langer zeer zou |roe°men °op |het |^land.
+39. om te oordelen voor de wees en de |ne|de|ri|ge,
+   zodat de mens niet langer zeer zou roemen |op |het |land.
 
-Op. 5:13 Aan Hem die op de troon zit en |aan |het |^Lam
-   zij de |ze°gen °en |de |^eer
-   en de glorie |en |de |^kracht
-   tot in de eeuwen van de |eeu°wen. |A|men!
+Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glorie |en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!
