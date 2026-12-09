@@ -153,7 +153,7 @@ def from_song(path, book, chapter, sung_href, sung_label):
         elif line.lstrip().startswith("~"):
             body += ["", f"*{line.strip()[1:].strip()}*", ""]
             continue
-        line = line.replace("|", "").replace("=", "").replace("/", "")
+        line = line.replace("|", "").replace("=", "").replace("°", "").replace("|^", "").replace("/", "")
         line = re.sub(r"\s*[*†]\s*", " ", line).rstrip()
         if line and line[0] in " \t" and not line.startswith("["):
             line = "\t" + line.strip()

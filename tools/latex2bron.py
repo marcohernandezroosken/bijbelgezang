@@ -123,7 +123,7 @@ def song_bron(u, old_path):
         f.write(text)
         tmp = f.name
     try:
-        palmer.herpointeer(tmp)
+        palmer.herpointeer(tmp, nl=not hand)          # met de hand: Palmers formules
         out = open(tmp, encoding="utf-8").read()
     finally:
         os.unlink(tmp)
