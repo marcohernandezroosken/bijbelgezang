@@ -22,8 +22,9 @@ LATEX = os.path.join(ROOT, "latex")
 
 def lualatex(name):
     for _ in range(2):
+        env = dict(os.environ, SOURCE_DATE_EPOCH="1765152000", FORCE_SOURCE_DATE="1")  # vaste datum: PDF verandert alleen als de inhoud verandert
         r = subprocess.run(["lualatex", "-interaction=nonstopmode", "-halt-on-error", name + ".tex"],
-                           cwd=LATEX, capture_output=True, text=True)
+                           cwd=LATEX, capture_output=True, text=True, env=env)
         if r.returncode:
             print(r.stdout[-3000:])
             raise SystemExit(f"lualatex {name}.tex mislukt (zie latex/{name}.log)")

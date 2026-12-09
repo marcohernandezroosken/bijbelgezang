@@ -1,5 +1,5 @@
-# controle: 97b68edc3f09e645
-# GEGENEREERD uit latex/boeken/psalmen/psalm016.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 402317f17075a641
+# GEGENEREERD uit tekst/psalmen/psalm016.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm016.md, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
 psalmtitle:    Een gebed van Dauíd.

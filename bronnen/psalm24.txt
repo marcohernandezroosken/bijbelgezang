@@ -1,5 +1,5 @@
-# controle: 8ae41c63d2b38fb7
-# GEGENEREERD uit latex/boeken/psalmen/psalm024.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 4caa172ab93c1430
+# GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
 psalmtitle:    Een psalm van Dauíd.

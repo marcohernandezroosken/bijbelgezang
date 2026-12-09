@@ -1,5 +1,5 @@
-# controle: d841a34690bdc663
-# GEGENEREERD uit latex/boeken/psalmen/psalm014.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: b3a725a1eed36004
+# GEGENEREERD uit tekst/psalmen/psalm014.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm014.md, niet dit bestand
 label:         Psalm
 chapter:       14 (15)
 psalmtitle:    Een psalm van Dauíd.

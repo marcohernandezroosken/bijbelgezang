@@ -1063,6 +1063,7 @@ def osmd_fragment(meta, verses):
     try:
         import showscore
         xml = build_formula_xml(meta, verses)
+        xml = re.sub(r'"P[0-9a-f]{32}"', '"P1"', xml)   # vaste part-id: geen loze wijzigingen bij elke build
     except Exception:
         return None
     pkg = os.path.dirname(showscore.__file__)

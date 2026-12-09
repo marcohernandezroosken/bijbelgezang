@@ -1,0 +1,99 @@
+# De vertaling bewerken
+
+**Dit is de bron van de hele vertaling** (sinds 9 december 2026). De website, de Bijbel-PDF en het
+psalmboek komen allemaal uit deze bestanden. Je typt alleen tekst; de pointering voor het zingen
+zet de computer er zelf bij.
+
+```
+tekst/<boek>.md              één bestand per bijbelboek (jakobus.md, lucas.md, ...)
+tekst/psalmen/psalm003.md    één bestand per psalm (LXX-nummer, drie cijfers)
+```
+
+## Eén handeling
+
+- **Op GitHub:** open een bestand in `tekst/`, klik op het potlood, pas aan en klik *Commit changes*.
+  GitHub bouwt daarna alles opnieuw (tab *Actions*, ongeveer 5 minuten): de site, `docs/bijbel.pdf`
+  en `docs/psalmboek.pdf`. Gaat er iets mis (bv. een tikfout in de notatie), dan staat de foutmelding
+  met bestand en regelnummer in die tab en krijg je een e-mail.
+- **Op je eigen computer:** `python3 build.py` doet hetzelfde (voor de PDF's is LuaLaTeX nodig).
+
+Alles buiten `tekst/` wordt gemaakt; bewerk `latex/boeken/` of `bronnen/` dus niet met de hand
+(de computer weigert dan te bouwen, zodat er niets stilletjes verloren gaat).
+
+## Bijbelboek
+
+```
+# Iákobos
+
+## 1
+bron: jacobus.tex
+
+[1] Iákobos, een slaaf van God en de Heer Iesóus de Gezalfde,
+Aan de twaalf stammen in de verstrooiing:
+Gegroet!
+
+[2] Beschouw het als enkel blijdschap, mijn broers, ... [3] wetende dat ...
+```
+
+| Wat | Schrijf |
+| --- | --- |
+| boek / hoofdstuk | `# Iákobos` / `## 2` |
+| versnummer | `[12]`, ook midden in een regel |
+| nieuwe alinea | lege regel |
+| nieuwe regel (poëzie) | gewoon een nieuwe regel |
+| regel springt in | begin de regel met spaties |
+| toegevoegde woorden (cursief) | `*dan*` |
+| citaat uit het OT (kleinkapitaal) | `{u zult uw naaste liefhebben}` |
+| voetnoot | `[^Of *tevergeefs*]` |
+| verwijzing | `[@Gen. 1:16; Ps. 135:7]` |
+
+## Psalm
+
+```
+# Psalm 3 | O Heer, waarom zijn zij vermenigvuldigd
+toon: VII.1
+alternatief: VI
+pointering: palmer
+transpose: G
+
+> Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalóm.
+
+[2] O Heer, waarom zijn zij vermenigvuldigd die Mij verdrukken?
+    Velen staan tegen Mij op.
+
+[3] Velen zeggen van Mijn ziel:
+    “Er is geen redding voor Hem in Zijn God.”
+~ Diapsalma
+
+[doxologie]
+```
+
+- Kop: `# Psalm <nummer> | <beginwoorden>`; bij een afwijkende Hebreeuwse telling `# Psalm 11 (12) | ...`.
+- Gegevens direct onder de kop: `toon:` (de psalmtoon), `alternatief:` (om uit te proberen op de site),
+  `pointering: palmer` (automatisch; zonder deze regel blijft je eigen pointering in psalm 11–14 staan
+  zolang de tekst van die halfregel niet verandert), `transpose: G`.
+- `>` = het opschrift. Elke regel is een **halfregel**; per vers wisselen mediatie en slot af (bij een
+  oneven aantal wordt de eerste gereciteerd). Inspringen is alleen voor het oog.
+- `†` = korte pauze in een halfregel. `~ Diapsalma` = rubriek. `[doxologie]` = Openb. 5:13 eronder
+  (alleen gezongen, niet in de Bijbel).
+- Uitzondering op de afwisseling: `[recitatie]` (geen formule) of `[formule]` (wel een formule) aan het
+  begin van de regel.
+
+## Ode
+
+Een gezongen ode staat in het boek, onder zijn hoofdstuk:
+
+```
+## 1
+
+### ode-mariam | Ode van Mariám | Lóukas 1:46–55
+toon: VIII.1
+
+> En Mariám zei:
+
+[46] [formule] “Mijn ziel maakt de Heer groot,
+...
+```
+
+De ode loopt tot de volgende kop (of tot een regel `---`, als er daarna gewone tekst van hetzelfde
+hoofdstuk volgt). `ode-mariam` is de naam van de pagina op de site (`ODES` in `build.py`).

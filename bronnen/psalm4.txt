@@ -1,5 +1,5 @@
-# controle: b90f3d8a643faf42
-# GEGENEREERD uit latex/boeken/psalmen/psalm004.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: ba21138bd06f1a53
+# GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4
 psalmtitle:    Ten einde toe; een ode van Dauíd onder de psalmen.

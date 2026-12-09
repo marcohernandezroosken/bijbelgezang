@@ -1,5 +1,5 @@
-# controle: c87d89af2f583d52
-# GEGENEREERD uit latex/boeken/psalmen/psalm009.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: b498d36ee34ddcfa
+# GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
 psalmtitle:    Ten einde toe; over de verborgenheden van de Zoon; een psalm van Dauíd.

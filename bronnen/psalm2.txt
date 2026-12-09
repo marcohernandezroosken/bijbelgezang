@@ -1,5 +1,5 @@
-# controle: a87be5044c45b689
-# GEGENEREERD uit latex/boeken/psalmen/psalm002.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: bf734c9d0c075e79
+# GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
 psalmtitle:    

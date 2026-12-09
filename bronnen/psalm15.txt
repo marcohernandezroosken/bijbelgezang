@@ -1,5 +1,5 @@
-# controle: fcbd03bbad765cc8
-# GEGENEREERD uit latex/boeken/psalmen/psalm015.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 2d0f1f54a7f1b747
+# GEGENEREERD uit tekst/psalmen/psalm015.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm015.md, niet dit bestand
 label:         Psalm
 chapter:       15 (16)
 psalmtitle:    Een inscriptie van Dauíd.

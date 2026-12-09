@@ -1,5 +1,5 @@
-# controle: 1db3ea8b6acf61c9
-# GEGENEREERD uit latex/boeken/psalmen/psalm001.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 24ab4cea006aedde
+# GEGENEREERD uit tekst/psalmen/psalm001.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm001.md, niet dit bestand
 label:         Psalm
 chapter:       1
 psalmtitle:    

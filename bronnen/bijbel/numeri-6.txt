@@ -1,5 +1,5 @@
-# controle: 5d9332814ad917de
-# GEGENEREERD uit latex/boeken/numeri.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 90530b75c4677932
+# GEGENEREERD uit tekst/numeri.md door tools/latex2bron.py; bewerk tekst/numeri.md, niet dit bestand
 boek: Numeri
 hoofdstuk: 6
 bron: De Liturgie (zegengroet)

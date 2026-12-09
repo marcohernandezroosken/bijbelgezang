@@ -116,7 +116,8 @@ def staffs(stems):
             continue
         if os.path.exists(pdf) and os.path.getmtime(pdf) >= os.path.getmtime(svg):
             continue
-        subprocess.run([conv, "-f", "pdf", "-o", pdf, svg], check=True)
+        subprocess.run([conv, "-f", "pdf", "-o", pdf, svg], check=True,
+                       env=dict(os.environ, SOURCE_DATE_EPOCH="1765152000"))   # vaste datum: geen loze wijzigingen
 
 
 def main():

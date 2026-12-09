@@ -1,5 +1,5 @@
-# controle: 3954e7fb44399a2c
-# GEGENEREERD uit latex/boeken/psalmen/psalm008.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 0a759f06d74e6fe7
+# GEGENEREERD uit tekst/psalmen/psalm008.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm008.md, niet dit bestand
 label:         Psalm
 chapter:       8
 psalmtitle:    Ten einde toe; over de wijnvaten; een psalm van Dauíd.

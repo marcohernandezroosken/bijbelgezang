@@ -1,5 +1,5 @@
-# controle: 575338d8776fd2ba
-# GEGENEREERD uit latex/boeken/lucas.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 2c795ae66e450dd0
+# GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Sumeón
 chapter:       
 psalmtitle:    

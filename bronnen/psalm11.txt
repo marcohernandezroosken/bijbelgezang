@@ -1,5 +1,5 @@
-# controle: 0ae7f39714699bd3
-# GEGENEREERD uit latex/boeken/psalmen/psalm011.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: a0f6c24eb53b402e
+# GEGENEREERD uit tekst/psalmen/psalm011.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm011.md, niet dit bestand
 label:         Psalm
 chapter:       11 (12)
 psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.

@@ -1,5 +1,5 @@
-# controle: af7a4ed787c56e62
-# GEGENEREERD uit latex/boeken/kolossenzen.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 6a89d2352513b141
+# GEGENEREERD uit tekst/kolossenzen.md door tools/latex2bron.py; bewerk tekst/kolossenzen.md, niet dit bestand
 label:         Belijdenis uit Kolossenzen
 chapter:       
 psalmtitle:    

@@ -1,5 +1,5 @@
-# controle: 5b850c25eff637c6
-# GEGENEREERD uit latex/boeken/psalmen/psalm006.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 63cd7b0024e6e0d3
+# GEGENEREERD uit tekst/psalmen/psalm006.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm006.md, niet dit bestand
 label:         Psalm
 chapter:       6
 psalmtitle:    Ten einde toe; onder de hymnes; over de achtste; een psalm van Dauíd.

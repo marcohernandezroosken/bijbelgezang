@@ -1,5 +1,5 @@
-# controle: 356e0fe7ff894810
-# GEGENEREERD uit latex/boeken/psalmen/psalm118.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 93a59f53f8ee6b03
+# GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
 psalmtitle:    Allelóuia.

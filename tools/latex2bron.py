@@ -33,6 +33,7 @@ import latexbron as lb  # noqa: E402
 import palmer  # noqa: E402
 import tex2bron as tb  # noqa: E402
 import bijbel  # noqa: E402
+import tekstbron as tb_  # noqa: E402
 
 BRONNEN = os.path.join(ROOT, "bronnen")
 CONTROLE = "# controle: "
@@ -46,7 +47,7 @@ def digest(text):
 
 def stamp(text, src):
     """Bovenaan: waar de bron vandaan komt + een controlegetal (zie write)."""
-    text = (f"# GEGENEREERD uit {src} door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand\n"
+    text = (f"# GEGENEREERD uit {src} door tools/latex2bron.py; bewerk {src}, niet dit bestand\n"
             + text.rstrip("\n") + "\n")
     return CONTROLE + digest(text) + "\n" + text
 
@@ -184,13 +185,48 @@ def write(path, text, src, args):
     return True
 
 
+def write_tex(path, text, src, args):
+    """latex/boeken/ is gegenereerd uit tekst/: zelfde controle als bij de bronnen."""
+    head = f"% GEGENEREERD uit {src} door tools/latex2bron.py; bewerk {src}, niet dit bestand\n"
+    text = head + text
+    text = "% controle: " + digest(text.replace("% controle: ", CONTROLE)) + "\n" + text
+    rel = os.path.relpath(path, ROOT)
+    if os.path.exists(path):
+        cur = open(path, encoding="utf-8").read()
+        if cur == text:
+            return
+        m = re.search(r"^% controle: (\w+)$", cur, re.M)
+        body = "\n".join(l for l in cur.split("\n") if not l.startswith("% controle: "))
+        if (not m or m.group(1) != digest(body)) and "--forceer" not in args:
+            raise SystemExit(f"{rel} is met de hand bewerkt. Zet de wijziging in {src} en draai opnieuw, "
+                             f"of gebruik --forceer.")
+    if "--controle" in args:
+        print("zou veranderen:", rel)
+        return
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w", encoding="utf-8").write(text)
+    print("geschreven:", rel)
+
+
 def main(args):
+    """tekst/*.md (de bron) -> latex/boeken/*.tex + bronnen/; zonder tekst/ leest het de LaTeX."""
     units = []
-    for f in sorted(lb._walk(lb.BOEKEN)):
-        if f.endswith(".tex"):
-            for u in lb.read(f):
-                u["src"] = os.path.relpath(f, ROOT)
-                units.append(u)
+    if os.path.isdir(tb_.TEKST):
+        for root, _, names in os.walk(tb_.TEKST):
+            for n in sorted(names):
+                if not n.endswith(".md") or n == "LEESMIJ.md":
+                    continue
+                f = os.path.join(root, n)
+                us = tb_.read(f)
+                units += us
+                rel = os.path.relpath(f, tb_.TEKST)[:-3] + ".tex"
+                write_tex(os.path.join(lb.BOEKEN, rel), tb_.book_tex(us), os.path.relpath(f, ROOT), args)
+    else:
+        for f in sorted(lb._walk(lb.BOEKEN)):
+            if f.endswith(".tex"):
+                for u in lb.read(f):
+                    u["src"] = os.path.relpath(f, ROOT)
+                    units.append(u)
     seen = {}
     for u in units:
         if u["soort"] == "hoofdstuk":

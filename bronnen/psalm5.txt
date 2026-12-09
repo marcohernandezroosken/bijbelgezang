@@ -1,5 +1,5 @@
-# controle: 8b6e1c1c42253f91
-# GEGENEREERD uit latex/boeken/psalmen/psalm005.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 77507e40d81fbd83
+# GEGENEREERD uit tekst/psalmen/psalm005.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm005.md, niet dit bestand
 label:         Psalm
 chapter:       5
 psalmtitle:    Ten einde toe; voor de erfgename; een psalm van Dauíd.

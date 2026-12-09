@@ -1,5 +1,5 @@
-# controle: 6ca7d9f20857d401
-# GEGENEREERD uit latex/boeken/jakobus.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 7d3211e0c8df15a3
+# GEGENEREERD uit tekst/jakobus.md door tools/latex2bron.py; bewerk tekst/jakobus.md, niet dit bestand
 boek: Iákobos
 hoofdstuk: 2
 bron: jacobus.tex

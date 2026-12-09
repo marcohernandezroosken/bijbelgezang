@@ -1,5 +1,5 @@
-# controle: 12f8d149043536b7
-# GEGENEREERD uit latex/boeken/filippenzen.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: 4ca6734484373217
+# GEGENEREERD uit tekst/filippenzen.md door tools/latex2bron.py; bewerk tekst/filippenzen.md, niet dit bestand
 label:         Belijdenis uit Filippenzen
 chapter:       
 psalmtitle:    

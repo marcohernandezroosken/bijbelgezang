@@ -1,0 +1,104 @@
+# Psalm 17 (18) | Ik zal U liefhebben, o Heer, Mijn Kracht
+toon: I.2
+alternatief: V.2
+pointering: palmer
+transpose: G
+
+> Ten einde toe; van de knecht van de Heer, Dauíd; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saóul, en hij zei:
+
+[2] Ik zal U liefhebben, o Heer, Mijn Kracht!
+
+[3] De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
+    Mijn God is Mijn Helper en Ik zal op Hem hopen;
+    Mijn Verdediger, de Hoorn van Mijn redding en Mijn Ondersteuner.
+
+[4] Ik zal de Heer aanroepen met lofprijzing,
+    en Hij zal Mij redden van Mijn vijanden.
+
+[5] Barensnoden van de dood omringden Mij,
+    en bergstromen van wetteloosheid verontrustten Mij;
+
+[6] barensnoden van Hades omsingelden Mij;
+    strikken van de dood achterhaaldenn Mij,
+
+[7] en in Mijn verdrukking riep Ik de Heer aan,
+    en Ik riep uit tot Mijn God.
+    Hij luisterde naar Mijn stem vanuit Zijn heilig heiligdom,
+    en Mijn uitroep voor Hem drong tot in Zijn oren,
+
+[8] en het land wankelde en begon te beven,
+    en de fundamenten van bergen werden verontrust en wankelden
+    omdat God toornig op hen was.
+
+[9] Er steeg rook op in Zijn toorn
+    en er laaide vuur op van Zijn aangezicht;
+    kolen werden door Hem aangestoken,
+
+[10] en Hij boog de hemel en daalde neer,
+    en schemering was onder Zijn voeten,
+
+[11] en Hij besteeg de Cherubin en vloog;
+    Hij vloog op de vleugels van de wind,
+
+[12] en Hij stelde de duisternis tot Zijn verberging,
+    Zijn tent rondom Hem was duister water in wolken van lucht.
+
+[13] Vanuit de helderheid voor Zijn aangezicht gingen de wolken door;
+    hagel en vlammende kolen,
+
+[14] en de Heer donderde uit de hemel,
+    en de Allerhoogste verhief Zijn stem,
+
+[15] en Hij stuurde Zijn pijlen uit en verstrooide hen,
+    en Hij vermenigvuldigde bliksem en verontrustte hen tezamen,
+
+[16] en de waterbronnen werden zichtbaar,
+    en de fundamenten van het rijk werden geopenbaard,
+    vanwege Uw bestraffing, o Heer;
+    vanwege het ademen van de Geest van Uw toorn.
+
+[17] Hij zond boden uit van de hoogte en nam Mij op;
+    Hij nam Mij tot Zich uit vele wateren.
+
+[18] Hij verloste Mij van Mijn machtige vijanden,
+    en van degenen die Mij haatten, omdat zij te standvastig voor Mij waren.
+
+[19] Zij achterhaalden Mij op de dag van Mijn mishandeling,
+    en de Heer werd Mijn Steun,
+
+[20] en Hij leidde Mij uit naar de brede plaatsen;
+    Hij verloste Mij omdat Ik Hem behaagde;
+    Hij verloste Mij van Mijn machtige vijanden,
+    en van wie Mij haatten.
+
+[21] En de Heer vergold Mij naar Mijn rechtvaardigheid;
+    ja, naar de reinheid van Mijn handen vergold Hij Mij,
+
+[22] want Ik heb de wegen van de Heer bewaakt,
+    en Ik ben niet oneerbiedig afgeweken van Mijn God;
+
+[23] want al Zijn oordelen zijn voor Mij,
+    en Zijn inzettingen heb Ik niet ver van Mij verwijderd.
+
+[24] En Ik zal onbevlekt zijn bij Hem,
+    en zal Mij behoeden voor Mijn wetteloosheid.
+
+[25] En de Heer zal Mij vergelden naar Mijn rechtvaardigheid,
+    en naar de reinheid van Mijn handen voor Zijn ogen.
+
+[26] Tegen de vromen zal Ik vroom zijn,
+    en tegen de schuldelozen zal Ik schuldeloos zijn;
+
+[27] tegen de uitverkorenen zal Ik uitverkoren zijn,
+    en tegen de krommen zal Ik krom zijn,
+
+[28] want U zult het nederige volk redden,
+    en de ogen van de hoogmoedigen heeft U vernederd.
+
+[29] Want U zult Mijn lamp verlichten, o Heer Mijn God;
+    U zult Mijn duisternis verlichten.
+
+[30] Want door U zal Ik verlost worden van de plaats van beproeving,
+    en door de Heer zal Ik over een muur klimmen.
+
+[doxologie]

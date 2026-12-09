@@ -153,7 +153,7 @@ def refresh_staffs(pages):
 
 
 def build():
-    # de LaTeX (latex/boeken/) is de bron van de vertaling: eerst de bronnen daaruit maken
+    # tekst/*.md is de bron van de vertaling: eerst de LaTeX (latex/boeken/) en de bronnen daaruit maken
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     import latex2bron
     try:
@@ -236,6 +236,17 @@ def build():
     write_index(available)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")
+
+    # de Bijbel en het psalmboek als PDF (LaTeX), als LuaLaTeX er is
+    import shutil
+    if shutil.which("lualatex"):
+        import psalmboek
+        import maak_pdf
+        psalmboek.main()
+        for name in ("bijbel", "psalmboek"):
+            maak_pdf.lualatex(name)
+    else:
+        print("let op: geen lualatex; docs/bijbel.pdf en docs/psalmboek.pdf niet bijgewerkt")
 
 
 def write_index(available):

@@ -1,5 +1,5 @@
-# controle: 32387860bfb28741
-# GEGENEREERD uit latex/boeken/johannes.tex door tools/latex2bron.py; bewerk de LaTeX, niet dit bestand
+# controle: c90e7deb94a7b516
+# GEGENEREERD uit tekst/johannes.md door tools/latex2bron.py; bewerk tekst/johannes.md, niet dit bestand
 boek: Ioánnes
 hoofdstuk: 6
 bron: De Liturgie (Heilig Avondmaal)

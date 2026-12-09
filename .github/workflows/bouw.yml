@@ -1,0 +1,71 @@
+# Bouwt alles opnieuw als de vertaling (tekst/) of de bouwscripts veranderen:
+# tekst/*.md -> latex/boeken + bronnen (met pointering) -> site (docs/) + docs/bijbel.pdf + docs/psalmboek.pdf,
+# en zet het resultaat terug op main. GitHub Pages publiceert daarna vanzelf.
+name: Bouw site en PDF's
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tekst/**"
+      - "bronnen/modi.txt"
+      - "tools/**"
+      - "*.py"
+      - "latex/*.tex"
+      - "latex/opmaak/**"
+      - "requirements.txt"
+      - ".github/workflows/bouw.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bouw
+  cancel-in-progress: false
+
+jobs:
+  bouw:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Python-pakketten
+        run: pip install -r requirements.txt
+
+      - name: LuaLaTeX, lettertypen en rsvg-convert
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            texlive-luatex texlive-latex-extra texlive-lang-european texlive-fonts-recommended \
+            fonts-texgyre librsvg2-bin
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Playwright (notenbalken uit de meezing-pagina's)
+        run: |
+          npm install -g playwright
+          npx playwright install --with-deps chromium
+
+      - name: Bouwen
+        run: python3 build.py
+
+      - name: Terugzetten op main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A bronnen docs latex notenbalk
+          if git diff --cached --quiet; then
+            echo "niets veranderd"
+          else
+            git commit -m "Automatisch gebouwd uit tekst/ (${GITHUB_SHA::7})"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
