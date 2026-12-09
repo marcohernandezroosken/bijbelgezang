@@ -9,30 +9,30 @@ transpose:     G
 # Omgezet uit latex/psalmen.tex met tools/tex2bron.py (Sarum-psalter).
 # Eerste halfregel (chanta/c) = mediatie, tweede (chantb/d) = slot.
 
-1. Op de Heer heb Ik Mijn ver|trou°wen °ge|steld,
+1. Op de Heer heb Ik Mijn ver|trou°wen |ge|^steld,
    hoe zullen u allen tot Mijn ziel zeggen: † “Vlucht naar de bergen |als |een |mus|je”?
 
 2. Want zie, de zondaars hebben de |boog °ge|span|nen;
    zij hebben pijlen in de koker geplaatst, † om de oprechten van hart neer te schieten in de maan|lo|ze |nacht.
 
-3. Want wat U toegerust heeft, hebben zij |af°ge|bro|ken,
+3. Want wat U |toe°ge°rust °heeft, °heb°ben °zij |af|ge|bro=ken,
    en wat heeft de rechtvaardi|ge |ge|daan?
 
-4. De Heer is in Zijn |hei°lig |hei|lig=dom;
+4. De Heer is in Zijn |hei°lig |hei|lig|dom;
    de Heer: in de hemel |is |Zijn |troon.
-   Zijn ogen kijken aan|dach°tig °naar °de |po|ve=re;
+   Zijn ogen kijken aan|dach°tig °naar °de |po|ve|re;
    Zijn oogleden onderzoeken de zonen |van |de |men|sen.
 
-5. De Heer onderzoekt de recht|vaar°di°ge °en °de °on°eer|bie|di=ge,
+5. De Heer onderzoekt de recht|vaar°di°ge °en °de °on°eer|bie|di|ge,
    en wie onrechtvaardigheid liefheeft, haat zijn |ei|gen |ziel.
 
 6. Hij zal het strikken laten |re°ge°nen °op °de |zon|daars;
    een stormachtige wind, vuur en zwavel † zijn het deel |van |hun |drink|be=ker,
 
-7. want de Heer is rechtvaardig en heeft recht|vaar°dig°he°den |lief|ge=had;
+7. want de Heer is rechtvaardig en heeft recht|vaar°dig°he°den |lief|ge|had;
    Zijn aangezicht heeft op|recht|heid |aan|schouwd.
 
-Op. 5:13 Aan Hem die op de |troon °zit °en °aan °het |Lam
+Op. 5:13 Aan Hem die op de |troon °zit °en °aan |het |^Lam
    zij de zegen |en |de |eer
-   en de |glo°ri°e °en °de |kracht
+   en de |glo°ri°e °en |de |^kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

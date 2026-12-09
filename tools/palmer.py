@@ -138,7 +138,7 @@ def kost_overtollig(r):
 # Extra lettergrepen TUSSEN de accenten op een noot die de reciteertoon zelf is (toon III), klinken
 # als recitatie: bijna gratis.
 KOST_EERSTE = {"klem": 0.0, "zwak": 2.5, "neven": 1.5, "eind": 3.5, "midden": 4.0, "voorvoegsel": 6.0}
-KOST_TWEEDE_ZWAK = 2.0                                 # ... and a little more for the second one
+KOST_TWEEDE_ZWAK = 3.0                                 # ... and a little more for the second one
 KOST_OP_TENOR = 0.3                                    # per extra syllable on the reciting note
 REGEL_B = KLEMTOON_NL = pp.KLEMTOON_NL
 
@@ -213,6 +213,7 @@ def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None):
     """sylls: syllables of the (last segment of the) half-line; soort[i] = kind of syllable
     i as an accent (see KOST_ACCENT). Returns {syllable index: separator}."""
     L = len(sylls)
+    plaats.pos = None
     marks = {}
     if L == 0 or n == 0:
         return marks
@@ -248,6 +249,7 @@ def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None):
         opties = [{acc[0]: s1, acc[1]: s2} for s2 in range(1, L) for s1 in range(s2)]
     # ties: the latest placement (closest to Palmer's 'last accent')
     best = min(reversed(opties), key=kost)
+    plaats.pos = best
     return _zet(L, n, acc, best, open_op_accent)[0]
 
 
@@ -262,6 +264,14 @@ def soort(sy, k, j):
     if j == k + 2 and j < len(sy) - 1:                 # secondary stress: AF-ge-BRO-ken
         return "neven"
     return "eind" if j == len(sy) - 1 else "midden"
+
+
+def toon_nl(meta):
+    """Is the source pointed with a '-nl' form of its mode (see pp.apply_mode)?"""
+    name = meta["toon"].split()[-1] if meta["toon"] else ""
+    if not (name and pp.KLEMTOON_NL) or pp.yes(meta["plechtig"]):
+        return False
+    return name + "-nl" in pp.load_modes(pp.modes_file(os.path.join(ROOT, "bronnen", "x.txt")))
 
 
 def strip(text):
@@ -314,14 +324,17 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
             for j in range(len(sy)) if (ti, j) not in intro_syl]
     marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent,
                    pp.parse_notes(formula, meta["tenor"]))
-    # Slot met het accent op de eerste noot ('-nl', bv. II.1 ^ECD; keuze Marco 8 dec.): de tweede
-    # noot is verplicht, alleen de derde mag wegvallen. Eindigt de halfregel op de klemtoon, dan
-    # komt de eerste noot op de lettergreep ervoor en de tweede op de klemtoon, die het accent
-    # krijgt ('|^' in de bron).
-    if rol == "slot" and acc == [0] and n >= 3 and len(marks) == 1:
-        k = next(iter(marks))
-        if k >= 1 and marks[k] == "|":
-            marks = {k - 1: "|", k: "|^"}
+    # '-nl'-vormen (keuze Marco 9 dec.): Palmers noten, het (laatste) accent een noot naar voren,
+    # op de hogere noot vóór Palmers dal (II.1 slot ^ECD, III-mediatie ^D^CBC, VII-mediatie ^F^EDE,
+    # VII.7 slot ^E^DCD). De noot na het accent (de dalnoot) is verplicht, alleen de laatste mag
+    # wegvallen. Eindigt de halfregel op de klemtoon, dan komt de accentnoot op de lettergreep
+    # ervoor en de dalnoot op de klemtoon, die dan het accent krijgt ('|^' in de bron).
+    pos = plaats.pos
+    if pos and n - 1 - acc[-1] >= 2 and pos[acc[-1]] == len(flat) - 1 and toon_nl(meta):
+        k = pos[acc[-1]]
+        if k >= 1 and marks.get(k) == "|" and marks.get(k - 1) in (None, "°"):
+            marks[k - 1] = "|"
+            marks[k] = "|^"
     kort = any(mk.startswith("||") for mk in marks.values())
     sep = {(flat[i][0], flat[i][1]): mk for i, mk in marks.items() if 0 <= i < len(flat)}
     out = []

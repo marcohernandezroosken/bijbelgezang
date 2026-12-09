@@ -251,24 +251,22 @@ krijgt dan de laagste noot en de lettergreep erna stijgt weer; in het Nederlands
 op en na de klemtoon. Onderbouwing en literatuur: het Claude-document "Nadruk in de psalmtonen:
 Palmer en het Nederlands".
 
-* **Regel A, de dalnoot valt weg.** `modi.txt` heeft voor deze tonen een vorm `<modus>-nl`:
-  de beklemtoonde lettergreep zingt de hogere noot vóór het dal, de dalnoot vervalt (keuze Marco
-  8 dec.: liever een noot minder dan een clivis): II.1 slot `^ECD` (zie hieronder), III-mediatie `^D^CC`,
-  VII-mediatie `^F^EE`, VII.7 slot `^E^DD`. De zetter neemt die vorm voor elke bron met
-  `pointering: palmer` (en voor de varianten van de keuzeknop). `BG_KLEMTOON=palmer python3 build.py`
-  bouwt met Palmers formules ter vergelijking (de bronnen moeten dan wel opnieuw gepointeerd zijn).
+* **Regel A, het accent een noot naar voren; de dalnoot is verplicht** (keuze Marco 8-9 dec.).
+  `modi.txt` heeft voor deze tonen een vorm `<modus>-nl` met Palmers noten, maar het (laatste)
+  accent staat op de hogere noot vóór het dal: II.1 slot `^ECD`, III-mediatie `^D^CBC`,
+  VII-mediatie `^F^EDE`, VII.7 slot `^E^DCD`. De dalnoot na het accent wordt altijd gezongen,
+  alleen de laatste noot mag wegvallen: *ge NA(E) de(C)*, *VIJ(E) an(C) den(D)*, *BO(C) de(B) uit(C)*.
+  Eindigt de halfregel op de klemtoon, dan krijgt de lettergreep ervoor de accentnoot en de
+  klemtoon de dalnoot, met het accent: `o |HEER` wordt `|o |^HEER` (`|^` = deze lettergreep krijgt
+  het accent in plaats van de laatste accentnoot van de formule). Dat is precies Palmers eigen vorm.
+  De zetter neemt de `-nl`-vorm voor elke bron met `pointering: palmer` (en voor de varianten van de
+  keuzeknop). `BG_KLEMTOON=palmer python3 build.py` bouwt met Palmers formules ter vergelijking (de
+  bronnen moeten dan wel opnieuw gepointeerd zijn).
 * **Open noot `°`.** Nieuw scheidingsteken: de lettergreep krijgt de eerste toon van de *volgende*
   formulenoot, zonder die te verbruiken (Palmers open noot). Nodig tussen twee accenten die nu
-  naast elkaar staan: `|DAG °stort |WOOR|den` = DAG op D, *stort* op C, WOOR op C.
+  naast elkaar staan: `|DAG °stort |WOOR|den` = DAG op D, *stort* op C, WOOR op C, *den* op B.
 * **Regel B, het eerste accent alleen op een echte klemtoon** (`tools/palmer.py`, `KOST_EERSTE`):
-  bij twee accenten kost een woordje of achtervoegsel op het eerste accent veel meer. Extra
+  bij twee accenten kost een woordje of achtervoegsel op het eerste accent veel meer (`KOST_EERSTE`), op het tweede nog meer (`KOST_TWEEDE_ZWAK`). Extra
   lettergrepen *tussen* de accenten op een noot die de reciteertoon zelf is (toon III, slot VII.1)
   kosten bijna niets (`KOST_OP_TENOR`): ze klinken als recitatie. `controleer_pointering.py` meldt
   die nog als REKT.
-* **Slot II.1: tweede noot verplicht, derde mag wegvallen** (keuze Marco 8 dec.). Het accent staat
-  op E (`^ECD`): *ge NA(E) de(C)*, *VIJ(E) an(C) den(D)*. Eindigt de halfregel op de klemtoon, dan
-  krijgt de lettergreep ervoor E en de klemtoon C, met het accent: `o |HEER` wordt `|o |^HEER`
-  (`|^` = deze lettergreep krijgt het accent, wat de formule ook zegt; `tools/palmer.py` zet dit
-  voor elk slot met het accent op de eerste noot). Gevolg: een vrouwelijk einde eindigt op C, niet
-  op de finalis D.
-

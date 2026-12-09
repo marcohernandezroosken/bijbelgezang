@@ -86,25 +86,25 @@ VIII-plechtig  GA(G-C)    C             (C-B)(C-D)D^(C-D)C   -
 # PER      (A-B♭) A GF AGFD,F(E-D,)   -- niet opgenomen: twee reciteertonen + ♭, past niet in dit formaat
 
 # Nederlandse klemtoonregels (voorstel 8 dec. 2026, branch natuurlijke-klemtoon; POINTERING.md § 10).
-# Regel A: staat Palmers accentnoot in een dal (noot ervoor en erna hoger), dan zingt de
-# beklemtoonde lettergreep de hogere noot ervoor en valt de dalnoot weg (keuze Marco 8 dec.:
-# liever een noot minder dan een clivis). Zo daalt de toon na de klemtoon, zoals in gesproken Nederlands. psalmpoint.py
+# Regel A: staat Palmers accentnoot in een dal (noot ervoor en erna hoger), dan schuift het accent
+# een noot naar voren, naar de hogere noot vóór het dal; de dalnoot is verplicht, alleen de laatste
+# noot mag wegvallen (keuze Marco 8-9 dec.; zie tools/palmer.py). Zo daalt de toon na de klemtoon. psalmpoint.py
 # gebruikt '<modus>-nl' voor bronnen met 'pointering: palmer'.
 II.1-nl    CD         F             ^GF       ^ECD                        # keuze Marco 8 dec.: C verplicht, D mag wegvallen
-III.1-nl   GA         C             ^D^CC (C-B)(A-B)^A(G-A)
-III.2-nl   GA         C             ^D^CC (C-B)(A-B)^AG
-III.3-nl   GA         C             ^D^CC (C-B)(A-B-A)^(G-F,-E,)(E,-F,-D,)
-III.4-nl   GA         C             ^D^CC A^CB
-III.5-nl   GA         C             ^D^CC A^C(B-A-A)
-III.6-nl   GA         C             ^D^CC AC^BAG
-III.7-nl   GA         C             ^D^CC (C-B)(A-B-A)^(G-F,-E,)E,
-III.8-nl   GA         C             ^D^CC A^C(B-C)
-VII.1-nl   BC         D             ^F^EE ^ED^C(B-A)
-VII.2-nl   BC         D             ^F^EE ^ED^C(B-C)
-VII.3-nl   BC         D             ^F^EE ^ED^CB
-VII.4-nl   BC         D             ^F^EE ^ED^C(B-D)
-VII.5-nl   BC         D             ^F^EE ^ED^(C-D)C
-VII.6-nl   BC         D             ^F^EE ^ED^C(D-C)
-VII.7-nl   BC         D             ^F^EE ^E^DD
-VII.8-nl   BC         D             ^F^EE BC^AG
-VII.9-nl   BC         D             ^F^EE ^ED^(C-D)B
+III.1-nl   GA         C             ^D^CBC (C-B)(A-B)^A(G-A)
+III.2-nl   GA         C             ^D^CBC (C-B)(A-B)^AG
+III.3-nl   GA         C             ^D^CBC (C-B)(A-B-A)^(G-F,-E,)(E,-F,-D,)
+III.4-nl   GA         C             ^D^CBC A^CB
+III.5-nl   GA         C             ^D^CBC A^C(B-A-A)
+III.6-nl   GA         C             ^D^CBC AC^BAG
+III.7-nl   GA         C             ^D^CBC (C-B)(A-B-A)^(G-F,-E,)E,
+III.8-nl   GA         C             ^D^CBC A^C(B-C)
+VII.1-nl   BC         D             ^F^EDE ^ED^C(B-A)
+VII.2-nl   BC         D             ^F^EDE ^ED^C(B-C)
+VII.3-nl   BC         D             ^F^EDE ^ED^CB
+VII.4-nl   BC         D             ^F^EDE ^ED^C(B-D)
+VII.5-nl   BC         D             ^F^EDE ^ED^(C-D)C
+VII.6-nl   BC         D             ^F^EDE ^ED^C(D-C)
+VII.7-nl   BC         D             ^F^EDE ^E^DCD
+VII.8-nl   BC         D             ^F^EDE BC^AG
+VII.9-nl   BC         D             ^F^EDE ^ED^(C-D)B

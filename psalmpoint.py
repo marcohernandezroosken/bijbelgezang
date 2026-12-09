@@ -659,7 +659,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
                 raise ValueError(f"line {ln}: more marked syllables than notes in the "
                                  f"formula ({len(notes)}); use '=' to repeat a note")
             assign[pos] = prev = notes[ni]
-            if ni in acc and not override:
+            if ni in acc and not (override and ni == max(acc)):   # '|^' replaces the last accent
                 accented.add(pos)
             ni += 1
     accented |= override
