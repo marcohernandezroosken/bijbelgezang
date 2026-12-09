@@ -124,10 +124,10 @@ transpose: G
     ja, Uw tucht: zij is het die Mij zal onderwijzen;
 
 [37] U heeft Mij voetsporen onder Mij verbreed,
-    en Mijn voestappen zullen niet verzwakken.
+    en Mijn voetstappen zullen niet verzwakken.
 
 [38] Ik zal Mijn vijanden achtervolgen en inhalen,
-    en ik zal niet terugkeren tot ik hen verteekd heb.
+    en ik zal niet terugkeren tot ik hen verteerd heb.
 
 
 
