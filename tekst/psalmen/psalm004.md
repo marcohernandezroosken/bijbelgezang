@@ -1,6 +1,5 @@
 # Psalm 4 | Toen Ik Hem aanriep
 toon: VIII.1
-alternatief: Byz.4
 pointering: palmer
 transpose: G
 

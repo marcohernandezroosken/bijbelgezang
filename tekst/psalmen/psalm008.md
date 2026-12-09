@@ -1,6 +1,5 @@
 # Psalm 8 | O Heer, onze Heer, hoe wonderbaar is Uw Naam
 toon: VIII.2
-alternatief: Byz.8
 pointering: palmer
 transpose: G
 

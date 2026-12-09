@@ -151,12 +151,6 @@ Máriam (Magnificat) en Zacharías (Benedictus) hebben `plechtig: ja`: intonatie
 neemt de hele intonatie, of de eerste twee noten op één lettergreep als er één te weinig is, of laat hem weg.
 `/` splitst alleen een woord (geen noot); in die odes zijn alle `|` na de intonatie formulenoten (`strict`).
 `psalmgewijs: standaard` (Máriam, Zacharías; Marco 8 dec.): de standaardpagina is psalmgewijs (dezelfde toon zonder `plechtig`, gepointeerd met tools/palmer.py), de plechtige vorm staat op `<ode>-plechtig.html` (knop Psalmgewijs | Plechtig). `psalmgewijs: ja` = plechtig blijft standaard, psalmgewijs als tweede knop.
-**Byzantijnse psalmtonen (proef, Marco 9 dec.):** `Byz.1`..`Byz.8` in modi.txt
-(oktoëchos-volgorde: 1-4, plagaal 1, plagaal 2, barys, plagaal 4) naar Troelsgård, "Simple Psalmody in Byzantine Chant",
-Ex. 2. Als `alternatief:` bij psalm 1-8 in tekst/psalmen/ (psalm N = Byz.N, alleen zichtbaar in devmodus; live sinds 9 dec.). Pointering met `tools/byzantijns.py`
-(niet palmer.py; build.py `variant` kiest dat bij een toon `Byz.*`): mediatie = slot, cadens op de laatste 4 lettergrepen,
-hooguit één accent per halfregel (3 noten rond de laatste klemtoon die nog ruimte heeft), anders `||||||`.
-Label via `pp.toon_naam` ("Byzantijns, plagale toon 1"). '-' in modi.txt = geen intonatie.
 Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend.
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)

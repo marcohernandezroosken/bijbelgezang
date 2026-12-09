@@ -410,7 +410,7 @@ def load_modes(path):
             if len(parts) != 5:
                 raise ValueError(f"{path}:{ln}: expected 'modus intonatie reciteertoon "
                                  f"mediatie slot', got {line!r}")
-            modes[parts[0]] = dict(zip(MODE_FIELDS, ["" if x == "-" else x for x in parts[1:]]))
+            modes[parts[0]] = dict(zip(MODE_FIELDS, parts[1:]))
     return modes
 
 
@@ -422,17 +422,6 @@ def modes_file(src):
         if os.path.exists(p):
             return p
     raise FileNotFoundError("modi.txt not found (needed for 'toon:')")
-
-
-BYZ_NAMEN = {"1": "toon 1", "2": "toon 2", "3": "toon 3", "4": "toon 4",
-             "5": "plagale toon 1", "6": "plagale toon 2", "7": "barys", "8": "plagale toon 4"}
-
-
-def toon_naam(name):
-    """'III.1' -> 'Toon III.1'; 'Byz.5' -> 'Byzantijns, plagale toon 1' (proef 9 dec.)."""
-    if name.startswith("Byz."):
-        return "Byzantijns, " + BYZ_NAMEN.get(name[4:], name[4:])
-    return f"Toon {name}"
 
 
 # Nederlandse klemtoonregels (voorstel dec. 2026, zie POINTERING.md § 10): een bron die met
@@ -465,7 +454,7 @@ def apply_mode(meta, src, nl=None):
         meta["intonation"], meta["mediation"] = sol["intonation"], sol["mediation"]
         meta["intonation_each_verse"] = "ja"
     if not meta["subtitle"]:
-        meta["subtitle"] = toon_naam(name)        # Palmers andere keuzes niet tonen (Marco, 6 dec.)
+        meta["subtitle"] = f"Toon {name}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
 
 
 def parse_file(path, nl=None):

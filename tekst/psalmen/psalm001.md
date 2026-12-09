@@ -1,6 +1,6 @@
 # Psalm 1 | Gelukzalig is de Man
 toon: I.4
-alternatief: I.1 Byz.1
+alternatief: I.1
 pointering: palmer
 transpose: G
 

@@ -1,6 +1,6 @@
 # Psalm 7 | O Heer, Mijn God, op U heb Ik gehoopt
 toon: I.3
-alternatief: I.1 Byz.7
+alternatief: I.1
 pointering: palmer
 transpose: G
 

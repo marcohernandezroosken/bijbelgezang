@@ -1,6 +1,6 @@
 # Psalm 2 | Waarom hebben de natiën gebriesd
 toon: III.4
-alternatief: VIII.1 Byz.2
+alternatief: VIII.1
 pointering: palmer
 transpose: G
 
