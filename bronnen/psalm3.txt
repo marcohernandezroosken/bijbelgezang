@@ -1,11 +1,11 @@
-# controle: 762ca18d637ce603
+# controle: a9e9923127b0aa94
 # GEGENEREERD uit tekst/psalmen/psalm003.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm003.md, niet dit bestand
 label:         Psalm
 chapter:       3
 psalmtitle:    Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalóm.
 heading:       O Heer, waarom zijn zij vermenigvuldigd
 toon:          VII.1
-alternatief:   VI
+alternatief:   VI Byz.3
 pointering:    palmer
 transpose:     G
 

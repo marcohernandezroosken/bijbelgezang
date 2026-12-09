@@ -1,11 +1,11 @@
-# controle: 24ab4cea006aedde
+# controle: 3d64b726ba2a908b
 # GEGENEREERD uit tekst/psalmen/psalm001.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm001.md, niet dit bestand
 label:         Psalm
 chapter:       1
 psalmtitle:    
 heading:       Gelukzalig is de Man
 toon:          I.4
-alternatief:   I.1
+alternatief:   I.1 Byz.1
 pointering:    palmer
 transpose:     G
 

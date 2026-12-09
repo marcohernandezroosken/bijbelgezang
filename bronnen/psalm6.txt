@@ -1,10 +1,11 @@
-# controle: 63cd7b0024e6e0d3
+# controle: 9ce808fccebff627
 # GEGENEREERD uit tekst/psalmen/psalm006.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm006.md, niet dit bestand
 label:         Psalm
 chapter:       6
 psalmtitle:    Ten einde toe; onder de hymnes; over de achtste; een psalm van Dauíd.
 heading:       O Heer, bestraf Mij niet
 toon:          II.1
+alternatief:   Byz.6
 pointering:    palmer
 transpose:     G
 
