@@ -103,6 +103,12 @@ def klemtoon(core, sy):
         return None
     if len(sy) == 1:
         return 0
+    for i in range(len(sy) - 1, 0, -1):                # -eren verbs: ge-fun-DEERD, re-GEER-de,
+        x = sy[i].lower()                              # pro-fe-TEER-de, on-ge-VEER (Marco 9 dec.);
+        if re.fullmatch(r"[^aeiouy]*eer[dt]?", x) and \
+                all(y.lower() in ("de", "den", "der", "s") for y in sy[i + 1:]) and \
+                not low.startswith(("om", "aan", "op", "uit", "af", "toe", "weg", "mee", "neer")):
+            return i                                   # not separable verbs: OM-ge-keerd
     if low.startswith("aller"):
         return 2 if len(sy) > 2 else 0
     k = 1 if sy[0].lower() in ONBEKLEMTOOND_VOOR else 0   # one prefix: be-GE-ren, ver-GE-ten

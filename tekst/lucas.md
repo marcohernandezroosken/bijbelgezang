@@ -40,7 +40,7 @@ transpose: G
 [doxologie]
 
 ### ode-zacharias | Ode van Zacharías | Lóukas 1:68–79
-toon: II.1
+toon: II.1-nl
 plechtig: ja
 psalmgewijs: standaard
 transpose: G

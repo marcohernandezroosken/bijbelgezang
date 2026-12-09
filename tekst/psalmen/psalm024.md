@@ -1,6 +1,6 @@
 # Psalm 24 (25) | Tot U, o Heer, hef Ik Mijn ziel op
-toon: II.1
-alternatief: II.1-nl
+toon: II.1-nl
+alternatief: II.1
 pointering: palmer
 transpose: G
 

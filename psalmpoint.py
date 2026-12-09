@@ -444,7 +444,7 @@ def apply_mode(meta, src):
         meta["intonation"], meta["mediation"] = sol["intonation"], sol["mediation"]
         meta["intonation_each_verse"] = "ja"
     if not meta["subtitle"]:
-        meta["subtitle"] = f"Toon {name}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
+        meta["subtitle"] = f"Toon {name.removesuffix('-nl')}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
 
 
 def parse_file(path):

@@ -1,6 +1,6 @@
 # Psalm 5 | Geef gehoor aan Mijn uitspraken
 toon: VIII.2
-alternatief: II.2 II.1 II.1-nl
+alternatief: II.2 II.1-nl
 pointering: palmer
 transpose: G
 
