@@ -43,7 +43,7 @@ transpose: G
     Hij vergat het geroep van de poveren niet.
 
 [14] Wees Mij genadig, o Heer: † zie Mijn vernedering door Mijn vijanden,
-    o U, die Mij opheft uit de poorten van de dood,
+    o U, Die Mij opheft uit de poorten van de dood,
 
 [15] zodat Ik al Uw lof zal verkondigen † in de poorten van de dochters van Sion;
     Ik zal Mij verheugen in Uw redding!
