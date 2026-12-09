@@ -40,6 +40,7 @@ UITSPRAAK = {
     "Iemeni": "Jemenie",
     "Moüses": "Mo-oesees",
     "Saoul": "Sa-oel",
+    "Iosef": "Jozef",
 }
 
 

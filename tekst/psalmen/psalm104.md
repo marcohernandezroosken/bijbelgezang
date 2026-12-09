@@ -55,7 +55,7 @@ transpose: G
     alle zekerheid van het brood verbrijzelde Hij.
 
 [17] Hij zond een mens uit voor Zijn aangezicht;
-    Jozef werd verkocht als slaaf.
+    Ioséf werd verkocht als slaaf.
 
 [18] Zij vernederden zijn voeten met boeien;
     zijn ziel ging door het ijzer.

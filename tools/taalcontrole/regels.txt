@@ -27,6 +27,7 @@ mijd: \bJakob\b => Iakób
 mijd: \bJezus\b => Iesóus
 mijd: \b(Mozes|Moÿzes)\b => Moüsés
 mijd: \bMaria\b => Mariám
+mijd: \bJozef\w* => Ioséf
 
 # --- vaste weergaven van Griekse woorden
 mijd: \b[Bb]eschermer\w* => Verdediger | ὑπερασπιστής
