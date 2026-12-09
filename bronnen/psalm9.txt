@@ -1,4 +1,4 @@
-# controle: b498d36ee34ddcfa
+# controle: dadb96c16802e875
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
@@ -46,7 +46,7 @@ transpose:     G
    Hij vergat het geroep van de |po|ve=ren |niet.
 
 14. Wees Mij genadig, o Heer: † zie Mijn vernedering |door |Mijn |vij=an|den,
-   o U, die Mij opheft uit de poorten |van |de |dood,
+   o U, Die Mij opheft uit de poorten |van |de |dood,
 
 15. zodat Ik al Uw lof zal verkondigen † in de poorten van de |doch|ters =van |Si|on;
    Ik zal Mij verheugen |in |Uw |red|ding!

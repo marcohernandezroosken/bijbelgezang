@@ -1,4 +1,4 @@
-# controle: 4659d4b688532e7d
+# controle: c9b70f0508709ed2
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -104,26 +104,26 @@ transpose:     G
 30. Want door U zal Ik verlost worden van de plaats van be|proe|ving,
    en door de Heer zal Ik over |een |muur |klim|men.
 
-31. Wat Mijn God betreft: Zijn wegen zijn onbevlekt;
+31. Wat Mijn God betreft: Zijn weg is onbevlekt;
    de orakelen van de Heer zijn beproefd |met |vuur;
-   Hij is een beschermer van allen die |op |Hem |ho|pen.
+   Hij is een Verdediger van allen die |op |Hem |ho|pen.
 
 32. Want wie is God behalve |de |Heer?
    En wie is God behalve |on|ze |God?
 
 33. God is het, Die Mij omgordt |met |kracht,
-   en Mijn wegen on|be|vlekt |maakt;
+   en Mijn weg on|be|vlekt |maakt;
 
 34. Die Mijn voeten toerust als die van |een |hert,
-   en Mij op de hoog|tes |doet |staan;
+   en Mij op de hoog|ten |doet |staan;
 
 35. Die Mijn handen leert om te |strij|den,
-   en pijlen in Mijn koker plaatst |voor |Mijn |ar|men.
+   en U heeft Mijn armen tot een bronzen |boog |ge|maakt.
 
 36. Ja, U heeft Mij de verdediging van Mijn redding ge|ge|ven,
    en Uw rechterhand heeft Mij |on|der|steund,
    en Uw tucht heeft Mij ten einde toe |her|steld,
-   en Uw tucht: zij is het |die |Mij |on|der=wijst.
+   en Uw tucht: zij is het die Mij zal |on|der|wij|zen.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
    zij de zegen |en |de |eer
