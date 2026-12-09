@@ -18,6 +18,8 @@ import sys
 import bijbel
 import psalmpoint as pp
 from reportlab.lib.pagesizes import A4
+from reportlab import rl_config
+rl_config.invariant = 1   # vaste datum in psalmen.pdf: geen loze wijzigingen per build
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "bronnen")
