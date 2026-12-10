@@ -280,7 +280,9 @@ psalm 11–14 blijft staan (de `-nk`-pagina's zijn daar automatisch opnieuw geze
 * **Te veel lettergrepen:** de noot **na** het accent wordt herhaald (`=`; op de pagina een **witte
   noot**). Staat er geen noot tussen twee accenten, dan wordt het accent zelf herhaald.
 * **Te weinig lettergrepen:** alleen de noten **na het laatste accent** mogen vervallen. Tussen het
-  eerste en het laatste accent valt nooit iets weg. Herhalen gaat vóór weglaten.
+  eerste en het laatste accent valt nooit iets weg. Herhalen gaat vóór weglaten. Uitzondering
+  (Marco 10 dec.): de **allerlaatste noot** mag ook vervallen als hij een accent is
+  (VII.7-mediatie: *met recht|VAAR|dig|heid*, de slot-E valt weg).
 * Keuze van de plaats (`plaats_nk` in `tools/palmer.py`): alle plaatsingen worden geprobeerd, de
   goedkoopste wint. Kosten: zie `KOST_ACCENT_NK`, `KOST_HERHAAL`, `KOST_WEG`, `KOST_KLEM_LOS` (een
   klemtoon op een noot zonder accent).

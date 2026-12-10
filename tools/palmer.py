@@ -372,6 +372,17 @@ def plaats_nk(soort, n, acc):
         if n - (L - first):
             marks[first] = "||" * (n - (L - first))
         return marks
+    best = _plaats_nk(soort, n, acc)
+    if len(acc) > 1 and acc[-1] == n - 1:              # the final note may go, even with an accent
+        kort = _plaats_nk(soort, n, acc[:-1], 1)       # (Marco 10 dec.: 'recht|vaardigheid'), only that one
+        if kort[0] < best[0]:
+            best = kort
+    return best[1]
+
+
+def _plaats_nk(soort, n, acc, weg=None):
+    """-> (cost, marks) for the accents acc; weg = exactly this many final notes dropped."""
+    L = len(soort)
     gaps = [acc[t + 1] - acc[t] - 1 for t in range(len(acc) - 1)]
     opties = []
 
@@ -389,6 +400,8 @@ def plaats_nk(soort, n, acc):
         c = sum(KOST_ACCENT_NK[soort[s_]] for s_ in pos)
         c += sum(KOST_HERHAAL.get(r, 4.0 + 10 * (r - 3)) for r in extra)
         c += KOST_VOOR_WEG * skip
+        if weg is not None and dropped != weg:
+            return 1e9
         if dropped:
             c += KOST_WEG + KOST_WEG_NOOT * (dropped - 1)
             if soort[pos[-1]] != "klem":
@@ -397,9 +410,11 @@ def plaats_nk(soort, n, acc):
         c += KOST_KLEM_LOS * sum(1 for i in on_note if i not in accset and soort[i] == "klem")
         return c
     if not opties:                                     # too few syllables for the accents
-        return plaats(list(range(L)), soort, n, acc[-1:], False, False)
+        m = plaats(list(range(L)), soort, n, acc[-1:], False, False)
+        return 50.0, m
     best = min(reversed(opties), key=kost)
-    return _zet_nk(L, n, acc, best)[0]
+    m = _zet_nk(L, n, acc, best)[0]
+    return kost(best), m
 
 
 def strip(text):
