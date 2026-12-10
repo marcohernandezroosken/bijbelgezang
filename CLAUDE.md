@@ -179,7 +179,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   Cursief (`.slur`) alleen voor een lettergreep met meer noten (slur/podatus), keuze Marco 7 dec.; de oude
   `.mov` (alle formulelettergrepen cursief) geldt alleen nog voor de PDF/oude notatie.
   **Instellingenmenu** (Marco 10 dec.): naast "Zing mee" alleen een tandwiel (`details.instel`); daarin Toonhoogte, Klank,
-  Tempo, Toon noten en Autoplay (`#autoplay`, weer zichtbaar), voor iedereen (ook buiten devmodus). Sluit bij klik ernaast/Esc.
+  Tempo, Toon noten, Autoplay (`#autoplay`, weer zichtbaar) en Weergave (licht/donker/auto; op de meezing-pagina niet meer onderaan, `site_footer(thema=False)`), voor iedereen (ook buiten devmodus). Sluit bij klik ernaast/Esc.
   **Weergave** op de meezing-pagina (Marco 7 dec.): alleen een schakelaar "Toon noten" (`#showNotes`, `bg_noten2`
   in localStorage), standaard AAN (Marco 9 dec.; was uit, nieuwe sleutel zodat iedereen opnieuw begint); uit = tekstweergave (`body.v-tekst`). Het menu "Meer", de Klemtonen-knop en Autoplay
   zijn weg (de autoplay-code in SING_JS blijft, maar zonder knop doet hij niets). In beide weergaven staat een rood

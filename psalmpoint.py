@@ -415,8 +415,12 @@ def load_modes(path):
         if name.endswith(("-nl", "-plechtig")) or m["ending"] == "-":
             continue
         modes[name + "-nk"] = dict(m, mediation=stijgend(m["mediation"], m["reciting note"]),
-                                   ending=stijgend(m["ending"], m["reciting note"]))
+                                   ending=m["ending"] if name in NK_PALMER_SLOT
+                                   else stijgend(m["ending"], m["reciting note"]))
     return modes
+
+
+NK_PALMER_SLOT = {"I.4"}      # '-nk' met Palmers accent in het slot (Marco 10 dec.: I.4 op noot 3, niet 4)
 
 
 def stijgend(formula, tenor):
@@ -2099,14 +2103,15 @@ document.addEventListener('change',function(e){if(e.target&&e.target.id==='showN
 if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeObserver(hl).observe(m);}})();</script>"""
 
 
-def site_footer():
-    """The licence notice + feedback link at the bottom of every page (also used by build.py)."""
+def site_footer(thema=True):
+    """The licence notice + feedback link at the bottom of every page (also used by build.py).
+    thema=False: the light/dark choice is in the settings menu (meezing-pagina, Marco 10 dec.)."""
     return ('<footer class="site-foot">'
             '<p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik '
             'onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, '
             'met naamsvermelding.</p>'
             '<p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p>'
-            + THEMA_KNOP +
+            + (THEMA_KNOP if thema else "") +
             '</footer>')
 
 
@@ -2223,6 +2228,8 @@ html.keuze-aan .keuze{display:flex}html.keuze-aan .tone.k{display:none}
  border-radius:.8em;box-shadow:0 8px 24px -10px rgba(0,0,0,.45);font-size:1rem;text-align:left}
 .instel-in label{font-size:.85em;color:var(--note)}
 .instel-in input[type=range]{accent-color:var(--accent)}
+.instel-thema{display:flex;align-items:center;gap:.7em;font-size:.85em;color:var(--note)}
+.instel-thema .thema{margin:0;font-size:1.15em}
 .devbadge{position:fixed;left:.5em;bottom:.5em;z-index:9;font:12px/1 sans-serif;padding:.35em .6em;border-radius:1em;border:1px solid var(--accent);color:var(--accent);background:var(--paper);text-decoration:none;opacity:.8}
 .sing .tempo input{vertical-align:middle;margin-left:.3em}
 .playbtn .ic{width:.8em;height:.8em;fill:currentColor;vertical-align:-.05em;margin-right:.45em}
@@ -2629,6 +2636,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '<span class="sw" aria-hidden="true"></span>Toon noten</label>'
                 '<label class="toggle"><input id="autoplay" type="checkbox" role="switch">'
                 '<span class="sw" aria-hidden="true"></span>Autoplay: volgend gezang</label>'
+                '<div class="instel-thema"><span>Weergave</span>' + THEMA_KNOP + '</div>'
                 '</div></details></div>')
     if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
         body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')
@@ -2673,7 +2681,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     doc = (f'<!DOCTYPE html>\n<html lang="nl"{rec}><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title>{THEMA_HEAD}{keuze_head(keuze)}<style>{css}{THEMA_CSS}</style></head>'
-           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer()
+           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer(thema=False)
            + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')
     with open(out, "w", encoding="utf-8") as f:

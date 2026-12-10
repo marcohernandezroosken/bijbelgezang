@@ -275,7 +275,8 @@ psalm 11–14 blijft staan (de `-nk`-pagina's zijn daar automatisch opnieuw geze
   bij elke modus een `-nk`-vorm): een noot is een accent als hij hoger is dan de noot ervoor (de
   eerste noot: dan de reciteertoon), of als hij zelf een stijgende groep is (podatus). Bij een
   stijgende loop telt alleen de top. Voorbeelden: VII-mediatie `^FED^E`, VII.7 `^EDC^D`,
-  VIII.1 `B^CAG`, IV.4 `GA^BGE`, II.1 `EC^D`, I-mediatie `G^A`. Er zijn dus soms twee of drie
+  VIII.1 `B^CAG`, IV.4 `GA^BGE`, II.1 `EC^D`, I-mediatie `G^A`. Uitzondering: het slot van **I.4** houdt
+  Palmers accent op noot 3 (`GF^GA`, Marco 10 dec.; `NK_PALMER_SLOT` in psalmpoint.py). Er zijn dus soms twee of drie
   accenten, en niet altijd één onbeklemtoonde noot ertussen.
 * **Te veel lettergrepen:** de noot **na** het accent wordt herhaald (`=`; op de pagina een **witte
   noot**). Staat er geen noot tussen twee accenten, dan wordt het accent zelf herhaald.
