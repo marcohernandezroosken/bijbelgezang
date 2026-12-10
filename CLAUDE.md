@@ -145,6 +145,7 @@ VIII.1 (keuze Marco 6 dec. uit voorstellen; tonen nooit zelf doorvoeren, eerst v
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 **II.1-nl** (Marco 9 dec., POINTERING.md § 10): Nederlandse klemtoon in het slot van II.1 (bij G: F accent, D verplicht, E mag weg; eindklemtoon krijgt de E); standaard bij psalm 6, 24 en Zacharías psalmgewijs. III/VII-nl en de Byzantijnse tonen zijn teruggedraaid (branch `natuurlijke-klemtoon`). Psalm 12 (met de hand) en de plechtige vorm blijven Palmer.
+**`-nk`** (Marco 10 dec., POINTERING.md § 11): proef met het accent op de stijgende noten (`stijgend` in psalmpoint.py, `plaats_nk` in tools/palmer.py); build.py zet bij elke psalm/ode met `toon:` automatisch een extra devmodus-keuze `Toon <toon>-nk` (`psalm<N>-<toon>-nk.html`); herhaalde noten (`=`) zijn daar wit. Standaardpagina's en bronnen ongewijzigd.
 **Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Grenzen (6 dec.): kort woordje op het accent mag, hooguit één extra lettergreep per noot (POINTERING.md § 4.4). Alle bronnen behalve
 psalm 11–14 (pointering van de gebruiker, alleen suggesties) en Mariám/Zacharías (met de hand) zijn gezet met `tools/palmer.py`
 (`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). Daarnaast

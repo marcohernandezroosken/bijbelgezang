@@ -118,7 +118,11 @@ def melodieen(path, rel, meta, verses):
         psalm = (rel if pg == "standaard" else f"{base}-psalmgewijs{ext}", "Psalmgewijs", gm, gv)
         return [psalm, plecht] if pg == "standaard" else [(rel, "Plechtig", meta, verses), psalm]
     out.append((rel, f"Toon {toon}", meta, verses))
-    for alt in meta["alternatief"].replace(",", " ").split():
+    alts = meta["alternatief"].replace(",", " ").split()
+    nk = toon.removesuffix("-nl") + "-nk"              # proef Marco 10 dec.: accent op stijgende noten
+    if toon and nk not in alts:                        # (POINTERING.md § 11), bij elke psalm in devmodus
+        alts.append(nk)
+    for alt in alts:
         if alt != toon:
             am, av = variant(path, toon=alt)
             out.append((f"{base}-{alt}{ext}", f"Toon {alt}", am, av))
@@ -206,7 +210,8 @@ def build():
                "home": ("../index.html", "Bijbelse gezangen"),
                "read": read.get(rel)}
         src = os.path.join(SRC, (f"psalm{key}" if isinstance(key, int) else key) + ".txt")
-        mel = melodieen(src, rel, meta, verses) if (meta["alternatief"] or meta["psalmgewijs"]) else []
+        mel = melodieen(src, rel, meta, verses) if (meta["alternatief"] or meta["psalmgewijs"]
+                                                     or meta["toon"]) else []
         if len(mel) > 1:
             stem = os.path.splitext(os.path.basename(rel))[0]
             for r, _lab, m, v in mel:

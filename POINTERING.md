@@ -261,3 +261,26 @@ Een eerste voorstel voor II.1, III en VII stond kort live en is teruggedraaid (b
   alleen nodig bij twee accenten naast elkaar, bij II.1-nl niet gebruikt.
 * `tools/palmer.py` past deze regels (`toon_nl`, `REGEL_B`) alleen toe bij een modus die op
   `-nl` eindigt; alle andere tonen houden Palmers pointering.
+
+## 11. Proef: accent op de stijgende noten (`-nk`, Marco 10 december 2026)
+
+Marco vond bij psalm 9 (VII.7) dat Palmers accent niet natuurlijk voelt: de noot die **omhoog**
+gaat klinkt als de Nederlandse klemtoon, terwijl Palmer het accent op het dal legt (de derde noot
+van het slot). Daarom staat er bij **elke psalm en ode** (behalve de plechtige vorm) in devmodus
+een extra keuze **`Toon <toon>-nk`** (natuurlijke klemtoon), bv. `psalm9-VII.7-nk.html`.
+De standaardpagina's en de bronnen blijven ongewijzigd; ook de handmatige pointering van
+psalm 11–14 blijft staan (de `-nk`-pagina's zijn daar automatisch opnieuw gezet).
+
+* **Accenten** (`stijgend` in psalmpoint.py; `modi.txt` hoeft niet te veranderen, `load_modes` maakt
+  bij elke modus een `-nk`-vorm): een noot is een accent als hij hoger is dan de noot ervoor (de
+  eerste noot: dan de reciteertoon), of als hij zelf een stijgende groep is (podatus). Bij een
+  stijgende loop telt alleen de top. Voorbeelden: VII-mediatie `^FED^E`, VII.7 `^EDC^D`,
+  VIII.1 `B^CAG`, IV.4 `GA^BGE`, II.1 `EC^D`, I-mediatie `G^A`. Er zijn dus soms twee of drie
+  accenten, en niet altijd één onbeklemtoonde noot ertussen.
+* **Te veel lettergrepen:** de noot **na** het accent wordt herhaald (`=`; op de pagina een **witte
+  noot**). Staat er geen noot tussen twee accenten, dan wordt het accent zelf herhaald.
+* **Te weinig lettergrepen:** alleen de noten **na het laatste accent** mogen vervallen. Tussen het
+  eerste en het laatste accent valt nooit iets weg. Herhalen gaat vóór weglaten.
+* Keuze van de plaats (`plaats_nk` in `tools/palmer.py`): alle plaatsingen worden geprobeerd, de
+  goedkoopste wint. Kosten: zie `KOST_ACCENT_NK`, `KOST_HERHAAL`, `KOST_WEG`, `KOST_KLEM_LOS` (een
+  klemtoon op een noot zonder accent).

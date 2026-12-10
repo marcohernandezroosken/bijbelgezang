@@ -411,7 +411,28 @@ def load_modes(path):
                 raise ValueError(f"{path}:{ln}: expected 'modus intonatie reciteertoon "
                                  f"mediatie slot', got {line!r}")
             modes[parts[0]] = dict(zip(MODE_FIELDS, parts[1:]))
+    for name, m in list(modes.items()):            # '-nk': accent op stijgende noten (proef Marco 10 dec.)
+        if name.endswith(("-nl", "-plechtig")) or m["ending"] == "-":
+            continue
+        modes[name + "-nk"] = dict(m, mediation=stijgend(m["mediation"], m["reciting note"]),
+                                   ending=stijgend(m["ending"], m["reciting note"]))
     return modes
+
+
+def stijgend(formula, tenor):
+    """Proef '-nk' (Marco 10 dec. 2026, POINTERING.md § 11): de accenten ('^') niet op Palmers
+    komma's maar op de noten die omhoog gaan: hoger dan de noot ervoor (de eerste: dan de
+    reciteertoon), of een groep die in zichzelf stijgt (podatus). Bij een stijgende loop
+    (G A B) alleen de top. 'GAB^GE' (A) -> 'GA^BGE'; '^ED^CD' (D) -> '^EDC^D'."""
+    toks = INTRO_TOK.findall(formula)
+    ns = parse_notes(formula, tenor)
+    acc, prev = [], 0
+    for i, n in enumerate(ns):
+        if n[0] > prev or max(n) > n[0]:
+            acc.append(i)
+        prev = n[-1]
+    acc = [i for i in acc if not (i + 1 in acc and ns[i + 1][0] > ns[i][-1])]
+    return "".join(("^" if i in acc else "") + t.lstrip("^") for i, t in enumerate(toks))
 
 
 def modes_file(src):
@@ -444,7 +465,7 @@ def apply_mode(meta, src):
         meta["intonation"], meta["mediation"] = sol["intonation"], sol["mediation"]
         meta["intonation_each_verse"] = "ja"
     if not meta["subtitle"]:
-        meta["subtitle"] = f"Toon {name.removesuffix('-nl')}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
+        meta["subtitle"] = f"Toon {name.removesuffix('-nk').removesuffix('-nl')}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
 
 
 def parse_file(path):
@@ -580,6 +601,11 @@ class Acc(str):
     stressed syllable of the cadence. Printed bold (PDF and website)."""
 
 
+class Dup(list):
+    """A note sung again on the next syllable ('=' in the source). Drawn as an open (white)
+    notehead on the '-nk' pages (proef Marco 10 dec.)."""
+
+
 class Mov(str):
     """A syllable of the intonation, mediation or ending that is not an accent
     (also one on '=' or on the reciting tone). Printed italic."""
@@ -634,7 +660,7 @@ def build_words(text, notes, intro, ln, raw=False, acc=(), strict=False):
             if sep == "=":
                 if prev is None:
                     raise ValueError(f"line {ln}: '=' needs a note before it")
-                assign[pos] = [prev[-1]]
+                assign[pos] = Dup([prev[-1]])
                 dups.add(pos)
                 continue
             if sep == "°":                             # Palmer's open note: the first pitch
@@ -1634,7 +1660,10 @@ def html_neume(neume, st):
                          f'stroke="var(--note)" stroke-width="{LINE_W_LIJN if st.get("lijn") else LINE_W}"/>')
         elif sh[0] == "head":
             cx, cy = sh[1], -sh[2]
-            inner.append(f'<ellipse cx="{cx:.3f}" cy="{cy:g}" rx="{LONG}" ry="{SHORT}" '
+            wit = ' style="fill:var(--paper);stroke:var(--note);stroke-width:.32"' \
+                if st.get("wit") and isinstance(neume, Dup) else ""
+            rx, ry = (LONG, SHORT) if not wit else (round(LONG - .16, 3), round(SHORT - .16, 3))
+            inner.append(f'<ellipse cx="{cx:.3f}" cy="{cy:g}" rx="{rx}" ry="{ry}"{wit} '
                          f'transform="rotate({-TILT:g} {cx:.3f} {cy:g})"/>')
         else:
             (a, b), (c1, d1), (c2, d2), (e, f) = slur_points(sh)
@@ -1904,7 +1933,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                 toks.append(("o", add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),
                                       ("syl acc" if isinstance(s, Acc) else "syl")
                                       + (" slur" if len(rn) > 1 else ""), 1)
-                             + html_syllable(s, list(rn), st) + "</span>"))
+                             + html_syllable(s, rn if isinstance(rn, Dup) else list(rn), st) + "</span>"))
             else:
                 for sub in syllabify(s):
                     b = syllable_beats(sub)
@@ -2473,7 +2502,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     nav: previous / next song (see nav_html), shown above and below the psalm."""
     import json
     st = {"mode": mode, "on_line": effective_on_line(meta), "step": step_pt / size,
-          "gap_a": -0.04, "gap_b": 0.02}
+          "gap_a": -0.04, "gap_b": 0.02,
+          "wit": (meta["toon"] or "").strip().endswith("-nk")}   # '=' as an open note (proef '-nk')
     u = st["step"]
     up = down = 0.0
     if NOTATIE_LIJN and mode != "numbers":

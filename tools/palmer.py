@@ -302,6 +302,106 @@ def slot_ii1_nl(soorten):
     return marks
 
 
+# Proef '-nk' (Marco 10 dec. 2026, POINTERING.md § 11): de accenten op de stijgende noten
+# (psalmpoint.stijgend). Tussen twee accenten valt nooit een noot weg: extra lettergrepen worden
+# op de noot na het accent herhaald ('=', wit getekend; zonder noot ertussen: het accent zelf).
+# Alleen de noten na het laatste accent mogen vervallen. Herhalen gaat vóór weglaten.
+KOST_WEG = 1.5                                         # first dropped final note ...
+KOST_WEG_NOOT = 0.5                                    # ... and each one more
+KOST_KLEM_LOS = 0.8                                    # a stressed syllable on an unaccented formula note
+# a rising note is heard as a stress: a weak word there is worse than with Palmer's accent;
+# repeating a note is cheaper (Marco: herhalen gaat makkelijker dan weglaten)
+KOST_ACCENT_NK = {"klem": 0.0, "zwak": 1.5, "neven": 1.2, "eind": 2.5, "midden": 3.0, "voorvoegsel": 5.0}
+KOST_HERHAAL = {0: 0.0, 1: 0.6, 2: 1.8, 3: 4.0}         # extra syllables on one repeated note
+KOST_VOOR_WEG = 4.0                                    # a preparatory note left out (line too short)
+
+
+def _zet_nk(L, n, acc, pos):
+    """Marks for accents acc[i] on syllables pos[i]. -> (marks, extras, skipped, dropped)."""
+    marks, extra = {}, []
+    a0, s0 = acc[0], pos[0]
+    have = min(a0, s0)
+    skip = a0 - have
+    for i in range(s0 - have, s0 + 1):
+        marks[i] = "|"
+    if skip:
+        marks[s0 - have] = "||" * skip + ("" if have else "")
+    on_note = {}                                       # syllable -> formula note index
+    for j in range(have):
+        on_note[s0 - have + j] = a0 - have + j
+    on_note[s0] = a0
+
+    def run(si, a, k, g):                              # k notes after note a on g syllables
+        r = g - k
+        i = si
+        if k == 0:
+            for _ in range(r):
+                marks[i] = "="; on_note[i] = a; i += 1
+        else:
+            marks[i] = "|"; on_note[i] = a + 1; i += 1
+            for _ in range(r):
+                marks[i] = "="; on_note[i] = a + 1; i += 1
+            for q in range(k - 1):
+                marks[i] = "|"; on_note[i] = a + 2 + q; i += 1
+        if r:
+            extra.append(r)
+    for t in range(len(acc) - 1):
+        k, g = acc[t + 1] - acc[t] - 1, pos[t + 1] - pos[t] - 1
+        run(pos[t] + 1, acc[t], k, g)
+        marks[pos[t + 1]] = "|"
+        on_note[pos[t + 1]] = acc[t + 1]
+    al, sl = acc[-1], pos[-1]
+    k, m = n - 1 - al, L - 1 - sl
+    dropped = 0
+    if m >= k:
+        run(sl + 1, al, k, m)
+    else:
+        for q in range(m):
+            marks[sl + 1 + q] = "|"; on_note[sl + 1 + q] = al + 1 + q
+        dropped = k - m
+    return marks, extra, skip, dropped, on_note
+
+
+def plaats_nk(soort, n, acc):
+    L = len(soort)
+    if L == 0 or n == 0:
+        return {}
+    if not acc:                                        # no rising note (IV.6): last syllables
+        first = max(0, L - n)
+        marks = {i: "|" for i in range(first, L)}
+        if n - (L - first):
+            marks[first] = "||" * (n - (L - first))
+        return marks
+    gaps = [acc[t + 1] - acc[t] - 1 for t in range(len(acc) - 1)]
+    opties = []
+
+    def rec(t, prev, cur):
+        if t == len(acc):
+            opties.append(tuple(cur))
+            return
+        lo = 0 if t == 0 else prev + gaps[t - 1] + 1
+        for s_ in range(lo, L):
+            rec(t + 1, s_, cur + [s_])
+    rec(0, None, [])
+
+    def kost(pos):
+        marks, extra, skip, dropped, on_note = _zet_nk(L, n, acc, pos)
+        c = sum(KOST_ACCENT_NK[soort[s_]] for s_ in pos)
+        c += sum(KOST_HERHAAL.get(r, 4.0 + 10 * (r - 3)) for r in extra)
+        c += KOST_VOOR_WEG * skip
+        if dropped:
+            c += KOST_WEG + KOST_WEG_NOOT * (dropped - 1)
+            if soort[pos[-1]] != "klem":
+                c += 3.0
+        accset = set(pos)
+        c += KOST_KLEM_LOS * sum(1 for i in on_note if i not in accset and soort[i] == "klem")
+        return c
+    if not opties:                                     # too few syllables for the accents
+        return plaats(list(range(L)), soort, n, acc[-1:], False, False)
+    best = min(reversed(opties), key=kost)
+    return _zet_nk(L, n, acc, best)[0]
+
+
 def strip(text):
     return re.sub(r"(?:\|\|)+\^?|\|\^?|=|°|/", "", text)
 
@@ -353,8 +453,12 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
     intro_syl = set(allsyl[:intro_n])
     flat = [(ti, j, soort(sy, k, j)) for (ti, pre, sy, post, k) in words if segs[ti] == last
             for j in range(len(sy)) if (ti, j) not in intro_syl]
-    marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent,
-                   pp.parse_notes(formula, meta["tenor"]))
+    if toon.endswith("-nk"):
+        marks = plaats_nk([x[2] for x in flat], n, sorted(acc))
+        plaats.pos = None
+    else:
+        marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent,
+                       pp.parse_notes(formula, meta["tenor"]))
     # '-nl'-vormen (keuze Marco 9 dec.): Palmers noten, het (laatste) accent een noot naar voren,
     # op de hogere noot vóór Palmers dal (II.1 slot ^ECD, III-mediatie ^D^CBC, VII-mediatie ^F^EDE,
     # VII.7 slot ^E^DCD). De noot na het accent (de dalnoot) is verplicht, alleen de laatste mag
