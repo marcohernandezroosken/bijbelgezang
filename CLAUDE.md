@@ -178,6 +178,8 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`, in alle weergaven).
   Cursief (`.slur`) alleen voor een lettergreep met meer noten (slur/podatus), keuze Marco 7 dec.; de oude
   `.mov` (alle formulelettergrepen cursief) geldt alleen nog voor de PDF/oude notatie.
+  **Instellingenmenu** (Marco 10 dec.): naast "Zing mee" alleen een tandwiel (`details.instel`); daarin Toonhoogte, Klank,
+  Tempo, Toon noten en Autoplay (`#autoplay`, weer zichtbaar), voor iedereen (ook buiten devmodus). Sluit bij klik ernaast/Esc.
   **Weergave** op de meezing-pagina (Marco 7 dec.): alleen een schakelaar "Toon noten" (`#showNotes`, `bg_noten2`
   in localStorage), standaard AAN (Marco 9 dec.; was uit, nieuwe sleutel zodat iedereen opnieuw begint); uit = tekstweergave (`body.v-tekst`). Het menu "Meer", de Klemtonen-knop en Autoplay
   zijn weg (de autoplay-code in SING_JS blijft, maar zonder knop doet hij niets). In beide weergaven staat een rood
@@ -207,7 +209,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   auto-scroll alleen als de oplichtende regel buiten beeld is (gecentreerd), en niet binnen 8 s nadat de
   gebruiker zelf scrolde (`userScroll`: wheel/touchmove/pijltjes), anders trekt de pagina terug en schokt hij.
 - **Klank** (`#instrSel`, `bg_instr`, Marco 8 dec.; `INSTR_JS` = `window.BG_INSTR` in psalmpoint.py, vóór SING_JS in de
-  pagina): **standaard Ney** (Marco 9 dec.; was Lier) en de keuzelijst alleen in devmodus (Marco 8 dec.; zie hieronder). Orgel (zacht) = de oorspronkelijke sinus+boventonen (zonder nagalm), Piano (boventonen die elk
+  pagina): **standaard Ney** (Marco 9 dec.; was Lier); de keuzelijst staat sinds 10 dec. voor iedereen in het instellingenmenu. Orgel (zacht) = de oorspronkelijke sinus+boventonen (zonder nagalm), Piano (boventonen die elk
   uitsterven + hamertje), Koor (aah; zaagtanden door formantfilters, vibrato, vierde stem octaaf lager), Lier, Kanun en Oud
   (Karplus-Strong-snaar, verval via `t60`, stemming exact via playbackRate), Ney (fluit + adem). Alles zonder
   geluidsbestanden; alle klanken behalve orgel krijgen een kleine kerknagalm (ConvolverNode). Snaren en piano
@@ -218,7 +220,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Devmodus** (Marco 8 dec.; `DEV_HEAD`, achter `THEMA_HEAD`, dus op elke pagina): `?dev=aan` (of `?keuze=aan`) achter
   een willekeurige URL zet hem aan, onthouden in `bg_keuze_aan`, zodat hij blijft staan tijdens het browsen; `?dev=uit` of het
   knopje "dev ×" linksonder zet hem uit. In devmodus (`html.dev`): klankkeuze (`.sing .instr`) en moduskeuzeknop zichtbaar;
-  buiten devmodus klinkt altijd de ney, ook als `bg_instr` iets anders bewaart.
+  de klankkeuze staat sinds 10 dec. voor iedereen in het instellingenmenu.
 - **Autoplay** (`#autoplay`, `bg_autoplay`, standaard uit): aan het eind wordt het volgende gezang
   (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
   uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren

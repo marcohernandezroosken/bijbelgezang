@@ -2211,7 +2211,18 @@ html.keuze-aan .keuze{display:flex}html.keuze-aan .tone.k{display:none}
  flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper)}
 .sing.on{position:sticky;box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
 .sing .tempo{font-size:.8em;color:var(--note)}
-.sing .instr{display:none}html.dev .sing .instr{display:inline-block}
+.instel{position:relative}
+.instel summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;width:2.3em;height:2.3em;
+ border-radius:50%;color:var(--accent);border:1px solid rgba(var(--accent-rgb),.45);user-select:none;-webkit-tap-highlight-color:transparent}
+.instel summary::-webkit-details-marker{display:none}
+.instel summary svg{width:1.25em;height:1.25em;fill:currentColor;transition:transform .25s}
+.instel[open] summary{background:rgba(var(--accent-rgb),.12)}
+.instel[open] summary svg{transform:rotate(60deg)}
+.instel-in{position:absolute;top:calc(100% + .5em);right:-.5em;z-index:8;display:flex;flex-direction:column;align-items:flex-start;
+ gap:.85em;min-width:15em;padding:1em 1.1em;background:var(--paper);border:1px solid rgba(var(--accent-rgb),.3);
+ border-radius:.8em;box-shadow:0 8px 24px -10px rgba(0,0,0,.45);font-size:1rem;text-align:left}
+.instel-in label{font-size:.85em;color:var(--note)}
+.instel-in input[type=range]{accent-color:var(--accent)}
 .devbadge{position:fixed;left:.5em;bottom:.5em;z-index:9;font:12px/1 sans-serif;padding:.35em .6em;border-radius:1em;border:1px solid var(--accent);color:var(--accent);background:var(--paper);text-decoration:none;opacity:.8}
 .sing .tempo input{vertical-align:middle;margin-left:.3em}
 .playbtn .ic{width:.8em;height:.8em;fill:currentColor;vertical-align:-.05em;margin-right:.45em}
@@ -2399,8 +2410,8 @@ SING_JS = """(function(){
   if(r.top<toppad || r.bottom>h-24) node.scrollIntoView({block:"center"}); }
  function litNow(el){ if(el===lastEl) return; clearLit();
   if(el>=0&&els[el]){ els[el].classList.add("lit"); ensureVisible(els[el]); } lastEl=el; }
- var isel=document.getElementById("instrSel"), INS="ney";       // klank: ney (Marco 9 dec.; was lier); keuze alleen in devmodus
- if(document.documentElement.classList.contains("dev")){ try{ var i0=localStorage.getItem("bg_instr"); if(i0 && BG_INSTR.has(i0)) INS=i0; }catch(e){} }
+ var isel=document.getElementById("instrSel"), INS="ney";       // klank: standaard ney (Marco 9 dec.); keuze in het instellingenmenu
+ try{ var i0=localStorage.getItem("bg_instr"); if(i0 && BG_INSTR.has(i0)) INS=i0; }catch(e){}   // keuze voor iedereen (Marco 10 dec.)
  if(isel) isel.value=INS;
  function tone(t,f,dur,vel){ BG_INSTR.play(ac,INS,t,f,dur,vel,voices); }
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
@@ -2470,6 +2481,9 @@ SING_JS = """(function(){
   }).catch(function(){ location.href=href; }); }
  if(!window.__bgPop){ window.__bgPop=true;                   // terug-knop na autoplay: echte pagina
   window.addEventListener("popstate", function(){ location.reload(); }); }
+ (function(){ var d=document.querySelector(".instel"); if(!d) return;          // instellingenmenu: sluit bij een klik ernaast of Esc
+  document.addEventListener("click",function(e){ if(d.open && !d.contains(e.target)) d.open=false; });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") d.open=false; }); })();
  var notesChk=document.getElementById("showNotes");          // "Toon noten": aan = noten (standaard, Marco 9 dec.), uit = tekst
  function setView(v){ document.body.classList.remove("v-noten","v-klem","v-tekst");
    document.body.classList.add("v-"+v); if(notesChk) notesChk.checked=(v==="noten"); }
@@ -2596,6 +2610,10 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     options, base_m = transpose_options(meta)
     body.append('<div class="sing">'
                 '<button id="singBtn" class="playbtn"><svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>Zing mee</button>'
+                # alle instellingen in een menu achter het tandwiel, alleen de speelknop in beeld (Marco 10 dec.)
+                '<details class="instel"><summary aria-label="Instellingen" title="Instellingen">'
+                '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>'
+                '</summary><div class="instel-in">'
                 f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
                 '<label class="trsel instr">Klank <select id="instrSel">'
                 '<option value="ney">Ney (fluit)</option><option value="lier">Lier</option><option value="orgel">Orgel (zacht)</option><option value="piano">Piano</option>'
@@ -2608,7 +2626,10 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 + '</datalist>'
                 '<output id="tempoVal">4 / 7</output></label>'
                 '<label class="toggle"><input id="showNotes" type="checkbox" role="switch" checked>'   # standaard aan (Marco 9 dec.; was uit)
-                '<span class="sw" aria-hidden="true"></span>Toon noten</label></div>')
+                '<span class="sw" aria-hidden="true"></span>Toon noten</label>'
+                '<label class="toggle"><input id="autoplay" type="checkbox" role="switch">'
+                '<span class="sw" aria-hidden="true"></span>Autoplay: volgend gezang</label>'
+                '</div></details></div>')
     if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
         body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')
     if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein
