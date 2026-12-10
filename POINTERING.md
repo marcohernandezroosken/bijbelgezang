@@ -283,6 +283,10 @@ psalm 11–14 blijft staan (de `-nk`-pagina's zijn daar automatisch opnieuw geze
   eerste en het laatste accent valt nooit iets weg. Herhalen gaat vóór weglaten. Uitzondering
   (Marco 10 dec.): de **allerlaatste noot** mag ook vervallen als hij een accent is
   (VII.7-mediatie: *met recht|VAAR|dig|heid*, de slot-E valt weg).
+* **Notenbalk bovenaan** (Marco 10 dec.; `nk_marks` in psalmpoint.py): een noot die herhaald mag
+  worden is **hol** (halve noot, klinkt in het voorbeeld gewoon één tel); een noot die mag vervallen
+  staat **tussen haakjes** (OSMD tekent geen haakjes bij nootkoppen: `osmd_fragment` voegt ze na het
+  tekenen toe). Alle andere noten zijn kwartnoten, ook de slotnoot.
 * Keuze van de plaats (`plaats_nk` in `tools/palmer.py`): alle plaatsingen worden geprobeerd, de
   goedkoopste wint. Kosten: zie `KOST_ACCENT_NK`, `KOST_HERHAAL`, `KOST_WEG`, `KOST_KLEM_LOS` (een
   klemtoon op een noot zonder accent).

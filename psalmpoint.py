@@ -969,6 +969,25 @@ def music_svg(rows, ls=10.0):
 
 
 # --- engraved version via music21 + showscore / OSMD (used for the HTML page) ----
+def nk_marks(n, acc):
+    """'-nk' (POINTERING.md § 11): {note index: {'wit', 'weg'}}. 'wit' = may be repeated: the
+    note after each accent (the accent itself when the next note is an accent or there is none);
+    'weg' = may fall away: the notes after the last accent, and the final note when it is an
+    accent (not the only one)."""
+    acc = sorted(acc)
+    out = {}
+    if not acc:
+        return out
+    for a in acc:
+        d = a + 1 if a + 1 < n and a + 1 not in acc else a
+        out.setdefault(d, set()).add("wit")
+    for i in range(acc[-1] + 1, n):
+        out.setdefault(i, set()).add("weg")
+    if len(acc) > 1 and acc[-1] == n - 1:
+        out.setdefault(n - 1, set()).add("weg")
+    return out
+
+
 def formula_sequence(meta, verses):
     """The tone formula as a list of measures (one per section, for the dividers).
     Each measure is a list of events: ('n', step, beats) a note, ('r', beats) a rest,
@@ -984,19 +1003,25 @@ def formula_sequence(meta, verses):
     def plain(neumes):
         return [("n", ne[0], 1) if len(ne) == 1 else ("p", ne, [1] * len(ne)) for ne in neumes]
 
+    nk = (meta["toon"] or "").strip().endswith("-nk")
+
     def cadence(neumes, acc=()):
         """The last note of the line is lengthened to a half note (two beats), then a
-        half rest (two quarter-rests / a breath). A 4th item True = accented (^)."""
+        half rest (two quarter-rests / a breath). A 4th item True = accented (^).
+        '-nk' (Marco 10 dec.): all quarter notes; a 5th item = {'wit'} for a note that may be
+        repeated (drawn hollow) and/or {'weg'} for one that may fall away (in brackets)."""
         evs = []
+        mk = nk_marks(len(neumes), acc) if nk else {}
         for k, g in enumerate(neumes):
-            last = (k == len(neumes) - 1)
-            if len(g) == 1:
-                evs.append(("n", g[0], 2 if last else 1, k in acc))
+            last = (k == len(neumes) - 1) and not nk
+            wit = 2 if "wit" in mk.get(k, ()) else 1        # '-nk': a note that may be repeated is
+            if len(g) == 1:                                 # a half note: drawn hollow
+                evs.append(("n", g[0], 2 if last else wit, k in acc, mk.get(k, set())))
             else:                                 # podatus/clivis: last note lengthened if final
-                qls = [1] * len(g)
+                qls = [wit] * len(g)
                 if last:
                     qls[-1] = 2
-                evs.append(("p", g, qls, k in acc))
+                evs.append(("p", g, qls, k in acc, mk.get(k, set())))
         evs.append(("r", 2))
         return evs
 
@@ -1116,6 +1141,22 @@ def osmd_fragment(meta, verses):
              "var w=+r.getAttribute('width'),h=+r.getAttribute('height'),y=+r.getAttribute('y');"
              "if(w<=1.6&&h>20){var nh=h*0.5;r.setAttribute('y',(y+(h-nh)/2).toFixed(2));"
              "r.setAttribute('height',nh.toFixed(2));}});})();")
+    weg, k = [], 0                                         # '-nk': brackets around the notes that
+    for events in formula_sequence(meta, verses):          # may fall away (OSMD draws no notehead
+        for ev in events:                                  # parentheses: added after rendering,
+            cnt = len(ev[1]) if ev[0] == "p" else 1        # by the order of the stave notes)
+            if len(ev) > 4 and "weg" in ev[4]:
+                weg.extend(range(k, k + cnt))
+            k += cnt
+    if weg:
+        after += ("(function(){var s=document.getElementById('tone-staff').querySelector('svg');"
+                  f"if(!s)return;var w={json.dumps(weg)},ns=s.querySelectorAll('.vf-stavenote');"
+                  "w.forEach(function(i){var g=ns[i];if(!g)return;var h=g.querySelector('.vf-notehead')||g,"
+                  "b=h.getBBox(),f=b.height*1.25;['(',')'].forEach(function(c,j){"
+                  "var t=document.createElementNS('http://www.w3.org/2000/svg','text');t.textContent=c;"
+                  "t.setAttribute('x',(j?b.x+b.width+f*.08:b.x-f*.38).toFixed(2));"
+                  "t.setAttribute('y',(b.y+b.height/2+f*.33).toFixed(2));t.setAttribute('font-size',f.toFixed(2));"
+                  "t.setAttribute('fill','#49494b');t.setAttribute('font-family','serif');g.appendChild(t);});});})();")
     loader = loader.replace("openSheetMusicDisplay.render();",
                             before + "openSheetMusicDisplay.render();" + after)
     opts = {"autoResize": False, "backend": "svg", "drawTitle": False, "drawPartNames": False,
@@ -1135,11 +1176,11 @@ def audio_notes(meta, verses):
         for ev in events:
             if ev[0] == "r":
                 out.append([None, ev[1]])
-            elif ev[0] == "n":
-                out.append([step_to_midi(meta, ev[1]), ev[2]])
+            elif ev[0] == "n":                             # ('-nk': a hollow note still sounds one beat)
+                out.append([step_to_midi(meta, ev[1]), 1 if "wit" in (ev[4:5] or [()])[0] else ev[2]])
             else:
                 for s, q in zip(ev[1], ev[2]):
-                    out.append([step_to_midi(meta, s), q])
+                    out.append([step_to_midi(meta, s), 1 if "wit" in (ev[4:5] or [()])[0] else q])
     return out
 
 
