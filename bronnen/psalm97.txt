@@ -1,11 +1,11 @@
-# controle: 9ab2a93a06e8f8d1
+# controle: a613cd2dd299069b
 # GEGENEREERD uit tekst/psalmen/psalm097.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm097.md, niet dit bestand
 label:         Psalm
 chapter:       97 (98)
 psalmtitle:    Een psalm van Dauíd.
 heading:       Zing een nieuw lied voor de Heer
-toon:          I.4
-alternatief:   VI
+toon:          VI
+alternatief:   I.4
 pointering:    palmer
 transpose:     G
 

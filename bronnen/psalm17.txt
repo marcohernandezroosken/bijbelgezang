@@ -1,11 +1,11 @@
-# controle: 8d71eb02f3c8c77b
+# controle: 5633605fd98c9cd5
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
 psalmtitle:    Ten einde toe; van de knecht van de Heer, Dauíd; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saóul, en hij zei:
 heading:       Ik zal U liefhebben, o Heer, Mijn Kracht
-toon:          I.2
-alternatief:   V.2
+toon:          V.2
+alternatief:   I.2
 pointering:    palmer
 transpose:     G
 
@@ -13,57 +13,57 @@ transpose:     G
 3. De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
 
    Mijn God is Mijn Helper en Ik zal op Hem |ho|pen;
-   Mijn Verdediger, de Hoorn van Mijn redding en Mijn |On|der|steu|ner.
+   Mijn Verdediger, de Hoorn van Mijn redding en |Mijn |On=der|steu|ner.
 
-4. Ik zal de Heer aanroepen met lof|prij|zing,
+4. Ik zal de Heer aanroepen met |lof|prij=zing,
    en Hij zal Mij redden |van |Mijn |vij|an=den.
 
-5. Barensnoden van de dood omring|den |Mij,
+5. Barensnoden van de dood om|ring|den =Mij,
    en bergstromen van wetteloosheid ver|ont|rust|ten |Mij;
 
 6. barensnoden van Hades omsingel|den |Mij;
-   strikken van de dood ach|ter|haal|den |Mij,
+   strikken van de dood |ach|ter|haal|den =Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
    en Ik riep uit |tot |Mijn |God.
-   Hij luisterde naar Mijn stem vanuit Zijn heilig hei|lig|dom,
+   Hij luisterde naar Mijn stem vanuit Zijn heilig |hei|lig=dom,
    en Mijn uitroep voor Hem drong tot |in |Zijn |o|ren,
 
 8. en het land wankelde en begon te beven,
-   en de fundamenten van bergen werden verontrust en wan|kel|den
-   omdat God toor|nig |op |hen |was.
+   en de fundamenten van bergen werden verontrust en |wan|kel=den
+   omdat God |toor|nig =op |hen |was.
 
 9. Er steeg rook op in Zijn toorn
-   en er laaide vuur op van Zijn aan|ge|zicht;
+   en er laaide vuur op van Zijn |aan|ge=zicht;
    kolen werden door Hem |aan|ge|sto|ken,
 
-10. en Hij boog de hemel en daal|de |neer,
-   en schemering was on|der |Zijn |voe|ten,
+10. en Hij boog de hemel en daalde |neer,
+   en schemering was |on|der =Zijn |voe|ten,
 
-11. en Hij besteeg de Cherubin |en |vloog;
+11. en Hij besteeg de Cherubin en |vloog;
    Hij vloog op de vleugels |van |de |wind,
 
 12. en Hij stelde de duisternis tot Zijn ver|ber|ging,
-   Zijn tent rondom Hem was duister water in wol|ken |van |lucht.
+   Zijn tent rondom Hem was duister water in |wol|ken |van |lucht.
 
-13. Vanuit de helderheid voor Zijn aangezicht gingen de wol|ken |door;
-   hagel en vlam|men|de |ko|len,
+13. Vanuit de helderheid voor Zijn aangezicht gingen de |wol|ken =door;
+   hagel en |vlam|men=de |ko|len,
 
 14. en de Heer donderde uit de |he|mel,
    en de Allerhoogste ver|hief |Zijn |stem,
 
-15. en Hij stuurde Zijn pijlen uit en verstrooi|de |hen,
+15. en Hij stuurde Zijn pijlen uit en ver|strooi|de =hen,
    en Hij vermenigvuldigde bliksem en verontrustte |hen |te|za|men,
 
 16. en de waterbronnen werden |zicht|baar,
-   en de fundamenten van het rijk wer|den |ge|o|pen=baard,
-   vanwege Uw bestraffing, |o |Heer;
+   en de fundamenten van het rijk |wer|den =ge|o|pen=baard,
+   vanwege Uw bestraffing, o |Heer;
    vanwege het ademen van de Geest |van |Uw |toorn.
 
 17. Hij zond boden uit van de hoogte en nam |Mij |op;
    Hij nam Mij tot Zich uit |ve|le |wa|te=ren.
 
-18. Hij verloste Mij van Mijn machtige vij|an|den,
+18. Hij verloste Mij van Mijn machtige |vij|an=den,
    en van degenen die Mij haatten, omdat zij te standvastig |voor |Mij |wa|ren.
 
 19. Zij achterhaalden Mij op de dag van Mijn mishan|de|ling,
@@ -71,13 +71,13 @@ transpose:     G
 
 20. en Hij leidde Mij uit naar de brede |plaat|sen;
    Hij verloste Mij omdat Ik |Hem |be|haag|de;
-   Hij verloste Mij van Mijn machtige vij|an|den,
+   Hij verloste Mij van Mijn machtige |vij|an=den,
    en van |wie |Mij |haat|ten.
 
-21. En de Heer vergold Mij naar Mijn rechtvaar|dig|heid;
-   ja, naar de reinheid van Mijn handen |ver|gold |Hij |Mij,
+21. En de Heer vergold Mij naar Mijn recht|vaar|dig=heid;
+   ja, naar de reinheid van Mijn |han|den =ver|gold |Hij =Mij,
 
-22. want Ik heb de wegen van de Heer |be|waakt,
+22. want Ik heb de wegen van de Heer be|waakt,
    en Ik ben niet oneerbiedig afgeweken |van |Mijn |God;
 
 23. want al Zijn oordelen zijn |voor |Mij,
@@ -86,53 +86,53 @@ transpose:     G
 24. En Ik zal onbevlekt zijn |bij |Hem,
    en zal Mij behoeden voor Mijn |wet|te|loos|heid.
 
-25. En de Heer zal Mij vergelden naar Mijn rechtvaar|dig|heid,
+25. En de Heer zal Mij vergelden naar Mijn recht|vaar|dig=heid,
    en naar de reinheid van Mijn handen |voor |Zijn |o|gen.
 
 26. Tegen de vromen zal Ik |vroom |zijn,
    en tegen de schuldelozen zal Ik |schul|de|loos |zijn;
 
-27. tegen de uitverkorenen zal Ik uitverko|ren |zijn,
+27. tegen de uitverkorenen zal Ik uitver|ko|ren =zijn,
    en tegen de krommen |zal |Ik |krom |zijn,
 
 28. want U zult het nederige volk |red|den,
    en de ogen van de hoogmoedigen heeft |U |ver|ne|derd.
 
-29. Want U zult Mijn lamp verlichten, o Heer |Mijn |God;
+29. Want U zult Mijn lamp verlichten, o Heer Mijn |God;
    U zult Mijn duister|nis |ver|lich|ten.
 
 30. Want door U zal Ik verlost worden van de plaats van be|proe|ving,
    en door de Heer zal Ik over |een |muur |klim|men.
 
 31. Wat Mijn God betreft: Zijn weg is onbevlekt;
-   de orakelen van de Heer zijn beproefd |met |vuur;
+   de orakelen van de Heer zijn beproefd met |vuur;
    Hij is een Verdediger van allen die |op |Hem |ho|pen.
 
-32. Want wie is God behalve |de |Heer?
+32. Want wie is God behalve de |Heer?
    En wie is God behalve |on|ze |God?
 
-33. God is het, Die Mij omgordt |met |kracht,
-   en Mijn weg on|be|vlekt |maakt;
+33. God is het, Die Mij omgordt met |kracht,
+   en Mijn |weg |on=be|vlekt |maakt;
 
-34. Die Mijn voeten toerust als die van |een |hert,
-   en Mij op de hoog|ten |doet |staan;
+34. Die Mijn voeten toerust als die van een |hert,
+   en Mij op de |hoog|ten |doet |staan;
 
 35. Die Mijn handen leert om te |strij|den,
    Ja, U heeft Mijn armen tot een bronzen |boog |ge|maakt.
 
 36. En U heeft Mij verdediging tot Mijn redding ge|ge|ven,
-   en Uw rechterhand heeft Mij |on|der|steund,
+   en Uw rechterhand heeft |Mij |on=der|steund,
 
-   en Uw tucht heeft Mij ten einde toe |her|steld,
-   ja, Uw tucht: zij is het die Mij zal |on|der|wij|zen;
+   en Uw tucht heeft Mij ten einde toe her|steld,
+   ja, Uw tucht: zij is het die Mij |zal |on=der|wij|zen;
 
-37. U heeft Mij voetsporen onder Mij |ver|breed,
+37. U heeft Mij voetsporen onder Mij ver|breed,
    en Mijn voetstappen zullen |niet |ver|zwak|ken.
 
-38. Ik zal Mijn vijanden achtervolgen en in|ha|len,
+38. Ik zal Mijn vijanden achtervolgen en |in|ha=len,
    en Ik zal niet terugkeren tot Ik |hen |ver|teerd |heb.
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de zegen |en |de |eer
-   en de glorie en |de |kracht
+   en de glorie en de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!
