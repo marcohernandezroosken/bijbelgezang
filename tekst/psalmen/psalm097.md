@@ -1,6 +1,6 @@
 # Psalm 97 (98) | Zing een nieuw lied voor de Heer
-toon: I.4
-alternatief: VI
+toon: VI
+alternatief: I.4
 pointering: palmer
 transpose: G
 

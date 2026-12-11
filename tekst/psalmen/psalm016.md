@@ -1,6 +1,6 @@
 # Psalm 16 (17) | Luister, o Heer, naar Mijn rechtvaardigheid
-toon: III.5
-alternatief: VII.7
+toon: VII.7
+alternatief: III.5
 pointering: palmer
 transpose: G
 

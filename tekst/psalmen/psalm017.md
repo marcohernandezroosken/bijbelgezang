@@ -1,6 +1,6 @@
 # Psalm 17 (18) | Ik zal U liefhebben, o Heer, Mijn Kracht
-toon: I.2
-alternatief: V.2
+toon: V.2
+alternatief: I.2
 pointering: palmer
 transpose: G
 
