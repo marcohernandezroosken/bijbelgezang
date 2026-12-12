@@ -15,7 +15,8 @@ Notatie (kort):
   *woorden*  {citaat}  [^voetnoot]  [@verwijzing]
   lege regel = alinea; bijbeltekst: een regel die inspringt = poëzie
   psalm/ode: elke regel = halfregel, † = pauze, ~ Diapsalma = rubriek,
-             [doxologie], [recitatie] / [formule] aan het begin van een regel
+             [doxologie], [recitatie] / [formule] aan het begin van een regel,
+             | = hier begint de formule (eigen pointering, ook midden in een woord: voor|spoedig)
 """
 import os
 import re
@@ -52,7 +53,13 @@ def strip_song(s):
         out.append(s[i])
         i += 1
     t = re.sub(r"\*(\S[^*]*\S|\S)\*", r"\1", "".join(out))      # *woord* = cursief, losse * = pauze
+    t = re.sub(r"\s*\|\s+|\s+\|\s*", " |", t)               # eigen '|': hier begint de formule
     return re.sub(r"\s+", " ", t).strip()
+
+
+def zonder_streep(s):
+    """De eigen '|' van de vertaler (begin van de formule) hoort niet in de leestekst."""
+    return re.sub(r"\s*\|\s*", lambda m: " " if m.group(0) != "|" else "", s)
 
 
 def read(path):
@@ -169,7 +176,10 @@ def song(u, body):
         elif items[-1] is not cur and items[-1][0] != "regels":
             items.append(("regels", [], []))
         tgt = cur if items[-1] is cur else items[-1]
-        tgt[-2].append(mark + strip_song(text))         # voor de bron
+        bron = strip_song(text)
+        if bron.count("|") > 1:
+            raise Fout(f"{w}: hooguit één | per halfregel (het begin van de formule)")
+        tgt[-2].append(mark + bron)                     # voor de bron
         tgt[-1].append((mark, text))                    # voor de LaTeX
     while items and items[-1] == ("alinea",):
         items.pop()
@@ -236,7 +246,7 @@ def unit_tex(u):
         elif it[0] == "rubriek":
             out.append(f"\\rubriek{{{tex(it[1])}}}")
         else:
-            ls = [mk[m] + tex(t) for m, t in it[-1]]
+            ls = [mk[m] + tex(zonder_streep(t)) for m, t in it[-1]]
             first = f"\\vs{{{it[1]}}} " if it[0] == "vers" else "  "
             out.append(first + (" \\\\\n  ".join(ls)))
     if u.get("doxologie"):

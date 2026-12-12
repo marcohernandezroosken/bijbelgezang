@@ -56,6 +56,7 @@ def schoon(s):
     s = re.sub(r"\[\^", " ", s)                               # voetnoot: tekst blijft, haken weg
     s = re.sub(r"\[(\d+|doxologie|recitatie|formule)\]", " ", s)
     s = s.replace("]", " ")
+    s = re.sub(r"(?<=\w)\|(?=\w)", "", s)                    # eigen pointering: voor|spoedig
     s = re.sub(r"[{}*†|]", " ", s)
     return s
 

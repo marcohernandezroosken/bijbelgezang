@@ -15,6 +15,8 @@ Pointering:
     de eerste recitatie (zoals tools/punteer.py). Afwijken: \\recitatie (geen formule) of
     \\formule (wel een formule) aan het begin van de regel;
   * `%@ pointering: palmer`: de lettergrepen zet tools/palmer.py (Palmers regels, POINTERING.md);
+    een eigen `|` in tekst/ (Marco 12 dec.) legt vast waar de formule begint, palmer.py zet de
+    rest van die halfregel; regels zonder `|` gaan helemaal automatisch;
   * anders (pointering met de hand, psalm 11-14, Mariám, Zacharías): de bestaande pointering
     blijft staan zolang de tekst van die halfregel gelijk blijft; is de tekst veranderd, dan
     zet palmer.py die regel en meldt het script dat.
@@ -106,12 +108,21 @@ def song_bron(u, old_path):
     rol = roles(body)
     meta_toon = u["meta"].get("toon", "")
     hand = u["meta"].get("pointering", "").lower() != "palmer"
-    lines = []
+    lines, vast = [], {}
     for i, line in enumerate(body):
         line = line.replace("\x01", "").replace("\x03", "")
         m = re.match(r"^(\d+\.\s+|Op\. 5:13\s+|\s+)(.*)$", line)
-        if m and rol.get(i) and meta_toon:
+        if m and "|" in m.group(2):                      # eigen '|' van de vertaler (Marco 12 dec.)
             pre, t = m.groups()
+            t, plek = palmer.hand_begin(t)
+            line = pre + t
+            if meta_toon and not hand:
+                vast[" ".join(t.split())] = plek
+                if not rol.get(i):
+                    rol[i] = True
+                    MELD.append(f"{u['pos']}: '|' in een gereciteerde regel, die krijgt nu een formule: {t}")
+        if m and rol.get(i) and meta_toon:
+            pre, t = re.match(r"^(\d+\.\s+|Op\. 5:13\s+|\s+)(.*)$", line).groups()
             t = tb.point_line(t, "C C", "C", "")            # alleen: deze regel heeft een formule
             line = pre + t
         lines.append(line)
@@ -123,7 +134,9 @@ def song_bron(u, old_path):
         f.write(text)
         tmp = f.name
     try:
-        palmer.herpointeer(tmp)
+        palmer.herpointeer(tmp, vast=vast)
+        MELD.extend(f"{u['pos']}: {w}" for w in palmer.WARN)
+        palmer.WARN.clear()
         out = open(tmp, encoding="utf-8").read()
     finally:
         os.unlink(tmp)

@@ -151,7 +151,7 @@ Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
 **`-nk`** (Marco 10 dec., POINTERING.md § 11): proef met het accent op de stijgende noten (`stijgend` in psalmpoint.py, `plaats_nk` in tools/palmer.py); build.py zet bij elke psalm/ode met `toon:` automatisch een extra devmodus-keuze `Toon <toon>-nk` (`psalm<N>-<toon>-nk.html`); herhaalde noten (`=`) zijn daar wit. Standaardpagina's en bronnen ongewijzigd.
 **Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Grenzen (6 dec.): kort woordje op het accent mag, hooguit één extra lettergreep per noot (POINTERING.md § 4.4). Alle bronnen behalve
 psalm 11–14 (pointering van de gebruiker, alleen suggesties) en Mariám/Zacharías (met de hand) zijn gezet met `tools/palmer.py`
-(`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). Daarnaast
+(`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). **Eigen `|` in tekst/** (Marco 12 dec., POINTERING.md § 12): één `|` in een halfregel = daar begint de formule (ook midden in een woord); palmer.py zet de rest; regels zonder `|` gaan automatisch. Psalm 1 heeft Marco's eigen begin in de slotregels. Daarnaast
 `tools/controleer_pointering.py` (meldt accent op zwakke woordjes en `=` waar Palmers open noot op de volgende noot ligt).
 Máriam (Magnificat) en Zacharías (Benedictus) hebben `plechtig: ja`: intonatie en mediatie uit `II-plechtig` /
 `VIII-plechtig` in modi.txt (Palmer p. 276–278; het woord 'plechtig' staat niet op de pagina), intonatie in elk vers (begin van elke mediatie-halfregel); `fit_intro`
@@ -177,8 +177,9 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   klinkt als één doorlopende toon; een herhaalde noot in de formule (mediatie/slot, `=`; entry-veld 3 = `pointed`)
   wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
-- **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
-  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`, in alle weergaven).
+- **Klemtonen niet meer vet** (Marco 12 dec.): een lettergreep op een benadrukte formulenoot (`^` in modi.txt)
+  wordt nog wel `Acc` (str-subklasse, `build_words`, klasse `.acc`), maar staat niet meer vet op de site, in de
+  reportlab-PDF en in het psalmboek (`\acc` in latex/opmaak/psalmboek.tex).
   Cursief (`.slur`) alleen voor een lettergreep met meer noten (slur/podatus), keuze Marco 7 dec.; de oude
   `.mov` (alle formulelettergrepen cursief) geldt alleen nog voor de PDF/oude notatie.
   **Instellingenmenu** (Marco 10 dec.): naast "Zing mee" alleen een tandwiel (`details.instel`); daarin Toonhoogte, Klank,

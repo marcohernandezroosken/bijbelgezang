@@ -78,6 +78,10 @@ transpose: G
   (alleen gezongen, niet in de Bijbel).
 - Uitzondering op de afwisseling: `[recitatie]` (geen formule) of `[formule]` (wel een formule) aan het
   begin van de regel.
+- **Eigen pointering:** een `|` in een halfregel zegt waar de formule (mediatie of slot) begint, tussen
+  twee woorden (`wijdt Hij Zich | dag en nacht toe`) of midden in een woord (`zal voor|spoedig zijn`).
+  De computer zet de noten vanaf daar; een regel zonder `|` wordt helemaal automatisch gepointeerd.
+  Hooguit één `|` per halfregel; in de leestekst en de Bijbel-PDF staat de streep niet.
 
 ## Ode
 

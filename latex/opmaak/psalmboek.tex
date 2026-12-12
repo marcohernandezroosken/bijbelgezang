@@ -1,6 +1,6 @@
 % Opmaak van het psalmboek (psalmboek.tex): de psalmen en oden op de Gregoriaanse psalmtonen.
 % De gepointeerde tekst komt uit latex/gen/gezangen.tex (tools/psalmboek.py), met de notatie
-% van de site: \acc = lettergreep op het accent (vet), \slur = lettergreep met meer noten
+% van de site: \acc = lettergreep op het accent (sinds 12 dec. niet meer vet), \slur = lettergreep met meer noten
 % (cursief), \sep = rode streep waar recitatie en melodie wisselen, \pauze = †, \med = *.
 \usepackage[a5paper,textwidth=112mm,hcentering,top=18mm,bottom=20mm,headsep=6mm]{geometry}
 \usepackage{adjustbox}
@@ -15,7 +15,7 @@
 
 \newlength{\versindent}\setlength{\versindent}{1.7em}   % kolom voor het versnummer
 \newlength{\niveau}\setlength{\niveau}{1.4em}            % inspringing van een slot-halfregel
-\newcommand{\acc}[1]{\textbf{#1}}
+\newcommand{\acc}[1]{#1}% niet meer vet (Marco 12 dec.)
 \newcommand{\slur}[1]{\textit{#1}}
 \newcommand{\sep}{\textcolor{rood}{|}}
 \newcommand{\sepw}{\textcolor{rood}{|}}

@@ -215,15 +215,27 @@ def _zet(L, n, acc, pos, open_op_accent):
     return marks, extra, skip, dropped
 
 
-def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None):
+def vast_begin(L, n, f):
+    """Formula from syllable f on (start set by hand), one note per syllable; too few
+    syllables: the final notes drop out; too many: the extra ones stay on the last note."""
+    marks = {}
+    for k, i in enumerate(range(f, L)):
+        marks[i] = "|" if k < n else "="
+    return marks
+
+
+def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None, vast=None):
     """sylls: syllables of the (last segment of the) half-line; soort[i] = kind of syllable
-    i as an accent (see KOST_ACCENT). Returns {syllable index: separator}."""
+    i as an accent (see KOST_ACCENT). vast = syllable where the formula must begin (the
+    translator's own '|' in tekst/), None = free. Returns {syllable index: separator}."""
     L = len(sylls)
     plaats.pos = None
     marks = {}
     if L == 0 or n == 0:
         return marks
     if mech or not acc:                                # no fixed accent: last n syllables
+        if vast is not None:
+            return vast_begin(L, n, vast)
         first = max(0, L - n)
         for i in range(first, L):
             marks[i] = "|"
@@ -253,6 +265,11 @@ def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None):
         opties = [{acc[0]: s} for s in range(L)]
     else:
         opties = [{acc[0]: s1, acc[1]: s2} for s2 in range(1, L) for s1 in range(s2)]
+    if vast is not None:                               # begin fixed by hand
+        opties = [o for o in opties if min(_zet(L, n, acc, o, open_op_accent)[0]) == vast]
+        if not opties:
+            plaats.pos = None
+            return vast_begin(L, n, vast)
     # ties: the latest placement (closest to Palmer's 'last accent')
     best = min(reversed(opties), key=kost)
     plaats.pos = best
@@ -362,10 +379,21 @@ def _zet_nk(L, n, acc, pos):
     return marks, extra, skip, dropped, on_note
 
 
-def plaats_nk(soort, n, acc):
+def plaats_nk(soort, n, acc, vast=None):
     L = len(soort)
     if L == 0 or n == 0:
         return {}
+    if vast is not None:
+        _plaats_nk.vast = vast
+        try:
+            best = _plaats_nk(soort, n, acc) if acc else (1e9, None)
+            if len(acc) > 1 and acc[-1] == n - 1:
+                kort = _plaats_nk(soort, n, acc[:-1], 1)
+                if kort[0] < best[0]:
+                    best = kort
+        finally:
+            _plaats_nk.vast = None
+        return best[1] if best[0] < 1e9 else vast_begin(L, n, vast)
     if not acc:                                        # no rising note (IV.6): last syllables
         first = max(0, L - n)
         marks = {i: "|" for i in range(first, L)}
@@ -402,6 +430,8 @@ def _plaats_nk(soort, n, acc, weg=None):
         c += KOST_VOOR_WEG * skip
         if weg is not None and dropped != weg:
             return 1e9
+        if _plaats_nk.vast is not None and min(marks) != _plaats_nk.vast:
+            return 1e9
         if dropped:
             c += KOST_WEG + KOST_WEG_NOOT * (dropped - 1)
             if soort[pos[-1]] != "klem":
@@ -417,22 +447,41 @@ def _plaats_nk(soort, n, acc, weg=None):
     return kost(best), m
 
 
+_plaats_nk.vast = None
+WARN = []
+
+
+def hand_begin(text):
+    """'en aan Zijn wet wijdt Hij Zich |dag en nacht toe' -> (clean text, (word index, char
+    offset in that word)). The translator's '|' (tekst/, Marco 12 dec.) = here the formula
+    begins: before a word, or inside one ('voor|spoedig'). No '|': (text, None)."""
+    if "|" not in text:
+        return text, None
+    toks = text.split()
+    for wi, t in enumerate(toks):
+        if "|" in t:
+            off = t.index("|")
+            toks[wi] = t.replace("|", "")
+            return " ".join(toks), (wi, off)
+    return text, None
+
+
 def strip(text):
     return re.sub(r"(?:\|\|)+\^?|\|\^?|=|°|/", "", text)
 
 
-def pointeer_regel(text, meta, rol, intro_n=0, merge=False):
+def pointeer_regel(text, meta, rol, intro_n=0, merge=False, vast=None):
     """Try the whole intonation, then (canticles) one syllable less, then none: the
     mediation keeps all its notes (Palmer p. x, 278)."""
     tries = [intro_n] + ([intro_n - 1] if merge and intro_n > 1 else []) + [0] if intro_n else [0]
     for k in tries:
-        out, kort = _pointeer_regel(text, meta, rol, k)
+        out, kort = _pointeer_regel(text, meta, rol, k, vast)
         if not kort:
             return out
-    return _pointeer_regel(text, meta, rol, tries[0])[0]
+    return _pointeer_regel(text, meta, rol, tries[0], vast)[0]
 
 
-def _pointeer_regel(text, meta, rol, intro_n=0):
+def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
     """text = source line (marks are removed first). rol = 'med' / 'slot'.
     intro_n = syllables to keep free for the intonation (split with '/')."""
     text = strip(text)
@@ -468,12 +517,25 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
     intro_syl = set(allsyl[:intro_n])
     flat = [(ti, j, soort(sy, k, j)) for (ti, pre, sy, post, k) in words if segs[ti] == last
             for j in range(len(sy)) if (ti, j) not in intro_syl]
+    f = None
+    if vast is not None:                               # the translator's own '|': fixed begin
+        wi, off = vast
+        if wi < len(words) and words[wi][2]:
+            ti, pre, sy, post, k = words[wi]
+            c = off - len(pre)
+            starts = [sum(len(x) for x in sy[:q]) for q in range(len(sy))]
+            j = max(q for q in range(len(sy)) if starts[q] <= max(c, 0))
+            if starts[j] != max(c, 0):
+                WARN.append(f"'|' midden in een lettergreep ({'-'.join(sy)}), genomen: {sy[j]}: {text}")
+            f = next((i for i, x in enumerate(flat) if x[:2] == (ti, j)), None)
+        if f is None:
+            WARN.append(f"'|' niet in het laatste deel van de halfregel, genegeerd: {text}")
     if toon.endswith("-nk"):
-        marks = plaats_nk([x[2] for x in flat], n, sorted(acc))
+        marks = plaats_nk([x[2] for x in flat], n, sorted(acc), f)
         plaats.pos = None
     else:
         marks = plaats(flat, [x[2] for x in flat], n, acc, mech, open_op_accent,
-                       pp.parse_notes(formula, meta["tenor"]))
+                       pp.parse_notes(formula, meta["tenor"]), f)
     # '-nl'-vormen (keuze Marco 9 dec.): Palmers noten, het (laatste) accent een noot naar voren,
     # op de hogere noot vóór Palmers dal (II.1 slot ^ECD, III-mediatie ^D^CBC, VII-mediatie ^F^EDE,
     # VII.7 slot ^E^DCD). De noot na het accent (de dalnoot) is verplicht, alleen de laatste mag
@@ -505,7 +567,10 @@ def _pointeer_regel(text, meta, rol, intro_n=0):
     return " ".join(out), kort
 
 
-def herpointeer(path, toon_only=False):
+def herpointeer(path, toon_only=False, vast=None):
+    """vast = {clean half-line text: (word index, char offset)}: the formula of that half-line
+    begins there (the translator's own '|' in tekst/), the rest is pointed as usual."""
+    vast = vast or {}
     meta, verses = pp.parse_file(path)
     if not (meta["mediation"] or meta["ending"]):
         return []
@@ -529,7 +594,8 @@ def herpointeer(path, toon_only=False):
                 intro_n = n_int
             first = False
             start = None
-            new = pointeer_regel(text, meta, rol, intro_n, merge=plechtig)
+            new = pointeer_regel(text, meta, rol, intro_n, merge=plechtig,
+                                 vast=vast.get(" ".join(strip(text).split())))
             if new != text:
                 changes.append((v["number"], text, new))
                 src = lines[ln - 1]
