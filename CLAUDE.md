@@ -177,9 +177,9 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   klinkt als één doorlopende toon; een herhaalde noot in de formule (mediatie/slot, `=`; entry-veld 3 = `pointed`)
   wordt opnieuw aangezet met 0,08 s onderbreking (`GAP`, keuze gebruiker 6 dec.). (Deze waarden zijn meermaals
   bijgesteld; dit is de huidige/oorspronkelijke keuze van de gebruiker.)
-- **Klemtonen niet meer vet** (Marco 12 dec.): een lettergreep op een benadrukte formulenoot (`^` in modi.txt)
-  wordt nog wel `Acc` (str-subklasse, `build_words`, klasse `.acc`), maar staat niet meer vet op de site, in de
-  reportlab-PDF en in het psalmboek (`\acc` in latex/opmaak/psalmboek.tex).
+- **Klemtonen vet**: een lettergreep die op een benadrukte formulenoot (`^` in modi.txt) valt
+  wordt `Acc` (str-subklasse, `build_words`) en vet gezet in PDF en HTML (`.acc`, in alle weergaven).
+  (12 dec. kort weggehaald en op verzoek van Marco teruggezet: voor de Palmer-chants nog nodig.)
   Cursief (`.slur`) alleen voor een lettergreep met meer noten (slur/podatus), keuze Marco 7 dec.; de oude
   `.mov` (alle formulelettergrepen cursief) geldt alleen nog voor de PDF/oude notatie.
   **Instellingenmenu** (Marco 10 dec.): naast "Zing mee" alleen een tandwiel (`details.instel`); daarin Toonhoogte, Klank,

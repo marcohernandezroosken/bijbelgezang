@@ -1315,7 +1315,7 @@ def sw(st, text):
 
 def syl_font(st, syl):
     """Accented syllables (Acc) are set in bold, the other formula syllables (Mov) in italic."""
-    return st.italic if isinstance(syl, Mov) else st.font      # accent niet meer vet (Marco 12 dec.)
+    return st.bold if isinstance(syl, Acc) else st.italic if isinstance(syl, Mov) else st.font
 
 
 def ssw(st, syl):
@@ -2250,7 +2250,7 @@ html.keuze-aan .keuze{display:flex}html.keuze-aan .tone.k{display:none}
 .syl.lit .s svg{fill:var(--accent)}
 .syl.lit .s svg.whole ellipse+ellipse{fill:var(--paper)}
 .syl.lit .s svg line,.syl.lit .s svg path{stroke:var(--accent)}
-.acc{}                  /* geen vet meer op het accent (Marco 12 dec.) */
+.acc{font-weight:700}
 .mov{font-style:italic}
 .slur{font-style:italic}
 .toggle{display:inline-flex;align-items:center;gap:.45em;font-size:.8em;color:var(--note);cursor:pointer;user-select:none}
