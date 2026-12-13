@@ -1,4 +1,4 @@
-# controle: 4c0077040cc3b52d
+# controle: 27440fe680553c7b
 # GEGENEREERD uit tekst/psalmen/psalm094.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm094.md, niet dit bestand
 label:         Psalm
 chapter:       94 (95)
@@ -44,7 +44,7 @@ transpose:     G
 11. Zo heb Ik in Mijn |toorn |ge|zwo|ren:
    “Indien zij Mijn rust zullen |in|gaan!”
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
    zij de zegen |en |de |eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A=men!

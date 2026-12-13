@@ -1,4 +1,4 @@
-# controle: ed453027e049ca05
+# controle: eb126d0c465ad370
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -16,12 +16,12 @@ transpose:     G
    Mijn Verdediger, de Hoorn van Mijn redding en |Mijn |On|der|steu=ner.
 
 4. Ik zal de Heer aanroepen met |lof|prij=zing,
-   en Hij zal Mij redden van Mijn |vij|an|den.
+   en Hij zal Mij redden van |Mijn |vij|an|den.
 
 5. Barensnoden van de dood om|ring|den =Mij,
    en bergstromen van wetteloosheid ver|ont|rust|ten |Mij;
 
-6. barensnoden van Hades om|sin|gel=den =Mij;
+6. barensnoden van Hades omsingel|den |Mij;
    strikken van de dood |ach|ter|haal|den =Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
@@ -38,7 +38,7 @@ transpose:     G
    kolen werden door Hem |aan|ge|sto|ken,
 
 10. en Hij boog de hemel en |daal|de =neer,
-   en schemering was on|der |Zijn |voe|ten,
+   en schemering was |on|der |Zijn |voe=ten,
 
 11. en Hij besteeg de Cherubin en |vloog;
    Hij vloog op de |vleu|gels |van |de =wind,
@@ -57,10 +57,10 @@ transpose:     G
 
 16. en de waterbronnen werden |zicht|baar,
    en de fundamenten van het rijk werden ge|o|pen|baard,
-   vanwege Uw bestraffing, o |Heer;
+   vanwege Uw bestraffing, |o |Heer;
    vanwege het ademen van de |Geest |van |Uw |toorn.
 
-17. Hij zond boden uit van de hoogte en |nam |Mij =op;
+17. Hij zond boden uit van de hoogte en nam |Mij |op;
    Hij nam Mij tot Zich uit |ve|le |wa|te=ren.
 
 18. Hij verloste Mij van Mijn machtige |vij|an=den,
@@ -83,7 +83,7 @@ transpose:     G
 23. want al Zijn oordelen zijn |voor |Mij,
    en Zijn inzettingen heb Ik niet ver van |Mij |ver|wij|derd.
 
-24. En Ik zal onbevlekt zijn |bij |Hem,
+24. En Ik zal onbevlekt |zijn |bij =Hem,
    en zal Mij behoeden voor Mijn |wet|te|loos|heid.
 
 25. En de Heer zal Mij vergelden naar Mijn recht|vaar|dig=heid,
@@ -98,15 +98,15 @@ transpose:     G
 28. want U zult het nederige volk |red|den,
    en de ogen van de hoogmoedigen heeft |U |ver|ne|derd.
 
-29. Want U zult Mijn lamp verlichten, o |Heer |Mijn =God;
-   U zult Mijn |duis|ter|nis |ver=lich=ten.
+29. Want U zult Mijn lamp verlichten, o Heer |Mijn |God;
+   U zult Mijn duister|nis |ver|lich|ten.
 
 30. Want door U zal Ik verlost worden van de plaats van be|proe|ving,
    en door de Heer zal Ik over een |muur |klim|men.
 
 31. Wat Mijn God betreft: Zijn weg is onbevlekt;
    de orakelen van de Heer zijn be|proefd |met =vuur;
-   Hij is een Verdediger van allen die |op |Hem |ho|pen.
+   Hij is een Verdediger van allen |die |op |Hem |ho=pen.
 
 32. Want wie is God behalve de |Heer?
    En wie is God be|hal|ve |on|ze =God?

@@ -1,4 +1,4 @@
-# controle: d4658580969b2e70
+# controle: 701d0dc378ed4f2b
 # GEGENEREERD uit tekst/psalmen/psalm007.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm007.md, niet dit bestand
 label:         Psalm
 chapter:       7
@@ -16,13 +16,13 @@ transpose:     G
    terwijl er niemand is om Mij los te kopen |of |te |red|den.
 
 4. O Heer, Mijn God, als Ik dit ge|daan |heb;
-   als er onrechtvaardigheid in Mijn |han|den |is;
+   als er onrechtvaardigheid in |Mijn |han|den |is;
 
 5. als Ik hem vergolden heb, die Mij kwaad ver|gol|den =heeft,
-   laat Mij dan leeghandig vallen vanwege Mijn |vij|an|den;
+   laat Mij dan leeghandig vallen vanwege |Mijn |vij|an|den;
 
 6. laat de vijand Mijn ziel dan achtervolgen en |van|gen,
-   en Mijn leven vertrappen op het land, † en Mijn glorie zich doen |le|ge|ren |in =het =stof.
+   en Mijn leven vertrappen op het land, † en Mijn glorie zich doen lege|ren |in |het |stof.
 
 7. Sta op, o Heer, in Uw toorn; † word verhoogd binnen de grenzen van Mijn |vij|an=den,
    naar de verordening, die U be|vo|len |heeft,
@@ -30,20 +30,20 @@ transpose:     G
 8. en de vergadering van de volken zal U om|rin|gen,
    en keer hierom terug |naar |de |hoog|te.
 
-9. De Heer zal de volken oordelen: † oordeel Mij, o |Heer,
+9. De Heer zal de volken oordelen: † oordeel Mij, |o |Heer,
    naar Mijn rechtvaardigheid en naar Mijn |on|schuld |in |Mij.
 
 10. O, laat het kwaad van de zondaars toch voleindigd |wor|den,
    en dan zult U de rechtvaardige richten, † o God, Die harten en |nie|ren |door|zoekt.
 
 11. Rechtvaardig is Mijn hulp van|uit |God,
-   Die de |op|rech|ten |van =hart =redt.
+   Die de oprech|ten |van |hart |redt.
 
 12. De Heer is een rechtvaardige, sterke en geduldige |Rech|ter,
    Die niet elke |dag |toorn |be|zoekt.
 
 13. Als u allen niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
-   Hij heeft Zijn boog gespannen en hem |voor|be|reid,
+   Hij heeft Zijn boog gespannen en |hem |voor|be|reid,
 
 14. en heeft daarin de middelen van de dood |voor|be=reid;
    Zijn pijlen heeft Hij gesmeed voor de |bran|den|den.
@@ -54,11 +54,11 @@ transpose:     G
 16. Hij groef een kuil en holde |het |uit,
    en zal vallen in het gat dat |hij |ge|maakt |heeft.
 
-17. Zijn zwoegen zal terugkeren op zijn |hoofd,
+17. Zijn zwoegen zal terugkeren op |zijn |hoofd,
    en zijn onrechtvaardigheid zal neerkomen op zijn |ei|gen |sche|del!
 
 18. Ik zal de Heer openlijk belijden naar Zijn recht|vaar|dig=heid,
-   en zal psalmzingen voor de Naam van de |Heer, |de |Al|ler=hoog=ste!
+   en zal psalmzingen voor de Naam van de Heer, de |Al|ler|hoog|ste!
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer

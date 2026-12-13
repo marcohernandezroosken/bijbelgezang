@@ -1,4 +1,4 @@
-# controle: b8a3bdd66cfbea35
+# controle: 3da37fd73656c785
 # GEGENEREERD uit tekst/psalmen/psalm039.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm039.md, niet dit bestand
 label:         Psalm
 chapter:       39 (40)
@@ -24,17 +24,17 @@ transpose:     G
 5. Gelukzalig is de Man Wiens hoop op de Naam van de |Heer |is,
    en Die niet gezien heeft op de ijdelheid van leugenachtige |waan|zin|nen.
 
-6. U heeft Uw wonderen vele gemaakt, o |Heer |Mijn =God,
-   en wat Uw gedachten betreft is er niemand die met U ver|ge|le|ken |zal =wor=den.
+6. U heeft Uw wonderen vele gemaakt, o Heer |Mijn |God,
+   en wat Uw gedachten betreft is er niemand die met U vergele|ken |zal |wor|den.
    Ik zal ze verkondigen en ervan |spre|ken;
    zij zijn boven getal ver|me|nig|vul|digd.
 
 7. Offerande en offergave heeft U |niet |ge=wild,
    maar U heeft voor Mij een |li|chaam |toe|ge=rust.
    Brandoffer en |schul|dof=fer
-   heeft U |niet |ver|zocht.
+   heeft |U |niet |ver|zocht.
 
-8. Toen zei Ik: |“Zie, |Ik =kom:
+8. Toen zei Ik: “Zie, |Ik |kom:
    in het hoofdstuk van de boekrol is er over |Mij |ge|schre|ven.”
 
 9. Om Uw wil te doen, Mijn God, heb Ik ver|langd,
@@ -43,7 +43,7 @@ transpose:     G
 10. Ik heb het goede nieuws van rechtvaardigheid verkondigd in de grote ge|meen|te;
    zie, Mijn lippen heb Ik zeker niet gesloten: o |Heer, |U |weet |het!
 
-11. Uw rechtvaardigheid heb Ik niet verborgen in Mijn |hart;
+11. Uw rechtvaardigheid heb Ik niet verborgen in |Mijn |hart;
    van Uw waarheid en Uw redding heb |Ik |ge|spro|ken;
    Uw genade en Uw waarheid heb Ik niet ver|bor|gen
    in vele |sy|na|go|gen.
@@ -52,8 +52,8 @@ transpose:     G
    Uw genade en Uw waarheid hebben Mij voort|du|rend |on|der=steund,
 
 13. want kwaden hebben Mij omringd, die zonder ge|tal |zijn;
-   Mijn wetteloosheden hebben Mij gegrepen en Ik |kon |niet |zien;
-   zij zijn vermenigvuldigd meer dan de haren op Mijn |hoofd,
+   Mijn wetteloosheden hebben Mij gegrepen en |Ik |kon |niet |zien;
+   zij zijn vermenigvuldigd meer dan de haren op |Mijn |hoofd,
    en Mijn hart heeft |Mij |ver|la|ten.
 
 14. Moge het U behagen, o Heer, om Mij te ver|los|sen;
@@ -64,7 +64,7 @@ transpose:     G
    laten zij achterwaarts gekeerd en vernederd |wor|den
    die Mij |kwaad |toe|wen|sen.
 
-16. Mogen zij ter plekke met schaamte be|loond |wor=den,
+16. Mogen zij ter plekke met schaamte beloond |wor|den,
    die van Mij |zeg|gen: |“Goed, |goed!”
 
 17. Laten zij zich allen verheugen en |vro|lijk =zijn,
@@ -73,7 +73,7 @@ transpose:     G
    “Moge de Heer |groot |ge|maakt |wor=den.”
 
 18. Maar Ik ben arm en |po|ver;
-   de Heer zal |aan |Mij |den|ken;
+   de Heer |zal |aan |Mij |den=ken;
    U bent Mijn Helper en Mijn Ver|de|di=ger,
    Mijn |God, |stel |niet |uit!
 

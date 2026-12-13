@@ -1,4 +1,4 @@
-# controle: eea47d87424e5e6c
+# controle: 9b36f9f0a8856799
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)
@@ -23,15 +23,15 @@ transpose:     G
    Zijn oogleden onderzoeken de zonen |van |de |men|sen.
 
 5. De Heer onderzoekt de rechtvaardige en de oneer|bie|di|ge,
-   en wie onrechtvaardigheid liefheeft, |haat |zijn |ei|gen =ziel.
+   en wie onrechtvaardigheid liefheeft, haat |zijn |ei|gen |ziel.
 
 6. Hij zal het strikken laten regenen |op |de |zon|daars;
-   een stormachtige wind, vuur en zwavel † zijn het deel van hun |drink|be|ker,
+   een stormachtige wind, vuur en zwavel † zijn het deel van |hun |drink|be|ker,
 
 7. want de Heer is rechtvaardig en heeft rechtvaardigheden |lief|ge|had;
    Zijn aangezicht heeft op|recht|heid |aan|schouwd.
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
    zij de |ze|gen |en |de =eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

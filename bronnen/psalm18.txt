@@ -1,4 +1,4 @@
-# controle: 35cfb313220fc301
+# controle: f5105dc4de9ae48d
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -9,7 +9,7 @@ pointering:    palmer
 transpose:     G
 
 2. De he/melen vermelden de glo|rie |van |God;
-   en de standvastigheid verkondigt het werk van Zijn |han|den.
+   en de standvastigheid verkondigt het werk van |Zijn |han|den.
 
 3. Dag na dag |stort |woor|den |uit;
    en nacht na nacht ver|kon|digt |ken=nis.
@@ -26,7 +26,7 @@ transpose:     G
 
 7. Zijn exodus is uit het hoogste van de hemel,
    en Zijn bestemming weer in het hoogste |van |de |he|mel.
-   Er is niets wat verborgen zal zijn voor Zijn |warm|te.
+   Er is niets wat verborgen zal zijn voor |Zijn |warm|te.
 
 8. De wet van de Heer is onbevlekt, be|ke|ren|de |zie=len;
    het getuigenis van de Heer is getrouw, onderwijzende pasge|bo|re|nen;
@@ -43,7 +43,7 @@ transpose:     G
 12. want ook Uw |slaaf |be|waart |die;
    in het bewaren daarvan ligt grote be|lo|ning.
 
-13. Wie zal zijn over|tre|din|gen |be=vat=ten?
+13. Wie zal zijn overtredin|gen |be|vat|ten?
    Reinig Mij van Mijn ver|bor|gen |zon=den.
 
 14. En spaar Uw slaaf van de |vreem|de|lin|gen,
@@ -51,10 +51,10 @@ transpose:     G
    Dan zal Ik onbevlekt zijn, en gereinigd van |gro|te |zon|den,
 
 15. en dan zullen de orakelen van Mijn mond en de toewijding |van |Mijn |hart
-   voortdurend behaaglijk zijn voor Uw |aan|ge|zicht,
+   voortdurend behaaglijk zijn voor |Uw |aan|ge|zicht,
    o Heer, Mijn Helper en Mijn |Los|ko|per!
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
    zij de zegen |en |de |eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A=men!
