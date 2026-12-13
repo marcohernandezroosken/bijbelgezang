@@ -1,4 +1,4 @@
-# controle: 16461ddaf337f625
+# controle: 6dedbd621d722739
 # GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4
@@ -8,7 +8,7 @@ toon:          VIII.1
 pointering:    palmer
 transpose:     G
 
-2. Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid |naar |Mij.
+2. Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid naar |Mij.
    In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister |naar |Mijn |ge|bed.
 
 3. O zonen van de mensen, hoe lang zullen u allen traag van |hart |zijn?

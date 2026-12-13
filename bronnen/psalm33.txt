@@ -1,4 +1,4 @@
-# controle: 0ff9c303a1bd2af6
+# controle: 74d87e09ea711ca9
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -10,7 +10,7 @@ pointering:    palmer
 transpose:     G
 
 2. Ik zal de Heer altijd |ze|ge=nen;
-   Zijn lof zal voortdurend in |Mijn |mond |zijn.
+   Zijn lof zal voortdurend |in |Mijn |mond |zijn.
 
 3. Mijn ziel zal zich beroemen in de |Heer;
    laat de zachtmoedigen het horen en |vro|lijk |zijn!
@@ -24,7 +24,7 @@ transpose:     G
 6. Nader tot Hem en word ver|licht,
    en uw aangezicht zal zeker niet be|schaamd |wor|den.
 
-7. Deze arme man riep uit en de Heer luisterde |naar |hem,
+7. Deze arme man riep uit en de Heer luisterde naar |hem,
    en redde hem uit al |zijn |ver|druk|king.
 
 8. De Boodschapper van de Heer zal zich legeren rondom degenen die Hem |vre|zen,
@@ -40,7 +40,7 @@ transpose:     G
    maar wie de Heer zoeken, zullen geen enkel goed te|kort|ko|men.
 ~ Diapsalma
 
-12. Kom, kinderen, luister |naar |Mij:
+12. Kom, kinderen, luister naar |Mij:
    Ik zal u allen de vreze van de |Heer |le|ren.
 
 13. Wie is de man, die wil |le|ven,
@@ -53,12 +53,12 @@ transpose:     G
    zoek de vrede, en |jaag |haar |na.
 
 16. De ogen van de Heer zijn op de recht|vaar|di=gen,
-   en Zijn oren tot |hun |ge|bed.
+   en Zijn oren |tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
-   om hun gedachtenis van het |land |uit |te |roei=en.
+   om hun gedachtenis van het land |uit |te |roei|en.
 
-18. De rechtvaardigen riepen uit, en de Heer luisterde |naar |hen,
+18. De rechtvaardigen riepen uit, en de Heer luisterde naar |hen,
    en verloste hen uit al hun ver|druk|kin|gen.
 
 19. De Heer is nabij de gebrokenen van |har|te,

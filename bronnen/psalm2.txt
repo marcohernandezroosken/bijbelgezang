@@ -1,4 +1,4 @@
-# controle: b96a4dc5c9681731
+# controle: ebdf17d31f8c2997
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -26,12 +26,12 @@ transpose:     G
    en in Zijn woede zal Hij hen veront|rus|ten:
 
 6. “Ik echter ben door Hem aangesteld tot Koning op Sion, Zijn |hei|li|ge |berg,
-   verkondigende het be|sluit |van |de =Heer:
+   verkondigende het besluit |van |de |Heer:
 
 7. de Heer heeft |tot |Mij |ge|zegd:
    ‘U bent Mijn Zoon; vandaag heb Ik U |voort|ge|bracht.
 
-8. Vraag het van Mij, en Ik zal U de natiën ge|ven |tot |Uw |erf=deel,
+8. Vraag het van Mij, en Ik zal U de natiën geven |tot |Uw |erf|deel,
    en de einden van het land tot Uw be|zit|ting.
 
 9. U zult hen hoeden met een |ij|ze|ren |scep=ter;

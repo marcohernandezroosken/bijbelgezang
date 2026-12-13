@@ -1,4 +1,4 @@
-# controle: ce0dc2de8ae57acd
+# controle: 686beacd936ad4f6
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -10,13 +10,13 @@ transpose:     G
 
 ~ 1 Alf
 1. Ge/luk/zalig zijn de onbe|vlek|ten |van |weg,
-   die voortgaan in de |wet |van |de =Heer.
+   die voortgaan in de wet |van |de |Heer.
 
 2. Gelukzalig zijn zij, die Zijn getuigenissen |na|speu|ren;
-   met heel hun hart zullen zij Hem |zoe|ken.
+   met heel hun hart zullen zij |Hem |zoe|ken.
 
 3. Want de werkers van |wet|te|loos|heid
-   zijn niet voortgegaan in Zijn |we|gen.
+   zijn niet voortgegaan in |Zijn |we|gen.
 
 4. U heeft |ons |be|vo|len
    om Uw geboden nauwlettend in acht te |ne|men.
@@ -30,7 +30,7 @@ transpose:     G
 7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
    wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.
 
-8. Uw inzettingen zal Ik in |acht |ne|men;
+8. Uw inzettingen zal Ik |in |acht |ne|men;
    verlaat Mij toch niet ten |ui|ter|ste!
 ~ 2 Beth
 
@@ -40,7 +40,7 @@ transpose:     G
 10. Met heel Mijn hart heb |Ik |U |ge|zocht;
    verstoot Mij niet van Uw ge|bo|den.
 
-11. In Mijn hart heb Ik Uw orake|len |ver|bor|gen,
+11. In Mijn hart heb Ik Uw |ora|ke|len |ver=bor=gen,
    zodat Ik niet tegen U zou |zon|di|gen.
 
 12. Gezegend |bent |U, |o |Heer;
@@ -63,7 +63,7 @@ transpose:     G
    Ik zal leven en Uw woorden in |acht |ne|men.
 
 18. Ont|slui|er |Mijn |o=gen,
-   en Ik zal Uw wonderen waarnemen in |Uw |wet.
+   en Ik zal Uw wonderen waarnemen |in |Uw |wet.
 
 19. Een bijwoner ben |Ik |op |het |land;
    verberg Uw geboden |niet |voor |Mij.
@@ -74,11 +74,11 @@ transpose:     G
 21. U heeft de hoogmoe|di|gen |be|straft;
    vervloekt zijn zij die afwijken van Uw ge|bo|den.
 
-22. Neem schande en minach|ting |van |Mij |weg,
+22. Neem schande en minachting |van |Mij |weg,
    omdat Ik Uw getuigenissen ge|zocht |heb.
 
 23. Ja, want oversten hebben gezeten en kwaad over |Mij |ge|spro|ken,
-   maar Uw slaaf heeft een genoegen in |Uw |wet.
+   maar Uw slaaf heeft een genoegen |in |Uw |wet.
 
 24. Ja, want Uw getuigenissen zijn |Mijn |toe|wij|ding,
    en Uw inzettingen |Mijn |raad.

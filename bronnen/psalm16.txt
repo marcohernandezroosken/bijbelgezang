@@ -1,4 +1,4 @@
-# controle: e1e7341cbe4af114
+# controle: 2aa8f7cb158e13e4
 # GEGENEREERD uit tekst/psalmen/psalm016.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm016.md, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
@@ -11,7 +11,7 @@ transpose:     G
 
 1. Luis/ter, o Heer, naar Mijn recht|vaar|dig|heid;
    let op |Mijn |smeek|be|de.
-   Neig Uw |oor |tot |Mijn |ge=bed,
+   Neig Uw oor |tot |Mijn |ge|bed,
    dat niet uit bedrieglijke |lip|pen |komt.
 
 2. O, dat Mijn oordeel zou voortkomen van |Uw |aan|ge|zicht!
@@ -47,13 +47,13 @@ transpose:     G
 12. Zij hebben Mij gegrepen als een leeuw, be|reid |voor |de |jacht;
    als een welp die leeft in ver|bor|gen |plaat|sen.
 
-13. Sta op, o Heer: wees hen voor en |werp |hen |neer!
+13. Sta op, o Heer: wees hen voor |en |werp |hen |neer!
    Verlos Mijn ziel van de oneerbiedige: Uw Zwaard van de |vij|and |van |Uw =hand.
 
 14. O Heer, vernietig hen van het land;
    verstrooi hen |in |hun |le|ven!
    Ja, hun maag is gevuld met Uw ver|bor|gen|he|den;
-   zij zijn verzadigd met |kin|de|ren
+   zij zijn verzadigd |met |kin|de|ren
    en de overblijfselen hebben zij afgestaan aan hun |pas|ge|bo|re=nen.
 
 15. Maar Ik zal Uw aangezicht aanschouwen met recht|vaar|dig|heid;

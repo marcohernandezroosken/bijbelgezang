@@ -1,4 +1,4 @@
-# controle: 6bb9cf214d085a15
+# controle: 53c949a687f0e8cc
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
@@ -13,13 +13,13 @@ transpose:     G
    verkondig Zijn werken onder de |na|ti|ën.
 
 2. Zing voor Hem en |psalm|zing |voor |Hem;
-   vermeld al Zijn |won|de|ren.
+   vermeld al |Zijn |won|de|ren.
 
 3. Beroem u in Zijn |hei|li|ge |Naam;
    laat het hart van wie Hem zoeken |vro|lijk |zijn.
 
-4. Zoek de |Heer |en |word |ver=sterkt;
-   zoek Zijn aange|zicht |voort|du|rend.
+4. Zoek de Heer |en |word |ver|sterkt;
+   zoek Zijn |aan|ge|zicht |voort=du=rend.
 
 5. Gedenk Zijn wonderen, die |Hij |ver|richt |heeft;
    Zijn verbijsteringen en de oordelen |van |Zijn |mond,
@@ -34,13 +34,13 @@ transpose:     G
    het Woord dat Hij bevolen heeft tot in |dui|zend |ge|ne=ra=ties,
 
 9. dat Hij gemaakt heeft |met |A|bra|ä́m,
-   en Zijn |eed |aan |I|za=ä́k,
+   en Zijn eed |aan |I|za|ä́k,
 
 10. en Hij heeft het Iakób ge|steld |tot |be|vel,
    en aan Israël tot eeuwig |tes|ta|ment,
 
-11. zeggende: “Aan u geef Ik het |land |van |Cha|na=ä́n,
-   het ge|bied |van |uw |erf=deel.”
+11. zeggende: “Aan u geef Ik het land |van |Cha|na|ä́n,
+   het gebied |van |uw |erf|deel.”
 
 12. Toen zij klein van |aan|tal |wa|ren,
    zeer weinigen en |bij|wo|ners |daar=in,
@@ -61,28 +61,28 @@ transpose:     G
    Ioséf werd ver|kocht |als |slaaf.
 
 18. Zij vernederden zijn |voe|ten |met |boei=en;
-   zijn ziel |ging |door |het |ij=zer.
+   zijn ziel ging |door |het |ij|zer.
 
 19. Totdat Zijn woord was |uit|ge|ko|men;
    het orakel van de Heer be|proef|de |hem |met =vuur.
 
-20. De koning |zond |een |bo|de =uit,
+20. De koning zond |een |bo|de |uit,
    en de overste van de volken bevrijdde hem, en |liet |hem |gaan.
 
 21. Hij stelde hem aan als |heer |van |zijn |huis,
-   en als overste van heel zijn |ei|gen|dom,
+   en als overste van heel |zijn |ei|gen|dom,
 
 22. om zijn oversten te tuchtigen |als |zich|zelf,
    en om zijn oudsten |wijs |te |ma|ken.
 
-23. En Israël |kwam |in |E|gyp=te,
+23. En Israël kwam |in |E|gyp|te,
    en Iakób verbleef als bijwoner in het |land |van |Cham,
 
 24. en Hij vermeerderde Zijn |volk |o|ver|vloe=dig,
-   en maakte hen krachtiger dan hun |vij|an|den.
+   en maakte hen krachtiger dan |hun |vij|an|den.
 
 25. Hij veranderde hun hart om Zijn |volk |te |ha|ten;
-   om bedrieglijk om te |gaan |met |Zijn |sla=ven.
+   om bedrieglijk om te gaan |met |Zijn |sla|ven.
 
 26. Hij zond Moü|sés, |Zijn |slaaf, |uit;
    Aäron, die Hij uitver|ko|ren |had.
@@ -97,24 +97,24 @@ transpose:     G
    en |dood|de |hun |vis=sen.
 
 30. De grond krioelde |van |de |kik|kers,
-   in de binnenkamers van |hun |ko|ning.
+   in de binnenkamers |van |hun |ko|ning.
 
-31. Hij sprak, en de |stal|vlieg |kwam,
+31. Hij sprak, en |de |stal|vlieg |kwam,
    en vlooien in |heel |hun |ge|bied.
 
 32. Hij stelde hun |re|gen |tot |ha=gel;
    een verslindend |vuur |in |hun |land.
 
 33. En Hij sloeg hun wijnrank en hun |vij|gen|bo|men,
-   en verbrijzelde alle bomen van |hun |ge|bied.
+   en verbrijzelde alle bomen |van |hun |ge|bied.
 
-34. Hij sprak, en de |sprink|haan |kwam,
+34. Hij sprak, en |de |sprink|haan |kwam,
    en de treksprinkhaan, die |zon|der |ge|tal =is,
 
-35. en hij vrat al het |gras |van |het |land =op,
-   en vrat alle vruchten van |hun |land |op.
+35. en hij vrat al het gras |van |het |land |op,
+   en vrat alle vruchten |van |hun |land |op.
 
-36. En Hij sloeg de eerstgebore|ne |van |het |land;
+36. En Hij sloeg de eerstgeborene |van |het |land;
    de eersteling van |al |hun |zwoe|gen.
 
 37. En Hij leidde hen uit met |zil|ver |en |goud,
@@ -124,10 +124,10 @@ transpose:     G
    want hun vreze was op |hen |ge|val|len.
 
 39. Hij spreidde een wolk uit voor |hun |be|dek|king,
-   en vuur om hen ’s |nachts |te |ver|lich=ten.
+   en vuur om hen ’s nachts |te |ver|lich|ten.
 
 40. Zij vroegen en de |kwar|tel|ko|ning =kwam,
-   en Hij vulde hen met |brood |van |de |he=mel.
+   en Hij vulde hen met brood |van |de |he|mel.
 
 41. Hij brak de rots doormidden en het |wa|ter |stroom|de;
    er gingen rivieren |door |het |dro|ge,
@@ -135,10 +135,10 @@ transpose:     G
 42. omdat Hij Zijn |hei|lig |woord |ge=dacht,
    aan Abra|ä́m, |Zijn |slaaf.
 
-43. En Hij leidde Zijn |volk |uit |met |vreug=de,
+43. En Hij leidde Zijn volk |uit |met |vreug|de,
    en Zijn uitverkorenen met |vro|lijk|heid.
 
-44. En Hij gaf hun de gebieden van de |na|ti|ën,
+44. En Hij gaf hun de gebieden van |de |na|ti|ën,
    en zij erfden het zwoegen |van |de |vol|ken,
 
 45. zodat zij Zijn inzettingen in acht |zou|den |ne|men,

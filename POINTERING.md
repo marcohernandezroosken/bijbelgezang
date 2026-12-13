@@ -325,7 +325,13 @@ plus de lettergreep onder de eerste noot (`KOST_EERSTE_NOOT`: klemtoon 0, zwak w
 voorzetsel/voegwoord 2,0 (`HEEL_ZWAK`), nevenklemtoon 1,2, achtervoegsel 3,0, midden 3,0, voorvoegsel
 5,0), plus 1,5 als de formule daardoor vóór een leesteken begint. Zo: `|Er |is |geen |God` (niet
 `ge|zegd: Er ...`), `|geen |vre|ze |was`, `de |Heer`, `sprekende |met |Zijn |hart` (het melisme valt weg). Bij formules van één of twee noten (Marco 18.38) gaat
-één weg vóór één erbij (`KOST_KORT`: 1,0 / 1,6): `verstandig |maakt`, niet `ver|stan|dig =maakt`. Een
+één weg vóór één erbij (`KOST_KORT`: 1,0 / 1,6): `verstandig |maakt`, niet `ver|stan|dig =maakt`.
+
+**Bijgesteld 13 dec. 21.55 (Marco):** liever de eerste noot op een onbelangrijk woord dan een noot erbij
+of weg (`tegen |Mij opstellen`, `die |Mijn hoofd opheft`): zwak woordje 0,5, lidwoord/voorzetsel/
+voegwoord 1,0 (bij formules van 1–2 noten 2,0: `de |Heer`). Maar nooit op een onbeklemtoonde lettergreep
+van een inhoudswoord (achtervoegsel en midden 3,5): `aangezicht |van het land`, `|ge|ven op Zijn tijd`.
+Klemtonen erbij in tools/klemtoon.txt: GE-ven (en vormen), tien-DUI-zen-den. Een
 eigen `|` in `tekst/` (§ 12) gaat voor. In de versimpelde pointing staan de klemtonen niet vet (site
 en PDF), en in de notenbalk staat het accentstreepje alleen op de eerste noot (bij formules met een
 accent). Palmers pointing blijft ongewijzigd.
