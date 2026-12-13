@@ -1,4 +1,4 @@
-# controle: 27440fe680553c7b
+# controle: a7ad999c064011d1
 # GEGENEREERD uit tekst/psalmen/psalm094.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm094.md, niet dit bestand
 label:         Psalm
 chapter:       94 (95)
@@ -29,13 +29,13 @@ transpose:     G
 
 7. want Hij is onze God en wij zijn het volk van Zijn weide,
    en de |scha|pen |van |Zijn =hand.
-   Vandaag, indien u allen Zijn stem |ho|ren: |luis=ter.
+   Vandaag, indien u allen Zijn stem horen: |luis|ter.
 
 8. Verhard uw harten niet zoals |in |de |op|stand,
    op de dag van de be|proe|ving,
 
 9. waarin uw vaders Mij op de |proef |stel|den;
-   zij beproefden Mij en zij zagen Mijn werken, |veer|tig |jaar =lang.
+   zij beproefden Mij en zij zagen Mijn werken, veertig |jaar |lang.
 
 10. Ik was mishaagd over die generatie en zei:
    “Altijd dwalen |zij |in |hun |hart,
@@ -44,7 +44,7 @@ transpose:     G
 11. Zo heb Ik in Mijn |toorn |ge|zwo|ren:
    “Indien zij Mijn rust zullen |in|gaan!”
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
    en de glo|rie |en |de |kracht
-   tot in de eeuwen van de |eeu|wen. |A=men!
+   tot in de eeuwen van de eeuwen. |A|men!

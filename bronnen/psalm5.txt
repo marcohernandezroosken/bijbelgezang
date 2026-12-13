@@ -1,4 +1,4 @@
-# controle: 2f7f2d767b86ce32
+# controle: 1c2c4ec6ac407cd5
 # GEGENEREERD uit tekst/psalmen/psalm005.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm005.md, niet dit bestand
 label:         Psalm
 chapter:       5
@@ -47,7 +47,7 @@ transpose:     G
    en allen die Uw Naam liefhebben zullen |roe|men |in |U,
 
 13. want U zult de Rechtvaardige zegenen, |o |Heer;
-   U heeft ons gekroond, als met een |helm |van |wel|be=ha=gen.
+   U heeft ons gekroond, als met een helm van |wel|be|ha|gen.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer

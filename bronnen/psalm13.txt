@@ -1,4 +1,4 @@
-# controle: fe3e0d15848f0204
+# controle: 69cb9416048e3839
 # GEGENEREERD uit tekst/psalmen/psalm013.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm013.md, niet dit bestand
 label:         Psalm
 chapter:       13 (14)
@@ -22,7 +22,7 @@ transpose:     G
    er is er zelfs niet |één.
    Hun keel is een ge|o|pen|de |tom=be;
    met hun tong hebben zij be|dro=gen.
-   addergif |is |op |hun |lip=pen,
+   addergif is |op |hun |lip|pen,
    zij, wiens mond vol is van vloeken en bitter|heid.
    Hun voeten zijn snel om |bloed |te |ver|gie=ten;
    verbrijzeling en ellende zijn op hun |we=gen,
@@ -41,7 +41,7 @@ transpose:     G
 7. Wie zal Israël redding schenken van|uit |Si|on?
    Wanneer de Heer de schaamte van Zijn volk omkeert, zal Iakób zich verheugen en zal Israël vrolijk |zijn.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen en de |eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de eeuwen. |A=men!

@@ -1,4 +1,4 @@
-# controle: eb126d0c465ad370
+# controle: 6e0e4688e33a8301
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -16,18 +16,18 @@ transpose:     G
    Mijn Verdediger, de Hoorn van Mijn redding en |Mijn |On|der|steu=ner.
 
 4. Ik zal de Heer aanroepen met |lof|prij=zing,
-   en Hij zal Mij redden van |Mijn |vij|an|den.
+   en Hij zal Mij redden van Mijn |vij|an|den.
 
 5. Barensnoden van de dood om|ring|den =Mij,
    en bergstromen van wetteloosheid ver|ont|rust|ten |Mij;
 
-6. barensnoden van Hades omsingel|den |Mij;
+6. barensnoden van Hades omsingelden |Mij;
    strikken van de dood |ach|ter|haal|den =Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
    en Ik |riep |uit |tot |Mijn =God.
    Hij luisterde naar Mijn stem vanuit Zijn heilig |hei|lig=dom,
-   en Mijn uitroep voor Hem drong tot |in |Zijn |o|ren,
+   en Mijn uitroep voor Hem drong tot in |Zijn |o|ren,
 
 8. en het land wankelde en begon te beven,
    en de fundamenten van bergen werden verontrust en |wan|kel=den
@@ -38,7 +38,7 @@ transpose:     G
    kolen werden door Hem |aan|ge|sto|ken,
 
 10. en Hij boog de hemel en |daal|de =neer,
-   en schemering was |on|der |Zijn |voe=ten,
+   en schemering was onder |Zijn |voe|ten,
 
 11. en Hij besteeg de Cherubin en |vloog;
    Hij vloog op de |vleu|gels |van |de =wind,
@@ -61,7 +61,7 @@ transpose:     G
    vanwege het ademen van de |Geest |van |Uw |toorn.
 
 17. Hij zond boden uit van de hoogte en nam |Mij |op;
-   Hij nam Mij tot Zich uit |ve|le |wa|te=ren.
+   Hij nam Mij tot Zich uit vele |wa|te|ren.
 
 18. Hij verloste Mij van Mijn machtige |vij|an=den,
    en van degenen die Mij haatten, omdat zij te standvastig |voor |Mij |wa|ren.
@@ -83,7 +83,7 @@ transpose:     G
 23. want al Zijn oordelen zijn |voor |Mij,
    en Zijn inzettingen heb Ik niet ver van |Mij |ver|wij|derd.
 
-24. En Ik zal onbevlekt |zijn |bij =Hem,
+24. En Ik zal onbevlekt zijn |bij |Hem,
    en zal Mij behoeden voor Mijn |wet|te|loos|heid.
 
 25. En de Heer zal Mij vergelden naar Mijn recht|vaar|dig=heid,
@@ -106,7 +106,7 @@ transpose:     G
 
 31. Wat Mijn God betreft: Zijn weg is onbevlekt;
    de orakelen van de Heer zijn be|proefd |met =vuur;
-   Hij is een Verdediger van allen |die |op |Hem |ho=pen.
+   Hij is een Verdediger van allen die op |Hem |ho|pen.
 
 32. Want wie is God behalve de |Heer?
    En wie is God be|hal|ve |on|ze =God?
@@ -118,7 +118,7 @@ transpose:     G
    en Mij op de |hoog|ten |doet |staan;
 
 35. Die Mijn handen leert om te |strij|den,
-   Ja, U heeft Mijn armen tot een |bron|zen |boog |ge=maakt.
+   Ja, U heeft Mijn armen tot een bronzen |boog |ge|maakt.
 
 36. En U heeft Mij verdediging tot Mijn redding ge|ge|ven,
    en Uw rechterhand heeft |Mij |on|der|steund,

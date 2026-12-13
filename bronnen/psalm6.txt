@@ -1,4 +1,4 @@
-# controle: 03136d8a783a30f1
+# controle: 400907383b690b46
 # GEGENEREERD uit tekst/psalmen/psalm006.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm006.md, niet dit bestand
 label:         Psalm
 chapter:       6
@@ -10,7 +10,7 @@ pointering:    palmer
 transpose:     G
 
 2. O Heer, bestraf Mij niet in Uw |woe|de,
-   noch tuchtig |Mij |in |Uw =toorn.
+   noch tuchtig Mij |in |Uw |toorn.
 
 3. Wees Mij genadig, want Ik |ben |ziek;
    genees Mij, o Heer, want Mijn botten |zijn |ver|ont=rust,

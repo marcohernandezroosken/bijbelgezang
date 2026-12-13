@@ -1,4 +1,4 @@
-# controle: 0a3aeca29d937b12
+# controle: e1e7341cbe4af114
 # GEGENEREERD uit tekst/psalmen/psalm016.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm016.md, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
@@ -51,7 +51,7 @@ transpose:     G
    Verlos Mijn ziel van de oneerbiedige: Uw Zwaard van de |vij|and |van |Uw =hand.
 
 14. O Heer, vernietig hen van het land;
-   verstrooi |hen |in |hun |le=ven!
+   verstrooi hen |in |hun |le|ven!
    Ja, hun maag is gevuld met Uw ver|bor|gen|he|den;
    zij zijn verzadigd met |kin|de|ren
    en de overblijfselen hebben zij afgestaan aan hun |pas|ge|bo|re=nen.
@@ -59,7 +59,7 @@ transpose:     G
 15. Maar Ik zal Uw aangezicht aanschouwen met recht|vaar|dig|heid;
    Ik zal verzadigd zijn met het aanschouwen |van |Uw |glo|rie.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

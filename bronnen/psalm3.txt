@@ -1,4 +1,4 @@
-# controle: a5493381ee08ec3a
+# controle: 95d377fd2fd4699c
 # GEGENEREERD uit tekst/psalmen/psalm003.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm003.md, niet dit bestand
 label:         Psalm
 chapter:       3
@@ -17,9 +17,9 @@ transpose:     G
 ~ Diapsalma
 
 4. Maar U, o Heer, bent |Mijn |On|der|steu=ner;
-   Mijn Glorie en Degene die |Mijn |hoofd |op|heft.
+   Mijn Glorie en Degene die Mijn |hoofd |op|heft.
 
-5. Met Mijn stem riep |Ik |uit |tot |de =Heer,
+5. Met Mijn stem riep Ik |uit |tot |de |Heer,
    en Hij verhoorde Mij van Zijn |hei|li|ge |berg.
 ~ Diapsalma
 
@@ -27,7 +27,7 @@ transpose:     G
    Ik ontwaakte, want de Heer zal |Mij |on|der|steu=nen.
 
 7. Ik zal niet vrezen voor tiendui|zen|den |van |het =volk,
-   die zich rondom tegen |Mij |op|stel|len.
+   die zich rondom tegen Mij |op|stel|len.
 
 8. Sta op, o Heer; red Mij, Mijn God! † Want U heeft allen geslagen die zonder reden Mijn |vij|an|den |wa=ren;
    de tanden van de zondaars heeft |U |ver|bro|ken.
@@ -35,7 +35,7 @@ transpose:     G
 9. De redding |is |van |de |Heer,
    en Uw zegen is |o|ver |Uw |volk.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

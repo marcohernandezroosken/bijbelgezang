@@ -1,4 +1,4 @@
-# controle: 486d514b008279e1
+# controle: 492d38ae518fc605
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
@@ -32,7 +32,7 @@ transpose:     G
 
 7. Gedenk de zonden van Mijn jeugd niet, noch Mijn onwetendheid;
    gedenk Mij naar Uw ge|na|de,
-   omwille van Uw liefdadig|heid, |o |Heer.
+   omwille van Uw liefdadigheid, |o |Heer.
 
 8. Liefdadig en oprecht is de |Heer;
    daarom zal Hij de zondaars een wet stellen |voor |de |weg.

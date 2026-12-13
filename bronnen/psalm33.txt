@@ -1,4 +1,4 @@
-# controle: a8d9620541a916bb
+# controle: 03e8ef9dcf48de5c
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -10,7 +10,7 @@ pointering:    palmer
 transpose:     G
 
 2. Ik zal de Heer altijd |ze|ge=nen;
-   Zijn lof zal voortdurend |in |Mijn |mond |zijn.
+   Zijn lof zal voortdurend in |Mijn |mond |zijn.
 
 3. Mijn ziel zal zich beroemen in de |Heer;
    laat de zachtmoedigen het horen en |vro|lijk |zijn!
@@ -22,7 +22,7 @@ transpose:     G
    en verloste Mij uit al Mijn |bij|wo|ner|schap=pen.
 
 6. Nader tot Hem en |word |ver=licht,
-   en uw aangezicht zal zeker |niet |be|schaamd |wor=den.
+   en uw aangezicht zal zeker niet be|schaamd |wor|den.
 
 7. Deze arme man riep uit en de Heer luisterde |naar |hem,
    en redde hem uit al |zijn |ver|druk|king.
@@ -34,10 +34,10 @@ transpose:     G
    gelukzalig is de Man |die |op |Hem |hoopt.
 
 10. Vrees de Heer, al Zijn |hei|li=gen!
-   Want wie Hem vrezen, |heb|ben |geen |ge=brek.
+   Want wie Hem vrezen, hebben |geen |ge|brek.
 
 11. De rijken zijn arm en hongerig ge|wor|den,
-   maar wie de Heer zoeken, zullen geen enkel |goed |te|kort|ko=men.
+   maar wie de Heer zoeken, zullen geen enkel goed te|kort|ko|men.
 ~ Diapsalma
 
 12. Kom, kinderen, luister |naar |Mij:
@@ -53,7 +53,7 @@ transpose:     G
    zoek de vrede, en |jaag |haar |na.
 
 16. De ogen van de Heer zijn op de recht|vaar|di=gen,
-   en Zijn oren |tot |hun |ge|bed.
+   en Zijn oren tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
    om hun gedachtenis van het |land |uit |te |roei=en.
@@ -74,7 +74,7 @@ transpose:     G
    en die de rechtvaardige haten, |zul|len |mis|doen.
 
 23. De Heer zal de ziel van Zijn slaven |los|ko=pen;
-   en allen, die op Hem vertrouwen, zullen |ze|ker |niet |mis=doen.
+   en allen, die op Hem vertrouwen, zullen zeker |niet |mis|doen.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer

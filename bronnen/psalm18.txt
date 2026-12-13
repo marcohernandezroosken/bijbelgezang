@@ -1,4 +1,4 @@
-# controle: f5105dc4de9ae48d
+# controle: 98c6a89028c0be49
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -9,10 +9,10 @@ pointering:    palmer
 transpose:     G
 
 2. De he/melen vermelden de glo|rie |van |God;
-   en de standvastigheid verkondigt het werk van |Zijn |han|den.
+   en de standvastigheid verkondigt het werk van Zijn |han|den.
 
 3. Dag na dag |stort |woor|den |uit;
-   en nacht na nacht ver|kon|digt |ken=nis.
+   en nacht na nacht verkondigt |ken|nis.
 
 4. Er zijn geen ge|sprek|ken |noch |woor=den,
    waarin hun stemmen niet ge|hoord |wor|den.
@@ -22,11 +22,11 @@ transpose:     G
    In de zon heeft Hij Zijn tabernakel gezet;
 
 6. en als een bruidegom voortgaande |uit |Zijn |ka|mer,
-   zal Hij Zich verheugen als een reus om Zijn |weg |te |ren=nen.
+   zal Hij Zich verheugen als een reus om Zijn weg te |ren|nen.
 
 7. Zijn exodus is uit het hoogste van de hemel,
    en Zijn bestemming weer in het hoogste |van |de |he|mel.
-   Er is niets wat verborgen zal zijn voor |Zijn |warm|te.
+   Er is niets wat verborgen zal zijn voor Zijn |warm|te.
 
 8. De wet van de Heer is onbevlekt, be|ke|ren|de |zie=len;
    het getuigenis van de Heer is getrouw, onderwijzende pasge|bo|re|nen;
@@ -44,17 +44,17 @@ transpose:     G
    in het bewaren daarvan ligt grote be|lo|ning.
 
 13. Wie zal zijn overtredin|gen |be|vat|ten?
-   Reinig Mij van Mijn ver|bor|gen |zon=den.
+   Reinig Mij van Mijn verborgen |zon|den.
 
 14. En spaar Uw slaaf van de |vreem|de|lin|gen,
    zodat die niet heersen |o|ver |Mij.
    Dan zal Ik onbevlekt zijn, en gereinigd van |gro|te |zon|den,
 
-15. en dan zullen de orakelen van Mijn mond en de toewijding |van |Mijn |hart
+15. en dan zullen de orakelen van Mijn mond en de toewijding van |Mijn |hart
    voortdurend behaaglijk zijn voor |Uw |aan|ge|zicht,
    o Heer, Mijn Helper en Mijn |Los|ko|per!
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
    en de glo|rie |en |de |kracht
-   tot in de eeuwen van de |eeu|wen. |A=men!
+   tot in de eeuwen van de eeuwen. |A|men!

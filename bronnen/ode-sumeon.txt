@@ -1,4 +1,4 @@
-# controle: 0e5ef4b9c7ec0ab5
+# controle: d8a782e02da9d545
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Sumeón
 chapter:       
@@ -13,12 +13,12 @@ transpose:     G
 
 30. want mijn ogen hebben Uw |Red|ding |ge|zien,
 
-31. Die U voor het aangezicht van heel het volk |heeft |voor|be|reid:
+31. Die U voor het aangezicht van heel het volk heeft |voor|be|reid:
 
 32. een Licht tot openbaring voor de |na|ti|ën,
    en de Glorie van Uw |volk, |Is|ra|ël!”
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

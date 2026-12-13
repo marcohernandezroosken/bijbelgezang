@@ -1,4 +1,4 @@
-# controle: 3da37fd73656c785
+# controle: 013c2c0bbf370a31
 # GEGENEREERD uit tekst/psalmen/psalm039.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm039.md, niet dit bestand
 label:         Psalm
 chapter:       39 (40)
@@ -25,7 +25,7 @@ transpose:     G
    en Die niet gezien heeft op de ijdelheid van leugenachtige |waan|zin|nen.
 
 6. U heeft Uw wonderen vele gemaakt, o Heer |Mijn |God,
-   en wat Uw gedachten betreft is er niemand die met U vergele|ken |zal |wor|den.
+   en wat Uw gedachten betreft is er niemand die met U vergeleken |zal |wor|den.
    Ik zal ze verkondigen en ervan |spre|ken;
    zij zijn boven getal ver|me|nig|vul|digd.
 
@@ -73,7 +73,7 @@ transpose:     G
    “Moge de Heer |groot |ge|maakt |wor=den.”
 
 18. Maar Ik ben arm en |po|ver;
-   de Heer |zal |aan |Mij |den=ken;
+   de Heer zal |aan |Mij |den|ken;
    U bent Mijn Helper en Mijn Ver|de|di=ger,
    Mijn |God, |stel |niet |uit!
 

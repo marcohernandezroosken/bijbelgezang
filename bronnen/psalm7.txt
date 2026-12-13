@@ -1,4 +1,4 @@
-# controle: 701d0dc378ed4f2b
+# controle: fae5a5d9f27050c6
 # GEGENEREERD uit tekst/psalmen/psalm007.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm007.md, niet dit bestand
 label:         Psalm
 chapter:       7
@@ -16,13 +16,13 @@ transpose:     G
    terwijl er niemand is om Mij los te kopen |of |te |red|den.
 
 4. O Heer, Mijn God, als Ik dit ge|daan |heb;
-   als er onrechtvaardigheid in |Mijn |han|den |is;
+   als er onrechtvaardigheid in Mijn |han|den |is;
 
 5. als Ik hem vergolden heb, die Mij kwaad ver|gol|den =heeft,
-   laat Mij dan leeghandig vallen vanwege |Mijn |vij|an|den;
+   laat Mij dan leeghandig vallen vanwege Mijn |vij|an|den;
 
 6. laat de vijand Mijn ziel dan achtervolgen en |van|gen,
-   en Mijn leven vertrappen op het land, † en Mijn glorie zich doen lege|ren |in |het |stof.
+   en Mijn leven vertrappen op het land, † en Mijn glorie zich doen legeren |in |het |stof.
 
 7. Sta op, o Heer, in Uw toorn; † word verhoogd binnen de grenzen van Mijn |vij|an=den,
    naar de verordening, die U be|vo|len |heeft,
@@ -37,13 +37,13 @@ transpose:     G
    en dan zult U de rechtvaardige richten, † o God, Die harten en |nie|ren |door|zoekt.
 
 11. Rechtvaardig is Mijn hulp van|uit |God,
-   Die de oprech|ten |van |hart |redt.
+   Die de oprechten |van |hart |redt.
 
 12. De Heer is een rechtvaardige, sterke en geduldige |Rech|ter,
    Die niet elke |dag |toorn |be|zoekt.
 
 13. Als u allen niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
-   Hij heeft Zijn boog gespannen en |hem |voor|be|reid,
+   Hij heeft Zijn boog gespannen en hem |voor|be|reid,
 
 14. en heeft daarin de middelen van de dood |voor|be=reid;
    Zijn pijlen heeft Hij gesmeed voor de |bran|den|den.

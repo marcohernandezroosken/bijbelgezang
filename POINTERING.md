@@ -319,11 +319,12 @@ niet `|de |Heer`). Volgorde van voorkeur:
 4. **twee noten erbij**.
 
 Kosten in `tools/palmer.py` (`begin_versimpeld`, bijgesteld na Marco's feedback 13 dec. 18.22: niet
-herhalen weegt zwaarder dan de perfecte klemtoon): verschuiving 0 / 1,2 / 1,6 / 2,6 (`KOST_VERSIMPELD`)
+herhalen weegt zwaarder dan de perfecte klemtoon): verschuiving 0 / 1,2 (één erbij) / 1,6 (één weg;
+0,8 als die laatste noot een melisme is) / 3,2 (twee erbij) (`KOST_VERSIMPELD`, `KOST_MELISME_WEG`)
 plus de lettergreep onder de eerste noot (`KOST_EERSTE_NOOT`: klemtoon 0, zwak woordje 1,0, lidwoord/
-voorzetsel/voegwoord 2,4 (`HEEL_ZWAK`), nevenklemtoon 1,2, achtervoegsel 2,5, midden 3,0, voorvoegsel
+voorzetsel/voegwoord 2,0 (`HEEL_ZWAK`), nevenklemtoon 1,2, achtervoegsel 3,0, midden 3,0, voorvoegsel
 5,0), plus 1,5 als de formule daardoor vóór een leesteken begint. Zo: `|Er |is |geen |God` (niet
-`ge|zegd: Er ...`), `|geen |vre|ze |was`, maar `de |Heer`. Een
+`ge|zegd: Er ...`), `|geen |vre|ze |was`, `de |Heer`, `sprekende |met |Zijn |hart` (het melisme valt weg). Een
 eigen `|` in `tekst/` (§ 12) gaat voor. In de versimpelde pointing staan de klemtonen niet vet (site
 en PDF), en in de notenbalk staat het accentstreepje alleen op de eerste noot (bij formules met een
 accent). Palmers pointing blijft ongewijzigd.

@@ -1,4 +1,4 @@
-# controle: 73e897a81d16e22f
+# controle: 6bb9cf214d085a15
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
@@ -13,16 +13,16 @@ transpose:     G
    verkondig Zijn werken onder de |na|ti|ën.
 
 2. Zing voor Hem en |psalm|zing |voor |Hem;
-   vermeld al |Zijn |won|de|ren.
+   vermeld al Zijn |won|de|ren.
 
 3. Beroem u in Zijn |hei|li|ge |Naam;
-   laat het hart van wie Hem |zoe|ken |vro|lijk =zijn.
+   laat het hart van wie Hem zoeken |vro|lijk |zijn.
 
 4. Zoek de |Heer |en |word |ver=sterkt;
    zoek Zijn aange|zicht |voort|du|rend.
 
 5. Gedenk Zijn wonderen, die |Hij |ver|richt |heeft;
-   Zijn verbijsteringen en de oorde|len |van |Zijn |mond,
+   Zijn verbijsteringen en de oordelen |van |Zijn |mond,
 
 6. o zaad van Abra|ä́m, |Zijn |sla|ven;
    o zonen van Iakób, Zijn uitver|ko|re|nen!
@@ -33,11 +33,11 @@ transpose:     G
 8. Hij heeft Zijn testament tot in |eeu|wig|heid |ge=dacht;
    het Woord dat Hij bevolen heeft tot in |dui|zend |ge|ne=ra=ties,
 
-9. dat Hij gemaakt |heeft |met |A|bra=ä́m,
+9. dat Hij gemaakt heeft |met |A|bra|ä́m,
    en Zijn |eed |aan |I|za=ä́k,
 
 10. en Hij heeft het Iakób ge|steld |tot |be|vel,
-   en aan Israël tot |eeu|wig |tes|ta=ment,
+   en aan Israël tot eeuwig |tes|ta|ment,
 
 11. zeggende: “Aan u geef Ik het |land |van |Cha|na=ä́n,
    het ge|bied |van |uw |erf=deel.”
@@ -70,16 +70,16 @@ transpose:     G
    en de overste van de volken bevrijdde hem, en |liet |hem |gaan.
 
 21. Hij stelde hem aan als |heer |van |zijn |huis,
-   en als overste van heel |zijn |ei|gen|dom,
+   en als overste van heel zijn |ei|gen|dom,
 
-22. om zijn oversten te tuchti|gen |als |zich|zelf,
+22. om zijn oversten te tuchtigen |als |zich|zelf,
    en om zijn oudsten |wijs |te |ma|ken.
 
 23. En Israël |kwam |in |E|gyp=te,
    en Iakób verbleef als bijwoner in het |land |van |Cham,
 
 24. en Hij vermeerderde Zijn |volk |o|ver|vloe=dig,
-   en maakte hen krachtiger dan |hun |vij|an|den.
+   en maakte hen krachtiger dan hun |vij|an|den.
 
 25. Hij veranderde hun hart om Zijn |volk |te |ha|ten;
    om bedrieglijk om te |gaan |met |Zijn |sla=ven.
@@ -97,7 +97,7 @@ transpose:     G
    en |dood|de |hun |vis=sen.
 
 30. De grond krioelde |van |de |kik|kers,
-   in de binnenkamers |van |hun |ko|ning.
+   in de binnenkamers van |hun |ko|ning.
 
 31. Hij sprak, en de |stal|vlieg |kwam,
    en vlooien in |heel |hun |ge|bied.
@@ -106,13 +106,13 @@ transpose:     G
    een verslindend |vuur |in |hun |land.
 
 33. En Hij sloeg hun wijnrank en hun |vij|gen|bo|men,
-   en verbrijzelde alle bomen |van |hun |ge|bied.
+   en verbrijzelde alle bomen van |hun |ge|bied.
 
 34. Hij sprak, en de |sprink|haan |kwam,
    en de treksprinkhaan, die |zon|der |ge|tal =is,
 
 35. en hij vrat al het |gras |van |het |land =op,
-   en vrat alle vruchten |van |hun |land |op.
+   en vrat alle vruchten van |hun |land |op.
 
 36. En Hij sloeg de eerstgebore|ne |van |het |land;
    de eersteling van |al |hun |zwoe|gen.
@@ -144,7 +144,7 @@ transpose:     G
 45. zodat zij Zijn inzettingen in acht |zou|den |ne|men,
    en Zijn wet |zou|den |zoe|ken.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

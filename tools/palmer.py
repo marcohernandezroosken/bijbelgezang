@@ -236,15 +236,17 @@ STIJL = "versimpeld"
 # 'de |Heer', niet '|de |Heer'. Maar (feedback 18.22): niet herhalen is belangrijker dan de perfecte
 # klemtoon: '|Er |is |geen |God', '|geen |vre|ze |was'; en de formule begint niet vóór een leesteken
 # ('ge|zegd: Er is geen God' niet).
-KOST_VERSIMPELD = {0: 0.0, -1: 1.2, 1: 1.6, -2: 2.6}  # verschuiving t.o.v. precies passend
-KOST_EERSTE_NOOT = {"klem": 0.0, "zwak": 1.0, "neven": 1.2, "eind": 2.5, "midden": 3.0,
+KOST_VERSIMPELD = {0: 0.0, -1: 1.2, 1: 1.6, -2: 3.2}  # verschuiving t.o.v. precies passend
+KOST_EERSTE_NOOT = {"klem": 0.0, "zwak": 1.0, "neven": 1.2, "eind": 3.0, "midden": 3.0,
                     "voorvoegsel": 5.0}
 HEEL_ZWAK = set("""de het een en of van te in op aan met tot om uit bij door naar""".split())
-KOST_HEEL_ZWAK = 2.4                                    # lidwoord, voorzetsel, voegwoord
+KOST_HEEL_ZWAK = 2.0                                    # lidwoord, voorzetsel, voegwoord
+KOST_MELISME_WEG = 0.8          # één noot weg als die laatste noot een melisme is: 'sprekende | met Zijn hart'
+
 KOST_LEESTEKEN = 1.5                                    # formule begint vóór een leesteken
 
 
-def begin_versimpeld(soort, n, woord=None, leesteken=None):
+def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
     """soort per lettergreep; woord = het woord (kleine letters) per lettergreep; leesteken =
     True voor de laatste lettergreep van een woord met een leesteken erachter."""
     L = len(soort)
@@ -256,7 +258,7 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None):
         f = exact + d
         if f < 0 or f >= L:
             continue
-        c = KOST_VERSIMPELD[d]
+        c = KOST_MELISME_WEG if d == 1 and melisme else KOST_VERSIMPELD[d]
         if soort[f] == "zwak" and woord and woord[f] in HEEL_ZWAK:
             c += KOST_HEEL_ZWAK
         else:
@@ -579,7 +581,8 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
               for core_l in [kern(toks[ti])[1].lower()]}
         f = begin_versimpeld([x[2] for x in flat], n, [wd[x[0]][0] for x in flat],
                              [x[1] == len(wd[x[0]][1]) - 1 and any(c in wd[x[0]][2] for c in ",;:.!?“”\"")
-                              for x in flat])
+                              for x in flat],
+                             formula.rstrip().endswith(")"))
     if f is not None and not toon.endswith("-nk"):
         # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
         # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)

@@ -1,4 +1,4 @@
-# controle: cc953b9af5214d4c
+# controle: 9d557e571e9fbd49
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
@@ -102,7 +102,7 @@ transpose:     G
    hij zal buigen en vallen terwijl hij heerst over de |po|ve|re.
 
 32. Hij heeft in |zijn |hart |ge|zegd:
-   “God |is |het |ver|ge=ten;
+   “God is |het |ver|ge|ten;
    Hij heeft Zijn aangezicht |af|ge|wend,
    zodat Hij het |nooit |zou |zien.”
 
@@ -129,7 +129,7 @@ transpose:     G
 39. om te oordelen voor de wees en de |ne|de|ri|ge,
    zodat de mens niet langer zeer zou |roe|men |op |het =land.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

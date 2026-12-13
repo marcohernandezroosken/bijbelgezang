@@ -1,4 +1,4 @@
-# controle: 66089f6f89c27d9d
+# controle: b96a4dc5c9681731
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -28,7 +28,7 @@ transpose:     G
 6. “Ik echter ben door Hem aangesteld tot Koning op Sion, Zijn |hei|li|ge |berg,
    verkondigende het be|sluit |van |de =Heer:
 
-7. de Heer |heeft |tot |Mij |ge=zegd:
+7. de Heer heeft |tot |Mij |ge|zegd:
    ‘U bent Mijn Zoon; vandaag heb Ik U |voort|ge|bracht.
 
 8. Vraag het van Mij, en Ik zal U de natiën ge|ven |tot |Uw |erf=deel,
@@ -41,14 +41,14 @@ transpose:     G
    laat u tuchtigen, allen die het land |oor|de|len.
 
 11. Dien de |Heer |met |vre|ze,
-   en verheug |u |met |be=ving.
+   en verheug u |met |be|ving.
 
 12. Grijp de tucht aan, zodat de Heer |niet |toor|nig |wordt,
    en u allen vergaan van de rechtvaardige weg, † wanneer Zijn woede |wel|dra |ont=brandt.
-   Gelukza|lig |zijn |al|len,
+   Gelukzalig |zijn |al|len,
    die hun vertrouwen op Hem ge|steld |heb|ben!
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A=men!
