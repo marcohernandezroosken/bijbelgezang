@@ -324,7 +324,7 @@ eerder 1,6; één later 1,2. Een eigen `|` in `tekst/` (§ 12) gaat voor.
 Palmer" (Marco: in de site heet het "pointing"), onthouden in `bg_pointering`; ook autoplay volgt die keuze. De keuzepagina's voor andere
 tonen (`alternatief:`) zijn versimpeld, de `-nk`-proef blijft zoals hij was.
 
-**Notenbalk bovenaan** (Marco 13 december): de noten die herhaald mogen worden staan half doorzichtig,
+**Notenbalk bovenaan** (Marco 13 december): de noten die herhaald mogen worden staan als open halve noot,
 de noten die mogen wegvallen tussen haakjes, volgens de pointing van de pagina (`stijl_marks` in
 psalmpoint.py). Versimpeld: de laatste noot van mediatie en slot (beide). Palmer: herhalen op de noot na
 het eerste accent (twee accenten met een noot ertussen) en op de laatste noot (bij II.1-slot en VII met

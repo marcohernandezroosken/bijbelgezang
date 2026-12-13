@@ -994,7 +994,7 @@ def nk_marks(n, acc):
 
 def stijl_marks(n, acc, rol, meta):
     """Notenbalk bovenaan (Marco 13 dec.): {note index: {'doorz', 'weg'}} volgens de pointering
-    van deze pagina. 'doorz' = mag herhaald worden (half doorzichtig), 'weg' = mag wegvallen
+    van deze pagina. 'doorz' = mag herhaald worden (open halve noot), 'weg' = mag wegvallen
     (tussen haakjes). Versimpeld (POINTERING.md § 14): de laatste noot, beide. Palmer: herhalen
     op de noot na het eerste accent (als er twee accenten zijn met een noot ertussen) en op de
     laatste noot (bij II.1-slot en VII met twee accenten: op het laatste accent); wegvallen: de
@@ -1051,13 +1051,16 @@ def formula_sequence(meta, verses):
         for k, g in enumerate(neumes):
             last = (k == len(neumes) - 1) and not nk
             wit = 2 if "wit" in mk.get(k, ()) else 1        # '-nk': a note that may be repeated is
+            fl = set(mk.get(k, set()))
+            if "doorz" in fl and not last:                  # pointing (Marco 13 dec.): a note that may be
+                fl.add("wit")                               # repeated = an open half note (sounds 1 beat)
             if len(g) == 1:                                 # a half note: drawn hollow
-                evs.append(("n", g[0], 2 if last else wit, k in acc, mk.get(k, set())))
+                evs.append(("n", g[0], 2 if last or "doorz" in fl else wit, k in acc, fl))
             else:                                 # podatus/clivis: last note lengthened if final
                 qls = [wit] * len(g)
-                if last:
+                if last or "doorz" in fl:         # (pointing: only the repeated last note open)
                     qls[-1] = 2
-                evs.append(("p", g, qls, k in acc, mk.get(k, set())))
+                evs.append(("p", g, qls, k in acc, fl))
         evs.append(("r", 2))
         return evs
 
@@ -1177,19 +1180,13 @@ def osmd_fragment(meta, verses):
              "var w=+r.getAttribute('width'),h=+r.getAttribute('height'),y=+r.getAttribute('y');"
              "if(w<=1.6&&h>20){var nh=h*0.5;r.setAttribute('y',(y+(h-nh)/2).toFixed(2));"
              "r.setAttribute('height',nh.toFixed(2));}});})();")
-    weg, doorz, k = [], [], 0                              # '-nk': brackets around the notes that
+    weg, k = [], 0                              # '-nk': brackets around the notes that
     for events in formula_sequence(meta, verses):          # may fall away (OSMD draws no notehead
         for ev in events:                                  # parentheses: added after rendering,
             cnt = len(ev[1]) if ev[0] == "p" else 1        # by the order of the stave notes)
             if len(ev) > 4 and "weg" in ev[4]:
                 weg.extend(range(k, k + cnt))
-            if len(ev) > 4 and "doorz" in ev[4]:           # may be repeated: the (last) note,
-                doorz.append(k + cnt - 1)                  # half transparent (Marco 13 dec.)
             k += cnt
-    if doorz:
-        after += ("(function(){var s=document.getElementById('tone-staff').querySelector('svg');"
-                  f"if(!s)return;var w={json.dumps(doorz)},ns=s.querySelectorAll('.vf-stavenote');"
-                  "w.forEach(function(i){var g=ns[i];if(g)g.setAttribute('opacity','0.5');});})();")
     if weg:
         after += ("(function(){var s=document.getElementById('tone-staff').querySelector('svg');"
                   f"if(!s)return;var w={json.dumps(weg)},ns=s.querySelectorAll('.vf-stavenote');"
