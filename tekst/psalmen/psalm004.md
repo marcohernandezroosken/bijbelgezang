@@ -29,6 +29,6 @@ transpose: G
     vanaf de tijd van hun graan, wijn en olie zijn zij vermenigvuldigd.
 
 [9] In vrede zal Ik tezamen neerliggen en slapen,
-    want U, o Heer, alleen heeft Mij op hoop doen legeren.
+    want U, o Heer, alleen heeft Mij op | hoop doen legeren.
 
 [doxologie]

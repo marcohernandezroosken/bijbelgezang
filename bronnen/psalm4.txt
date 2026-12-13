@@ -1,4 +1,4 @@
-# controle: 6dedbd621d722739
+# controle: a0e807898474325a
 # GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4
@@ -32,7 +32,7 @@ transpose:     G
    vanaf de tijd van hun graan, wijn en olie zijn zij ver|me|nig|vul|digd.
 
 9. In vrede zal Ik tezamen neerliggen en |sla|pen,
-   want U, o Heer, alleen heeft Mij op hoop |doen |le|ge|ren.
+   want U, o Heer, alleen heeft Mij op |hoop |doen |le|ge=ren.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer
