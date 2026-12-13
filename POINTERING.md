@@ -305,6 +305,13 @@ Een `|` in een regel die volgens de afwisseling gereciteerd wordt, geeft die reg
 De keuzepagina's (`alternatief:`, `-nk`) worden opnieuw automatisch gezet en volgen de `|` niet.
 Eerste toepassing: psalm 1 (de slotregels van vers 2–6).
 
+## 14. `pointering: palmer-eind` (Marco 13 december 2026)
+
+Met `pointering: palmer-eind` in de kop loopt de formule vanaf zijn begin één noot per lettergreep door:
+geen `=` of `||` midden in de formule. Alleen aan het eind vallen noten weg (te kort) of wordt de laatste
+noot herhaald (te lang). Het begin wordt gekozen zoals bij Palmer: de accentnoten zo goed mogelijk op een
+klemtoon (`begin_eind` in tools/palmer.py). Eerste toepassing: psalm 12.
+
 ## 13. Psalm 11–14 op Palmer (Marco 13 december 2026)
 
 Psalm 11–14 hadden de eigen pointering van de vertaler. Sinds 13 december staan ze, net als de andere

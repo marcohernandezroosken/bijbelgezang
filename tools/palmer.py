@@ -224,6 +224,27 @@ def vast_begin(L, n, f):
     return marks
 
 
+def begin_eind(soort, n, acc):
+    """'pointering: palmer-eind' (Marco 13 dec.): de formule loopt van zijn begin één noot per
+    lettergreep door; alleen aan het eind vallen noten weg (te kort) of wordt de laatste noot
+    herhaald (te lang). Gekozen wordt het begin waarbij de accentnoten het best op een klemtoon
+    vallen (zelfde kosten als Palmer); bij gelijke kosten het laatste begin."""
+    L = len(soort)
+    best = None
+    for f in range(L):
+        c, op = 0.0, [f + a for a in acc if f + a < L]
+        if len(op) < len(acc):                       # an accent note drops out: avoid
+            c += 8.0 * (len(acc) - len(op))
+        c += sum(KOST_ACCENT[soort[s]] for s in op)
+        weg = max(0, n - (L - f))
+        if weg:                                      # abrupt form: only on a real accent
+            c += 0 if op and op[-1] == L - 1 and soort[L - 1] == "klem" else 3.0 + 0.3 * weg
+        c += kost_overtollig(max(0, L - f - n))
+        if best is None or c <= best[0]:
+            best = (c, f)
+    return best[1] if best else None
+
+
 def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None, vast=None):
     """sylls: syllables of the (last segment of the) half-line; soort[i] = kind of syllable
     i as an accent (see KOST_ACCENT). vast = syllable where the formula must begin (the
@@ -530,6 +551,9 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
             f = next((i for i, x in enumerate(flat) if x[:2] == (ti, j)), None)
         if f is None:
             WARN.append(f"'|' niet in het laatste deel van de halfregel, genegeerd: {text}")
+    eind = meta.get("pointering", "").strip().lower() == "palmer-eind"
+    if f is None and eind and not mech and acc and not toon.endswith("-nk"):
+        f = begin_eind([x[2] for x in flat], n, acc)
     if f is not None and not toon.endswith("-nk"):
         # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
         # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)

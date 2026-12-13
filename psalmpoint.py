@@ -555,7 +555,7 @@ def parse_file(path):
                             if intro:
                                 sv["lines"][si] += [intro, True]   # True = strict (see build_words)
                         start = None
-        elif meta["pointering"].strip().lower() == "palmer":
+        elif meta["pointering"].strip().lower().startswith("palmer"):
             # Palmer-pointed source (tools/palmer.py): '/' splits, every | = || is a
             # formula note; the intonation only where it fits, else left out (Palmer
             # p. x, (d)).

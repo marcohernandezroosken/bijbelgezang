@@ -107,7 +107,7 @@ def song_bron(u, old_path):
     head, body = lb.song_lines(u)
     rol = roles(body)
     meta_toon = u["meta"].get("toon", "")
-    hand = u["meta"].get("pointering", "").lower() != "palmer"
+    hand = not u["meta"].get("pointering", "").lower().startswith("palmer")
     lines, vast = [], {}
     for i, line in enumerate(body):
         line = line.replace("\x01", "").replace("\x03", "")
