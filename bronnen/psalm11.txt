@@ -1,4 +1,4 @@
-# controle: ac42f502fd2b42cd
+# controle: de8928126dfbc21b
 # GEGENEREERD uit tekst/psalmen/psalm011.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm011.md, niet dit bestand
 label:         Psalm
 chapter:       11 (12)
@@ -22,7 +22,7 @@ transpose:     G
    onze lippen zijn van ons: |wie |is |on|ze =Heer?”
 
 6. “Vanwege de ellende van de Arme en vanwege het kreunen van de Po|ve|re,
-   zal Ik nu op|staan, |zegt |de |Heer:
+   zal Ik nu |op|staan, |zegt |de =Heer:
    Ik zal Hem in de redding |plaat|sen;
    Ik zal vrijmoedig |voor |Hem |spre|ken.”
 

@@ -19,7 +19,7 @@ transpose: G
     onze lippen zijn van ons: | wie is onze Heer?”
 
 [6] “Vanwege de ellende van de Arme en vanwege het kreunen van de Povere,
-    zal Ik nu op|staan, zegt de Heer:
+    zal Ik nu | opstaan, zegt de Heer:
     Ik zal Hem in de redding plaatsen;
     Ik zal vrijmoedig | voor Hem spreken.”
 
