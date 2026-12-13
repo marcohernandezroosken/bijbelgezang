@@ -17,7 +17,7 @@ Pointering:
   * `%@ pointering: palmer`: de lettergrepen zet tools/palmer.py (Palmers regels, POINTERING.md);
     een eigen `|` in tekst/ (Marco 12 dec.) legt vast waar de formule begint, palmer.py zet de
     rest van die halfregel; regels zonder `|` gaan helemaal automatisch;
-  * anders (pointering met de hand, psalm 11-14, Mariám, Zacharías): de bestaande pointering
+  * anders (pointering met de hand: Mariám, Zacharías): de bestaande pointering
     blijft staan zolang de tekst van die halfregel gelijk blijft; is de tekst veranderd, dan
     zet palmer.py die regel en meldt het script dat.
 """

@@ -126,6 +126,11 @@ def melodieen(path, rel, meta, verses):
         if alt != toon:
             am, av = variant(path, toon=alt)
             out.append((f"{base}-{alt}{ext}", f"Toon {alt}", am, av))
+    eigen = os.path.join(SRC, "eigen", os.path.basename(path))  # Marco 13 dec.: zijn oude pointering
+    if os.path.exists(eigen):                                   # als keuze in devmodus
+        em, ev = pp.parse_file(eigen)
+        etoon = em["toon"].split()[-1] if em["toon"] else toon
+        out.append((f"{base}-eigen{ext}", f"Eigen ({etoon})", em, ev))
     return out
 
 

@@ -1,10 +1,11 @@
-# controle: 7ce7b635b8e29ab7
+# controle: fe1224c7cfa34264
 # GEGENEREERD uit tekst/psalmen/psalm013.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm013.md, niet dit bestand
 label:         Psalm
 chapter:       13 (14)
 psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       De dwaas heeft in zijn hart gezegd
 toon:          IV.6
+pointering:    palmer
 transpose:     G
 
 1. De dwaas heeft in zijn hart gezegd: “Er |is |geen |God”;
@@ -15,7 +16,7 @@ transpose:     G
 2. De Heer heeft neergekeken uit de hemel over de zonen |van |de |men|sen,
    om te zien of er iemand is die het begrijpt of die God |zoekt.
 
-3. Zij zijn |al|len |af=ge=we|ken;
+3. Zij zijn allen |af|ge|we|ken;
    samen zijn zij nutteloos gewor|den.
    “Er is niemand die liefda|dig|heid |toont;
    er is er zelfs niet |één.
@@ -31,16 +32,16 @@ transpose:     G
 4. Zullen alle werkers van wetteloosheid niet leren; zij die Mijn volk ope|ten |als |brood?
    Zij hebben de Heer niet aangeroe|pen.
 
-5. Daar hebben zij gehuiverd met vreze, terwijl |er |geen |vre=ze |was,
+5. Daar hebben zij gehuiverd met vreze, terwijl |er |geen |vre|ze =was,
    want God is met de rechtvaardige genera|tie.
 
 6. Zij hebben de raad van de ar|me |be|schaamd,
    omdat de Heer zijn hoop |is.
 
-7. Wie zal Israël redding schenken va|nuit |Si|on?
+7. Wie zal Israël redding schenken |van|uit |Si|on?
    Wanneer de Heer de schaamte van Zijn volk omkeert, zal Iakób zich verheugen en zal Israël vrolijk |zijn.
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
    zij de zegen en de |eer
-   en de glo|rie |en |de |kracht
+   en de glorie |en |de |kracht
    tot in de eeuwen van de eeuwen. A|men!

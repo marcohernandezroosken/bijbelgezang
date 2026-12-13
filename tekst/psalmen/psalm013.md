@@ -1,5 +1,6 @@
 # Psalm 13 (14) | De dwaas heeft in zijn hart gezegd
 toon: IV.6
+pointering: palmer
 transpose: G
 
 > Ten einde toe; een psalm van Dauíd.

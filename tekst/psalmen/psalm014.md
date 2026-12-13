@@ -1,5 +1,6 @@
 # Psalm 14 (15) | O Heer, wie zal verblijven in Uw tabernakel
 toon: VIII.5
+pointering: palmer
 alternatief: V.2
 transpose: G
 

@@ -1,5 +1,6 @@
 # Psalm 11 (12) | Red Mij, o Heer
 toon: I.2
+pointering: palmer
 alternatief: VII.1
 transpose: G
 

@@ -303,3 +303,10 @@ Regels zonder `|` en psalmen zonder `|` gaan helemaal automatisch. De handmatige
 Een `|` in een regel die volgens de afwisseling gereciteerd wordt, geeft die regel een formule (met melding).
 De keuzepagina's (`alternatief:`, `-nk`) worden opnieuw automatisch gezet en volgen de `|` niet.
 Eerste toepassing: psalm 1 (de slotregels van vers 2–6).
+
+## 13. Psalm 11–14 op Palmer (Marco 13 december 2026)
+
+Psalm 11–14 hadden de eigen pointering van de vertaler. Sinds 13 december staan ze, net als de andere
+psalmen, op `pointering: palmer`. De oude pointering is bewaard in `bronnen/eigen/psalm<N>.txt` en
+verschijnt in devmodus als keuze **Eigen (toon)** (`psalm<N>-eigen.html`). Die bestanden worden niet
+gegenereerd: verandert de tekst in `tekst/`, dan loopt de eigen versie achter.

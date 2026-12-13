@@ -1,0 +1,33 @@
+# EIGEN POINTERING van Marco (stand 12 dec. 2026), bewaard als keuzepagina in devmodus.
+# Niet gegenereerd; wordt niet bijgewerkt als de tekst in tekst/ verandert.
+label:         Psalm
+chapter:       14 (15)
+psalmtitle:    Een psalm van Dauíd.
+heading:       O Heer, wie zal verblijven in Uw tabernakel
+toon:          VIII.5
+alternatief:   V.2
+transpose:     G
+
+1. O Heer, wie zal verblijven in Uw taber|na|kel?
+   En wie zal zich legeren op Uw |hei|li|ge |berg?
+
+2. Hij, Die onbevlekt voortgaat en rechtvaardigheid |werkt;
+   de waarheid sprekende |met |Zijn |hart
+
+3. Die niet bedrogen heeft met Zijn tong, †
+   noch Zijn naaste kwaad aangedaan |heeft,
+   en geen laster tegen Zijn bloedverwant |heeft |aan|vaard.
+
+4. De kwaaddoener is veracht geweest tegenover Hem,
+   maar wie de Heer vreest, |eert |Hij;
+   Hij, Die zweert aan Zijn naaste en |het |niet |ont|bindt.
+
+5. Zijn goud heeft Hij niet gegeven tegen |ren|te,
+   en Hij heeft geen geschenk ontvangen tegen |de |on|schul=di|ge.
+   Hij Die deze dingen |doet
+   zal tot in eeuwig|heid |niet |wan=ke|len.
+
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
+   zij de |ze|gen |en =de |eer
+   en de glorie en de |kracht
+   tot in de eeuwen van de |eeuw|en. |A|men!
