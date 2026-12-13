@@ -232,6 +232,8 @@ def build():
                                                        for r2, l2, _, _ in mel]}
                 nav["pt"] = {"stijl": "versimpeld",
                              "ander": os.path.basename(pal_rel) if pal and r == rel else None}
+                if pp.yes(m["plechtig"]) or r.endswith("-eigen.html"):   # met de hand gepointeerd
+                    nav["pt"] = None
                 pp.render_sing_html(m, v, os.path.join(OUT, r), a.size, a.step, a.style, a.versegap, nav)
                 if r != rel:
                     print("gezet:", r)

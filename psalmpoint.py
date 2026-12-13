@@ -992,6 +992,38 @@ def nk_marks(n, acc):
     return out
 
 
+def stijl_marks(n, acc, rol, meta):
+    """Notenbalk bovenaan (Marco 13 dec.): {note index: {'doorz', 'weg'}} volgens de pointering
+    van deze pagina. 'doorz' = mag herhaald worden (half doorzichtig), 'weg' = mag wegvallen
+    (tussen haakjes). Versimpeld (POINTERING.md § 14): de laatste noot, beide. Palmer: herhalen
+    op de noot na het eerste accent (als er twee accenten zijn met een noot ertussen) en op de
+    laatste noot (bij II.1-slot en VII met twee accenten: op het laatste accent); wegvallen: de
+    voorbereidende noten vóór het eerste accent en de noten na het laatste accent."""
+    stijl = meta.get("pt_stijl", "")
+    out = {}
+    if not stijl or not n:
+        return out
+    if stijl == "versimpeld":
+        out[n - 1] = {"doorz", "weg"}
+        return out
+    toon = (meta["toon"] or "").split()[-1] if meta["toon"] else ""
+    toon = toon.removesuffix("-nl")
+    fam = toon.split(".")[0]
+    acc = sorted(acc)
+    mech = (rol == "med" and fam in ("I", "VI")) or (rol == "slot" and toon in ("IV.7", "IV.9"))
+    if mech or not acc:
+        for i in range(n - 1):
+            out.setdefault(i, set()).add("weg")
+        return out
+    opn = (fam == "VII" and len(acc) == 2) or (toon == "II.1" and rol == "slot")
+    if len(acc) == 2 and acc[1] - acc[0] > 1:
+        out.setdefault(acc[0] + 1, set()).add("doorz")
+    out.setdefault(acc[-1] if opn else n - 1, set()).add("doorz")
+    for i in list(range(acc[0])) + list(range(acc[-1] + 1, n)):
+        out.setdefault(i, set()).add("weg")
+    return out
+
+
 def formula_sequence(meta, verses):
     """The tone formula as a list of measures (one per section, for the dividers).
     Each measure is a list of events: ('n', step, beats) a note, ('r', beats) a rest,
@@ -1009,13 +1041,13 @@ def formula_sequence(meta, verses):
 
     nk = (meta["toon"] or "").strip().endswith("-nk")
 
-    def cadence(neumes, acc=()):
+    def cadence(neumes, acc=(), rol="slot"):
         """The last note of the line is lengthened to a half note (two beats), then a
         half rest (two quarter-rests / a breath). A 4th item True = accented (^).
         '-nk' (Marco 10 dec.): all quarter notes; a 5th item = {'wit'} for a note that may be
         repeated (drawn hollow) and/or {'weg'} for one that may fall away (in brackets)."""
         evs = []
-        mk = nk_marks(len(neumes), acc) if nk else {}
+        mk = nk_marks(len(neumes), acc) if nk else stijl_marks(len(neumes), acc, rol, meta)
         for k, g in enumerate(neumes):
             last = (k == len(neumes) - 1) and not nk
             wit = 2 if "wit" in mk.get(k, ()) else 1        # '-nk': a note that may be repeated is
@@ -1036,7 +1068,7 @@ def formula_sequence(meta, verses):
         measures.append(plain(intro))
     measures.append([("n", 0, 4)])               # reciting tenor (hollow whole note)
     if med:
-        measures.append(cadence(med, accents(med_s)))
+        measures.append(cadence(med, accents(med_s), "med"))
     measures.append([("n", 0, 4)])               # reciting tenor
     if end:
         measures.append(cadence(end, accents(end_s)))
@@ -1145,13 +1177,19 @@ def osmd_fragment(meta, verses):
              "var w=+r.getAttribute('width'),h=+r.getAttribute('height'),y=+r.getAttribute('y');"
              "if(w<=1.6&&h>20){var nh=h*0.5;r.setAttribute('y',(y+(h-nh)/2).toFixed(2));"
              "r.setAttribute('height',nh.toFixed(2));}});})();")
-    weg, k = [], 0                                         # '-nk': brackets around the notes that
+    weg, doorz, k = [], [], 0                              # '-nk': brackets around the notes that
     for events in formula_sequence(meta, verses):          # may fall away (OSMD draws no notehead
         for ev in events:                                  # parentheses: added after rendering,
             cnt = len(ev[1]) if ev[0] == "p" else 1        # by the order of the stave notes)
             if len(ev) > 4 and "weg" in ev[4]:
                 weg.extend(range(k, k + cnt))
+            if len(ev) > 4 and "doorz" in ev[4]:           # may be repeated: the (last) note,
+                doorz.append(k + cnt - 1)                  # half transparent (Marco 13 dec.)
             k += cnt
+    if doorz:
+        after += ("(function(){var s=document.getElementById('tone-staff').querySelector('svg');"
+                  f"if(!s)return;var w={json.dumps(doorz)},ns=s.querySelectorAll('.vf-stavenote');"
+                  "w.forEach(function(i){var g=ns[i];if(g)g.setAttribute('opacity','0.5');});})();")
     if weg:
         after += ("(function(){var s=document.getElementById('tone-staff').querySelector('svg');"
                   f"if(!s)return;var w={json.dumps(weg)},ns=s.querySelectorAll('.vf-stavenote');"
@@ -2556,6 +2594,10 @@ def keuze_head(k):
             % (json_dumps("bg_keuze_" + k["key"]), json_dumps(files)))
 
 
+def pp_plechtig(meta):
+    return yes(meta["plechtig"])
+
+
 def pt_head(pt):
     """Pointering (Marco 13 dec.): standaard de versimpelde, Palmers als optie in het instellingen-
     menu, onthouden in bg_pointering (alle pagina's). Een pagina met de andere vorm springt door."""
@@ -2572,7 +2614,7 @@ def pt_menu(pt):
         return ""
     opt = "".join(f'<option value="{v}"{" selected" if v == pt["stijl"] else ""}>{l}</option>'
                   for v, l in (("versimpeld", "Versimpeld"), ("palmer", "Palmer")))
-    return ('<label class="trsel">Pointering <select id="ptSel">' + opt + '</select></label>'
+    return ('<label class="trsel">Pointing <select id="ptSel">' + opt + '</select></label>'
             "<script>(function(){var s=document.getElementById('ptSel');if(!s)return;"
             "s.addEventListener('change',function(){try{localStorage.setItem('bg_pointering',s.value);}catch(e){}"
             "location.href=%s+location.hash;});})();</script>" % json_dumps(pt["ander"]))
@@ -2637,6 +2679,10 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         body.append(keuze_html(keuze))                   # verborgen, behalve met ?keuze=aan (Marco 8 dec.)
     if meta["subtitle"]:
         body.append(f'<p class="tone{" k" if keuze else ""}">{esc(meta["subtitle"])}</p>')
+    if pt:                                               # pointering van deze pagina, voor de notenbalk
+        meta = dict(meta, pt_stijl=pt["stijl"])
+    elif meta["pointering"].strip().lower().startswith("palmer") and not pp_plechtig(meta):
+        meta = dict(meta, pt_stijl="versimpeld")
     frag = osmd_fragment(meta, verses)
     if frag:
         body.append(frag)

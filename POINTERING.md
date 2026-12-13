@@ -305,7 +305,7 @@ Een `|` in een regel die volgens de afwisseling gereciteerd wordt, geeft die reg
 De keuzepagina's (`alternatief:`, `-nk`) worden opnieuw automatisch gezet en volgen de `|` niet.
 Eerste toepassing: psalm 1 (de slotregels van vers 2–6).
 
-## 14. Versimpelde pointering, de standaard (Marco 13 december 2026)
+## 14. Versimpelde pointing, de standaard (Marco 13 december 2026)
 
 Sinds 13 december is de **versimpelde pointering** de standaard op de site, in de bronnen en in de PDF.
 De formule loopt één noot per lettergreep door: nooit een `=` of `||` midden in de formule. Bij
@@ -320,9 +320,17 @@ eerder 1,6; één later 1,2. Een eigen `|` in `tekst/` (§ 12) gaat voor.
 
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
-`<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointering: Versimpeld |
-Palmer", onthouden in `bg_pointering`; ook autoplay volgt die keuze. De keuzepagina's voor andere
+`<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |
+Palmer" (Marco: in de site heet het "pointing"), onthouden in `bg_pointering`; ook autoplay volgt die keuze. De keuzepagina's voor andere
 tonen (`alternatief:`) zijn versimpeld, de `-nk`-proef blijft zoals hij was.
+
+**Notenbalk bovenaan** (Marco 13 december): de noten die herhaald mogen worden staan half doorzichtig,
+de noten die mogen wegvallen tussen haakjes, volgens de pointing van de pagina (`stijl_marks` in
+psalmpoint.py). Versimpeld: de laatste noot van mediatie en slot (beide). Palmer: herhalen op de noot na
+het eerste accent (twee accenten met een noot ertussen) en op de laatste noot (bij II.1-slot en VII met
+twee accenten op het laatste accent); wegvallen de voorbereidende noten vóór het eerste accent en de
+noten na het laatste accent (mechanische mediaties van I en VI: alle noten behalve de laatste). De
+`-nk`-proef houdt zijn eigen tekens; met de hand gepointeerde pagina's krijgen geen tekens.
 
 ## 13. Psalm 11–14 op Palmer (Marco 13 december 2026)
 
