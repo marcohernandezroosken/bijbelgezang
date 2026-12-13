@@ -1,4 +1,4 @@
-# controle: 6e0e4688e33a8301
+# controle: 5706e4652cda8874
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -37,7 +37,7 @@ transpose:     G
    en er laaide vuur op van Zijn |aan|ge=zicht;
    kolen werden door Hem |aan|ge|sto|ken,
 
-10. en Hij boog de hemel en |daal|de =neer,
+10. en Hij boog de hemel en daalde |neer,
    en schemering was onder |Zijn |voe|ten,
 
 11. en Hij besteeg de Cherubin en |vloog;
@@ -77,7 +77,7 @@ transpose:     G
 21. En de Heer vergold Mij naar Mijn recht|vaar|dig=heid;
    ja, naar de reinheid van Mijn handen ver|gold |Hij |Mij,
 
-22. want Ik heb de wegen van de |Heer |be=waakt,
+22. want Ik heb de wegen van de Heer be|waakt,
    en Ik ben niet oneerbiedig afge|we|ken |van |Mijn =God;
 
 23. want al Zijn oordelen zijn |voor |Mij,
@@ -105,7 +105,7 @@ transpose:     G
    en door de Heer zal Ik over een |muur |klim|men.
 
 31. Wat Mijn God betreft: Zijn weg is onbevlekt;
-   de orakelen van de Heer zijn be|proefd |met =vuur;
+   de orakelen van de Heer zijn beproefd met |vuur;
    Hij is een Verdediger van allen die op |Hem |ho|pen.
 
 32. Want wie is God behalve de |Heer?
@@ -123,7 +123,7 @@ transpose:     G
 36. En U heeft Mij verdediging tot Mijn redding ge|ge|ven,
    en Uw rechterhand heeft |Mij |on|der|steund,
 
-   en Uw tucht heeft Mij ten einde |toe |her=steld,
+   en Uw tucht heeft Mij ten einde toe her|steld,
    ja, Uw tucht: zij is het die Mij |zal |on|der|wij=zen;
 
 37. U heeft Mij voetsporen onder Mij ver|breed,

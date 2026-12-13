@@ -1,4 +1,4 @@
-# controle: d9842a4880205989
+# controle: b74e2aa16abb4815
 # GEGENEREERD uit tekst/psalmen/psalm008.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm008.md, niet dit bestand
 label:         Psalm
 chapter:       8
@@ -8,7 +8,7 @@ toon:          VIII.2
 pointering:    palmer
 transpose:     G
 
-2. O Heer, onze Heer, hoe wonderbaar is Uw Naam in |heel |het =land,
+2. O Heer, onze Heer, hoe wonderbaar is Uw Naam in heel het |land,
    want Uw majesteit is ver boven de heme|len |ver|he|ven!
 
 3. Uit de mond van pasgeborenen en zuigelingen heeft U voor Uzelf lof toegerust, † omwille van Uw |vij|an=den,

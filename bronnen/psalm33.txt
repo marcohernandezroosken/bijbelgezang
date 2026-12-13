@@ -1,4 +1,4 @@
-# controle: 03e8ef9dcf48de5c
+# controle: 0ff9c303a1bd2af6
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -21,7 +21,7 @@ transpose:     G
 5. Ik zocht de Heer, en Hij ver|hoor|de =Mij,
    en verloste Mij uit al Mijn |bij|wo|ner|schap=pen.
 
-6. Nader tot Hem en |word |ver=licht,
+6. Nader tot Hem en word ver|licht,
    en uw aangezicht zal zeker niet be|schaamd |wor|den.
 
 7. Deze arme man riep uit en de Heer luisterde |naar |hem,

@@ -1,4 +1,4 @@
-# controle: 5937dde31c0ee520
+# controle: 664d2dbbb9f062d2
 # GEGENEREERD uit tekst/psalmen/psalm097.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm097.md, niet dit bestand
 label:         Psalm
 chapter:       97 (98)
@@ -14,13 +14,13 @@ transpose:     G
    Zijn Rechterhand heeft voor Hem ge|red,
    en Zijn |hei|li|ge |Arm.
 
-2. De Heer heeft Zijn redding be|kend |ge=maakt;
+2. De Heer heeft Zijn redding bekend ge|maakt;
    tegenover de natiën heeft Hij Zijn rechtvaardigheid ge|o|pen|baard.
 
 3. Hij heeft Zijn genade aan Iakób gedacht en Zijn waarheid aan het huis van |Is|ra=ël;
    alle einden van het land hebben de redding van onze |God |ge|zien.
 
-4. Jubel voor God, |heel |het =land;
+4. Jubel voor God, heel het |land;
    zing, verheug |u |en |psalm|zing.
 
 5. Psalmzing voor de Heer met de |lier;

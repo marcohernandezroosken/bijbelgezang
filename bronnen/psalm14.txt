@@ -1,4 +1,4 @@
-# controle: 436e51b7079abbe1
+# controle: 486fd37285a0da67
 # GEGENEREERD uit tekst/psalmen/psalm014.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm014.md, niet dit bestand
 label:         Psalm
 chapter:       14 (15)
@@ -25,7 +25,7 @@ transpose:     G
 
 5. Zijn goud heeft Hij niet gegeven tegen |ren|te,
    en Hij heeft geen geschenk ontvangen tegen de on|schul|di|ge.
-   Hij Die deze |din|gen =doet
+   Hij Die deze dingen |doet
    zal tot in eeuwigheid |niet |wan|ke|len.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam

@@ -1,4 +1,4 @@
-# controle: 32b5e3d2c2fa8eef
+# controle: 0d87fefbca24d05e
 # GEGENEREERD uit tekst/psalmen/psalm015.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm015.md, niet dit bestand
 label:         Psalm
 chapter:       15 (16)
@@ -28,7 +28,7 @@ transpose:     G
 6. De koorden zijn voor Mij op de meest voortreffelijke plaatsen ge|val|len;
    ja, want Mijn erfenis is Mij voor|tref|fe|lijk!
 
-7. Ik zal de Heer zegenen, Die Mij ver|stan|dig =maakt;
+7. Ik zal de Heer zegenen, Die Mij verstandig |maakt;
    ja, zelfs tot in de nacht onderwijzen |Mij |Mijn |nie|ren.
 
 8. Het aangezicht van de Heer is voortdurend |voor |Mij,

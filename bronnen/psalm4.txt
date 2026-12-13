@@ -1,4 +1,4 @@
-# controle: 6c5d6ef6a84d2400
+# controle: 16461ddaf337f625
 # GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4
@@ -18,7 +18,7 @@ transpose:     G
 4. Weet ook, dat de Heer Zijn Vrome wonderlijk ge|maakt |heeft;
    de Heer zal naar Mij luisteren, wanneer Ik |tot |Hem |uit|roep.
 
-5. Wees toornig en |zon|dig =niet;
+5. Wees toornig en zondig |niet;
    spreek in uw harten en wees op uw |bed|den |door|sto=ken.
 ~ Diapsalma
 

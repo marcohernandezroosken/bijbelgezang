@@ -241,6 +241,7 @@ KOST_EERSTE_NOOT = {"klem": 0.0, "zwak": 1.0, "neven": 1.2, "eind": 3.0, "midden
                     "voorvoegsel": 5.0}
 HEEL_ZWAK = set("""de het een en of van te in op aan met tot om uit bij door naar""".split())
 KOST_HEEL_ZWAK = 2.0                                    # lidwoord, voorzetsel, voegwoord
+KOST_KORT = {1: 1.0, -1: 1.6}                           # formules van één of twee noten
 KOST_MELISME_WEG = 0.8          # één noot weg als die laatste noot een melisme is: 'sprekende | met Zijn hart'
 
 KOST_LEESTEKEN = 1.5                                    # formule begint vóór een leesteken
@@ -259,6 +260,8 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
         if f < 0 or f >= L:
             continue
         c = KOST_MELISME_WEG if d == 1 and melisme else KOST_VERSIMPELD[d]
+        if n <= 2 and d in (1, -1):              # korte formule (Marco 18.38): liever één weg dan één
+            c = min(c, KOST_KORT[d])             # erbij: 'verstandig |maakt', niet 'ver|standig maakt'
         if soort[f] == "zwak" and woord and woord[f] in HEEL_ZWAK:
             c += KOST_HEEL_ZWAK
         else:

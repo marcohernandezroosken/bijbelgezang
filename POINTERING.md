@@ -324,7 +324,8 @@ herhalen weegt zwaarder dan de perfecte klemtoon): verschuiving 0 / 1,2 (één e
 plus de lettergreep onder de eerste noot (`KOST_EERSTE_NOOT`: klemtoon 0, zwak woordje 1,0, lidwoord/
 voorzetsel/voegwoord 2,0 (`HEEL_ZWAK`), nevenklemtoon 1,2, achtervoegsel 3,0, midden 3,0, voorvoegsel
 5,0), plus 1,5 als de formule daardoor vóór een leesteken begint. Zo: `|Er |is |geen |God` (niet
-`ge|zegd: Er ...`), `|geen |vre|ze |was`, `de |Heer`, `sprekende |met |Zijn |hart` (het melisme valt weg). Een
+`ge|zegd: Er ...`), `|geen |vre|ze |was`, `de |Heer`, `sprekende |met |Zijn |hart` (het melisme valt weg). Bij formules van één of twee noten (Marco 18.38) gaat
+één weg vóór één erbij (`KOST_KORT`: 1,0 / 1,6): `verstandig |maakt`, niet `ver|stan|dig =maakt`. Een
 eigen `|` in `tekst/` (§ 12) gaat voor. In de versimpelde pointing staan de klemtonen niet vet (site
 en PDF), en in de notenbalk staat het accentstreepje alleen op de eerste noot (bij formules met een
 accent). Palmers pointing blijft ongewijzigd.
