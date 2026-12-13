@@ -1,4 +1,4 @@
-# controle: 5f72a8388c321f92
+# controle: 35cfb313220fc301
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -9,52 +9,52 @@ pointering:    palmer
 transpose:     G
 
 2. De he/melen vermelden de glo|rie |van |God;
-   en de standvastigheid verkondigt het werk van |Zijn |han|den.
+   en de standvastigheid verkondigt het werk van Zijn |han|den.
 
-3. Dag na |dag |stort |woor|den =uit;
-   en nacht na nacht verkon|digt |ken|nis.
+3. Dag na dag |stort |woor|den |uit;
+   en nacht na nacht ver|kon|digt |ken=nis.
 
 4. Er zijn geen ge|sprek|ken |noch |woor=den,
    waarin hun stemmen niet ge|hoord |wor|den.
 
-5. Tot het hele land is |hun |toon |uit|ge=gaan;
+5. Tot het hele land is hun |toon |uit|ge|gaan;
    en hun uitspraken tot de einden |van |het |rijk.
    In de zon heeft Hij Zijn tabernakel gezet;
 
 6. en als een bruidegom voortgaande |uit |Zijn |ka|mer,
-   zal Hij Zich verheugen als een reus om Zijn weg |te |ren|nen.
+   zal Hij Zich verheugen als een reus om Zijn |weg |te |ren=nen.
 
 7. Zijn exodus is uit het hoogste van de hemel,
    en Zijn bestemming weer in het hoogste |van |de |he|mel.
-   Er is niets wat verborgen zal zijn voor |Zijn |warm|te.
+   Er is niets wat verborgen zal zijn voor Zijn |warm|te.
 
-8. De wet van de Heer is onbevlekt, beke|ren|de |zie|len;
-   het getuigenis van de Heer is getrouw, onderwijzende pas|ge|bo|re=nen;
+8. De wet van de Heer is onbevlekt, be|ke|ren|de |zie=len;
+   het getuigenis van de Heer is getrouw, onderwijzende pasge|bo|re|nen;
 
 9. de inzettingen van de Heer zijn oprecht, het hart |vro|lijk |ma|ken=de;
-   het gebod van de Heer is stralend, verlichtende |de |o|gen;
+   het gebod van de Heer is stralend, verlichtende de |o|gen;
 
-10. de vreze van de Heer is zuiver, blijvende tot in de eeuwigheid |van |de |eeu|wig=heid;
-   de oordelen van de Heer zijn waarachtig, volkomen |ge|recht|vaar=digd;
+10. de vreze van de Heer is zuiver, blijvende tot in de eeuwigheid van de |eeu|wig|heid;
+   de oordelen van de Heer zijn waarachtig, volkomen ge|recht|vaar|digd;
 
 11. begeerlijker dan goud en |e|del|ste|nen,
-   en veel zoeter dan honing, ja, dan |de |ho|ning=raad,
+   en veel zoeter dan honing, ja, dan de |ho|ning|raad,
 
 12. want ook Uw |slaaf |be|waart |die;
-   in het bewaren daarvan ligt grote |be|lo|ning.
+   in het bewaren daarvan ligt grote be|lo|ning.
 
-13. Wie zal zijn overtredin|gen |be|vat|ten?
-   Reinig Mij van Mijn verbor|gen |zon|den.
+13. Wie zal zijn over|tre|din|gen |be=vat=ten?
+   Reinig Mij van Mijn ver|bor|gen |zon=den.
 
 14. En spaar Uw slaaf van de |vreem|de|lin|gen,
-   zodat die niet heer|sen |o|ver =Mij.
+   zodat die niet heersen |o|ver |Mij.
    Dan zal Ik onbevlekt zijn, en gereinigd van |gro|te |zon|den,
 
 15. en dan zullen de orakelen van Mijn mond en de toewijding |van |Mijn |hart
-   voortdurend behaaglijk zijn |voor |Uw |aan|ge=zicht,
-   o Heer, Mijn Helper en |Mijn |Los|ko=per!
+   voortdurend behaaglijk zijn voor Uw |aan|ge|zicht,
+   o Heer, Mijn Helper en Mijn |Los|ko|per!
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
    en de glo|rie |en |de |kracht
-   tot in de eeuwen van de eeu|wen. |A|men!
+   tot in de eeuwen van de |eeu|wen. |A=men!

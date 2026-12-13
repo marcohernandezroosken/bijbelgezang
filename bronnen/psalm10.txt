@@ -1,4 +1,4 @@
-# controle: 2f9c831f6ec2e62d
+# controle: eea47d87424e5e6c
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)
@@ -8,30 +8,30 @@ toon:          III.1
 pointering:    palmer
 transpose:     G
 
-1. Op de Heer heb Ik |Mijn |ver|trou|wen =ge=steld,
+1. Op de Heer heb Ik Mijn ver|trou|wen |ge|steld,
    hoe zullen u allen tot Mijn ziel zeggen: † “Vlucht naar de bergen |als |een |mus|je”?
 
 2. Want zie, de zondaars hebben de |boog |ge|span|nen;
-   zij hebben pijlen in de koker geplaatst, † om de oprechten van hart neer te schieten in de maan|lo|ze |nacht.
+   zij hebben pijlen in de koker geplaatst, † om de oprechten van hart neer te schieten in de |maan|lo|ze |nacht.
 
 3. Want wat U toegerust heeft, hebben zij |af|ge|bro|ken,
-   en wat heeft de rechtvaardi|ge |ge|daan?
+   en wat heeft de recht|vaar|di|ge |ge=daan?
 
 4. De Heer is in Zijn |hei|lig |hei|lig=dom;
-   de Heer: in de he|mel |is |Zijn |troon.
-   Zijn ogen kijken aandachtig |naar |de |po|ve=re;
+   de Heer: in de |he|mel |is |Zijn =troon.
+   Zijn ogen kijken aandachtig naar de |po|ve|re;
    Zijn oogleden onderzoeken de zonen |van |de |men|sen.
 
 5. De Heer onderzoekt de rechtvaardige en de oneer|bie|di|ge,
    en wie onrechtvaardigheid liefheeft, |haat |zijn |ei|gen =ziel.
 
 6. Hij zal het strikken laten regenen |op |de |zon|daars;
-   een stormachtige wind, vuur en zwavel † zijn het deel |van |hun |drink|be=ker,
+   een stormachtige wind, vuur en zwavel † zijn het deel van hun |drink|be|ker,
 
-7. want de Heer is rechtvaardig en heeft rechtvaardig|he|den |lief|ge=had;
+7. want de Heer is rechtvaardig en heeft rechtvaardigheden |lief|ge|had;
    Zijn aangezicht heeft op|recht|heid |aan|schouwd.
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
-   zij de ze|gen |en |de |eer
+   zij de |ze|gen |en |de =eer
    en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

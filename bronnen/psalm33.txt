@@ -1,4 +1,4 @@
-# controle: a0593f8cd3aea2a7
+# controle: 6c51f88eabc073c2
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -12,11 +12,11 @@ transpose:     G
 2. Ik zal de Heer altijd |ze|ge=nen;
    Zijn lof zal voortdurend |in |Mijn |mond |zijn.
 
-3. Mijn ziel zal zich beroemen in |de |Heer;
+3. Mijn ziel zal zich beroemen in de |Heer;
    laat de zachtmoedigen het horen en |vro|lijk |zijn!
 
-4. Maak de Heer met |Mij |groot,
-   en laat ons Zijn Naam sa|men |ver|ho|gen.
+4. Maak de Heer met Mij |groot,
+   en laat ons Zijn Naam |sa|men |ver|ho=gen.
 
 5. Ik zocht de Heer, en Hij ver|hoor|de =Mij,
    en verloste Mij uit al Mijn |bij|wo|ner|schap=pen.
@@ -31,52 +31,52 @@ transpose:     G
    en zal |hen |ver|los|sen.
 
 9. Proef en zie dat de Heer |lief|da=dig =is;
-   gelukzalig is de Man |die |op |Hem |hoopt.
+   gelukzalig is de |Man |die |op |Hem =hoopt.
 
 10. Vrees de Heer, al Zijn |hei|li=gen!
-   Want wie Hem vrezen, hebben |geen |ge|brek.
+   Want wie Hem vrezen, heb|ben |geen |ge|brek.
 
 11. De rijken zijn arm en hongerig ge|wor|den,
    maar wie de Heer zoeken, zullen geen enkel |goed |te|kort|ko=men.
 ~ Diapsalma
 
 12. Kom, kinderen, luister |naar |Mij:
-   Ik zal u allen de vreze van |de |Heer |le|ren.
+   Ik zal u allen de vreze van de |Heer |le|ren.
 
 13. Wie is de man, die wil |le|ven,
    het liefhebbende om goede |da|gen |te |zien?
 
-14. Bewaar uw tong van |het |kwaad,
+14. Bewaar uw tong van het |kwaad,
    en uw lippen, zodat u |geen |be|drog |spreekt.
 
 15. Vermijd het kwaad, en doe het |goe|de;
-   zoek de vrede, |en |jaag |haar |na.
+   zoek de vrede, en |jaag |haar |na.
 
 16. De ogen van de Heer zijn op de recht|vaar|di=gen,
-   en Zijn oren tot |hun |ge|bed.
+   en Zijn oren |tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
-   om hun gedachtenis van het land |uit |te |roei|en.
+   om hun gedachtenis van het |land |uit |te |roei=en.
 
 18. De rechtvaardigen riepen uit, en de Heer luisterde |naar |hen,
-   en verloste hen uit al |hun |ver|druk|kin=gen.
+   en verloste hen uit al hun ver|druk|kin|gen.
 
 19. De Heer is nabij de gebrokenen van |har|te,
-   en Hij zal de nederigen |van |geest |red|den.
+   en Hij zal de nederigen van |geest |red|den.
 
 20. Vele zijn de verdrukkingen van de recht|vaar|di=gen,
-   maar uit die allen zal de Heer |hen |ver|los|sen.
+   maar uit die allen zal de |Heer |hen |ver|los=sen.
 
 21. Hij bewaakt al hun |been|de=ren;
    niet één daarvan zal ge|bro|ken |wor|den.
 
-22. De dood van de zondaars |is |boos;
+22. De dood van de zondaars is |boos;
    en die de rechtvaardige haten, |zul|len |mis|doen.
 
 23. De Heer zal de ziel van Zijn slaven |los|ko=pen;
    en allen, die op Hem vertrouwen, zullen |ze|ker |niet |mis=doen.
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer
-   en de glorie en |de |kracht
+   en de glorie en de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

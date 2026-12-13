@@ -1,4 +1,4 @@
-# controle: c19c717db9c1af38
+# controle: 07b1b9f33ff7eb52
 # GEGENEREERD uit tekst/psalmen/psalm013.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm013.md, niet dit bestand
 label:         Psalm
 chapter:       13 (14)
@@ -8,40 +8,40 @@ toon:          IV.6
 pointering:    palmer
 transpose:     G
 
-1. De dwaas heeft in zijn hart gezegd: |“Er |is |geen |God”;
-   zij hebben verdorven en zijn gruwelijk geworden in hun da|den.
-   Er is niemand die liefda|dig|heid |toont;
+1. De dwaas heeft in zijn hart ge|zegd: |“Er |is |geen =God”;
+   zij hebben verdorven en zijn gruwelijk geworden in hun |da=den.
+   Er is niemand die |lief|da|dig|heid =toont;
    er is er zelfs niet |één.
 
 2. De Heer heeft neergekeken uit de hemel over de zonen |van |de |men|sen,
    om te zien of er iemand is die het begrijpt of die God |zoekt.
 
 3. Zij zijn allen |af|ge|we|ken;
-   samen zijn zij nutteloos gewor|den.
-   “Er is niemand die liefda|dig|heid |toont;
+   samen zijn zij nutteloos ge|wor=den.
+   “Er is niemand die |lief|da|dig|heid =toont;
    er is er zelfs niet |één.
-   Hun keel is een geo|pen|de |tom|be;
-   met hun tong hebben zij bedro|gen.
+   Hun keel is een ge|o|pen|de |tom=be;
+   met hun tong hebben zij be|dro=gen.
    addergif is |op |hun |lip|pen,
-   zij, wiens mond vol is van vloeken en bitter|heid.
-   Hun voeten zijn snel om bloed |te |ver|gie|ten;
-   verbrijzeling en ellende zijn op hun we|gen,
-   en de weg van de vrede heb|ben |zij |niet |ge=kend;
-   er is geen vreze voor God vóór hun o|gen.”
+   zij, wiens mond vol is van vloeken en |bit=ter=heid.
+   Hun voeten zijn snel om |bloed |te |ver|gie=ten;
+   verbrijzeling en ellende zijn op hun |we=gen,
+   en de weg van de vrede hebben zij |niet |ge|kend;
+   er is geen vreze voor God vóór hun |o=gen.”
 
-4. Zullen alle werkers van wetteloosheid niet leren; zij die Mijn volk op|e|ten |als |brood?
-   Zij hebben de Heer niet aangeroe|pen.
+4. Zullen alle werkers van wetteloosheid niet leren; zij die Mijn volk |op|e|ten |als =brood?
+   Zij hebben de Heer niet aange|roe=pen.
 
-5. Daar hebben zij gehuiverd met vreze, terwijl |er |geen |vre|ze =was,
-   want God is met de rechtvaardige genera|tie.
+5. Daar hebben zij gehuiverd met vreze, terwijl er geen |vre|ze |was,
+   want God is met de rechtvaardige gene|ra=tie.
 
-6. Zij hebben de raad van de ar|me |be|schaamd,
-   omdat de Heer zijn hoop |is.
+6. Zij hebben de raad van de |ar|me |be|schaamd,
+   omdat de Heer zijn |hoop =is.
 
-7. Wie zal Israël redding schenken |van|uit |Si|on?
+7. Wie zal Israël redding schenken van|uit |Si|on?
    Wanneer de Heer de schaamte van Zijn volk omkeert, zal Iakób zich verheugen en zal Israël vrolijk |zijn.
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen en de |eer
    en de glo|rie |en |de |kracht
-   tot in de eeuwen van de eeuwen. A|men!
+   tot in de eeuwen van de eeuwen. |A=men!

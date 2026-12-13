@@ -230,22 +230,26 @@ def vast_begin(L, n, f):
 # twee lettergrepen eerder beginnen (de laatste noot wordt herhaald; voorkeur) of één later (de
 # laatste noot valt weg). STIJL = "palmer" geeft Palmers eigen plaatsing (de andere optie).
 STIJL = "versimpeld"
-KOST_VERSIMPELD = {-2: 1.6, -1: 0.8, 0: 0.0, 1: 1.2}  # verschuiving t.o.v. precies passend
+# Marco 13 dec. (avond): alleen de EERSTE noot van de formule telt als accent (ook bij formules
+# zonder '^'); volgorde van voorkeur: precies passend, één noot erbij (laatste noot herhaald), één
+# noot weg (de laatste), twee noten erbij. Liever een noot weg dan het accent op een lidwoord:
+# 'de |Heer', niet '|de |Heer'.
+KOST_VERSIMPELD = {0: 0.0, -1: 0.8, 1: 1.4, -2: 2.2}  # verschuiving t.o.v. precies passend
+KOST_EERSTE_NOOT = {"klem": 0.0, "zwak": 2.0, "neven": 1.2, "eind": 2.5, "midden": 3.0,
+                    "voorvoegsel": 5.0}
 
 
-def begin_versimpeld(soort, n, acc):
+def begin_versimpeld(soort, n, acc=None):
     L = len(soort)
     exact = L - n
-    if exact < 0 or not acc:                     # te kort, of zonder accenten: gewoon passend
-        return max(0, exact)
+    if exact < 0:                                # te kort: vanaf het begin, de laatste noten vallen weg
+        return 0
     best = None
     for d in (0, -1, 1, -2):
         f = exact + d
         if f < 0 or f >= L:
             continue
-        op = [f + a for a in acc if f + a < L]
-        c = KOST_VERSIMPELD[d] + 8.0 * (len(acc) - len(op))
-        c += sum(KOST_ACCENT[soort[s]] for s in op)
+        c = KOST_VERSIMPELD[d] + KOST_EERSTE_NOOT[soort[f]]
         if best is None or c < best[0] - 1e-9:
             best = (c, f)
     return best[1]
@@ -558,7 +562,7 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
         if f is None:
             WARN.append(f"'|' niet in het laatste deel van de halfregel, genegeerd: {text}")
     if f is None and STIJL == "versimpeld" and not toon.endswith("-nk"):
-        f = begin_versimpeld([x[2] for x in flat], n, [] if mech else acc)
+        f = begin_versimpeld([x[2] for x in flat], n)
     if f is not None and not toon.endswith("-nk"):
         # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
         # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)

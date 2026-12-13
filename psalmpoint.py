@@ -1047,6 +1047,8 @@ def formula_sequence(meta, verses):
         '-nk' (Marco 10 dec.): all quarter notes; a 5th item = {'wit'} for a note that may be
         repeated (drawn hollow) and/or {'weg'} for one that may fall away (in brackets)."""
         evs = []
+        if not nk and meta.get("pt_stijl") == "versimpeld":   # alleen de eerste noot is accent
+            acc = {0} if acc else set()
         mk = nk_marks(len(neumes), acc) if nk else stijl_marks(len(neumes), acc, rol, meta)
         for k, g in enumerate(neumes):
             last = (k == len(neumes) - 1) and not nk
@@ -2680,6 +2682,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         meta = dict(meta, pt_stijl=pt["stijl"])
     elif meta["pointering"].strip().lower().startswith("palmer") and not pp_plechtig(meta):
         meta = dict(meta, pt_stijl="versimpeld")
+    if meta.get("pt_stijl") == "versimpeld":            # versimpelde pointing: geen vette klemtonen
+        body.append('<style>.acc{font-weight:inherit}</style>')
     frag = osmd_fragment(meta, verses)
     if frag:
         body.append(frag)

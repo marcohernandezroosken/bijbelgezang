@@ -48,7 +48,7 @@ def line_tex(words):
                 t = esc(s)
                 if len(rn) > 1:
                     t = r"\slur{" + t + "}"
-                if isinstance(s, pp.Acc):
+                if isinstance(s, pp.Acc) and VET:          # versimpelde pointing: geen vet (Marco 13 dec.)
                     t = r"\acc{" + t + "}"
                 toks.append(("o", t))
             else:
@@ -75,7 +75,12 @@ def line_tex(words):
     return "".join(out).strip()
 
 
+VET = True
+
+
 def song_tex(meta, verses, title, stem):
+    global VET
+    VET = not (meta["pointering"].strip().lower().startswith("palmer") and not pp.yes(meta["plechtig"]))
     toon = meta["toon"].split()[-1] if meta["toon"] else ""
     staff = os.path.join(GEN, "notenbalk", stem + ".pdf")
     out = [f"\\begin{{gezang}}{{{esc(title)}}}{{{esc(pp.heading_text(meta, verses))}}}"

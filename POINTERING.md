@@ -307,16 +307,23 @@ Eerste toepassing: psalm 1 (de slotregels van vers 2–6).
 
 ## 14. Versimpelde pointing, de standaard (Marco 13 december 2026)
 
-Sinds 13 december is de **versimpelde pointering** de standaard op de site, in de bronnen en in de PDF.
-De formule loopt één noot per lettergreep door: nooit een `=` of `||` midden in de formule. Bij
-voorkeur eindigt de formule precies op de laatste lettergreep. Valt een accentnoot dan slecht (zelfde
-klemtoonkosten als bij Palmer), dan mag de formule
+Sinds 13 december is de **versimpelde pointing** de standaard op de site, in de bronnen en in de PDF.
+De formule loopt één noot per lettergreep door: nooit een `=` of `||` midden in de formule.
+**Herzien 13 december (avond, Marco):** alleen de **eerste noot** van de formule telt als accent, ook
+bij formules zonder `^` (die mogen onbeklemtoond blijven, maar liever niet op een lidwoord: `de |Heer`,
+niet `|de |Heer`). Volgorde van voorkeur:
 
-* hooguit **twee lettergrepen eerder** beginnen: de laatste noot wordt herhaald (voorkeur), of
-* **één lettergreep later**: de laatste noot valt weg.
+1. precies passend (de formule eindigt op de laatste lettergreep);
+2. **één noot erbij**: één lettergreep eerder beginnen, de laatste noot wordt herhaald;
+3. **één noot weg**: één lettergreep later beginnen, de laatste noot valt weg;
+4. **twee noten erbij**.
 
-Kosten in `tools/palmer.py` (`KOST_VERSIMPELD`, `begin_versimpeld`): precies 0; één eerder 0,8; twee
-eerder 1,6; één later 1,2. Een eigen `|` in `tekst/` (§ 12) gaat voor.
+Kosten in `tools/palmer.py` (`begin_versimpeld`): verschuiving 0 / 0,8 / 1,4 / 2,2
+(`KOST_VERSIMPELD`) plus de klemtoon van de lettergreep onder de eerste noot (`KOST_EERSTE_NOOT`:
+klemtoon 0, zwak woordje 2,0, nevenklemtoon 1,2, achtervoegsel 2,5, midden 3,0, voorvoegsel 5,0). Een
+eigen `|` in `tekst/` (§ 12) gaat voor. In de versimpelde pointing staan de klemtonen niet vet (site
+en PDF), en in de notenbalk staat het accentstreepje alleen op de eerste noot (bij formules met een
+accent). Palmers pointing blijft ongewijzigd.
 
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede

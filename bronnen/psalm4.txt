@@ -1,4 +1,4 @@
-# controle: 96804c9571c1820f
+# controle: 6c5d6ef6a84d2400
 # GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4
@@ -9,17 +9,17 @@ pointering:    palmer
 transpose:     G
 
 2. Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid |naar |Mij.
-   In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister naar |Mijn |ge|bed.
+   In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister |naar |Mijn |ge|bed.
 
 3. O zonen van de mensen, hoe lang zullen u allen traag van |hart |zijn?
-   Waarom hebben u allen de ijdelheid lief, † en zoeken u al|len |de |leu|gen?
+   Waarom hebben u allen de ijdelheid lief, † en zoeken u |al|len |de |leu=gen?
 ~ Diapsalma
 
 4. Weet ook, dat de Heer Zijn Vrome wonderlijk ge|maakt |heeft;
    de Heer zal naar Mij luisteren, wanneer Ik |tot |Hem |uit|roep.
 
 5. Wees toornig en |zon|dig =niet;
-   spreek in uw harten en wees op uw bed|den |door|sto|ken.
+   spreek in uw harten en wees op uw |bed|den |door|sto=ken.
 ~ Diapsalma
 
 6. Offer een offerande van recht|vaar|dig=heid,
@@ -32,9 +32,9 @@ transpose:     G
    vanaf de tijd van hun graan, wijn en olie zijn zij ver|me|nig|vul|digd.
 
 9. In vrede zal Ik tezamen neerliggen en |sla|pen,
-   want U, o Heer, alleen heeft Mij op |hoop |doen |le|ge=ren.
+   want U, o Heer, alleen heeft Mij op hoop |doen |le|ge|ren.
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
-   en de glorie en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
+   zij de |ze|gen |en |de =eer
+   en de glorie en de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

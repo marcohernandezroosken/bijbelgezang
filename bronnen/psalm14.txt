@@ -1,4 +1,4 @@
-# controle: fc4dc21102161b36
+# controle: 2a22028a4494cead
 # GEGENEREERD uit tekst/psalmen/psalm014.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm014.md, niet dit bestand
 label:         Psalm
 chapter:       14 (15)
@@ -10,25 +10,25 @@ pointering:    palmer
 transpose:     G
 
 1. O Heer, wie zal verblijven in Uw taber|na|kel?
-   En wie zal zich legeren op Uw hei|li|ge |berg?
+   En wie zal zich legeren op Uw |hei|li|ge |berg?
 
 2. Hij, Die onbevlekt voortgaat en rechtvaardigheid |werkt;
-   de waarheid spreken|de |met |Zijn |hart
+   de waarheid |spre|ken|de |met =Zijn =hart
 
 3. Die niet bedrogen heeft met Zijn tong, †
    noch Zijn naaste kwaad |aan|ge=daan =heeft,
-   en geen laster tegen Zijn bloedver|want |heeft |aan|vaard.
+   en geen laster tegen Zijn |bloed|ver|want |heeft =aan=vaard.
 
 4. De kwaaddoener is veracht geweest tegenover Hem,
    maar wie de Heer vreest, |eert |Hij;
-   Hij, Die zweert aan Zijn naaste |en |het |niet |ont=bindt.
+   Hij, Die zweert aan Zijn naaste en het |niet |ont|bindt.
 
 5. Zijn goud heeft Hij niet gegeven tegen |ren|te,
-   en Hij heeft geen geschenk ontvangen tegen |de |on|schul|di=ge.
+   en Hij heeft geen geschenk ontvangen tegen de on|schul|di|ge.
    Hij Die deze |din|gen =doet
-   zal tot in eeuwig|heid |niet |wan|ke=len.
+   zal tot in eeuwigheid |niet |wan|ke|len.
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
-   en de glorie en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
+   zij de |ze|gen |en |de =eer
+   en de glorie en de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

@@ -1,4 +1,4 @@
-# controle: 9be0d17b1b62cbe8
+# controle: 21aef4463eec3e2a
 # GEGENEREERD uit tekst/psalmen/psalm008.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm008.md, niet dit bestand
 label:         Psalm
 chapter:       8
@@ -8,17 +8,17 @@ toon:          VIII.2
 pointering:    palmer
 transpose:     G
 
-2. O Heer, onze Heer, hoe wonderbaar is Uw Naam in heel |het |land,
-   want Uw majesteit is ver boven de heme|len |ver|he|ven!
+2. O Heer, onze Heer, hoe wonderbaar is Uw Naam in |heel |het =land,
+   want Uw majesteit is ver boven de |he|me|len |ver=he=ven!
 
 3. Uit de mond van pasgeborenen en zuigelingen heeft U voor Uzelf lof toegerust, † omwille van Uw |vij|an=den,
-   om de vijand en de wreker om|ver |te |wer|pen,
+   om de vijand en de wreker |om|ver |te |wer=pen,
 
 4. want Ik zal de hemelen aanzien, de werken van Uw |vin|gers,
-   de maan en de sterren, die U |ge|fun|deerd |heeft.
+   de maan en de sterren, die |U |ge|fun|deerd =heeft.
 
 5. Wat is de Mens, dat U Hem ge|denkt,
-   of de Zoon van de mens, dat U |Hem |be|zoekt?
+   of de Zoon van de mens, dat |U |Hem |be|zoekt?
 
 6. U heeft Hem voor een korte tijd lager dan de boodschappers ge|maakt;
    U heeft Hem met glo|rie |en |eer |be=kroond,
@@ -27,15 +27,15 @@ transpose:     G
    U heeft alles onderworpen on|der |Zijn |voe|ten:
 
 8. alle schapen en |os|sen,
-   en verder ook het vee |in |de |wei|de;
+   en verder ook het |vee |in |de |wei=de;
 
-9. de vogels in de hemel en de vissen in |de |zee;
+9. de vogels in de hemel en de vissen in de |zee;
    de schepsels die voortgaan door de paden |van |de |zee|ën.
 
 10. O Heer, onze |Heer,
-   hoe wonderbaar is Uw Naam |in |heel |het |land!
+   hoe wonderbaar is Uw |Naam |in |heel |het =land!
 
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de ze|gen |en |de |eer
-   en de glorie en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
+   zij de |ze|gen |en |de =eer
+   en de glorie en de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!
