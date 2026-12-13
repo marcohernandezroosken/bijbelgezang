@@ -543,6 +543,9 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
   setTimeout(function(){ if(!playing && autoChk.checked) loadNext(nx.href); },1800); }
  function loadNext(href,keep){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
    var d=new DOMParser().parseFromString(h,"text/html"), st=d.querySelector("head style");
+   var pm=d.querySelector('meta[name="bg-pt"]');                // pointering (versimpeld / Palmer) zoals gekozen
+   if(pm && !keep){ var pw="versimpeld"; try{ pw=localStorage.getItem("bg_pointering")||pw; }catch(e){}
+    if(pw!==pm.getAttribute("content")){ loadNext(new URL(pm.getAttribute("data-ander"),href).href,true); return; } }
    var kz=d.querySelector(".keuze[data-key]"), w=null;          // onthouden keuze (toon / psalmgewijs) van het volgende gezang
    if(kz && !keep){ try{ if(localStorage.getItem("bg_keuze_aan")==="1") w=localStorage.getItem("bg_keuze_"+kz.getAttribute("data-key")); }catch(e){}
     var a=w && kz.querySelector('a[data-f="'+w+'"]:not(.on)');
