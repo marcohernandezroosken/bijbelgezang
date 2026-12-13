@@ -530,7 +530,12 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
             f = next((i for i, x in enumerate(flat) if x[:2] == (ti, j)), None)
         if f is None:
             WARN.append(f"'|' niet in het laatste deel van de halfregel, genegeerd: {text}")
-    if toon.endswith("-nk"):
+    if f is not None and not toon.endswith("-nk"):
+        # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
+        # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)
+        marks = vast_begin(len(flat), n, f)
+        plaats.pos = None
+    elif toon.endswith("-nk"):
         marks = plaats_nk([x[2] for x in flat], n, sorted(acc), f)
         plaats.pos = None
     else:
@@ -541,7 +546,7 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
     # VII.7 slot ^E^DCD). De noot na het accent (de dalnoot) is verplicht, alleen de laatste mag
     # wegvallen. Eindigt de halfregel op de klemtoon, dan komt de accentnoot op de lettergreep
     # ervoor en de dalnoot op de klemtoon, die dan het accent krijgt ('|^' in de bron).
-    if toon_nl(meta) and rol == "slot" and toon == "II.1":
+    if toon_nl(meta) and rol == "slot" and toon == "II.1" and f is None:
         marks = slot_ii1_nl([x[2] for x in flat]) or marks
         plaats.pos = None
     pos = plaats.pos

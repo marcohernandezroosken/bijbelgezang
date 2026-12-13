@@ -147,6 +147,7 @@ def chapter_text(body):
 def song(u, body):
     items, cur, raw = [], None, []
     for line, w in body:
+        line = re.sub(r"(?<=\s)\+(?=\s|$)", "†", line)  # losse '+' = '†' (pauze; Marco 13 dec.)
         s = line.strip()
         if not s:
             if items and items[-1] != ("alinea",):

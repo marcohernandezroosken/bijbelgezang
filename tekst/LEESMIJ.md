@@ -74,7 +74,7 @@ transpose: G
   zolang de tekst van die halfregel niet verandert), `transpose: G`.
 - `>` = het opschrift. Elke regel is een **halfregel**; per vers wisselen mediatie en slot af (bij een
   oneven aantal wordt de eerste gereciteerd). Inspringen is alleen voor het oog.
-- `†` = korte pauze in een halfregel. `~ Diapsalma` = rubriek. `[doxologie]` = Openb. 5:13 eronder
+- `†` = korte pauze in een halfregel (een losse `+` mag ook). `~ Diapsalma` = rubriek. `[doxologie]` = Openb. 5:13 eronder
   (alleen gezongen, niet in de Bijbel).
 - Uitzondering op de afwisseling: `[recitatie]` (geen formule) of `[formule]` (wel een formule) aan het
   begin van de regel.

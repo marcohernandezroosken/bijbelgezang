@@ -1,4 +1,4 @@
-# controle: f4372e053d88de0d
+# controle: ac42f502fd2b42cd
 # GEGENEREERD uit tekst/psalmen/psalm011.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm011.md, niet dit bestand
 label:         Psalm
 chapter:       11 (12)
@@ -13,21 +13,21 @@ transpose:     G
    want waarheden zijn zeldzaam geworden onder de zonen |van |de |men|sen.
 
 3. Eenieder heeft ijdelheid tegen zijn naaste ge|spro|ken;
-   hij heeft met bedrieglijke lippen en een dubbel |hart |ge|spro|ken.
+   hij heeft met bedrieglijke lippen en een |dub|bel |hart |ge=spro=ken.
 
 4. Moge de Heer alle bedrieglijke lippen ten einde toe vernie|ti|gen;
-   de tong |die |zeer |roemt;
+   de |tong |die |zeer |roemt;
 
 5. hen, die gezegd hebben: “Wij maken onze |tong |groot;
-   onze lippen zijn van ons: wie is |on|ze |Heer?”
+   onze lippen zijn van ons: |wie |is |on|ze =Heer?”
 
 6. “Vanwege de ellende van de Arme en vanwege het kreunen van de Po|ve|re,
-   zal Ik nu opstaan, |zegt |de |Heer:
+   zal Ik nu op|staan, |zegt |de |Heer:
    Ik zal Hem in de redding |plaat|sen;
    Ik zal vrijmoedig |voor |Hem |spre|ken.”
 
-7. De orakelen van de Heer zijn zuivere orakelen: zilver dat met vuur be|proefd |is;
-   getoetst op het land: zeven|maal |ge|rei|nigd.
+7. De orakelen van de Heer zijn zuivere orakelen: † zilver dat met vuur be|proefd |is;
+   getoetst op het land: † |ze|ven|maal |ge=rei=nigd.
 
 8. U, o Heer, zult ons be|wa|ken,
    en behouden van deze generatie, en |tot |in |eeu|wig=heid.

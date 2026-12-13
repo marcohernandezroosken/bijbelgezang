@@ -297,8 +297,9 @@ psalm 11–14 blijft staan (de `-nk`-pagina's zijn daar automatisch opnieuw geze
 In `tekst/` mag de vertaler in een halfregel één `|` zetten: **hier begint de formule** (Palmers cijfer,
 § 1), tussen woorden (`Zich | dag en nacht toe`) of in een woord (`recht|vaardigen`). `tools/latex2bron.py`
 haalt de streep uit de tekst (`palmer.hand_begin`) en geeft de plaats door aan `tools/palmer.py`
-(`herpointeer(..., vast=...)`): van de mogelijke plaatsingen tellen alleen die waarvan de eerste
-formulenoot op die lettergreep valt; daarbinnen beslissen de gewone kosten (herhalen, weglaten).
+(`herpointeer(..., vast=...)`, `vast_begin`): formulenoot op die lettergreep valt. **Sinds 13 december (Marco):** vanaf de `|` één noot per lettergreep, zonder
+accentregels; is de halfregel te kort, dan vallen de laatste noten weg; is hij te lang, dan komen de
+extra lettergrepen op de laatste noot (herhaald, `=`).
 Regels zonder `|` en psalmen zonder `|` gaan helemaal automatisch. De handmatige `|` gaat altijd voor.
 Een `|` in een regel die volgens de afwisseling gereciteerd wordt, geeft die regel een formule (met melding).
 De keuzepagina's (`alternatief:`, `-nk`) worden opnieuw automatisch gezet en volgen de `|` niet.
