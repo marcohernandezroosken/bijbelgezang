@@ -1,4 +1,4 @@
-# controle: de8928126dfbc21b
+# controle: 4a406c8f81280dd8
 # GEGENEREERD uit tekst/psalmen/psalm011.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm011.md, niet dit bestand
 label:         Psalm
 chapter:       11 (12)
@@ -33,6 +33,6 @@ transpose:     G
    en behouden van deze generatie, en |tot |in |eeu|wig=heid.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de zegen |en |de |eer
+   zij de ze|gen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

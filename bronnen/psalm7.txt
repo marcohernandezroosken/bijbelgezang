@@ -1,4 +1,4 @@
-# controle: 618eee5162a1678d
+# controle: 52730781e3669a13
 # GEGENEREERD uit tekst/psalmen/psalm007.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm007.md, niet dit bestand
 label:         Psalm
 chapter:       7
@@ -22,7 +22,7 @@ transpose:     G
    laat Mij dan leeghandig vallen vanwe|ge |Mijn |vij|an=den;
 
 6. laat de vijand Mijn ziel dan achtervolgen en |van|gen,
-   en Mijn leven vertrappen op het land, † en Mijn glorie zich doen legeren |in |het |stof.
+   en Mijn leven vertrappen op het land, † en Mijn glorie zich doen lege|ren |in |het |stof.
 
 7. Sta op, o Heer, in Uw toorn; † word verhoogd binnen de grenzen van Mijn vij|an|den,
    naar de verordening, die |U |be|vo|len =heeft,
@@ -37,10 +37,10 @@ transpose:     G
    en dan zult U de rechtvaardige richten, † o God, Die harten en nie|ren |door|zoekt.
 
 11. Rechtvaardig is Mijn hulp van|uit |God,
-   Die de oprechten |van |hart |redt.
+   Die de oprech|ten |van |hart |redt.
 
 12. De Heer is een rechtvaardige, sterke en geduldige |Rech|ter,
-   Die niet elke dag |toorn |be|zoekt.
+   Die niet el|ke |dag |toorn |be=zoekt.
 
 13. Als u allen niet terugkeren, zal Hij Zijn zwaard doen |glim|men;
    Hij heeft Zijn boog gespannen |en |hem |voor|be=reid,
@@ -61,6 +61,6 @@ transpose:     G
    en zal psalmzingen voor de Naam van de Heer, de |Al|ler|hoog|ste!
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de zegen |en |de |eer
+   zij de ze|gen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

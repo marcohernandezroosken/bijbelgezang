@@ -1,0 +1,44 @@
+# controle: 61a4ec196ba5e5c4
+# GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
+label:         Zaligsprekingen
+chapter:       
+psalmtitle:    
+heading:       Matthaíos 5:3–12
+toon:          I.1
+pointering:    palmer
+transpose:     G
+
+3. Ge/luk/zalig zijn de armen |van |geest,
+   want van hen is het koninkrijk |van |de |he|me=len.
+
+4. Gelukzalig zijn zij die |treu|ren,
+   want zij zullen |ge|troost |wor|den.
+
+5. Gelukzalig zijn de zachtmoe|di|gen,
+   want zij zullen het |land |be|ër|ven.
+
+6. Gelukzalig zijn zij die hongeren en dorsten naar rechtvaar|dig|heid,
+   want zij zullen ver|za|digd |wor|den.
+
+7. Gelukzalig zijn de gena|di|gen,
+   want zij zullen gena|de |ont|van|gen.
+
+8. Gelukzalig zijn de reinen |van |hart,
+   want zij zul|len |God |zien.
+
+9. Gelukzalig zijn de vrede|stich|ters,
+   want zij zullen kinderen van God |ge|noemd |wor|den.
+
+10. Gelukzalig zijn zij die vervolgd worden omwille van de rechtvaar|dig|heid,
+   want van hen is het koninkrijk |van |de |he|me=len.
+
+11. Gelukzalig zijn u allen, wanneer zij u allen verwijten en ver|vol|gen
+   en allerlei kwaad tegen u allen spreken om|wil|le |van |Mij.
+
+12. Verblijd u en ver|heug |u,
+   want zo hebben zij ook de profeten vervolgd † die er voor u |al|len |wa|ren.
+
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glorie en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!

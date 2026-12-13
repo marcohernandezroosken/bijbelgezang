@@ -224,25 +224,31 @@ def vast_begin(L, n, f):
     return marks
 
 
-def begin_eind(soort, n, acc):
-    """'pointering: palmer-eind' (Marco 13 dec.): de formule loopt van zijn begin één noot per
-    lettergreep door; alleen aan het eind vallen noten weg (te kort) of wordt de laatste noot
-    herhaald (te lang). Gekozen wordt het begin waarbij de accentnoten het best op een klemtoon
-    vallen (zelfde kosten als Palmer); bij gelijke kosten het laatste begin."""
+# Versimpelde pointering (Marco 13 dec. 2026, POINTERING.md § 14), de standaard: de formule loopt
+# één noot per lettergreep door; niets weglaten of herhalen in het midden. Bij voorkeur eindigt de
+# formule precies op de laatste lettergreep. Valt een accent dan slecht, dan mag de formule hooguit
+# twee lettergrepen eerder beginnen (de laatste noot wordt herhaald; voorkeur) of één later (de
+# laatste noot valt weg). STIJL = "palmer" geeft Palmers eigen plaatsing (de andere optie).
+STIJL = "versimpeld"
+KOST_VERSIMPELD = {-2: 1.6, -1: 0.8, 0: 0.0, 1: 1.2}  # verschuiving t.o.v. precies passend
+
+
+def begin_versimpeld(soort, n, acc):
     L = len(soort)
+    exact = L - n
+    if exact < 0 or not acc:                     # te kort, of zonder accenten: gewoon passend
+        return max(0, exact)
     best = None
-    for f in range(L):
-        c, op = 0.0, [f + a for a in acc if f + a < L]
-        if len(op) < len(acc):                       # an accent note drops out: avoid
-            c += 8.0 * (len(acc) - len(op))
+    for d in (0, -1, 1, -2):
+        f = exact + d
+        if f < 0 or f >= L:
+            continue
+        op = [f + a for a in acc if f + a < L]
+        c = KOST_VERSIMPELD[d] + 8.0 * (len(acc) - len(op))
         c += sum(KOST_ACCENT[soort[s]] for s in op)
-        weg = max(0, n - (L - f))
-        if weg:                                      # abrupt form: only on a real accent
-            c += 0 if op and op[-1] == L - 1 and soort[L - 1] == "klem" else 3.0 + 0.3 * weg
-        c += kost_overtollig(max(0, L - f - n))
-        if best is None or c <= best[0]:
+        if best is None or c < best[0] - 1e-9:
             best = (c, f)
-    return best[1] if best else None
+    return best[1]
 
 
 def plaats(sylls, soort, n, acc, mech, open_op_accent, neumen=None, vast=None):
@@ -551,9 +557,8 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
             f = next((i for i, x in enumerate(flat) if x[:2] == (ti, j)), None)
         if f is None:
             WARN.append(f"'|' niet in het laatste deel van de halfregel, genegeerd: {text}")
-    eind = meta.get("pointering", "").strip().lower() == "palmer-eind"
-    if f is None and eind and not mech and acc and not toon.endswith("-nk"):
-        f = begin_eind([x[2] for x in flat], n, acc)
+    if f is None and STIJL == "versimpeld" and not toon.endswith("-nk"):
+        f = begin_versimpeld([x[2] for x in flat], n, [] if mech else acc)
     if f is not None and not toon.endswith("-nk"):
         # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
         # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)
@@ -596,9 +601,11 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
     return " ".join(out), kort
 
 
-def herpointeer(path, toon_only=False, vast=None):
+def herpointeer(path, toon_only=False, vast=None, stijl="versimpeld"):
     """vast = {clean half-line text: (word index, char offset)}: the formula of that half-line
     begins there (the translator's own '|' in tekst/), the rest is pointed as usual."""
+    global STIJL
+    STIJL = stijl
     vast = vast or {}
     meta, verses = pp.parse_file(path)
     if not (meta["mediation"] or meta["ending"]):

@@ -305,12 +305,24 @@ Een `|` in een regel die volgens de afwisseling gereciteerd wordt, geeft die reg
 De keuzepagina's (`alternatief:`, `-nk`) worden opnieuw automatisch gezet en volgen de `|` niet.
 Eerste toepassing: psalm 1 (de slotregels van vers 2–6).
 
-## 14. `pointering: palmer-eind` (Marco 13 december 2026)
+## 14. Versimpelde pointering, de standaard (Marco 13 december 2026)
 
-Met `pointering: palmer-eind` in de kop loopt de formule vanaf zijn begin één noot per lettergreep door:
-geen `=` of `||` midden in de formule. Alleen aan het eind vallen noten weg (te kort) of wordt de laatste
-noot herhaald (te lang). Het begin wordt gekozen zoals bij Palmer: de accentnoten zo goed mogelijk op een
-klemtoon (`begin_eind` in tools/palmer.py). Eerste toepassing: psalm 12.
+Sinds 13 december is de **versimpelde pointering** de standaard op de site, in de bronnen en in de PDF.
+De formule loopt één noot per lettergreep door: nooit een `=` of `||` midden in de formule. Bij
+voorkeur eindigt de formule precies op de laatste lettergreep. Valt een accentnoot dan slecht (zelfde
+klemtoonkosten als bij Palmer), dan mag de formule
+
+* hooguit **twee lettergrepen eerder** beginnen: de laatste noot wordt herhaald (voorkeur), of
+* **één lettergreep later**: de laatste noot valt weg.
+
+Kosten in `tools/palmer.py` (`KOST_VERSIMPELD`, `begin_versimpeld`): precies 0; één eerder 0,8; twee
+eerder 1,6; één later 1,2. Een eigen `|` in `tekst/` (§ 12) gaat voor.
+
+**Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
+`bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
+`<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointering: Versimpeld |
+Palmer", onthouden in `bg_pointering`; ook autoplay volgt die keuze. De keuzepagina's voor andere
+tonen (`alternatief:`) zijn versimpeld, de `-nk`-proef blijft zoals hij was.
 
 ## 13. Psalm 11–14 op Palmer (Marco 13 december 2026)
 

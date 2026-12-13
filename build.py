@@ -82,7 +82,7 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 """
 
 
-def variant(path, toon=None, plechtig=None):
+def variant(path, toon=None, plechtig=None, stijl="versimpeld"):
     """Een andere melodie voor dezelfde bron (keuzeknop, Marco 8 dec.): kopie van de bron met
     een andere 'toon:' of zonder 'plechtig:', opnieuw gepointeerd met tools/palmer.py
     (Palmers regels, zie POINTERING.md). De bron zelf blijft ongewijzigd."""
@@ -99,7 +99,7 @@ def variant(path, toon=None, plechtig=None):
         tmp = os.path.join(d, os.path.basename(path))
         with open(tmp, "w", encoding="utf-8") as f:
             f.write(txt)
-        palmer.herpointeer(tmp)
+        palmer.herpointeer(tmp, stijl=stijl)
         return pp.parse_file(tmp)
 
 
@@ -217,17 +217,37 @@ def build():
         src = os.path.join(SRC, (f"psalm{key}" if isinstance(key, int) else key) + ".txt")
         mel = melodieen(src, rel, meta, verses) if (meta["alternatief"] or meta["psalmgewijs"]
                                                      or meta["toon"]) else []
+        # pointering (Marco 13 dec.): standaard de versimpelde, Palmers als optie in het menu
+        pal_src = os.path.join(SRC, "palmer", os.path.basename(src))
+        pal = None
+        if mel and mel[0][0] == rel and meta["psalmgewijs"].strip().lower() == "standaard":
+            pal = variant(src, plechtig="no", stijl="palmer")
+        elif os.path.exists(pal_src):
+            pal = pp.parse_file(pal_src)
+        pal_rel = os.path.splitext(rel)[0] + "-palmer.html"
+        stem = os.path.splitext(os.path.basename(rel))[0]
         if len(mel) > 1:
-            stem = os.path.splitext(os.path.basename(rel))[0]
             for r, _lab, m, v in mel:
                 nav["keuze"] = {"key": stem, "items": [(os.path.basename(r2), l2, r2 == r)
                                                        for r2, l2, _, _ in mel]}
+                nav["pt"] = {"stijl": "versimpeld",
+                             "ander": os.path.basename(pal_rel) if pal and r == rel else None}
                 pp.render_sing_html(m, v, os.path.join(OUT, r), a.size, a.step, a.style, a.versegap, nav)
                 if r != rel:
                     print("gezet:", r)
         else:
+            nav["keuze"] = None
+            nav["pt"] = {"stijl": "versimpeld", "ander": os.path.basename(pal_rel) if pal else None}
             pp.render_sing_html(meta, verses, os.path.join(OUT, rel),
                                 a.size, a.step, a.style, a.versegap, nav)
+        if pal:
+            if nav.get("keuze"):                         # zelfde keuzeknop, geen ervan 'huidig'
+                nav["keuze"] = {"key": stem, "items": [(os.path.basename(r2), l2, False)
+                                                       for r2, l2, _, _ in mel]}
+            nav["pt"] = {"stijl": "palmer", "ander": os.path.basename(rel)}
+            pp.render_sing_html(pal[0], pal[1], os.path.join(OUT, pal_rel),
+                                a.size, a.step, a.style, a.versegap, nav)
+            print("gezet:", pal_rel)
         available[key] = rel
         print("gezet:", rel)
 

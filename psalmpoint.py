@@ -2476,6 +2476,9 @@ SING_JS = """(function(){
   setTimeout(function(){ if(!playing && autoChk.checked) loadNext(nx.href); },1800); }
  function loadNext(href,keep){ fetch(href).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(h){
    var d=new DOMParser().parseFromString(h,"text/html"), st=d.querySelector("head style");
+   var pm=d.querySelector('meta[name="bg-pt"]');                // pointering (versimpeld / Palmer) zoals gekozen
+   if(pm && !keep){ var pw="versimpeld"; try{ pw=localStorage.getItem("bg_pointering")||pw; }catch(e){}
+    if(pw!==pm.getAttribute("content")){ loadNext(new URL(pm.getAttribute("data-ander"),href).href,true); return; } }
    var kz=d.querySelector(".keuze[data-key]"), w=null;          // onthouden keuze (toon / psalmgewijs) van het volgende gezang
    if(kz && !keep){ try{ if(localStorage.getItem("bg_keuze_aan")==="1") w=localStorage.getItem("bg_keuze_"+kz.getAttribute("data-key")); }catch(e){}
     var a=w && kz.querySelector('a[data-f="'+w+'"]:not(.on)');
@@ -2553,6 +2556,28 @@ def keuze_head(k):
             % (json_dumps("bg_keuze_" + k["key"]), json_dumps(files)))
 
 
+def pt_head(pt):
+    """Pointering (Marco 13 dec.): standaard de versimpelde, Palmers als optie in het instellingen-
+    menu, onthouden in bg_pointering (alle pagina's). Een pagina met de andere vorm springt door."""
+    if not pt or not pt.get("ander"):
+        return ""
+    return ('<meta name="bg-pt" content="%s" data-ander="%s">' % (esc(pt["stijl"]), esc(pt["ander"]))
+            + "<script>(function(){try{var w=localStorage.getItem('bg_pointering')||'versimpeld';"
+            "if(w!==%s)location.replace(%s+location.search+location.hash);}catch(e){}})();</script>"
+            % (json_dumps(pt["stijl"]), json_dumps(pt["ander"])))
+
+
+def pt_menu(pt):
+    if not pt or not pt.get("ander"):
+        return ""
+    opt = "".join(f'<option value="{v}"{" selected" if v == pt["stijl"] else ""}>{l}</option>'
+                  for v, l in (("versimpeld", "Versimpeld"), ("palmer", "Palmer")))
+    return ('<label class="trsel">Pointering <select id="ptSel">' + opt + '</select></label>'
+            "<script>(function(){var s=document.getElementById('ptSel');if(!s)return;"
+            "s.addEventListener('change',function(){try{localStorage.setItem('bg_pointering',s.value);}catch(e){}"
+            "location.href=%s+location.hash;});})();</script>" % json_dumps(pt["ander"]))
+
+
 def json_dumps(x):
     import json
     return json.dumps(x).replace("</", "<\\/")
@@ -2607,6 +2632,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         top.append(f'<p class="heading">{esc(head)}</p>')
     body = ['<header class="top">' + "".join(top) + '</header>']
     keuze = (nav or {}).get("keuze")
+    pt = (nav or {}).get("pt")
     if keuze:                                            # keuzeknop: toon (Palmer / eigen keuze) of psalmgewijs / plechtig
         body.append(keuze_html(keuze))                   # verborgen, behalve met ?keuze=aan (Marco 8 dec.)
     if meta["subtitle"]:
@@ -2632,6 +2658,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
                 + '</datalist>'
                 '<output id="tempoVal">4 / 7</output></label>'
+                + pt_menu(pt) +
                 '<label class="toggle"><input id="showNotes" type="checkbox" role="switch" checked>'   # standaard aan (Marco 9 dec.; was uit)
                 '<span class="sw" aria-hidden="true"></span>Toon noten</label>'
                 '<label class="toggle"><input id="autoplay" type="checkbox" role="switch">'
@@ -2680,7 +2707,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     rec = ' data-rec="fade"' if st.get("lijn") else ""   # recitatie zonder lijn: variant (fade/stip/stiplicht/vaag)
     doc = (f'<!DOCTYPE html>\n<html lang="nl"{rec}><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-           f'<title>{esc(title)}</title>{THEMA_HEAD}{keuze_head(keuze)}<style>{css}{THEMA_CSS}</style></head>'
+           f'<title>{esc(title)}</title>{THEMA_HEAD}{keuze_head(keuze)}{pt_head(pt)}<style>{css}{THEMA_CSS}</style></head>'
            f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer(thema=False)
            + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')

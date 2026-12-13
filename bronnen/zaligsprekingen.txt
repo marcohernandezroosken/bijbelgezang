@@ -1,4 +1,4 @@
-# controle: 61a4ec196ba5e5c4
+# controle: 428eac2ec1b3f7f6
 # GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
 label:         Zaligsprekingen
 chapter:       
@@ -24,7 +24,7 @@ transpose:     G
    want zij zullen gena|de |ont|van|gen.
 
 8. Gelukzalig zijn de reinen |van |hart,
-   want zij zul|len |God |zien.
+   want zij |zul|len |God |zien.
 
 9. Gelukzalig zijn de vrede|stich|ters,
    want zij zullen kinderen van God |ge|noemd |wor|den.
@@ -39,6 +39,6 @@ transpose:     G
    want zo hebben zij ook de profeten vervolgd † die er voor u |al|len |wa|ren.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de zegen |en |de |eer
+   zij de ze|gen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

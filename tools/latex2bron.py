@@ -102,6 +102,9 @@ def strip_marks(s):
     return re.sub(r"(?:\|\|)+|\||=|/", "", s)
 
 
+PALMER = {}                                              # bron -> tekst met Palmers pointering
+
+
 def song_bron(u, old_path):
     """Een psalm/ode -> tekst van de bron, gepointeerd."""
     head, body = lb.song_lines(u)
@@ -133,16 +136,23 @@ def song_bron(u, old_path):
                                      encoding="utf-8") as f:
         f.write(text)
         tmp = f.name
+    pal = None
     try:
-        palmer.herpointeer(tmp, vast=vast)
+        palmer.herpointeer(tmp, vast=vast)               # de versimpelde pointering (standaard)
         MELD.extend(f"{u['pos']}: {w}" for w in palmer.WARN)
         palmer.WARN.clear()
         out = open(tmp, encoding="utf-8").read()
+        if not hand:                                     # Palmers pointering: de andere optie
+            open(tmp, "w", encoding="utf-8").write(text)
+            palmer.herpointeer(tmp, vast=vast, stijl="palmer")
+            palmer.WARN.clear()
+            pal = open(tmp, encoding="utf-8").read()
     finally:
         os.unlink(tmp)
     if hand:
         out = re.sub(r"^pointering:\s*palmer\n", "", out, flags=re.M)
         out = keep_hand(out, old_path, u)
+    PALMER[old_path] = pal
     return out
 
 
@@ -258,6 +268,8 @@ def main(args):
             raise SystemExit(f"{u['pos']}: {os.path.relpath(path, ROOT)} komt ook uit {seen[path]}")
         seen[path] = u["pos"]
         write(path, text, u["src"], args)
+        if PALMER.get(path):                             # bronnen/palmer/: de optie 'Palmer'
+            write(os.path.join(BRONNEN, "palmer", os.path.basename(path)), PALMER[path], u["src"], args)
     for w in MELD:
         print("LET OP:", w)
     return units

@@ -1,4 +1,4 @@
-# controle: 9a0949100c95da7a
+# controle: d150ae783de72d7f
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
@@ -15,37 +15,37 @@ transpose:     G
 2. Zing voor Hem en |psalm|zing |voor |Hem;
    vermeld |al |Zijn |won|de=ren.
 
-3. Beroem u in Zijn |hei|li=ge |Naam;
+3. Beroem u |in |Zijn |hei|li=ge =Naam;
    laat het hart van wie Hem |zoe|ken |vro|lijk =zijn.
 
-4. Zoek de Heer en |word |ver|sterkt;
+4. Zoek de |Heer |en |word |ver=sterkt;
    zoek Zijn aange|zicht |voort|du|rend.
 
 5. Gedenk Zijn wonderen, die |Hij |ver|richt |heeft;
-   Zijn verbijsteringen en de oordelen |van |Zijn |mond,
+   Zijn verbijsteringen en de oorde|len |van |Zijn |mond,
 
 6. o zaad van Abra|ä́m, |Zijn |sla|ven;
    o zonen van Iakób, Zijn |uit|ver|ko|re=nen!
 
 7. Hij is de Heer, |on|ze |God;
-   Zijn oordelen zijn in |heel |het |land.
+   Zijn oordelen zijn |in |heel |het |land.
 
-8. Hij heeft Zijn testament tot in eeuwig|heid |ge|dacht;
+8. Hij heeft Zijn testament tot in |eeu|wig|heid |ge=dacht;
    het Woord dat Hij bevolen heeft tot in duizend |ge|ne|ra|ties,
 
-9. dat Hij gemaakt heeft |met |A=bra|ä́m,
+9. dat Hij ge|maakt |heeft |met |A=bra=ä́m,
    en Zijn eed aan |I|za|ä́k,
 
-10. en Hij heeft het Iakób gesteld |tot |be|vel,
+10. en Hij heeft het Ia|kób |ge|steld |tot =be=vel,
    en aan Israël tot |eeu|wig |tes|ta=ment,
 
-11. zeggende: “Aan u geef Ik het land |van |Cha=na|ä́n,
+11. zeggende: “Aan u geef Ik |het |land |van |Cha=na=ä́n,
    het gebied |van |uw |erf|deel.”
 
 12. Toen zij klein van |aan|tal |wa|ren,
    zeer weinigen en bijwo|ners |daar|in,
 
-13. en zij trokken van |na|tie =tot |na|tie,
+13. en zij trokken van |na|tie |tot |na=tie,
    van het ene koninkrijk tot het an|de|re |volk,
 
 14. stond Hij niet toe dat enig mens hun |on|recht |aan|deed,
@@ -55,30 +55,30 @@ transpose:     G
    en doe geen kwaad aan |Mijn |pro|fe|ten!”
 
 16. En Hij riep een hongersnood uit |o|ver |het |land;
-   alle zekerheid van het brood ver|brij|zel|de |Hij.
+   alle zekerheid van het |brood |ver|brij|zel=de =Hij.
 
 17. Hij zond een mens uit |voor |Zijn |aan|ge=zicht;
-   Ioséf werd ver|kocht |als |slaaf.
+   Ioséf werd |ver|kocht |als |slaaf.
 
-18. Zij vernederden zijn |voe|ten =met |boei|en;
+18. Zij vernederden zijn |voe|ten |met |boei=en;
    zijn ziel ging |door |het |ij|zer.
 
 19. Totdat Zijn woord was |uit|ge|ko|men;
-   het orakel van de Heer beproefde |hem |met |vuur.
+   het orakel van de Heer beproef|de |hem |met |vuur.
 
 20. De koning |zond |een |bo|de =uit,
-   en de overste van de volken bevrijdde hem, en |liet |hem |gaan.
+   en de overste van de volken bevrijdde hem, |en |liet |hem |gaan.
 
-21. Hij stelde hem aan als heer |van |zijn |huis,
+21. Hij stelde hem aan als |heer |van |zijn |huis,
    en als overste van |heel |zijn |ei|gen=dom,
 
 22. om zijn oversten te tuchtigen |als |zich|zelf,
    en om zijn oudsten |wijs |te |ma|ken.
 
 23. En Israël |kwam |in |E|gyp=te,
-   en Iakób verbleef als bijwoner in het |land |van |Cham,
+   en Iakób verbleef als bijwoner in |het |land |van |Cham,
 
-24. en Hij vermeerderde Zijn |volk |o=ver|vloe|dig,
+24. en Hij vermeerderde Zijn volk |o|ver|vloe|dig,
    en maakte hen krachtiger |dan |hun |vij|an=den.
 
 25. Hij veranderde hun hart om Zijn |volk |te |ha|ten;
@@ -88,7 +88,7 @@ transpose:     G
    Aäron, die Hij |uit|ver|ko|ren =had.
 
 27. Hij stelde Zijn woorden en tekenen |in |hun |mid|den,
-   en Zijn wonderen in het |land |van |Cham.
+   en Zijn wonderen in |het |land |van |Cham.
 
 28. Hij zond duisternis uit, en |het |werd |duis|ter,
    en toch verachtten |zij |Zijn |woor|den.
@@ -102,8 +102,8 @@ transpose:     G
 31. Hij sprak, en de |stal|vlieg |kwam,
    en vlooien in heel |hun |ge|bied.
 
-32. Hij stelde hun |re|gen =tot |ha|gel;
-   een verslindend vuur |in |hun |land.
+32. Hij stelde hun |re|gen |tot |ha=gel;
+   een verslindend |vuur |in |hun |land.
 
 33. En Hij sloeg hun wijnrank en hun |vij|gen|bo|men,
    en verbrijzelde alle bomen van |hun |ge|bied.
@@ -120,20 +120,20 @@ transpose:     G
 37. En Hij leidde hen uit met |zil|ver |en |goud,
    en er was niemand in hun |stam |die |ziek |was.
 
-38. De Egyptenaren waren vrolijk van|we|ge =hun |e|xo=dus,
+38. De Egyptenaren waren vrolijk van|we|ge |hun |e=xo=dus,
    want hun vreze was op |hen |ge|val|len.
 
 39. Hij spreidde een wolk uit voor |hun |be|dek|king,
    en vuur om hen ’s nachts |te |ver|lich|ten.
 
-40. Zij vroegen en de kwartel|ko|ning |kwam,
+40. Zij vroegen en de |kwar|tel|ko|ning =kwam,
    en Hij vulde hen met brood |van |de |he|mel.
 
 41. Hij brak de rots doormidden en het |wa|ter |stroom|de;
    er gingen rivieren |door |het |dro|ge,
 
-42. omdat Hij Zijn heilig |woord |ge|dacht,
-   aan Abra|ä́m, |Zijn |slaaf.
+42. omdat Hij Zijn |hei|lig |woord |ge=dacht,
+   aan A|bra|ä́m, |Zijn |slaaf.
 
 43. En Hij leidde Zijn volk |uit |met |vreug|de,
    en Zijn uitverkore|nen |met |vro|lijk=heid.
@@ -144,7 +144,7 @@ transpose:     G
 45. zodat zij Zijn inzettingen in acht |zou|den |ne|men,
    en Zijn wet |zou|den |zoe|ken.
 
-Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
-   zij de zegen |en |de |eer
-   en de glorie |en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glo|rie |en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

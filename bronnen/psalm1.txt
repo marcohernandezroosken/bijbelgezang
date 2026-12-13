@@ -1,4 +1,4 @@
-# controle: 6067881e4290c263
+# controle: 8f4d79011cee37bf
 # GEGENEREERD uit tekst/psalmen/psalm001.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm001.md, niet dit bestand
 label:         Psalm
 chapter:       1
@@ -30,6 +30,6 @@ transpose:     G
    maar de weg van de oneerbiedigen |zal |ver|gaan.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de zegen |en |de |eer
+   zij de ze|gen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

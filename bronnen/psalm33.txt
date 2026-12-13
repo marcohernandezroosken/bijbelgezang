@@ -1,4 +1,4 @@
-# controle: b44b4e1c29e96cbc
+# controle: a0593f8cd3aea2a7
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -12,16 +12,16 @@ transpose:     G
 2. Ik zal de Heer altijd |ze|ge=nen;
    Zijn lof zal voortdurend |in |Mijn |mond |zijn.
 
-3. Mijn ziel zal zich beroemen in de |Heer;
-   laat de zachtmoedigen het |ho|ren =en |vro|lijk =zijn!
+3. Mijn ziel zal zich beroemen in |de |Heer;
+   laat de zachtmoedigen het horen en |vro|lijk |zijn!
 
-4. Maak de Heer met Mij |groot,
-   en laat ons Zijn Naam |sa|men =ver|ho|gen.
+4. Maak de Heer met |Mij |groot,
+   en laat ons Zijn Naam sa|men |ver|ho|gen.
 
 5. Ik zocht de Heer, en Hij ver|hoor|de =Mij,
    en verloste Mij uit al Mijn |bij|wo|ner|schap=pen.
 
-6. Nader tot Hem en word ver|licht,
+6. Nader tot Hem en |word |ver=licht,
    en uw aangezicht zal zeker |niet |be|schaamd |wor=den.
 
 7. Deze arme man riep uit en de Heer luisterde |naar |hem,
@@ -30,8 +30,8 @@ transpose:     G
 8. De Boodschapper van de Heer zal zich legeren rondom degenen die Hem |vre|zen,
    en zal |hen |ver|los|sen.
 
-9. Proef en zie dat de Heer liefda|dig |is;
-   gelukzalig is de Man die |op |Hem |hoopt.
+9. Proef en zie dat de Heer |lief|da=dig =is;
+   gelukzalig is de Man |die |op |Hem |hoopt.
 
 10. Vrees de Heer, al Zijn |hei|li=gen!
    Want wie Hem vrezen, hebben |geen |ge|brek.
@@ -46,7 +46,7 @@ transpose:     G
 13. Wie is de man, die wil |le|ven,
    het liefhebbende om goede |da|gen |te |zien?
 
-14. Bewaar uw tong van het |kwaad,
+14. Bewaar uw tong van |het |kwaad,
    en uw lippen, zodat u |geen |be|drog |spreekt.
 
 15. Vermijd het kwaad, en doe het |goe|de;
@@ -55,7 +55,7 @@ transpose:     G
 16. De ogen van de Heer zijn op de recht|vaar|di=gen,
    en Zijn oren tot |hun |ge|bed.
 
-17. Maar het aangezicht van de Heer is tegen degenen, die kwaad |doen,
+17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
    om hun gedachtenis van het land |uit |te |roei|en.
 
 18. De rechtvaardigen riepen uit, en de Heer luisterde |naar |hen,
@@ -70,13 +70,13 @@ transpose:     G
 21. Hij bewaakt al hun |been|de=ren;
    niet één daarvan zal ge|bro|ken |wor|den.
 
-22. De dood van de zondaars is |boos;
+22. De dood van de zondaars |is |boos;
    en die de rechtvaardige haten, |zul|len |mis|doen.
 
 23. De Heer zal de ziel van Zijn slaven |los|ko=pen;
-   en allen, die op Hem vertrouwen, zullen |ze|ker =niet |mis|doen.
+   en allen, die op Hem vertrouwen, zullen |ze|ker |niet |mis=doen.
 
-Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de zegen |en |de |eer
-   en de glorie en de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de |ze|gen |en |de =eer
+   en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

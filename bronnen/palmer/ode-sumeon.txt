@@ -1,0 +1,24 @@
+# controle: 2c795ae66e450dd0
+# GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
+label:         Ode van Sumeón
+chapter:       
+psalmtitle:    
+heading:       Lóukas 2:29–32
+toon:          III.1
+pointering:    palmer
+transpose:     G
+
+29. “Nu laat U, o Meester, |Uw |slaaf |gaan
+   in vrede, |naar |Uw |woord,
+
+30. want mijn ogen hebben Uw |Red|ding =ge|zien,
+
+31. Die U voor het aangezicht van heel het |volk |heeft |voor|be=reid:
+
+32. een Licht tot openbaring |voor |de |na|ti=ën,
+   en de Glorie van |Uw |volk, |Is|ra=ël!”
+
+Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glorie |en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!

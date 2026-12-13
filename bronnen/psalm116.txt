@@ -1,4 +1,4 @@
-# controle: 0318eed2a24f3336
+# controle: c5fc05273c761901
 # GEGENEREERD uit tekst/psalmen/psalm116.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm116.md, niet dit bestand
 label:         Psalm
 chapter:       116 (117)
@@ -15,7 +15,7 @@ transpose:     G
 2. want Hij heeft Zijn genade krachtig over ons ge|maakt,
    en de waarheid van de Heer blijft |tot |in |eeu|wig=heid.
 
-Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de zegen |en |de |eer
-   en de glorie en de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de |ze|gen |en |de =eer
+   en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

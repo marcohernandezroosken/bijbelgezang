@@ -1,4 +1,4 @@
-# controle: 93a59f53f8ee6b03
+# controle: f6cafbd799bf86da
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -10,7 +10,7 @@ transpose:     G
 
 ~ 1 Alf
 1. Ge/luk/zalig zijn de onbe|vlek|ten |van |weg,
-   die voortgaan in de wet van |de |Heer.
+   die voortgaan in de wet |van |de |Heer.
 
 2. Gelukzalig zijn zij, die Zijn getuige|nis|sen |na|speu=ren;
    met heel hun hart zullen zij |Hem |zoe|ken.
@@ -43,16 +43,16 @@ transpose:     G
 11. In Mijn hart heb Ik Uw orake|len |ver|bor|gen,
    zodat Ik niet tegen U |zou |zon|di=gen.
 
-12. Gezegend bent |U, |o |Heer;
+12. Gezegend |bent |U, |o |Heer;
    leer Mij Uw in|zet|tin|gen.
 
 13. |Met |Mijn |lip|pen
    heb Ik al de oordelen van Uw mond |ver|kon|digd.
 
-14. In de weg van Uw getuigenissen heb Ik een ge|noe|gen =ge|had,
+14. In de weg van Uw getuigenissen heb Ik |een |ge|noe|gen =ge=had,
    zoals in ve|le |rijk|dom=men.
 
-15. Ik heb over Uw ge|bo|den =ge|spro|ken,
+15. Ik heb over Uw gebo|den |ge|spro|ken,
    en Ik heb Uw wegen waar|ge|no|men.
 
 16. Aan Uw inzettingen heb |Ik |Mij |toe|ge=wijd;
@@ -62,28 +62,28 @@ transpose:     G
 17. Ver|geld |Uw |slaaf;
    Ik zal leven en Uw woorden in |acht |ne|men.
 
-18. Ont|slui|er =Mijn |o|gen,
-   en Ik zal Uw wonderen waarnemen in |Uw |wet.
+18. Ont|slui|er |Mijn |o=gen,
+   en Ik zal Uw wonderen waarnemen |in |Uw |wet.
 
-19. Een bijwoner ben Ik |op |het |land;
+19. Een bijwoner ben |Ik |op |het |land;
    verberg Uw geboden |niet |voor |Mij.
 
 20. Mijn ziel heeft er|naar |ver|langd
    om Uw oordelen altijd te |be|ge|ren.
 
-21. U heeft de hoogmoedi|gen |be|straft;
+21. U heeft de |hoog|moe|di|gen =be=straft;
    vervloekt zijn zij die afwijken van Uw |ge|bo|den.
 
 22. Neem schande en minachting |van |Mij |weg,
    omdat Ik Uw getuigenissen |ge|zocht |heb.
 
 23. Ja, want oversten hebben gezeten en kwaad over |Mij |ge|spro|ken,
-   maar Uw slaaf heeft een genoegen in |Uw |wet.
+   maar Uw slaaf heeft een genoegen |in |Uw |wet.
 
 24. Ja, want Uw getuigenissen |zijn |Mijn |toe|wij=ding,
-   en Uw inzettingen |Mijn |raad.
+   en Uw inzettin|gen |Mijn |raad.
 
-Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
-   zij de zegen en |de |eer
-   en de glorie |en |de |kracht
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de zegen |en |de |eer
+   en de glo|rie |en |de |kracht
    tot in de eeuwen van de eeu|wen. |A|men!

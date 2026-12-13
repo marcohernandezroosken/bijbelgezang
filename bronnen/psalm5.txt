@@ -1,4 +1,4 @@
-# controle: e8217075f77db37a
+# controle: 5ead71f615fca800
 # GEGENEREERD uit tekst/psalmen/psalm005.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm005.md, niet dit bestand
 label:         Psalm
 chapter:       5
@@ -9,13 +9,13 @@ alternatief:   II.2 II.1-nl
 pointering:    palmer
 transpose:     G
 
-2. Geef ge/hoor aan Mijn uitspraken, o |Heer;
+2. Geef ge/hoor aan Mijn uitspraken, |o |Heer;
    ver|sta |Mijn |uit|roep.
 
-3. Let op de stem van Mijn smeekbede, o Mijn Koning en Mijn |God,
-   want tot U zal Ik bid|den, |o |Heer.
+3. Let op de stem van Mijn smeekbede, o Mijn Koning en |Mijn |God,
+   want tot U zal Ik |bid|den, |o |Heer.
 
-4. ’s Morgens zult U luisteren naar Mijn |stem;
+4. ’s Morgens zult U luisteren naar |Mijn |stem;
    ’s morgens zal Ik bij U |staan |en |aan|schou=wen,
 
 5. want U bent geen God Die een behagen heeft in wette|loos|heid,
@@ -46,10 +46,10 @@ transpose:     G
    en U zult Zich onder hen |le|ge=ren,
    en allen die Uw Naam liefhebben zullen |roe|men |in |U,
 
-13. want U zult de Rechtvaardige zegenen, o |Heer;
+13. want U zult de Rechtvaardige zegenen, |o |Heer;
    U heeft ons gekroond, als met een helm van |wel|be|ha|gen.
 
-Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de zegen |en |de |eer
-   en de glorie en de |kracht
+Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
+   zij de ze|gen |en |de |eer
+   en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

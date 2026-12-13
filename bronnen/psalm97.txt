@@ -1,4 +1,4 @@
-# controle: a613cd2dd299069b
+# controle: 3024f638d79cf29c
 # GEGENEREERD uit tekst/psalmen/psalm097.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm097.md, niet dit bestand
 label:         Psalm
 chapter:       97 (98)
@@ -18,16 +18,16 @@ transpose:     G
    tegenover de natiën heeft Hij Zijn rechtvaardig|heid |ge|o|pen=baard.
 
 3. Hij heeft Zijn genade aan Iakób gedacht en Zijn waarheid aan het huis van Is|ra|ël;
-   alle einden van het land hebben de redding van onze |God |ge|zien.
+   alle einden van het land hebben de redding van |on|ze |God |ge=zien.
 
 4. Jubel voor God, heel |het |land;
    zing, verheug |u |en |psalm|zing.
 
 5. Psalmzing voor de Heer met |de |lier;
-   met de lier en de stem |van |een |psalm;
+   met de lier en de |stem |van |een |psalm;
 
 6. met bazuinen van zilverspar en de stem van een bazuin |van |hoorn.
-   Jubel tegenover de Ko|ning, |de |Heer.
+   Jubel tegenover de |Ko|ning, |de |Heer.
 
 7. Laat de zee beven met haar |vol|heid;
    het rijk en degenen die |in |haar |wo|nen.
@@ -39,6 +39,6 @@ transpose:     G
    het rijk met rechtvaardigheid en de volken |met |op|recht|heid.
 
 Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de zegen |en |de |eer
+   zij de ze|gen |en |de |eer
    en de glorie en |de |kracht
    tot in de eeuwen van de |eeu|wen. |A|men!
