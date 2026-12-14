@@ -243,6 +243,15 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Voorkeuren in `localStorage`**: `bg_tempo` (1–7) en `bg_pitch` (verschuiving −4..+4, standaard −2 voor nieuwe bezoekers (Marco 7 dec.),
   niet absoluut, zodat het per psalm past). Gedeeld over alle pagina's (zelfde domein).
 
+## Concordantie (woordstudies, Marco 14 dec. 2026)
+`concordantie/<naam>.md` = één Grieks woord per bestand, eenvoudige Markdown die Marco zelf bewerkt (opbouw in de
+docstring van `concordantie.py`). `concordantie.py` (aangeroepen door build.py) maakt `docs/concordantie/index.html`
++ één pagina per woord; link "Concordantie" bovenaan de beginpagina. Per woord: alle verzen (LXX Rahlfs, NT Nestle 1904)
+met Brenton (LXX) of KJV (NT), het weergevende Engelse woord `<u>onderstreept</u>`, gegroepeerd A, B, C... met
+"Mogelijke vertalingen" (±3 per groep), en onderaan menselijke lexiconanalyse (LSJ via Perseus, Abbott-Smith; Hebreeuws
+eruit). Gegenereerd met de scripts in de projectmap `woordstudie/concordantie/` (spec.py = indeling per vers); daarna is de
+.md leidend. Eerste vijf (psalm 17:36–44): συμποδίζω, νῶτος, ἀνορθόω, ἴχνος, ἀντιλογία. Woorden onderling nog niet gelinkt.
+
 ## Conventies
 - **Nummering = Septuaginta.** Bestandsnaam `psalm<N>` gebruikt het LXX-nummer; in de
   header staat `chapter: N (MT)` (bv. `11 (12)`). Het rooster op index gebruikt 1..151.

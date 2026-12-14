@@ -267,6 +267,8 @@ def build():
 
     bijbel.build(os.path.join(SRC, "bijbel"), os.path.join(OUT, "bijbel"),
                  [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES])
+    import concordantie
+    concordantie.build(os.path.join(ROOT, "concordantie"), os.path.join(OUT, "concordantie"))
     write_index(available)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")
@@ -315,7 +317,7 @@ def write_index(available):
 <div class="wrap">
   <header class="site">
     <h1>Bijbelse gezangen</h1>
-    <p class="toplink">Zie ook: <a href="bijbel/index.html">Septuaginta Voorleesbijbel</a></p>
+    <p class="toplink">Zie ook: <a href="bijbel/index.html">Septuaginta Voorleesbijbel</a> · <a href="concordantie/index.html">Concordantie</a></p>
   </header>
 
   <h2>Psalmen</h2>
