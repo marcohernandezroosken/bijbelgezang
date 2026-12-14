@@ -129,6 +129,13 @@ transpose: G
 [38] Ik zal Mijn vijanden achtervolgen en inhalen,
     en Ik zal niet terugkeren tot Ik hen verteerd heb.
 
+[39] Ik zal hen verdrijven + en zij zullen volstrekt niet staand blijven voor Mij;
+    zij zullen aan Mijn voeten vallen.
 
+[41] U heeft Mij de rug van Mijn vijanden gegeven,
+    en hen die Mij haatten heeft U uitgeroeid.
+
+[42] Zij riepen uit en er was niemand om te redden;
+    *ja,* tot de Heer, en Hij luisterde niet naar hen.
 
 [doxologie]
