@@ -6,9 +6,9 @@ transpose: G
 
 > Ten einde toe; van de knecht van de Heer, Dauíd; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saóul, en hij zei:
 
-[2] Ik zal U liefhebben, o Heer, Mijn Kracht!
-[3] De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
+[2] [formule] Ik zal U liefhebben, o Heer, Mijn Kracht!
 
+[3] [formule] De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
     Mijn God is Mijn Helper en Ik zal op Hem hopen;
     Mijn Verdediger, de Hoorn van Mijn redding en Mijn Ondersteuner.
 
@@ -143,7 +143,7 @@ U heeft allen die tegen Mij opstonden onder Mij bij de voeten geboden.
 
 [43] U zult Mij verlossen van het tegenspreken van het volk; +
 U zult Mij aanstellen als hoofd van de natiën;
-een volk wat ik niet gekend heb zal Mij dienen
+een volk dat Ik niet gekend heb zal Mij dienen.
 
 
 [doxologie]
