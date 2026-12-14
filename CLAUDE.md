@@ -254,6 +254,8 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Geen Hebreeuws (regel van de gebruiker, 9 dec. 2026):** bij woordstudies, concordanties en
   vertaaladvies géén Hebreeuws of MT-argumenten gebruiken, ook niet uit eigen kennis. Alleen de
   Griekse tekst (LXX Rahlfs 1935, NT Nestle 1904) en de eigen vertaling tellen.
+- **Feedback op de vertaling (Marco 14 dec. 2026):** geen inhoudelijke feedback op vertaalkeuzes geven tenzij
+  Marco erom vraagt. Spelling, grammatica, ontbrekende hoofdletters en dergelijke kleine zaken gewoon zelf corrigeren.
 - **GitHub Pages:** Deploy from a branch → `main` → map `/docs`.
 
 ## Nog te verifiëren met de gebruiker (aannames bij de toegevoegde psalmen 11–13)
