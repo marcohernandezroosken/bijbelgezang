@@ -1,4 +1,4 @@
-# controle: 887bae928b7ce8a7
+# controle: ee09bc3a133307c3
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -131,6 +131,15 @@ transpose:     G
 
 38. Ik zal Mijn vijanden achtervolgen en |in|ha=len,
    en Ik zal niet terugkeren tot Ik |hen |ver|teerd |heb.
+
+39. Ik zal hen verdrijven † en zij zullen volstrekt niet staand blijven |voor |Mij;
+   zij zullen aan Mijn |voe|ten |val|len.
+
+41. U heeft Mij de rug van Mijn vijanden ge|ge|ven,
+   en hen die Mij haatten heeft |U |uit|ge|roeid.
+
+42. Zij riepen uit en er was niemand om te |red|den;
+   ja, tot de Heer, en Hij luisterde |niet |naar |hen.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer
