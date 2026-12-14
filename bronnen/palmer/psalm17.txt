@@ -1,4 +1,4 @@
-# controle: 92aa58ef5a1ccfb3
+# controle: 286986c50d535984
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -9,9 +9,9 @@ alternatief:   I.2
 pointering:    palmer
 transpose:     G
 
-2. Ik zal U liefhebben, o Heer, Mijn Kracht!
-3. De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
+2. Ik zal U liefhebben, o Heer, Mijn |Kracht!
 
+3. De Heer is Mijn Standvastigheid, Mijn Toevlucht en |Mijn |Ver|los|sing;
    Mijn God is Mijn Helper en Ik zal op Hem |ho|pen;
    Mijn Verdediger, de Hoorn van Mijn redding en |Mijn |On=der|steu|ner.
 
@@ -146,7 +146,7 @@ transpose:     G
 
 43. U zult Mij verlossen van het tegenspreken van het volk; †
    U zult Mij aanstellen als hoofd van de |na|ti=ën;
-   een volk wat ik niet gekend heb |zal |Mij |die|nen
+   een volk dat Ik niet gekend heb |zal |Mij |die|nen.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de zegen |en |de |eer
