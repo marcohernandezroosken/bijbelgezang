@@ -132,10 +132,19 @@ transpose: G
 [39] Ik zal hen verdrijven + en zij zullen volstrekt niet staand blijven voor Mij;
     zij zullen aan Mijn voeten vallen.
 
+[40] En U heeft Mij omgord met macht voor de strijd;
+U heeft allen die tegen Mij opstonden onder Mij bij de voeten geboden.
+
 [41] U heeft Mij de rug van Mijn vijanden gegeven,
     en hen die Mij haatten heeft U uitgeroeid.
 
 [42] Zij riepen uit en er was niemand om te redden;
     *ja,* tot de Heer, en Hij luisterde niet naar hen.
 
+[43] U zult Mij verlossen van het tegenspreken van het volk; +
+U zult Mij aanstellen als hoofd van de natiën;
+een volk wat ik niet gekend heb zal Mij dienen
+
+
 [doxologie]
+
