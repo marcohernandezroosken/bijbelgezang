@@ -176,7 +176,7 @@ def build(src_dir, out_dir):
         title, body = to_html(text)
         title = meta.get('lemma', title or slug)
         body = body.replace('<!--META-->', meta_html(meta))
-        nav = '<p class="terug"><a href="index.html">Concordantie</a> · <a href="../index.html">Bijbelse gezangen</a></p>'
+        nav = '<p class="terug"><a href="index.html">Concordantie</a> · <a href="../lezer/index.html">Griekse lezer</a> · <a href="../index.html">Bijbelse gezangen</a></p>'
         open(os.path.join(out_dir, slug + '.html'), 'w', encoding='utf-8').write(
             page(f'{title} — Concordantie', nav + '\n' + body))
         entries.append((title, slug, meta))
@@ -185,7 +185,7 @@ def build(src_dir, out_dir):
         info = ' · '.join(meta[k] if k != 'psalm 17' else f'psalm 17: {meta[k]}' for k in META_KEYS if k in meta)
         items.append(f'<li><a href="{slug}.html">{html.escape(title)}</a>'
                      f'<span class="info">{html.escape(info)}</span></li>')
-    body = ('<p class="terug"><a href="../index.html">Bijbelse gezangen</a></p>\n<h1>Concordantie</h1>\n'
+    body = ('<p class="terug"><a href="../index.html">Bijbelse gezangen</a> · <a href="../lezer/index.html">Griekse lezer</a></p>\n<h1>Concordantie</h1>\n'
             '<p class="uitleg">Woordstudies: alle vindplaatsen van een Grieks woord, met de Griekse verstekst en de Engelse '
             'tekst van Brenton (Septuaginta) of de KJV (Nieuwe Testament).</p>\n'
             '<p class="uitleg klein">Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle '

@@ -255,6 +255,16 @@ een zoektocht op woordvorm in Rahlfs, Nestle, Brenton-Grieks en 1 Henoch (Swete,
 Marco wil dat ALLES gevonden wordt, ook deuterocanoniek/orthodox en Henoch. Lemmafouten in de LXX-database: `LEMMAFIX`
 in woordstudie.py (ἴσνος -> ἴχνος, Spr 5:5 en 30:19). Eerste vijf (psalm 17:36–44): συμποδίζω, νῶτος, ἀνορθόω, ἴχνος, ἀντιλογία. Woorden onderling nog niet gelinkt.
 
+## Griekse lezer (Marco 15 dec. 2026)
+`lezer.py` (aangeroepen door build.py, na concordantie) maakt `docs/lezer/index.html` (boeken, uitklapbaar, zoekveld) +
+`docs/lezer/<slug>-<hoofdstuk>.html` (1363 hoofdstukken, gedeelde `lezer.css`). Bron: `bronnen/grieks/lxx/*.txt` = het Grieks van
+Brentons LXX (1851, publiek domein, ebible grcbrent; 52 boeken incl. deuterocanoniek, 3–4 Makk, Gebed van Manasse, Ps 151;
+Daniël = Theodotion) en `bronnen/grieks/nt/*.txt` = Nestle 1904 met lemma's (CC0); eenmalig gemaakt met `tools/grieks_bron.py`.
+NIET de Rahlfs-tekst publiceren: die (CCAT/eliranwong) is CC BY-NC-SA met CCAT-beperking, niet in zijn geheel verspreiden.
+Woorden met een concordantie-ingang worden een link: NT op lemma (`lemma:` in de .md), LXX op woordvorm zonder accenten
+(alle vetgedrukte Griekse vormen in de .md, ook zonder ν ἐφελκυστικόν). Nieuwe ingang = vanzelf nieuwe links.
+Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordantie.
+
 ## Conventies
 - **Nummering = Septuaginta.** Bestandsnaam `psalm<N>` gebruikt het LXX-nummer; in de
   header staat `chapter: N (MT)` (bv. `11 (12)`). Het rooster op index gebruikt 1..151.

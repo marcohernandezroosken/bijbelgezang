@@ -273,6 +273,8 @@ def build():
                  [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES])
     import concordantie
     concordantie.build(os.path.join(ROOT, "concordantie"), os.path.join(OUT, "concordantie"))
+    import lezer
+    lezer.build(os.path.join(OUT, "lezer"))
     write_index(available)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")
@@ -321,7 +323,7 @@ def write_index(available):
 <div class="wrap">
   <header class="site">
     <h1>Bijbelse gezangen</h1>
-    <nav class="sitenav"><a href="bijbel/index.html">Septuaginta Voorleesbijbel</a><a href="concordantie/index.html">Concordantie</a></nav>
+    <nav class="sitenav"><a href="bijbel/index.html">Septuaginta Voorleesbijbel</a><a href="lezer/index.html">Griekse lezer</a><a href="concordantie/index.html">Concordantie</a></nav>
   </header>
 
   <h2>Psalmen</h2>
