@@ -256,12 +256,29 @@ Marco wil dat ALLES gevonden wordt, ook deuterocanoniek/orthodox en Henoch. Lemm
 in woordstudie.py (ἴσνος -> ἴχνος, Spr 5:5 en 30:19), losse tokens in `TOKFIX` (Jes 9:10 ἐπανιστανομένους). Eerste vijf (psalm 17:36–44): συμποδίζω, νῶτος, ἀνορθόω, ἴχνος, ἀντιλογία; 15 dec.: περιζώννυμι, καταρτίζω, πυρόω, ἀντιλαμβάνω, πλατύνω, ἐπανίστημι, καταδιώκω, ὑπερασπισμός, διάβημα. Verzen die alleen in de Griekse tekst van Brenton staan (andere lezing dan Rahlfs) komen erbij met een NB-regel en tellen als `Brenton N`; 1 Henoch als `Henoch N`. Woorden onderling nog niet gelinkt.
 **Tweetalig** (Marco 15 dec.: alle beschrijvingen ook in het Engels, voor een latere Engelse site): in de .md staat onder elke kop een regel `EN: ...`, naast `Mogelijke vertalingen:` een regel `Possible translations:`, naast `*Bron:` een `*Source:`, en bij een vers `NB:`/`Note:`; de kop heeft `soort` en `kind`. Standaardinleiding en regel onder de titel maakt concordantie.py uit de kop. Schakelaar NL | EN bovenaan (`bg_taal` in localStorage, `html[data-taal]`, klassen `.l-nl`/`.l-en`); boekafkortingen in het Engels via `BOEK_EN`.
 
-## Griekse lezer (Marco 15 dec. 2026)
+## Griekse lezer (Marco 15 dec. 2026), parallel en met voorlezen
 `lezer.py` (aangeroepen door build.py, na concordantie) maakt `docs/lezer/index.html` (boeken, uitklapbaar, zoekveld) +
-`docs/lezer/<slug>-<hoofdstuk>.html` (1363 hoofdstukken, gedeelde `lezer.css`). Bron: `bronnen/grieks/lxx/*.txt` = het Grieks van
-Brentons LXX (1851, publiek domein, ebible grcbrent; 52 boeken incl. deuterocanoniek, 3–4 Makk, Gebed van Manasse, Ps 151;
-Daniël = Theodotion) en `bronnen/grieks/nt/*.txt` = Nestle 1904 met lemma's (CC0); eenmalig gemaakt met `tools/grieks_bron.py`.
-NIET de Rahlfs-tekst publiceren: die (CCAT/eliranwong) is CC BY-NC-SA met CCAT-beperking, niet in zijn geheel verspreiden.
+`docs/lezer/<slug>-<hoofdstuk>.html` (1363 hoofdstukken) met gedeelde `lezer.css` en `lezer.js` (bron: `tools/lezer.js`).
+Teksten per vers uitgelijnd (rij per vers, `.vr` met cellen `.c.g/.c.e/.c.n`):
+- Grieks: `bronnen/grieks/lxx/*.txt` = het Grieks van Brentons LXX (1851, publiek domein, ebible grcbrent; 52 boeken incl.
+  deuterocanoniek, 3–4 Makk, Gebed van Manasse, Ps 151; Daniël = Theodotion); `bronnen/grieks/nt/*.txt` = Nestle 1904 met
+  lemma's (CC0); eenmalig gemaakt met `tools/grieks_bron.py`. NIET de Rahlfs-tekst publiceren (CCAT: niet in zijn geheel verspreiden).
+- Engels (Marco 15 dec.): `bronnen/engels/lxx/*.txt` = Brentons Engelse vertaling (zelfde uitgave, dus dezelfde versnummers;
+  onderverzen als Esther 1:1b gesplitst; geen Engels voor 3–4 Makk), `bronnen/engels/nt/*.txt` = KJV; eenmalig met
+  `tools/engels_bron.py` uit github ctatum20/brenton-septuagint-data en aruljohn/Bible-kjv.
+- Nederlands: Marco's vertaling via `bijbel.load_chapters` (zelfde bron als de Voorleesbijbel); psalmopschrift = vers 1 als
+  de psalm bij vers 2 begint (Brenton-telling). De Voorleesbijbel linkt per hoofdstuk naar de lezer ("Lees naast het Grieks en Engels").
+Op de pagina (Marco 15 dec.): 1 of 2 van de 3 teksten (knoppen; volgorde omwisselbaar ⇄; `bg_lz_cols`), naast elkaar
+(breder venster), op mobiel (<700px) per vers onder elkaar; één tekst = doorlopende tekst met de Griekse alinea's.
+Voorlezen (`bg_lz_mode`): één taal of afwisselend de twee getoonde teksten in de getoonde volgorde, per vers of per hoofdstuk
+(`bg_lz_per`); hoofdstuk herhalen (`bg_lz_repeat`), autoplay naar het volgende hoofdstuk (`bg_lz_auto`, fetch op dezelfde
+pagina), snelheid, stem per taal, klik op een versnummer = lees vanaf daar. Stem: ingesproken mp3 per hoofdstuk met tijden per vers
+(`docs/lezer/audio/<el|en|nl>/<slug>-<h>.mp3/.json`, gemaakt met `tools/lezer_audio.py <taal> <stem.onnx> "<bron>" <hoofdstukken>`,
+Piper; Grieks wordt monotonisch gemaakt) als die er is, anders de stem van het apparaat (Web Speech; Grieks ook monotonisch).
+Nederlands ingesproken met ronnie voor alle 40 hoofdstukken met eigen vertaling (opnieuw draaien na tekstwijzigingen:
+`python3 tools/lezer_audio.py nl <ronnie.onnx> "Stem: Piper nl_NL ronnie (medium)" nl`). Grieks/Engels: nog geen modellen
+(huggingface.co is vanuit de Claude-omgeving niet bereikbaar). Omvang ±0,3 MB per minuut: de hele Bijbel ingesproken past niet op Pages.
+Taal van de site (`bg_taal`, nl/en, dezelfde sleutel als de NL | EN-schakelaar van de concordantie): alle bediening en koppen via `data-i`/`data-en` in lezer.js (voorbereiding Engelse site).
 Woorden met een concordantie-ingang worden een link: NT op lemma (`lemma:` in de .md), LXX op woordvorm zonder accenten
 (alle vetgedrukte Griekse vormen in de .md, ook zonder ν ἐφελκυστικόν). Nieuwe ingang = vanzelf nieuwe links.
 Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordantie.

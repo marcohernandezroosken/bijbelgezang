@@ -333,6 +333,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .cit{font-variant:small-caps;letter-spacing:.02em}
 .sing{text-align:center;margin:-.8em 0 1.4em}
 .sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
 .listen{text-align:center;margin:-.6em 0 1.6em}
 .listen audio{width:min(26em,100%)}
 .listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
@@ -466,7 +467,10 @@ def render_chapter(ch, all_chs, prev, nxt):
     body = (nav() + f'<h1 class="ch">{html.escape(title(ch))}</h1>'
             + (f'<p class="range">{"vers" if len(set(ch["verses"])) == 1 else "verzen"} {verse_range(ch["verses"])}</p>'
                if ch["partial"] else "")
-            + strip_html + audio_html(ch)
+            + strip_html
+            + (f'<p class="toplink parallel"><a href="../lezer/{ch["book"][1]}-{ch["num"]}.html">'
+               'Lees naast het Grieks en Engels</a></p>')
+            + audio_html(ch)
             + '<article class="text">' + "".join(blocks) + "</article>"
             + notes_html + nav("bottom"))
     return page(f"{title(ch)} — Septuaginta Voorleesbijbel", body)

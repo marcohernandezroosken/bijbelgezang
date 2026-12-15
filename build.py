@@ -274,7 +274,8 @@ def build():
     import concordantie
     concordantie.build(os.path.join(ROOT, "concordantie"), os.path.join(OUT, "concordantie"))
     import lezer
-    lezer.build(os.path.join(OUT, "lezer"))
+    lezer.build(os.path.join(OUT, "lezer"),
+                [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES])
     write_index(available)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")

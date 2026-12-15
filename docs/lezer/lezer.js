@@ -1,0 +1,367 @@
+/* lezer.js — de parallelle lezer (docs/lezer/, gebouwd door lezer.py; deze bron staat in tools/lezer.js).
+ *
+ * - Teksten: Grieks (g), Engels (e), Nederlands (n); 1 of 2 tegelijk, in de gekozen volgorde (bg_lz_cols).
+ * - Voorlezen (bg_lz_mode): één taal, of 'alt' = de twee getoonde teksten afwisselend (per vers of per hoofdstuk,
+ *   bg_lz_per), in de getoonde volgorde. Hoofdstuk herhalen (bg_lz_repeat), autoplay naar het volgende
+ *   hoofdstuk (bg_lz_auto, laadt de pagina met fetch op dezelfde plek zodat het geluid door kan gaan).
+ * - Stem: een ingesproken mp3 met tijden per vers (audio/<el|en|nl>/<pagina>.json) als die er is, anders de
+ *   stem van het apparaat (speechSynthesis); per taal te kiezen (bg_lz_voice_<g|e|n>).
+ * - Taal van de site (bg_taal): nl of en; elementen met data-i, data-i-title, data-i-aria, data-i-ph, data-en.
+ */
+(function () {
+  'use strict';
+  var T = {
+    nl: { greek: 'Grieks', english: 'Engels', dutch: 'Nederlands', read: 'Voorlezen', pause: 'Pauze', resume: 'Verder',
+      swap: 'Volgorde omwisselen', prevv: 'Vorig vers', nextv: 'Volgend vers', readin: 'Voorlezen in', settings: 'Instellingen',
+      repeat: 'Hoofdstuk herhalen', auto: 'Autoplay: daarna het volgende hoofdstuk', per: 'Afwisselen per', verse: 'vers',
+      chapter: 'hoofdstuk', rate: 'Snelheid', voices: 'Stemmen', uilang: 'Taal van de site', home: 'Griekse lezer',
+      texts: 'Teksten', fromhere: 'Lees vanaf hier', tovb: 'Voorleesbijbel', findbook: 'Zoek een boek…',
+      alt: 'Afwisselend', autovoice: 'automatisch', recorded: 'ingesproken stem', novoice: 'Geen stem voor het {l} op dit apparaat; dat deel wordt overgeslagen.',
+      notext: 'Deze tekst is (nog) niet beschikbaar voor dit hoofdstuk.', nospeech: 'Voorlezen wordt door deze browser niet ondersteund.',
+      notyet: 'nog niet vertaald' },
+    en: { greek: 'Greek', english: 'English', dutch: 'Dutch', read: 'Read aloud', pause: 'Pause', resume: 'Resume',
+      swap: 'Swap order', prevv: 'Previous verse', nextv: 'Next verse', readin: 'Read in', settings: 'Settings',
+      repeat: 'Repeat chapter', auto: 'Autoplay: continue with the next chapter', per: 'Alternate per', verse: 'verse',
+      chapter: 'chapter', rate: 'Speed', voices: 'Voices', uilang: 'Site language', home: 'Greek reader',
+      texts: 'Texts', fromhere: 'Read from here', tovb: 'Dutch audio Bible', findbook: 'Find a book…',
+      alt: 'Alternating', autovoice: 'automatic', recorded: 'recorded voice', novoice: 'No {l} voice on this device; that part is skipped.',
+      notext: 'This text is not (yet) available for this chapter.', nospeech: 'This browser does not support reading aloud.',
+      notyet: 'not translated yet' }
+  };
+  var NAME = { g: 'greek', e: 'english', n: 'dutch' };
+  var DIR = { g: 'el', e: 'en', n: 'nl' };
+  var PRE = { g: ['el'], e: ['en-gb', 'en'], n: ['nl-nl', 'nl'] };
+  var synth = window.speechSynthesis || null;
+
+  function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
+  function put(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
+  function $(id) { return document.getElementById(id); }
+  function lang() { return get('bg_taal', 'nl') === 'en' ? 'en' : 'nl'; }
+  function t(k) { return (T[lang()] || T.nl)[k] || T.nl[k] || k; }
+
+  // ---- taal van de site ----
+  function i18n(root) {
+    var L = lang();
+    document.documentElement.lang = L;
+    root.querySelectorAll('[data-i]').forEach(function (e) { e.textContent = t(e.dataset.i); });
+    root.querySelectorAll('[data-i-title]').forEach(function (e) { e.title = t(e.dataset.iTitle); });
+    root.querySelectorAll('[data-i-aria]').forEach(function (e) { e.setAttribute('aria-label', t(e.dataset.iAria)); });
+    root.querySelectorAll('[data-i-ph]').forEach(function (e) { e.placeholder = t(e.dataset.iPh); e.setAttribute('aria-label', t(e.dataset.iPh)); });
+    root.querySelectorAll('[data-en]').forEach(function (e) {
+      if (e.dataset.nl === undefined) e.dataset.nl = (e.tagName === 'A' && e.title) ? e.title : e.textContent;
+      var v = L === 'en' ? e.dataset.en : e.dataset.nl;
+      if (e.matches('.pnav a.prev,.pnav a.next')) { e.title = v; } else { e.textContent = v; }
+    });
+    var h = root.querySelector('h1.ch');
+    if (h) document.title = h.textContent + ' — ' + t('home');
+  }
+
+  // ---- Grieks voor een modern-Griekse stem: monotonisch, geen hoofdletterwoorden ----
+  function grieks(s) {
+    s = s.normalize('NFD').replace(/[\u0313\u0314\u0345\u0306\u0304]/g, '').replace(/[\u0300\u0342]/g, '\u0301').normalize('NFC');
+    s = s.replace(/[\u02bc\u2019]/g, "'").replace(/(^|\s)'/g, '$1').replace(/\u00b7|\u0387/g, ',');
+    return s.replace(/[\u0391-\u03a9\u0386-\u038f]{2,}/g, function (w) { return w[0] + w.slice(1).toLowerCase(); });
+  }
+  function plain(cell, k) {
+    var c = cell.cloneNode(true);
+    c.querySelectorAll('sup,.fnt,.zing').forEach(function (e) { e.remove(); });
+    var s = c.textContent.replace(/[\[\]“”„«»"]/g, '').replace(/\s+[–—]\s+/g, ', ').replace(/\s+/g, ' ').trim();
+    return k === 'g' ? grieks(s) : s;
+  }
+  function chunks(s) {          // korte stukken: lange uitingen breken in sommige browsers af
+    var out = [], parts = s.match(/[^.;:!?·;]+[.;:!?·;]*\s*/g) || [s];
+    parts.forEach(function (p) {
+      while (p.length > 220) {
+        var i = p.lastIndexOf(',', 200); if (i < 60) i = p.lastIndexOf(' ', 200); if (i < 1) i = 200;
+        out.push(p.slice(0, i + 1)); p = p.slice(i + 1);
+      }
+      if (p.trim()) out.push(p);
+    });
+    return out;
+  }
+
+  // ---- stemmen van het apparaat ----
+  function voices(k) {
+    if (!synth) return [];
+    var vs = synth.getVoices(), pre = PRE[k][PRE[k].length - 1];
+    return vs.filter(function (v) { return v.lang.toLowerCase().replace('_', '-').indexOf(pre) === 0; });
+  }
+  function voiceFor(k) {
+    var vs = voices(k), want = get('bg_lz_voice_' + k, '');
+    for (var i = 0; i < vs.length; i++) if (vs[i].voiceURI === want) return vs[i];
+    for (var p = 0; p < PRE[k].length; p++) {
+      var m = vs.filter(function (v) { return v.lang.toLowerCase().replace('_', '-').indexOf(PRE[k][p]) === 0; });
+      var good = m.filter(function (v) { return /natural|neural|premium|enhanced|google|online/i.test(v.name); });
+      if (good.length) return good[0];
+      if (m.length) return m[0];
+    }
+    return null;
+  }
+
+  // ---- toestand: blijft bestaan als autoplay de volgende pagina laadt ----
+  var S = window.__lz || (window.__lz = { au: {}, man: {}, gen: 0, playing: false, steps: [], i: 0, userScroll: 0 });
+  var art, cols, have;
+
+  function init() {
+    art = document.querySelector('article.par');
+    i18n(document);
+    if (!art) return;
+    have = art.dataset.have.split(' ');
+    var saved = get('bg_lz_cols', 'g e').split(' ').filter(function (c) { return c; });
+    cols = saved.filter(function (c) { return have.indexOf(c) >= 0; });
+    if (!cols.length) cols = [have[0]];
+    document.querySelectorAll('.lzcols button').forEach(function (b) {
+      var k = b.dataset.col;
+      if (have.indexOf(k) < 0) { b.disabled = true; b.title = t('notyet'); }
+      b.addEventListener('click', function () {
+        var i = cols.indexOf(k);
+        if (i >= 0) { if (cols.length > 1) cols.splice(i, 1); }
+        else { cols.push(k); if (cols.length > 2) cols.shift(); }
+        saveCols(); apply(); restartIfPlaying();
+      });
+    });
+    $('lzSwap').addEventListener('click', function () { cols.reverse(); saveCols(); apply(); restartIfPlaying(); });
+    $('lzPlay').addEventListener('click', toggle);
+    $('lzPrev').addEventListener('click', function () { jump(-1); });
+    $('lzNext').addEventListener('click', function () { jump(1); });
+    var mode = $('lzMode');
+    mode.addEventListener('change', function () { put('bg_lz_mode', mode.value); restartIfPlaying(); });
+    var rep = $('lzRepeat'), auto = $('lzAuto'), per = $('lzPer'), rate = $('lzRate'), ro = $('lzRateOut');
+    rep.checked = get('bg_lz_repeat', '0') === '1';
+    auto.checked = get('bg_lz_auto', '0') === '1';
+    per.value = get('bg_lz_per', 'v');
+    rate.value = get('bg_lz_rate', '1');
+    ro.textContent = (+rate.value).toFixed(2) + '×';
+    rep.addEventListener('change', function () { put('bg_lz_repeat', rep.checked ? '1' : '0'); if (rep.checked) { auto.checked = false; put('bg_lz_auto', '0'); } });
+    auto.addEventListener('change', function () { put('bg_lz_auto', auto.checked ? '1' : '0'); if (auto.checked) { rep.checked = false; put('bg_lz_repeat', '0'); } });
+    per.addEventListener('change', function () { put('bg_lz_per', per.value); restartIfPlaying(); });
+    rate.addEventListener('input', function () {
+      put('bg_lz_rate', rate.value); ro.textContent = (+rate.value).toFixed(2) + '×';
+      Object.keys(S.au).forEach(function (k) { S.au[k].playbackRate = +rate.value; });
+    });
+    var ul = $('lzLang');
+    ul.value = lang();
+    ul.addEventListener('change', function () { put('bg_taal', ul.value); i18n(document); fillMode(); fillVoices(); cred(); });
+    ['g', 'e', 'n'].forEach(function (k) {
+      var s = $('lzV' + k);
+      s.addEventListener('change', function () { put('bg_lz_voice_' + k, s.value); restartIfPlaying(); });
+    });
+    if (synth) synth.addEventListener ? synth.addEventListener('voiceschanged', fillVoices) : (synth.onvoiceschanged = fillVoices);
+    fillVoices(); cred();
+    art.addEventListener('click', function (ev) {
+      var vn = ev.target.closest('.vn');
+      if (vn) { unlock(); startAt(vn.parentNode); return; }
+      var fn = ev.target.closest('.fn');
+      if (fn && fn.nextElementSibling) fn.nextElementSibling.hidden = !fn.nextElementSibling.hidden;
+    });
+    var det = document.querySelector('.lzbar .instel');
+    document.addEventListener('click', function (ev) { if (det.open && !det.contains(ev.target)) det.open = false; });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') det.open = false; });
+    apply();
+    setBtn();
+  }
+
+  function saveCols() { put('bg_lz_cols', cols.join(' ')); }
+
+  function apply() {
+    art.classList.toggle('one', cols.length === 1);
+    art.classList.toggle('two', cols.length === 2);
+    document.querySelector('.wrap').classList.toggle('breed', cols.length === 2);
+    ['g', 'e', 'n'].forEach(function (k) {
+      var i = cols.indexOf(k);
+      art.querySelectorAll('.c.' + k).forEach(function (c) {
+        c.hidden = i < 0; c.style.order = i < 0 ? '' : i + 1;
+        c.classList.toggle('tweede', i === 1);
+      });
+    });
+    document.querySelectorAll('.lzcols button').forEach(function (b) { b.setAttribute('aria-pressed', cols.indexOf(b.dataset.col) >= 0 ? 'true' : 'false'); });
+    $('lzSwap').disabled = cols.length < 2;
+    document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = cols.indexOf('n') < 0; });
+    fillMode();
+  }
+
+  function fillMode() {
+    if (!art) return;
+    var m = $('lzMode'), cur = get('bg_lz_mode', 'alt'), opts = [];
+    if (cols.length === 2) opts.push(['alt', t(NAME[cols[0]]) + ' → ' + t(NAME[cols[1]])]);
+    have.forEach(function (k) { opts.push([k, t(NAME[k])]); });
+    m.innerHTML = '';
+    opts.forEach(function (o) { var e = document.createElement('option'); e.value = o[0]; e.textContent = o[1]; m.appendChild(e); });
+    var ok = opts.some(function (o) { return o[0] === cur; });
+    m.value = ok ? cur : (cols.length === 2 ? 'alt' : cols[0]);
+  }
+
+  function fillVoices() {
+    if (!art) return;
+    ['g', 'e', 'n'].forEach(function (k) {
+      var s = $('lzV' + k), want = get('bg_lz_voice_' + k, '');
+      var rec = (art.dataset.audio || '').split(' ').indexOf(k) >= 0;
+      s.innerHTML = '';
+      var a = document.createElement('option'); a.value = ''; a.textContent = rec ? t('recorded') : t('autovoice'); s.appendChild(a);
+      voices(k).forEach(function (v) {
+        var o = document.createElement('option'); o.value = v.voiceURI; o.textContent = v.name + ' (' + v.lang + ')'; s.appendChild(o);
+      });
+      s.value = want; if (s.value !== want) s.value = '';
+      s.parentNode.hidden = have.indexOf(k) < 0;
+    });
+  }
+
+  function cred() {
+    if (!art) return;
+    var out = [];
+    ['g', 'e', 'n'].forEach(function (k) { var c = art.getAttribute('data-cred-' + k); if (c) out.push(t(NAME[k]) + ': ' + c); });
+    $('lzCred').textContent = out.join(' · ');
+  }
+
+  // ---- afspelen ----
+  function msg(s) { var m = $('lzMsg'); if (m) m.textContent = s || ''; }
+  function rows() { return Array.prototype.slice.call(art.querySelectorAll('.vr')); }
+  function buildSteps() {
+    var mode = $('lzMode').value, per = get('bg_lz_per', 'v'), R = rows(), st = [];
+    var langs = mode === 'alt' ? cols.slice() : [mode];
+    if (langs.length === 2 && per === 'h') langs.forEach(function (k) { R.forEach(function (r) { st.push([r, k]); }); });
+    else R.forEach(function (r) { langs.forEach(function (k) { st.push([r, k]); }); });
+    return st.filter(function (s) { var c = s[0].querySelector('.c.' + s[1]); return c && !c.classList.contains('leeg'); });
+  }
+  function setBtn() {
+    var b = $('lzPlay'); if (!b) return;
+    b.querySelector('span').textContent = S.playing ? t('pause') : (S.steps.length && S.i > 0 ? t('resume') : t('read'));
+    b.querySelector('svg').innerHTML = S.playing ? '<path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/>' : '<path d="M2 1l7 4-7 4z"/>';
+    document.querySelector('.lzbar').classList.toggle('on', S.playing);
+  }
+  function unlit() { art.querySelectorAll('.lit').forEach(function (e) { e.classList.remove('lit'); }); }
+  function stopSound() {
+    S.gen++;
+    if (synth) synth.cancel();
+    Object.keys(S.au).forEach(function (k) { S.au[k].pause(); });
+    clearInterval(S.poll);
+  }
+  // iOS: geluid en spraak mogen alleen starten vanuit een tik; ontgrendel ze dus meteen bij de eerste tik
+  var STIL = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=';
+  function unlock() {
+    if (S.unlocked) return;
+    S.unlocked = true;
+    ['g', 'e', 'n'].forEach(function (k) {
+      if (S.au[k]) return;
+      var a = S.au[k] = new Audio(STIL);
+      var p = a.play(); if (p && p.then) p.then(function () { if (a.src === STIL) a.pause(); }).catch(function () { });
+    });
+    if (synth) { try { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); } catch (e) { } }
+  }
+  function toggle() {
+    unlock();
+    if (S.playing) { S.playing = false; stopSound(); setBtn(); return; }
+    if (!S.steps.length || S.i >= S.steps.length) { S.steps = buildSteps(); S.i = 0; }
+    play();
+  }
+  function startAt(row) {
+    stopSound();
+    S.steps = buildSteps();
+    var i = S.steps.findIndex(function (s) { return s[0] === row; });
+    S.i = i < 0 ? 0 : i;
+    play();
+  }
+  function restartIfPlaying() {
+    if (!art) return;
+    var row = S.steps[S.i] && S.steps[S.i][0];
+    S.steps = buildSteps();
+    if (S.playing && row) startAt(row); else { S.i = 0; setBtn(); }
+  }
+  function jump(d) {
+    if (!S.steps.length) S.steps = buildSteps();
+    var R = rows(), cur = S.steps[S.i] ? R.indexOf(S.steps[S.i][0]) : -1, n = R[Math.max(0, Math.min(R.length - 1, cur + d))];
+    if (n) { if (S.playing) startAt(n); else { S.i = Math.max(0, S.steps.findIndex(function (s) { return s[0] === n; })); unlit(); n.querySelectorAll('.c:not([hidden])').forEach(function (c) { c.classList.add('lit'); }); n.scrollIntoView({ block: 'center', behavior: 'smooth' }); setBtn(); } }
+  }
+  function play() {
+    if (!S.steps.length) { msg(t('notext')); return; }
+    S.playing = true; setBtn(); msg('');
+    step();
+  }
+  function step() {
+    if (!S.playing) return;
+    if (S.i >= S.steps.length) return finish();
+    var s = S.steps[S.i], row = s[0], k = s[1], cell = row.querySelector('.c.' + k);
+    unlit(); cell.classList.add('lit');
+    if (Date.now() - S.userScroll > 8000) {
+      var r = row.getBoundingClientRect(), bar = document.querySelector('.lzbar').getBoundingClientRect().bottom;
+      if (r.top < bar + 4 || r.bottom > innerHeight - 4) row.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }
+    var gen = ++S.gen, done = function () { if (gen !== S.gen || !S.playing) return; S.i++; step(); };
+    var rec = (art.dataset.audio || '').split(' ').indexOf(k) >= 0 && !get('bg_lz_voice_' + k, '');
+    if (rec) return playRec(k, row.dataset.v, gen, done, function () { speak(k, plain(cell, k), gen, done); });
+    speak(k, plain(cell, k), gen, done);
+  }
+  function speak(k, text, gen, done) {
+    if (!synth) { msg(t('nospeech')); S.playing = false; setBtn(); return; }
+    var v = voiceFor(k);
+    if (!v && !voices(k).length && synth.getVoices().length) { msg(t('novoice').replace('{l}', t(NAME[k]))); return setTimeout(done, 50); }
+    var parts = chunks(text), j = 0;
+    (function next() {
+      if (gen !== S.gen) return;
+      if (j >= parts.length) return done();
+      var u = new SpeechSynthesisUtterance(parts[j++]);
+      if (v) { u.voice = v; u.lang = v.lang; } else u.lang = { g: 'el-GR', e: 'en-GB', n: 'nl-NL' }[k];
+      u.rate = +get('bg_lz_rate', '1');
+      u.onend = next;
+      u.onerror = function (e) { if (e.error !== 'interrupted' && e.error !== 'canceled') next(); };
+      S.u = u;                                   // anders ruimt Chrome hem op en komt onend nooit
+      synth.speak(u);
+    })();
+  }
+  function manifest(k, cb) {
+    var page = art.dataset.page, key = k + '/' + page;
+    if (S.man[key] !== undefined) return cb(S.man[key]);
+    fetch('audio/' + DIR[k] + '/' + page + '.json').then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (m) { S.man[key] = m; cb(m); }).catch(function () { S.man[key] = null; cb(null); });
+  }
+  function playRec(k, v, gen, done, fallback) {
+    manifest(k, function (m) {
+      if (gen !== S.gen) return;
+      if (!m || !m.v || !m.v[v]) return fallback();
+      var a = S.au[k] || (S.au[k] = new Audio()), url = new URL('audio/' + DIR[k] + '/' + m.src, location.href).href;
+      var seg = m.v[v], go = function () {
+        a.currentTime = seg[0]; a.playbackRate = +get('bg_lz_rate', '1');
+        a.play().catch(function () { fallback(); });
+        clearInterval(S.poll);
+        S.poll = setInterval(function () {
+          if (gen !== S.gen) return clearInterval(S.poll);
+          if (a.currentTime >= seg[1] - 0.02 || a.ended) { clearInterval(S.poll); a.pause(); done(); }
+        }, 40);
+      };
+      if (a.dataset.url === url) return go();
+      // de hele mp3 als blob: dan kan er altijd per vers gesprongen worden (ook zonder Range-ondersteuning)
+      fetch(url).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (bl) {
+        if (gen !== S.gen) return;
+        if (a.dataset.blob) URL.revokeObjectURL(a.dataset.blob);
+        a.dataset.url = url; a.dataset.blob = a.src = URL.createObjectURL(bl);
+        a.addEventListener('loadedmetadata', function f() { a.removeEventListener('loadedmetadata', f); go(); });
+        a.load();
+      }).catch(function () { fallback(); });
+    });
+  }
+  function finish() {
+    unlit();
+    if ($('lzRepeat').checked) { S.i = 0; S.steps = buildSteps(); return step(); }
+    if ($('lzAuto').checked) return nextChapter();
+    S.playing = false; S.i = 0; setBtn();
+  }
+  function nextChapter() {
+    var n = document.querySelector('.pnav a.next');
+    if (!n) { S.playing = false; setBtn(); return; }
+    var url = n.href;
+    fetch(url).then(function (r) { return r.text(); }).then(function (txt) {
+      var d = new DOMParser().parseFromString(txt, 'text/html'), w = document.querySelector('.wrap'), nw = d.querySelector('.wrap');
+      if (!nw) { location.href = url; return; }
+      w.innerHTML = nw.innerHTML; document.title = d.title; history.pushState({}, '', url); window.scrollTo(0, 0);
+      w.querySelectorAll('script').forEach(function (o) { if (o.src) return; var s = document.createElement('script'); s.textContent = o.textContent; o.replaceWith(s); });
+      init();
+      S.steps = buildSteps(); S.i = 0; play();
+    }).catch(function () { location.href = url; });
+  }
+
+  ['wheel', 'touchmove'].forEach(function (e) { addEventListener(e, function () { S.userScroll = Date.now(); }, { passive: true }); });
+  addEventListener('keydown', function (e) { if (/Arrow|Page|Home|End/.test(e.key)) S.userScroll = Date.now(); });
+  addEventListener('popstate', function () { location.reload(); });
+  addEventListener('pagehide', function () { if (synth) synth.cancel(); });
+  init();
+})();
