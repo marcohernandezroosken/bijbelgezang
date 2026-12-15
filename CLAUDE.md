@@ -246,11 +246,14 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 ## Concordantie (woordstudies, Marco 14 dec. 2026)
 `concordantie/<naam>.md` = één Grieks woord per bestand, eenvoudige Markdown die Marco zelf bewerkt (opbouw in de
 docstring van `concordantie.py`). `concordantie.py` (aangeroepen door build.py) maakt `docs/concordantie/index.html`
-+ één pagina per woord; link "Concordantie" bovenaan de beginpagina. Per woord: alle verzen (LXX Rahlfs, NT Nestle 1904)
-met Brenton (LXX) of KJV (NT), het weergevende Engelse woord `<u>onderstreept</u>`, gegroepeerd A, B, C... met
++ één pagina per woord; knop "Concordantie" naast "Septuaginta Voorleesbijbel" bovenaan de beginpagina (`.sitenav`). Per woord: alle verzen (LXX Rahlfs, NT Nestle 1904)
+met de volledige Griekse verstekst (woord vet; Marco 15 dec.) en daaronder (ingesprongen regel) Brenton (LXX) of KJV (NT), het weergevende Engelse woord `<u>onderstreept</u>`, gegroepeerd A, B, C... met
 "Mogelijke vertalingen" (±3 per groep), en onderaan menselijke lexiconanalyse (LSJ via Perseus, Abbott-Smith; Hebreeuws
 eruit). Gegenereerd met de scripts in de projectmap `woordstudie/concordantie/` (spec.py = indeling per vers); daarna is de
-.md leidend. Eerste vijf (psalm 17:36–44): συμποδίζω, νῶτος, ἀνορθόω, ἴχνος, ἀντιλογία. Woorden onderling nog niet gelinkt.
+.md leidend. Vindplaatsen = exacte zoektocht op lemma (geen woordenboeken, geen semantische zoektocht), gecontroleerd met
+een zoektocht op woordvorm in Rahlfs, Nestle, Brenton-Grieks en 1 Henoch (Swete, First1KGreek tlg1463: hfst. 1–32, 89);
+Marco wil dat ALLES gevonden wordt, ook deuterocanoniek/orthodox en Henoch. Lemmafouten in de LXX-database: `LEMMAFIX`
+in woordstudie.py (ἴσνος -> ἴχνος, Spr 5:5 en 30:19). Eerste vijf (psalm 17:36–44): συμποδίζω, νῶτος, ἀνορθόω, ἴχνος, ἀντιλογία. Woorden onderling nog niet gelinkt.
 
 ## Conventies
 - **Nummering = Septuaginta.** Bestandsnaam `psalm<N>` gebruikt het LXX-nummer; in de

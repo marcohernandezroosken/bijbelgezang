@@ -115,6 +115,10 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .conc li{margin:0 0 .65em;line-height:1.45}
 .conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
  white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
 .conc li em{color:var(--mute);font-size:.9em}
 .conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
  text-underline-offset:3px}
@@ -127,7 +131,8 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
 .conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
 .conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
-.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1.6em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
 
 html{--mute:#6b645a}
 html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
@@ -160,11 +165,12 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <div class="wrap conc">
 <p class="terug"><a href="../index.html">Bijbelse gezangen</a></p>
 <h1>Concordantie</h1>
-<p class="uitleg">Woordstudies: alle vindplaatsen in de Septuaginta (Rahlfs) en het Nieuwe Testament (Nestle 1904), met de Engelse tekst van Brenton en de KJV.</p>
+<p class="uitleg">Woordstudies: alle vindplaatsen van een Grieks woord, met de Griekse verstekst en de Engelse tekst van Brenton (Septuaginta) of de KJV (Nieuwe Testament).</p>
+<p class="uitleg klein">Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo) en het Nieuwe Testament (Nestle 1904), gecontroleerd met een zoektocht op woordvorm in die teksten, in de Griekse tekst van Brenton en in het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89).</p>
 <ul class="woorden">
 <li><a href="anorthoo.html">ἀνορθόω</a><span class="info">werkwoord · LXX 14 · deutero 2 · NT 3 · psalm 17: vers 36 (Rahlfs)</span></li>
 <li><a href="antilogia.html">ἀντιλογία</a><span class="info">zelfstandig naamwoord · LXX 20 · NT 4 · psalm 17: vers 44 (Rahlfs)</span></li>
-<li><a href="ichnos.html">ἴχνος</a><span class="info">zelfstandig naamwoord · LXX 19 · deutero 10 · NT 3 · psalm 17: vers 37 (Rahlfs)</span></li>
+<li><a href="ichnos.html">ἴχνος</a><span class="info">zelfstandig naamwoord · LXX 21 · deutero 10 · NT 3 · psalm 17: vers 37 (Rahlfs)</span></li>
 <li><a href="notos.html">νῶτος</a><span class="info">zelfstandig naamwoord · LXX 43 · deutero 5 · NT 1 · psalm 17: vers 41 (Rahlfs)</span></li>
 <li><a href="sumpodizo.html">συμποδίζω</a><span class="info">werkwoord · LXX 7 · psalm 17: vers 40 (Rahlfs)</span></li>
 </ul>

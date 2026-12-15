@@ -14,13 +14,15 @@ Opbouw van zo'n bestand:
     Gewone tekst.
     ## A. Omschrijving van de groep
     Mogelijke vertalingen: geschil · twistzaak · rechtszaak
-    - **Ex 18:16** (ἀντιλογία) For whenever there is a <u>dispute</u> among them ...
+    - **Ex 18:16** ὅταν γὰρ γένηται αὐτοῖς **ἀντιλογία** καὶ ἔλθωσι πρός με ...
+      For whenever there is a <u>dispute</u> among them ...
     ## Analyse uit lexicons
     ### Liddell–Scott–Jones
     > citaat
     *Bron: ...*
 
-Ondersteund: `#`, `##`, `###`, `- ` (lijst), `> ` (citaat), `**vet**`, `*cursief*`, `<u>onderstreept</u>`.
+Ondersteund: `#`, `##`, `###`, `- ` (lijst; een ingesprongen regel eronder hoort bij hetzelfde vers en komt
+eronder te staan, bv. de Engelse tekst), `> ` (citaat), `**vet**`, `*cursief*`, `<u>onderstreept</u>`.
 Alle andere HTML wordt als tekst getoond.
 """
 import glob
@@ -44,6 +46,10 @@ CSS = """
 .conc li{margin:0 0 .65em;line-height:1.45}
 .conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
  white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
 .conc li em{color:var(--mute);font-size:.9em}
 .conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
  text-underline-offset:3px}
@@ -56,7 +62,8 @@ CSS = """
 .conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
 .conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
 .conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
-.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1.6em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
 """
 
 
@@ -86,6 +93,9 @@ def to_html(text):
     title = ''
     for line in text.splitlines():
         s = line.strip()
+        if lst and s and line[:1] in ' \t' and out and out[-1].endswith('</li>'):
+            out[-1] = out[-1][:-5] + f'<span class="en">{inline(s)}</span></li>'
+            continue
         if lst and not s.startswith('- '):
             out.append('</ul>')
             lst = False
@@ -102,7 +112,11 @@ def to_html(text):
             if not lst:
                 out.append('<ul>')
                 lst = True
-            out.append(f'<li>{inline(s[2:])}</li>')
+            item = inline(s[2:])
+            m = re.match(r'(<strong>.*?</strong>)\s*(.*)', item)
+            if m:
+                item = f'{m.group(1)} <span class="gr">{m.group(2)}</span>'
+            out.append(f'<li>{item}</li>')
         elif s.startswith('> '):
             out.append(f'<blockquote>{inline(s[2:])}</blockquote>')
         elif s.startswith('Mogelijke vertalingen:'):
@@ -172,8 +186,12 @@ def build(src_dir, out_dir):
         items.append(f'<li><a href="{slug}.html">{html.escape(title)}</a>'
                      f'<span class="info">{html.escape(info)}</span></li>')
     body = ('<p class="terug"><a href="../index.html">Bijbelse gezangen</a></p>\n<h1>Concordantie</h1>\n'
-            '<p class="uitleg">Woordstudies: alle vindplaatsen in de Septuaginta (Rahlfs) en het Nieuwe Testament '
-            '(Nestle 1904), met de Engelse tekst van Brenton en de KJV.</p>\n'
+            '<p class="uitleg">Woordstudies: alle vindplaatsen van een Grieks woord, met de Griekse verstekst en de Engelse '
+            'tekst van Brenton (Septuaginta) of de KJV (Nieuwe Testament).</p>\n'
+            '<p class="uitleg klein">Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle '
+            'deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo) en het Nieuwe '
+            'Testament (Nestle 1904), gecontroleerd met een zoektocht op woordvorm in die teksten, in de Griekse tekst '
+            'van Brenton en in het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89).</p>\n'
             f'<ul class="woorden">\n' + '\n'.join(items) + '\n</ul>')
     open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page('Concordantie', body))
     print(f'gezet: concordantie ({len(entries)} woorden)')
