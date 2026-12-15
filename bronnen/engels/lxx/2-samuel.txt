@@ -25,7 +25,7 @@
 1:24	Daughters of Israel, weep for Saul, who clothed you with scarlet together with your adorning, who added golden ornaments to your apparel.
 1:25	How are the mighty fallen in the midst of the battle! O Jonathan, even the slain ones upon thy high places!
 1:26	I am grieved for thee, my brother Jonathan; thou wast very lovely to me; thy love to me was wonderful beyond the love of women.
-1:27	How are the mighty fallen, and the weapons of war perished! Kings II < 1 > *1:4 Gr. war. †1:10 Gr. will. ‡1:16 Gr. answered. §1:18 Gr. told. **1:18 Gr. straight, or right, sometimes upright, as of a man. Heb. Jasher. ††1:19 The LXX. take הצבי as from כיצב, the A. V. from צבי. ‡‡1:19 Two words here are used, as is often the case in the LXX. to express one. viz. τεθηκότων and τραυματτιῶν to express חלל. Public Domain
+1:27	How are the mighty fallen, and the weapons of war perished!
 2:1	And it came to pass after this that David enquired of the Lord, saying, Shall I go up into one of the cities of Juda? and the Lord said to him, Go up. And David said, Whither shall I go up? and he said, To Chebron.
 2:2	And David went up thither to Chebron, he and both his wives, Achinaam the Jezraelitess, and Abigaia the wife of Nabal the Carmelite,
 2:3	and the men that were with him, every one and his family; and they dwelt in the cities of Chebron.
@@ -57,7 +57,7 @@
 2:29	And Abenner and his men departed at evening, and went all that night, and crossed over Jordan, and went along the whole adjacent country, and they come to the camp.
 2:30	And Joab returned from following Abenner, and he assembled all the people, and there were missing of the people of David, nineteen men, and Asael.
 2:31	And the servants of David smote of the children of Benjamin, of the men of Abenner, three hundred and sixty men belonging to him.
-2:32	And they take up Asael, and bury him in the tomb of his father in Bethleem. And Joab and the men with him went all the night, and the morning rose upon them in Chebron. Kings II < 2 > *2:7 Gr. mighty sons. †2:9 Observe the active use of ἐβασίλευσεν, common in LXX. ‡2:23 A literal version of the Hebrew חחחו q. d. sur le champ. §2:24 See Acts 8. 26. Public Domain
+2:32	And they take up Asael, and bury him in the tomb of his father in Bethleem. And Joab and the men with him went all the night, and the morning rose upon them in Chebron.
 3:1	And there was war for a long time between the house of Saul and the house of David; and the house of David grew continually stronger; but the house of Saul grew continually weaker.
 3:2	And sons were born to David in Chebron: and his first-born was Amnon the son of Achinoom the Jezraelitess.
 3:3	And his second son was Daluia, the son of Abigaia the Carmelitess; and the third, Abessalom the son of Maacha the daughter of Tholmi the king of Gessir.
@@ -96,7 +96,7 @@
 3:36	And all the people took notice, and all things that the king did before the people were pleasing in their sight.
 3:37	So all the people and all Israel perceived in that day, that it was not of the king to slay Abenner the son of Ner.
 3:38	And the king said to his servants, Know ye not that a great prince is this day fallen in Israel?
-3:39	And that I am this day a mere kinsman of his, and as it were a subject; but these men the sons of Saruia are too hard for me: the Lord reward the evil-doer according to his wickedness. Kings II < 3 > *3:29 Gr. Lit. them. (sc. bloods) meet. †3:39 Gr. appointed by a king. Public Domain
+3:39	And that I am this day a mere kinsman of his, and as it were a subject; but these men the sons of Saruia are too hard for me: the Lord reward the evil-doer according to his wickedness.
 4:1	And Jebosthe the son of Saul heard that Abenner the son of Ner had died in Chebron; and his hands were paralysed, and all the men of Israel grew faint.
 4:2	And Jebosthe the son of Saul had two men that were captains of bands: the name of the one was Baana, and the name of the other Rechab, sons of Remmon the Berothite of the children of Benjamin; for Beroth was reckoned to the children of Benjamin.
 4:3	And the Berothites ran away to Gethaim, and were sojourners there until this day.
@@ -108,7 +108,7 @@
 4:9	And David answered Rechab and Baana his brother, the sons of Remmon the Berothite, and said to them, As the Lord lives, who has redeemed my soul out of all affliction;
 4:10	he that reported to me that Saul was dead, even he was as one bringing glad tidings before me: but I seized him and slew him in Sekelac, to whom I ought, as he thought, to have given a reward for his tidings.
 4:11	And now evil men have slain a righteous man in his house on his bed: now then I will require his blood of your hand, and I will destroy you from off the earth.
-4:12	And David commanded his young men, and they slay them, and cut off their hands and their feet; and they hung them up at the fountain in Chebron: and they buried the head of Jebosthe in the tomb of Abenner the son of Ner. Kings II < 4 > *4:8 Gr. given. Public Domain
+4:12	And David commanded his young men, and they slay them, and cut off their hands and their feet; and they hung them up at the fountain in Chebron: and they buried the head of Jebosthe in the tomb of Abenner the son of Ner.
 5:1	And all the tribes of Israel come to David to Chebron, and they said to him, Behold, we are thy bone and thy flesh.
 5:2	And heretofore Saul being king over us, thou wast he that didst lead out and bring in Israel: and the Lord said to thee, Thou shalt feed my people Israel, and thou shalt be for a leader to my people Israel.
 5:3	And all the elders of Israel come to the king to Chebron; and king David made a covenant with them in Chebron before the Lord; and they anoint David king over all Israel.
@@ -134,7 +134,7 @@
 5:22	And the Philistines came up yet again, and assembled in the valley of Giants.
 5:23	And David enquired of the Lord: and the Lord said, Thou shalt not go up to meet them: turn from them, and thou shalt meet them near the place of weeping.
 5:24	And it shall come to pass when thou hearest the sound of a clashing together from the grove of weeping, then thou shalt go down to them, for then the Lord shall go forth before thee to make havoc in the battle with the Philistines.
-5:25	And David did as the Lord commanded him, and smote the Philistines from Gabaon as far as the land of Gazera. Kings II < 5 > *5:2 Gr. yesterday and the third day. †5:4 Gr. a son of thirty years. ‡5:16a Heb. and Alex. omit the remaining names in this verse. §5:18 Lit. Titans. Heb. Rephaim. See also Appendix. which refers us to Govett's work on the book of the prophet Isaiah. **5:20 Heb. Baal-perazim. ††5:20 Thus in English or other languages, Underskiddaw, Unterseen, etc. ‡‡5:23 Heb. בכאיס lit. mulberries. Public Domain
+5:25	And David did as the Lord commanded him, and smote the Philistines from Gabaon as far as the land of Gazera.
 6:1	And David again gathered all the young men of Israel, about seventy thousand.
 6:2	And David arose, and went, he and all the people that were with him, and some of the rulers of Juda, on an expedition to a distant place, to bring back thence the ark of God, on which the name of the Lord of Hosts who dwells between the cherubs upon it is called.
 6:3	And they put the ark of the Lord on a new waggon, and took it out of the house of Aminadab who lived on the hill: and Oza and his brethren the sons of Aminadab drove the waggon with the ark.
@@ -157,7 +157,7 @@
 6:20	And David returned to bless his house. And Melchol the daughter of Saul came out to meet David and saluted him, and said, How was the king of Israel glorified to-day, who was to-day uncovered in the eyes of the handmaids of his servants, as one of the dancers wantonly uncovers himself!
 6:21	And David said to Melchol, I will dance before the Lord. Blessed be the Lord who chose me before thy father, and before all his house, to make me head over his people, even over Israel: therefore I will play, and dance before the Lord.
 6:22	And I will again uncover myself thus, and I will be vile in thine eyes, and with the maid-servants by whom thou saidst that I was not had in honour.
-6:23	And Melchol the daughter of Saul had no child till the day of her death. Kings II < 6 > *6:3 Alex. more according to the Heb. inserts 'and brought it out of the house of Abinadab in the hill.' †6:6 Gr. the calf. ‡6:7 Heb. and Alex. + for his rashness. §6:22 Alex. omits the negative, but still differs from the Hebrew. Public Domain
+6:23	And Melchol the daughter of Saul had no child till the day of her death.
 7:1	And it came to pass when the king sat in his house, and the Lord had given him an inheritance on every side free from all his enemies round about him;
 7:2	that the king said to Nathan the prophet, Behold now, I live in a house of cedar, and the ark of the Lord dwells in the midst of a tent.
 7:3	And Nathan said to the king, Go and do all that is in thine heart, for the Lord is with thee.
@@ -186,7 +186,7 @@
 7:26	Let thy name be magnified for ever.
 7:27	Almighty Lord God of Israel, thou hast uncovered the ear of thy servant, saying, I will build thee a house: therefore thy servant has found in his heart to pray this prayer to thee.
 7:28	And now, O Lord my Lord, thou art God; and thy words will be true, and thou hast spoken these good things concerning thy servant.
-7:29	And now begin and bless the house of thy servant, that it may continue for ever before thee; for thou, O Lord, my Lord, hast spoken, and the house of thy servant shall be blessed with thy blessing so as to continue for ever. Kings II < 7 > *7:10 Gr. it. †7:18 Or, so much as this. ‡7:22 Gr. as thou. §7:26 Heb. and Alex. add, 'and let the house of thy servant David be established before thee.' Public Domain
+7:29	And now begin and bless the house of thy servant, that it may continue for ever before thee; for thou, O Lord, my Lord, hast spoken, and the house of thy servant shall be blessed with thy blessing so as to continue for ever.
 8:1	And it came to pass after this, that David smote the Philistines, and put them to flight, and David took the tribute from out of the hand of the Philistines.
 8:2	And David smote Moab, and measured them out with lines, having laid them down on the ground: and there were two lines for slaying, and two lines he kept alive: and Moab became servants to David, yielding tribute.
 8:3	And David smote Adraazar the son of Raab king of Suba, as he went to extend his power to the river Euphrates.
@@ -204,7 +204,7 @@
 8:15	And David reigned over all Israel: and David wrought judgment and justice over all his people.
 8:16	And Joab the son of Saruia was over the host; and Josaphat the son of Achilud was keeper of the records.
 8:17	And Sadoc the son of Achitob, and Achimelech son of Abiathar, were priests; and Sasa was the scribe,
-8:18	and Banæas son of Jodaë was councillor, and the Chelethite and the Phelethite, and the sons of David, were princes of the court. Kings II < 8 > *8:1 Heb. Metheg-ammah. Lit. bridle of Ammah. †8:2 Gr. caused them to sleep. ‡8:4 Alex. seven. §8:4 Gr. chariots. Public Domain
+8:18	and Banæas son of Jodaë was councillor, and the Chelethite and the Phelethite, and the sons of David, were princes of the court.
 9:1	And David said, Is there yet any one left in the house of Saul, that I may deal kindly with him for Jonathan's sake?
 9:2	And there was a servant of the house of Saul, and his name was Siba: and they call him to David; and the king said to him, Art thou Siba? and he said, I am thy servant.
 9:3	And the king said, Is there yet a man left of the house of Saul, that I may act towards him with the mercy of God? and Siba said to the king, There is yet a son of Jonathan, lame of his feet.
@@ -217,7 +217,7 @@
 9:10	And thou, and thy sons, and thy servants, shall till the land for him; and thou shalt bring in bread to the son of thy lord, and he shall eat bread: and Memphibosthe the son of thy lord shall eat bread continually at my table. Now Siba had fifteen sons and twenty servants.
 9:11	And Siba said to the king, According to all that my lord the king has commanded his servant, so will thy servant do. And Memphibosthe did eat at the table of David, as one of the sons of the king.
 9:12	And Memphibosthe had a little son, and his name was Micha: and all the household of Siba were servants to Memphibosthe.
-9:13	And Memphibosthe dwelt in Jerusalem, for he continually ate at the table of the king; and he was lame in both his feet. Kings II < 9 > *9:9 Gr. belongs. Public Domain
+9:13	And Memphibosthe dwelt in Jerusalem, for he continually ate at the table of the king; and he was lame in both his feet.
 10:1	And it came to pass after this that the king of the children of Ammon died, and Annon his son reigned in his stead.
 10:2	And David said, I will shew mercy to Annon the son of Naas, as his father dealt mercifully with me. And David sent to comfort him concerning his father by the hand of his servants; and the servants of David came into the land of the children of Ammon.
 10:3	And the princes of the children of Ammon said to Annon their lord, Is it to honour thy father before thee that David has sent comforters to thee? Has not David rather sent his servants to thee that they should search the city, and spy it out and examine it?
@@ -236,7 +236,7 @@
 10:16	And Adraazar sent and gathered the Syrians from the other side of the river Chalamak, and they came to Ælam; and Sobac the captain of the host of Adraazar was at their head.
 10:17	And it was reported to David, and he gathered all Israel, and went over Jordan, and came to Ælam: and the Syrians set the battle in array against David, and fought with him.
 10:18	And Syria fled from before Israel, and David destroyed of Syria seven hundred chariots, and forty thousand horsemen, and he smote Sobac the captain of his host, and he died there.
-10:19	And all the kings the servants of Adraazar saw that they were put to the worse before Israel, and they went over to Israel, and served them: and Syria was afraid to help the children of Ammon any more. Kings II < 10 > *10:16 Heb. and Alex. omit the name. †10:16 Gr. before them. ‡10:19 Gr. save. Public Domain
+10:19	And all the kings the servants of Adraazar saw that they were put to the worse before Israel, and they went over to Israel, and served them: and Syria was afraid to help the children of Ammon any more.
 11:1	And it came to pass when the time of the year for kings going out to battle had come round, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbath: but David remained at Jerusalem.
 11:2	And it came to pass toward evening, that David arose off his couch, and walked on the roof of the king's house, and saw from the roof a woman bathing; and the woman was very beautiful to look upon.
 11:3	And David sent and enquired about the woman: and one said, Is not this Bersabee the daughter of Eliab, the wife of Urias the Chettite?
@@ -263,7 +263,7 @@
 11:24	And the archers shot at thy servants from off the wall, and some of the king's servants died, and thy servant Urias the Chettite is dead also.
 11:25	And David said to the messenger, Thus shalt thou say to Joab, Let not the matter be grievous in thine eyes, for the sword devours one way at one time and another way at another: strengthen thine array against the city, and destroy it, and strengthen him.
 11:26	And the wife of Urias heard that Urias her husband was dead, and she mourned for her husband.
-11:27	And the time of mourning expired, and David sent and took her into his house, and she became his wife, and bore him a son: but the thing which David did was evil in the eyes of the Lord. Kings II < 11 > *11:4 Gr. sanctified. †11:11 Lit. encamp. ‡11:11 Gr. if I do this thing. §11:18 Alex. and Heb. make the verse end here. **11:25 There can be little doubt that αὐτὸν the Alex. reading, is correct, instead of αὐτήν. Public Domain
+11:27	And the time of mourning expired, and David sent and took her into his house, and she became his wife, and bore him a son: but the thing which David did was evil in the eyes of the Lord.
 12:1	And the Lord sent Nathan the prophet to David; and he went in to him, and said to him, There were two men in one city, one rich and the other poor.
 12:2	And the rich man had very many flocks and herds.
 12:3	But the poor man had only one little ewe lamb, which he had purchased, and preserved, and reared; and it grew up with himself and his children in common; it ate of his bread and drank of his cup, and slept in his bosom, and was to him as a daughter.
@@ -294,7 +294,7 @@
 12:28	And now gather the rest of the people, and encamp against the city, and take it beforehand; lest I take the city first, and my name be called upon it.
 12:29	And David gathered all the people, and went to Rabbath, and fought against it, and took it.
 12:30	And he took the crown of Molchom their king from off his head, and the weight of it was a talent of gold, with precious stones, and it was upon the head of David; and he carried forth very much spoil of the city.
-12:31	And he brought forth the people that were in it, and put them under the saw, and under iron harrows, and axes of iron, and made them pass through the brick-kiln: and thus he did to all the cities of the children of Ammon. And David and all the people returned to Jerusalem. Kings II < 12 > *12:5 Gr. is the son of death. †12:8 Gr. is little, I will give, etc. ‡12:14 Gr. born. §12:18 Gr. will. **12:30 Alex. rightly omits Molchom. 'Their king' in Heb. ††12:31 Gr. in. Public Domain
+12:31	And he brought forth the people that were in it, and put them under the saw, and under iron harrows, and axes of iron, and made them pass through the brick-kiln: and thus he did to all the cities of the children of Ammon. And David and all the people returned to Jerusalem.
 13:1	And it happened after this that Abessalom the son of David had a very beautiful sister, and her name was Themar; and Amnon the son of David loved her.
 13:2	And Amnon was distressed even to sickness, because of Themar his sister; for she was a virgin, and it seemed very difficult for Amnon to do anything to her.
 13:3	And Amnon had a friend, and his name was Jonadab, the son of Samaa the brother of David: and Jonadab was a very cunning man.
@@ -333,7 +333,7 @@
 13:36	And it came to pass when he had finished speaking, that, behold, the king's sons came, and lifted up their voices and wept: and the king also and all his servants wept with a very great weeping.
 13:37	But Abessalom fled, and went to Tholmi son of Emiud king of Gedsur to the land of Chamaachad: and king David mourned for his son continually.
 13:38	So Abessalom fled, and departed to Gedsur, and was there three years.
-13:39	And king David ceased to go out after Abessalom, for he was comforted concerning Amnon, touching his death. Kings II < 13 > *13:4 Gr. dost. †13:9 Gr. above. ‡13:12 Gr. will not. q. d. non est fasciendum. §13:23 q. d. a two-year of days. **13:24 Gr. they are shearing for thy servant. ††13:28 Gr. and become sons of strength. Public Domain
+13:39	And king David ceased to go out after Abessalom, for he was comforted concerning Amnon, touching his death.
 14:1	And Joab the son of Saruia knew that the heart of the king was toward Abessalom.
 14:2	And Joab sent to Thecoe, and took thence a cunning woman, and said to her, Mourn, I pray thee, and put on mourning apparel, and anoint thee not with oil, and thou shalt be as a woman mourning for one that is dead thus for many days.
 14:3	And thou shalt go to the king, and speak to him according to this word. And Joab put the words in her mouth.
@@ -366,7 +366,7 @@
 14:30	And Abessalom said to his servants, Behold, Joab's portion in the field is next to mine, and he has in it barley; go and set it on fire. And the servants of Abessalom set the field on fire: and the servants of Joab come to him with their clothes rent, and they said to him, The servants of Abessalom have set the field on fire.
 14:31	And Joab arose, and came to Abessalom into the house, and said to him, Why have thy servants set my field on fire?
 14:32	And Abessalom said to Joab, Behold, I sent to thee, saying, Come hither, and I will send thee to the king, saying, Why did I come out of Gedsur? it would have been better for me to have remained there: and now, behold, I have not seen the face of the king; but if there is iniquity in me, then put me to death.
-14:33	And Joab went in to the king, and brought him word: and he called Abessalom, and he went in to the king, and did him obeisance, and fell upon his face to the ground, even in the presence of the king; and the king kissed Abessalom. Kings II < 14 > *14:4 Or, save. †14:6 Gr. both. ‡14:7 Gr. place. §14:8 Gr. in health. **14:10 q. d. thy son. ††14:19 Gr. If there is, etc. ‡‡14:25 Gr. praised. §§14:26 Gr. from the beginning of days to days. Hebraism. ***14:28 Gr. years of days. Public Domain
+14:33	And Joab went in to the king, and brought him word: and he called Abessalom, and he went in to the king, and did him obeisance, and fell upon his face to the ground, even in the presence of the king; and the king kissed Abessalom.
 15:1	And it came to pass after this that Abessalom prepared for himself chariots and horses, and fifty men to run before him.
 15:2	And Abessalom rose early, and stood by the side of the way of the gate: and it came to pass that every man who had a cause, came to the king for judgment, and Abessalom cried to him, and said to him, Of what city art thou? And he said, Thy servant is of one of the tribes of Israel.
 15:3	And Abessalom said to him, See, thy affairs are right and clear, yet thou hast no one appointed of the king to hear thee.
@@ -403,7 +403,7 @@
 15:34	but if thou shall return to the city, and shalt say to Abessalom, Thy brethren are passed over, and the king thy father is passed over after me: and now I am thy servant, O king, suffer me to live: at one time even of late I was the servant of thy father, and now I am thy humble servant—so shalt thou disconcert for me the counsel of Achitophel.
 15:35	And, behold, there are there with thee Sadoc and Abiathar the priests; and it shall be that every word that thou shalt hear of the house of the king, thou shalt report it to Sadoc and Abiathar the priests.
 15:36	Behold, there are there with them their two sons, Achimaas the son of Sadoc, and Jonathan the son of Abiathar; and by them ye shall report to me every word which ye shall hear.
-15:37	So Chusi the friend of David went into the city, and Abessalom was lately gone into Jerusalem. Kings II < 15 > *15:1 Gr. made. †15:3 Gr. easy to be understood. ‡15:7 Gr. from the end of, etc. §15:12 So the Alex. which reads σὺστρεμμα. See Acts 23. 12. **15:18 Gr. hand. ††15:18 Or, they that. ‡‡15:20 Gr. it. §§15:23 Gr. land. ***15:23 Gr. in. †††15:27 Gr. dost. Public Domain
+15:37	So Chusi the friend of David went into the city, and Abessalom was lately gone into Jerusalem.
 16:1	And David passed on a little way from Ros; and, behold, Siba the servant of Memphibosthe came to meet him; and he had a couple of asses laden, and upon them two hundred loaves, and a hundred bunches of raisins, and a hundred cakes of dates, and a bottle of wine.
 16:2	And the king said to Siba, What meanest thou by these? and Siba said, The asses are for the household of the king to sit upon, and the loaves and the dates are for the young men to eat, and the wine is for them that are faint in the wilderness to drink.
 16:3	And the king said, And where is the son of thy master? and Siba said to the king, Behold, he remains in Jerusalem; for he said, To-day shall the house of Israel restore to me the kingdom of my father.
@@ -426,7 +426,7 @@
 16:20	And Abessalom said to Achitophel, Deliberate among yourselves concerning what we should do.
 16:21	And Achitophel said to Abessalom, Go in to thy father's concubines, whom he left to keep his house; and all Israel shall hear that thou hast dishonoured thy father; and the hands of all that are with thee shall be strengthened.
 16:22	And they pitched a tent for Abessalom on the roof, and Abessalom went in to his father's concubines in the sight of all Israel.
-16:23	And the counsel of Achitophel, which he counselled in former days, was as if one should enquire of the word of God: so was all the counsel of Achitophel both to David and also to Abessalom. Kings II < 16 > *16:13 Gr. obliquely, etc. Public Domain
+16:23	And the counsel of Achitophel, which he counselled in former days, was as if one should enquire of the word of God: so was all the counsel of Achitophel both to David and also to Abessalom.
 17:1	And Achitophel said to Abessalom, Let me now choose out for myself twelve thousand men, and I will arise and follow after David this night:
 17:2	and I will come upon him when he is weary and weak-handed, and I will strike him with terror; and all the people with him shall flee, and I will smite the king only of all.
 17:3	And I will bring back all the people to thee, as a bride returns to her husband: only thou seekest the life of one man, and all the people shall have peace.
@@ -455,7 +455,7 @@
 17:26	And all Israel and Abessalom encamped in the land of Galaad.
 17:27	And it came to pass when David came to Manaim, that Uesbi the son of Naas of Rabbath of the sons of Ammon, and Machir son of Amiel of Lodabar, and Berzelli the Galaadite of Rogellim,
 17:28	brought ten embroidered beds, (with double coverings,) and ten caldrons, and earthenware, and wheat, and barley, and flour, and meal, and beans, and pulse,
-17:29	and honey, and butter, and sheep, and cheeses of kine: and they brought them to David and to his people with him to eat; for one said, The people is faint and hungry and thirsty in the wilderness. Kings II < 17 > *17:8 Heb. and Alex. omit the wods in italics. †17:10 Gr. a son of strength. ‡17:11 Gr. going. §17:16 Alex. καταπίῃ. **17:19 See Num. 11. 32; Jer. 8. 2. ††17:20 Or, lately gone over. ‡‡17:20 Or, the small streams. §§17:23 Comp. the Greek with Mat. 27. 5. ***17:25 Gr. and his name, etc. Public Domain
+17:29	and honey, and butter, and sheep, and cheeses of kine: and they brought them to David and to his people with him to eat; for one said, The people is faint and hungry and thirsty in the wilderness.
 18:1	And David numbered the people with him, and set over them captains of thousands and captains of hundreds.
 18:2	And David sent away the people, the third part under the hand of Joab, and the third part under the hand of Abessa the son of Saruia, the brother of Joab, and the third part under the hand of Ethi the Gittite. And David said to the people, I also will surely go out with you.
 18:3	And they said, Thou shalt not go out: for if we should indeed flee, they will not care for us; and if half of us should die, they will not mind us; for thou art as ten thousand of us: and now it is well that thou shalt be to us an aid to help us in the city.
@@ -487,7 +487,7 @@
 18:29	And the king said, Is the young man Abessalom safe? and Achimaas said, I saw a great multitude at the time of Joab's sending the king's servant and thy servant, and I knew not what was there.
 18:30	And the king said, Turn aside, stand still here. And he turned aside, and stood.
 18:31	And, behold, Chusi came up, and said to the king, Let my lord the king hear glad tidings, for the Lord has avenged thee this day upon all them that rose up against thee.
-18:32	And the king said to Chusi, Is it well with the young man Abessalom? and Chusi said, Let the enemies of my lord the king, and all whosoever have risen up against him for evil, be as that young man. Kings II < 18 > *18:2 Gr. in, by. †18:3 Gr. as we, ten thousand. ‡18:4 Gr. hand. §18:12 Gr. weigh upon my nanda. **18:18 Gr. in, or by. ††18:18 Heb. and Alex. insert 'and he called the pillar after his own name.' ‡‡18:18 Heb. idiom for 'place.' §§18:22 Gr. dost. ***18:23 Gr. for what if I should run? Public Domain
+18:32	And the king said to Chusi, Is it well with the young man Abessalom? and Chusi said, Let the enemies of my lord the king, and all whosoever have risen up against him for evil, be as that young man.
 19:1	And the king was troubled, and went to the chamber over the gate, and wept: and thus he said as he went, My son Abessalom, my son, my son Abessalom; would God I had died for thee, even I had died for thee, Abessalom, my son, my son!
 19:2	And they brought Joab word, saying, Behold, the king weeps and mourns for Abessalom.
 19:3	And the victory was turned that day into mourning to all the people, for the people heard say that day, The king grieves after his son.
@@ -531,7 +531,7 @@
 19:41	And the king went over to Galgala, and Chamaam went over with him: and all the men of Juda went over with the king, and also half the people of Israel.
 19:42	And behold, all the men of Israel came to the king, and said to the king, Why have our brethren the men of Juda stolen thee away, and caused the king and all his house to pass over Jordan, and all the men of David with him?
 19:43	And all the men of Juda answered the men of Israel, and said, Because the king is near of kin to us: and why were you thus angry concerning this matter? have we indeed eaten of the king's food? or has he given us a gift, or has he sent us a portion?
-19:44	And the men of Israel answered the men of Juda, and said, We have ten parts in the king, and we are older than you, we have also an interest in David above you: and why have ye thus insulted us, and why was not our advice taken before that of Juda, to bring back our king? And the speech of the men of Juda was sharper than the speech of the men of Israel. Kings II < 19 > *19:1 Gr. who will give my death for thee? †19:9 Gr. tents. ‡19:17 Gr. the man. §19:30 Gr. speakest thou thy words any longer. **19:33 Gr. a son of eighty years. ††19:37 Gr. as it were a little. ‡‡19:42 Gr. every man. §§19:44 Gr. and Heb. hands. Public Domain
+19:44	And the men of Israel answered the men of Juda, and said, We have ten parts in the king, and we are older than you, we have also an interest in David above you: and why have ye thus insulted us, and why was not our advice taken before that of Juda, to bring back our king? And the speech of the men of Juda was sharper than the speech of the men of Israel.
 20:1	And there was a transgressor so called there, and his name was Sabee, a Benjamite, the son of Bochori: and he blew the trumpet, and said, We have no portion in David, neither have we any inheritance in the son of Jessæ: to thy tents, O Israel, every one.
 20:2	And all the men of Israel went up from following David after Sabee the son of Bochori: but the men of Juda adhered to their king, from Jordan even to Jerusalem.
 20:3	And David went into his house at Jerusalem: and the king took the ten women his concubines, whom he had left to keep the house, and he put them in a place of custody, and maintained them, and went not in to them; and they were kept living as widows, till the day of their death.
@@ -557,7 +557,7 @@
 20:23	And Joab was over all the forces of Israel: and Banaias the son of Jodae was over the Cherethites and over the Phelethites.
 20:24	And Adoniram was over the tribute: and Josaphath the son of Achiluth was recorder.
 20:25	And Susa was scribe: and Sadoc and Abiathar were priests.
-20:26	Moreover Iras the son of Iarin was priest to David. Kings II < 20 > *20:6 i. e. escape us. †20:8 Gr. was girded about with. ‡20:10 Gr. belly. §20:18 Gr. they spoke a word among the first, saying. **20:22 Gr. it or she. i. e. ἡ πόλις. ††20:23 Gr. to. Public Domain
+20:26	Moreover Iras the son of Iarin was priest to David.
 21:1	And there was a famine in the days of David three years, year after year; and David sought the face of the Lord. And the Lord said, There is guilt upon Saul and his house because of his bloody murder, whereby he slew the Gabaonites.
 21:2	And king David called the Gabaonites, and said to them;—(now the Gabaonites are not the children of Israel, but are of the remnant of the Amorite, and the children of Israel had sworn to them: but Saul sought to smite them in his zeal for the children of Israel and Juda.)
 21:3	And David said to the Gabaonites, What shall I do to you? and wherewithal shall I make atonement, that ye may bless the inheritance of the Lord?
@@ -579,7 +579,7 @@
 21:19	And there was a battle in Rom with the Philistines; and Eleanan son of Ariorgim the Bethleemite slew Goliath the Gittite; and the staff of his spear was as a weaver's beam.
 21:20	And there was yet a battle in Geth: and there was a man of stature, and the fingers of his hands and the toes of his feet were six on each, four and twenty in number: and he also was born to Rapha.
 21:21	And he defied Israel, and Jonathan son of Semei brother of David, smote him.
-21:22	These four were born descendants of the giants in Geth, the family of Rapha; and they fell by the hand of David, and by the hand of his servants. Kings II < 21 > *21:1 Gr. iniquity. †21:1 Lit. the death of his bloods. ‡21:11 Heb. omits the words in italics. §21:20 Gr. The original is Hebrew in Greek letters. **21:21 Or, reproached. Public Domain
+21:22	These four were born descendants of the giants in Geth, the family of Rapha; and they fell by the hand of David, and by the hand of his servants.
 22:1	And David spoke to the Lord the words of this song, in the day in which the Lord rescued him out of the hand of all his enemies, and out of the hand of Saul.
 22:2	And the song was thus: O Lord, my rock, and my fortress, and my deliverer,
 22:3	my God; he shall be to me my guard, I will trust in him: he is my protector, and the horn of my salvation, my helper, and my sure refuge; thou shalt save me from the unjust man.
@@ -630,7 +630,7 @@
 22:48	The Lord who avenges me is strong, chastening the nations under me,
 22:49	and bringing me out from my enemies: and thou shalt set me on high from among those that rise up against me: thou shalt deliver me from the violent man.
 22:50	Therefore will I confess to thee, O Lord, among the Gentiles, and sing to thy name.
-22:51	He magnifies the salvation of his king, and works mercy for his anointed, even for David and for his seed for ever. Kings II < 22 > *22:24 Gr. to him. †22:27 Or, upon the haughty. ‡22:28 Or, upon the haughty. §22:30 i. e. a strong man or warrior. **22:34 Gr. making. ††22:39 Alex. and Heb. consume. ‡‡22:41 Gr. as for my enemies, thou hast given me the back. §§22:42 Gr. is. ***22:44 A. V. 'my people.' †††22:45 Gr. at the hearing of the ear. ‡‡‡22:47 Gr. the keeper of my salvation. §§§22:49 Gr. a man of wrongs. *22:51 Gr. salvations. Public Domain
+22:51	He magnifies the salvation of his king, and works mercy for his anointed, even for David and for his seed for ever.
 23:1	And these are the last words of David. Faithful is David the son of Jessæ, and faithful the man whom the Lord raised up to be the anointed of the God of Jacob, and beautiful are the psalms of Israel.
 23:2	The Spirit of the Lord spoke by me, and his word was upon my tongue.
 23:3	The God of Israel says, A watchman out of Israel spoke to me a parable: I said among men, How will ye strengthen the fear of the anointed?
@@ -670,7 +670,7 @@
 23:37b	Gadabiel son of the Arabothæite.
 23:37c	Gelore the Bethorite, armour-bearer to Joab, son of Saruia.
 23:38	Iras the Ethirite. Gerab the Ethenite.
-23:39	Urias the Chettite: thirty-seven in all. Kings II < 23 > *23:9 Or, they defied him among the Philistines. †23:10 Heb. returned. ‡23:17 Gr. if. §23:21 Gr. a man seen or to be seen. **23:23 Gr. appointed him to his hearings. ††23:26 Or, the son of Kelothi. Public Domain
+23:39	Urias the Chettite: thirty-seven in all.
 24:1	And the Lord caused his anger to burn forth again in Israel, and Satan stirred up David against them, saying, Go, number Israel and Juda.
 24:2	And the king said to Joab commander of the host, who was with him, Go now through all the tribes of Israel and Juda, from Dan even to Bersabee, and number the people, and I will know the number of the people.
 24:3	And Joab said to the king, Now may the Lord add to the people a hundred-fold as many as they are, and may the eyes of my lord the king see it: but why does my lord the king desire this thing?
@@ -695,4 +695,4 @@
 24:22	And Orna said to David, Let my lord the king take and offer to the Lord that which is good in his eyes: behold, here are oxen for a whole-burnt-offering, and the wheels and furniture of the oxen for wood.
 24:23	Orna gave all to the king: and Orna said to the king, The Lord thy God bless thee.
 24:24	And the king said to Orna, Nay, but I will surely buy it of thee at a fair price, and I will not offer to the Lord my God a whole-burnt-offering for nothing. So David purchased the threshing-floor and the oxen for fifty shekels of silver.
-24:25	And David built there an altar to the Lord, and offered up whole-burnt-offerings and peace-offerings: and Solomon made an addition to the altar afterwards, for it was little at first. And the Lord hearkened to the land, and the plague was stayed from Israel. Kings II < 24 > *24:3 Gr. seeing. †24:12 The word εἰμὶ is simply redundant. ‡24:14 Gr. things are very narrow to me. §24:15 Lit. dinner time. **24:16 Gr. much. ††24:17 Alex. adds, 'and I the shepherd have done wickedly.' ‡‡24:20 Gr. stooped. See 1 Pet. 1. 12.; also John 20. 5. §§24:24 Gr. silver of fifty shekels. Public Domain
+24:25	And David built there an altar to the Lord, and offered up whole-burnt-offerings and peace-offerings: and Solomon made an addition to the altar afterwards, for it was little at first. And the Lord hearkened to the land, and the plague was stayed from Israel.

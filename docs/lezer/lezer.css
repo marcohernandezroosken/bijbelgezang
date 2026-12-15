@@ -155,10 +155,14 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .par .zing{display:block;font-size:.85em;margin:.2em 0}
 .par .zing a{color:var(--accent)}
 .par .c.lit{background:rgba(var(--accent-rgb),.11);border-radius:5px;box-shadow:0 0 0 .2em rgba(var(--accent-rgb),.11)}
+.par.two{background:linear-gradient(var(--line),var(--line)) no-repeat calc(2em + (100% - 2em)/2) 0/1px 100%}
+.lzpar{display:inline-flex;align-items:center;gap:.3em;color:var(--accent);cursor:pointer;user-select:none}
+.lzpar input{accent-color:var(--accent)}
+#lzT2[hidden]{display:none}
 @media (max-width:700px){
- .par.two .vr{display:flex;flex-direction:column;padding-left:1.6em;margin-bottom:.55em}
- .par.two .c.tweede{font-size:.92em;color:var(--mute);border-left:2px solid var(--line);padding-left:.6em;margin-top:.15em}
- .par.two .c.tweede[lang=grc]{color:var(--ink)}
+ .par{font-size:.95em;line-height:1.55}
+ .par.two .vr{column-gap:1em;padding-left:1.35em}
+ .par.two{background-position:calc(1.35em + (100% - 1.35em)/2) 0}
  .lzbar{font-size:.85em}
 }
 .lz .naar{text-align:center;margin:-.6em 0 1.2em;font-size:.9em}

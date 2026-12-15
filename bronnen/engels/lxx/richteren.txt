@@ -34,7 +34,7 @@
 1:33	And Nephthali did not drive out the inhabitants of Bæthsamys, nor the inhabitants of Bæthanach; and Nephthali dwelt in the midst of the Chananite who inhabited the land: but the inhabitants of Bethsamys and of Bætheneth became tributary to them.
 1:34	And the Amorite drove out the children of Dan into the mountain, for they did not suffer them to come down into the valley.
 1:35	And the Amorite began to dwell in the mountain of shells, in which are bears, and foxes, in Myrsinon, and in Thalabin; and the hand of the house of Joseph was heavy upon the Amorite, and he became tributary to them.
-1:36	And the border of the Amorite was from the going up of Acrabin, from the rock and upwards. Judges < 1 > *1:7 Gr. bring. †1:14 Or, What ails thee? ‡1:19 Heb. they had chariots of iron. §1:21 Gr. inherit. **1:27 Gr. daughters. ††1:30 Gr. him, sc. Zabulon. Public Domain
+1:36	And the border of the Amorite was from the going up of Acrabin, from the rock and upwards.
 2:1	And an angel of the Lord went up from Galgal to the place of weeping, and to Bæthel, and to the house of Israel, and said to them, Thus says the Lord, I brought you up out of Egypt, and I brought you into the land which I sware to your fathers; and I said, I will never break my covenant that I have made with you.
 2:2	And ye shall make no covenant with them that dwell in this land, neither shall ye worship their gods; but ye shall destroy their graven images, ye shall pull down their altars: but ye hearkened not to my voice, for ye did these things.
 2:3	And I said, I will not drive them out from before you, but they shall be for a distress to you, and their gods shall be to you for an offence.
@@ -57,7 +57,7 @@
 2:20	And the Lord was very angry with Israel, and said, Forasmuch as this nation has forsaken my covenant which I commanded their fathers, and has not hearkened to my voice,
 2:21	therefore I will not any more cast out a man of the nations from before their face, which Joshua the son of Naue left in the land. And the Lord left them,
 2:22	to prove Israel with them, whether they would keep the way of the Lord, to walk in it, as their fathers kept it, or no.
-2:23	So the Lord will leave these nations, so as not to cast them out suddenly; and he delivered them not into the hand of Joshua. Judges < 2 > *2:1 Heb. ככיס. †2:3 Gr. distresses. ‡2:8 Gr. son of a hundred and ten years. Hebraism. §2:18 Gr. repented. This word seems generally to stand for כהס. **2:23 Or, left. Public Domain
+2:23	So the Lord will leave these nations, so as not to cast them out suddenly; and he delivered them not into the hand of Joshua.
 3:1	And these are the nations which the Lord left to prove Israel with them, all that had not known the wars of Chanaan.
 3:2	Only for the sake of the generations of Israel, to teach them war, only the men before them knew them not.
 3:3	The five lordships of the Phylistines, and every Chananite, and the Sidonian, and the Evite who dwelt in Libanus from the mount of Aermon to Laboemath.
@@ -88,7 +88,7 @@
 3:28	And he said to them, Come down after me, for the Lord God has delivered our enemies, even Moab, into our hand; and they went down after him, and seized on the fords of Jordan before Moab, and he did not suffer a man to pass over.
 3:29	And they smote Moab on that day about ten thousand men, every lusty person and every mighty man; and not a man escaped.
 3:30	So Moab was humbled in that day under the hand of Israel, and the land had rest eighty years; and Aod judged them till he died.
-3:31	And after him rose up Samegar the son of Dinach, and smote the Philistines to the number of six hundred men with a ploughshare such as is drawn by oxen; and he too delivered Israel. Judges < 3 > *3:13 Gr. it inherited. †3:15 i. e. Benjamite. ‡3:15 Or, able to use his left hand as his right. q. d. with two right hands. §3:24 Gr. his. **3:25 Gr. is. ††3:30 Gr. put to shame. Public Domain
+3:31	And after him rose up Samegar the son of Dinach, and smote the Philistines to the number of six hundred men with a ploughshare such as is drawn by oxen; and he too delivered Israel.
 4:1	And the children of Israel continued to do evil against the Lord; and Aod was dead.
 4:2	And the Lord sold the children of Israel into the hand of Jabin king of Chanaan, who ruled in Asor; and the chief of his host was Sisara, and he dwelt in Arisoth of the Gentiles.
 4:3	And the children of Israel cried to the Lord, because he had nine hundred chariots of iron; and he mightily oppressed Israel twenty years.
@@ -112,7 +112,7 @@
 4:21	And Jael the wife of Chaber took a pin of the tent, and took a hammer in her hand, and went secretly to him, and fastened the pin in his temple, and it went through to the earth, and he fainted away, and darkness fell upon him and he died.
 4:22	And, behold, Barac was pursuing Sisara: and Jael went out to meet him, and she said to him, Come, and I will shew thee the man whom thou seekest: and he went in to her; and, behold, Sisara was fallen dead, and the pin was in his temple.
 4:23	So God routed Jabin king of Chanaan in that day before the children of Israel.
-4:24	And the hand of the children of Israel prevailed more and more against Jabin king of Chanaan, until they utterly destroyed Jabin king of Chanaan. Judges < 4 > *4:7 ἐπὶ redundant in the Greek, but accounted for by the Heb. אה. †4:13 Gr. called. ‡4:16 Gr. pursuing. §4:21 Gr. the pin. **4:21 Gr. he was darkened. Public Domain
+4:24	And the hand of the children of Israel prevailed more and more against Jabin king of Chanaan, until they utterly destroyed Jabin king of Chanaan.
 5:1	And Debbora and Barac son of Abineem sang in that day, saying,
 5:2	A revelation was made in Israel when the people were made willing: Praise ye the Lord.
 5:3	Hear, ye kings, and hearken, rulers: I will sing, it is I who will sing to the Lord, it is I, I will sing a psalm to the Lord the God of Israel.
@@ -143,7 +143,7 @@
 5:28	The mother of Sisara looked down through the window out of the loophole, saying, Why was his chariot ashamed? why did the wheels of his chariots tarry?
 5:29	Her wise ladies answered her, and she returned answers to herself, saying,
 5:30	Will they not find him dividing the spoil? he will surely be gracious to every man: there are spoils of dyed garments for Sisara, spoils of various dyed garments, dyed embroidered garments, they are the spoils for his neck.
-5:31	Thus let all thine enemies perish, O Lord: and they that love him shall be as the going forth of the sun in his strength. And the land had rest forty years. Judges < 5 > *5:8 Gr. if there should be seen. †5:11 Gr. noisy ones. ‡5:14 Gr. Rather, draw or handle the scribe's pen, etc. §5:15 Gr. reaching. **5:17 Or, places of egress, etc. ††5:18 Lit. reproached. ‡‡5:26 Or, pin of the tent. §§5:26 Lit. hammered. ***5:27 q. d. having departed this life. †††5:28 Or, feet of his horses. lit. feet of his chariots. ‡‡‡5:30 i. e. be gracious and kind in allowing the claim of each to a share. Public Domain
+5:31	Thus let all thine enemies perish, O Lord: and they that love him shall be as the going forth of the sun in his strength. And the land had rest forty years.
 6:1	And the children of Israel did evil in the sight of the Lord, and the Lord gave them into the hand of Madiam seven years.
 6:2	And the hand of Madiam prevailed against Israel: and the children of Israel made for themselves because of Madiam the caves in the mountains, and the dens, and the holes in the rocks.
 6:3	And it came to pass when the children of Israel sowed, that Madiam and Amalec went up, and the children of the east went up together with them.
@@ -183,7 +183,7 @@
 6:37	behold, I put the fleece of wool in the threshing-floor: if there be dew on the fleece only, and drought on all the ground, I shall know that thou wilt save Israel by my hand, as thou hast said.
 6:38	And it was so: and he rose up early in the morning, and wrung the fleece, and dew dropped from the fleece, a bowl full of water.
 6:39	And Gedeon said to God, Let not, I pray thee, thine anger be kindled with me, and I will speak yet once; I will even yet make one trial more with the fleece: let now the drought be upon the fleece only, and let there be dew on all the ground.
-6:40	And God did so in that night; and there was drought on the fleece only, and on all the ground there was dew. Judges < 6 > *6:2 some read κρεμαστὰ ὀχυρώμασι, q. d. loca pensilia. †6:6 Gr. from before the face of. ‡6:7 Gr. from before the face of. §6:8 Gr. a man a prophet. **6:13 Heb. כי a particle of entreaty, here rendered literally. ††6:26 Or, the ordered place. ‡‡6:27 Or, because of the doing it. §§6:35 Gr. in. Public Domain
+6:40	And God did so in that night; and there was drought on the fleece only, and on all the ground there was dew.
 7:1	And Jerobaal rose early, the same is Gedeon, and all the people with him, and encamped at the fountain of Arad; and the camp of Madiam was to the north of him, reaching from Gabaathamorai, in the valley.
 7:2	And the Lord said to Gedeon, The people with thee are many, so that I may not deliver Madiam into their hand, lest at any time Israel boast against me, saying, My hand has saved me.
 7:3	And now speak in the ears of the people, saying, Who is afraid and fearful? let him turn and depart from mount Galaad: and there returned of the people twenty-two thousand, and ten thousand were left.
@@ -208,7 +208,7 @@
 7:22	And they sounded with the three hundred horns; and the Lord set every man's sword in all the host against his neighbour.
 7:23	And the host fled as far as Bethseed Tagaragatha Abel-meula to Tabath; and the men of Israel from Nephthali, and from Aser, and from all Manasse, came to help, and followed after Madiam.
 7:24	And Gedeon sent messengers into all mount Ephraim, saying, Come down to meet Madiam, and take to yourselves the water as far as Bæthera and Jordan: and every man of Ephraim cried out, and they took the water before hand unto Bæthera and Jordan.
-7:25	And they took the princes of Madiam, even Oreb and Zeb; and they slew Oreb in Sur Oreb, and they slew Zeb in Jakephzeph; and they pursued Madiam, and brought the heads of Oreb and Zeb to Gedeon from beyond Jordan. Judges < 7 > *7:8 Or, encouraged. †7:16 Gr. hand. ‡7:17 Gr. from. q. d. at the actions proceeding from me. §7:17 Or, corner. See Acts 10. 11. **7:19 Gr. shook off. ††7:24 Gr. in. ‡‡7:25 Gr. head. Public Domain
+7:25	And they took the princes of Madiam, even Oreb and Zeb; and they slew Oreb in Sur Oreb, and they slew Zeb in Jakephzeph; and they pursued Madiam, and brought the heads of Oreb and Zeb to Gedeon from beyond Jordan.
 8:1	And the men of Ephraim said to Gedeon, What is this that thou hast done to us, in that thou didst not call us when thou wentest to fight with Madiam? and they chode with him sharply.
 8:2	And he said to them, What have I now done in comparison of you? is not the gleaning of Ephraim better than the vintage of Abiezer?
 8:3	The Lord has delivered into your hand the princes of Madiam, Oreb and Zeb; and what could I do in comparison of you? Then was their spirit calmed toward him, when he spoke this word.
@@ -243,7 +243,7 @@
 8:32	And Gedeon son of Joas died in his city, and was buried in the sepulchre of Joas his father in Ephratha of Abi-Esdri.
 8:33	And it came to pass when Gedeon was dead, that the children of Israel turned, and went a whoring after Baalim, and made for themselves a covenant with Baal that he should be their god.
 8:34	And the children of Israel remembered not the Lord their God who had delivered them out of the hand of all that afflicted them round about.
-8:35	And they did not deal mercifully with the house of Jerobaal, (the same is Gedeon) according to all the good which he did to Israel. Judges < 8 > *8:6 Gr. is the hand. †8:7 Gr. dig down. ‡8:9 Gr. thresh. §8:13 Gr. array. **8:21 i. e. round like the moon; perhaps circular, or in the form of a crescent. ††8:25 Gr. giving we will give. ‡‡8:35 Gr. with. Public Domain
+8:35	And they did not deal mercifully with the house of Jerobaal, (the same is Gedeon) according to all the good which he did to Israel.
 9:1	And Abimelech son of Jerobaal went to Sychem to his mother's brethren; and he spoke to them and to all the kindred of the house of his mother's father, saying,
 9:2	Speak, I pray you, in the ears of all the men of Sychem, saying, Which is better for you, that seventy men, even all the sons of Jerobaal, should reign over you, or that one man should reign over you? and remember that I am your bone and your flesh.
 9:3	And his mother's brethren spoke concerning him in the ears of all the men of Sychem all these words; and their heart turned after Abimelech, for they said, He is our brother.
@@ -300,7 +300,7 @@
 9:54	And he cried out quickly to the young man his armour-bearer, and said to him, Draw thy sword, and slay me, lest at any time they should say, A woman slew him: and his young man thrust him through and he died.
 9:55	And the men of Israel saw that Abimelech was dead; and they went each to his place.
 9:56	So God requited the wickedness of Abimelech, which he wrought against his father, in slaying his seventy brethren.
-9:57	And all the wickedness of the men of Sychem God requited upon their head; and the curse of Joatham the son of Jerobaal came upon them. Judges < 9 > *9:6 Heb. מעכ. this is an instance of double translation, στάσεως being given for מעכ, and εὐρετῆ having reference to the word מעא to find; but Alex. rightly omits εὐρετῆ. †9:8 Gr. went going. ‡9:9 Gr. moved. §9:23 Or, despised. **9:23 Or, in the house. Hebraism. ††9:27 Gr. vines. ‡‡9:27 Gr. made ellulim, a Hebrew word. Alex. χορὺς. §§9:29 Gr. and I will. ***9:33 Gr. are coming, etc. †††9:33 Gr. whatsoever they hand shall find. ‡‡‡9:37 Or, by the sea. A double rendering, perhaps to מעס, the first κατὰ θάλασσαν - the second, ὐπὸ τοῦ ἐχόμενα. §§§9:37 Alex. translates the words “the way of the oak of the seers.” *9:46 Some read ὀχύρωμα. †9:48 Gr. axes. ‡9:50 Gr. in. Public Domain
+9:57	And all the wickedness of the men of Sychem God requited upon their head; and the curse of Joatham the son of Jerobaal came upon them.
 10:1	And after Abimelech Thola the son of Phua rose up to save Israel, being the son of his father's brother, a man of Issachar; and he dwelt in Samir in mount Ephraim.
 10:2	And he judged Israel twenty-three years, and died, and was buried in Samir.
 10:3	And after him arose Jair of Galaad, and he judged Israel twenty-two years.
@@ -318,7 +318,7 @@
 10:15	And the children of Israel said to the Lord, We have sinned: do thou to us according to all that is good in thine eyes; only deliver us this day.
 10:16	And they put away the strange gods from the midst of them, and served the Lord only, and his soul was pained for the trouble of Israel.
 10:17	And the children of Ammon went up, and encamped in Galaad; and the children of Israel were gathered together and encamped on the hill.
-10:18	And the people the princes of Galaad said every man to his neighbour, Who is he that shall begin to fight against the children of Ammon? he shall even be head over all that dwell in Galaad. Judges < 10 > *10:1 i. e. Abimelech's. †10:17 Or, near the watch-tower. Heb. מעפה, name of a town. Public Domain
+10:18	And the people the princes of Galaad said every man to his neighbour, Who is he that shall begin to fight against the children of Ammon? he shall even be head over all that dwell in Galaad.
 11:1	And Jephthae the Galaadite was a mighty man; and he was the son of a harlot, who bore Jephthae to Galaad.
 11:2	And the wife of Galaad bore him sons; and the sons of his wife grew up, and they cast out Jephthae, and said to him, Thou shalt not inherit in the house of our father, for thou art the son of a concubine.
 11:3	And Jephthae fled from the face of his brethren, and dwelt in the land of Tob; and vain men gathered to Jephthae, and went out with him.
@@ -358,7 +358,7 @@
 11:37	And she said to her father, Let my father now do this thing: let me alone for two months, and I will go up and down on the mountains, and I will bewail my virginity, I and my companions.
 11:38	And he said, Go: and he sent her away for two months; and she went, and her companions, and she bewailed her virginity on the mountains.
 11:39	And it came to pass at the end of the two months that she returned to her father; and he performed upon her his vow which he vowed; and she knew no man:
-11:40	and it was an ordinance in Israel, That the daughters of Israel went from year to year to bewail the daughter of Jephthae the Galaadite for four days in a year. Judges < 11 > *11:1 Gr. exalted in strength. †11:8 Gr. and thou shalt. ‡11:17 Gr. heard not. §11:23 Gr. him. **11:24 So the text; but ἡμῶν, us is undoubtedly the true reading. ††11:26 Or, redeem. ‡‡11:27 the verb εἰμὶ is merely redundant after the pronoun ἐγὼ in these instances. §§11:40 Period of days, i. e. year. Public Domain
+11:40	and it was an ordinance in Israel, That the daughters of Israel went from year to year to bewail the daughter of Jephthae the Galaadite for four days in a year.
 12:1	And the men of Ephraim assembled themselves, and passed on to the north, and said to Jephthae, Wherefore didst thou go over to fight with the children of Ammon, and didst not call us to go with thee? we will burn thy house over thee with fire.
 12:2	And Jephthae said to them, I and my people and the children of Ammon were very much engaged in war; and I called for you, and ye did not save me out of their hand.
 12:3	And I saw that thou wert no helper, and I put my life in my hand, and passed on to the sons of Ammon; and the Lord delivered them into my hand: and wherefore are ye come up against me this day to fight with me?
@@ -373,7 +373,7 @@
 12:12	And Ælom of Zabulon died, and was buried in Ælom in the land of Zabulon.
 12:13	And after him Abdon the son of Ellel, the Pharathonite, judged Israel.
 12:14	And he had forty sons, and thirty grandsons, that rode upon seventy colts: and he judged Israel eight years.
-12:15	And Abdon the son of Ellel, the Pharathonite, died, and was buried in Pharathon in the land of Ephraim in the mount of Amalec. Judges < 12 > *12:1 i. e. by calling. †12:2 Gr. I was a man, a warrior. ‡12:3 Gr. art. §12:3 Gr. saviour or deliverer. **12:6 Heb. שבלה, “Shibboleth,” ear of corn. If translated at all, the English may as well be put as the Greek. Alex. σύνθημα, q. d. watchword. Public Domain
+12:15	And Abdon the son of Ellel, the Pharathonite, died, and was buried in Pharathon in the land of Ephraim in the mount of Amalec.
 13:1	And the children of Israel yet again committed iniquity before the Lord; and the Lord delivered them into the hand of the Phylistines forty years.
 13:2	And there was a man of Saraa, of the family of the kindred of Dan, and his name was Manoë, and his wife was barren, and bore not.
 13:3	And an angel of the Lord appeared to the woman, and said to her, Behold, thou art barren and hast not born; yet thou shalt conceive a son.
@@ -398,7 +398,7 @@
 13:22	And Manoë said to his wife, We shall surely die, because we have seen God.
 13:23	But his wife said to him, If the Lord were pleased to slay us, he would not have received of our hand a whole-burnt-offering and a meat-offering; and he would not have shewn us all these things, neither would he have caused us to hear all these things as at this time.
 13:24	And the woman brought forth a son, and she called his name Sampson; and the child grew, and the Lord blessed him.
-13:25	And the Spirit of the Lord began to go out with him in the camp of Dan, and between Saraa and Esthaol. Judges < 13 > *13:5 Gr. iron. †13:5 So Vat. i.e. Ναζίρ but Alex. nearer to reading in Mat. 2. ult. Ναζίραῖον. ‡13:6 Gr. is. §13:8 See chap 6. 13,15. **13:12 Heb. משפס. ††13:14 Gr. of wine. ‡‡13:18 See Is. 9. 6. §§13:19 According to the Heb. a wonderful work. Alex. reads τῷ θανμαστὰ ποιοῦντι κυριῷ. ***13:23 Gr. as the time is. †††13:25 Gr. between Esthaol. Public Domain
+13:25	And the Spirit of the Lord began to go out with him in the camp of Dan, and between Saraa and Esthaol.
 14:1	And Sampson went down to Thamnatha, and saw a woman in Thamnatha of the daughters of the Philistines.
 14:2	And he went up and told his father and his mother, and said, I have seen a woman in Thamnatha of the daughters of the Phylistines; and now take her to me for a wife.
 14:3	And his father and his mother said to him, Are there no daughters of thy brethren, and is there not a woman of all my people, that thou goest to take a wife of the uncircumcised Philistines? And Sampson said to his father, Take her for me, for she is right in my eyes.
@@ -418,7 +418,7 @@
 14:17	And she wept before him the seven days, during which their banquet lasted: and it came to pass on the seventh day, that he told her, because she troubled him; and she told it to the children of her people.
 14:18	And the men of the city said to him on the seventh day, before sunrise, What is sweeter than honey? and what is stronger than a lion? and Sampson said to them, If ye had not ploughed with my heifer, ye would not have known my riddle.
 14:19	And the Spirit of the Lord came upon him powerfully, and he went down to Ascalon, and destroyed of the inhabitants thirty men, and took their garments, and gave the changes of raiment to them that told the riddle; and Sampson was very angry, and went up to the house of his father.
-14:20	And the wife of Sampson was given to one of his friends, with whom he was on terms of friendship. Judges < 14 > *14:1 Observe, ἀλλόφυλοι here and elsewhere is rendered Philistines. †14:4 Gr. is. ‡14:5 Or, against him. §14:6 Gr. leapt. Heb. חעלח. **14:6 Gr. will crush. ††14:7 Or, the thing was right. ‡‡14:8 Gr. days. §§14:10 i. e. in the original sense of the word, a drinking party. ***14:13 Gr. changeable or changing robes. †††14:19 Gr. them. Public Domain
+14:20	And the wife of Sampson was given to one of his friends, with whom he was on terms of friendship.
 15:1	And it came to pass after a time, in the days of wheat harvest, that Sampson visited his wife with a kid, and said, I will go in to my wife even into the chamber: but her father did not suffer him to go in.
 15:2	And her father spoke, saying, I said that thou didst surely hate her, and I gave her to one of thy friends: is not her younger sister better than she? let her be to thee instead of her.
 15:3	And Sampson said to them, Even for once am I guiltless with regard to the Philistines, in that I do mischief among them.
@@ -438,7 +438,7 @@
 15:17	And it came to pass when he ceased speaking, that he cast the jaw-bone out of his hand; and he called that place the Lifting of the jaw-bone.
 15:18	And he was very thirsty, and wept before the Lord, and said, Thou hast been well pleased to grant this great deliverance by the hand of thy servant, and now shall I die for thirst, and fall into the hand of the uncircumcised?
 15:19	And God broke open a hollow place in the jaw, and there came thence water, and he drank; and his spirit returned and he revived: therefore the name of the fountain was called ‘The well of the invoker,’ which is in Lechi, until this day.
-15:20	And he judged Israel in the days of the Philistines twenty years. Judges < 15 > *15:5 Gr. olive. †15:10 Gr. man. ‡15:14 Gr. the jaw. §15:17 This, though unusual, is possibly the meaning of ἀναίρεσις here. **15:19 Gr. it. Public Domain
+15:20	And he judged Israel in the days of the Philistines twenty years.
 16:1	And Sampson went to Gaza, and saw there a harlot, and went in to her.
 16:2	And it was reported to the Gazites, saying, Sampson is come hither: and they compassed him and laid wait for him all night in the gate of the city, and they were quiet all the night, saying, Let us wait till the dawn appear, and we will slay him.
 16:3	And Sampson slept till midnight, and rose up at midnight, and took hold of the doors of the gate of the city with the two posts, and lifted them up with the bar, and laid them on his shoulders, and he went up to the top of the mountain that is before Chebron, and laid them there.
@@ -469,7 +469,7 @@
 16:28	And Sampson wept before the Lord, and said, O Lord, my Lord, remember me, I pray thee, and strengthen me, O God, yet this once, and I will requite one recompense to the Philistines for my two eyes.
 16:29	And Sampson took hold of the two pillars of the house on which the house stood, and leaned on them, and laid hold of one with his right hand, and the other with his left.
 16:30	And Sampson said, Let my life perish with the Philistines: and he bowed himself mightily; and the house fell upon the princes, and upon all the people that were in it: and the dead whom Sampson slew in his death were more than those whom he slew in his life.
-16:31	And his brethren and his father's house went down, and they took him; and they went up and buried him between Saraa and Esthaol in the sepulchre of his father Manoë; and he judged Israel twenty years. Judges < 16 > *16:4 Alex. the brook of Sorech. †16:5 Gr. a man. ‡16:9 Gr. ambush, singular. §16:9 Gr. smelt. **16:19 This word in LXX. seems generally to have the signification of “to afflict.” ††16:21 Gr. cut out. ‡‡16:22 Gr. as he was shaven. §§16:30 Gr. bore; some read ἔκλινεν. Public Domain
+16:31	And his brethren and his father's house went down, and they took him; and they went up and buried him between Saraa and Esthaol in the sepulchre of his father Manoë; and he judged Israel twenty years.
 17:1	And there was a man of mount Ephraim, and his name was Michaias.
 17:2	And he said to his mother, The eleven hundred pieces of silver which thou tookest to thyself, and about which thou cursedst me, and spokest in my ears, behold, the silver is with me; I took it: and his mother said, Blessed be my son of the Lord.
 17:3	And he restored the eleven hundred pieces of silver to his mother; and his mother said, I had wholly consecrated the money to the Lord out of my hand for my son, to make a graven and a molten image, and now I will restore it to thee.
@@ -482,7 +482,7 @@
 17:10	And Michaias said to him, Dwell with me, and be to me a father and a priest; and I will give thee ten pieces of silver by the year, and a change of raiment, and thy living.
 17:11	And the Levite went and began to dwell with the man; and the young man was to him as one of his sons.
 17:12	And Michaias consecrated the Levite, and he became to him a priest, and he was in the house of Michaias.
-17:13	And Michaias said, Now I know that the Lord will do me good, because a Levite has become my priest. Judges < 17 > *17:4 Gr. it. †17:10 Heb. ימיס (year of) days. Public Domain
+17:13	And Michaias said, Now I know that the Lord will do me good, because a Levite has become my priest.
 18:1	In those days there was no king in Israel; and in those days the tribe of Dan sought for itself an inheritance to inhabit, because no inheritance had fallen to it until that day in the midst of the tribes of the children of Israel.
 18:2	And the sons of Dan sent from their families five men of valour, from Saraa and from Esthaol, to spy out the land and to search it; and they said to them, Go and search out the land. And they came as far as the mount of Ephraim to the house of Michaias and they lodged there,
 18:3	in the house of Michaias, and they recognised the voice of the young man the Levite, and turned in thither; and said to him, Who brought thee in hither? and what doest thou in this place? and what hast thou here?
@@ -513,7 +513,7 @@
 18:28	And there was no deliverer, because the city is far from the Sidonians, and they have no intercourse with men, and it is in the valley of the house of Raab; and they built the city, and dwelt in it.
 18:29	And they called the name of the city Dan, after the name of Dan their father, who was born to Israel; and the name of the city was Ulamais before.
 18:30	And the children of Dan set up the graven image for themselves; and Jonathan son of Gerson son of Manasse, he and his sons were priests to the tribe of Dan till the time of the carrying away of the nation.
-18:31	And they set up for themselves the graven image which Michaias made, all the days that the house of God was in Selom; and it was so in those days that there was no king in Israel. Judges < 18 > *18:2 Or, survey or examine it. †18:7 Here probably διατρέπων and ἐκπιέζων both come under the Heb. מבליס and ἐκπιέζων and θησανροὺς both under עצר. ‡18:10 Gr. of the things in the land or earth. §18:15 Gr. as to or concerning peace. **18:16 Lit. standing. ††18:25 Lit. add. q. d. to the deeds already done. ‡‡18:29 Heb. Ulamaish, or Laish of old. §§18:30 Gr. land. Public Domain
+18:31	And they set up for themselves the graven image which Michaias made, all the days that the house of God was in Selom; and it was so in those days that there was no king in Israel.
 19:1	And there was a Levite sojourning in the sides of mount Ephraim, and he took to himself a concubine from Bethleem Juda.
 19:2	And his concubine departed from him, and went away from him to the house of her father to Bethleem Juda, and she was there four months.
 19:3	And her husband rose up, and went after her to speak kindly to her, to recover her to himself; and he had his young man with him, and a pair of asses; and she brought him into the house of her father; and the father of the damsel saw him, and was well pleased to meet him.
@@ -543,7 +543,7 @@
 19:27	And her husband rose up in the morning, and opened the doors of the house, and went forth to go on his journey; and, behold, the woman his concubine had fallen down by the doors of the house, and her hands were on the threshold.
 19:28	And he said to her, Rise, and let us go; and she answered not, for she was dead: and he took her upon his ass, and went to his place.
 19:29	And he took his sword, and laid hold of his concubine, and divided her into twelve parts, and sent them to every coast of Israel.
-19:30	And it was so, that every one who saw it said, Such a day as this has not happened nor has been seen from the day of the going up of the children of Israel out of the land of Egypt until this day: take ye counsel concerning it, and speak. Judges < 19 > *19:1 Gr. a man, a Levite. †19:1 Gr. thighs. ‡19:1 Gr. a woman a concubine. §19:3 Gr. to speak to her heart. **19:3 Gr. his young man was, etc. ††19:8 Possibly, prepare to march by the time the day declines. ‡‡19:24 Gr. his. §§19:24 Gr. the word or thing of this folly. Hebraism. Public Domain
+19:30	And it was so, that every one who saw it said, Such a day as this has not happened nor has been seen from the day of the going up of the children of Israel out of the land of Egypt until this day: take ye counsel concerning it, and speak.
 20:1	And all the children of Israel went out, and all the congregation was gathered as one man, from Dan even to Bersabee, and in the land of Galaad, to the Lord at Massepha.
 20:2	And all the tribes of Israel stood before the Lord in the assembly of the people of God, four hundred thousand footmen that drew sword.
 20:3	And the children of Benjamin heard that the children of Israel were gone up to Massepha: and the children of Israel came and said, Tell us, where did this wickedness take place?
@@ -591,7 +591,7 @@
 20:45	And the rest turned, and fled to the wilderness to the rock of Remmon; and the children of Israel picked off of them five thousand men; and the children of Israel went down after them as far as Gedan, and they smote of them two thousand men.
 20:46	And all that fell of Benjamin were twenty-five thousand men that drew sword in that day: all these were men of might.
 20:47	And the rest turned, and fled to the wilderness to the rock of Remmon, even six hundred men; and they sojourned four months in the rock of Remmon.
-20:48	And the children of Israel returned to the children of Benjamin, and smote them with the edge of the sword from the city of Methla, even to the cattle, and every thing that was found in all the cities: and they burnt with fire the cities they found. Judges < 20 > *20:10 Heb. sons of Belial. †20:13 Gr. it, sc. Gabas. ‡20:15 See chap 3. 15. §20:22 Or, grew strong. **20:26 Or, unblemished, according to the Heb. peace offering. ††20:31 Gr. were emptied out of the city. ‡‡20:31 Gr. which is one going up. §§20:33 Heb. plain of the south. ***20:34 Gr. is coming upon them. †††20:37 Gr. extended themselves. ‡‡‡20:38 Or, a concerted signal. §§§20:39 Or, slain ones, i. e. to smite and cause to fall. *20:39 Gr. as the first battle was. †20:45 Or, cut off as stragglers. Gr. gleaned, or picked straws. Public Domain
+20:48	And the children of Israel returned to the children of Benjamin, and smote them with the edge of the sword from the city of Methla, even to the cattle, and every thing that was found in all the cities: and they burnt with fire the cities they found.
 21:1	Now the children of Israel swore in Massephath, saying, No man of us shall give his daughter to Benjamin for a wife.
 21:2	And the people came to Bæthel, and sat there until evening before God: and they lifted up their voice and wept with a great weeping;
 21:3	and said, Wherefore, O Lord God of Israel, has this come to pass, that to-day one tribe should be counted as missing from Israel?
@@ -616,4 +616,4 @@
 21:22	And it shall come to pass, when their fathers or their brethren come to dispute with us, that we will say to them, Grant them freely to us, for we have not taken every man his wife in the battle: because ye did not give to them according to the occasion, ye transgressed.
 21:23	And the children of Benjamin did so; and they took wives according to their number from the dancers whom they seized: and they went and returned to their inheritance, and built the cities, and dwelt in them.
 21:24	And the children of Israel went thence at that time every man to his tribe and his kindred; and they went thence every man to his inheritance.
-21:25	And in those days there was no king in Israel; every man did that which was right in his own sight. Judges < 21 > *21:4 See chap 20. 26. †21:6 Or, comforted themselves, or were comforted. ‡21:10 Gr. sons of strength. §21:10 Gr. mouth. **21:12 Gr. from, out of. ††21:14 Gr. it pleased them thus. ‡‡21:15 Gr. See ver. 6. §§21:19 Gr. from days to days. Hebraism. ***21:22 Translated from Alex. †††21:24 Gr. walked. Public Domain
+21:25	And in those days there was no king in Israel; every man did that which was right in his own sight.

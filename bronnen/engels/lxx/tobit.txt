@@ -20,7 +20,7 @@
 1:19	And when one of the Ninevites went and complained of me to the king, that I buried them, and hid myself; understanding that I was sought for to be put to death, I withdrew myself for fear.
 1:20	Then all my goods were forcibly taken away, neither was there any thing left me, beside my wife Anna and my son Tobias.
 1:21	And there passed not fifty days, before two of his sons killed him, and they fled into the mountains of Ararath; and Sarchedonus his son reigned in his stead; who appointed over his father's accounts, and over all his affairs, Achiacharus my brother Anael's son.
-1:22	And Achiacharus intreating for me, I returned to Nineve. Now Achiacharus was cupbearer, and keeper of the signet, and steward, and overseer of the accounts: and Sarchedonus appointed him next unto him: and he was my brother's son. Tobit < 1 > Public Domain
+1:22	And Achiacharus intreating for me, I returned to Nineve. Now Achiacharus was cupbearer, and keeper of the signet, and steward, and overseer of the accounts: and Sarchedonus appointed him next unto him: and he was my brother's son.
 2:1	Now when I was come home again, and my wife Anna was restored unto me, with my son Tobias, in the feast of Pentecost, which is the holy feast of the seven weeks, there was a good dinner prepared me; and I sat down to eat.
 2:2	And when I saw abundance of meat, I said to my son, Go and bring what poor man soever thou shalt find out of our brethren, who is mindful of the Lord; and, lo, I tarry for thee.
 2:3	But he came again, and said, Father, one of our nation is strangled, and is cast out in the marketplace.
@@ -34,7 +34,7 @@
 2:11	And my wife Anna did take women's works to do.
 2:12	And when she had sent them home to the owners, they paid her wages, giving her also besides a kid.
 2:13	And when it was in my house, and began to cry, I said unto her, From whence is this kid? is it not stolen? render it to the owners; for it is not lawful to eat any thing that is stolen.
-2:14	But she replied upon me, It was given for a gift more than the wages. Howbeit I did not believe her, but bade her render it to the owners: and I was abashed at her. But she replied upon me, Where are thine alms and thy righteous deeds? behold, thou and all thy works are known. Tobit < 2 > Public Domain
+2:14	But she replied upon me, It was given for a gift more than the wages. Howbeit I did not believe her, but bade her render it to the owners: and I was abashed at her. But she replied upon me, Where are thine alms and thy righteous deeds? behold, thou and all thy works are known.
 3:1	Then I being grieved did weep, and in my sorrow prayed, saying,
 3:2	O Lord, thou art just, and all thy works and all thy ways are mercy and truth, and thou judgest truly and justly for ever.
 3:3	Remember me, and look on me; punish me not for my sins and ignorances, and the sins of my fathers, who have sinned before thee:
@@ -51,7 +51,7 @@
 3:14	Thou knowest, Lord, that I am pure from all sin with man,
 3:15	and that I never polluted my name, nor the name of my father, in the land of my captivity: I am the only daughter of my father, neither hath he any child to be his heir, neither any near kinsman, nor any son of his alive, to whom I may keep myself for a wife: my seven husbands are already dead; and why should I live? but if it please not thee that I should die, command some regard to be had of me, and pity taken of me, that I hear no more reproach.
 3:16	So the prayers of them both were heard before the majesty of the great God.
-3:17	And Raphael was sent to heal them both, that is, to scale away the whiteness of Tobit's eyes, and to give Sara the daughter of Raguel for a wife to Tobias the son of Tobit: and to bind Asmodeus the evil spirit; because she belonged to Tobias by right of inheritance. The self-same time came Tobit home, and entered into his house, and Sara the daughter of Raguel came down from her upper chamber. Tobit < 3 > Public Domain
+3:17	And Raphael was sent to heal them both, that is, to scale away the whiteness of Tobit's eyes, and to give Sara the daughter of Raguel for a wife to Tobias the son of Tobit: and to bind Asmodeus the evil spirit; because she belonged to Tobias by right of inheritance. The self-same time came Tobit home, and entered into his house, and Sara the daughter of Raguel came down from her upper chamber.
 4:1	In that day Tobit remembered the money which he had committed to Gabael in Rages of Media,
 4:2	and said with himself, I have wished for death; wherefore do I not call for my son Tobias, that I may signify to him of the money before I die?
 4:3	And when he had called him, he said, My son, when I am dead, bury me; and despise not thy mother, but honour her all the days of thy life, and do that which shall please her, and grieve her not.
@@ -72,7 +72,7 @@
 4:7l	Ask counsel of all that are wise, and despise not any counsel that is profitable.
 4:19	Bless the Lord thy God alway, and desire of him that thy ways may be directed, and that all thy paths and counsels may prosper: for every nation hath not counsel; but the Lord himself giveth all good things, and he humbleth whom he will, as he will; now therefore, my son, remember my commandments, neither let them be put out of thy mind.
 4:20	And now I signify this to thee, that I committed ten talents to Gabael the son of Gabrias at Rages in Media.
-4:21	And fear not, my son, that we are made poor: for thou hast much wealth, if thou fear God, and depart from all sin, and do that which is pleasing in his sight. Tobit < 4 > Public Domain
+4:21	And fear not, my son, that we are made poor: for thou hast much wealth, if thou fear God, and depart from all sin, and do that which is pleasing in his sight.
 5:1	Tobias then answered and said, Father, I will do all things which thou hast commanded me:
 5:2	but how can I receive the money, seeing I know him not?
 5:3	Then he gave him the handwriting, and said unto him, Seek thee a man which may go with thee, and I will give him wages whiles I yet live: and go and receive the money.
@@ -94,7 +94,7 @@
 5:19	For that which the Lord hath given us to live with doth suffice us.
 5:20	Then said Tobit to her, Take no care, my sister; he shall return in safety, and thine eyes shall see him.
 5:21	For the good angel will keep him company, and his journey shall be prosperous, and he shall return safe.
-5:22	Then she made an end of weeping. Tobit < 5 > Public Domain
+5:22	Then she made an end of weeping.
 6:1	And as they went on their journey, they came in the evening to the river Tigris, and they lodged there.
 6:2	And when the young man went down to wash himself, a fish leaped out of the river, and would have devoured him.
 6:3	Then the angel said unto him, Take the fish. And the young man laid hold of the fish, and drew it to land.
@@ -111,7 +111,7 @@
 6:14	And now I am the only son of my father, and I am afraid, lest, if I go in unto her, I die, as the others before: for a wicked spirit loveth her, which hurteth no one except those which come unto her: wherefore I also fear lest I die, and bring my father's and my mother's life because of me to the grave with sorrow: for they have no other son to bury them.
 6:15	Then the angel said to him, Dost thou not remember the precepts that thy father gave thee, that thou shouldest marry a wife of thine own kindred? wherefore hear me, O my brother; for she shall be given thee to wife; and make thou no reckoning of the evil spirit; for this same night shall she be given thee in marriage.
 6:16	And when thou shalt come into the marriage chamber, thou shalt take the ashes of perfume, and shalt lay upon them some of the heart and liver of the fish, and shalt make a smoke with it:
-6:17	and the devil shall smell it, and flee away, and never come again any more: but when thou shalt come to her, rise up both of you, and pray to God which is merciful, who will have pity on you, and save you: fear not, for she is appointed unto thee from the beginning; and thou shalt preserve her, and she shall go with thee. Moreover I suppose that she shall bear thee children. Now when Tobias had heard these things, he loved her, and his heart was effectually joined to her. And he came to Ecbatane. Tobit < 6 > Public Domain
+6:17	and the devil shall smell it, and flee away, and never come again any more: but when thou shalt come to her, rise up both of you, and pray to God which is merciful, who will have pity on you, and save you: fear not, for she is appointed unto thee from the beginning; and thou shalt preserve her, and she shall go with thee. Moreover I suppose that she shall bear thee children. Now when Tobias had heard these things, he loved her, and his heart was effectually joined to her. And he came to Ecbatane.
 7:1	And he came to the house of Raguel; and Sara met him: and saluted him, and he them; and she brought them into the house.
 7:2	Then said Raguel to Edna his wife, How like is this young man to Tobit my cousin!
 7:3	And Raguel asked them, From whence are ye, brethren? To whom they said, We are of the sons of Nephthali, which are captives in Nineve.
@@ -129,7 +129,7 @@
 7:15	Then they began to eat.
 7:16	After Raguel called his wife Edna, and said unto her, Sister, prepare another chamber, and bring her in thither.
 7:17	Which when she had done as he had bidden her, she brought her thither: and she wept, and she received the tears of her daughter, and said unto her,
-7:18	Be of good comfort, my daughter; the Lord of heaven and earth give thee joy for this thy sorrow: be of good comfort, my daughter. Tobit < 7 > Public Domain
+7:18	Be of good comfort, my daughter; the Lord of heaven and earth give thee joy for this thy sorrow: be of good comfort, my daughter.
 8:1	And when they had supped, they brought Tobias in unto her.
 8:2	And as he went, he remembered the words of Raphael, and took the ashes of the perfumes, and put the heart and the liver of the fish thereupon, and made a smoke therewith.
 8:3	The which smell when the evil spirit had smelled, he fled into the utmost parts of Egypt, and the angel bound him.
@@ -150,13 +150,13 @@
 8:18	Then Raguel bade his servants to fill the grave.
 8:19	And he kept the wedding feast fourteen days.
 8:20	For before the days of the marriage were finished, Raguel had said unto him by an oath, that he should not depart till the fourteen days of the marriage were expired;
-8:21	and then he should take the half of his goods, and go in safety to his father; and should have the rest when I and my wife be dead. Tobit < 8 > Public Domain
+8:21	and then he should take the half of his goods, and go in safety to his father; and should have the rest when I and my wife be dead.
 9:1	Then Tobias called Raphael, and said unto him,
 9:2	Brother Azarias, take with thee a servant, and two camels, and go to Rages of Media to Gabael, and bring me the money, and bring him to the wedding.
 9:3	For Raguel hath sworn that I shall not depart.
 9:4	But my father counteth the days; and if I tarry long, he will be very sorry.
 9:5	So Raphael went out, and lodged with Gabael, and gave him the handwriting: who brought forth bags which were sealed up, and gave them to him.
-9:6	And early in the morning they went forth both together, and came to the wedding: and Tobias blessed his wife. Tobit < 9 > Public Domain
+9:6	And early in the morning they went forth both together, and came to the wedding: and Tobias blessed his wife.
 10:1	Now Tobit his father counted every day: and when the days of the journey were expired, and they came not,
 10:2	then Tobit said, Are they detained? or is Gabael dead, and there is no man to give him the money?
 10:3	Therefore he was very sorry.
@@ -169,7 +169,7 @@
 10:10	But Tobias said, No; but let me go to my father.
 10:11	Then Raguel arose, and gave him Sara his wife, and half his goods, servants, and cattle, and money:
 10:12	and he blessed them, and sent them away, saying, The God of heaven give you a prosperous journey, my children.
-10:13	And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee, of special trust; wherefore do not entreat her evil. Tobit < 10 > Public Domain
+10:13	And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee, of special trust; wherefore do not entreat her evil.
 11:1	After these things Tobias went his way, praising God that he had given him a prosperous journey, and blessed Raguel and Edna his wife, and went on his way till they drew near unto Nineve.
 11:2	Then Raphael said to Tobias, Dost thou not know, brother, how thou didst leave thy father?
 11:3	let us haste before thy wife, and prepare the house;
@@ -188,7 +188,7 @@
 11:16	Then Tobit went out to meet his daughter in law at the gate of Nineve, rejoicing, and praising God: and they which saw him go marvelled, because he had received his sight.
 11:17	But Tobit gave thanks before them, because God had mercy on him. And when he came near to Sara his daughter in law, he blessed her, saying, Thou art welcome, daughter: God be blessed, which hath brought thee unto us, and blessed be thy father and thy mother. And there was joy among all his brethren which were at Nineve.
 11:18	And Achiacharus, and Nasbas his brother's son, came:
-11:19	and Tobias' wedding was kept seven days with great joy. Tobit < 11 > Public Domain
+11:19	and Tobias' wedding was kept seven days with great joy.
 12:1	Then Tobit called his son Tobias, and said unto him, My son, see that the man have his wages, which went with thee, and thou must give him more.
 12:2	And Tobias said unto him, O father, it is no harm to me to give him half of those things which I have brought:
 12:3	for he hath brought me again to thee in safety, and made whole my wife, and brought me the money, and likewise healed thee.
@@ -210,7 +210,7 @@
 12:19	All these days I did appear unto you; but I did neither eat nor drink, but ye did see a vision.
 12:20	Now therefore give God thanks: for I go up to him that sent me; but write all things which are done in a book.
 12:21	And when they arose, they saw him no more.
-12:22	Then they confessed the great and wonderful works of God, and how the angel of the Lord had appeared unto them. Tobit < 12 > Public Domain
+12:22	Then they confessed the great and wonderful works of God, and how the angel of the Lord had appeared unto them.
 13:1	Then Tobit wrote a prayer of rejoicing, and said, Blessed be God that liveth for ever, and blessed be his kingdom.
 13:2	For he doth scourge, and hath mercy: he leadeth down to hell, and bringeth up again: neither is there any that can avoid his hand.
 13:3	Confess him before the Gentiles, ye children of Israel: for he hath scattered us among them.
@@ -228,7 +228,7 @@
 13:15	Let my soul bless God the great King.
 13:16	For Jerusalem shall be built up with sapphire, and emerald, and precious stone: thy walls and towers and battlements with pure gold.
 13:17	And the streets of Jerusalem shall be paved with beryl and carbuncle and stone of Ophir.
-13:18	And all her streets shall say, Alleluia; and they shall praise him, saying, Blessed be God, which hath extolled it for ever. Tobit < 13 > Public Domain
+13:18	And all her streets shall say, Alleluia; and they shall praise him, saying, Blessed be God, which hath extolled it for ever.
 14:1	So Tobit made an end of praising God.
 14:2	And he was eight and fifty years old when he lost his sight, which was restored to him after eight years: and he gave alms, and he increased in the fear of the Lord God, and praised him.
 14:3	And when he was very aged, he called his son, and the sons of his son, and said to him, My son, take thy children; for, behold, I am aged, and am ready to depart out of this life.
@@ -243,4 +243,4 @@
 14:12	And when Anna his mother was dead, he buried her with his father. But Tobias departed with his wife and children to Ecbatane to Raguel his father in law,
 14:13	where he became old with honour; and he buried his father and mother in law honourably, and he inherited their substance, and his father Tobit's.
 14:14	And he died at Ecbatane in Media, being an hundred and seven and twenty years old.
-14:15	But before he died he heard of the destruction of Nineve, which was taken by Nabuchodonosor and Assuerus: and before his death he rejoiced over Nineve. Tobit < 14 > Public Domain
+14:15	But before he died he heard of the destruction of Nineve, which was taken by Nabuchodonosor and Assuerus: and before his death he rejoiced over Nineve.

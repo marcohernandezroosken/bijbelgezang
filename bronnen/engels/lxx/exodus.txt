@@ -20,7 +20,7 @@
 1:19	And the midwives said to Pharao, The Hebrew women are not as the women of Egypt, for they are delivered before the midwives go in to them. So they bore children.
 1:20	And God did well to the midwives, and the people multiplied, and grew very strong.
 1:21	And as the midwives feared God, they established for themselves families.
-1:22	And Pharao charged all his people, saying, Whatever male child shall be born to the Hebrews, cast into the river; and every female, save it alive. Exodus < 1 > Public Domain
+1:22	And Pharao charged all his people, saying, Whatever male child shall be born to the Hebrews, cast into the river; and every female, save it alive.
 2:1	And there was a certain man of the tribe of Levi, who took to wife one of the daughters of Levi.
 2:2	And she conceived, and bore a male child; and having seen that he was fair, they hid him three months.
 2:3	And when they could no longer hide him, his mother took for him an ark, and besmeared it with bitumen, and cast the child into it, and put it in the ooze by the river.
@@ -45,7 +45,7 @@
 2:22	And the woman conceived and bore a son, and Moses called his name Gersam, saying, I am a sojourner in a strange land.
 2:23	And in those days after a length of time, the king of Egypt died; and the children of Israel groaned because of their tasks, and cried, and their cry because of their tasks went up to God.
 2:24	And God heard their groanings, and God remembered his covenant made with Abraam and Isaac and Jacob.
-2:25	And God looked upon the children of Israel, and was made known to them. Exodus < 2 > *2:3 i. e. a peculiar kind, more resembling vegetable pitch. Public Domain
+2:25	And God looked upon the children of Israel, and was made known to them.
 3:1	And Moses was feeding the flock of Jothor his father-in-law, the priest of Madiam; and he brought the sheep nigh to the wilderness, and came to the mount of Choreb.
 3:2	And an angel of the Lord appeared to him in flaming fire out of the bush, and he sees that the bush burns with fire,—but the bush was not consumed.
 3:3	And Moses said, I will go near and see this great sight, why the bush is not consumed.
@@ -67,7 +67,7 @@
 3:19	But I know that Pharao king of Egypt will not let you go, save with a mighty hand;
 3:20	and I will stretch out my hand, and smite the Egyptians with all my wonders, which I shall work among them, and after that he will send you forth.
 3:21	And I will give this people favour in the sight of the Egyptians, and whenever ye shall escape, ye shall not depart empty.
-3:22	But every woman shall ask of her neighbour and fellow lodger, articles of gold and silver, and apparel; and ye shall put them upon your sons and upon your daughters,—and spoil ye the Egyptians. Exodus < 3 > *3:2 Gr. fire of flame. ✡3:6 Mat. 22. 32. Public Domain
+3:22	But every woman shall ask of her neighbour and fellow lodger, articles of gold and silver, and apparel; and ye shall put them upon your sons and upon your daughters,—and spoil ye the Egyptians.
 4:1	And Moses answered and said, If they believe me not, and do not hearken to my voice (for they will say, God has not appeared to thee), what shall I say to them?
 4:2	And the Lord said to him, What is this thing that is in thine hand? and he said, A rod.
 4:3	And he said, Cast it on the ground: and he cast it on the ground, and it became a serpent, and Moses fled from it.
@@ -98,7 +98,7 @@
 4:28	And Moses reported to Aaron all the words of the Lord, which he sent, and all the things which he charged him.
 4:29	And Moses and Aaron went and gathered the elders of the children of Israel.
 4:30	And Aaron spoke all these words, which God spoke to Moses, and wrought the miracles before the people.
-4:31	And the people believed and rejoiced, because God visited the children of Israel, and because he saw their affliction: and the people bowed and worshipped. Exodus < 4 > *4:10 Gr. before yesterday, neither before the third day. †4:12 See 1 Cor 2. 16. Gr. ‡4:21 Lit. put into thine hands. Public Domain
+4:31	And the people believed and rejoiced, because God visited the children of Israel, and because he saw their affliction: and the people bowed and worshipped.
 5:1	And after this went in Moses and Aaron to Pharao, and they said to him, These things says the Lord God of Israel, Send my people away, that they may keep a feast to me in the wilderness.
 5:2	And Pharao said, Who is he that I should hearken to his voice, so that I should send away the children of Israel? I do not know the Lord, and I will not let Israel go.
 5:3	And they say to him, The God of the Hebrews has called us to him: we will go therefore a three days' journey into the wilderness, that we may sacrifice to the Lord our God, lest at any time death or slaughter happen to us.
@@ -121,7 +121,7 @@
 5:20	And they met Moses and Aaron coming forth to meet them, as they came forth from Pharao.
 5:21	And they said to them, The Lord look upon you and judge you, for ye have made our savour abominable before Pharao, and before his servants, to put a sword into his hands to slay us.
 5:22	And Moses turned to the Lord, and said, I pray, Lord, why hast thou afflicted this people? and wherefore hast thou sent me?
-5:23	For from the time that I went to Pharao to speak in thy name, he has afflicted this people, and thou hast not delivered thy people. Exodus < 5 > *5:2 Gr. do not let, etc. †5:14 supplied from the Hebrew. ‡5:19 Gr. from the brick-making to deliver that which belongs to each day. Public Domain
+5:23	For from the time that I went to Pharao to speak in thy name, he has afflicted this people, and thou hast not delivered thy people.
 6:1	And the Lord said to Moses, Now thou shalt see what I will do to Pharao; for he shall send them forth with a mighty hand, and with a high arm shall he cast them out of his land.
 6:2	And God spoke to Moses and said to him, I am the Lord.
 6:3	And I appeared to Abraam and Isaac and Jacob, being their God, but I did not manifest to them my name Lord.
@@ -151,7 +151,7 @@
 6:27	These are they that spoke with Pharao king of Egypt, and Aaron himself and Moses brought out the children of Israel from the land of Egypt,
 6:28	in the day in which the Lord spoke to Moses in the land of Egypt;
 6:29	then the Lord spoke to Moses, saying, I am the Lord: speak to Pharao king of Egypt whatsoever I say to thee.
-6:30	And Moses said before the Lord, Behold, I am not able in speech, and how shall Pharao hearken to me? Exodus < 6 > *6:2 Or, The Lord. †6:5 Lit. your covenant. ‡6:18 Alex. 130 years. §6:20 Alex. 136 years. Public Domain
+6:30	And Moses said before the Lord, Behold, I am not able in speech, and how shall Pharao hearken to me?
 7:1	And the Lord spoke to Moses, saying, Behold, I have made thee a god to Pharao, and Aaron thy brother shall be thy prophet.
 7:2	And thou shalt say to him all things that I charge thee, and Aaron thy brother shall speak to Pharao, that he should send forth the children of Israel out of his land.
 7:3	And I will harden the heart of Pharao, and I will multiply my signs and wonders in the land of Egypt.
@@ -180,7 +180,7 @@
 7:26	And the Lord said to Moses, Go in to Pharao, and thou shalt say to him, These things says the Lord: send forth my people, that they may serve me.
 7:27	And if thou wilt not send them forth, behold, I afflict all thy borders with frogs:
 7:28	and the river shall teem with frogs, and they shall go up and enter into thy houses, and into thy bed-chambers, and upon thy beds, and upon the houses of thy servants, and of thy people, and on thy dough, and on thine ovens.
-7:29	And upon thee, and upon thy servants, and upon thy people, shall the frogs come up. Exodus < 7 > *7:1 Or, spokesman; for the use of this word in a wide sense, see Tit. 1. 12. †7:12 Gr. their. Public Domain
+7:29	And upon thee, and upon thy servants, and upon thy people, shall the frogs come up.
 8:1	And the Lord said to Moses, Say to Aaron thy brother, Stretch forth with the hand thy rod over the rivers, and over the canals, and over the pools, and bring up the frogs.
 8:2	And Aaron stretched forth his hand over the waters of Egypt, and brought up the frogs: and the frog was brought up, and covered the land of Egypt.
 8:3	And the charmers of the Egyptians also did likewise with their sorceries, and brought up the frogs on the land of Egypt.
@@ -208,7 +208,7 @@
 8:25	And Moses said, I then will go forth from thee and pray to God, and the dog-fly shall depart both from thy servants, and from thy people to-morrow. Do not thou, Pharao, deceive again, so as not to send the people away to do sacrifice to the Lord.
 8:26	And Moses went out from Pharao, and prayed to God.
 8:27	And the Lord did as Moses said, and removed the dog-fly from Pharao, and from his servants, and from his people, and there was not one left.
-8:28	And Pharao hardened his heart, even on this occasion, and he would not send the people away. Exodus < 8 > Public Domain
+8:28	And Pharao hardened his heart, even on this occasion, and he would not send the people away.
 9:1	And the Lord said to Moses, Go in to Pharao, and thou shalt say to him, These things saith the Lord God of the Hebrews; Send my people away that they may serve me.
 9:2	If however thou wilt not send my people away, but yet detainest them:
 9:3	behold, the hand of the Lord shall be upon thy cattle in the fields, both on the horses, and on the asses, and on the camels and oxen and sheep, a very great mortality.
@@ -243,7 +243,7 @@
 9:32	But the wheat and the rye were not smitten, for they were late.
 9:33	And Moses went forth from Pharao out of the city, and stretched out his hands to the Lord, and the thunders ceased and the hail, and the rain did not drop on the earth.
 9:34	And when Pharao saw that the rain and the hail and the thunders ceased, he continued to sin; and he hardened his heart, and the heart of his servants.
-9:35	And the heart of Pharao was hardened, and he did not send forth the children of Israel, as the Lord said to Moses. Exodus < 9 > *9:3 Or, death. †9:4 Gr. ῥητόν. Heb. דבר. ‡9:9 Gr. sores, blains. §9:14 Lit. occurrences. **9:16 See Rom. 9. 17. ††9:23 Gr. voices. ‡‡9:28 Gr. cease from being. §§9:31 Or, in the ear. Public Domain
+9:35	And the heart of Pharao was hardened, and he did not send forth the children of Israel, as the Lord said to Moses.
 10:1	And the Lord spoke to Moses, saying, Go in to Pharao: for I have hardened his heart and the heart of his servants, that these signs may come upon them; in order
 10:2	that ye may relate in the ears of your children, and to your children's children, in how many things I have mocked the Egyptians, and my wonders which I wrought among them; and ye shall know that I am the Lord.
 10:3	And Moses and Aaron went in before Pharao, and they said to him, These things saith the Lord God of the Hebrews, How long dost thou refuse to reverence me? Send my people away, that they may serve me.
@@ -272,7 +272,7 @@
 10:26	And our cattle shall go with us, and we will not leave a hoof behind, for of them we will take to serve the Lord our God: but we know not in what manner we shall serve the Lord our God, until we arrive there.
 10:27	But the Lord hardened the heart of Pharao, and he would not let them go.
 10:28	And Pharao says, Depart from me, beware of seeing my face again, for in what day thou shalt appear before me, thou shalt die.
-10:29	And Moses says, Thou hast said, I will not appear in thy presence again. Exodus < 10 > *10:10 i. e. moral evil, but another reading is πρόκειται, which is nearer to the Hebrew. †10:17 Gr. accept or allow. ‡10:22 Gr. darkness, blackness. §10:24 Gr. be left of. Public Domain
+10:29	And Moses says, Thou hast said, I will not appear in thy presence again.
 11:1	And the Lord said to Moses, I will yet bring one plague upon Pharao and upon Egypt, and after that he will send you forth thence; and whenever he sends you forth with every thing, he will indeed drive you out.
 11:2	Speak therefore secretly in the ears of the people, and let every one ask of his neighbour jewels of silver and gold, and raiment.
 11:3	And the Lord gave his people favour in the sight of the Egyptians, and they lent to them; and the man Moses was very great before the Egyptians, and before Pharao, and before his servants.
@@ -282,7 +282,7 @@
 11:7	But among all the children of Israel shall not a dog snarl with his tongue, either at man or beast; that thou mayest know how wide a distinction the Lord will make between the Egyptians and Israel.
 11:8	And all these thy servants shall come down to me, and do me reverence, saying, Go forth, thou and all the people over whom thou presidest, and afterwards I will go forth.
 11:9	And Moses went forth from Pharao with wrath. And the Lord said to Moses, Pharao will not hearken to you, that I may greatly multiply my signs and wonders in the land of Egypt.
-11:10	And Moses and Aaron wrought all these signs and wonders in the land of Egypt before Pharao; and the Lord hardened the heart of Pharao, and he did not hearken to send forth the children of Israel out of the land of Egypt. Exodus < 11 > Public Domain
+11:10	And Moses and Aaron wrought all these signs and wonders in the land of Egypt before Pharao; and the Lord hardened the heart of Pharao, and he did not hearken to send forth the children of Israel out of the land of Egypt.
 12:1	And the Lord spoke to Moses and Aaron in the land of Egypt, saying,
 12:2	This month shall be to you the beginning of months: it is the first to you among the months of the year.
 12:3	Speak to all the congregation of the children of Israel, saying, On the tenth of this month let them take each man a lamb according to the houses of their families, every man a lamb for his household.
@@ -333,7 +333,7 @@
 12:48	And if any proselyte shall come to you to keep the passover to the Lord, thou shalt circumcise every male of him, and then shall he approach to sacrifice it, and he shall be even as the original inhabitant of the land; no uncircumcised person shall eat of it.
 12:49	There shall be one law to the native, and to the proselyte coming among you.
 12:50	And the children of Israel did as the Lord commanded Moses and Aaron for them, so they did.
-12:51	And it came to pass in that day that the Lord brought out the children of Israel from the land of Egypt with their forces. Exodus < 12 > *12:3 πρόβατον, sheep generally but ver. 5 seems to show that the word lambis admissable in this passage. †12:13 Or, smite the land. Hebraism. ‡12:16 Gr. called holy. §12:34 Gr. lumps of meal. **12:37 Gr. having departed. ††12:40 Gr. which. ‡‡12:42 ὥστε seems to be given for ל, instead of ‘when he brought,’ etc. ✡12:46 John 19. 36. Public Domain
+12:51	And it came to pass in that day that the Lord brought out the children of Israel from the land of Egypt with their forces.
 13:1	And the Lord spoke to Moses, saying,
 13:2	Sanctify to me every first-born, first produced, opening every womb among the children of Israel both of man and beast: it is mine.
 13:3	And Moses said to the people, Remember this day, in which ye came forth out of the land of Egypt, out of the house of bondage, for with a strong hand the Lord brought you forth thence; and leaven shall not be eaten.
@@ -355,7 +355,7 @@
 13:19	And Moses took the bones of Joseph with him, for he had solemnly adjured the children of Israel, saying, God will surely visit you, and ye shall carry up my bones hence with you.
 13:20	And the children of Israel departed from Socchoth, and encamped in Othom by the wilderness.
 13:21	And God led them, in the day by a pillar of cloud, to show them the way, and in the night by a pillar of fire.
-13:22	And the pillar of cloud failed not by day, nor the pillar of fire by night, before all the people. Exodus < 13 > ✡13:2 Luke 2. 23. *13:8 Gr. did thus to me. †13:10 Gr. from days to days. Hebraism. ‡13:12 Or, separate. Public Domain
+13:22	And the pillar of cloud failed not by day, nor the pillar of fire by night, before all the people.
 14:1	And the Lord spoke to Moses, saying,
 14:2	Speak to the children of Israel, and let them turn and encamp before the village, between Magdol and the sea, opposite Beel-sepphon: before them shalt thou encamp by the sea.
 14:3	And Pharao will say to his people, As for these children of Israel, they are wandering in the land, for the wilderness has shut them in.
@@ -386,7 +386,7 @@
 14:28	And the water returned and covered the chariots and the riders, and all the forces of Pharao, who entered after them into the sea: and there was not left of them even one.
 14:29	But the children of Israel went along dry land in the midst of the sea, and the water was to them a wall on the right hand, and a wall on the left.
 14:30	So the Lord delivered Israel in that day from the hand of the Egyptians, and Israel saw the Egyptians dead by the shore of the sea.
-14:31	And Israel saw the mighty hand, the things which the Lord did to the Egyptians; and the people feared the Lord, and they believed God and Moses his servant. Exodus < 14 > *14:10 Gr. having, etc. with their eyes. †14:15 Gr. harness or yoke the horses again. ‡14:16 Or, thy hand with thy rod; but another reading is τὴν ῥάβδον. §14:27 Lit. under. Public Domain
+14:31	And Israel saw the mighty hand, the things which the Lord did to the Egyptians; and the people feared the Lord, and they believed God and Moses his servant.
 15:1	Then sang Moses and the children of Israel this song to God, and spoke, saying, Let us sing to the Lord, for he is very greatly glorified: horse and rider he has thrown into the sea.
 15:2	He was to me a helper and protector for salvation: this is my God, and I will glorify him; my father's God, and I will exalt him.
 15:3	The Lord bringing wars to nought, the Lord is his name.
@@ -413,7 +413,7 @@
 15:24	And the people murmured against Moses, saying, What shall we drink?
 15:25	And Moses cried to the Lord, and the Lord shewed him a tree, and he cast it into the water, and the water was sweetened: there he established to him ordinances and judgments, and there he proved him,
 15:26	and said, If thou wilt indeed hear the voice of the Lord thy God, and do things pleasing before him, and wilt hearken to his commands, and keep all his ordinances, no disease which I have brought upon the Egyptians will I bring upon thee, for I am the Lord thy God that heals thee.
-15:27	And they came to Ælim, and there were there twelve fountains of water, and seventy stems of palm-trees; and they encamped there by the waters. Exodus < 15 > *15:18 Gr. reigning. Public Domain
+15:27	And they came to Ælim, and there were there twelve fountains of water, and seventy stems of palm-trees; and they encamped there by the waters.
 16:1	And they departed from Ælim, and all the congregation of the children of Israel came to the wilderness of Sin, which is between Ælim and Sina; and on the fifteenth day, in the second month after their departure from the land of Egypt,
 16:2	all the congregation of the children of Israel murmured against Moses and Aaron.
 16:3	And the children of Israel said to them, Would we had died smitten by the Lord in the land of Egypt, when we sat by the flesh-pots, and ate bread to satiety! for ye have brought us out into this wilderness, to slay all this congregation with hunger.
@@ -449,7 +449,7 @@
 16:33	And Moses said to Aaron, Take a golden pot, and cast into it one full homer of manna; and thou shalt lay it up before God, to be kept for your generations,
 16:34	as the Lord commanded Moses: and Aaron laid it up before the testimony to be kept.
 16:35	And the children of Israel ate manna forty years, until they came to the land they ate the manna, until they came to the region of Phœnicia.
-16:36	Now the homer was the tenth part of three measures. Exodus < 16 > *16:16 Gr. by the head. ✡16:18 2 Cor. 8. 15. †16:18 i. e. just sufficient for. ‡16:35 Gr. οἰκοuμένη. Public Domain
+16:36	Now the homer was the tenth part of three measures.
 17:1	And all the congregation of the children of Israel departed from the wilderness of Sin, according to their encampments, by the word of the Lord; and they encamped in Raphidin: and there was no water for the people to drink.
 17:2	And the people reviled Moses, saying, Give us water, that we may drink; and Moses said to them, Why do ye revile me, and why tempt ye the Lord?
 17:3	And the people thirsted there for water, and there the people murmured against Moses, saying, Why is this? hast thou brought us up out of Egypt to slay us and our children and our cattle with thirst?
@@ -465,7 +465,7 @@
 17:13	And Joshua routed Amalec and all his people with the slaughter of the sword.
 17:14	And the Lord said to Moses, Write this for a memorial in a book, and speak this in the ears of Joshua; for I will utterly blot out the memorial of Amalec from under heaven.
 17:15	And Moses built an altar to the Lord, and called the name of it, The Lord my Refuge.
-17:16	For with a secret hand the Lord wages war upon Amalec to all generations. Exodus < 17 > *17:14 Gr. give. †17:14 Gr. the part under heaven. Public Domain
+17:16	For with a secret hand the Lord wages war upon Amalec to all generations.
 18:1	And Jothor the priest of Madiam, the father-in-law of Moses, heard of all that the Lord did to his people Israel; for the Lord brought Israel out of Egypt.
 18:2	And Jothor the father-in-law of Moses, took Sepphora the wife of Moses after she had been sent away,
 18:3	and her two sons: the name of the one was Gersam, his father saying, I was a sojourner in a strange land;—
@@ -492,7 +492,7 @@
 18:24	And Moses hearkened to the voice of his father-in-law, and did whatsoever he said to him.
 18:25	And Moses chose out able men out of all Israel, and he made them captains of thousands and captains of hundreds, and captains of fifties and captains of tens over the people.
 18:26	And they judged the people at all times; and every too burdensome matter they brought to Moses, but every light matter they judged themselves.
-18:27	And Moses dismissed his father-in-law, and he returned to his own land. Exodus < 18 > *18:11 The meaning appeaars to be, The Lord shewed his superiority on this occasion, when the enemy attacked the Israelites. †18:14 Gr. does. ‡18:19 Gr. words. §18:21 Gr. them. **18:23 Gr. his own. ††18:25 Gr. them. Public Domain
+18:27	And Moses dismissed his father-in-law, and he returned to his own land.
 19:1	And in the third month of the departure of the children of Israel out of the land of Egypt, on the same day, they came into the wilderness of Sina.
 19:2	And they departed from Raphidin, and came into the wilderness of Sina, and there Israel encamped before the mountain.
 19:3	And Moses went up to the mount of God, and God called him out of the mountain, saying, These things shalt thou say to the house of Jacob, and thou shalt report them to the children of Israel.
@@ -517,7 +517,7 @@
 19:22	And let the priests that draw nigh to the Lord God sanctify themselves, lest he destroy some of them.
 19:23	And Moses said to God, The people will not be able to approach to the mount of Sina, for thou hast solemnly charged us, saying, Set bounds to the mountain and sanctify it.
 19:24	And the Lord said to him, Go, descend, and come up thou and Aaron with thee; but let not the priests and the people force their way to come up to God, lest the Lord destroy some of them.
-19:25	And Moses went down to the people, and spoke to them. Exodus < 19 > *19:22 Gr. change. ἀπαλλατέω is used in this sense elsewhere. q. d. lest he remove by destroying. †19:24 See Luke 16. 16, which perhaps refers to this passage. Public Domain
+19:25	And Moses went down to the people, and spoke to them.
 20:1	And the Lord spoke all these words, saying:
 20:2	I am the Lord thy God, who brought thee out of the land of Egypt, out of the house of bondage.
 20:3	Thou shalt have no other gods beside me.
@@ -543,7 +543,7 @@
 20:23	Ye shall not make to yourselves gods of silver, and gods of gold ye shall not make to yourselves.
 20:24	Ye shall make to me an altar of earth; and upon it ye shall sacrifice your whole burnt-offerings, and your peace-offerings, and your sheep and your calves in every place, where I shall record my name; and I will come to thee and bless thee.
 20:25	And if thou wilt make to me an altar of stones, thou shalt not build them hewn stones; for thou hast lifted up thy tool upon them, and they are defiled.
-20:26	Thou shalt not go up to my altar by steps, that thou mayest not uncover thy nakedness upon it. Exodus < 20 > ✡20:12 Mat. 15. 4. ✡20:13 Mat. 5. 27. ✡20:14 Mark 10. 19. ✡20:15 Mat. 5. 21. *20:18 Or, saw the lightening, lit. saw the voice. Public Domain
+20:26	Thou shalt not go up to my altar by steps, that thou mayest not uncover thy nakedness upon it.
 21:1	And these are the ordinances which thou shalt set before them.
 21:2	If thou buy a Hebrew servant, six years shall he serve thee, and in the seventh year he shall go forth free for nothing.
 21:3	If he should have come in alone, he shall also go forth alone; and if his wife should have gone in together with him, his wife also shall go out.
@@ -580,7 +580,7 @@
 21:34	the owner of the pit shall make compensation; he shall give money to their owner, and the dead shall be his own.
 21:35	And if any man's bull gore the bull of his neighbour, and it die, they shall sell the living bull and divide the money, and they shall divide the dead bull.
 21:36	But if the bull be known to have been given to goring in time past, and they have testified to his owner, and he have not removed him, he shall repay bull for bull, but the dead shall be his own.
-21:37	And if one steal an ox or a sheep, and kill it or sell it, he shall pay five calves for a calf, and four sheep for a sheep. Exodus < 21 > *21:5 Gr. do not run away. †21:8 Gr. who has. ✡21:17 Mat. 15. 4. ✡21:24 Mat. 5. 38. ‡21:28 Or, heor she die. §21:37 Gr. a calf. Public Domain
+21:37	And if one steal an ox or a sheep, and kill it or sell it, he shall pay five calves for a calf, and four sheep for a sheep.
 22:1	And if the thief be found in the breach made by himself and be smitten and die, there shall not be blood shed for him.
 22:2	But if the sun be risen upon him, he is guilty, he shall die instead; and if a thief have nothing, let him be sold in compensation for what he has stolen.
 22:3	And if the thing stolen be left and be in his hand alive, whether ox or sheep, he shall restore them two-fold.
@@ -610,7 +610,7 @@
 22:27	Thou shalt not revile the gods, nor speak ill of the ruler of thy people.
 22:28	Thou shalt not keep back the first-fruits of thy threshing floor and press. The first-born of thy sons thou shalt give to me.
 22:29	So shalt thou do with thy calf and thy sheep and thine ass; seven days shall it be under the mother, and the eighth day thou shalt give it to me.
-22:30	And ye shall be holy men to me; and ye shall not eat flesh taken of beasts, ye shall cast it to the dog. Exodus < 22 > *22:2 Gr. he. †22:7 Gr. over. ‡22:10 Gr. accept him. §22:14 Qu. If the borrower be a hireling, he shall have the ruined beast instead of his hire? **22:16 Gr. money. ✡22:27 Acts 23. 5. Public Domain
+22:30	And ye shall be holy men to me; and ye shall not eat flesh taken of beasts, ye shall cast it to the dog.
 23:1	Thou shalt not receive a vain report: thou shalt not agree with the unjust man to become an unjust witness.
 23:2	Thou shalt not associate with the multitude for evil; thou shalt not join thyself with a multitude to turn aside with the majority so as to shut out judgment.
 23:3	And thou shalt not spare a poor man in judgment.
@@ -643,7 +643,7 @@
 23:30	By little and little I will cast them out from before thee, until thou shalt be increased and inherit the earth.
 23:31	And I will set thy borders from the Red Sea, to the sea of the Phylistines, and from the wilderness to the great river Euphrates; and I will give into your hand those that dwell in the land, and will cast them out from thee.
 23:32	Thou shalt make no covenant with them and their gods.
-23:33	And they shall not dwell in thy land, lest they cause thee to sin against me; for if thou shouldest serve their gods, these will be an offence to thee. Exodus < 23 > *23:16 Gr. works. †23:18 Gr. incense offering. Public Domain
+23:33	And they shall not dwell in thy land, lest they cause thee to sin against me; for if thou shouldest serve their gods, these will be an offence to thee.
 24:1	And to Moses he said, Go up to the Lord, thou and Aaron and Nadab and Abiud, and seventy of the elders of Israel: and they shall worship the Lord from a distance.
 24:2	And Moses alone shall draw nigh to God; and they shall not draw nigh, and the people shall not come up with them.
 24:3	And Moses went in and related to the people all the words of God and the ordinances; and all the people answered with one voice, saying, All the words which the Lord has spoken, we will do and be obedient.
@@ -661,7 +661,7 @@
 24:15	And Moses and Joshua went up to the mountain, and the cloud covered the mountain.
 24:16	And the glory of God came down upon the mount Sina, and the cloud covered it six days; and the Lord called Moses on the seventh day out of the midst of the cloud.
 24:17	And the appearance of the glory of the Lord was as burning fire on the top of the mountain, before the children of Israel.
-24:18	And Moses went into the midst of the cloud, and went up to the mountain, and was there in the mountain forty days and forty nights. Exodus < 24 > *24:3 Lit. hearken. ✡24:8 Heb. 9. 19. †24:11 i. e. where God was. Public Domain
+24:18	And Moses went into the midst of the cloud, and went up to the mountain, and was there in the mountain forty days and forty nights.
 25:1	And the Lord spoke to Moses, saying,
 25:2	Speak to the children of Israel, and take first-fruits of all, who may be disposed in their heart to give; and ye shall take my first-fruits.
 25:3	And this is the offering which ye shall take of them; gold and silver and brass,
@@ -701,7 +701,7 @@
 25:37	And thou shalt make its seven lamps: and thou shalt set on it the lamps, and they shall shine from one front.
 25:38	And thou shalt make its funnel and its snuff-dishes of pure gold.
 25:39	All these articles shall be a talent of pure gold.
-25:40	See, thou shalt make them according to the pattern shewed thee in the mount. Exodus < 25 > *25:7 Lit. shoulder-piece. †25:31 Gr. of it. ‡25:34 Gr. of it. ✡25:40 Heb. 8. 5. Public Domain
+25:40	See, thou shalt make them according to the pattern shewed thee in the mount.
 26:1	And thou shalt make the tabernacle, ten curtains of fine linen spun, and blue and purple, and scarlet spun with cherubs; thou shalt make them with work of a weaver.
 26:2	The length of one curtain shall be eight and twenty cubits, and one curtain shall be the breadth of four cubits: there shall be the same measure to all the curtains.
 26:3	And the five curtains shall be joined one to another, and the other five curtains shall be closely connected the one with the other.
@@ -738,7 +738,7 @@
 26:34	And thou shalt screen with the veil the ark of the testimony in the holy of holies.
 26:35	And thou shalt set the table outside the veil, and the candlestick opposite the table on the south side of the tabernacle; and thou shalt put the table on the north side of the tabernacle.
 26:36	And thou shalt make a screen for the door of the tabernacle of blue, and purple, and spun scarlet and fine linen spun, the work of the embroiderer.
-26:37	And thou shalt make for the veil five posts, and thou shalt gild them with gold; and their chapiters shall be gold; and thou shalt cast for them five brazen sockets. Exodus < 26 > *26:5 i. e. at each coupling. Public Domain
+26:37	And thou shalt make for the veil five posts, and thou shalt gild them with gold; and their chapiters shall be gold; and thou shalt cast for them five brazen sockets.
 27:1	And thou shalt make an altar of incorruptible wood, of five cubits in the length, and five cubits in the breadth; the altar shall be square, and the height of it shall be of three cubits.
 27:2	And thou shalt make the horns on the four corners; the horns shall be of the same piece, and thou shalt overlay them with brass.
 27:3	And thou shalt make a rim for the altar; and its covering and its cups, and its flesh-hooks, and its fire-pan, and all its vessels shalt thou make of brass.
@@ -759,7 +759,7 @@
 27:18	And the length of the court shall be a hundred cubits on each side, and the breadth fifty on each side, and the height five cubits of fine linen spun, and their sockets of brass.
 27:19	And all the furniture and all the instruments and the pins of the court shall be of brass.
 27:20	And do thou charge the children of Israel, and let them take for thee refined pure olive-oil beaten to burn for light, that a lamp may burn continually
-27:21	in the tabernacle of the testimony, without the veil that is before the ark of the covenant, shall Aaron and his sons burn it from evening until morning, before the Lord: it is a perpetual ordinance throughout your generations of the children of Israel. Exodus < 27 > *27:2 Gr. of it. †27:10 Gr. of. ‡27:21 Gr. over. §27:21 Gr. to. Public Domain
+27:21	in the tabernacle of the testimony, without the veil that is before the ark of the covenant, shall Aaron and his sons burn it from evening until morning, before the Lord: it is a perpetual ordinance throughout your generations of the children of Israel.
 28:1	And do thou take to thyself both Aaron thy brother, and his sons, even them of the children of Israel; so that Aaron, and Nadab and Abiud, and Eleazar and Ithamar, sons of Aaron, may minister to me.
 28:2	And thou shalt make holy apparel for Aaron thy brother, for honour and glory.
 28:3	And speak thou to all those who are wise in understanding, whom I have filled with the spirit of wisdom and perception; and they shall make the holy apparel of Aaron for the sanctuary, in which apparel he shall minister to me as priest.
@@ -797,7 +797,7 @@
 28:40	And for the sons of Aaron thou shalt make tunics and girdles, and thou shalt make for them tires for honour and glory.
 28:41	And thou shalt put them on Aaron thy brother, and his sons with him, and thou shalt anoint them and fill their hands: and thou shalt sanctify them, that they may minister to me in the priest's office.
 28:42	And thou shalt make for them linen drawers to cover the nakedness of their flesh; they shall reach from the loins to the thighs.
-28:43	And Aaron shall have them, and his sons, whenever they enter into the tabernacle of witness, or when they shall advance to the altar of the sanctuary to minister, so they shall not bring sin upon themselves, lest they die: it is a perpetual statute for him, and for his seed after him. Exodus < 28 > *28:7 i. e. the work, or, he, i. e. Aaron. †28:8 Or, him. ‡28:13 Gr. little shields. §28:30 i. e. in Heb. Urim and Thummim; lit. lights and perfections. **28:41 Or, consecrate them. Public Domain
+28:43	And Aaron shall have them, and his sons, whenever they enter into the tabernacle of witness, or when they shall advance to the altar of the sanctuary to minister, so they shall not bring sin upon themselves, lest they die: it is a perpetual statute for him, and for his seed after him.
 29:1	And these are the things which thou shalt do to them: thou shalt sanctify them, so that they shall serve me in the priesthood; and thou shalt take one young calf from the herd, and two unblemished rams;
 29:2	and unleavened loaves kneaded with oil, and unleavened cakes anointed with oil: thou shalt make them of fine flour of wheat.
 29:3	And thou shalt put them on one basket, and thou shalt offer them on the basket, and the young calf and the two rams.
@@ -843,7 +843,7 @@
 29:43	And I will there give orders to the children of Israel, and I will be sanctified in my glory.
 29:44	And I will sanctify the tabernacle of testimony and the altar, and I will sanctify Aaron and his sons, to minister as priests to me.
 29:45	And I will be called upon among the children of Israel, and will be their God.
-29:46	And they shall know that I am the Lord their God, who brought them forth out of the land of Egypt, to be called upon by them, and to be their God. Exodus < 29 > *29:9 Or, consecrate them. Lit. make perfect the hands. †29:22 Gr. an accomplishment. q. d. a filling of the hands. ‡29:24 Gr. separate them for a separation. Heb. wave them for a wave-offering. §29:28 Or, heave-offering. Heb. **29:36 Gr. sanctify. ††29:41 Gr. of it. ‡‡29:42 Gr. to. §§29:45 Or, named. ***29:46 Or, named. Public Domain
+29:46	And they shall know that I am the Lord their God, who brought them forth out of the land of Egypt, to be called upon by them, and to be their God.
 30:1	And thou shalt make the altar of incense of incorruptible wood.
 30:2	And thou shalt make it a cubit in length, and a cubit in breadth: it shall be square; and the height of it shall be of two cubits, its horns shall be of the same piece.
 30:3	And thou shalt gild its grate with pure gold, and its sides round about, and its horns; and thou shalt make for it a wreathen border of gold round-about.
@@ -881,7 +881,7 @@
 30:35	And they shall make with it perfumed incense, tempered with the art of a perfumer, a pure holy work.
 30:36	And of these thou shalt beat some small, and thou shalt put it before the testimonies in the tabernacle of testimony, whence I will make myself known to thee: it shall be to you a most holy incense.
 30:37	Ye shall not make any for yourselves according to this composition; it shall be to you a holy thing for the Lord.
-30:38	Whosoever shall make any in like manner, so as to smell it, shall perish from his people. Exodus < 30 > *30:2 Gr. of it. †30:10 Gr. on it, on its horns. ‡30:12 Gr. fall. §30:18 Gr. so as to wash one's self. **30:21 Gr. generations. ††30:24 Gr. iris. ‡‡30:34 Gr. equal to equal. §§30:38 Gr. to smell in it. Hebraism. Public Domain
+30:38	Whosoever shall make any in like manner, so as to smell it, shall perish from his people.
 31:1	And the Lord spoke to Moses, saying,
 31:2	Behold, I have called by name Beseleel the son of Urias the son of Or, of the tribe of Juda.
 31:3	And I have filled him with a divine spirit of wisdom, and understanding, and knowledge, to invent in every work,
@@ -899,7 +899,7 @@
 31:15	Six days thou shalt do works, but the seventh day is the sabbath, a holy rest to the Lord; every one who shall do a work on the seventh day shall be put to death.
 31:16	And the children of Israel shall keep the sabbaths, to observe them throughout their generations.
 31:17	It is a perpetual covenant with me and the children of Israel, it is a perpetual sign with me; for in six days the Lord made the heaven and the earth, and on the seventh day he ceased, and rested.
-31:18	And he gave to Moses when he left off speaking to him in mount Sina the two tables of testimony, tables of stone written upon with the finger of God. Exodus < 31 > *31:6 Gr. given. †31:6 Or, work in or at. One reading is ποιήσουσι. Public Domain
+31:18	And he gave to Moses when he left off speaking to him in mount Sina the two tables of testimony, tables of stone written upon with the finger of God.
 32:1	And when the people saw that Moses delayed to come down from the mountain, the people combined against Aaron, and said to him, Arise and make us gods who shall go before us; for this Moses, the man who brought us forth out of the land of Egypt—we do not know what is become of him.
 32:2	And Aaron says to them, Take off the golden ear-rings which are in the ears of your wives and daughters, and bring them to me.
 32:3	And all the people took off the golden ear-rings that were in their ears, and brought them to Aaron.
@@ -933,7 +933,7 @@
 32:32	And now if thou wilt forgive their sin, forgive it; and if not, blot me out of thy book, which thou hast written.
 32:33	And the Lord said to Moses, If any one has sinned against me, I will blot them out of my book.
 32:34	And now go, descend, and lead this people into the place of which I spoke to thee: behold, my angel shall go before thy face; and in the day when I shall visit I will bring upon them their sin.
-32:35	And the Lord smote the people for the making of the calf, which Aaron made. Exodus < 32 > ✡32:1 Acts 7. 40. *32:6 Gr. Set upon the altar. ✡32:6 1 Cor. 10. 7. †32:14 Gr. dost. ‡32:17 Gr. Jesus. §32:20 Gr. sowed it under the water, but another reading is ἐπὶ. **32:22 Gr. impulse. ††32:23 Lit. done to him. ‡‡32:32 Gr. dost. Public Domain
+32:35	And the Lord smote the people for the making of the calf, which Aaron made.
 33:1	And the Lord said to Moses, Go forward, go up hence, thou and thy people, whom thou broughtest out of the land of Egypt, into the land which I swore to Abraam, and Isaac, and Jacob, saying, I will give it to your seed.
 33:2	And I will send at the same time my angel before thy face, and he shall cast out the Amorite and the Chettite, and the Pherezite and Gergesite, and Evite, and Jebusite, and Chananite.
 33:3	And I will bring thee into a land flowing with milk and honey; for I will not go up with thee, because thou art a stiff-necked people, lest I consume thee by the way.
@@ -956,7 +956,7 @@
 33:20	And God said, Thou shalt not be able to see my face; for no man shall see my face, and live.
 33:21	And the Lord said, Behold, there is a place by me: thou shalt stand upon the rock;
 33:22	and when my glory shall pass by, then I will put thee into a hole of the rock; and I will cover thee over with my hand, until I shall have passed by.
-33:23	And I will remove my hand, and then shalt thou see my back parts; but my face shall not appear to thee. Exodus < 33 > *33:4 Gr. evil. †33:6 Gr. from. ✡33:19 Rom. 9. 15. Public Domain
+33:23	And I will remove my hand, and then shalt thou see my back parts; but my face shall not appear to thee.
 34:1	And the Lord said to Moses, Hew for thyself two tables of stone, as also the first were, and come up to me to the mountain; and I will write upon the tables the words, which were on the first tables, which thou brokest.
 34:2	And be ready by the morning, and thou shalt go up to the mount Sina, and shalt stand there for me on the top of the mountain.
 34:3	And let no one go up with thee, nor be seen in all the mountain; and let not the sheep and oxen feed near that mountain.
@@ -991,7 +991,7 @@
 34:32	And afterwards all the children of Israel came to him, and he commanded them all things, whatsoever the Lord had commanded him in the mount of Sina.
 34:33	And when he ceased speaking to them, he put a veil on his face.
 34:34	And whenever Moses went in before the Lord to speak to him, he took off the veil till he went out, and he went forth and spoke to all the children of Israel whatsoever the Lord commanded him.
-34:35	And the children of Israel saw the face of Moses, that it was glorified; and Moses put the veil over his face, till he went in to speak with him. Exodus < 34 > *34:5 Or, the name of the Lord, Hebraism. Another reading is ἐν ὀνόματι. †34:19 Gr. of a calf. ‡34:22 Gr. make. §34:25 Gr. slay. **34:25 Gr. incense-offerings. ††34:25 Gr. upon. ‡‡34:25 Gr. sleep. §§34:29 Gr. and. ***34:29 Gr. he. Public Domain
+34:35	And the children of Israel saw the face of Moses, that it was glorified; and Moses put the veil over his face, till he went in to speak with him.
 35:1	And Moses gathered all the congregation of the children of Israel together, and said, These are the words which the Lord has spoken for you to do them.
 35:2	Six days shalt thou perform works, but on the seventh day shall be rest—a holy sabbath—a rest for the Lord: every one that does work on it, let him die.
 35:3	Ye shall not burn a fire in any of your dwellings on the sabbath-day; I am the Lord.
@@ -1023,7 +1023,7 @@
 35:32	to labour skilfully in all works of cunning workmanship, to form the gold and the silver and the brass,
 35:33	and to work in stone, and to fashion the wood, and to work in every work of wisdom.
 35:34	And God gave improvement in understanding both to him, and to Eliab the son of Achisamach of the tribe of Dan.
-35:35	And God filled them with wisdom, understanding and perception, to understand to work all the works of the sanctuary, and to weave the woven and embroidered work with scarlet and fine linen, to do all work of curious workmanship and embroidery. Exodus < 35 > *35:5 Gr. they shall. †35:9 Or, ephod. ‡35:22 Or, chains. §35:24 Gr. they brought. **35:25 Gr. they brought. ††35:32 i. e. as a master workman. Public Domain
+35:35	And God filled them with wisdom, understanding and perception, to understand to work all the works of the sanctuary, and to weave the woven and embroidered work with scarlet and fine linen, to do all work of curious workmanship and embroidery.
 36:1	And Beseleel wrought, and Eliab and every one wise in understanding, to whom was given wisdom and knowledge, to understand to do all the works according to the holy offices, according to all things which the Lord appointed.
 36:2	And Moses called Beseleel and Eliab, and all that had wisdom, to whom God gave knowledge in their heart, and all who were freely willing to come forward to the works, to perform them.
 36:3	And they received from Moses all the offerings, which the children of Israel brought for all the works of the sanctuary to do them; and they continued to receive the gifts brought, from those who brought them in the morning.
@@ -1061,7 +1061,7 @@
 36:35	and the tires of fine linen, and the mitre of fine linen, and the drawers of fine linen twined;
 36:36	and their girdles of fine linen, and blue, and purple, and scarlet spun, the work of an embroiderer, according as the Lord commanded Moses.
 36:37	And they made the golden plate, a dedicated thing of the sanctuary, of pure gold; and he wrote upon it graven letters as of a seal, Holiness to the Lord.
-36:38	And they put it on the border of blue, so that it should be on the mitre above, as the Lord commanded Moses. Exodus < 36 > *36:5 Another reading is εἶπαν, but there is occasionally confusion of number in LXX.; the singular being several times used for the plural. †36:7 Gr. works. ‡36:9 Or, they. §36:11 Gr. itself. **36:21 Gr. for seals. Public Domain
+36:38	And they put it on the border of blue, so that it should be on the mitre above, as the Lord commanded Moses.
 37:1	And they made ten curtains for the tabernacle;
 37:2	of eight and twenty cubits the length of one curtain: the same measure was to all, and the breadth of one curtain was of four cubits.
 37:3	And they made the veil of blue, and purple, and spun scarlet, and fine linen twined, the woven work with cherubs.
@@ -1082,7 +1082,7 @@
 37:18	And all the pins of the court round about of brass, and they were overlaid with silver.
 37:19	And this was the construction of the tabernacle of witness, accordingly as it was appointed to Moses; so that the public service should belong to the Levites, through Ithamar the son of Aaron the priest.
 37:20	And Beseleel the son of Urias of the tribe of Juda, did as the Lord commanded Moses.
-37:21	And Eliab the son of Achisamach of the tribe of Dan was there, who was chief artificer in the woven works and needle-works and embroideries, in weaving with the scarlet and fine linen. Exodus < 37 > *37:7 Or, on each side. †37:19 Or, appointment. ‡37:21 Gr. to weave. Public Domain
+37:21	And Eliab the son of Achisamach of the tribe of Dan was there, who was chief artificer in the woven works and needle-works and embroideries, in weaving with the scarlet and fine linen.
 38:1	And Beseleel made the ark,
 38:2	and overlaid it with pure gold within and without;
 38:3	and he cast for it four golden rings, two on the one side, and two on the other,
@@ -1109,7 +1109,7 @@
 38:24	He made an appendage for the altar of network under the grate, beneath it as far as the middle of it; and he fastened to it four brazen rings on the four parts of the appendage of the altar, wide enough for the bars, so as to bear the altar with them.
 38:25	He made the holy anointing oil and the composition of the incense, the pure work of the perfumer.
 38:26	He made the brazen laver, and the brazen base of it of the mirrors of the women that fasted, who fasted by the doors of the tabernacle of witness, in the day in which he set it up.
-38:27	And he made the laver, that at it Moses and Aaron and his sons might wash their hands and their feet: when they went into the tabernacle of witness, or whensoever they should advance to the altar to do service, they washed at it, as the Lord commanded Moses. Exodus < 38 > *38:4 Gr. it. †38:9 i. e. table of shewbread. ‡38:10 i. e. the rings. §38:12 Gr. will. **38:16 Gr. knops like walnuts. ††38:17 Gr. it. ‡‡38:17 Or, snuff-dishes; but the word seems to mean the instruments with which oil was poured into the lamp. §§38:18 Gr. the post. ***38:23 Or, firepan. †††38:27 Gr. of it. ‡‡‡38:27 Gr. of it. Public Domain
+38:27	And he made the laver, that at it Moses and Aaron and his sons might wash their hands and their feet: when they went into the tabernacle of witness, or whensoever they should advance to the altar to do service, they washed at it, as the Lord commanded Moses.
 39:1	All the gold that was employed for the works according to all the fabrication of the holy things, was of the gold of the offerings, twenty-nine talents, and seven hundred and twenty shekels according to the holy shekel.
 39:2	And the offering of silver from the men that were numbered of the congregation a hundred talents, and a thousand seven hundred and seventy-five shekels, one drachm apiece, even the half shekel, according to the holy shekel.
 39:3	Every one that passed the survey from twenty years old and upwards to the number of six hundred thousand, and three thousand five hundred and fifty.
@@ -1132,7 +1132,7 @@
 39:20	and the curtains of the court, and the posts, and the veil of the door of the tabernacle, and the gate of the court,
 39:21	and all the vessels of the tabernacle and all its instruments: and the skins, even rams' skins dyed red, and the blue coverings, and the coverings of the other things, and the pins, and all the instruments for the works of the tabernacle of witness.
 39:22	Whatsoever things the Lord appointed Moses, so did the children of Israel make all the furniture.
-39:23	And Moses saw all the works; and they had done them all as the Lord commanded Moses, so had they made them; and Moses blessed them. Exodus < 39 > *39:1 Gr. first fruits. †39:1 Alex. 730 shekels. ‡39:7 Alex. 470 talents. §39:7 Alex. 2400 shekels. **39:22 Or, store, posession, etc.; as in Gen. 43. Public Domain
+39:23	And Moses saw all the works; and they had done them all as the Lord commanded Moses, so had they made them; and Moses blessed them.
 40:1	And the Lord spoke to Moses, saying,
 40:2	On the first day of the first month, at the new moon, thou shalt set up the tabernacle of witness,
 40:3	and thou shalt place in it the ark of the testimony, and shalt cover the ark with the veil,
@@ -1164,4 +1164,4 @@
 40:35	And Moses was not able to enter into the tabernacle of testimony, because the cloud overshadowed it, and the tabernacle was filled with the glory of the Lord.
 40:36	And when the cloud went up from the tabernacle, the children of Israel prepared to depart with their baggage.
 40:37	And if the cloud went not up, they did not prepare to depart, till the day when the cloud went up.
-40:38	For a cloud was on the tabernacle by day, and fire was on it by night before all Israel, in all their journeyings. Exodus < 40 > *40:4 Lit. setting forth of it. †40:15 See 1 John 2. 27; The anointing abideth, etc. ‡40:20 Gr. under. §40:36 Gr. harnessed again. **40:38 Or, preparations, etc. Public Domain
+40:38	For a cloud was on the tabernacle by day, and fire was on it by night before all Israel, in all their journeyings.

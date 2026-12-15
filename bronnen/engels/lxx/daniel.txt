@@ -19,7 +19,7 @@
 1:18	And at the end of the days, after which the king had given orders to bring them in, then the chief of the eunuchs brought them in before Nabuchodonosor.
 1:19	And the king spoke with them; and there were not found out of them all any like Daniel, and Ananias, and Misael, and Azarias: and they stood before the king.
 1:20	And in every matter of wisdom and knowledge wherein the king questioned them, he found them ten times wiser than all the enchanters and sorcerers that were in all his kingdom.
-1:21	And Daniel continued till the first year of king Cyrus. Daniel (Greek) < 1 > Public Domain
+1:21	And Daniel continued till the first year of king Cyrus. Daniel (
 2:1	In the second year of his reign Nabuchodonosor dreamed a dream, and his spirit was amazed, and his sleep departed from him.
 2:2	And the king gave orders to call the enchanters, and the magicians, and the sorcerers, and the Chaldeans, to declare to the king his dreams. And they came and stood before the king.
 2:3	And the king said to them, I have dreamed, and my spirit was troubled to know the dream.
@@ -68,7 +68,7 @@
 2:46	Then king Nabuchodonosor fell upon his face, and worshipped Daniel, and gave orders to offer to him gifts and incense.
 2:47	And the king answered and said to Daniel, Of a truth your God is a God of gods, and Lord of kings, who reveals mysteries; for thou hast been able to reveal this mystery.
 2:48	And the king promoted Daniel, and gave him great and abundant gifts, and set him over the whole province of Babylon, and made him chief satrap over all the wise men of Babylon.
-2:49	And Daniel asked of the king, and he appointed Sedrach, Misach, and Abdenago, over the affairs of the province of Babylon: but Daniel was in the king's palace. Daniel (Greek) < 2 > Public Domain
+2:49	And Daniel asked of the king, and he appointed Sedrach, Misach, and Abdenago, over the affairs of the province of Babylon: but Daniel was in the king's palace. Daniel (
 3:1	In his eighteenth year Nabuchodonosor the king made a golden image, its height was sixty cubits, its breadth six cubits: and he set it up in the plain of Deira, in the province of Babylon.
 3:2	And he sent forth to gather the governors, and the captains, and the heads of provinces, chiefs, and princes, and those who were in authority, and all the rulers of districts, to come to the dedication of the image.
 3:3	So the heads of provinces, the governors, the captains, the chiefs, the great princes, those who were in authority, and all the rulers of districts, were gathered to the dedication of the image which king Nabuchodonosor had set up; and they stood before the image.
@@ -163,7 +163,7 @@
 3:94	Then were assembled the satraps, and captains, and heads of provinces, and the royal princes; and they saw the men, and perceived that the fire had not had power against their bodies, and the hair of their head was not burnt, and their coats were not scorched, nor was the smell of fire upon them.
 3:95	And king Nabuchodonosor answered and said, Blessed be the God of Sedrach, Misach, and Abdenago, who has sent his angel, and delivered his servants, because they trusted in him; and they have changed the king's word, and delivered their bodies to be burnt, that they might not serve nor worship any god, except their own God.
 3:96	Wherefore I publish a decree: Every people, tribe, or language, that shall speak reproachfully against the God of Sedrach, Misach, and Abdenago, shall be destroyed, and their houses shall be plundered: because there is no other God who shall be able to deliver thus.
-3:97	Then the king promoted Sedrach, Misach, and Abdenago, in the province of Babylon, and advanced them, and gave them authority to rule over all the Jews who were in his kingdom. Daniel (Greek) < 3 > Public Domain
+3:97	Then the king promoted Sedrach, Misach, and Abdenago, in the province of Babylon, and advanced them, and gave them authority to rule over all the Jews who were in his kingdom. Daniel (
 4:1	King Nabuchodonosor to all nations, tribes, and tongues, who dwell in all the earth; Peace be multiplied to you.
 4:2	It seemed good to me to declare to you the signs and wonders which the most high God has wrought with me,
 4:3	how great and mighty they are: his kingdom is an everlasting kingdom, and his power to all generations.
@@ -200,7 +200,7 @@
 4:34	And at the end of the time I Nabuchodonosor lifted up mine eyes to heaven, and my reason returned to me, and I blessed the Most High, and praised him that lives for ever, and gave him glory; for his dominion is an everlasting dominion, and his kingdom lasts to all generations:
 4:35	and all the inhabitants of the earth are reputed as nothing: and he does according to his will in the army of heaven, and among the inhabitants of the earth: and there is none who shall withstand his power, and say to him, What hast thou done?
 4:36	At the same time my reason returned to me, and I came to the honour of my kingdom; and my natural form returned to me, and my princes, and my nobles, sought me, and I was established in my kingdom, and more abundant majesty was added to me.
-4:37	Now therefore I Nabuchodonosor praise and greatly exalt and glorify the King of heaven; for all his works are true, and his paths are judgment: and all that walk in pride he is able to abase. Daniel (Greek) < 4 > Public Domain
+4:37	Now therefore I Nabuchodonosor praise and greatly exalt and glorify the King of heaven; for all his works are true, and his paths are judgment: and all that walk in pride he is able to abase. Daniel (
 5:1	Baltasar the king made a great supper for his thousand nobles, and there was wine before the thousand.
 5:2	And Baltasar drinking gave orders as he tasted the wine that they should bring the gold and silver vessels, which Nabuchodonosor his father had brought forth from the temple in Jerusalem; that the king, and his nobles, and his mistresses, and his concubines, should drink out of them.
 5:3	So the gold and silver vessels were brought which Nabuchodonosor had taken out of the temple of God in Jerusalem; and the king, and his nobles, and his mistresses, and his concubines, drank out of them.
@@ -230,7 +230,7 @@
 5:27	Thekel; it has been weighed in the balance, and found wanting.
 5:28	Phares; thy kingdom is divided, and given to the Medes and Persians.
 5:29	Then Baltasar commanded, and they clothed Daniel with scarlet, and put the golden chain about his neck, and proclaimed concerning him that he was the third ruler in the kingdom.
-5:30	In the same night was Baltasar the Chaldean king slain. Daniel (Greek) < 5 > Public Domain
+5:30	In the same night was Baltasar the Chaldean king slain. Daniel (
 6:1	And Darius the Mede succeeded to the kingdom, being sixty-two years old.
 6:2	And it pleased Darius, and he set over the kingdom a hundred and twenty satraps, to be in all his kingdom;
 6:3	and over them three governors, of whom one was Daniel; for the satraps to give account to them, that the king should not be troubled.
@@ -259,7 +259,7 @@
 6:26	Then king Darius wrote to all nations, tribes, and languages, who dwell in all the earth, saying, Peace be multiplied to you.
 6:27	This decree has been set forth by me in every dominion of my kingdom, that men tremble and fear before the God of Daniel: for he is the living and eternal God, and his kingdom shall not be destroyed, and his dominion is for ever.
 6:28	He helps and delivers, and works signs and wonders in the heaven and on the earth, who has rescued Daniel from the power of the lions.
-6:29	And Daniel prospered in the reign of Darius, and in the reign of Cyrus the Persian. Daniel (Greek) < 6 > Public Domain
+6:29	And Daniel prospered in the reign of Darius, and in the reign of Cyrus the Persian. Daniel (
 7:1	In the first year of Baltasar king of the Chaldeans Daniel had a dream, and visions of his head upon his bed: and he wrote his dream.
 7:2	I Daniel beheld, and, lo, the four winds of heaven blew violently upon the great sea.
 7:3	And there came up four great beasts out of the sea, differing from one another.
@@ -287,7 +287,7 @@
 7:25	And he shall speak words against the Most High, and shall wear out the saints of the Most High, and shall think to change times and law: and power shall be given into his hand for a time and times and half a time.
 7:26	And the judgment has sat, and they shall remove his dominion to abolish it, and to destroy it utterly.
 7:27	And the kingdom and the power and the greatness of the kings that are under the whole heaven were given to the saints of the Most High; and his kingdom is an everlasting kingdom, and all powers shall serve and obey him.
-7:28	Hitherto is the end of the matter. As for me Daniel, my thoughts greatly troubled me, and my countenance was changed: but I kept the matter in my heart. Daniel (Greek) < 7 > Public Domain
+7:28	Hitherto is the end of the matter. As for me Daniel, my thoughts greatly troubled me, and my countenance was changed: but I kept the matter in my heart. Daniel (
 8:1	In the third year of the reign of king Baltasar a vision appeared to me, even to me Daniel, after that which appeared to me at the first.
 8:2	And I was in Susa the palace, which is in the land of Ælam, and I was on the bank of Ubal.
 8:3	And I lifted up mine eyes, and saw, and, behold, a ram standing in front of the Ubal; and he had high horns; and one was higher than the other, and the high one came up last.
@@ -314,7 +314,7 @@
 8:24	And his power shall be great, and he shall destroy wonderfully, and prosper, and practise, and shall destroy mighty men, and the holy people.
 8:25	And the yoke of his chain shall prosper: there is craft in his hand; and he shall magnify himself in his heart, and by craft shall destroy many, and he shall stand up for the destruction of many, and shall crush them as eggs in his hand.
 8:26	And the vision of the evening and morning that was mentioned is true: and do thou seal the vision; for it is for many days.
-8:27	And I Daniel fell asleep, and was sick: then I arose, and did the king's business; and I wondered at the vision, and there was none that understood it. Daniel (Greek) < 8 > Public Domain
+8:27	And I Daniel fell asleep, and was sick: then I arose, and did the king's business; and I wondered at the vision, and there was none that understood it. Daniel (
 9:1	In the first year of Darius the son of Assuerus, of the seed of the Medes, who reigned over the kingdom of the Chaldeans,
 9:2	I Daniel understood by books the number of the years which was the word of the Lord to the prophet Jeremias, even seventy years for the accomplishment of the desolation of Jerusalem.
 9:3	And I set my face toward the Lord God, to seek him diligently by prayer and supplications, with fastings and sackcloth.
@@ -341,7 +341,7 @@
 9:24	Seventy weeks have been determined upon thy people, and upon the holy city, for sin to be ended, and to seal up transgressions, and to blot out the iniquities, and to make atonement for iniquities, and to bring in everlasting righteousness, and to seal the vision and the prophet, and to anoint the Most Holy.
 9:25	And thou shalt know and understand, that from the going forth of the command for the answer and for the building of Jerusalem until Christ the prince there shall be seven weeks, and sixty-two weeks: and then the time shall return, and the street shall be built, and the wall, and the times shall be exhausted.
 9:26	And after the sixty-two weeks, the anointed one shall be destroyed, and there is no judgment in him: and he shall destroy the city and the sanctuary with the prince that is coming: they shall be cut off with a flood, and to the end of the war which is rapidly completed he shall appoint the city to desolations.
-9:27	And one week shall establish the covenant with many: and in the midst of the week my sacrifice and drink-offering shall be taken away: and on the temple shall be the abomination of desolations; and at the end of the time an end shall be put to the desolation. Daniel (Greek) < 9 > Public Domain
+9:27	And one week shall establish the covenant with many: and in the midst of the week my sacrifice and drink-offering shall be taken away: and on the temple shall be the abomination of desolations; and at the end of the time an end shall be put to the desolation. Daniel (
 10:1	In the third year of Cyrus king of the Persians a thing was revealed to Daniel, whose name was called Baltasar; and the thing was true, and great power and understanding in the vision was given to him.
 10:2	In those days I Daniel was mourning three full weeks.
 10:3	I ate no pleasant bread, and no flesh or wine entered into my mouth, neither did I anoint myself with oil, until three whole weeks were accomplished.
@@ -362,7 +362,7 @@
 10:18	And there touched me again as it were the appearance of a man, and he strengthened me,
 10:19	and said to me, Fear not, man greatly beloved: peace be to thee, quit thyself like a man, and be strong. And when he had spoken with me, I received strength, and said, Let my lord speak; for thou hast strengthened me.
 10:20	And he said, Knowest thou, wherefore I am come to thee? and now I will return to fight with the prince of the Persians: and I was going in, and the prince of the Greeks came.
-10:21	But I will tell thee that which is ordained in the scripture of truth: and there is no one that holds with me in these matters but Michael your prince. Daniel (Greek) < 10 > Public Domain
+10:21	But I will tell thee that which is ordained in the scripture of truth: and there is no one that holds with me in these matters but Michael your prince. Daniel (
 11:1	And I in the first year of Cyrus stood to strengthen and confirm him.
 11:2	And now I will tell thee the truth. Behold, there shall yet rise up three kings in Persia: and the fourth shall be very far richer than all: and after that he is master of his wealth, he shall rise up against all the kingdoms of the Greeks.
 11:3	And there shall rise up a mighty king, and he shall be lord of a great empire, and shall do according to his will.
@@ -407,7 +407,7 @@
 11:42	And he shall stretch forth his hand over the land; and the land of Egypt shall not escape.
 11:43	And he shall have the mastery over the secret treasures of gold and silver, and over all the desirable possessions of Egypt, and of the Libyans and Ethiopians in their strongholds.
 11:44	But rumours and anxieties out of the east and from the north shall trouble him; and he shall come with great wrath to destroy many.
-11:45	And he shall pitch the tabernacle of his palace between the seas in the holy mountain of beauty: but he shall come to his portion, and there is none to deliver him. Daniel (Greek) < 11 > Public Domain
+11:45	And he shall pitch the tabernacle of his palace between the seas in the holy mountain of beauty: but he shall come to his portion, and there is none to deliver him. Daniel (
 12:1	And at that time Michael the great prince shall stand up, that stands over the children of thy people: and there shall be a time of tribulation, such tribulation as has not been from the time that there was a nation on the earth until that time: at that time thy people shall be delivered, even every one that is written in the book.
 12:2	And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to reproach and everlasting shame.
 12:3	And the wise shall shine as the brightness of the firmament, and some of the many righteous as the stars for ever and ever.
@@ -420,4 +420,4 @@
 12:10	Many must be tested, and thoroughly whitened, and tried with fire, and sanctified; but the transgressors shall transgress: and none of the transgressors shall understand; but the wise shall understand.
 12:11	And from the time of the removal of the perpetual sacrifice, when the abomination of desolation shall be set up, there shall be a thousand two hundred and ninety days.
 12:12	Blessed is he that waits, and comes to the thousand three hundred and thirty-five days.
-12:13	But go thou, and rest; for there are yet days and seasons to the fulfilment of the end; and thou shalt stand in thy lot at the end of the days. Daniel (Greek) < 12 > Public Domain
+12:13	But go thou, and rest; for there are yet days and seasons to the fulfilment of the end; and thou shalt stand in thy lot at the end of the days. Daniel (

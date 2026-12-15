@@ -26,7 +26,7 @@
 1:25	And they brought him before the Lord; and his father slew his offering which he offered from year to year to the Lord; and he brought near the child, and slew the calf; and Anna the mother of the child brought him to Heli.
 1:26	And she said, I pray thee, my lord, as thy soul liveth, I am the woman that stood in thy presence with thee while praying to the Lord.
 1:27	For this child I prayed; and the Lord has given me my request that I asked of him.
-1:28	And I lend him to the Lord all his days that he lives, a loan to the Lord: and she said, Kings I < 1 > *1:3 Gr. from days to days. †1:5 Gr. one portion. ‡1:9 Gr. lintels. §1:11 Gr. seed of men. **1:11 Gr. iron. ††1:15 Comp. ἐν σκληρᾳ ἡμέρᾳ. ‡‡1:16 Gr. give not. §§1:20 Gr. in the season of days. ***1:24 Or, in its third year. Public Domain
+1:28	And I lend him to the Lord all his days that he lives, a loan to the Lord: and she said,
 2:1	My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over my enemies, I have rejoiced in thy salvation.
 2:2	For there is none holy as the Lord, and there is none righteous as our God: there is none holy beside thee.
 2:3	Boast not, and utter not high things; let not high-sounding words come out of your mouth, for the Lord is a God of knowledge, and God prepares his own designs.
@@ -62,7 +62,7 @@
 2:33	And if I do not destroy a man of thine from my altar, it shall be that his eyes may fail and his soul may perish; and every one that remains in thy house shall fall by the sword of men.
 2:34	And this which shall come upon thy two sons Ophni and Phinees shall be a sign to thee; in one day they shall both die.
 2:35	And I will raise up to myself a faithful priest, who shall do all that is in my heart and in my soul; and I will build him a sure house, and he shall walk before my Christ for ever.
-2:36	And it shall come to pass that he that survives in thy house, shall come to do obeisance before him for a little piece of silver, saying, Put me into one of thy priests' offices to eat bread. Kings I < 2 > *2:10 Perhaps 'and the Lord executes,' etc. Comp. Jer. 9. 24. †2:19 Lit. days to days. ‡2:24 Or, the reports which I hear of the people not serving, etc. Comp. 1 Chr. 13. 4. §2:26 Gr. was good. **2:36 Alex. + 'and for a piece of bread.' ††2:36 Gr. cast. Public Domain
+2:36	And it shall come to pass that he that survives in thy house, shall come to do obeisance before him for a little piece of silver, saying, Put me into one of thy priests' offices to eat bread.
 3:1	And the child Samuel ministered to the Lord before Heli the priest: and the word of the Lord was precious in those days, there was no distinct vision.
 3:2	And it came to pass at that time that Heli was sleeping in his place; and his eyes began to fail, and could not see.
 3:3	And the lamp of God was burning before it was trimmed, and Samuel slept in the temple, where was the ark of God.
@@ -83,7 +83,7 @@
 3:18	And Samuel reported all the words, and hid them not from him. And Heli said, He is the Lord, he shall do that which is good in his sight.
 3:19	And Samuel grew, and the Lord was with him, and there did not fall one of his words to the ground.
 3:20	And all Israel knew from Dan even to Bersabee, that Samuel was faithful as a prophet to the Lord.
-3:21	And the Lord manifested himself again in Selom, for the Lord revealed himself to Samuel; and Samuel was accredited to all Israel as a prophet to the Lord from one end of the land to the other: and Heli was very old, and his sons kept advancing in wickedness, and their way was evil before the Lord. Kings I < 3 > *3:1 Lit. distinguishing. †3:6 Gr. added and called. ‡3:10 Gr. once and once. §3:15 Gr. sleeps or lies down. **3:17 Gr. add these things. Public Domain
+3:21	And the Lord manifested himself again in Selom, for the Lord revealed himself to Samuel; and Samuel was accredited to all Israel as a prophet to the Lord from one end of the land to the other: and Heli was very old, and his sons kept advancing in wickedness, and their way was evil before the Lord.
 4:1	And it came to pass in those days that the Philistines gathered themselves together against Israel to war; and Israel went out to meet them and encamped at Aben-ezer, and the Philistines encamped in Aphec.
 4:2	And the Philistines prepare to fight with Israel, and the battle was turned against them; and the men of Israel fell before the Philistines, and there were smitten in the battle in the field four thousand men.
 4:3	And the people came to the camp, and the elders of Israel said, Why has the Lord caused us to fall this day before the Philistines? let us take the ark of our God out of Selom, and let it proceed from the midst of us, and it shall save us from the hand of our enemies.
@@ -105,7 +105,7 @@
 4:19	And his daughter-in-law the wife of Phinees was with child, about to bring forth; and she heard the tidings, that the ark of God was taken, and that her father-in-law and her husband were dead; and she wept and was delivered, for her pains came upon her.
 4:20	And in her time she was at the point of death; and the women that stood by her, said to her, Fear not, for thou hast born a son: but she answered not, and her heart did not regard it.
 4:21	And she called the child Uæbarchaboth, because of the ark of God, and because of her father-in-law, and because of her husband.
-4:22	And they said, The glory of Israel is departed, forasmuch as the ark of the Lord is taken. Kings I < 4 > *4:1 Gr. gather. †4:2 Gr. the war. ‡4:10 Gr. the man. §4:10 Gr. ranks. **4:15 Gr. a son of ninety years. ††4:15 Gr. rose up. Heb. קמה rose or stood. Public Domain
+4:22	And they said, The glory of Israel is departed, forasmuch as the ark of the Lord is taken.
 5:1	And the Philistines took the ark of God, and brought it from Abenezer to Azotus.
 5:2	And the Philistines took the ark of the Lord, and brought it into the house of Dagon, and set it by Dagon.
 5:3	And the people of Azotus rose early, and entered into the house of Dagon; and looked, and behold, Dagon had fallen on his face before the ark of the Lord: and they lifted up Dagon, and set him in his place. And the hand of the Lord was heavy upon the Azotians, and he plagued them, and he smote them in their secret parts, Azotus and her coasts.
@@ -117,7 +117,7 @@
 5:9	And it came to pass after it went about to Geth, that the hand of the Lord comes upon the city, a very great confusion; and he smote the men of the city small and great, and smote them in their secret parts: and the Gittites made to themselves images of emerods.
 5:10	And they send away the ark of God to Ascalon; and it came to pass when the ark of God went into Ascalon, that the men of Ascalon cried out, saying, Why have ye brought back the ark of the God of Israel to us, to kill us and our people?
 5:11	And they send and gather the lords of the Philistines, and they said, Send away the ark of the God of Israel, and let it lodge in its place; and let it not slay us and our people.
-5:12	For there was a very great confusion in all the city, when the ark of the God of Israel entered there; and those who lived and died not were smitten with emerods; and the cry of the city went up to heaven. Kings I < 5 > *5:6 Gr. great confusion of death. †5:7 Gr. hard. ‡5:12 Gr. dead. Public Domain
+5:12	For there was a very great confusion in all the city, when the ark of the God of Israel entered there; and those who lived and died not were smitten with emerods; and the cry of the city went up to heaven.
 6:1	And the ark was seven months in the country of the Philistines, and their land brought forth swarms of mice.
 6:2	And the Philistines call their priests, and their prophets, and their enchanters, saying, What shall we do to the ark of the Lord? teach us wherewith we shall send it away to its place.
 6:3	And they said, If ye send away the ark of the covenant of the Lord God of Israel, do not on any account send it away empty, but by all means render to it an offering for the plague; and then shall ye be healed, and an atonement shall be made for you: should not his hand be thus stayed from off you?
@@ -138,7 +138,7 @@
 6:18	And the golden mice according to the number of all the cities of the Philistines, belonging to the five lords, from the fenced city to the village of the Pherezite, and to the great stone, on which they placed the ark of the covenant of the Lord, that was in the field of Osee the Bæthsamysite.
 6:19	And the sons of Jechonias were not pleased with the men of Bæthsamys, because they saw the ark of the Lord; and the Lord smote among them seventy men, and fifty thousand men: and the people mourned, because the Lord had inflicted on the people a very great plague.
 6:20	And the men of Bæthsamys said, Who shall be able to pass before this holy Lord God? and to whom shall the ark of the Lord go up from us?
-6:21	And they send messengers to the inhabitants of Cariathiarim, saying, The Philistines have brought back the ark of the Lord, go down and take it home to yourselves. Kings I < 6 > *6:6 Gr. make heavy. †6:6 Gr. them. ‡6:8 in the Alex. ἀργός is substituted for βερσεχθάν. Public Domain
+6:21	And they send messengers to the inhabitants of Cariathiarim, saying, The Philistines have brought back the ark of the Lord, go down and take it home to yourselves.
 7:1	And the men of Cariathiarim come, and bring up the ark of the covenant of the Lord: and they bring it into the house of Aminadab in the hill; and they sanctified Eleazar his son to keep the ark of the covenant of the Lord.
 7:2	And it came to pass from the time that the ark was in Cariathiarim, the days were multiplied, and the time was twenty years; and all the house of Israel looked after the Lord.
 7:3	And Samuel spoke to all the house of Israel, saying, If ye do with all your heart return to the Lord, take away the strange gods from the midst of you, and the groves, and prepare your hearts to serve the Lord, and serve him only; and he shall deliver you from the hand of the Philistines.
@@ -155,7 +155,7 @@
 7:14	And the cities which the Philistines took from the children of Israel were restored; and they restored them to Israel from Ascalon to Azob: and they took the coast of Israel out of the hand of the Philistines; and there was peace between Israel and the Amorite.
 7:15	And Samuel judged Israel all the days of his life.
 7:16	And he went year by year, and went round Bæthel, and Galgala, and Massephath; and he judged Israel in all these consecrated places.
-7:17	And his return was to Armathaim, because there was his house; and there he judged Israel, and built there an altar to the Lord. Kings I < 7 > *7:14 Alex. from Accaron to Geth. So the Heb. Public Domain
+7:17	And his return was to Armathaim, because there was his house; and there he judged Israel, and built there an altar to the Lord.
 8:1	And it came to pass when Samuel was old, that he made his sons judges over Israel.
 8:2	And these are the names of his sons; Joel the first-born, and the name of the second Abia, judges in Bersabee.
 8:3	And his sons did not walk in his way; and they turned aside after gain, and took gifts, and perverted judgments.
@@ -177,7 +177,7 @@
 8:19	But the people would not hearken to Samuel; and they said to him, Nay, but there shall be a king over us.
 8:20	And we also will be like all the nations; and our king shall judge us, and shall go out before us, and fight our battles.
 8:21	And Samuel heard all the words of the people, and spoke them in the ears of the Lord.
-8:22	And the Lord said to Samuel, Hearken to their voice, and appoint them a king. And Samuel said to the men of Israel, Let each man depart to his city. Kings I < 8 > *8:9 Gr. report. †8:9 Gr. judgment. ‡8:11 Gr. judgment. §8:20 Gr. war. Public Domain
+8:22	And the Lord said to Samuel, Hearken to their voice, and appoint them a king. And Samuel said to the men of Israel, Let each man depart to his city.
 9:1	And there was a man of the sons of Benjamin, and his name was Kis, the son of Abiel, the son of Jared, the son of Bachir, the son of Aphec, the son of a Benjamite, a man of might.
 9:2	And this man had a son, and his name was Saul, of great stature, a goodly man; and there was not among the sons of Israel a goodlier than he, high above all the people from his shoulders and upward.
 9:3	And the asses of Kis the father of Saul were lost; and Kis said to Saul his son, Take with thee one of the young men, and arise ye, and go and seek the asses.
@@ -204,7 +204,7 @@
 9:24	Now the cook had boiled the shoulder, and he set it before Saul; and Samuel said to Saul, Behold that which is left: set it before thee, and eat; for it is set thee for a testimony in preference to the others; take of it: and Saul ate with Samuel on that day.
 9:25	And he went down from Bama into the city; and they prepared a lodging for Saul on the roof, and he lay down.
 9:26	And it came to pass when the morning dawned, that Samuel called Saul on the roof, saying, Rise up, and I will dismiss thee. And Saul arose, and he and Samuel went out.
-9:27	As they went down to a part of the city, Samuel said to Saul, Speak to the young man, and let him pass on before us; and do thou stand as to-day, and hearken to the word of God. Kings I < 9 > *9:2 Gr. land. †9:2 Gr. from above his shoulders. ‡9:13 Gr. day. §9:15 Or, the day before. **9:18 Lit. brought near. ††9:18 Gr. of what kind? ‡‡9:24 Gr. pinch. §§9:26 Gr. went up. Public Domain
+9:27	As they went down to a part of the city, Samuel said to Saul, Speak to the young man, and let him pass on before us; and do thou stand as to-day, and hearken to the word of God.
 10:1	And Samuel took a vial of oil, and poured it on his head, and kissed him, and said to him, Has not the Lord anointed thee for a ruler over his people, over Israel? and thou shalt rule among the people of the Lord, and thou shalt save them out of the hand of their enemies; and this shall be the sign to thee that the Lord has anointed thee for a ruler over his inheritance.
 10:2	As soon as thou shalt have departed this day from me, thou shalt find two men by the burial-place of Rachel on the mount of Benjamin, exulting greatly; and they shall say to thee, The asses are found which ye went to seek; and, behold, thy father has given up the matter of the asses, and he is anxious for you, saying, What shall I do for my son?
 10:3	And thou shalt depart thence, and shalt go beyond that as far as the oak of Thabor, and thou shalt find there three men going up to God to Bæthel, one bearing three kids, and another bearing three vessels of bread, and another bearing a bottle of wine.
@@ -231,7 +231,7 @@
 10:24	And Samuel said to all the people, Have ye seen whom the Lord has chosen to himself, that there is none like to him among you all? And all the people took notice, and said, Let the king live!
 10:25	And Samuel told to the people the manner of the king, and wrote it in a book, and set it before the Lord: and Samuel sent away all the people, and each went to his place.
 10:26	And Saul departed to his house to Gabaa; and there went with Saul mighty men whose hearts God had touched.
-10:27	But evil men said, Who is this man that shall save us? and they despised him, and brought him no gifts. Kings I < 10 > *10:2 Gr. burial places. †10:5 Gr. prophesying. ‡10:6 Gr. leap upon thee. §10:9 Gr. was turned with his shoulder. **10:9 Gr. turned to him. ††10:22 Gr. does? Public Domain
+10:27	But evil men said, Who is this man that shall save us? and they despised him, and brought him no gifts.
 11:1	And it came to pass about a month after this, that Naas the Ammanite went up, and encamped against Jabis Galaad: and all the men of Jabis said to Naas the Ammanite, Make a covenant with us, and we will serve thee.
 11:2	And Naas the Ammanite said to them, On these terms will I make a covenant with you, that I should put out all your right eyes, and I will lay a reproach upon Israel.
 11:3	And the men of Jabis say to him, Allow us seven days, and we will send messengers into all the coasts of Israel: if there should be no one to deliver us, we will come out to you.
@@ -246,7 +246,7 @@
 11:12	And the people said to Samuel, Who has said that Saul shall not reign over us? Give up the men, and we will put them to death.
 11:13	And Saul said, No man shall die this day, for to-day the Lord has wrought deliverance in Israel.
 11:14	And Samuel spoke to the people, saying, Let us go to Galgala, and there renew the kingdom.
-11:15	And all the people went to Galgala, and Samuel anointed Saul there to be king before the Lord in Galgala, and there he offered meat-offerings and peace-offerings before the Lord: and Samuel and all Israel rejoiced exceedingly. Kings I < 11 > *11:2 Lit. dig out. †11:7 Lit. cried out. ‡11:11 Gr. after the morrow. §11:11 Gr. put. Public Domain
+11:15	And all the people went to Galgala, and Samuel anointed Saul there to be king before the Lord in Galgala, and there he offered meat-offerings and peace-offerings before the Lord: and Samuel and all Israel rejoiced exceedingly.
 12:1	And Samuel said to all Israel, Behold, I have hearkened to your voice in all things that ye have said to me, and I have set a king over you.
 12:2	And now, behold, the king goes before you; and I am grown old and shall rest; and, behold, my sons are among you; and, behold, I have gone about before you from my youth to this day.
 12:3	Behold, here am I, answer against me before the Lord and before his anointed: whose calf have I taken? or whose ass have I taken? or whom of you have I oppressed? or whom have I been violent with? or from whose hand have I taken a bribe, even to a sandal? bear witness against me, and I will make restitution to you.
@@ -271,7 +271,7 @@
 12:22	For the Lord will not cast off his people for his great name's sake, because the Lord graciously took you to himself for a people.
 12:23	And far be it from me to sin against the Lord in ceasing to pray for you: but I will serve the Lord, and shew you the good and the right way.
 12:24	Only fear the Lord, and serve him in truth and with all your heart, for ye see what great things he has wrought with you.
-12:25	But if ye continue to do evil, then shall ye and your king be consumed. Kings I < 12 > *12:3 Gr. propitiation. †12:13 Alex. + 'whom ye asked for,' nearer the Heb. ‡12:25 Gr. added; a reading occasioned by the different readings of אסף and יסף. Public Domain
+12:25	But if ye continue to do evil, then shall ye and your king be consumed.
 13:2	And Saul chooses for himself three thousand men of the men of Israel: and there were with Saul two thousand who were in Machmas, and in mount Bæthel, and a thousand were with Jonathan in Gabaa of Benjamin: and he sent the rest of the people every man to his tent.
 13:3	And Jonathan smote Nasib the Philistine that dwelt in the hill; and the Philistines hear of it, and Saul sounds the trumpet through all the land, saying, The servants have despised us.
 13:4	And all Israel heard say, Saul has smitten Nasib the Philistine; now Israel had been put to shame before the Philistines; and the children of Israel went up after Saul in Galgala.
@@ -293,7 +293,7 @@
 13:20	And all Israel went down to the land of the Philistines to forge every one his reaping-hook and his tool, and every one his axe and his sickle.
 13:21	And it was near the time of vintage: and their tools were valued at three shekels for a ploughshare, and there was the same rate for the axe and the sickle.
 13:22	And it came to pass in the days of the war of Machmas, that there was not a sword or spear found in the hand of all the people, that were with Saul and Jonathan; but with Saul and Jonathan his son was there found.
-13:23	And there went out some from the camp of the Philistines to the place beyond Machmas. Kings I < 13 > *13:3 Heb. העכיס as if העכריס. †13:6 Gr. to battle. ‡13:7 Gr. was amazed. §13:8 Or, set time. **13:21 Gr. Such is the meaning of ὀδοὺς according to the old interpretors. Public Domain
+13:23	And there went out some from the camp of the Philistines to the place beyond Machmas.
 14:1	And when a certain day arrived, Jonathan the son of Saul said to the young man that bore his armour, Come, and let us go over to Messab of the Philistines that is on the other side yonder; but he told not his father.
 14:2	And Saul sat on the top of the hill under the pomegranate tree that is in Magdon, and there were with him about six hundred men.
 14:3	And Achia son of Achitob, the brother of Jochabed the son of Phinees, the son of Heli, was the priest of God in Selom wearing an ephod: and the people knew not that Jonathan was gone.
@@ -345,7 +345,7 @@
 14:49	And the sons of Saul were Jonathan, and Jessiu, and Melchisa: and these were the names of his two daughters, the name of the first-born Merob, and the name of the second Melchol.
 14:50	And the name of his wife was Achinoom, the daughter of Achimaa: and the name of his captain of the host was Abenner, the son of Ner, son of a kinsman of Saul.
 14:51	And Kis was the father of Saul, and Ner, the father of Abenner, was son of Jamin, son of Abiel.
-14:52	And the war was vehement against the Philistines all the days of Saul; and when Saul saw any mighty man, and any valiant man, then he took them to himself. Kings I < 14 > *14:4 Gr. tooth of a rock. †14:6 Heb. מצב 'garrison.' ‡14:8 Gr. do go over. §14:8 Gr. will be rolled down suddenly, etc. **14:11 Gr. say. ††14:12 Gr. say. ‡‡14:14 Gr. stroke. §§14:14 Gr. casters of stones. ***14:19 Gr. is speaking. †††14:21 Gr. yesterday and the third day. ‡‡‡14:23 Or, the war was dispersed. §§§14:24 The true reading seems to be οὐκ ἠρίστα. Tertullian quotes 'et tota terra non prandebat.' *14:25 Gr. of a swarm, etc. †14:26 Heb. הלך רבש 'the honey ran.' ‡14:29 E medio sustulit. עכר probably read as עבר. §14:38 Gr. corners. See Zech. 10. 4. **14:39 Gr. if he should answer or give sentence. ††14:40 Gr. become slaves, if proved guilty; but the LXX. might easily read לעבר as if לעבב. ‡‡14:41 Heb. חמיס scil. 'that I or Jonathan are guilty, then let the people be considered guiltless.' Public Domain
+14:52	And the war was vehement against the Philistines all the days of Saul; and when Saul saw any mighty man, and any valiant man, then he took them to himself.
 15:1	And Samuel said to Saul, The Lord sent me to anoint thee king over Israel: and now hear the voice of the Lord.
 15:2	Thus said the Lord of hosts, Now will I take vengeance for what Amalec did to Israel, when he met him in the way as he came up out of Egypt.
 15:3	And now go, and thou shalt smite Amalec and Hierim and all that belongs to him, and thou shalt not save anything of him alive, but thou shalt utterly destroy him: and thou shalt devote him and all his to destruction, and thou shalt spare nothing belonging to him; and thou shalt slay both man and woman, and infant and suckling, and calf and sheep, and camel and ass.
@@ -380,7 +380,7 @@
 15:32	And Samuel said, Bring me Agag the king of Amalec: and Agag came to him trembling; and Agag said, Is death thus bitter?
 15:33	And Samuel said to Agag, As thy sword has bereaved women of their children, so shall thy mother be made childless among women: and Samuel slew Agag before the Lord in Galgal.
 15:34	And Samuel departed to Armathaim, and Saul went up to his house at Gabaa.
-15:35	And Samuel did not see Saul again till the day of his death, for Samuel mourned after Saul, and the Lord repented that he had made Saul king over Israel. Kings I < 15 > *15:3 See v 8. †15:4 Gr. numbers. ‡15:4 Gr. of ranks. §15:5 Gr. brook. **15:8 This is strangely given as the rendering of החריס 'he destroyed.' ††15:9 Gr. good. ‡‡15:9 Gr. work. §§15:11 Gr. 'been comforted.' The word has been rendered the same way before. ***15:12 Heb. and Alex. Samuel. †††15:12 Heb. and Alex. Saul. ‡‡‡15:12 Lit. set up a hand. §§§15:13 Gr. to the Lord. *15:13 Gr. established. †15:14 Gr. voice. ‡15:17 Gr. staff of a tribe. A double rendering of שבט i. e. both staff and tribe. §15:27 Gr. doublet, or mantle. **15:29 Wide variation from the Heb. ††15:32 Or, 'If it be thus, bitter is death.' Public Domain
+15:35	And Samuel did not see Saul again till the day of his death, for Samuel mourned after Saul, and the Lord repented that he had made Saul king over Israel.
 16:1	And the Lord said to Samuel, How long dost thou mourn for Saul, whereas I have rejected him from reigning over Israel? Fill thy horn with oil, and come, I will send thee to Jessæ, to Bethleem; for I have seen among his sons a king for me.
 16:2	And Samuel said, How can I go? whereas Saul will hear of it, and slay me: and the Lord said, Take a heifer in thine hand and thou shalt say, I am come to sacrifice to the Lord.
 16:3	And thou shalt call Jessæ to the sacrifice, and I will make known to thee what thou shalt do; and thou shalt anoint him whom I shall mention to thee.
@@ -403,7 +403,7 @@
 16:20	And Jessæ took a homer of bread, and a bottle of wine, and one kid of the goats, and sent them by the hand of his son David to Saul.
 16:21	And David went in to Saul, and stood before him; and he loved him greatly; and he became his armour-bearer.
 16:22	And Saul sent to Jessæ, saying, Let David, I pray thee, stand before me, for he has found grace in my eyes.
-16:23	And it came to pass when the evil spirit was upon Saul, that David took his harp, and played with his hand: and Saul was refreshed, and it was well with him, and the evil spirit departed from him. Kings I < 16 > *16:4 Gr. is 'thy coming in peace.' †16:5 Gr. peace. ‡16:7 Or, face. §16:7 Gr. will not see. **16:9 Gr. in this one. ††16:11 Gr. Are thy sons come to an end? ‡‡16:11 Or, the youngest. §§16:12 Gr. goodly in the sight of the Lord. ***16:13 Gr. leapt upon. †††16:14 Gr. choked him. ‡‡‡16:17 Gr. man playing skilfully. §§§16:18 Gr. him understanding. Public Domain
+16:23	And it came to pass when the evil spirit was upon Saul, that David took his harp, and played with his hand: and Saul was refreshed, and it was well with him, and the evil spirit departed from him.
 17:1	And the Philistines gather their armies to battle, and gather themselves to Socchoth of Judæa, and encamp between Socchoth and Azeca Ephermen.
 17:2	And Saul and the men of Israel gather together, and they encamp in the valley, and set the battle in array against the Philistines.
 17:3	And the Philistines stand on the mountain on one side, and Israel stands on the mountain on the other side, and the valley was between them.
@@ -455,7 +455,7 @@
 17:51	And David ran, and stood upon him, and took his sword, and slew him, and cut off his head: and the Philistines saw that their champion was dead, and they fled.
 17:52	And the men of Israel and Juda arose, and shouted and pursued them as far as the entrance to Geth, and as far as the gate of Ascalon: and the slain men of the Philistines fell in the way of the gates, both to Geth, and to Accaron.
 17:53	And the men of Israel returned from pursuing after the Philistines, and they destroyed their camp.
-17:54	And David took the head of the Philistine, and brought it to Jerusalem; but he put his armour in his tent. Kings I < 17 > *17:1 Alex. Aphesdommin. †17:7 Gr. the spear. ‡17:8 Or, servants, עברי being read as if עברי. §17:11 See Appendix. which has verses 12-31 translated from the Alexandrine codex. These verses (below) are not found in the Vatican Codex. **17:13 Gr. name. ††17:14 Gr. is. ‡‡17:15 Gr. feeding. §§17:18 Lit. the ten cheeses of this milk. ***17:23 Gr. according to these words. †††17:29 Gr. is there not a word? ‡‡‡17:30 Lit. according to the word of the first. §§§17:31 Gr. behind Saul. *17:32 Gr. upon him. †17:35 Gr. it. ‡17:39 Gr. laboured. §17:40 Verse 41 is not in the Vatican codex. Alex. has the following. **17:42 Gr. with beauty of eyes. ††17:43 The following words in italics not in Alex. or Heb. ‡‡17:46 Gr. shut thee up. §§17:49 Verse 50 is not in the Vatican codex. Alex. has the following. ***17:52 Gr. arise. †††17:52 Alex. Gai. ‡‡‡17:52 Heb. שעריס Shaaraim. §§§17:53 Gr. declining from after. *17:53 Gr. trampled on. †17:54 Verses 55 to 58 are not in the Vatican codex. Alex. has the following. Public Domain
+17:54	And David took the head of the Philistine, and brought it to Jerusalem; but he put his armour in his tent.
 18:6	And there came out women in dances to meet David out of all the cities of Israel, with timbrels, and with rejoicing, and with cymbals.
 18:7	And the women began the strain, and said, Saul has smitten his thousands, and David his ten thousands.
 18:8	And it seemed evil in the eyes of Saul concerning this matter, and he said, To David they have given ten thousands, and to me they have given thousands.
@@ -473,7 +473,7 @@
 18:26	And the servants of Saul report these words to David, and David was well pleased to become the son-in-law to the king.
 18:27	And David arose, and went, he and his men, and smote among the Philistines a hundred men: and he brought their foreskins, and he becomes the king's son-in-law, and Saul gives him Melchol his daughter to wife.
 18:28	And Saul saw that the Lord was with David, and that all Israel loved him.
-18:29	And he was yet more afraid of David. Kings I < 18 > *18:8 From this point to the end of v 11. is read from Alex. †18:16 vv 17-19 are not in the Vatican codex. They are here read from Alex. Public Domain
+18:29	And he was yet more afraid of David.
 19:1	And Saul spoke to Jonathan his son, and to all his servants, to slay David.
 19:2	And Jonathan, Saul's son, loved David much: and Jonathan told David, saying, Saul seeks to kill thee: take heed to thyself therefore to-morrow morning, and hide thyself, and dwell in secret.
 19:3	And I will go forth, and stand near my father in the field where thou shalt be, and I will speak concerning thee to my father; and I will see what his answer may be, and I will tell thee.
@@ -497,7 +497,7 @@
 19:21	And it was told Saul, and he sent other messengers, and they also prophesied: and Saul sent again a third set of messengers, and they also prophesied.
 19:22	And Saul was very angry, and went himself also to Armathaim, and he comes as far as the well of the threshing-floor that is in Sephi; and he asked and said, Where are Samuel and David? and they said, Behold, in Navath in Rama.
 19:23	And he went thence to Navath in Rama: and there came the Spirit of God upon him also, and he went on prophesying till he came to Navath in Rama.
-19:24	And he took off his clothes, and prophesied before them; and lay down naked all that day and all that night: therefore they said, Is Saul also among the prophets? Kings I < 19 > *19:2 Gr. chose, q. d. dilexit. †19:6 Gr. if he shall die. ‡19:8 Lit. war added to be. §19:9 Gr. of God. **19:9 Gr. sleeping. Heb. sitting, perhaps ישך read for ישב. ††19:10 Gr. to strike the spear into David. ‡‡19:11 Gr. his wife sent to David. §§19:13 Heb. teraphim, probably such images as were put on monuments. ***19:13 כבר liver, has evidently been read here for כביר a quilt, or perhaps a pillow. Public Domain
+19:24	And he took off his clothes, and prophesied before them; and lay down naked all that day and all that night: therefore they said, Is Saul also among the prophets?
 20:1	And David fled from Navath in Rama, and comes into the presence of Jonathan; and he said, What have I done, and what is my fault, and wherein have I sinned before thy father, that he seeks my life?
 20:2	And Jonathan said to him, Far be it from thee: thou shalt not die: behold, my father will not do any thing great or small without discovering it to me; and why should my father hide this matter from me? this thing is not so.
 20:3	And David answered Jonathan, and said, Thy father knows surely that I have found grace in thy sight, and he said, Let not Jonathan know this, lest he refuse his consent: but as the Lord lives and thy soul lives, as I said, the space is filled up between me and death.
@@ -539,7 +539,7 @@
 20:39	And the boy knew nothing, only Jonathan and David knew.
 20:40	And Jonathan gave his weapons to his boy, and said to his boy, Go, enter into the city.
 20:41	And when the lad went in, then David arose from the argab, and fell upon his face, and did obeisance to him three times, and they kissed each other, and wept for each other, for a great while.
-20:42	And Jonathan said to David, Go in peace, and as we have both sworn in the name of the Lord, saying, The Lord shall be witness between me and thee, and between my seed and thy seed for ever—even so let it be. Kings I < 20 > *20:2 Gr. and will not uncover my ear. †20:6 Or, notice me as present or absent. ‡20:6 Gr. sacrifice of days. Hebraism. §20:7 Gr. peace to thy servant. **20:12 Heb. השליח the third day. ††20:14 Gr. I yet being alive. ‡‡20:15 Gr. The meaning of the Heb. is here greatly obscured. §§20:19 Gr. act thrice. ***20:19 A corruption of the Heb. ezel. †††20:20 Gr. with. ‡‡‡20:20 The Heb. has been turned into a proper name. §§§20:24 Or, moon. *20:25 Gr. once and once. †20:29 Gr. given a charge for me. ‡20:30 Lit. deserting in a military sense. §20:31 Gr. all the days that. **20:31 Gr. is a son of death. ††20:32 Gr. does he die. ‡‡20:41 Gr. See v. 19. Public Domain
+20:42	And Jonathan said to David, Go in peace, and as we have both sworn in the name of the Lord, saying, The Lord shall be witness between me and thee, and between my seed and thy seed for ever—even so let it be.
 21:1	And David arose and departed, and Jonathan went into the city.
 21:2	And David comes to Nomba to Abimelech the priest: and Abimelech was amazed at meeting him, and said to him, Why art thou alone, and nobody with thee?
 21:3	And David said to the priest, The king gave me a command to-day, and said to me, Let no one know the matter on which I send thee, and concerning which I have charged thee: and I have charged my servants to be in the place that is called, The faithfulness of God, phellani maemoni.
@@ -555,7 +555,7 @@
 21:13	And David laid up the words in his heart, and was greatly afraid of Anchus king of Geth.
 21:14	And he changed his appearance before him, and feigned himself a false character in that day; and drummed upon the doors of the city, and used extravagant gestures with his hands, and fell against the doors of the gate, and his spittle ran down upon his beard.
 21:15	And Anchus said to his servants, Lo! ye see the man is mad: why have ye brought him in to me?
-21:16	Am I in want of madmen, that ye have brought him in to me to play the madman? he shall not come into the house. Kings I < 21 > *21:3 This is another instance of double translation, מקוצ suggesting probably both the idea of place and faithfulness. †21:3 Phellani maemoni, a corruption of פלכי אלמבי. ‡21:8 The word Νεεσσαρὰν is another repitition. Heb. בעצר. §21:9 Gr. taken. **21:10 Alex. + behind the ephod (or shoulder-piece) —so the Heb. ††21:13 Gr. put. ‡‡21:15 Gr. or man epileptic. Public Domain
+21:16	Am I in want of madmen, that ye have brought him in to me to play the madman? he shall not come into the house.
 22:1	And David departed thence, and escaped; and he comes to the cave of Odollam, and his brethren hear, and the house of his father, and they go down to him there.
 22:2	And there gathered to him every one that was in distress, and every one that was in debt, and every one that was troubled in mind; and he was a leader over them, and there were with him about four hundred men.
 22:3	And David departed thence to Massephath of Moab, and said to the king of Moab, Let, I pray thee, my father and my mother be with thee, until I know what God will do to me.
@@ -578,7 +578,7 @@
 22:20	And one son of Abimelech son of Achitob escapes, and his name was Abiathar, and he fled after David.
 22:21	And Abiathar told David that Saul had slain all the priests of the Lord.
 22:22	And David said to Abiathar, I knew it in that day, that Doec the Syrian would surely tell Saul: I am guilty of the death of the house of thy father.
-22:23	Dwell with me; fear not, for wherever I shall seek a place of safety for my life, I will also seek a place for thy life, for thou art safely guarded while with me. Kings I < 22 > *22:4 Gr. the face of the king. †22:8 Gr. labours. ‡22:9 Gr. answers. §22:17 Gr. flees. **22:18 Alex. a linen ephod. ††22:22 Gr. souls or lives. Public Domain
+22:23	Dwell with me; fear not, for wherever I shall seek a place of safety for my life, I will also seek a place for thy life, for thou art safely guarded while with me.
 23:1	And it was told David, saying, Behold, the Philistines war in Keila, and they rob, they trample on the threshing-floors.
 23:2	And David enquired of the Lord, saying, Shall I go and smite these Philistines? And the Lord said, Go, and thou shalt smite these Philistines, and shalt save Keila.
 23:3	And the men of David said to him, Behold, we are afraid here in Judea; and how shall it be if we go to Keila? shall we go after the spoils of the Philistines?
@@ -605,7 +605,7 @@
 23:25	And Saul and his men went to seek him: and they brought word to David, and he went down to the rock that was in the wilderness of Maon: and Saul heard, and followed after David to the wilderness of Maon.
 23:26	And Saul and his men go on one side of the mountain, and David and his men are on the other side of the mountain: and David was hiding himself to escape from Saul: and Saul and his men encamped against David and his men, in order to take them.
 23:27	And there came a messenger to Saul, saying, Haste thee, and come hither, for the Philistines have invaded the land.
-23:28	So Saul returned from following after David, and went to meet the Philistines: therefore that place was called The divided Rock. Kings I < 23 > *23:9 Gr. is not silent concerning. †23:11 i. e. besieged. ‡23:11 Verse 12 is here supplied by Alex. §23:15 The Hebrew הוש has here been read as if חוש. Public Domain
+23:28	So Saul returned from following after David, and went to meet the Philistines: therefore that place was called The divided Rock.
 24:1	And David rose up from thence, and dwelt in the narrow passes of Engaddi.
 24:2	And it came to pass when Saul returned from pursuing after the Philistines, that it was reported to him, saying, David is in the wilderness of Engaddi.
 24:3	And he took with him three thousand men, chosen out of all Israel, and went to seek David and his men in front of Saddæem.
@@ -628,7 +628,7 @@
 24:20	And if any one should find his enemy in distress, and should send him forth in a good way, then the Lord will reward him good, as thou hast done this day.
 24:21	And now, behold, I know that thou shalt surely reign, and the kingdom of Israel shall be established in thy hand.
 24:22	Now then swear to me by the Lord, that thou wilt not destroy my seed after me, that thou wilt not blot out my name from the house of my father.
-24:23	So David swore to Saul: and Saul departed to his place, and David and his men went up to the strong-hold of Messera. Kings I < 24 > *24:5 Gr. took away. †24:9 Gr. stooped. ‡24:12 Gr. bindest my soul. §24:14 Gr. is said. **24:23 Gr. narrow Messera. Public Domain
+24:23	So David swore to Saul: and Saul departed to his place, and David and his men went up to the strong-hold of Messera.
 25:1	And Samuel died, and all Israel assembled, and bewailed him, and they bury him in his house in Armathaim: and David arose, and went down to the wilderness of Maon.
 25:2	And there was a man in Maon, and his flocks were in Carmel, and he was a very great man; and he had three thousand sheep, and a thousand she-goats: and he happened to be shearing his flock in Carmel.
 25:3	And the man's name was Nabal, and his wife's name was Abigaia: and his wife was of good understanding and very beautiful in person: but the man was harsh and evil in his doings, and the man was churlish.
@@ -672,7 +672,7 @@
 25:41	And she arose, and did reverence with her face to the earth, and said, Behold, thy servant is for an handmaid to wash the feet of thy servants.
 25:42	And Abigaia arose, and mounted her ass, and five damsels followed her: and she went after the servants of David, and became his wife.
 25:43	And David took Achinaam out of Jezrael, and they were both his wives.
-25:44	And Saul gave Melchol his daughter, David's wife, to Phalti the son of Amis who was of Romma. Kings I < 25 > *25:1 Heb. Rama. Alex. Rama. †25:1 Gr. assemble and bewail. ‡25:1 Alex. Paran. §25:2 Lit. 3,000 flocks; as we say in English, 3,000 troops, meaning men formed into troops. **25:5 Gr. concerning peace. ††25:6 Gr. in health. ‡‡25:7 Gr. for thee. §§25:11 Gr. slaying. ***25:11 Gr. them that shear my sheep. †††25:12 Gr. to their way. ‡‡‡25:13 Alex. and Heb. + 'and they girded on every man his sword, and David also girded on his sword.' §§§25:24 Heb. and Alex. + and she fell. *25:25 Heb. and Alex. + 'even Nabal'. †25:26 Gr. saving thy hand for thyself. ‡25:27 Gr. blessing. §25:35 Gr. face. **25:36 Gr. upon him. ††25:38 Gr. there were about ten days, etc. ‡‡25:39 Heb. and Alex. insert 'that Nabal was dead. §§25:39 Or, from the hand of wicked men. ***25:44 Heb. and Alex. Laish and Lais. †††25:44 Heb. and Alex. Gallim and Galli. Public Domain
+25:44	And Saul gave Melchol his daughter, David's wife, to Phalti the son of Amis who was of Romma.
 26:1	And the Ziphites come out of the dry country to Saul to the hill, saying, Behold, David hides himself with us in the hill Echela, opposite Jessemon.
 26:2	And Saul arose, and went down to the wilderness of Ziph, and with him went three thousand men chosen out of Israel, to seek David in the wilderness of Ziph.
 26:3	And Saul encamped in the hill of Echela in front of Jessemon, by the way, and David dwelt in the wilderness: and David saw that Saul came after him into the wilderness.
@@ -697,7 +697,7 @@
 26:22	And David answered and said, Behold, the spear of the king: let one of the servants come over and take it.
 26:23	And the Lord shall recompense each according to his righteousness and his truth, since the Lord delivered thee this day into my hands, and I would not lift my hand against the Lord's anointed.
 26:24	And, behold, as thy life has been precious this very day in my eyes, so let my life be precious before the Lord, and may he protect me, and deliver me out of all affliction.
-26:25	And Saul said to David, Blessed be thou, my son; and thou shalt surely do valiantly, and surely prevail. And David went on his way, and Saul returned to his place. Kings I < 26 > *26:3 Gr. comes. †26:8 Gr. double the stroke to him. ‡26:11 Gr. καθ᾿ ἑαυτούς. q. d. chez nous. §26:14 Heb. + to the king. Alex. 'me to the king.' **26:16 Gr. sons of slaughter. ††26:20 Gr. the face of the Lord. ‡‡26:24 Gr. magnified. §§26:24 Gr. magnified. ***26:24 Gr. shall deliver. Public Domain
+26:25	And Saul said to David, Blessed be thou, my son; and thou shalt surely do valiantly, and surely prevail. And David went on his way, and Saul returned to his place.
 27:1	And David said in his heart, Now shall I be one day delivered for death into the hands of Saul; and there is no good thing for me unless I should escape into the land of the Philistines, and Saul should cease from seeking me through every coast of Israel: so I shall escape out of his hand.
 27:2	So David arose, and the six hundred men that were with him, and he went to Anchus, son of Ammach, king of Geth.
 27:3	And David dwelt with Anchus, he and his men, each with his family; and David and both his wives, Achinaam the Jezraelitess, and Abigaia the wife of Nabal the Carmelite.
@@ -709,7 +709,7 @@
 27:9	And he smote the land, and saved neither man nor woman alive; and they took flocks, and herds, and asses, and camels, and raiment; and they returned and came to Anchus.
 27:10	And Anchus said to David, On whom have ye made an attack to-day? And David said to Anchus, On the south of Judea, and on the south of Jesmega, and on the south of the Kenezite.
 27:11	And I have not saved man or woman alive to bring them to Geth, saying, Lest they carry a report to Geth against us, saying, These things David does. And this was his manner all the days that David dwelt in the country of the Philistines.
-27:12	So David had the full confidence of Anchus, who said, He is thoroughly disgraced among his people in Israel, and he shall be my servant for ever. Kings I < 27 > *27:1 Gr. into. †27:5 Gr. city reigned over. ‡27:8 Th LXX have rendered מעולס ... שוה of old to Shur, by ἀπὸ Γελαμψοὺρ. §27:12 Gr. saying. Public Domain
+27:12	So David had the full confidence of Anchus, who said, He is thoroughly disgraced among his people in Israel, and he shall be my servant for ever.
 28:1	And it came to pass in those days that the Philistines gathered themselves together with their armies to go out to fight with Israel; and Anchus said to David, Know surely, that thou shalt go forth to battle with me, thou, and thy men.
 28:2	And David said to Anchus, Thus now thou shalt know what thy servant will do. And Anchus said to David, So will I make thee captain of my body-guard continually.
 28:3	And Samuel died, and all Israel lamented for him, and they bury him in his city, in Armathaim. And Saul had removed those who had in them divining spirits, and the wizards, out of the land.
@@ -734,7 +734,7 @@
 28:22	And now hearken, I pray thee, to the voice of thine handmaid, and I will set before thee a morsel of bread, and eat, and thou shalt be strengthened, for thou wilt be going on thy way.
 28:23	But he would not eat; so his servants and the woman constrained him, and he hearkened to their voice, and rose up from the earth, and sat upon a bench.
 28:24	And the woman had a fat heifer in the house; and she hasted and slew it; and she took meal and kneaded it, and baked unleavened cakes.
-28:25	And she brought the meat before Saul, and before his servants; and they ate, and rose up, and departed that night. Kings I < 28 > *28:1 Gr. thou shalt know surely. †28:9 Or, ventriloquists. ‡28:10 Gr. if injury. §28:15 Gr. has hearkened. **28:17 Gr. my hand. ††28:20 Gr. hasted and fell standing or at his full length; as the Hebrew. ‡‡28:20 Gr. ate. §§28:21 Lit. hasted. q. d. trepidavit. ***28:21 i. e. obeyed. Public Domain
+28:25	And she brought the meat before Saul, and before his servants; and they ate, and rose up, and departed that night.
 29:1	And the Philistines gather all their armies to Aphec, and Israel encamped in Aendor, which is in Jezrael.
 29:2	And the lords of the Philistines went on by hundreds and thousands, and David and his men went on in the rear with Anchus.
 29:3	And the lords of the Philistines said, Who are these that pass by? And Anchus said to the captains of the Philistines, Is not this David the servant of Saul king of Israel? he has been with us some time, even this second year, and I have not found any fault in him from the day that he attached himself to me even until this day.
@@ -745,7 +745,7 @@
 29:8	And David said to Anchus, What have I done to thee? and what hast thou found in thy servant from the first day that I was before thee even until this day, that I should not come and war against the enemies of the lord my king?
 29:9	And Anchus answered David, I know that thou art good in my eyes, but the lords of the Philistines say, He shall not come with us to the war.
 29:10	Now then rise up early in the morning, thou and the servants of thy lord that are come with thee, and go to the place where I appointed you, and entertain no evil thought in thy heart, for thou art good in my sight: and rise early for your journey when it is light, and depart.
-29:11	So David arose early, he and his men, to depart and guard the land of the Philistines: and the Philistines went up to Jezrael to battle. Kings I < 29 > *29:2 Gr. to or at. †29:3 The word עכר is here translated; as in Gen. 14. 13. ‡29:3 Gr. to or days. §29:4 Or, to or a plotter against the camp. **29:5 Gr. to or began to celebrate or gave the precedence. ††29:8 Gr. to or warring, or having warred. ‡‡29:9 Heb. and Alex. + an angel of God. §§29:10 Gr. and let there be light upon you. Public Domain
+29:11	So David arose early, he and his men, to depart and guard the land of the Philistines: and the Philistines went up to Jezrael to battle.
 30:1	And it came to pass when David and his men had entered Sekelac on the third day, that Amalec had made an incursion upon the south, and upon Sekelac, and smitten Sekelac, and burnt it with fire.
 30:2	And as to the women and all things that were in it, great and small, they slew neither man nor woman, but carried them captives, and went on their way.
 30:3	And David and his men came into the city, and, behold, it was burnt with fire; and their wives, and their sons, and their daughters, were carried captive.
@@ -777,7 +777,7 @@
 30:28a	and to those in Geth, and to those in Cimath, and to those in Saphec, and to those in Themath,
 30:29	and to those in Carmel, and to those in the cities of Jeremeel, and to those in the cities of the Kenezite;
 30:30	and to those in Jerimuth, and to those in Bersabee, and to those in Nombe,
-30:31	and to those in Chebron, and to all the places which David and his men had passed through. Kings I < 30 > *30:7 Alex. and Heb. + 'And Abiathar brought the ephod to David.' †30:8 The Greek is borrowed from the Hebrew. ‡30:11 Gr. give. §30:12 Gr. staid or established in him. **30:19 See Num. 31. 49; Josh. 23. 14; 3 Kings 8. 56. ††30:21 Gr. in. ‡‡30:24 Gr. an inferior thing. §§30:26 Heb. and Alex. 'Lo! a blessing from you.' etc. ***30:27 Heb. and Alex. 'Bethel.' Public Domain
+30:31	and to those in Chebron, and to all the places which David and his men had passed through.
 31:1	And the Philistines fought with Israel: and the men of Israel fled from before the Philistines, and they fall down wounded in the mountain of Gelbue.
 31:2	And the Philistines press closely on Saul and his sons, and the Philistines smite Jonathan, and Aminadab, and Melchisa son of Saul.
 31:3	And the battle prevails against Saul, and the shooters with arrows, even the archers find him, and he was wounded under the ribs.
@@ -790,4 +790,4 @@
 31:10	And they set up his armour at the temple of Astarte, and they fastened his body on the wall of Bæthsam.
 31:11	And the inhabitants of Jabis Galaad hear what the Philistines did to Saul.
 31:12	And they rose up, even every man of might, and marched all night, and took the body of Saul and the body of Jonathan his son from the wall of Bæthsam; and they bring them to Jabis, and burn them there.
-31:13	And they take their bones, and bury them in the field that is in Jabis, and fast seven days. Kings I < 31 > *31:3 Lit. in the hypochondria. †31:9 Comp. reads, ἀποκεφαλίζουσιν. so in Heb. Public Domain
+31:13	And they take their bones, and bury them in the field that is in Jabis, and fast seven days.

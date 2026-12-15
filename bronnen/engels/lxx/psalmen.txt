@@ -4,7 +4,7 @@
 1:3	And he shall be as a tree planted by the brooks of waters, which shall yield its fruit in its season, and its leaf shall not fall off; and whatsoever he shall do shall be prospered.
 1:4	Not so the ungodly;—not so: but rather as the chaff which the wind scatters away from the face of the earth.
 1:5	Therefore the ungodly shall not rise in judgment, nor sinners in the counsel of the just.
-1:6	For the Lord knows the way of the righteous; but the way of the ungodly shall perish. Psalms < 1 > *1:1 Gr. pestilent. †1:2 Gr. will. ‡1:4 Or, dust or down. Public Domain
+1:6	For the Lord knows the way of the righteous; but the way of the ungodly shall perish.
 2:1	Wherefore did the heathen rage, and the nations imagine vain things?
 2:2	The kings of the earth stood up, and the rulers gathered themselves together, against the Lord, and against his Christ;
 2:3	saying, Let us break through their bonds, and cast away their yoke from us.
@@ -16,7 +16,7 @@
 2:9	Thou shalt rule them with a rod of iron; thou shalt dash them in pieces as a potter's vessel.
 2:10	Now therefore understand, ye kings: be instructed, all ye that judge the earth.
 2:11	Serve the Lord with fear, and rejoice in him with trembling.
-2:12	Accept correction, lest at any time the Lord be angry, and ye should perish from the righteous way: whensoever his wrath shall be suddenly kindled, blessed are all they that trust in him. Psalms < 2 > ✡2:1 Acts 4. 25. ✡2:7 Acts 13. 33; Heb. 1. 5. *2:9 Gr. tend them as a shepherd. Rev. 2. 27. †2:12 Note. - This rendering or a similar one the Jews maintain. Public Domain
+2:12	Accept correction, lest at any time the Lord be angry, and ye should perish from the righteous way: whensoever his wrath shall be suddenly kindled, blessed are all they that trust in him.
 3:1	A Psalm of David, when he fled from the presence of his son Abessalom.
 3:2	O Lord, why are they that afflict me multiplied? many rise up against me.
 3:3	Many say concerning my soul, There is no deliverance for him in his God. Pause.
@@ -25,7 +25,7 @@
 3:6	I lay down and slept; I awaked; for the Lord will help me.
 3:7	I will not be afraid of ten thousands of people, who beset me round about.
 3:8	Arise, Lord; deliver me, my God: for thou hast smitten all who were without cause mine enemies; thou hast broken the teeth of sinners.
-3:9	Deliverance is the Lord's, and thy blessing is upon thy people. Psalms < 3 > *3:3 The word Διάψαλμα (Selah) has been rendered Pause, as most intelligible to the English reader. Public Domain
+3:9	Deliverance is the Lord's, and thy blessing is upon thy people.
 4:1	For the end, a Song of David among the Psalms.
 4:2	When I called upon him, the God of my righteousness heard me: thou hast made room for me in tribulation; pity me, and hearken to my prayer.
 4:3	O ye sons of men, how long will ye be slow of heart? wherefore do ye love vanity, and seek falsehood? Pause.
@@ -34,7 +34,7 @@
 4:6	Offer the sacrifice of righteousness, and trust in the Lord.
 4:7	Many say, Who will shew us good things? the light of thy countenance, O Lord, has been manifested towards us.
 4:8	Thou hast put gladness into my heart: they have been satisfied with the fruit of their corn and wine and oil.
-4:9	I will both lie down in peace and sleep: for thou, Lord, only hast caused me to dwell securely. Psalms < 4 > *4:3 Lit. heavy of heart. ✡4:5 Eph. 4. 26. †4:9 Or, at the same time. Public Domain
+4:9	I will both lie down in peace and sleep: for thou, Lord, only hast caused me to dwell securely.
 5:1	For the end, a Psalm of David, concerning her that inherits.
 5:2	Hearken to my words, O Lord, attend to my cry.
 5:3	Attend to the voice of my supplication, my King, and my God: for to thee, O Lord, will I pray.
@@ -47,7 +47,7 @@
 5:10	For there is no truth in their mouth; their heart is vain; their throat is an open sepulchre; with their tongues they have used deceit.
 5:11	Judge them, O God; let them fail of their counsels: cast them out according to the abundance of their ungodliness; for they have provoked thee, O Lord.
 5:12	But let all that trust on thee be glad in thee: they shall exult for ever, and thou shalt dwell among them; and all that love thy name shall rejoice in thee.
-5:13	For thou, Lord, shalt bless the righteous: thou hast compassed us as with a shield of favour. Psalms < 5 > *5:2 Lit. understand. ✡5:10 Rom. 3. 13. †5:11 Gr. fall from, or, by reason of. ‡5:13 Lit. crowned. Public Domain
+5:13	For thou, Lord, shalt bless the righteous: thou hast compassed us as with a shield of favour.
 6:1	For the end, a Psalm of David among the Hymns for the eighth.
 6:2	O Lord, rebuke me not in thy wrath, neither chasten me in thine anger.
 6:3	Pity me, O Lord; for I am weak: heal me, O Lord; for my bones are vexed.
@@ -58,7 +58,7 @@
 6:8	Mine eye is troubled because of my wrath; I am worn out because of all my enemies.
 6:9	Depart from me, all ye that work iniquity; for the Lord has heard the voice of my weeping.
 6:10	The Lord has hearkened to my petition; the Lord has accepted my prayer.
-6:11	Let all mine enemies be put to shame and sore troubled: let them be turned back and grievously put to shame speedily. Psalms < 6 > *6:7 Gr. I have laboured. Public Domain
+6:11	Let all mine enemies be put to shame and sore troubled: let them be turned back and grievously put to shame speedily.
 7:1	A Psalm of David, which he sang to the Lord because of the words of Chusi the Benjamite.
 7:2	O Lord my God, in thee have I trusted: save me from all them that persecute me, and deliver me.
 7:3	Lest at any time the enemy seize my soul as a lion, while there is none to ransom, nor to save.
@@ -76,7 +76,7 @@
 7:15	Behold, he has travailed with unrighteousness, he has conceived trouble, and brought forth iniquity.
 7:16	He has opened a pit, and dug it up, and he shall fall into the ditch which he has made.
 7:17	His trouble shall return on his own head, and his unrighteousness shall come down on his own crown.
-7:18	I will give thanks to the Lord according to his righteousness; I will sing to the name of the Lord most high. Psalms < 7 > *7:1 Lit. son of Jemini. †7:7 Heb. 'because of mine enemies.' ‡7:14 See Heb. perhaps 'persecuting ones.' Public Domain
+7:18	I will give thanks to the Lord according to his righteousness; I will sing to the name of the Lord most high.
 8:1	For the end, concerning the wine-presses, a Psalm of David.
 8:2	O Lord, our Lord, how wonderful is thy name in all the earth! for thy magnificence is exalted above the heavens.
 8:3	Out of the mouth of babes and sucklings hast thou perfected praise, because of thine enemies; that thou mightest put down the enemy and avenger.
@@ -86,7 +86,7 @@
 8:7	and thou hast set him over the works of thy hands: thou hast put all things under his feet:
 8:8	sheep and all oxen, yea, and the cattle of the field;
 8:9	the birds of the sky, and the fish of the sea, the creatures passing through the paths of the sea.
-8:10	O Lord our Lord, how wonderful is thy name in all the earth! Psalms < 8 > ✡8:3 Mat. 21. 16. ✡8:5 Heb. 2. 6-9. *8:8 Gr. cows. Public Domain
+8:10	O Lord our Lord, how wonderful is thy name in all the earth!
 9:1	For the end, a Psalm of David, concerning the secrets of the Son.
 9:2	I will give thanks to thee, O Lord, with my whole heart; I will recount all thy wonderful works.
 9:3	I will be glad and exult in thee: I will sing to thy name, O thou Most High.
@@ -125,14 +125,14 @@
 9:36	Break thou the arm of the sinner and wicked man: his sin shall be sought for, and shall not be found.
 9:37	The Lord shall reign for ever, even for ever and ever: ye Gentiles shall perish out of his land.
 9:38	The Lord has heard the desire of the poor: thine ear has inclined to the preparation of their heart;
-9:39	to plead for the orphan and afflicted, that man may no more boast upon the earth. Psalms < 9 > *9:22 Note.—Here begins a change of numbers as compared with the Heb. which continues to Ps. 146, this psalm having no number, and the eleventh being called the tenth. The following verses 22-39 are numbered 1-18 in the original text. †9:23 Gr. inflamed, as in a fever. ‡9:25 Or, anger. §9:26 Gr. profaned. ✡9:27 Rom. 8. 14. **9:29 Gr. look. Public Domain
+9:39	to plead for the orphan and afflicted, that man may no more boast upon the earth.
 10:1	For the end, a Psalm of David. In the Lord I have put my trust: how will ye say to my soul, Flee to the mountains as a sparrow?
 10:2	For behold the sinners have bent their bow, they have prepared their arrows for the quiver, to shoot privily at the upright in heart.
 10:3	For they have pulled down what thou didst frame, but what has the righteous done?
 10:4	The Lord is in his holy temple, as for the Lord, his throne is in heaven: his eyes look upon the poor, his eyelids try the sons of men.
 10:5	The Lord tries the righteous and the ungodly: and he that loves unrighteousness hates his own soul.
 10:6	He shall rain upon sinners snares, fire, and brimstone, and a stormy blast shall be the portion of their cup.
-10:7	For the Lord is righteous, and loves righteousness; his face beholds uprightness. Psalms < 10 > *10:2 Gr. in dark moon, or little moonlight, q. d. luce malignâ. †10:7 Gr. righteousnesses. Public Domain
+10:7	For the Lord is righteous, and loves righteousness; his face beholds uprightness.
 11:1	For the end, a Psalm of David, upon the eighth.
 11:2	Save me, O Lord; for the godly man has failed; for truth is diminished from among the children of men.
 11:3	Every one has spoken vanity to his neighbour: their lips are deceitful, they have spoken with a double heart.
@@ -141,25 +141,25 @@
 11:6	Because of the misery of the poor, and because of the sighing of the needy, now will I arise, saith the Lord, I will set them in safety; I will speak to them thereof openly.
 11:7	The oracles of the Lord are pure oracles; as silver tried in the fire, proved in a furnace of earth, purified seven times.
 11:8	Thou, O Lord, shalt keep us, and shalt preserve us, from this generation, and for ever.
-11:9	The ungodly walk around: according to thy greatness thou hast greatly exalted the sons of men. Psalms < 11 > *11:2 Gr. truths are become rare. †11:7 Gr. the earth. Public Domain
+11:9	The ungodly walk around: according to thy greatness thou hast greatly exalted the sons of men.
 12:1	For the end, a Psalm of David.
 12:2	How long, O Lord, wilt thou forget me? for ever? how long wilt thou turn away thy face from me?
 12:3	How long shall I take counsel in my soul, having sorrows in my heart daily? how long shall my enemy be exalted over me?
 12:4	Look on me, hearken to me, O Lord my God: lighten mine eyes, lest I sleep in death;
 12:5	lest at any time mine enemy say, I have prevailed against him: my persecutors will exult if ever I should be moved.
-12:6	But I have hoped in thy mercy; my heart shall exult in thy salvation. I will sing to the Lord who has dealt bountifully with me, and I will sing psalms to the name of the Lord most high. Psalms < 12 > Public Domain
+12:6	But I have hoped in thy mercy; my heart shall exult in thy salvation. I will sing to the Lord who has dealt bountifully with me, and I will sing psalms to the name of the Lord most high.
 13:1	For the end, a Psalm of David. The fool has said in his heart, There is no God. They have corrupted themselves, and become abominable in their devices; there is none that does goodness, there is not even so much as one.
 13:2	The Lord looked down from heaven upon the sons of men, to see if there were any that understood, or sought after God.
 13:3	They are all gone out of the way, they are together become good for nothing, there is none that does good, no not one. Their throat is an open sepulchre; with their tongues they have used deceit; the poison of asps is under their lips: whose mouth is full of cursing and bitterness; their feet are swift to shed blood: destruction and misery are in their ways; and the way of peace they have not known: there is no fear of God before their eyes.
 13:4	Will not all the workers of iniquity know, who eat up my people as they would eat bread? they have not called upon the Lord.
 13:5	There were they alarmed with fear, where there was no fear; for God is in the righteous generation.
 13:6	Ye have shamed the counsel of the poor, because the Lord is his hope.
-13:7	Who will bring the salvation of Israel out of Sion? when the Lord brings back the captivity of his people, let Jacob exult, and Israel be glad. Psalms < 13 > Public Domain
+13:7	Who will bring the salvation of Israel out of Sion? when the Lord brings back the captivity of his people, let Jacob exult, and Israel be glad.
 14:1	A Psalm of David. O Lord, who shall sojourn in thy tabernacle? and who shall dwell in thy holy mountain?
 14:2	He that walks blameless, and works righteousness, who speaks truth in his heart.
 14:3	Who has not spoken craftily with his tongue, neither has done evil to his neighbour, nor taken up a reproach against them that dwelt nearest to him.
 14:4	In his sight an evil-worker is set at nought, but he honours them that fear the Lord. He swears to his neighbour, and disappoints him not.
-14:5	He has not lent his money on usury, and has not received bribes against the innocent. He that does these things shall never be moved. Psalms < 14 > *14:5 Gr. given. Public Domain
+14:5	He has not lent his money on usury, and has not received bribes against the innocent. He that does these things shall never be moved.
 15:1	A writing of David. Keep me, O Lord; for I have hoped in thee.
 15:2	I said to the Lord, Thou art my Lord; for thou hast no need of my goodness.
 15:3	On behalf of the saints that are in his land, he has magnified all his pleasure in them.
@@ -170,7 +170,7 @@
 15:8	I foresaw the Lord always before my face; for he is on my right hand, that I should not be moved.
 15:9	Therefore my heart rejoiced and my tongue exulted; moreover also my flesh shall rest in hope:
 15:10	because thou wilt not leave my soul in hell, neither wilt thou suffer thine Holy One to see corruption.
-15:11	Thou hast made known to me the ways of life; thou wilt fill me with joy with thy countenance: at thy right hand there are delights for ever. Psalms < 15 > *15:2 Gr. good deeds, or things. †15:7 Possibly, during the night. q. d. as long as night lasted. Public Domain
+15:11	Thou hast made known to me the ways of life; thou wilt fill me with joy with thy countenance: at thy right hand there are delights for ever.
 16:1	A Prayer of David. Hearken, O Lord of my righteousness, attend to my petition; give ear to my prayer not uttered with deceitful lips.
 16:2	Let my judgment come forth from thy presence; let mine eyes behold righteousness.
 16:3	Thou hast proved mine heart; thou hast visited me by night; thou hast tried me as with fire, and unrighteousness has not been found in me: I am purposed that my mouth shall not speak amiss.
@@ -185,7 +185,7 @@
 16:12	They laid wait for me as a lion ready for prey, and like a lion's whelp dwelling in secret places.
 16:13	Arise, O Lord, prevent them, and cast them down: deliver my soul from the ungodly: draw thy sword,
 16:14	because of the enemies of thine hand: O Lord, destroy them from the earth; scatter them in their life, though their belly has been filled with thy hidden treasures: they have been satisfied with uncleanness, and have left the remnant of their possessions to their babes.
-16:15	But I shall appear in righteousness before thy face: I shall be satisfied when thy glory appears. Psalms < 16 > *16:1 Or, to my righteous plea, etc. †16:4 Lit. I have observed hard ways. ‡16:14 Alex. children. Public Domain
+16:15	But I shall appear in righteousness before thy face: I shall be satisfied when thy glory appears.
 17:1	For the end, a Psalm of David the servant of the Lord; the words which he spoke to the Lord, even the words of this Song, in the day in which the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul: and he said:
 17:2	I will love thee, O Lord, my strength.
 17:3	The Lord is my firm support, and my refuge, and my deliverer; my God is my helper, I will hope in him; he is my defender, and the horn of my salvation, and my helper.
@@ -236,7 +236,7 @@
 17:48	It is God that avenges me, and has subdued the nations under me;
 17:49	my deliverer from angry enemies: thou shalt set me on high above them that rise up against me: thou shalt deliver me from the unrighteous man.
 17:50	Therefore will I confess to thee, O Lord, among the Gentiles, and sing to thy name.
-17:51	God magnifies the deliverances of his king; and deals mercifully with David his anointed, and his seed, for ever. Psalms < 17 > *17:36 Gr. the protection of. †17:45 Or, feigned obedience. ‡17:49 Or, out of the way of. Public Domain
+17:51	God magnifies the deliverances of his king; and deals mercifully with David his anointed, and his seed, for ever.
 18:1	For the end, a Psalm of David.
 18:2	The heavens declare the glory of God; and the firmament proclaims the work of his hands.
 18:3	Day to day utters speech, and night to night proclaims knowledge.
@@ -251,7 +251,7 @@
 18:12	For thy servant keeps to them: in the keeping of them there is great reward.
 18:13	Who will understand his transgressions? purge thou me from my secret sins.
 18:14	And spare thy servant the attack of strangers: if they do not gain the dominion over me, then shall I be blameless, and I shall be clear from great sin.
-18:15	So shall the sayings of my mouth, and the meditation of my heart, be pleasing continually before thee, O Lord my helper, and my redeemer. Psalms < 18 > *18:3 Gr. eructat. †18:4 Gr. of which. ✡18:5 Rom. 10. 18. ‡18:7 Gr. meeting. §18:8 Gr. spotless. Public Domain
+18:15	So shall the sayings of my mouth, and the meditation of my heart, be pleasing continually before thee, O Lord my helper, and my redeemer.
 19:1	For the end, a Psalm of David.
 19:2	The Lord hear thee in the day of trouble; the name of the God of Jacob defend thee.
 19:3	Send thee help from the sanctuary, and aid thee out of Sion.
@@ -261,7 +261,7 @@
 19:7	Now I know that the Lord has saved his Christ: he shall hear him from his holy heaven: the salvation of his right hand is mighty.
 19:8	Some glory in chariots, and some in horses: but we will glory in the name of the Lord our God.
 19:9	They are overthrown and fallen: but we are risen, and have been set upright.
-19:10	O Lord, save the king: and hear us in whatever day we call upon thee. Psalms < 19 > *19:4 Or, meat offering. †19:8 Gr. be magnified. Public Domain
+19:10	O Lord, save the king: and hear us in whatever day we call upon thee.
 20:1	For the end, a Psalm of David.
 20:2	O Lord, the king shall rejoice in thy strength; and in thy salvation he shall greatly exult.
 20:3	Thou hast granted him the desire of his soul, and hast not withheld from him the request of his lips. Pause.
@@ -275,7 +275,7 @@
 20:11	Thou shalt destroy their fruit from the earth, and their seed from among the sons of men.
 20:12	For they intended evils against thee; they imagined a device which they shall by no means be able to perform.
 20:13	For thou shalt make them turn their back in thy latter end, thou wilt prepare their face.
-20:14	Be thou exalted, O Lord, in thy strength: we will sing and praise thy mighty acts. Psalms < 20 > Public Domain
+20:14	Be thou exalted, O Lord, in thy strength: we will sing and praise thy mighty acts.
 21:1	For the end, concerning the morning aid, a Psalm of David.
 21:2	O God, my God, attend to me: why hast thou forsaken me? the account of my transgressions is far from my salvation.
 21:3	O my God, I will cry to thee by day, but thou wilt not hear: and by night, and it shall not be accounted for folly to me.
@@ -307,13 +307,13 @@
 21:29	For the kingdom is the Lord's; and he is the governor of the nations.
 21:30	All the fat ones of the earth have eaten and worshipped: all that go down to the earth shall fall down before him: my soul also lives to him.
 21:31	And my seed shall serve him: the generation that is coming shall be reported to the Lord.
-21:32	And they shall report his righteousness to the people that shall be born, whom the Lord has made. Psalms < 21 > ✡21:2 Mat. 27. 46. *21:13 Gr. calves. ✡21:19 Mat. 27. 35. †21:22 See Hebrew. Public Domain
+21:32	And they shall report his righteousness to the people that shall be born, whom the Lord has made.
 22:1	A Psalm of David. The Lord tends me as a shepherd, and I shall want nothing.
 22:2	In a place of green grass, there he has made me dwell: he has nourished me by the water of rest.
 22:3	He has restored my soul: he has guided me into the paths of righteousness, for his name's sake.
 22:4	Yea, even if I should walk in the midst of the shadow of death, I will not be afraid of evils: for thou art with me; thy rod and thy staff, these have comforted me.
 22:5	Thou hast prepared a table before me in presence of them that afflict me: thou hast thoroughly anointed my head with oil; and thy cup cheers me like the best wine.
-22:6	Thy mercy also shall follow me all the days of my life: and my dwelling shall be in the house of the Lord for a very long time. Psalms < 22 > Public Domain
+22:6	Thy mercy also shall follow me all the days of my life: and my dwelling shall be in the house of the Lord for a very long time.
 23:1	A Psalm for David on the first day of the week. The earth is the Lord's and the fulness thereof; the world, and all that dwell in it.
 23:2	He has founded it upon the seas, and prepared it upon the rivers.
 23:3	Who shall go up to the mountain of the Lord, and who shall stand in his holy place?
@@ -323,7 +323,7 @@
 23:7	Lift up your gates, ye princes, and be ye lifted up, ye everlasting doors; and the king of glory shall come in.
 23:8	Who is this king of glory? the Lord strong and mighty, the Lord mighty in battle.
 23:9	Lift up your gates, ye princes; and be ye lift up, ye everlasting doors; and the king of glory shall come in.
-23:10	Who is this king of glory? The Lord of hosts, he is this king of glory. Psalms < 23 > *23:4 Or, against. Public Domain
+23:10	Who is this king of glory? The Lord of hosts, he is this king of glory.
 24:1	A Psalm of David. To thee, O Lord, have I lifted up my soul.
 24:2	O my God, I have trusted in thee: let me not be confounded, neither let mine enemies laugh me to scorn.
 24:3	For none of them that wait on thee shall in any wise be ashamed: let them be ashamed that transgress without cause.
@@ -345,7 +345,7 @@
 24:19	Look upon mine enemies; for they have been multiplied; and they have hated me with unjust hatred.
 24:20	Keep my soul, and deliver me: let me not be ashamed; for I have hoped in thee.
 24:21	The harmless and upright joined themselves to me: for I waited for thee, O Lord.
-24:22	Deliver Israel, O God, out of all his afflictions. Psalms < 24 > *24:8 sc. as a law-giver. †24:14 Or, 'it,' sc. what has just been stated. Public Domain
+24:22	Deliver Israel, O God, out of all his afflictions.
 25:1	A Psalm of David. Judge me, O Lord; for I have walked in my innocence: and hoping in the Lord I shall not be moved.
 25:2	Prove me, O Lord, and try me; purify as with fire my reins and my heart.
 25:3	For thy mercy is before mine eyes: and I am well pleased with thy truth.
@@ -357,7 +357,7 @@
 25:9	Destroy not my soul together with the ungodly, nor my life with bloody men:
 25:10	in whose hands are iniquities, and their right hand is filled with bribes.
 25:11	But I have walked in my innocence: redeem me, and have mercy upon me.
-25:12	My foot stands in an even place: in the congregations will I bless thee, O Lord. Psalms < 25 > *25:6 Gr. innocent things. †25:12 Gr. in evenness or uprightness. Public Domain
+25:12	My foot stands in an even place: in the congregations will I bless thee, O Lord.
 26:1	A Psalm of David, before he was anointed. The Lord is my light and my Saviour; whom shall I fear? the Lord is the defender of my life; of whom shall I be afraid?
 26:2	When evil-doers drew nigh against me to eat up my flesh, my persecutors and mine enemies, they fainted and fell.
 26:3	Though an army should set itself in array against me, my heart shall not be afraid: though war should rise up against me, in this am I confident.
@@ -371,7 +371,7 @@
 26:11	Teach me, O Lord, in thy way, and guide me in a right path, because of mine enemies.
 26:12	Deliver me not over to the desire of them that afflict me; for unjust witnesses have risen up against me, and injustice has lied within herself.
 26:13	I believe that I shall see the goodness of the Lord in the land of the living.
-26:14	Wait on the Lord: be of good courage, and let thy heart be strengthened: yea, wait on the Lord. Psalms < 26 > *26:6 Gr. shouting. †26:6 Or, and play on a psaltery. ‡26:13 Gr. good things. Public Domain
+26:14	Wait on the Lord: be of good courage, and let thy heart be strengthened: yea, wait on the Lord.
 27:1	A Psalm of David. To thee, O Lord, have I cried; my God, be not silent toward me: lest thou be silent toward me, and so I should be likened to them that go down to the pit.
 27:2	Hearken to the voice of my supplication, when I pray to thee, when I lift up my hands toward thy holy temple.
 27:3	Draw not away my soul with sinners, and destroy me not with the workers of iniquity, who speak peace with their neighbours, but evils are in their hearts.
@@ -380,7 +380,7 @@
 27:6	Blessed be the Lord, for he has hearkened to the voice of my petition.
 27:7	The Lord is my helper and my defender; my heart has hoped in him, and I am helped: my flesh has revived, and willingly will I give praise to him.
 27:8	The Lord is the strength of his people, and the saving defender of his anointed.
-27:9	Save thy people, and bless thine inheritance: and take care of them, and lift them up for ever. Psalms < 27 > *27:7 Or, confess to him. †27:8 Gr. defender of the salvation of. Public Domain
+27:9	Save thy people, and bless thine inheritance: and take care of them, and lift them up for ever.
 28:1	A Psalm of David on the occasion of the solemn assembly of the Tabernacle. Bring to the Lord, ye sons of God, bring to the Lord young rams; bring to the Lord glory and honour.
 28:2	Bring to the Lord glory, due to his name; worship the Lord in his holy court.
 28:3	The voice of the Lord is upon the waters: the God of glory has thundered: the Lord is upon many waters.
@@ -391,7 +391,7 @@
 28:8	A voice of the Lord who shakes the wilderness; the Lord will shake the wilderness of Cades.
 28:9	The voice of the Lord strengthens the hinds, and will uncover the thickets: and in his temple every one speaks of his glory.
 28:10	The Lord will dwell on the waterflood: and the Lord will sit a king for ever.
-28:11	The Lord will give strength to his people; the Lord will bless his people with peace. Psalms < 28 > *28:9 Gr. participle. Public Domain
+28:11	The Lord will give strength to his people; the Lord will bless his people with peace.
 29:1	For the end, a Psalm and Song at the dedication of the house of David.
 29:2	I will exalt thee, O Lord; for thou hast lifted me up, and not caused mine enemies to rejoice over me.
 29:3	O Lord my God, I cried to thee, and thou didst heal me.
@@ -404,7 +404,7 @@
 29:10	What profit is there in my blood, when I go down to destruction? Shall the dust give praise to thee? or shall it declare thy truth?
 29:11	The Lord heard, and had compassion upon me; the Lord is become my helper.
 29:12	Thou hast turned my mourning into joy for me: thou hast rent off my sackcloth, and girded me with gladness;
-29:13	that my glory may sing praise to thee, and I may not be pierced with sorrow. O Lord my God, I will give thanks to thee for ever. Psalms < 29 > *29:1 Gr. of a song. Public Domain
+29:13	that my glory may sing praise to thee, and I may not be pierced with sorrow. O Lord my God, I will give thanks to thee for ever.
 30:1	For the end, a Psalm of David, an utterance of extreme fear.
 30:2	O Lord, I have hoped in thee; let me never be ashamed: deliver me in thy righteousness and rescue me.
 30:3	Incline thine ear to me; make haste to rescue me: be thou to me for a protecting God, and for a house of refuge to save me.
@@ -429,7 +429,7 @@
 30:22	Blessed be the Lord: for he has magnified his mercy in a fortified city.
 30:23	But I said in my extreme fear, I am cast out from the sight of thine eyes: therefore thou didst hearken, O Lord, to the voice of my supplication when I cried to thee.
 30:24	Love the Lord, all ye his saints: for the Lord seeks for truth, and renders a reward to them that deal very proudly.
-30:25	Be of good courage, and let your heart be strengthened, all ye that hope in the Lord. Psalms < 30 > *30:1 Gr. ecstasy. See title. Public Domain
+30:25	Be of good courage, and let your heart be strengthened, all ye that hope in the Lord.
 31:1	A Psalm of instruction by David. Blessed are they whose transgressions are forgiven, and whose sins are covered.
 31:2	Blessed is the man to whom the Lord will not impute sin, and in whose mouth there is no guile.
 31:3	Because I kept silence, my bones waxed old, from my crying all the day.
@@ -440,7 +440,7 @@
 31:8	I will instruct thee and guide thee in this way wherein thou shalt go: I will fix mine eyes upon thee.
 31:9	Be ye not as horse and mule, which have no understanding: but thou must constrain their jaws with bit and curb, lest they should come nigh to thee.
 31:10	Many are the scourges of the sinner: but him that hopes in the Lord mercy shall compass about.
-31:11	Be glad in the Lord, and exult, ye righteous: and glory, all ye that are upright in heart. Psalms < 31 > *31:1 Gr. for or, of. ✡31:1 Rom. 4. 7,8. †31:4 See Heb. ‡31:9 See Alex. ἄγξεις. Public Domain
+31:11	Be glad in the Lord, and exult, ye righteous: and glory, all ye that are upright in heart.
 32:1	A Psalm of David. Rejoice in the Lord, ye righteous; praise becomes the upright.
 32:2	Praise the Lord on the harp; play to him on a psaltery of ten strings.
 32:3	Sing to him a new song; play skilfully with a loud noise.
@@ -462,7 +462,7 @@
 32:19	to deliver their souls from death, and to keep them alive in famine.
 32:20	Our soul waits on the Lord; for he is our helper and defender.
 32:21	For our heart shall rejoice in him, and we have hoped in his holy name.
-32:22	Let thy mercy, O Lord, be upon us, according as we have hoped in thee. Psalms < 32 > *32:2 Rather, 'confess' or give thanks to.' †32:4 Rather, Gr. in or with faithfulness. ‡32:15 Perhaps 'individually.' Vulg. sigillatim. Public Domain
+32:22	Let thy mercy, O Lord, be upon us, according as we have hoped in thee.
 33:1	A Psalm of David, when he changed his countenance before Abimelech; and he let him go, and he departed.
 33:2	I will bless the Lord at all times: his praise shall be continually in my mouth.
 33:3	My soul shall boast herself in the Lord: let the meek hear, and rejoice.
@@ -485,7 +485,7 @@
 33:20	Many are the afflictions of the righteous: but out of them all the Lord will deliver them.
 33:21	He keeps all their bones: not one of them shall be broken.
 33:22	The death of sinners is evil: and they that hate righteousness will go wrong.
-33:23	The Lord will redeem the souls of his servants: and none of those that hope in him shall go wrong. Psalms < 33 > *33:3 Gr. be praised. †33:5 Lit. neighbourhoods. ✡33:13 1 Pet. 3. 10-13. ‡33:19 Gr. the broken in heart. Public Domain
+33:23	The Lord will redeem the souls of his servants: and none of those that hope in him shall go wrong.
 34:1	A Psalm of David. Judge thou, O Lord, them that injure me, fight against them that fight against me.
 34:2	Take hold of shield and buckler, and arise for my help.
 34:3	Bring forth a sword, and stop the way against them that persecute me: say to my soul, I am thy salvation.
@@ -513,7 +513,7 @@
 34:25	Let them not say in their hearts, Aha, aha, it is pleasing to our soul: neither let them say, We have devoured him.
 34:26	Let them be confounded and ashamed together that rejoice at my afflictions: let them be clothed with shame and confusion that speak great swelling words against me.
 34:27	Let them that rejoice in my righteousness exult and be glad: and let them say continually, The Lord be magnified, who desire the peace of his servant.
-34:28	And my tongue shall meditate on thy righteousness, and on thy praise all the day. Psalms < 34 > *34:15 The Gr. is repeated, by a Hebraism. †34:15 See Acts 2. 37. Public Domain
+34:28	And my tongue shall meditate on thy righteousness, and on thy praise all the day.
 35:1	For the end, by David the servant of the Lord.
 35:2	The transgressor, that he may sin, says within himself, that there is no fear of God before his eyes.
 35:3	For he has dealt craftily before him, to discover his iniquity and hate it.
@@ -526,7 +526,7 @@
 35:10	For with thee is the fountain of life: in thy light we shall see light.
 35:11	Extend thy mercy to them that know thee; and thy righteousness to the upright in heart.
 35:12	Let not the foot of pride come against me, and let not the hand of sinners move me.
-35:13	There have all the workers of iniquity fallen: they are cast out, and shall not be able to stand. Psalms < 35 > ✡35:2 Rom. 3. 18. *35:3 q. d. with regard to the discovering. †35:7 Or, vast mountains. ‡35:9 Gr. intoxicated. Public Domain
+35:13	There have all the workers of iniquity fallen: they are cast out, and shall not be able to stand.
 36:1	A Psalm of David. Fret not thyself because of evil-doers, neither be envious of them that do iniquity.
 36:2	For they shall soon be withered as the grass, and shall soon fall away as the green herbs.
 36:3	Hope in the Lord, and do good; and dwell on the land, and thou shalt be fed with the wealth of it.
@@ -566,7 +566,7 @@
 36:37	Maintain innocence, and behold uprightness: for there is a remnant to the peaceable man.
 36:38	But the transgressors shall be utterly destroyed together: the remnants of the ungodly shall be utterly destroyed.
 36:39	But the salvation of the righteous is of the Lord; and he is their defender in the time of affliction.
-36:40	And the Lord shall help them, and deliver them: and he shall rescue them from sinners, and save them, because they have hoped in him. Psalms < 36 > *36:26 Gr. for a blessing. †36:28 Or, cleared in judgement. ‡36:31 Gr. be tripped up, or supplanted. Public Domain
+36:40	And the Lord shall help them, and deliver them: and he shall rescue them from sinners, and save them, because they have hoped in him.
 37:1	A Psalm of David for remembrance concerning the Sabbath-day.
 37:2	O Lord, rebuke me not in thy wrath, neither chasten me in thine anger.
 37:3	For thy weapons are fixed in me, and thou hast pressed thy hand heavily upon me.
@@ -589,7 +589,7 @@
 37:20	But mine enemies live, and are mightier than I: and they that hate me unjustly are multiplied.
 37:21	They that reward evil for good slandered me; because I followed righteousness.
 37:22	Forsake me not, O Lord my God: depart not from me.
-37:23	Draw nigh to my help, O Lord of my salvation. Psalms < 37 > *37:18 Gr. scourges. Public Domain
+37:23	Draw nigh to my help, O Lord of my salvation.
 38:1	For the end, a Song of David, to Idithun.
 38:2	I said, I will take heed to my ways, that I sin not with my tongue: I set a guard on my mouth, while the sinner stood in my presence.
 38:3	I was dumb, and humbled myself, and kept silence from good words; and my grief was renewed.
@@ -603,7 +603,7 @@
 38:11	Remove thy scourges from me: I have fainted by reason of the strength of thine hand.
 38:12	Thou chastenest man with rebukes for iniquity, and thou makest his life to consume away like a spider's web: nay, every man is disquieted in vain. Pause.
 38:13	O Lord, hearken to my prayer and my supplication: attend to my tears: be not silent, for I am a sojourner in the land, and a stranger, as all my fathers were.
-38:14	Spare me, that I may be refreshed, before I depart, and be no more. Psalms < 38 > *38:6 Alex. a span long. †38:7 Gr. image. ‡38:10 Gr. made dumb. Public Domain
+38:14	Spare me, that I may be refreshed, before I depart, and be no more.
 39:1	For the end, a Psalm of David.
 39:2	I waited patiently for the Lord; and he attended to me, and hearkened to my supplication.
 39:3	And he brought me up out of a pit of misery, and from miry clay: and he set my feet on a rock, and ordered my goings aright.
@@ -621,7 +621,7 @@
 39:15	Let those that seek my soul, to destroy it, be ashamed and confounded together; let those that wish me evil be turned backward and put to shame.
 39:16	Let those that say to me, Aha, aha, quickly receive shame for their reward.
 39:17	Let all those that seek thee, O Lord, exult and rejoice in thee; and let them that love thy salvation say continually, The Lord be magnified.
-39:18	But I am poor and needy; the Lord will take care of me; thou art my helper, and my defender, O my God, delay not. Psalms < 39 > ✡39:7 Heb. 10. 5,6. *39:8 Or, am come. Public Domain
+39:18	But I am poor and needy; the Lord will take care of me; thou art my helper, and my defender, O my God, delay not.
 40:1	For the end, a Psalm of David.
 40:2	Blessed is the man who thinks on the poor and needy: the Lord shall deliver him in an evil day.
 40:3	May the Lord preserve him and keep him alive, and bless him on the earth, and not deliver him into the hands of his enemy.
@@ -635,7 +635,7 @@
 40:11	But thou, O Lord, have compassion upon me, and raise me up, and I shall requite them.
 40:12	By this I know that thou hast delighted in me, because mine enemy shall not rejoice over me.
 40:13	But thou didst help me because of mine innocence, and hast established me before thee for ever.
-40:14	Blessed be the Lord God of Israel from everlasting, and to everlasting. So be it, so be it. Psalms < 40 > ✡40:10 John 13. 18. Public Domain
+40:14	Blessed be the Lord God of Israel from everlasting, and to everlasting. So be it, so be it.
 41:1	For the end, a Psalm for instruction, for the sons of Core.
 41:2	As the hart earnestly desires the fountains of water, so my soul earnestly longs for thee, O God.
 41:3	My soul has thirsted for the living God: when shall I come and appear before God?
@@ -647,12 +647,12 @@
 41:9	By day the Lord will command his mercy, and manifest it by night: with me is prayer to the God of my life.
 41:10	I will say to God, Thou art my helper; why hast thou forgotten me? wherefore do I go sad of countenance, while the enemy oppresses me?
 41:11	While my bones were breaking, they that afflicted me reproached me; while they said to me daily, Where is thy God?
-41:12	Wherefore art thou very sad, O my soul? and wherefore dost thou trouble me? hope in God; for I will give thanks to him; he is the health of my countenance, and my God. Psalms < 41 > *41:5 See Appendix. †41:9 Heb. and Alex. his song shall be, etc. Public Domain
+41:12	Wherefore art thou very sad, O my soul? and wherefore dost thou trouble me? hope in God; for I will give thanks to him; he is the health of my countenance, and my God.
 42:1	A Psalm of David. Judge me, O God, and plead my cause, against an ungodly nation: deliver me from the unjust and crafty man.
 42:2	For thou, O God, art my strength: wherefore hast thou cast me off? and why do I go sad of countenance, while the enemy oppresses me?
 42:3	Send forth thy light and thy truth: they have led me, and brought me to thy holy mountain, and to thy tabernacles.
 42:4	And I will go in to the altar of God, to God who gladdens my youth: I will give thanks to thee on the harp, O God, my God.
-42:5	Wherefore art thou very sad, O my soul? and wherefore dost thou trouble me? Hope in God; for I will give thanks to him, who is the health of my countenance, and my God. Psalms < 42 > Public Domain
+42:5	Wherefore art thou very sad, O my soul? and wherefore dost thou trouble me? Hope in God; for I will give thanks to him, who is the health of my countenance, and my God.
 43:1	For the end, a Psalm for instruction, for the sons of Core.
 43:2	O God, we have heard with our ears, our fathers have told us, the work which thou wroughtest in their days, in the days of old.
 43:3	Thine hand utterly destroyed the heathen, and thou didst plant them: thou didst afflict the nations, and cast them out.
@@ -679,7 +679,7 @@
 43:24	Awake, wherefore sleepest thou, O Lord? arise, and do not cast us off for ever.
 43:25	Wherefore turnest thou thy face away, and forgettest our poverty and our affliction?
 43:26	For our soul has been brought down to the dust; our belly has cleaved to the earth.
-43:27	Arise, O Lord, help us, and redeem us for thy name's sake. Psalms < 43 > *43:1 Gr. understanding. †43:9 Gr. will be praised etc. See Ps. 106. ✡43:23 Rom. 8. 36. Public Domain
+43:27	Arise, O Lord, help us, and redeem us for thy name's sake.
 44:1	For the end, for alternate strains by the sons of Core; for instruction, a Song concerning the beloved.
 44:2	My heart has uttered a good matter: I declare my works to the king: my tongue is the pen of a quick writer.
 44:3	Thou art more beautiful than the sons of men: grace has been shed forth on thy lips: therefore God has blessed thee for ever.
@@ -697,7 +697,7 @@
 44:15	in embroidered clothing: virgins shall be brought to the king after her: her fellows shall be brought to thee.
 44:16	They shall be brought with gladness and exultation: they shall be led into the king's temple.
 44:17	Instead of thy fathers children are born to thee: thou shalt make them princes over all the earth.
-44:18	They shall make mention of thy name from generation to generation: therefore shall the nations give thanks to thee for ever, even for ever and ever. Psalms < 44 > *44:1 See also Ps. 68; 79, titles; q. d. repeated, see Hebrew. †44:2 Lit. eructavit. ✡44:7 Heb. 1. 8-10. ‡44:13 Gr. face. §44:14 Alex. ἔσωθεν, within, so Heb. **44:18 Gr. to the age of the age. Public Domain
+44:18	They shall make mention of thy name from generation to generation: therefore shall the nations give thanks to thee for ever, even for ever and ever.
 45:1	For the end, for the sons of Core; a Psalm concerning secret things.
 45:2	God is our refuge and strength, a help in the afflictions that have come heavily upon us.
 45:3	Therefore will we not fear when the earth is troubled, and the mountains are removed into the depths of the seas.
@@ -709,7 +709,7 @@
 45:9	Come, and behold the works of the Lord, what wonders he has achieved on the earth.
 45:10	Putting an end to wars as for the ends of the earth; he will crush the bow, and break in pieces the weapon, and burn the bucklers with fire.
 45:11	Be still, and know that I am God: I will be exalted among the nations, I will be exalted in the earth.
-45:12	The Lord of hosts is with us; the God of Jacob is our helper. Psalms < 45 > *45:6 Alex. and Heb. before, or, toward the morning. Public Domain
+45:12	The Lord of hosts is with us; the God of Jacob is our helper.
 46:1	For the end, a Psalm for the sons of Core.
 46:2	Clap your hands, all ye nations; shout to God with a voice of exultation.
 46:3	For the Lord most high is terrible; he is a great king over all the earth.
@@ -719,7 +719,7 @@
 46:7	Sing praises to our God, sing praises: sing praises to our King, sing praises.
 46:8	For God is king of all the earth: sing praises with understanding.
 46:9	God reigns over the nations: God sits upon the throne of his holiness.
-46:10	The rulers of the people are assembled with the God of Abraam: for God's mighty ones of the earth have been greatly exalted. Psalms < 46 > Public Domain
+46:10	The rulers of the people are assembled with the God of Abraam: for God's mighty ones of the earth have been greatly exalted.
 47:1	A Psalm of praise for the sons of Core on the second day of the week.
 47:2	Great is the Lord, and greatly to be praised in the city of our God, in his holy mountain.
 47:3	The city of the great King is well planted on the mountains of Sion, with the joy of the whole earth, on the sides of the north.
@@ -734,7 +734,7 @@
 47:12	Let mount Sion rejoice, let the daughters of Judæa exult, because of thy judgments, O Lord.
 47:13	Go round about Sion, and encompass her: tell ye her towers.
 47:14	Mark ye well her strength, and observe her palaces; that ye may tell the next generation.
-47:15	For this is our God for ever and ever: he will be our guide for evermore. Psalms < 47 > *47:1 A song. Public Domain
+47:15	For this is our God for ever and ever: he will be our guide for evermore.
 48:1	For the end, a Psalm for the sons of Core.
 48:2	Hear these words, all ye nations, hearken, all ye that dwell upon the earth:
 48:3	both the sons of mean men, and sons of great men; the rich and poor man together.
@@ -755,7 +755,7 @@
 48:18	For he shall take nothing when he dies; neither shall his glory descend with him.
 48:19	For his soul shall be blessed in his life: he shall give thanks to thee when thou dost well to him.
 48:20	Yet he shall go in to the generation of his fathers; he shall never see light.
-48:21	Man that is in honour, understands not: he is compared to the senseless cattle, and is like them. Psalms < 48 > *48:3 Gr. earth-born. †48:5 Gr. problem. ‡48:6 Gr. shall. §48:20 Gr. as far as. Public Domain
+48:21	Man that is in honour, understands not: he is compared to the senseless cattle, and is like them.
 49:1	A Psalm for Asaph. The God of gods, the Lord, has spoken, and called the earth from the rising of the sun to the going down thereof.
 49:2	Out of Sion comes the excellence of his beauty.
 49:3	God, our God, shall come manifestly, and shall not keep silence: a fire shall be kindled before him, and round about him there shall be a very great tempest.
@@ -778,7 +778,7 @@
 49:20	Thou didst sit and speak against thy brother, and didst scandalise thy mother's son.
 49:21	These things thou didst, and I kept silence: thou thoughtest wickedly that I should be like thee; but I will reprove thee, and set thine offences before thee.
 49:22	Now consider these things, ye that forget God, lest he rend you, and there be no deliverer.
-49:23	The sacrifice of praise will glorify me: and that is the way wherein I will shew to him the salvation of God. Psalms < 49 > *49:1 Or, of. ✡49:4 Heb. 10. 30. †49:18 See 1 Pe 4. 4. ‡49:19 From these words in Alex. to Ps. 79. 11, thirty psalms are wanting. §49:23 Gr. there. Public Domain
+49:23	The sacrifice of praise will glorify me: and that is the way wherein I will shew to him the salvation of God.
 50:1	For the end, a Psalm of David,
 50:2	when Nathan the prophet came to him, when he had gone in to Bersabee.
 50:3	Have mercy upon me, O God, according to thy great mercy; and according to the multitude of thy compassions blot out my transgression.
@@ -799,7 +799,7 @@
 50:18	For if thou desiredst sacrifice, I would have given it: thou wilt not take pleasure in whole-burnt-offerings.
 50:19	Sacrifice to God is a broken spirit: a broken and humbled heart God will not despise.
 50:20	Do good, O Lord, to Sion in thy good pleasure; and let the walls of Jerusalem be built.
-50:21	Then shalt thou be pleased with a sacrifice of righteousness, offering, and whole-burnt-sacrifices: then shall they offer calves upon thine altar. Psalms < 50 > *50:14 Gr. governing. †50:21 Properly, a heave or wave-offfering. Public Domain
+50:21	Then shalt thou be pleased with a sacrifice of righteousness, offering, and whole-burnt-sacrifices: then shall they offer calves upon thine altar.
 51:1	For the end, a Psalm of instruction by David,
 51:2	when Doec the Idumean came and told Saul, and said to him, David is gone to the house of Abimelech.
 51:3	Why dost thou, O mighty man, boast of iniquity in thy mischief? All the day
@@ -810,14 +810,14 @@
 51:8	And the righteous shall see, and fear, and shall laugh at him, and say,
 51:9	Behold the man who made not God his help; but trusted in the abundance of his wealth, and strengthened himself in his vanity.
 51:10	But I am as a fruitful olive in the house of God: I have trusted in the mercy of God for ever, even for evermore.
-51:11	I will give thanks to thee for ever, for thou hast done it: and I will wait on thy name; for it is good before thy saints. Psalms < 51 > *51:1 Gr. governing. Public Domain
+51:11	I will give thanks to thee for ever, for thou hast done it: and I will wait on thy name; for it is good before thy saints.
 52:1	For the end, a Psalm of David upon Maeleth, of instruction.
 52:2	The fool has said in his heart, There is no God. They have corrupted themselves, and become abominable in iniquities: there is none that does good.
 52:3	God looked down from heaven upon the sons of men, to see if there were any that understood, or sought after God.
 52:4	They have all gone out of the way, they are together become unprofitable; there is none that does good, there is not even one.
 52:5	Will none of the workers of iniquity know, who devour my people as they would eat bread? they have not called upon God. There were they greatly afraid, where there was no fear:
 52:6	for God has scattered the bones of the men-pleasers; they were ashamed, for God despised them.
-52:7	Who will bring the salvation of Israel out of Sion? When the Lord turns the captivity of his people, Jacob shall exult, and Israel shall be glad. Psalms < 52 > ✡52:4 Rom. 3. 10-12. Public Domain
+52:7	Who will bring the salvation of Israel out of Sion? When the Lord turns the captivity of his people, Jacob shall exult, and Israel shall be glad.
 53:1	For the end, among the Hymns of instruction by David,
 53:2	when the Ziphites came and said to Saul, Lo, is not David hid with us?
 53:3	Save me, O God, by thy name, and judge me by thy might.
@@ -826,7 +826,7 @@
 53:6	For lo! God assists me; and the Lord is the helper of my soul.
 53:7	He shall return evil to mine enemies; utterly destroy them in thy truth.
 53:8	I will willingly sacrifice to thee: I will give thanks to thy name, O Lord; for it is good.
-53:9	For thou hast delivered me out of all affliction, and mine eye has seen my desire upon mine enemies. Psalms < 53 > Public Domain
+53:9	For thou hast delivered me out of all affliction, and mine eye has seen my desire upon mine enemies.
 54:1	For the end, among Hymns of instruction by David.
 54:2	Hearken, O God, to my prayer; and disregard not my supplication.
 54:3	Attend to me, and hearken to me: I was grieved in my meditation, and troubled;
@@ -850,7 +850,7 @@
 54:21	He has reached forth his hand for retribution; they have profaned his covenant.
 54:22	They were scattered at the anger of his countenance, and his heart drew nigh them. His words were smoother than oil, yet are they darts.
 54:23	Cast thy care upon the Lord, and he shall sustain thee; he shall never suffer the righteous to be moved.
-54:24	But thou, O God, shalt bring them down to the pit of destruction; bloody and crafty men shall not live out half their days; but I will hope in thee, O Lord. Psalms < 54 > *54:11 Or, it, sc. iniquity. †54:20 Or, they have nothing to give in exchange, q. d. to redeem their souls. Compare Ps. 48. 7,8; Mark 8. 37. ‡54:22 Compare Heb. and A. V. ✡54:23 1 Pet. 5. 7. §54:23 Or, nourish. Public Domain
+54:24	But thou, O God, shalt bring them down to the pit of destruction; bloody and crafty men shall not live out half their days; but I will hope in thee, O Lord.
 55:1	For the end, concerning the people that were removed from the sanctuary, by David for a memorial, when the Philistines caught him in Geth.
 55:2	Have mercy upon me, O God; for man has trodden me down; all the day long he warring has afflicted me.
 55:3	Mine enemies have trodden me down all the day from the dawning of the day; for there are many warring against me.
@@ -864,7 +864,7 @@
 55:11	In God will I praise his word; in the Lord will I praise his saying.
 55:12	I have hoped in God; I will not be afraid of what man shall do to me.
 55:13	The vows of thy praise, O God, which I will pay, are upon me.
-55:14	For thou hast delivered my soul from death, and my feet from sliding, that I should be well-pleasing before God in the land of the living. Psalms < 55 > *55:1 Or, holy things. Public Domain
+55:14	For thou hast delivered my soul from death, and my feet from sliding, that I should be well-pleasing before God in the land of the living.
 56:1	For the end. Destroy not: by David, for a memorial, when he fled from the presence of Saul to the cave.
 56:2	Have mercy, upon me, O God, have mercy upon me: for my soul has trusted in thee: and in the shadow of thy wings will I hope, until the iniquity have passed away.
 56:3	I will cry to God most high; the God who has benefited me. Pause.
@@ -876,7 +876,7 @@
 56:9	Awake, my glory; awake, psaltery and harp: I will awake early.
 56:10	O Lord, I will give thanks to thee among the nations: I will sing to thee among the Gentiles.
 56:11	For thy mercy has been magnified even to the heavens, and thy truth to the clouds.
-56:12	Be thou exalted, O God, above the heavens; and thy glory above all the earth. Psalms < 56 > Public Domain
+56:12	Be thou exalted, O God, above the heavens; and thy glory above all the earth.
 57:1	For the end. Destroy not: by David, for a memorial.
 57:2	If ye do indeed speak righteousness, then do ye judge rightly, ye sons of men.
 57:3	For ye work iniquities in your hearts in the earth: your hands plot unrighteousness.
@@ -888,7 +888,7 @@
 57:9	They shall be destroyed as melted wax: the fire has fallen and they have not seen the sun.
 57:10	Before your thorns feel the white thorn, he shall swallow you up as living, as in his wrath.
 57:11	The righteous shall rejoice when he sees the vengeance of the ungodly: he shall wash his hands in the blood of the sinner.
-57:12	And a man shall say, Verily then there is a reward for the righteous: verily there is a God that judges them in the earth. Psalms < 57 > *57:6 Gr. poison. †57:12 Gr. fruit. Public Domain
+57:12	And a man shall say, Verily then there is a reward for the righteous: verily there is a God that judges them in the earth.
 58:1	For the end. Destroy not: by David for a memorial, when Saul sent, and watched his house to kill him.
 58:2	Deliver me from mine enemies, O God; and ransom me from those that rise up against me.
 58:3	Deliver me from the workers of iniquity, and save me from bloody men.
@@ -906,7 +906,7 @@
 58:15	They shall return at evening, and be hungry as a dog, and go round about the city.
 58:16	They shall be scattered hither and thither for meat; and if they be not satisfied, they shall even murmur.
 58:17	But I will sing to thy strength, and in the morning will I exult in thy mercy; for thou hast been my supporter, and my refuge in the day of mine affliction.
-58:18	Thou art my helper; to thee, my God, will I sing; thou art my supporter, O my God, and my mercy. Psalms < 58 > *58:12 some read λαοῦ 'people'. Public Domain
+58:18	Thou art my helper; to thee, my God, will I sing; thou art my supporter, O my God, and my mercy.
 59:1	For the end, for them that shall yet be changed; for an inscription by David for instruction,
 59:2	when he had burned Mesopotamia of Syria, and Syria Sobal, and Joab had returned and smitten in the valley of salt twelve thousand.
 59:3	O God, thou hast rejected and destroyed us; thou hast been angry, yet hast pitied us.
@@ -920,7 +920,7 @@
 59:11	Who will lead me into the fortified city? who will guide me as far as Idumea?
 59:12	Wilt not thou, O God, who hast cast us off? and wilt not thou, O God, go forth with our forces?
 59:13	Give us help from trouble: for vain is the deliverance of man.
-59:14	In God will we do valiantly; and he shall bring to nought them that harass us. Psalms < 59 > *59:9 Or, strengthening. †59:14 Gr. work power. Public Domain
+59:14	In God will we do valiantly; and he shall bring to nought them that harass us.
 60:1	For the end, among the Hymns of David.
 60:2	O God, hearken to my petition; attend to my prayer.
 60:3	From the ends of the earth have I cried to thee, when my heart was in trouble: thou liftedst me up on a rock, thou didst guide me:
@@ -929,7 +929,7 @@
 60:6	For thou, O God, hast heard my prayers; thou hast given an inheritance to them that fear thy name.
 60:7	Thou shalt add days to the days of the king; thou shalt lengthen his years to all generations.
 60:8	He shall endure for ever before God: which of them will seek out his mercy and truth?
-60:9	So will I sing to thy name for ever and ever, that I may daily perform my vows. Psalms < 60 > Public Domain
+60:9	So will I sing to thy name for ever and ever, that I may daily perform my vows.
 61:1	For the end, a Psalm of David for Idithun.
 61:2	Shall not my soul be subjected to God? for of him is my salvation.
 61:3	For he is my God and my Saviour; my helper, I shall not be moved very much.
@@ -942,7 +942,7 @@
 61:10	But the sons of men are vain; the sons of men are false, so as to be deceitful in the balances; they are all alike formed out of vanity.
 61:11	Trust not in unrighteousness, and lust not after robberies: if wealth should flow in, set not your heart upon it.
 61:12	God has spoken once, and I have heard these two things, that power is of God;
-61:13	and mercy is thine, O Lord; for thou wilt recompense every one according to his works. Psalms < 61 > *61:3 Or, any more. †61:8 Gr. on. ‡61:10 Gr. altogether. Public Domain
+61:13	and mercy is thine, O Lord; for thou wilt recompense every one according to his works.
 62:1	A Psalm of David, when he was in the wilderness of Idumea.
 62:2	O God, my God, I cry to thee early; my soul has thirsted for thee: how often has my flesh longed after thee, in a barren and trackless and dry land!
 62:3	Thus have I appeared before thee in the sanctuary, that I might see thy power and thy glory.
@@ -954,7 +954,7 @@
 62:9	My soul has kept very close behind thee: thy right hand has upheld me.
 62:10	But they vainly sought after my soul; they shall go into the lowest parts of the earth.
 62:11	They shall be delivered up to the power of the sword; they shall be portions for foxes.
-62:12	But the king shall rejoice in God; every one that swears by him shall be praised; for the mouth of them that speak unjust things has been stopped. Psalms < 62 > *62:4 Gr. lives. †62:7 Gr. if. See Acts 26. 23. ‡62:9 Gr. been glued. Public Domain
+62:12	But the king shall rejoice in God; every one that swears by him shall be praised; for the mouth of them that speak unjust things has been stopped.
 63:1	For the end, a Psalm of David.
 63:2	Hear my prayer, O God, when I make my petition to thee; deliver my soul from fear of the enemy.
 63:3	Thou hast sheltered me from the conspiracy of them that do wickedly; from the multitude of them that work iniquity;
@@ -965,7 +965,7 @@
 63:8	and God shall be exalted, their wounds were caused by the weapon of the foolish children,
 63:9	and their tongues have set him at nought, all that saw them were troubled;
 63:10	and every man was alarmed, and they related the works of God, and understood his deeds.
-63:11	The righteous shall rejoice in the Lord, and hope on him, and all the upright in heart shall be praised. Psalms < 63 > Public Domain
+63:11	The righteous shall rejoice in the Lord, and hope on him, and all the upright in heart shall be praised.
 64:1	For the end, a Psalm and Song of David.
 64:2	Praise becomes thee, O God, in Sion; and to thee shall the vow be performed.
 64:3	Hear my prayer; to thee all flesh shall come.
@@ -979,7 +979,7 @@
 64:11	Saturate her furrows, multiply her fruits; the crop springing up shall rejoice in its drops.
 64:12	Thou wilt bless the crown of the year because of thy goodness; and thy plains shall be filled with fatness.
 64:13	The mountains of the wilderness shall be enriched; and the hills shall gird themselves with joy.
-64:14	The rams of the flock are clothed with wool, and the valleys shall abound in corn; they shall cry aloud, yea they shall sing hymns. Psalms < 64 > *64:7 Gr. prepare. Public Domain
+64:14	The rams of the flock are clothed with wool, and the valleys shall abound in corn; they shall cry aloud, yea they shall sing hymns.
 65:1	For the end, a Song of a Psalm of resurrection. Shout unto God, all the earth.
 65:2	O sing praises to his name; give glory to his praise.
 65:3	Say unto God, How awful are thy works! through the greatness of thy power thine enemies shall lie to thee.
@@ -999,7 +999,7 @@
 65:17	I cried to him with my mouth, and exalted him with my tongue.
 65:18	If I have regarded iniquity in my heart, let not the Lord hearken to me.
 65:19	Therefore God has hearkened to me; he has attended to the voice of my prayer.
-65:20	Blessed be God, who has not turned away my prayer, nor his mercy from me. Psalms < 65 > *65:7 Or, has dominion for ever. Public Domain
+65:20	Blessed be God, who has not turned away my prayer, nor his mercy from me.
 66:1	For the end, a Psalm of David among the Hymns.
 66:2	God be merciful to us, and bless us; and cause his face to shine upon us. Pause.
 66:3	That men may know thy way on the earth, thy salvation among all nations.
@@ -1007,7 +1007,7 @@
 66:5	Let the nations rejoice and exult, for thou shalt judge the peoples in equity, and shalt guide the nations on the earth. Pause.
 66:6	Let the peoples, O God, give thanks to thee; let all the peoples give thanks to thee.
 66:7	The earth has yielded her fruit; let God, our God, bless us.
-66:8	Let God bless us; and let all the ends of the earth fear him. Psalms < 66 > Public Domain
+66:8	Let God bless us; and let all the ends of the earth fear him.
 67:1	For the end, a Psalm of a Song by David.
 67:2	Let God arise, and let his enemies be scattered; and let them that hate him flee from before him.
 67:3	As smoke vanishes, let them vanish: as wax melts before the fire, so let the sinners perish from before God.
@@ -1043,7 +1043,7 @@
 67:33	Sing to God, ye kingdoms of the earth; sing psalms to the Lord. Pause.
 67:34	Sing to God that rides on the heaven of heaven, eastward: lo, he will utter a mighty sound with his voice.
 67:35	Give ye glory to God: his excellency is over Israel, and his power is in the clouds.
-67:36	God is wonderful in his holy places, the God of Israel: he will give power and strength to his people: blessed be God. Psalms < 67 > *67:11 See the Hebrew. †67:14 Lit. greenness of gold. ‡67:16 Gr. curdled like cheese. §67:19 Gr. having gone up. **67:34 Gr. mounts, or, has mounted. ††67:36 Or, among his holy ones. Public Domain
+67:36	God is wonderful in his holy places, the God of Israel: he will give power and strength to his people: blessed be God.
 68:1	For the end, a Psalm of David, for alternate strains.
 68:2	Save me, O God; for the waters have come in to my soul.
 68:3	I am stuck fast in deep mire, and there is no standing: I am come in to the depths of the sea, and a storm has overwhelmed me.
@@ -1080,13 +1080,13 @@
 68:34	For the Lord hears the poor, and does not set at nought his fettered ones.
 68:35	Let the heavens and the earth praise him, the sea, and all things moving in them.
 68:36	For God will save Sion, and the cities of Judea shall be built; and men shall dwell there, and inherit it.
-68:37	And the seed of his servants shall possess it, and they that love his name shall dwell therein. Psalms < 68 > *68:1 See Ps. 44. title. †68:5 Or, paid for, or, made up for. ✡68:10 John 2. 17; Rom. 15. 3. ‡68:18 Or, son. ✡68:23 Rom. 11. 9,10. ✡68:26 Acts 1. 20. Public Domain
+68:37	And the seed of his servants shall possess it, and they that love his name shall dwell therein.
 69:1	For the end, by David for a remembrance, that the Lord may save me.
 69:2	Draw nigh, O God, to my help.
 69:3	Let them be ashamed and confounded that seek my soul: let them be turned backward and put to shame, that wish me evil.
 69:4	Let them that say to me, Aha, aha, be turned back and put to shame immediately.
 69:5	Let all that seek thee exult and be glad in thee: and let those that love thy salvation say continually, Let God be magnified.
-69:6	But I am poor and needy; O God, help me: thou art my helper and deliverer, O Lord, delay not. Psalms < 69 > Public Domain
+69:6	But I am poor and needy; O God, help me: thou art my helper and deliverer, O Lord, delay not.
 70:1	By David, a Psalm sung by the sons of Jonadab, and the first that were taken captive. O Lord, I have hoped in thee: let me never be put to shame.
 70:2	In thy righteousness deliver me and rescue me: incline thine ear to me, and save me.
 70:3	Be to me a protecting God, and a strong hold to save me: for thou art my fortress and my refuge.
@@ -1110,7 +1110,7 @@
 70:21	Thou didst multiply thy righteousness, and didst turn and comfort me, and broughtest me again out of the depths of the earth.
 70:22	I will also therefore give thanks to thee, O God, because of thy truth, on an instrument of psalmody: I will sing psalms to thee on the harp, O Holy One of Israel.
 70:23	My lips shall rejoice when I sing to thee; and my soul, which thou hast redeemed.
-70:24	Moreover also my tongue shall dwell all the day upon thy righteousness; when they shall be ashamed and confounded that seek my hurt. Psalms < 70 > *70:6 Gr. hymn singing. †70:24 Lit. meditate. Public Domain
+70:24	Moreover also my tongue shall dwell all the day upon thy righteousness; when they shall be ashamed and confounded that seek my hurt.
 71:1	For Solomon. O God, give thy judgment to the king, and thy righteousness to the king's son;
 71:2	that he may judge thy people with righteousness, and thy poor with judgment.
 71:3	Let the mountains and the hills raise peace to thy people:
@@ -1130,7 +1130,7 @@
 71:17	Let his name be blessed for ever: his name shall endure longer than the sun: and all the tribes of the earth shall be blessed in him: all nations shall call him blessed.
 71:18	Blessed is the Lord God of Israel, who alone does wonders.
 71:19	And blessed is his glorious name for ever, even for ever and ever: and all the earth shall be filled with his glory. So be it, so be it.
-71:20	The hymns of David the son of Jessæ are ended. Psalms < 71 > *71:17 Gr. before. Public Domain
+71:20	The hymns of David the son of Jessæ are ended.
 72:1	A Psalm for Asaph. How good is God to Israel, to the upright in heart!
 72:2	But my feet were almost overthrown; my goings very nearly slipped.
 72:3	For I was jealous of the transgressors, beholding the tranquillity of sinners.
@@ -1158,7 +1158,7 @@
 72:25	For what have I in heaven but thee? and what have I desired upon the earth beside thee?
 72:26	My heart and my flesh have failed: but God is the strength of my heart, and God is my portion for ever.
 72:27	For, behold, they that remove themselves far from thee shall perish: thou hast destroyed every one that goes a whoring from thee.
-72:28	But it is good for me to cleave close to God, to put my trust in the Lord; that I may proclaim all thy praises in the gates of the daughter of Sion. Psalms < 72 > *72:10 Gr. in. †72:11 Gr. if there is. ‡72:21 Gr. changed. Public Domain
+72:28	But it is good for me to cleave close to God, to put my trust in the Lord; that I may proclaim all thy praises in the gates of the daughter of Sion.
 73:1	A Psalm of instruction for Asaph. Wherefore hast thou rejected us, O God, for ever? wherefore is thy wrath kindled against the sheep of thy pasture?
 73:2	Remember thy congregation which thou hast purchased from the beginning; thou didst ransom the rod of thine inheritance; this mount Sion wherein thou hast dwelt.
 73:3	Lift up thine hands against their pride continually; because of all that the enemy has done wickedly in thy holy places.
@@ -1181,7 +1181,7 @@
 73:20	Look upon thy covenant: for the dark places of the earth are filled with the habitations of iniquity.
 73:21	Let not the afflicted and shamed one be rejected: the poor and needy shall praise thy name.
 73:22	Arise, O God, plead thy cause: remember thy reproaches that come from the foolish one all the day.
-73:23	Forget not the voice of thy suppliants: let the pride of them that hate thee continually ascend before thee. Psalms < 73 > *73:1 Gr. understanding. †73:7 Gr. tabernacle. ‡73:12 Gr. before the age. §73:13 Or, serpents. **73:15 Heb. rivers of Etham. Public Domain
+73:23	Forget not the voice of thy suppliants: let the pride of them that hate thee continually ascend before thee.
 74:1	For the end, Destroy not, a Psalm of a Song for Asaph.
 74:2	We will give thanks to thee, O God, we will give thanks, and call upon thy name: I will declare all thy wonderful works.
 74:3	When I shall take a set time, I will judge righteously.
@@ -1192,7 +1192,7 @@
 74:8	For God is the judge; he puts down one, and raises up another.
 74:9	For there is a cup in the hand of the Lord, full of unmingled wine; and he has turned it from side to side, but its dregs have not been wholly poured out; all the sinners of the earth shall drink them.
 74:10	But I will exult for ever: I will sing praises to the God of Jacob.
-74:11	And I will break all the horns of sinners; but the horns of the righteous one shall be exalted. Psalms < 74 > *74:9 Gr. from this into that. Public Domain
+74:11	And I will break all the horns of sinners; but the horns of the righteous one shall be exalted.
 75:1	For the end, among the Hymns, a Psalm for Asaph; a Song for the Assyrian.
 75:2	God is known in Judea; his name is great in Israel.
 75:3	And his place has been in peace, and his dwelling-place in Sion.
@@ -1205,7 +1205,7 @@
 75:10	when God arose to judgment, to save all the meek in heart. Pause.
 75:11	For the inward thought of man shall give thanks to thee: and the memorial of his inward thought shall keep a feast to thee.
 75:12	Vow, and pay your vows to the Lord our God; all that are round about him shall bring gifts, even to him that is terrible,
-75:13	and that takes away the spirits of princes; to him that is terrible among the kings of the earth. Psalms < 75 > *75:3 Or, Salem, see the Hebrew. Public Domain
+75:13	and that takes away the spirits of princes; to him that is terrible among the kings of the earth.
 76:1	For the end, for Idithun, a Psalm of Asaph.
 76:2	I cried to the Lord with my voice, yea, my voice was addressed to God; and he gave heed to me.
 76:3	In the day of mine affliction I earnestly sought the Lord; even with my hands by night before him, and I was not deceived; my soul refused to be comforted.
@@ -1226,7 +1226,7 @@
 76:18	There was an abundant sound of waters: the clouds uttered a voice; for thine arrows went abroad.
 76:19	The voice of thy thunder was abroad, and around thy lightnings appeared to the world; the earth trembled and quaked.
 76:20	Thy way is in the sea, and thy paths in many waters, and thy footsteps cannot be known.
-76:21	Thou didst guide thy people as sheep by the hand of Moses and Aaron. Psalms < 76 > Public Domain
+76:21	Thou didst guide thy people as sheep by the hand of Moses and Aaron.
 77:1	A Psalm of instruction for Asaph. Give heed, O my people, to my law: incline your ear to the words of my mouth.
 77:2	I will open my mouth in parables: I will utter dark sayings which have been from the beginning.
 77:3	All which we have heard and known, and our fathers have declared to us.
@@ -1298,7 +1298,7 @@
 77:69	And he built his sanctuary as the place of unicorns; he founded it for ever on the earth.
 77:70	He chose David also his servant, and took him up from the flocks of sheep.
 77:71	He took him from following the ewes great with young, to be the shepherd of Jacob his servant, and Israel his inheritance.
-77:72	So he tended them in the innocency of his heart; and guided them by the skilfulness of his hands. Psalms < 77 > *77:1 Gr. understanding. ✡77:2 Mat. 13. 35. †77:8 Or, faithfully secured. ✡77:25 Mat. 6. 31. ‡77:38 Gr. be propitious, or, merciful to. §77:44 Gr. rains, or, showers. **77:59 Lit. overlooked them. See Acts 17. 30. ††77:62 Gr. shut up. Public Domain
+77:72	So he tended them in the innocency of his heart; and guided them by the skilfulness of his hands.
 78:1	A Psalm for Asaph. O God, the heathen are come into thine inheritance; they have polluted thy holy temple; they have made Jerusalem a storehouse of fruits.
 78:2	They have given the dead bodies of thy servants to be food for the birds of the sky, the flesh of thy holy ones for the wild beasts of the earth.
 78:3	They have shed their blood as water, round about Jerusalem; and there was none to bury them.
@@ -1311,7 +1311,7 @@
 78:10	Lest haply they should say among the heathen, Where is their God? and let the avenging of thy servants' blood that has been shed be known among the heathen before our eyes.
 78:11	Let the groaning of the prisoners come in before thee; according to the greatness of thine arm preserve the sons of the slain ones.
 78:12	Repay to our neighbours sevenfold into their bosom their reproach, with which they have reproached thee, O Lord.
-78:13	For we are thy people and the sheep of thy pasture; we will give thee thanks for ever; we will declare thy praise throughout all generations. Psalms < 78 > *78:11 i. e. men appointed to die. Public Domain
+78:13	For we are thy people and the sheep of thy pasture; we will give thee thanks for ever; we will declare thy praise throughout all generations.
 79:1	For the end, for alternate strains, a testimony for Asaph, a Psalm concerning the Assyrian.
 79:2	Attend, O Shepherd of Israel, who guidest Joseph like a flock; thou who sittest upon the cherubs, manifest thyself;
 79:3	before Ephraim and Benjamin and Manasse, stir up thy power, and come to deliver us.
@@ -1331,7 +1331,7 @@
 79:17	It is burnt with fire and dug up: they shall perish at the rebuke of thy presence.
 79:18	Let thy hand be upon the man of thy right hand, and upon the son of man whom thou didst strengthen for thyself.
 79:19	So will we not depart from thee: thou shalt quicken us, and we will call upon thy name.
-79:20	Turn us, O Lord God of hosts, and make thy face to shine; and we shall be saved. Psalms < 79 > *79:1 See Ps. 44, and 68, titles. †79:11 Gr. Cedars of God, see Gen. 30. 8; Jon. 3. 3; Acts 7. 20. ‡79:17 Gr. See Ps. 20. 9. Public Domain
+79:20	Turn us, O Lord God of hosts, and make thy face to shine; and we shall be saved.
 80:1	For the end, a Psalm for Asaph, concerning the wine-presses.
 80:2	Rejoice ye in God our helper; shout aloud to the God of Jacob.
 80:3	Take a psalm, and produce the timbrel, the pleasant psaltery with the harp.
@@ -1348,7 +1348,7 @@
 80:14	If my people had hearkened to me, if Israel had walked in my ways,
 80:15	I should have put down their enemies very quickly, and should have laid my hand upon those that afflicted them.
 80:16	The Lord's enemies should have lied to him: but their time shall be for ever.
-80:17	And he fed them with the fat of wheat; and satisfied them with honey out of the rock. Psalms < 80 > *80:1 Alex. David. †80:4 Alex. our. ‡80:6 Gr. him, sc. Israel. §80:8 Lit. contradiction. **80:16 sc. of the others. Public Domain
+80:17	And he fed them with the fat of wheat; and satisfied them with honey out of the rock.
 81:1	A Psalm for Asaph. God stands in the assembly of gods; and in the midst of them will judge gods.
 81:2	How long will ye judge unrighteously, and accept the persons of sinners? Pause.
 81:3	Judge the orphan and poor: do justice to the low and needy.
@@ -1356,7 +1356,7 @@
 81:5	They know not, nor understand; they walk on in darkness: all the foundations of the earth shall be shaken.
 81:6	I have said, Ye are gods; and all of you children of the Most High.
 81:7	But ye die as men, and fall as one of the princes.
-81:8	Arise, O God, judge the earth: for thou shalt inherit all nations. Psalms < 81 > *81:3 Gr. justify. Public Domain
+81:8	Arise, O God, judge the earth: for thou shalt inherit all nations.
 82:1	A Song of a Psalm for Asaph.
 82:2	O God, who shall be compared to thee? be not silent, neither be still, O God.
 82:3	For behold, thine enemies have made a noise; and they that hate thee have lifted up the head.
@@ -1375,7 +1375,7 @@
 82:16	so shalt thou persecute them with thy tempest, and trouble them in thine anger.
 82:17	Fill their faces with dishonour; so shall they seek thy name, O Lord.
 82:18	Let them be ashamed and troubled for evermore; yea, let them be confounded and destroyed.
-82:19	And let them know that thy name is Lord; that thou alone art Most High over all the earth. Psalms < 82 > *82:13 Alex. sanctuary. Public Domain
+82:19	And let them know that thy name is Lord; that thou alone art Most High over all the earth.
 83:1	For the end, a Psalm for the sons of Core, concerning the wine-presses.
 83:2	How amiable are thy tabernacles, O Lord of hosts!
 83:3	My soul longs, and faints for the courts of the Lord: my heart and my flesh have exulted in the living God.
@@ -1388,7 +1388,7 @@
 83:10	Behold, O God our defender, and look upon the face of thine anointed.
 83:11	For one day in thy courts is better than thousands. I would rather be an abject in the house of God, than dwell in the tents of sinners.
 83:12	For the Lord loves mercy and truth: God will give grace and glory: the Lord will not withhold good things from them that walk in innocence.
-83:13	O Lord of hosts, blessed is the man that trusts in thee. Psalms < 83 > Public Domain
+83:13	O Lord of hosts, blessed is the man that trusts in thee.
 84:1	For the end, a Psalm for the sons of Core.
 84:2	O Lord, thou hast taken pleasure in thy land: thou hast turned back the captivity of Jacob.
 84:3	Thou hast forgiven thy people their transgressions; thou hast covered all their sins. Pause.
@@ -1402,7 +1402,7 @@
 84:11	Mercy and truth are met together: righteousness and peace have kissed each other.
 84:12	Truth has sprung out of the earth; and righteousness has looked down from heaven.
 84:13	For the Lord will give goodness; and our land shall yield her fruit.
-84:14	Righteousness shall go before him; and shall set his steps in the way. Psalms < 84 > Public Domain
+84:14	Righteousness shall go before him; and shall set his steps in the way.
 85:1	A Prayer of David. O Lord, incline thine ear, and hearken to me; for I am poor and needy.
 85:2	Preserve my soul, for I am holy; save thy servant, O God, who hopes in thee.
 85:3	Pity me, O Lord: for to thee will I cry all the day.
@@ -1419,14 +1419,14 @@
 85:14	O God, transgressors have risen up against me, and an assembly of violent men have sought my life; and have not set thee before them.
 85:15	But thou, O Lord God, art compassionate and merciful, long-suffering, and abundant in mercy and true.
 85:16	Look thou upon me, and have mercy upon me: give thy strength to thy servant, and save the son of thine handmaid.
-85:17	Establish with me a token for good; and let them that hate me see it and be ashamed; because thou, O Lord, hast helped me, and comforted me. Psalms < 85 > Public Domain
+85:17	Establish with me a token for good; and let them that hate me see it and be ashamed; because thou, O Lord, hast helped me, and comforted me.
 86:1	A Psalm of a Song for the sons of Core. His foundations are in the holy mountains.
 86:2	The Lord loves the gates of Sion, more than all the tabernacles of Jacob.
 86:3	Glorious things have been spoken of thee, O city of God. Pause.
 86:4	I will make mention of Raab and Babylon to them that know me: behold also the Philistines, and Tyre, and the people of the Ethiopians: these were born there.
 86:5	A man shall say, Sion is my mother; and such a man was born in her; and the Highest himself has founded her.
 86:6	The Lord shall recount it in the writing of the people, and of these princes that were born in her. Pause.
-86:7	The dwelling of all within thee is as the dwelling of those that rejoice. Psalms < 86 > *86:6 Gr. have been in her. Public Domain
+86:7	The dwelling of all within thee is as the dwelling of those that rejoice.
 87:1	A song of a Psalm for the sons of Core for the end, upon Maeleth for responsive strains, of instruction for Æman the Israelite.
 87:2	O Lord God of my salvation, I have cried by day and in the night before thee.
 87:3	Let my prayer come in before thee; incline thine ear to my supplication, O Lord.
@@ -1445,7 +1445,7 @@
 87:16	I am poor and in troubles from my youth; and having been exalted, I was brought low and into despair.
 87:17	Thy wrath has passed over me; and thy terrors have greatly disquieted me.
 87:18	They compassed me like water; all the day they beset me together.
-87:19	Thou hast put far from me every friend, and mine acquaintances because of my wretchedness. Psalms < 87 > *87:1 Gr. understanding. †87:6 Alex. om. ἐῤῥιμμένοι, cast out. ‡87:11 See Heb. §87:15 Heb. and Alex. soul. **87:16 See 2 Cor. 4. 8. ††87:19 Alex. friend and neighbour. Public Domain
+87:19	Thou hast put far from me every friend, and mine acquaintances because of my wretchedness.
 88:1	A Psalm of instruction for Ætham the Israelite.
 88:2	I will sing of thy mercies, O Lord, for ever: I will declare thy truth with my mouth to all generations.
 88:3	For thou hast said, Mercy shall be built up for ever: thy truth shall be established in the heavens.
@@ -1498,7 +1498,7 @@
 88:50	Where are thine ancient mercies, O Lord, which thou swarest to David in thy truth?
 88:51	Remember, O Lord, the reproach of thy servants, which I have borne in my bosom, even the reproach of many nations;
 88:52	wherewith thine enemies have reviled, O Lord: wherewith they have reviled the recompence of thine anointed.
-88:53	Blessed be the Lord for ever. So be it, so be it. Psalms < 88 > *88:5 Gr. prepare. †88:7 Gr. clouds. ‡88:13 Gr. sea. ✡88:21 Acts 13. 22. §88:21 Heb. and Alex. oil, see Ps. 91. 10. **88:45 Gr. purification. ††88:46 Alex. time. Public Domain
+88:53	Blessed be the Lord for ever. So be it, so be it.
 89:1	A Prayer of Moses the man of God. Lord, thou hast been our refuge in all generations.
 89:2	Before the mountains existed, and before the earth and the world were formed, even from age to age, Thou art.
 89:3	Turn not man back to his low place, whereas thou saidst, Return, ye sons of men?
@@ -1515,7 +1515,7 @@
 89:14	We have been satisfied in the morning with thy mercy; and we did exult and rejoice:
 89:15	let us rejoice in all our days, in return for the days wherein thou didst afflict us, the years wherein we saw evil.
 89:16	And look upon thy servants, and upon thy works; and guide their children.
-89:17	And let the brightness of the Lord our God be upon us: and do thou direct for us the works of our hands. Psalms < 89 > *89:5 Gr. their vanities or rejections. †89:9 Gr. mediated. ‡89:10 Or, what is more than these. §89:17 Or, prosper. **89:17 Alex. + yea, prosper thou the work of our hands. Public Domain
+89:17	And let the brightness of the Lord our God be upon us: and do thou direct for us the works of our hands.
 90:1	Praise of a Song, by David. He that dwells in the help of the Highest, shall sojourn under the shelter of the God of heaven.
 90:2	He shall say to the Lord, Thou art my helper and my refuge: my God; I will hope in him.
 90:3	For he shall deliver thee from the snare of the hunters, from every troublesome matter.
@@ -1531,7 +1531,7 @@
 90:13	Thou shalt tread on the asp and basilisk: and thou shalt trample on the lion and dragon.
 90:14	For he has hoped in me, and I will deliver him: I will protect him, because he has known my name.
 90:15	He shall call upon me, and I will hearken to him: I am with him in affliction; and I will deliver him, and glorify him.
-90:16	I will satisfy him with length of days, and shew him my salvation. Psalms < 90 > *90:6 See ver 3. ✡90:12 Mat. 4. 6. Public Domain
+90:16	I will satisfy him with length of days, and shew him my salvation.
 91:1	A Psalm of a Song for the Sabbath-day.
 91:2	It is a good thing to give thanks to the Lord, and to sing praises to thy name, O thou Most High;
 91:3	to proclaim thy mercy in the morning, and thy truth by night,
@@ -1547,12 +1547,12 @@
 91:13	The righteous shall flourish as a palm-tree: he shall be increased as the cedar in Libanus.
 91:14	They that are planted in the house of the Lord shall flourish in the courts of our God.
 91:15	Then shall they be increased in a fine old age; and they shall be prosperous; that they may declare
-91:16	that the Lord my God is righteous, and there is no iniquity in him. Psalms < 91 > *91:8 Perhaps, 'come to light'. †91:10 Alex. + for behold thine enemies, O Lord, as in Heb. ‡91:11 Alex. oil. See Ps. 88. 20. §91:15 Gr. fat. Public Domain
+91:16	that the Lord my God is righteous, and there is no iniquity in him.
 92:1	For the day before the Sabbath, when the land was first inhabited, the praise of a Song by David. The Lord reigns; he has clothed himself with honour: the Lord has clothed and girded himself with strength; for he has established the world, which shall not be moved.
 92:2	Thy throne is prepared of old: thou art from everlasting.
 92:3	The rivers have lifted up, O Lord, the rivers have lifted up their voices,
 92:4	at the voices of many waters: the billows of the sea are wonderful: the Lord is wonderful in high places.
-92:5	Thy testimonies are made very sure: holiness becomes thine house, O Lord, for ever. Psalms < 92 > *92:1 Alex. the sabbath-day. †92:3 Alex. + the floods will lift up their waves. See Heb. ‡92:4 q. d. in answer to. §92:5 Gr. to length of days. Public Domain
+92:5	Thy testimonies are made very sure: holiness becomes thine house, O Lord, for ever.
 93:1	A Psalm of David for the fourth day of the week. The Lord is a God of vengeance; the God of vengeance has declared himself.
 93:2	Be thou exalted, thou that judgest the earth: render a reward to the proud.
 93:3	How long shall sinners, O Lord, how long shall sinners boast?
@@ -1575,7 +1575,7 @@
 93:20	Shall the throne of iniquity have fellowship with thee, which frames mischief by an ordinance?
 93:21	They will hunt for the soul of the righteous, and condemn innocent blood.
 93:22	But the Lord was my refuge; and my God the helper of my hope.
-93:23	And he will recompense to them their iniquity and their wickedness: the Lord our God shall utterly destroy them. Psalms < 93 > *93:1 Gr. plural, bis. ✡93:11 1 Cor. 3. 20. †93:19 Lit. 'have loved'. Alex. ἠὺφπαναν, 'have gladdened'. Public Domain
+93:23	And he will recompense to them their iniquity and their wickedness: the Lord our God shall utterly destroy them.
 94:1	The praise of a Song by David. Come, let us exult in the Lord; let us make a joyful noise to God our Saviour.
 94:2	Let us come before his presence with thanksgiving, and make a joyful noise to him with psalms.
 94:3	For the Lord is a great God, and a great king over all gods: for the Lord will not cast off his people.
@@ -1586,7 +1586,7 @@
 94:8	To-day, if ye will hear his voice, harden not your hearts, as in the provocation, according to the day of irritation in the wilderness:
 94:9	where your fathers tempted me, proved me, and saw my works.
 94:10	Forty years was I grieved with this generation, and said, They do always err in their heart, and they have not known my ways.
-94:11	So I sware in my wrath, They shall not enter into my rest. Psalms < 94 > *94:1 Gr. unto. †94:3 Heb. and Alex. omit this clause. See Ps. 93. 14. ✡94:8 Heb. 3. 7-12. ‡94:8 Note, πειρασμοῦ is the reading of several editions. Public Domain
+94:11	So I sware in my wrath, They shall not enter into my rest.
 95:1	When the house was built after the Captivity, a Song by David. Sing to the Lord a new song; sing to the Lord, all the earth.
 95:2	Sing to the Lord, bless his name: proclaim his salvation from day to day.
 95:3	Publish his glory among the Gentiles, his wonderful works among all people.
@@ -1599,7 +1599,7 @@
 95:10	Say among the heathen, The Lord reigns: for he has established the world so that it shall not be moved: he shall judge the people in righteousness.
 95:11	Let the heavens rejoice, and the earth exult; let the sea be moved, and the fulness of it.
 95:12	The plains shall rejoice, and all things in them: then shall all the trees of the wood exult before the presence of the Lord:
-95:13	for he comes, for he comes to judge the earth; he shall judge the world in righteousness, and the people with his truth. Psalms < 95 > Public Domain
+95:13	for he comes, for he comes to judge the earth; he shall judge the world in righteousness, and the people with his truth.
 96:1	For David, when his land is established. The Lord reigns, let the earth exult, let many islands rejoice.
 96:2	Cloud and darkness are round about him; righteousness and judgment are the establishment of his throne.
 96:3	Fire shall go before him, and burn up his enemies round about.
@@ -1611,7 +1611,7 @@
 96:9	For thou art Lord most high over all the earth; thou art greatly exalted above all gods.
 96:10	Ye that love the Lord, hate evil; the Lord preserves the souls of his saints; he shall deliver them from the hand of sinners.
 96:11	Light is sprung up for the righteous, and gladness for the upright in heart.
-96:12	Rejoice in the Lord, ye righteous; and give thanks for a remembrance of his holiness. Psalms < 96 > ✡96:7 Heb. 1. 6. Public Domain
+96:12	Rejoice in the Lord, ye righteous; and give thanks for a remembrance of his holiness.
 97:1	A Psalm of David. Sing to the Lord a new song; for the Lord has wrought wonderful works, his right hand, and his holy arm, have wrought salvation for him.
 97:2	The Lord has made known his salvation, he has revealed his righteousness in the sight of the nations.
 97:3	He has remembered his mercy to Jacob, and his truth to the house of Israel; all the ends of the earth have seen the salvation of our God.
@@ -1620,7 +1620,7 @@
 97:6	With trumpets of metal, and the sound of a trumpet of horn make a joyful noise to the Lord before the king.
 97:7	Let the sea be moved, and the fulness of it; the world, and they that dwell in it.
 97:8	The rivers shall clap their hands together; the mountains shall exult.
-97:9	For he is come to judge the earth; he shall judge the world in righteousness, and the nations in uprightness. Psalms < 97 > *97:8 Alex. + before the Lord, for he comes. Public Domain
+97:9	For he is come to judge the earth; he shall judge the world in righteousness, and the nations in uprightness.
 98:1	A Psalm of David. The Lord reigns;—let the people rage; it is he that sits upon the cherubs, let the earth be moved.
 98:2	The Lord is great in Sion, and is high over all the people.
 98:3	Let them give thanks to thy great name; for it is terrible and holy.
@@ -1629,12 +1629,12 @@
 98:6	Moses and Aaron among his priests, and Samuel among them that call upon his name; they called upon the Lord, and he heard them.
 98:7	He spoke to them in a pillar of cloud; they kept his testimonies, and the ordinances which he gave them.
 98:8	O Lord our God, thou heardest them; O God, thou becamest propitious to them, though thou didst take vengeance on all their devices.
-98:9	Exalt ye the Lord our God, and worship at his holy mountain; for the Lord our God is holy. Psalms < 98 > *98:4 Gr. equities. Public Domain
+98:9	Exalt ye the Lord our God, and worship at his holy mountain; for the Lord our God is holy.
 99:1	A Psalm for Thanksgiving. Make a joyful noise to the Lord, all the earth.
 99:2	Serve the Lord with gladness; come before his presence with exultation.
 99:3	Know that the Lord he is God; he made us, and not we ourselves; we are his people, and the sheep of his pasture.
 99:4	Enter into his gates with thanksgiving, and his courts with hymns; give thanks to him, praise his name.
-99:5	For the Lord is good, his mercy is for ever; and his truth endures to generation and generation. Psalms < 99 > Public Domain
+99:5	For the Lord is good, his mercy is for ever; and his truth endures to generation and generation.
 100:1	A Psalm of David. I will sing to thee, O Lord, of mercy and judgment; I will sing a psalm,
 100:2	and I will be wise in a blameless way. When wilt thou come to me? I walked in the innocence of my heart, in the midst of my house.
 100:3	I have not set before mine eyes any unlawful thing; I have hated transgressors.
@@ -1642,7 +1642,7 @@
 100:5	Him that privily speaks against his neighbour, him have I driven from me: he that is proud in look and insatiable in heart,—with him I have not eaten.
 100:6	Mine eyes shall be upon the faithful of the land, that they may dwell with me: he that walked in a perfect way, the same ministered to me.
 100:7	The proud doer dwelt not in the midst of my house; the unjust speaker prospered not in my sight.
-100:8	Early did I slay all the sinners of the land, that I might destroy out of the city of the Lord all that work iniquity. Psalms < 100 > Public Domain
+100:8	Early did I slay all the sinners of the land, that I might destroy out of the city of the Lord all that work iniquity.
 101:1	A Prayer for the Poor; when he is deeply afflicted, and pours out his supplication before the Lord.
 101:2	Hear my prayer, O Lord, and let my cry come to thee.
 101:3	Turn not away thy face from me: in the day when I am afflicted, incline thine ear to me: in the day when I shall call upon thee, speedily hear me.
@@ -1671,7 +1671,7 @@
 101:26	In the beginning thou, O Lord, didst lay the foundation of the earth; and the heavens are the works of thine hands.
 101:27	They shall perish, but thou remainest: and they all shall wax old as a garment; and as a vesture shalt thou fold them, and they shall be changed.
 101:28	But thou art the same, and thy years shall not fail.
-101:29	The children of thy servants shall dwell securely, and their seed shall prosper for ever. Psalms < 101 > *101:17 Or, then shall be. ✡101:25 Heb. 1. 11,13. †101:26 Gr. plural. ‡101:29 Or, be directed aright. Public Domain
+101:29	The children of thy servants shall dwell securely, and their seed shall prosper for ever.
 102:1	A Psalm of David. Bless the Lord, O my soul; and all that is within me, bless his holy name.
 102:2	Bless the Lord, O my soul, and forget not all his praises:
 102:3	who forgives all thy transgressions, who heals all thy diseases;
@@ -1693,7 +1693,7 @@
 102:19	The Lord has prepared his throne in the heaven; and his kingdom rules over all.
 102:20	Bless the Lord, all ye his angels, mighty in strength, who perform his bidding, ready to hearken to the voice of his words.
 102:21	Bless the Lord, all ye his hosts; ye ministers of his that do his will.
-102:22	Bless the Lord, all his works, in every place of his dominion: bless the Lord, O my soul. Psalms < 102 > Public Domain
+102:22	Bless the Lord, all his works, in every place of his dominion: bless the Lord, O my soul.
 103:1	A Psalm of David. Bless the Lord, O my soul. O Lord my God, thou art very great; thou hast clothed thyself with praise and honour:
 103:2	who dost robe thyself with light as with a garment; spreading out the heaven as a curtain.
 103:3	Who covers his chambers with waters; who makes the clouds his chariot; who walks on the wings of the wind.
@@ -1728,7 +1728,7 @@
 103:32	who looks upon the earth, and makes it tremble; who touches the mountains, and they smoke.
 103:33	I will sing to the Lord while I live; I will sing praise to my God while I exist.
 103:34	Let my meditation be sweet to him: and I will rejoice in the Lord.
-103:35	Let the sinners fail from off the earth, and transgressors, so that they shall be no more. Bless the Lord, O my soul. Psalms < 103 > ✡103:4 Heb. 1. 7. *103:6 Or, above. Public Domain
+103:35	Let the sinners fail from off the earth, and transgressors, so that they shall be no more. Bless the Lord, O my soul.
 104:1	Alleluia. Give thanks to the Lord, and call upon his name; declare his works among the heathen.
 104:2	Sing to him, yea, sing praises to him: tell forth all his wonderful works.
 104:3	Glory in his holy name: let the heart of them that seek the Lord rejoice.
@@ -1773,7 +1773,7 @@
 104:42	For he remembered his holy word, which he promised to Abraam his servant.
 104:43	And he brought out his people with exultation, and his chosen with joy;
 104:44	and gave them the lands of the heathen; and they inherited the labours of the people;
-104:45	that they might keep his ordinances, and diligently seek his law. Psalms < 104 > *104:18 Gr. humbled. †104:18 Or, his body, see Heb. ‡104:28 Gr. embittered. Public Domain
+104:45	that they might keep his ordinances, and diligently seek his law.
 105:1	Alleluia. Give thanks to the Lord; for he is good: for his mercy endures for ever.
 105:2	Who shall tell the mighty acts of the Lord? who shall cause all his praises to be heard?
 105:3	Blessed are they that keep judgment, and do righteousness at all times.
@@ -1821,7 +1821,7 @@
 105:45	And he remembered his covenant, and repented according to the multitude of his mercy.
 105:46	And he caused them to be pitied in the sight of all who carried them captive.
 105:47	Save us, O Lord our God, and gather us from among the heathen, that we may give thanks to thy holy name, that we may glory in thy praise.
-105:48	Blessed be the Lord God of Israel from everlasting and to everlasting; and all the people shall say, Amen, Amen. Psalms < 105 > *105:33 Or, gave commandment. †105:38 Or, murderously defiled. Public Domain
+105:48	Blessed be the Lord God of Israel from everlasting and to everlasting; and all the people shall say, Amen, Amen.
 106:1	Alleluia. Give thanks to the Lord, for he is good; for his mercy endures for ever.
 106:2	Let them say so who have been redeemed by the Lord, whom he has redeemed from the hand of the enemy;
 106:3	and gathered them out of the countries, from the east, and west, and north, and south.
@@ -1864,7 +1864,7 @@
 106:40	Contempt is poured upon their princes, and he causes them to wander in a desert and trackless land.
 106:41	But he helps the poor out of poverty, and makes him families as a flock.
 106:42	The upright shall see and rejoice; and all iniquity shall stop her mouth.
-106:43	Who is wise, and will observe these things, and understand the mercies of the Lord? Psalms < 106 > *106:3 Gr. sea. †106:11 Gr. embittered the oracles. ‡106:17 see the Hebrew. §106:33 Gr. waters. **106:33 Gr. thirst. Public Domain
+106:43	Who is wise, and will observe these things, and understand the mercies of the Lord?
 107:1	Song of a Psalm by David.
 107:2	O God, my heart is ready, my heart is ready; I will sing and sing psalms with my glory.
 107:3	Awake, psaltery and harp; I will awake early.
@@ -1878,7 +1878,7 @@
 107:11	Who will bring me into the fortified city? or who will guide me to Idumea?
 107:12	Wilt not thou, O God, who hast rejected us? and wilt not thou, O God, go forth with our hosts?
 107:13	Give us help from tribulation: for vain is the help of man.
-107:14	Through God we shall do valiantly; and he will bring to nought our enemies. Psalms < 107 > *107:14 Gr. work power. Public Domain
+107:14	Through God we shall do valiantly; and he will bring to nought our enemies.
 108:1	For the end, a Psalm of David. O God, pass not over my praise in silence;
 108:2	for the mouth of the sinner and the mouth of the crafty man have been opened against me: they have spoken against me with a crafty tongue.
 108:3	And they have compassed me with words of hatred; and fought against me without a cause.
@@ -1909,14 +1909,14 @@
 108:28	Let them curse, but thou shalt bless: let them that rise up against me be ashamed, but let thy servant rejoice.
 108:29	Let those that falsely accuse me be clothed with shame, and let them cover themselves with their shame as with a mantle.
 108:30	I will give thanks to the Lord abundantly with my mouth; and in the midst of many I will praise him.
-108:31	For he stood on the right hand of the poor, to save me from them that persecute my soul. Psalms < 108 > *108:4 Or, in return for my love. †108:6 Or, the accuser. ✡108:8 Acts 1. 20. Public Domain
+108:31	For he stood on the right hand of the poor, to save me from them that persecute my soul.
 109:1	A Psalm of David. The Lord said to my Lord, Sit thou on my right hand, until I make thine enemies thy footstool.
 109:2	The Lord shall send out a rod of power for thee out of Sion: rule thou in the midst of thine enemies.
 109:3	With thee is dominion in the day of thy power, in the splendours of thy saints: I have begotten thee from the womb before the morning.
 109:4	The Lord sware, and will not repent, Thou art a priest for ever, after the order of Melchisedec.
 109:5	The Lord at thy right hand has dashed in pieces kings in the day of his wrath.
 109:6	He shall judge among the nations, he shall fill up the number of corpses, he shall crush the heads of many on the earth.
-109:7	He shall drink of the brook in the way; therefore shall he lift up the head. Psalms < 109 > ✡109:1 Mat. 22. 44. *109:3 Or, holiness, i. e. holy things. Public Domain
+109:7	He shall drink of the brook in the way; therefore shall he lift up the head.
 110:1	Alleluia. I will give thee thanks, O Lord, with my whole heart, in the council of the upright, and in the congregation.
 110:2	The works of the Lord are great, sought out according to all his will.
 110:3	His work is worthy of thanksgiving and honour: and his righteousness endures for ever and ever.
@@ -1926,7 +1926,7 @@
 110:7	The works of his hands are truth and judgment: all his commandments are sure:
 110:8	established for ever and ever, done in truth and uprightness.
 110:9	He sent redemption to his people: he commanded his covenant for ever: holy and fearful is his name.
-110:10	The fear of the Lord is the beginning of wisdom, and all that act accordingly have a good understanding; his praise endures for ever and ever. Psalms < 110 > *110:2 Comp. Gr. with Heb. †110:10 Or, sum. Public Domain
+110:10	The fear of the Lord is the beginning of wisdom, and all that act accordingly have a good understanding; his praise endures for ever and ever.
 111:1	Alleluia. Blessed is the man that fears the Lord: he will delight greatly in his commandments.
 111:2	His seed shall be mighty in the earth: the generation of the upright shall be blessed.
 111:3	Glory and riches shall be in his house; and his righteousness endures for evermore.
@@ -1936,7 +1936,7 @@
 111:7	He shall not be afraid of any evil report: his heart is ready to trust in the Lord.
 111:8	His heart is established, he shall not fear, till he shall see his desire upon his enemies.
 111:9	He has dispersed abroad; he has given to the poor; his righteousness endures for evermore: his horn shall be exalted with honour.
-111:10	The sinner shall see and be angry, he shall gnash his teeth, and consume away: the desire of the sinner shall perish. Psalms < 111 > ✡111:9 2 Cor. 9. 9. Public Domain
+111:10	The sinner shall see and be angry, he shall gnash his teeth, and consume away: the desire of the sinner shall perish.
 112:1	Alleluia. Praise the Lord, ye servants of his, praise the name of the Lord.
 112:2	Let the name of the Lord be blessed, from this present time and for ever.
 112:3	From the rising of the sun to his setting, the name of the Lord is to be praised.
@@ -1945,7 +1945,7 @@
 112:6	and yet looks upon the low things in heaven, and on the earth:
 112:7	who lifts up the poor from the earth, and raises up the needy from the dunghill;
 112:8	to set him with princes, even with the princes of his people:
-112:9	who settles the barren woman in a house, as a mother rejoicing over children. Psalms < 112 > Public Domain
+112:9	who settles the barren woman in a house, as a mother rejoicing over children.
 113:1	Alleluia. At the going forth of Israel from Egypt, of the house of Jacob from a barbarous people,
 113:2	Judea became his sanctuary, and Israel his dominion.
 113:3	The sea saw and fled: Jordan was turned back.
@@ -1971,7 +1971,7 @@
 113:23	Blessed are ye of the Lord, who made the heaven and the earth.
 113:24	The heaven of heavens belongs to the Lord: but he has given the earth to the sons of men.
 113:25	The dead shall not praise thee, O Lord, nor any that go down to Hades.
-113:26	But we, the living, will bless the Lord, from henceforth and for ever. Psalms < 113 > *113:2 Or, consecrated thing. †113:8 Gr. sharp rock. ‡113:13 Gr. will not. §113:22 Or, increase you. **113:24 Gr. sing. Public Domain
+113:26	But we, the living, will bless the Lord, from henceforth and for ever.
 114:1	Alleluia. I am well pleased, because the Lord will hearken to the voice of my supplication.
 114:2	Because he has inclined his ear to me, therefore will I call upon him while I live.
 114:3	The pangs of death compassed me; the dangers of hell found me: I found affliction and sorrow.
@@ -1980,7 +1980,7 @@
 114:6	The Lord preserves the simple: I was brought low, and he delivered me.
 114:7	Return to thy rest, O my soul; for the Lord has dealt bountifully with thee.
 114:8	For he has delivered my soul from death, mine eyes from tears, and my feet from falling.
-114:9	I shall be well-pleasing before the Lord in the land of the living. Psalms < 114 > *114:6 Gr. infants. Public Domain
+114:9	I shall be well-pleasing before the Lord in the land of the living.
 115:1	Alleluia. I believed, wherefore I have spoken: but I was greatly afflicted.
 115:2	And I said in mine amazement, Every man is a liar.
 115:3	What shall I render to the Lord for all the things wherein he has rewarded me?
@@ -1990,9 +1990,9 @@
 115:7	O Lord, I am thy servant; I am thy servant, and the son of thine handmaid: thou hast burst my bonds asunder.
 115:8	I will offer to thee the sacrifice of praise, and will call upon the name of the Lord.
 115:9	I will pay my vows unto the Lord, in the presence of all his people,
-115:10	in the courts of the Lord's house, in the midst of thee, Jerusalem. Psalms < 115 > ✡115:1 2 Cor. 4. 13. Public Domain
+115:10	in the courts of the Lord's house, in the midst of thee, Jerusalem.
 116:1	Alleluia. Praise the Lord, all ye nations: praise him, all ye peoples.
-116:2	For his mercy has been abundant toward us: and the truth of the Lord endures for ever. Psalms < 116 > ✡116:1 Rom. 15. 11. Public Domain
+116:2	For his mercy has been abundant toward us: and the truth of the Lord endures for ever.
 117:1	Alleluia. Give thanks to the Lord; for he is good: for his mercy endures for ever.
 117:2	Let now the house of Israel say, that he is good: for his mercy endures for ever.
 117:3	Let now the house of Aaron say, that he is good: for his mercy endures for ever.
@@ -2021,7 +2021,7 @@
 117:26	Blessed is he that comes in the name of the Lord: we have blessed you out of the house of the Lord.
 117:27	God is the Lord, and he has shined upon us: celebrate the feast with thick branches, binding the victims even to the horns of the altar.
 117:28	Thou art my God, and I will give thee thanks: thou art my God, and I will exalt thee. I will give thanks to thee, for thou hast heard me, and art become my salvation.
-117:29	Give thanks to the Lord; for he is good: for his mercy endures for ever. Psalms < 117 > ✡117:6 Heb. 13. 6. ✡117:22 Mat. 21. 42. ✡117:26 Mat. 21. 9. *117:27 Possibly, the multitude, q. d. cœtu frequenti. Public Domain
+117:29	Give thanks to the Lord; for he is good: for his mercy endures for ever.
 118:1	Alleluia. Blessed are the blameless in the way, who walk in the law of the Lord.
 118:2	Blessed are they that search out his testimonies: they will diligently seek him with the whole heart.
 118:3	For they that work iniquity have not walked in his ways.
@@ -2197,14 +2197,14 @@
 118:173	Let thine hand be prompt to save me; for I have chosen thy commandments.
 118:174	I have longed after thy salvation, O Lord; and thy law is my meditation.
 118:175	My soul shall live, and shall praise thee; and thy judgments shall help me.
-118:176	I have gone astray like a lost sheep; seek thy servant; for I have not forgotten thy commandments. Psalms < 118 > *118:29 q. d. in teaching me thy law. †118:33 sc. as a lawgiver. ‡118:47 Or, exercised myself in. §118:58 Gr. presence, or, countenance. **118:102 That is, as a lawgiver. ††118:109 Heb. and Alex. my. ‡‡118:112 See Heb. §§118:151 Alex. ἐντολαί, commands. ***118:152 Gr. of. Public Domain
+118:176	I have gone astray like a lost sheep; seek thy servant; for I have not forgotten thy commandments.
 119:1	A Song of Degrees. In mine affliction I cried to the Lord, and he hearkened to me.
 119:2	Deliver my soul, O Lord, from unjust lips, and from a deceitful tongue.
 119:3	What should be given to thee, and what should be added to thee, for thy crafty tongue?
 119:4	Sharpened weapons of the mighty, with coals of the desert.
 119:5	Woe is me, that my sojourning is prolonged; I have tabernacled among the tents of Kedar.
 119:6	My soul has long been a sojourner;
-119:7	I was peaceable among them that hated peace; when I spoke to them, they warred against me without a cause. Psalms < 119 > *119:5 Heb. משך. Public Domain
+119:7	I was peaceable among them that hated peace; when I spoke to them, they warred against me without a cause.
 120:1	A Song of Degrees. I lifted up mine eyes to the mountains, whence my help shall come.
 120:2	My help shall come from the Lord, who made the heaven and the earth.
 120:3	Let not thy foot be moved; and let not thy keeper slumber.
@@ -2212,7 +2212,7 @@
 120:5	The Lord shall keep thee: the Lord is thy shelter upon thy right hand.
 120:6	The sun shall not burn thee by day, neither the moon by night.
 120:7	May the Lord preserve thee from all evil: the Lord shall keep thy soul.
-120:8	The Lord shall keep thy coming in, and thy going out, from henceforth and even for ever. Psalms < 120 > Public Domain
+120:8	The Lord shall keep thy coming in, and thy going out, from henceforth and even for ever.
 121:1	A Song of Degrees. I was glad when they said to me, Let us go into the house of the Lord.
 121:2	Our feet stood in thy courts, O Jerusalem.
 121:3	Jerusalem is built as a city whose fellowship is complete.
@@ -2221,11 +2221,11 @@
 121:6	Pray now for the peace of Jerusalem: and let there be prosperity to them that love thee.
 121:7	Let peace, I pray, be within thine host, and prosperity in thy palaces.
 121:8	For the sake of my brethren and my neighbours, I have indeed spoken peace concerning thee.
-121:9	Because of the house of the Lord our God, I have diligently sought thy good. Psalms < 121 > *121:6 Or, ask Jerusalem how it is with her. Public Domain
+121:9	Because of the house of the Lord our God, I have diligently sought thy good.
 122:1	A Song of Degrees. Unto thee who dwellest in heaven have I lifted up mine eyes.
 122:2	Behold, as the eyes of servants are directed to the hands of their masters, and as the eyes of a maid-servant to the hands of her mistress; so our eyes are directed to the Lord our God, until he have mercy upon us.
 122:3	Have pity upon us, O Lord, have pity upon us: for we are exceedingly filled with contempt.
-122:4	Yea, our soul has been exceedingly filled with it: let the reproach be to them that are at ease, and contempt to the proud. Psalms < 122 > *122:4 Or, we are the reproach of them that are at ease. Public Domain
+122:4	Yea, our soul has been exceedingly filled with it: let the reproach be to them that are at ease, and contempt to the proud.
 123:1	A Song of Degrees. If it had not been that the Lord was among us, let Israel now say;
 123:2	if it had not been that the Lord was among us, when men rose up against us;
 123:3	verily they would have swallowed us up alive, when their wrath was kindled against us:
@@ -2233,29 +2233,29 @@
 123:5	Yea, our soul would have gone under the overwhelming water.
 123:6	Blessed be the Lord, who has not given us for a prey to their teeth.
 123:7	Our soul has been delivered as a sparrow from the snare of the fowlers: the snare is broken, and we are delivered.
-123:8	Our help is in the name of the Lord, who made heaven and earth. Psalms < 123 > Public Domain
+123:8	Our help is in the name of the Lord, who made heaven and earth.
 124:1	A Song of Degrees. They that trust in the Lord shall be as mount Sion: he that dwells in Jerusalem shall never be moved.
 124:2	The mountains are round about her, and so the Lord is round about his people, from henceforth and even for ever.
 124:3	For the Lord will not allow the rod of sinners to be upon the lot of the righteous; lest the righteous should stretch forth their hands to iniquity.
 124:4	Do good, O Lord, to them that are good, and to them that are upright in heart.
-124:5	But them that turn aside to crooked ways the Lord will lead away with the workers of iniquity: but peace shall be upon Israel. Psalms < 124 > *124:5 Or, let peace be. Public Domain
+124:5	But them that turn aside to crooked ways the Lord will lead away with the workers of iniquity: but peace shall be upon Israel.
 125:1	A Song of Degrees. When the Lord turned the captivity of Sion, we became as comforted ones.
 125:2	Then was our mouth filled with joy, and our tongue with exultation: then would they say among the Gentiles,
 125:3	The Lord has done great things among them. The Lord has done great things for us, we became joyful.
 125:4	Turn, O Lord, our captivity, as the streams in the south.
 125:5	They that sow in tears shall reap in joy.
-125:6	They went on and wept as they cast their seeds; but they shall surely come with exultation, bringing their sheaves with them. Psalms < 125 > Public Domain
+125:6	They went on and wept as they cast their seeds; but they shall surely come with exultation, bringing their sheaves with them.
 126:1	A Song of Degrees. Except the Lord build the house, they that build labour in vain: except the Lord keep the city, the watchman watches in vain.
 126:2	It is vain for you to rise early: ye rise up after resting, ye that eat the bread of grief; while he gives sleep to his beloved.
 126:3	Behold, the inheritance of the Lord, children, the reward of the fruit of the womb.
 126:4	As arrows in the hand of a mighty man; so are the children of those who were outcasts.
-126:5	Blessed is the man who shall satisfy his desire with them: they shall not be ashamed when they shall speak to their enemies in the gates. Psalms < 126 > Public Domain
+126:5	Blessed is the man who shall satisfy his desire with them: they shall not be ashamed when they shall speak to their enemies in the gates.
 127:1	A Song of Degrees. Blessed are all they that fear the Lord; who walk in his ways.
 127:2	Thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee.
 127:3	Thy wife shall be as a fruitful vine on the sides of thy house: thy children as young olive-plants round about thy table.
 127:4	Behold, thus shall the man be blessed that fears the Lord.
 127:5	May the Lord bless thee out of Sion; and mayest thou see the prosperity of Jerusalem all the days of thy life.
-127:6	And mayest thou see thy children's children. Peace be upon Israel. Psalms < 127 > *127:2 Alex. fruits of thy labours. Public Domain
+127:6	And mayest thou see thy children's children. Peace be upon Israel.
 128:1	A Song of Degrees. Many a time have they warred against me from my youth, let Israel now say:
 128:2	Many a time have they warred against me from my youth: and yet they prevailed not against me.
 128:3	The sinners wrought upon my back: they prolonged their iniquity.
@@ -2263,7 +2263,7 @@
 128:5	Let all that hate Sion be put to shame and turned back.
 128:6	Let them be as the grass of the house-tops, which withers before it is plucked up.
 128:7	Wherewith the reaper fills not his hand, nor he that makes up the sheaves, his bosom.
-128:8	Neither do they that go by say, The blessing of the Lord be upon you: we have blessed you in the name of the Lord. Psalms < 128 > *128:3 שיך iniquity, easily read for שוכה a furrow. Public Domain
+128:8	Neither do they that go by say, The blessing of the Lord be upon you: we have blessed you in the name of the Lord.
 129:1	A Song of Degrees. Out of the depths have I cried to thee, O Lord.
 129:2	O Lord, hearken to my voice; let thine ears be attentive to the voice of my supplication.
 129:3	If thou, O Lord, shouldest mark iniquities, O Lord, who shall stand?
@@ -2271,10 +2271,10 @@
 129:5	have I waited for thee, O Lord, my soul has waited for thy word.
 129:6	My soul has hoped in the Lord; from the morning watch till night.
 129:7	Let Israel hope in the Lord: for with the Lord is mercy, and with him is plenteous redemption.
-129:8	And he shall redeem Israel from all his iniquities. Psalms < 129 > *129:4 Or, propitiation. †129:4 See Gen. 31. 53. Public Domain
+129:8	And he shall redeem Israel from all his iniquities.
 130:1	A Song of Degrees. O Lord, my heart is not exalted, neither have mine eyes been haughtily raised: neither have I exercised myself in great matters, nor in things too wonderful for me.
 130:2	I shall have sinned if I have not been humble, but have exalted my soul: according to the relation of a weaned child to his mother, so wilt thou recompense my soul.
-130:3	Let Israel hope in the Lord, from henceforth and for ever. Psalms < 130 > *130:1 Alex. + 'for David.' Public Domain
+130:3	Let Israel hope in the Lord, from henceforth and for ever.
 131:1	A Song of Degrees. Lord, remember David, and all his meekness:
 131:2	how he sware to the Lord, and vowed to the God of Jacob, saying,
 131:3	I will not go into the tabernacle of my house; I will not go up to the couch of my bed;
@@ -2292,13 +2292,13 @@
 131:15	I will surely bless her provision: I will satisfy her poor with bread.
 131:16	I will clothe her priests with salvation; and her saints shall greatly exult.
 131:17	There will I cause to spring up a horn to David: I have prepared a lamp for mine anointed.
-131:18	His enemies will I clothe with shame; but upon himself shall my holiness flourish. Psalms < 131 > *131:3 Gr. if I shall, etc. Hebraism. †131:18 See Ps. 88. 39. Public Domain
+131:18	His enemies will I clothe with shame; but upon himself shall my holiness flourish.
 132:1	A Song of Degrees. See now! what is so good, or what so pleasant, as for brethren to dwell together?
 132:2	It is as ointment on the head, that ran down to the beard, even the beard of Aaron; that ran down to the fringe of his clothing.
-132:3	As the dew of Aermon, that comes down on the mountains of Sion: for there the Lord commanded the blessing, even life for ever. Psalms < 132 > *132:1 Alex. + 'for David.' Public Domain
+132:3	As the dew of Aermon, that comes down on the mountains of Sion: for there the Lord commanded the blessing, even life for ever.
 133:1	A Song of Degrees. Behold now, bless ye the Lord, all the servants of the Lord, who stand in the house of the Lord, in the courts of the house of our God.
 133:2	Lift up your hands by night in the sanctuaries, and bless the Lord.
-133:3	May the Lord, who made heaven and earth, bless thee out of Sion. Psalms < 133 > *133:2 Or, to the holy places. Public Domain
+133:3	May the Lord, who made heaven and earth, bless thee out of Sion.
 134:1	Alleluia. Praise ye the name of the Lord; praise the Lord, ye his servants,
 134:2	who stand in the house of the Lord, in the courts of the house of our God.
 134:3	Praise ye the Lord; for the Lord is good: sing praises to his name; for it is good.
@@ -2319,7 +2319,7 @@
 134:18	Let those who make them be made like to them; and all those who trust in them.
 134:19	O house of Israel, bless ye the Lord: O house of Aaron, bless ye the Lord:
 134:20	O house of Levi, bless ye the Lord: ye that fear the Lord, bless the Lord.
-134:21	Blessed in Sion be the Lord, who dwells in Jerusalem. Psalms < 134 > Public Domain
+134:21	Blessed in Sion be the Lord, who dwells in Jerusalem.
 135:1	Alleluia. Give thanks to the Lord: for he is good: for his mercy endures for ever.
 135:2	Give thanks to the God of gods: for his mercy endures for ever.
 135:3	Give thanks to the Lord of lords: for his mercy endures for ever.
@@ -2345,7 +2345,7 @@
 135:23	For the Lord remembered us in our low estate; for his mercy endures for ever:
 135:24	and redeemed us from our enemies; for his mercy endures for ever.
 135:25	Who gives food to all flesh; for his mercy endures for ever.
-135:26	Give thanks to the God of heaven; for his mercy endures for ever. Psalms < 135 > Public Domain
+135:26	Give thanks to the God of heaven; for his mercy endures for ever.
 136:1	For David, a Psalm of Jeremias. By the rivers of Babylon, there we sat; and wept when we remembered Sion.
 136:2	We hung our harps on the willows in the midst of it.
 136:3	For there they that had taken us captive asked of us the words of a song; and they that had carried us away asked a hymn, saying, Sing us one of the songs of Sion.
@@ -2354,7 +2354,7 @@
 136:6	May my tongue cleave to my throat, if I do not remember thee; if I do not prefer Jerusalem as the chief of my joy.
 136:7	Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to its foundations.
 136:8	Wretched daughter of Babylon! blessed shall he be who shall reward thee as thou hast rewarded us.
-136:9	Blessed shall he be who shall seize and dash thine infants against the rock. Psalms < 136 > *136:1 Alex. omits. †136:2 Gr. organs, or, instruments. ‡136:4 Gr. on. §136:7 Gr. empty, empty. Public Domain
+136:9	Blessed shall he be who shall seize and dash thine infants against the rock.
 137:1	A Psalm for David, of Aggæus and Zacharias. I will give thee thanks, O Lord, with my whole heart; and I will sing psalms to thee before the angels; for thou hast heard all the words of my mouth.
 137:2	I will worship toward thy holy temple, and give thanks to thy name, on account of thy mercy and thy truth; for thou hast magnified thy holy name above every thing.
 137:3	In whatsoever day I shall call upon thee, hear me speedily; thou shalt abundantly provide me with thy power in my soul.
@@ -2362,7 +2362,7 @@
 137:5	And let them sing in the ways of the Lord; for great is the glory of the Lord.
 137:6	For the Lord is high, and yet regards the lowly; and he knows high things from afar off.
 137:7	Though I should walk in the midst of affliction, thou wilt quicken me; thou hast stretched forth thine hands against the wrath of mine enemies, and thy right hand has saved me.
-137:8	O Lord, thou shalt recompense them on my behalf: thy mercy, O Lord, endures for ever: overlook not the works of thine hands. Psalms < 137 > Public Domain
+137:8	O Lord, thou shalt recompense them on my behalf: thy mercy, O Lord, endures for ever: overlook not the works of thine hands.
 138:1	For the end, a Psalm of David. O Lord, thou hast proved me, and known me.
 138:2	Thou knowest my down-sitting and mine up-rising: thou understandest my thoughts long before.
 138:3	Thou hast traced my path and my bed, and hast foreseen all my ways.
@@ -2386,7 +2386,7 @@
 138:21	Have I not hated them, O Lord, that hate thee? and wasted away because of thine enemies?
 138:22	I have hated them with perfect hatred; they were counted my enemies.
 138:23	Prove me, O God, and know my heart; examine me, and know my paths;
-138:24	and see if there is any way of iniquity in me, and lead me in an everlasting way. Psalms < 138 > *138:1 Alex. + of Zacharias in the dispersion. †138:2 Gr. from afar. ‡138:3 q. d. of rushes, lit. rush. §138:9 Alex. κατ᾿ ὄρθον, toward the dawn. **138:11 Comp. Heb. Public Domain
+138:24	and see if there is any way of iniquity in me, and lead me in an everlasting way.
 139:1	For the end, a Psalm of David.
 139:2	Rescue me, O Lord, from the evil man; deliver me from the unjust man.
 139:3	Who have devised injustice in their hearts; all the day they prepared war.
@@ -2400,7 +2400,7 @@
 139:11	Coals of fire shall fall upon them on the earth; and thou shalt cast them down in afflictions: they shall not bear up under them.
 139:12	A talkative man shall not prosper on the earth: evils shall hunt the unrighteous man to destruction.
 139:13	I know that the Lord will maintain the cause of the poor, and the right of the needy ones.
-139:14	Surely the righteous shall give thanks to thy name: the upright shall dwell in thy presence. Psalms < 139 > ✡139:4 Rom. 3. 13. *139:13 Gr. singular. Public Domain
+139:14	Surely the righteous shall give thanks to thy name: the upright shall dwell in thy presence.
 140:1	A Psalm of David. O Lord, I have cried to thee; hear me: attend to the voice of my supplication, when I cry to thee.
 140:2	Let my prayer be set forth before thee as incense; the lifting up of my hands as an evening sacrifice.
 140:3	Set a watch, O Lord, on my mouth, and a strong door about my lips.
@@ -2410,7 +2410,7 @@
 140:7	As a lump of earth is crushed upon the ground, our bones have been scattered by the mouth of the grave.
 140:8	For mine eyes are to thee, O Lord God: I have hoped in thee; take not away my life.
 140:9	Keep me from the snare which they have set for me, and from the stumbling-blocks of them that work iniquity.
-140:10	Sinners shall fall by their own net: I am alone until I shall escape. Psalms < 140 > *140:3 Lit. a door of fortification. †140:4 Gr. pretend pretences. ‡140:4 Gr. in. §140:4 Gr. I will not. **140:5 q. d. lest I be injured by them. Public Domain
+140:10	Sinners shall fall by their own net: I am alone until I shall escape.
 141:1	A Psalm of instruction for David, when he was in the cave,—a Prayer.
 141:2	I cried to the Lord with my voice; with my voice I made supplication to the Lord.
 141:3	I will pour out before him my supplication: I will declare before him mine affliction.
@@ -2418,7 +2418,7 @@
 141:5	I looked on my right hand, and behold, for there was none that noticed me; refuge failed me; and there was none that cared for my soul.
 141:6	I cried unto thee, O Lord, and said, Thou art my hope, my portion in the land of the living.
 141:7	Attend to my supplication, for I am brought very low; deliver me from them that persecute me; for they are stronger than I.
-141:8	Bring my soul out of prison, that I may give thanks to thy name, O Lord; the righteous shall wait for me, until thou recompense me. Psalms < 141 > Public Domain
+141:8	Bring my soul out of prison, that I may give thanks to thy name, O Lord; the righteous shall wait for me, until thou recompense me.
 142:1	A Psalm of David, when his son pursued him. O Lord, attend to my prayer: hearken to my supplication in thy truth; hear me in thy righteousness.
 142:2	And enter not into judgment with thy servant, for in thy sight shall no man living be justified.
 142:3	For the enemy has persecuted my soul; he has brought my life down to the ground; he has made me to dwell in a dark place, as those that have been long dead.
@@ -2430,7 +2430,7 @@
 142:9	Deliver me from mine enemies, O Lord; for I have fled to thee for refuge.
 142:10	Teach me to do thy will; for thou art my God; thy good Spirit shall guide me in the straight way.
 142:11	Thou shalt quicken me, O Lord, for thy name's sake; in thy righteousness thou shalt bring my soul out of affliction.
-142:12	And in thy mercy thou wilt destroy mine enemies, and wilt destroy all those that afflict my soul; for I am thy servant. Psalms < 142 > *142:10 Alex. as Heb. 'land of uprightness.' Public Domain
+142:12	And in thy mercy thou wilt destroy mine enemies, and wilt destroy all those that afflict my soul; for I am thy servant.
 143:1	A Psalm of David concerning Goliad. Blessed be the Lord my God, who instructs my hands for battle, and my fingers for war.
 143:2	My mercy, and my refuge; my helper, and my deliverer; my protector, in whom I have trusted; who subdues my people under me.
 143:3	Lord, what is man, that thou art made known to him? or the son of man, that thou takest account of him?
@@ -2445,7 +2445,7 @@
 143:12	whose children are as plants, strengthened in their youth: their daughters are beautiful, sumptuously adorned after the similitude of a temple.
 143:13	Their garners are full, and bursting with one kind of store after another; their sheep are prolific, multiplying in their streets.
 143:14	Their oxen are fat: there is no falling down of a hedge, nor going out, nor cry in their folds.
-143:15	Men bless the people to whom this lot belongs, but blessed is the people whose God is the Lord. Psalms < 143 > *143:7 Gr. many. †143:10 Or, victory. ‡143:14 Or, habitations. Public Domain
+143:15	Men bless the people to whom this lot belongs, but blessed is the people whose God is the Lord.
 144:1	David's Psalm of praise. I will exalt thee, my God, my king; and I will bless thy name for ever and ever.
 144:2	Every day will I bless thee, and I will praise thy name for ever and ever.
 144:3	The Lord is great, and greatly to be praised; and there is no end of his greatness.
@@ -2467,7 +2467,7 @@
 144:18	The Lord is near to all that call upon him, to all that call upon him in truth.
 144:19	He will perform the desire of them that fear him: and he will hear their supplication, and save them.
 144:20	The Lord preserves all that love him: but all sinners he will utterly destroy.
-144:21	My mouth shall speak the praise of the Lord: and let all flesh bless his holy name for ever and ever. Psalms < 144 > *144:1 Lit. to the age, and to the age of the age. †144:2 Lit. to the age, and to the age of the age. ‡144:13 Gr. a kingdom of all ages. §144:13 Gr. in every generation and generation. Public Domain
+144:21	My mouth shall speak the praise of the Lord: and let all flesh bless his holy name for ever and ever.
 145:1	Alleluia, a Psalm of Aggæus and Zacharias. My soul, praise the Lord.
 145:2	While I live will I praise the Lord: I will sing praises to my God as long as I exist.
 145:3	Trust not in princes, nor in the children of men, in whom there is no safety.
@@ -2477,7 +2477,7 @@
 145:7	who executes judgment for the wronged: who gives food to the hungry. The Lord looses the fettered ones:
 145:8	the Lord gives wisdom to the blind: The Lord sets up the broken down: the Lord loves the righteous: the Lord preserves the strangers;
 145:9	he will relieve the orphan and widow: but will utterly remove the way of sinners.
-145:10	The Lord shall reign for ever, even thy God, O Sion, to all generations. Psalms < 145 > Public Domain
+145:10	The Lord shall reign for ever, even thy God, O Sion, to all generations.
 146:1	Alleluia, a Psalm of Aggæus and Zacharias. Praise ye the Lord: for psalmody is a good thing; let praise be sweetly sung to our God.
 146:2	The Lord builds up Jerusalem; and he will gather together the dispersed of Israel.
 146:3	He heals the broken in heart, and binds up their wounds.
@@ -2488,7 +2488,7 @@
 146:8	who covers the heaven with clouds, who prepares rain for the earth, who causes grass to spring up on the mountains, [and green herb for the service of men;]
 146:9	and gives to cattle their food, and to the young ravens that call upon him.
 146:10	He will not take pleasure in the strength of a horse; neither is he well-pleased with the legs of a man.
-146:11	The Lord takes pleasure in them that fear him, and in all that hope in his mercy. Psalms < 146 > *146:8 See Ps 103. 14. Public Domain
+146:11	The Lord takes pleasure in them that fear him, and in all that hope in his mercy.
 147:1	Alleluia, a Psalm of Aggæus and Zacharias. Praise the Lord, O Jerusalem; praise thy God, O Sion.
 147:2	For he has strengthened the bars of thy gates; he has blessed thy children within thee.
 147:3	He makes thy borders peaceful, and fills thee with the flour of wheat.
@@ -2497,7 +2497,7 @@
 147:6	Casting forth his ice like morsels: who shall stand before his cold?
 147:7	He shall send out his word, and melt them: he shall blow with his wind, and the waters shall flow.
 147:8	He sends his word to Jacob, his ordinances and judgments to Israel.
-147:9	He has not done so to any other nation; and he has not shewn them his judgments. Psalms < 147 > *147:1 In the original text, the following verses are numbered 12 to 20. †147:3 Lit. fat of wheat. ‡147:9 Gr. every. Public Domain
+147:9	He has not done so to any other nation; and he has not shewn them his judgments.
 148:1	Alleluia, a Psalm of Aggæus and Zacharias. Praise ye the Lord from the heavens: praise him in the highest.
 148:2	Praise ye him, all his angels: praise ye him, all his hosts.
 148:3	Praise him, sun and moon: praise him, all ye stars and light.
@@ -2511,7 +2511,7 @@
 148:11	kings of the earth, and all peoples; princes, and all judges of the earth:
 148:12	young men and virgins, old men with youths:
 148:13	let them praise the name of the Lord: for his name only is exalted; his praise is above the earth and heaven,
-148:14	and he shall exalt the horn of his people, there is a hymn for all his saints, even of the children of Israel, a people who draw near to him. Psalms < 148 > *148:14 Or, who is the praise of. Public Domain
+148:14	and he shall exalt the horn of his people, there is a hymn for all his saints, even of the children of Israel, a people who draw near to him.
 149:1	Alleluia. Sing to the Lord a new song: his praise is in the assembly of the saints.
 149:2	Let Israel rejoice in him that made him; and let the children of Sion exult in their king.
 149:3	Let them praise his name in the dance: let them sing praises to him with timbrel and psaltery.
@@ -2520,17 +2520,17 @@
 149:6	The high praises of God shall be in their throat, and two-edged swords in their hands;
 149:7	to execute vengeance on the nations, and punishments among the peoples;
 149:8	to bind their kings with fetters, and their nobles with manacles of iron;
-149:9	to execute on them the judgment written: this honour have all his saints. Psalms < 149 > *149:6 Gr. exaltations, q. d. extollings. †149:9 Gr. inscribed, sc. in the scripture. Public Domain
+149:9	to execute on them the judgment written: this honour have all his saints.
 150:1	Alleluia. Praise God in his holy places: praise him in the firmament of his power.
 150:2	Praise him on account of his mighty acts: praise him according to his abundant greatness.
 150:3	Praise him with the sound of a trumpet: praise him with psaltery and harp.
 150:4	Praise him with timbrel and dance: praise him with stringed instruments and the organ.
 150:5	Praise him with melodious cymbals: praise him with loud cymbals.
-150:6	Let every thing that has breath praise the Lord. Psalms < 150 > Public Domain
+150:6	Let every thing that has breath praise the Lord.
 151:1	This Psalm is a genuine one of David, though supernumerary, composed when he fought in single combat with Goliad. I was small among my brethren, and youngest in my father's house: I tended my father's sheep.
 151:2	My hands formed a musical instrument, and my fingers tuned a psaltery.
 151:3	And who shall tell my Lord? the Lord himself, he himself hears.
 151:4	He sent forth his angel, and took me from my father's sheep, and he anointed me with the oil of his anointing.
 151:5	My brothers were handsome and tall; but the Lord did not take pleasure in them.
 151:6	I went forth to meet the Philistine; and he cursed me by his idols.
-151:7	But I drew his own sword, and beheaded him, and removed reproach from the children of Israel. Psalms < 151 > *151:1 Alex. Goliath. Public Domain
+151:7	But I drew his own sword, and beheaded him, and removed reproach from the children of Israel.

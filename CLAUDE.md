@@ -264,20 +264,26 @@ Teksten per vers uitgelijnd (rij per vers, `.vr` met cellen `.c.g/.c.e/.c.n`):
   deuterocanoniek, 3–4 Makk, Gebed van Manasse, Ps 151; Daniël = Theodotion); `bronnen/grieks/nt/*.txt` = Nestle 1904 met
   lemma's (CC0); eenmalig gemaakt met `tools/grieks_bron.py`. NIET de Rahlfs-tekst publiceren (CCAT: niet in zijn geheel verspreiden).
 - Engels (Marco 15 dec.): `bronnen/engels/lxx/*.txt` = Brentons Engelse vertaling (zelfde uitgave, dus dezelfde versnummers;
-  onderverzen als Esther 1:1b gesplitst; geen Engels voor 3–4 Makk), `bronnen/engels/nt/*.txt` = KJV; eenmalig met
+  onderverzen als Esther 1:1b gesplitst; de regel '<Boek> < h > ... Public Domain' achter het laatste vers eruit; geen Engels voor 3–4 Makk), `bronnen/engels/nt/*.txt` = KJV; eenmalig met
   `tools/engels_bron.py` uit github ctatum20/brenton-septuagint-data en aruljohn/Bible-kjv.
 - Nederlands: Marco's vertaling via `bijbel.load_chapters` (zelfde bron als de Voorleesbijbel); psalmopschrift = vers 1 als
   de psalm bij vers 2 begint (Brenton-telling). De Voorleesbijbel linkt per hoofdstuk naar de lezer ("Lees naast het Grieks en Engels").
-Op de pagina (Marco 15 dec.): 1 of 2 van de 3 teksten (knoppen; volgorde omwisselbaar ⇄; `bg_lz_cols`), naast elkaar
-(breder venster), op mobiel (<700px) per vers onder elkaar; één tekst = doorlopende tekst met de Griekse alinea's.
+Op de pagina (Marco 15 dec., 2e versie na zijn feedback): keuzelijst "taal van de tekst" (`bg_lz_t1`), schakelaar Parallel
+(`bg_lz_par`) en een aparte keuzelijst voor de parallelle taal (`bg_lz_t2`), ⇄ wisselt ze om. Parallel = per vers naast elkaar
+met een scheidingslijn in het midden, OOK op mobiel (niet onder elkaar); zonder Parallel doorlopende tekst met de Griekse alinea's.
+Mannelijke voorleesstemmen (Marco 15 dec.: altijd mannelijk).
 Voorlezen (`bg_lz_mode`): één taal of afwisselend de twee getoonde teksten in de getoonde volgorde, per vers of per hoofdstuk
 (`bg_lz_per`); hoofdstuk herhalen (`bg_lz_repeat`), autoplay naar het volgende hoofdstuk (`bg_lz_auto`, fetch op dezelfde
 pagina), snelheid, stem per taal, klik op een versnummer = lees vanaf daar. Stem: ingesproken mp3 per hoofdstuk met tijden per vers
 (`docs/lezer/audio/<el|en|nl>/<slug>-<h>.mp3/.json`, gemaakt met `tools/lezer_audio.py <taal> <stem.onnx> "<bron>" <hoofdstukken>`,
 Piper; Grieks wordt monotonisch gemaakt) als die er is, anders de stem van het apparaat (Web Speech; Grieks ook monotonisch).
 Nederlands ingesproken met ronnie voor alle 40 hoofdstukken met eigen vertaling (opnieuw draaien na tekstwijzigingen:
-`python3 tools/lezer_audio.py nl <ronnie.onnx> "Stem: Piper nl_NL ronnie (medium)" nl`). Grieks/Engels: nog geen modellen
-(huggingface.co is vanuit de Claude-omgeving niet bereikbaar). Omvang ±0,3 MB per minuut: de hele Bijbel ingesproken past niet op Pages.
+`python3 tools/lezer_audio.py nl <ronnie.onnx> "Stem: Piper nl_NL ronnie (medium)" nl`). Grieks en Engels (15 dec., keuze op klank
+en licentie): Grieks `pocket:kostas` = Pocket TTS Greek (huggingface myned-ai/pocket-tts-greek, CC BY 4.0, naamsvermelding staat
+onder elk hoofdstuk), Engels `kokoro:bm_george` = Kokoro-82M (Apache 2.0, via kokoro-onnx; modelbestanden uit github
+thewh1teagle/kokoro-onnx release model-files-v1.0 in ~/kokoro). Ingesproken: dezelfde 40 hoofdstukken (`nl` als argument).
+Downloaden van Hugging Face vraagt in de Claude-omgeving ook de hosts *.hf.co (toegestaan 15 dec.). Omvang ±0,25 MB per minuut
+(32 kbit/s): de hele Bijbel ingesproken past niet op Pages; de rest leest de stem van het apparaat.
 Taal van de site (`bg_taal`, nl/en, dezelfde sleutel als de NL | EN-schakelaar van de concordantie): alle bediening en koppen via `data-i`/`data-en` in lezer.js (voorbereiding Engelse site).
 Woorden met een concordantie-ingang worden een link: NT op lemma (`lemma:` in de .md), LXX op woordvorm zonder accenten
 (alle vetgedrukte Griekse vormen in de .md, ook zonder ν ἐφελκυστικόν). Nieuwe ingang = vanzelf nieuwe links.

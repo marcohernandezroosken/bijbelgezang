@@ -71,6 +71,8 @@ def lxx(path):
             sub = gk.get(c, set())
             for x in verses:
                 t = re.sub(r'\s+', ' ', x['t']).strip()
+                # na het laatste vers staat in de bron '<Boek> < h > [voetnoten] Public Domain': weg
+                t = re.sub(r'\s*(?:[1-4I]+ )?[A-Z][^\s<>.,;:!?]*(?: [A-Z][^\s<>.,;:!?]*| and| the| of| I+)* < \d+ > .*$', '', t).strip()
                 v = str(x['v'])
                 # onderverzen (1b, 1c ...) die het Grieks apart heeft: splitsen
                 parts = re.split(r'(?:(?<=\s)|^)(\d+[a-z])\s(?=\S)', t)
@@ -78,7 +80,7 @@ def lxx(path):
                     out.append(f'{c}:{v}\t{parts[0].strip()}' if parts[0].strip() else None)
                     for k, s in zip(parts[1::2], parts[2::2]):
                         out.append(f'{c}:{k}\t{s.strip()}')
-                else:
+                elif t:
                     out.append(f'{c}:{v}\t{t}')
         open(os.path.join(OUT, 'lxx', slug + '.txt'), 'w', encoding='utf-8').write(
             '\n'.join(x for x in out if x) + '\n')

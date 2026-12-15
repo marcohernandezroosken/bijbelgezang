@@ -44,7 +44,7 @@
 1:43	And I spoke to you, and ye did not hearken to me; and ye transgressed the commandment of the Lord; and ye forced your way and went up into the mountain.
 1:44	And the Amorite who dwelt in that mountain came out to meet you, and pursued you as bees do, and wounded you from Seir to Herma.
 1:45	And ye sat down and wept before the Lord our God, and the Lord hearkened not to your voice, neither did he take heed to you.
-1:46	And ye dwelt in Cades many days, as many days as ye dwelt there. Deuteronomy < 1 > *1:6 Gr. to dwell. †1:11 Or, increase you. ‡1:13 Gr. give. §1:15 Perhaps, recorders: more lit. instructors in reading and writing. **1:16 Gr. his stranger. ††1:17 Gr. a face. ‡‡1:17 Gr. according to small and great. §§1:31 See Acts 13. 18, and note in the margin of English Bible on ἐτροφόρησεν. ***1:35 Gr. If one. †††1:36 Or, followed closely after the Lord. ‡‡‡1:41 Gr. go up. Public Domain
+1:46	And ye dwelt in Cades many days, as many days as ye dwelt there.
 2:1	And we turned and departed into the wilderness, by the way of the Red Sea, as the Lord spoke to me, and we compassed mount Seir many days.
 2:2	And the Lord said to me,
 2:3	Ye have compassed this mount long enough; turn therefore toward the north.
@@ -81,7 +81,7 @@
 2:34	And we took possession of all his cities at that time, and we utterly destroyed every city in succession, and their wives, and their children; we left no living prey.
 2:35	Only we took the cattle captive, and took the spoil of the cities.
 2:36	From Aroer, which is by the brink of the brook of Arnon, and the city which is in the valley, and as far as the mount of Galaad; there was not a city which escaped us: the Lord our God delivered all of them into our hands.
-2:37	Only we did not draw near to the children of Amman, even all the parts bordering on the brook Jaboc, and the cities in the mountain country, as the Lord our God charged us. Deuteronomy < 2 > *2:3 Or, Let it suffice you to compass. †2:11 Heb. giants. ‡2:18 Or, even Aroer. §2:22 Gr. them. **2:25 Or, for fear of thee. Hebraism. Public Domain
+2:37	Only we did not draw near to the children of Amman, even all the parts bordering on the brook Jaboc, and the cities in the mountain country, as the Lord our God charged us.
 3:1	And we turned and went by the way leading to Basan; and Og the king of Basan came out to meet us, he and all his people, to battle at Edraim.
 3:2	And the Lord said to me, Fear him not, for I have delivered him, and all his people, and all his land, into thy hands; and thou shalt do to him as thou didst to Seon king of the Amorites who dwelt in Esebon.
 3:3	And the Lord our God delivered him into our hands, even Og the king of Basan, and all his people; and we smote him until we left none of his seed.
@@ -110,7 +110,7 @@
 3:26	And the Lord because of you did not regard me, and hearkened not to me; and the Lord said to me, Let it suffice thee, speak not of this matter to me any more.
 3:27	Go up to the top of the quarried rock, and look with thine eyes westward, and northward, and southward, and eastward, and behold it with thine eyes, for thou shalt not go over this Jordan.
 3:28	And charge Joshua, and strengthen him, and encourage him; for he shall go before the face of this people, and he shall give them the inheritance of all the land which thou hast seen.
-3:29	And we abode in the valley near the house of Phogor. Deuteronomy < 3 > *3:11 Or, acropolis, citadel: or extremity of the land of the Ammonites. †3:27 i. e. Pisgah. Public Domain
+3:29	And we abode in the valley near the house of Phogor.
 4:1	And now, Israel, hear the ordinances and judgments, all that I teach you this day to do: that ye may live, and be multiplied, and that ye may go in and inherit the land, which the Lord God of your fathers gives you.
 4:2	Ye shall not add to the word which I command you, and ye shall not take from it: keep the commandments of the Lord our God, all that I command you this day.
 4:3	Your eyes have seen all that the Lord our God did in the case of Beel-phegor; for every man that went after Beel-phegor, the Lord your God has utterly destroyed him from among you.
@@ -159,7 +159,7 @@
 4:46	on the other side of Jordan, in the valley near the house of Phogor, in the land of Seon king of the Amorites, who dwelt in Esebon, whom Moses and the sons of Israel smote when they came out of the land of Egypt.
 4:47	And they inherited his land, and the land of Og king of Basan, two kings of the Amorites, who were beyond Jordan eastward.
 4:48	From Aroer, which is on the border of the brook Arnon, even to the mount of Seon, which is Aermon.
-4:49	All Araba beyond Jordan eastward under Asedoth hewn in the rock. Deuteronomy < 4 > *4:9 Gr. soul. †4:13 Gr. words or sayings. ‡4:19 Gr. order of heaven. §4:22 Gr. I die. ✡4:24 Heb. 12. 29. **4:28 Gr. shall not see, etc. ††4:29 Gr. thy. ‡‡4:29 Gr. thy. §§4:29 Gr. thy. ***4:30 Gr. all these words shall find you. Hebraism. †††4:34 Gr. before thee seeing. ‡‡‡4:38 Or, greater. §§§4:42 Gr. before yesterday and the third day. Hebraism. *4:43 Or, the Gaddite. †4:46 i. e. the east side. ‡4:49 Heb. the plain. §4:49 Or, the quarried rock. Heb. Ashdoth Pisgah. Public Domain
+4:49	All Araba beyond Jordan eastward under Asedoth hewn in the rock.
 5:1	And Moses called all Israel, and said to them, Hear, Israel, the ordinances and judgments, all that I speak in your ears this day, and ye shall learn them, and observe to do them.
 5:2	The Lord your God made a covenant with you in Choreb.
 5:3	The Lord did not make this covenant with your fathers, but with you: ye are all here alive this day.
@@ -192,7 +192,7 @@
 5:30	Go, say to them, Return ye to your houses;
 5:31	but stand thou here with me, and I will tell thee all the commands, and the ordinances, and the judgments, which thou shalt teach them, and let them do so in the land which I give them for an inheritance.
 5:32	And ye shall take heed to do as the Lord thy God commanded thee; ye shall not turn aside to the right hand or to the left,
-5:33	according to all the way which the Lord thy God commanded thee to walk in it, that he may give thee rest; and that it may be well with thee, and ye may prolong your days on the land which ye shall inherit. Deuteronomy < 5 > *5:10 Gr. to them that love, etc. to the number of thousands. ✡5:16 Mat. 15. 4; Eph. 6. 1. †5:24 Or, by this day. ‡5:29 Gr. Who will give that there should be so an heart, etc. Public Domain
+5:33	according to all the way which the Lord thy God commanded thee to walk in it, that he may give thee rest; and that it may be well with thee, and ye may prolong your days on the land which ye shall inherit.
 6:1	And these are the commands, and the ordinances, and the judgments, as many as the Lord our God gave commandment to teach you to do so in the land on which ye enter to inherit it.
 6:2	That ye may fear the Lord your God, keep ye all his ordinances, and his commandments, which I command thee to-day, thou, and thy sons, and thy sons' sons, all the days of thy life, that ye may live many days.
 6:3	Hear, therefore, O Israel, and observe to do them, that it may be well with thee, and that ye may be greatly multiplied, as the Lord God of thy fathers said that he would give thee a land flowing with milk and honey: and these are the ordinances, and the judgments, which the Lord commanded the children of Israel in the wilderness, when they had gone forth from the land of Egypt.
@@ -217,7 +217,7 @@
 6:22	And the Lord wrought signs and great and grievous wonders in Egypt, on Pharao and on his house before us.
 6:23	And he brought us out thence to give us this land, which he sware to give to our fathers.
 6:24	And the Lord charged us to observe all these ordinances; to fear the Lord our God, that it may be well with us for ever, that we may live, as even to-day.
-6:25	And there shall be mercy to us, if we take heed to keep all these commands before the Lord our God, as he has commanded us. Deuteronomy < 6 > ✡6:4 Mat. 22. 37; Luke 10. 27. *6:11 Or, pits or pools. ✡6:13 Mat. 4. 10. ✡6:16 Mat. 4. 7. †6:20 Gr. to-morrow. ‡6:22 Gr. gave. §6:22 Gr. evil. Public Domain
+6:25	And there shall be mercy to us, if we take heed to keep all these commands before the Lord our God, as he has commanded us.
 7:1	And when the Lord thy God shall bring thee into the land, into which thou goest to possess it, and shall remove great nations from before thee, the Chettite, and Gergesite, and Amorite, and Chananite, and Pherezite, and Evite, and Jebusite, seven nations more numerous and stronger than you,
 7:2	and the Lord thy God shall deliver them into thy hands, then thou shalt smite them: thou shalt utterly destroy them: thou shalt not make a covenant with them, neither shall ye pity them:
 7:3	neither shall ye contract marriages with them: thou shalt not give thy daughter to his son, and thou shalt not take his daughter to thy son.
@@ -243,7 +243,7 @@
 7:23	And the Lord thy God shall deliver them into thy hands, and thou shalt destroy them with a great destruction, until ye shall have utterly destroyed them.
 7:24	And he shall deliver their kings into your hands, and ye shall destroy their name from that place; none shall stand up in opposition before thee, until thou shalt have utterly destroyed them.
 7:25	Ye shall burn with fire the graven images of their gods: thou shalt not covet their silver, neither shalt thou take to thyself gold from them, lest thou shouldest offend thereby, because it is an abomination to the Lord thy God.
-7:26	And thou shalt not bring an abomination into thine house, so shouldest thou be an accursed thing like it; thou shalt utterly hate it, and altogether abominate it, because it is an accursed thing. Deuteronomy < 7 > *7:13 Gr. belly. †7:14 Gr. and. ‡7:17 Gr. more. §7:26 Gr. shalt. Public Domain
+7:26	And thou shalt not bring an abomination into thine house, so shouldest thou be an accursed thing like it; thou shalt utterly hate it, and altogether abominate it, because it is an accursed thing.
 8:1	Ye shall observe to do all the commands which I charge you to-day, that ye may live and be multiplied, and enter in and inherit the land, which the Lord your God sware to give to your fathers.
 8:2	And thou shalt remember all the way which the Lord thy God led thee in the wilderness, that he might afflict thee, and try thee, and that the things in thine heart might be made manifest, whether thou wouldest keep his commandments or no.
 8:3	And he afflicted thee and straitened thee with hunger, and fed thee with manna, which thy fathers knew not; that he might teach thee that man shall not live by bread alone, but by every word that proceeds out of the mouth of God shall man live.
@@ -263,7 +263,7 @@
 8:17	Lest thou shouldest say in thine heart, My strength, and the power of mine hand have wrought for me this great wealth.
 8:18	But thou shalt remember the Lord thy God, that he gives thee strength to get wealth; even that he may establish his covenant, which the Lord sware to thy fathers, as at this day.
 8:19	And it shall come to pass if thou do at all forget the Lord thy God, and shouldest go after other gods, and serve them, and worship them, I call heaven and earth to witness against you this day, that ye shall surely perish.
-8:20	As also the other nations which the Lord God destroys before your face, so shall ye perish, because ye hearkened not to the voice of the Lord your God. Deuteronomy < 8 > ✡8:3 Mat. 4. 4. *8:7 Or, issuing from deep places. Public Domain
+8:20	As also the other nations which the Lord God destroys before your face, so shall ye perish, because ye hearkened not to the voice of the Lord your God.
 9:1	Hear, O Israel: Thou goest this day across Jordan to inherit nations greater and stronger than yourselves, cities great and walled up to heaven;
 9:2	a people great and many and tall, the sons of Enac, whom thou knowest, and concerning whom thou hast heard say, Who can stand before the children of Enac?
 9:3	And thou shalt know to-day, that the Lord thy God he shall go before thy face: he is a consuming fire; he shall destroy them, and he shall turn them back before thee, and shall destroy them quickly, as the Lord said to thee.
@@ -292,7 +292,7 @@
 9:26	And I prayed to God, and said, O Lord, King of gods, destroy not thy people and thine inheritance, whom thou didst redeem, whom thou broughtest out of the land of Egypt with thy great power, and with thy strong hand, and with thy high arm.
 9:27	Remember Abraam, and Isaac, and Jacob thy servants, to whom thou swarest by thyself: look not upon the hardness of heart of this people, and their impieties, and their sins.
 9:28	Lest the inhabitants of the land whence thou broughtest us out speak, saying, Because the Lord could not bring them into the land of which he spoke to them, and because he hated them, has he brought them forth to slay them in the wilderness.
-9:29	And these are thy people and thy portion, whom thou broughtest out of the land of Egypt with thy great strength, and with thy mighty hand, and with thy high arm. Deuteronomy < 9 > *9:15 Gr. on. †9:16 Gr. to do. ‡9:19 Gr. am. §9:22 Heb. Taberah, Massah, and Kibroth Hattavah. **9:22 Heb. Taberah, Massah, and Kibroth Hattavah. ††9:22 Heb. Taberah, Massah, and Kibroth Hattavah. ‡‡9:24 Or, toward the Lord. §§9:26 Or, portion or part. Public Domain
+9:29	And these are thy people and thy portion, whom thou broughtest out of the land of Egypt with thy great strength, and with thy mighty hand, and with thy high arm.
 10:1	At that time the Lord said to me, Hew for thyself two stone tables as the first, and come up to me into the mountain, and thou shalt make for thyself an ark of wood.
 10:2	And thou shalt write upon the tables the words which were on the first tables which thou didst break, and thou shalt put them into the ark.
 10:3	So I made an ark of boards of incorruptible wood, and I hewed tables of stone like the first, and I went up to the mountain, and the two tables were in my hand.
@@ -314,7 +314,7 @@
 10:19	And ye shall love the stranger; for ye were strangers in the land of Egypt.
 10:20	Thou shalt fear the Lord thy God, and serve him, and shalt cleave to him, and shalt swear by his name.
 10:21	He is thy boast, and he is thy God, who has wrought in the midst of thee these great and glorious things, which thine eyes have seen.
-10:22	With seventy souls your fathers went down into Egypt; but the Lord thy God has made thee as the stars of heaven in multitude. Deuteronomy < 10 > *10:10 Gr. stood. ✡10:14 1 Cor. 10. 26,28. †10:16 Gr. and. ‡10:17 Gr. wonder at or admire a face. Public Domain
+10:22	With seventy souls your fathers went down into Egypt; but the Lord thy God has made thee as the stars of heaven in multitude.
 11:1	Therefore thou shalt love the Lord thy God, and shalt observe his appointments, and his ordinances, and his commandments, and his judgments, always.
 11:2	And ye shall know this day; for I speak not to your children, who know not and have not seen the discipline of the Lord thy God, and his wonderful works, and his strong hand, and his high arm,
 11:3	and his miracles, and his wonders, which he wrought in the midst of Egypt on Pharao king of Egypt, and all his land;
@@ -346,7 +346,7 @@
 11:29	And it shall come to pass when the Lord thy God shall have brought thee into the land into which thou goest over to inherit it, then thou shalt put blessing on mount Garizin, and the curse upon mount Gæbal.
 11:30	Lo! are not these beyond Jordan, behind, westward in the land of Chanaan, which lies westward near Golgol, by the high oak?
 11:31	For ye are passing over Jordan, to go in and inherit the land, which the Lord our God gives you to inherit always, and ye shall dwell in it.
-11:32	And ye shall take heed to do all his ordinances, and these judgments, as many as I set before you to-day. Deuteronomy < 11 > *11:16 Gr. made broad. †11:20 Or, thresholds. Public Domain
+11:32	And ye shall take heed to do all his ordinances, and these judgments, as many as I set before you to-day.
 12:1	And these are the ordinances and the judgments, which ye shall observe to do in the land, which the Lord God of your fathers gives you for an inheritance, all the days which ye live upon the land.
 12:2	Ye shall utterly destroy all the places in which they served their gods, whose land ye inherit, on the high mountains and on the hills, and under the thick tree.
 12:3	And ye shall destroy their altars, and break in pieces their pillars, and ye shall cut down their groves, and ye shall burn with fire the graven images of their gods, and ye shall abolish their name out of that place.
@@ -377,7 +377,7 @@
 12:28	Beware and hearken, and thou shalt do all the commands which I charge thee, that it may be well with thee and with thy sons for ever, if thou shalt do that which is pleasing and good before the Lord thy God.
 12:29	And if the Lord thy God shall utterly destroy the nations, to whom thou goest in thither to inherit their land, from before thee, and thou shalt inherit it, and dwell in their land;
 12:30	take heed to thyself that thou seek not to follow them after they are destroyed before thee, saying, How do these nations act towards their gods? I will do likewise.
-12:31	Thou shalt not do so to thy God; for they have sacrificed to their gods the abominations of the Lord which he hates, for they burn their sons and their daughters in fire to their gods. Deuteronomy < 12 > *12:6 Gr. vows. †12:20 Gr. in all. ‡12:31 Gr. in, or, among. Public Domain
+12:31	Thou shalt not do so to thy God; for they have sacrificed to their gods the abominations of the Lord which he hates, for they burn their sons and their daughters in fire to their gods.
 13:1	Every word that I command you this day, it shalt thou observe to do: thou shalt not add to it, nor diminish from it.
 13:2	And if there arise within thee a prophet, or one who dreams a dream, and he gives thee a sign or a wonder,
 13:3	and the sign or the wonder come to pass which he spoke to thee, saying, Let us go and serve other gods, which ye know not;
@@ -396,7 +396,7 @@
 13:16	thou shalt utterly destroy all the dwellers in that land with the edge of the sword; ye shall solemnly curse it, and all things in it.
 13:17	And all its spoils thou shalt gather into its public ways, and thou shalt burn the city with fire, and all its spoils publicly before the Lord thy God; and it shall be uninhabited for ever, it shall not be built again.
 13:18	And there shall nothing of the cursed thing cleave to thy hand, that the Lord may turn from his fierce anger, and shew thee mercy, and pity thee, and multiply thee, as he sware to thy fathers;
-13:19	if thou wilt hear the voice of the Lord thy God, to keep his commandments, all that I charge thee this day, to do that which is good and pleasing before the Lord thy God. Deuteronomy < 13 > *13:18 Heb. give. Public Domain
+13:19	if thou wilt hear the voice of the Lord thy God, to keep his commandments, all that I charge thee this day, to do that which is good and pleasing before the Lord thy God.
 14:1	Ye are the children of the Lord your God: ye shall not make any baldness between your eyes for the dead.
 14:2	For thou art a holy people to the Lord thy God, and the Lord thy God has chosen thee to be a peculiar people to himself of all the nations on the face of the earth.
 14:3	Ye shall not eat any abominable thing.
@@ -424,7 +424,7 @@
 14:26	And thou shalt give the money for whatsoever thy soul shall desire, for oxen or for sheep, or for wine, or thou shalt lay it out on strong drink, or on whatsoever thy soul may desire, and thou shalt eat there before the Lord thy God, and thou shalt rejoice and thy house,
 14:27	and the Levite that is in thy cities, because he has not a portion or inheritance with thee.
 14:28	After three years thou shalt bring out all the tithes of thy fruits, in that year thou shalt lay it up in thy cities.
-14:29	And the Levite shall come, because he has no part or lot with thee, and the stranger, and the orphan, and the widow which is in thy cities; and they shall eat and be filled, that the Lord thy God may bless thee in all the works which thou shalt do. Deuteronomy < 14 > *14:5 Or, buffalo. †14:12 i. e. birds. ‡14:18 Or, heron. §14:18 Or, flamingo. Public Domain
+14:29	And the Levite shall come, because he has no part or lot with thee, and the stranger, and the orphan, and the widow which is in thy cities; and they shall eat and be filled, that the Lord thy God may bless thee in all the works which thou shalt do.
 15:1	Every seven years thou shalt make a release.
 15:2	And this is the ordinance of the release: thou shalt remit every private debt which thy neighbour owes thee, and thou shalt not ask payment of it from thy brother; for it has been called a release to the Lord thy God.
 15:3	Of a stranger thou shalt ask again whatsoever he has of thine, but to thy brother thou shalt remit his debt to thee.
@@ -447,7 +447,7 @@
 15:20	Thou shalt eat it before the Lord year by year in the place which the Lord thy God shall choose, thou and thy house.
 15:21	And if there be in it a blemish, if it be lame or blind, an evil blemish, thou shalt not sacrifice it to the Lord thy God.
 15:22	Thou shalt eat it in thy cities; the unclean in thee and the clean shall eat it in like manner, as the doe or the stag.
-15:23	Only ye shall not eat the blood; thou shalt pour it out on the earth as water. Deuteronomy < 15 > Public Domain
+15:23	Only ye shall not eat the blood; thou shalt pour it out on the earth as water.
 16:1	Observe the month of new corn, and thou shalt sacrifice the passover to the Lord thy God; because in the month of new corn thou camest out of Egypt by night.
 16:2	And thou shalt sacrifice the passover to the Lord thy God, sheep and oxen in the place which the Lord thy God shall choose to have his name called upon it.
 16:3	Thou shalt not eat leaven with it; seven days shalt thou eat unleavened bread with it, bread of affliction, because ye came forth out of Egypt in haste; that ye may remember the day of your coming forth out of the land of Egypt all the days of your life.
@@ -469,7 +469,7 @@
 16:19	they shall not wrest judgment, nor favour persons, nor receive a gift; for gifts blind the eyes of the wise, and pervert the words of the righteous.
 16:20	Thou shalt justly pursue justice, that ye may live, and go in and inherit the land which the Lord thy God gives thee.
 16:21	Thou shalt not plant for thyself a grove; thou shalt not plant for thyself any tree near the altar of thy God.
-16:22	Thou shalt not set up for thyself a pillar, which the Lord thy God hates. Deuteronomy < 16 > *16:7 Gr. houses. †16:8 See Lev. 23. 6; Num. 29. 35; 2 Chr. 7. 9. ‡16:8 Gr. shall etc. §16:8 Gr. for or by a soul. **16:17 Gr. your. ††16:21 Gr. make. Public Domain
+16:22	Thou shalt not set up for thyself a pillar, which the Lord thy God hates.
 17:1	Thou shalt not sacrifice to the Lord thy God a calf or a sheep, in which there is a blemish, or any evil thing; for it is an abomination to the Lord thy God.
 17:2	And if there should be found in any one of thy cities, which the Lord thy God gives thee, a man or a woman who shall do that which is evil before the Lord thy God, so as to transgress his covenant,
 17:3	and they should go and serve other gods, and worship them, the sun, or the moon, or any of the host of heaven, which he commanded thee not to do,
@@ -489,7 +489,7 @@
 17:17	And he shall not multiply to himself wives, lest his heart turn away; and he shall not greatly multiply to himself silver and gold.
 17:18	And when he shall be established in his government, then shall he write for himself this repetition of the law into a book by the hands of the priests the Levites;
 17:19	and it shall be with him, and he shall read in it all the days of his life, that he may learn to fear the Lord thy God, and to keep all these commandments, and to observe these ordinances:
-17:20	that his heart be not lifted up above his brethren, that he depart not from the commandments on the right hand or on the left; that he and his sons may reign long in his dominion among the children of Israel. Deuteronomy < 17 > ✡17:6 John 8. 17. *17:6 Gr. dies shall not die. †17:8 Gr. blood between blood, etc. ‡17:17 Gr. change. §17:20 Gr. from. Heb.—מ. Public Domain
+17:20	that his heart be not lifted up above his brethren, that he depart not from the commandments on the right hand or on the left; that he and his sons may reign long in his dominion among the children of Israel.
 18:1	The priests, the Levites, even the whole tribe of Levi, shall have no part nor inheritance with Israel; the burnt-offerings of the Lord are their inheritance, they shall eat them.
 18:2	And they shall have no inheritance among their brethren; the Lord himself is his portion, as he said to him.
 18:3	And this is the due of the priests in the things coming from the people from those who offer sacrifices, whether it be a calf or a sheep; and thou shalt give the shoulder to the priest, and the cheeks, and the great intestine:
@@ -511,7 +511,7 @@
 18:19	And whatever man shall not hearken to whatsoever words that prophet shall speak in my name, I will take vengeance on him.
 18:20	But the prophet whosoever shall impiously speak in my name a word which I have not commanded him to speak, and whosoever shall speak in the name of other gods, that prophet shall die.
 18:21	But if thou shalt say in thine heart, How shall we know the word which the Lord has not spoken?
-18:22	Whatsoever words that prophet shall speak in the name of the Lord, and they shall not come true, and not come to pass, this is the thing which the Lord has not spoken; that prophet has spoken wickedly: ye shall not spare him. Deuteronomy < 18 > *18:6 i. e. God. †18:10 Gr. divines. ✡18:15 Acts 3. 22. ✡18:19 Acts 3. 23. Public Domain
+18:22	Whatsoever words that prophet shall speak in the name of the Lord, and they shall not come true, and not come to pass, this is the thing which the Lord has not spoken; that prophet has spoken wickedly: ye shall not spare him.
 19:1	And when the Lord thy God shall have destroyed the nations, which God gives thee, even the land, and ye shall inherit them, and dwell in their cities, and in their houses,
 19:2	thou shalt separate for thyself three cities in the midst of thy land, which the Lord thy God gives thee.
 19:3	Take a survey of thy way, and thou shalt divide the coasts of thy land, which the Lord thy God apportions to thee, into three parts, and there shall be there a refuge for every manslayer.
@@ -532,7 +532,7 @@
 19:18	And the judges shall make diligent inquiry, and, behold, if an unjust witness has borne unjust testimony; and has stood up against his brother;
 19:19	then shall ye do to him as he wickedly devised to do against his brother, and thou shalt remove the evil from yourselves.
 19:20	And the rest shall hear and fear, and do no more according to this evil thing in the midst of you.
-19:21	Thine eye shall not spare him: thou shalt exact life for life, eye for eye, tooth for tooth, hand for hand, foot for foot. Deuteronomy < 19 > *19:4 Gr. before yesterday and the third day. †19:6 Gr. smite his life. ‡19:15 Gr. remain. ✡19:15 2 Cor. 13. 1. Public Domain
+19:21	Thine eye shall not spare him: thou shalt exact life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.
 20:1	And if thou shouldest go forth to war against thine enemies, and shouldest see horse, and rider, and a people more numerous than thyself; thou shalt not be afraid of them, for the Lord thy God is with thee, who brought thee up out of the land of Egypt.
 20:2	And it shall come to pass whenever thou shalt draw nigh to battle, that the priest shall draw nigh and speak to the people, and shall say to them,
 20:3	Hear, O Israel; ye are going this day to battle against your enemies: let not your heart faint, fear not, neither be confounded, neither turn aside from their face.
@@ -552,7 +552,7 @@
 20:17	but ye shall surely curse them, the Chettite, and the Amorite, and the Chananite, and the Pherezite, and the Evite, and the Jebusite, and the Gergesite; as the Lord thy God commanded thee:
 20:18	that they may not teach you to do all their abominations, which they did to their gods, and so ye should sin before the Lord your God.
 20:19	And if thou shouldest besiege a city many days to prevail against it by war to take it, thou shalt not destroy its trees, by applying an iron tool to them, but thou shalt eat of it, and shalt not cut it down: Is the tree that is in the field a man, to enter before thee into the work of the siege?
-20:20	But the tree which thou knowest to be not fruit-bearing, this thou shalt destroy and cut down; and thou shalt construct a mound against the city, which makes war against thee, until it be delivered up. Deuteronomy < 20 > *20:19 Gr. one city. †20:19 Gr. against thee. ‡20:19 Gr. the trench. See Mat. 3. 10. Public Domain
+20:20	But the tree which thou knowest to be not fruit-bearing, this thou shalt destroy and cut down; and thou shalt construct a mound against the city, which makes war against thee, until it be delivered up.
 21:1	And if one be found slain with the sword in the land, which the Lord thy God gives thee to inherit, having fallen in the field, and they do not know who has smitten him;
 21:2	thine elders and thy judges shall come forth, and shall measure the distances of the cities round about the slain man:
 21:3	and it shall be that the city which is nearest to the slain man the elders of that city shall take a heifer of the herd, which has not laboured, and which has not borne a yoke.
@@ -575,7 +575,7 @@
 21:20	and they shall say to the men of their city, This our son is disobedient and contentious, he hearkens not to our voice, he is a reveller and a drunkard.
 21:21	And the men of his city shall stone him with stones, and he shall die; and thou shalt remove the evil one from yourselves, and the rest shall hear and fear.
 21:22	And if there be sin in any one, and the judgment of death be upon him, and he be put to death, and ye hang him on a tree:
-21:23	his body shall not remain all night upon the tree, but ye shall by all means bury it in that day; for every one that is hanged on a tree is cursed of God; and ye shall by no means defile the land which the Lord thy God gives thee for an inheritance. Deuteronomy < 21 > *21:3 Gr. drawn. †21:4 Gr. cut the sinews. i. e. of the neck. ‡21:5 Gr. his name. Hebraism. §21:5 Gr. at their mouth. **21:8 Gr. may not be in thy people. ††21:11 Gr. think about her. ‡‡21:15 Gr. one of them. §§21:17 Gr. the beginning or chief. ✡21:23 Gal. 3. 13. Public Domain
+21:23	his body shall not remain all night upon the tree, but ye shall by all means bury it in that day; for every one that is hanged on a tree is cursed of God; and ye shall by no means defile the land which the Lord thy God gives thee for an inheritance.
 22:1	When thou seest the calf of thy brother or his sheep wandering in the way, thou shalt not overlook them; thou shalt by all means turn them back to thy brother, and thou shalt restore them to him.
 22:2	And if thy brother do not come nigh thee, and thou dost not know him, thou shalt bring it into thy house within; and it shall be with thee until thy brother shall seek them, and thou shalt restore them to him.
 22:3	Thus shalt thou do to his ass, and thus shalt thou do to his garment, and thus shalt thou do to every thing that thy brother has lost; whatsoever shall have been lost by him, and thou shalt have found, thou shalt not have power to overlook.
@@ -604,7 +604,7 @@
 22:26	And the damsel has not committed a sin worthy of death; as if a man should rise up against his neighbour, and slay him, so is this thing;
 22:27	because he found her in the field; the betrothed damsel cried, and there was none to help her.
 22:28	And if any one should find a young virgin who has not been betrothed, and should force her and lie with her, and be found,
-22:29	the man who lay with her shall give to the father of the damsel fifty silver didrachms, and she shall be his wife, because he has humbled her; he shall never be able to put her away. Deuteronomy < 22 > *22:11 Gr. false or adulterated or drossy. †22:26 Gr. his life. Public Domain
+22:29	the man who lay with her shall give to the father of the damsel fifty silver didrachms, and she shall be his wife, because he has humbled her; he shall never be able to put her away.
 23:1	A man shall not take his father's wife, and shall not uncover his father's skirt.
 23:2	He that is fractured or mutilated in his private parts shall not enter into the assembly of the Lord.
 23:3	One born of a harlot shall not enter into the assembly of the Lord.
@@ -630,7 +630,7 @@
 23:23	But if thou shouldest be unwilling to vow, it is not sin in thee.
 23:24	Thou shalt observe the words that proceed from between thy lips; and as thou hast vowed a gift to the Lord God, so shalt thou do that which thou hast spoken with thy mouth.
 23:25	And if thou shouldest go into the corn field of thy neighbour, then thou mayest gather the ears with thy hands; but thou shalt not put the sickle to thy neighbour's corn.
-23:26	And if thou shouldest go into the vineyard of thy neighbour, thou shalt eat grapes sufficient to satisfy thy desire; but thou mayest not put them into a vessel. Deuteronomy < 23 > *23:15 i. e. would if thou wert disobedient. †23:18 Or, sodomitess or harlot. ‡23:18 Or, sodomite. Public Domain
+23:26	And if thou shouldest go into the vineyard of thy neighbour, thou shalt eat grapes sufficient to satisfy thy desire; but thou mayest not put them into a vessel.
 24:1	And if any one should take a wife, and should dwell with her, then it shall come to pass if she should not have found favour before him, because he has found some unbecoming thing in her, that he shall write for her a bill of divorcement, and give it into her hands, and he shall send her away out of his house.
 24:2	And if she should go away and be married to another man;
 24:3	and the last husband should hate her, and write for her a bill of divorcement; and should give it into her hands, and send her away out of his house, and the last husband should die, who took her to himself for a wife;
@@ -652,7 +652,7 @@
 24:19	And when thou shalt have reaped corn in thy field, and shalt have forgotten a sheaf in thy field, thou shalt not return to take it; it shall be for the stranger, and the orphan, and the widow, that the Lord thy God may bless thee in all the works of thy hands.
 24:20	And if thou shouldest gather thine olives, thou shalt not return to collect the remainder; it shall be for the stranger, and the fatherless, and the widow, and thou shalt remember that thou wast a bondman in the land of Egypt; therefore I command thee to do this thing.
 24:21	And whensoever thou shalt gather the grapes of thy vineyard, thou shalt not glean what thou hast left; it shall be for the stranger, and the orphan, and the widow:
-24:22	and thou shalt remember that thou wast a bondman in the land of Egypt; therefore I command thee to do this thing. Deuteronomy < 24 > *24:1 Or, book. †24:5 Lit. guiltless. ‡24:6 Gr. this man. §24:7 Gr. a soul. **24:13 ie. mercy shewn by thee. ††24:16 Gr. die in his own sin. Public Domain
+24:22	and thou shalt remember that thou wast a bondman in the land of Egypt; therefore I command thee to do this thing.
 25:1	And if there should be a dispute between men, and they should come forward to judgment, and the judges judge, and justify the righteous, and condemn the wicked:
 25:2	then it shall come to pass, if the unrighteous should be worthy of stripes, thou shalt lay him down before the judges, and they shall scourge him before them according to his iniquity.
 25:3	And they shall scourge him with forty stripes in number, they shall not inflict more; for if thou shouldest scourge him with more stripes beyond these stripes, thy brother will be disgraced before thee.
@@ -671,7 +671,7 @@
 25:16	For every one that does this is an abomination to the Lord thy God, even every one that does injustice.
 25:17	Remember what things Amalec did to thee by the way, when thou wentest forth out of the land of Egypt:
 25:18	how he withstood thee in the way, and harassed thy rear, even those that were weary behind thee, and thou didst hunger and wast weary; and he did not fear God.
-25:19	And it shall come to pass whenever the Lord thy God shall have given thee rest from all thine enemies round about thee, in the land which the Lord thy God gives thee to inherit, thou shalt blot out the name of Amalec from under heaven, and shalt not forget to do it. Deuteronomy < 25 > ✡25:4 1 Cor. 9. 9. ✡25:5 Mat. 22. 24. *25:6 Gr. constituted. †25:7 Gr. has not been willing. ‡25:13 Gr. or. §25:14 Gr. or. Public Domain
+25:19	And it shall come to pass whenever the Lord thy God shall have given thee rest from all thine enemies round about thee, in the land which the Lord thy God gives thee to inherit, thou shalt blot out the name of Amalec from under heaven, and shalt not forget to do it.
 26:1	And it shall be when thou shalt have entered into the land, which the Lord thy God gives thee to inherit it, and thou shalt have inherited it, and thou shalt have dwelt upon it,
 26:2	that thou shalt take of the first of the fruits of thy land, which the Lord thy God gives thee, and thou shalt put them into a basket, and thou shalt go to the place which the Lord thy God shall choose to have his name called there.
 26:3	And thou shalt come to the priest who shall be in those days, and thou shalt say to him, I testify this day to the Lord my God, that I am come into the land which the Lord sware to our fathers to give to us.
@@ -690,7 +690,7 @@
 26:16	On this day the Lord thy God charged thee to keep all the ordinances and judgments; and ye shall observe and do them, with all your heart, and with all your soul.
 26:17	Thou hast chosen God this day to be thy God, and to walk in all his ways, and to observe his ordinances and judgments, and to hearken to his voice.
 26:18	And the Lord has chosen thee this day that thou shouldest be to him a peculiar people, as he said, to keep his commands;
-26:19	and that thou shouldest be above all nations, as he has made thee renowned, and a boast, and glorious, that thou shouldest be a holy people to the Lord thy God, as he has spoken. Deuteronomy < 26 > *26:14 Or, person. Public Domain
+26:19	and that thou shouldest be above all nations, as he has made thee renowned, and a boast, and glorious, that thou shouldest be a holy people to the Lord thy God, as he has spoken.
 27:1	And Moses and the elders of Israel commanded, saying, Keep all these commands, all that I command you this day.
 27:2	And it shall come to pass in the day when ye shall cross over Jordan into the land which the Lord thy God gives thee, that thou shalt set up for thyself great stones, and shalt plaster them with plaster.
 27:3	And thou shalt write on these stones all the words of this law, as soon as ye have crossed Jordan, when ye are entered into the land, which the Lord God of thy fathers gives thee, a land flowing with milk and honey, according as the Lord God of thy fathers said to thee.
@@ -716,7 +716,7 @@
 27:23	Cursed is he that lies with his daughter-in-law: and all the people shall say, So be it. Cursed is he that lies with his wife's sister: and all the people shall say, So be it.
 27:24	Cursed is he that smites his neighbour secretly: and all the people shall say, So be it.
 27:25	Cursed is he whosoever shall have taken a bribe to slay an innocent man: and all the people shall say, So be it.
-27:26	Cursed is every man that continues not in all the words of this law to do them: and all the people shall say, So be it. Deuteronomy < 27 > *27:25 Gr. to smite the life of innocent blood. ✡27:26 Gal. 3. 10. Public Domain
+27:26	Cursed is every man that continues not in all the words of this law to do them: and all the people shall say, So be it.
 28:1	And it shall come to pass, if thou wilt indeed hear the voice of the Lord thy God, to observe and do all these commands, which I charge thee this day, that the Lord thy God shall set thee on high above all the nations of the earth;
 28:2	and all these blessings shall come upon thee, and shall find thee. If thou wilt indeed hear the voice of the Lord thy God,
 28:3	blessed shalt thou be in the city, and blessed shalt thou be in the field.
@@ -784,7 +784,7 @@
 28:65	Moreover among those nations he will not give thee quiet, neither by any means shall the sole of thy foot have rest; and the Lord shall give thee there another and a misgiving heart, and failing eyes, and a wasting soul.
 28:66	And thy life shall be in suspense before thine eyes; and thou shalt be afraid by day and by night, and thou shalt have no assurance of thy life.
 28:67	In the morning thou shalt say, Would it were evening! and in the evening thou shalt say, Would it were morning! for the fear of thine heart with which thou shalt fear, and for the sights of thine eyes which thou shalt see.
-28:68	And the Lord shall bring thee back to Egypt in ships, by the way of which I said, Thou shalt not see it again; and ye shall be sold there to your enemies for bondmen and bondwomen, and none shall buy you. Deuteronomy < 28 > *28:4 Gr. belly. †28:10 Or, see that the name, etc. ‡28:11 Gr. belly. §28:21 Gr. May the Lord. **28:39 Gr. them. i. e. the fruits of it. ††28:40 Lit. flow, or fall down. ‡‡28:49 Gr. bear. §§28:50 Gr. wonder at. ***28:53 Gr. belly. †††28:57 Lit. afterbirth. ‡‡‡28:60 Gr. which thou feardst before their face. Hebraism. Public Domain
+28:68	And the Lord shall bring thee back to Egypt in ships, by the way of which I said, Thou shalt not see it again; and ye shall be sold there to your enemies for bondmen and bondwomen, and none shall buy you.
 29:1	These are the words of the covenant, which the Lord commanded Moses to make with the children of Israel in the land of Moab, besides the covenant which he made with them in Choreb.
 29:2	And Moses called all the sons of Israel and said to them, Ye have seen all things that the Lord did in the land of Egypt before you to Pharao and his servants, and all his land;
 29:3	the great temptations which thine eyes have seen, the signs, and those great wonders.
@@ -813,7 +813,7 @@
 29:26	and they went and served other gods, which they knew not, neither did he assign them to them.
 29:27	And the Lord was exceedingly angry with that land to bring upon it according to all the curses which are written in the book of this law.
 29:28	And the Lord removed them from their land in anger, and wrath, and very great indignation, and cast them out into another land as at present.
-29:29	The secret things belong to the Lord our God, but the things that are revealed belong to us and to our children for ever, to do all the words of this law. Deuteronomy < 29 > *29:19 Lit. May holy things happen to me. See the use of ὅσια in Is. 55. 3; Acts 13. 34. Public Domain
+29:29	The secret things belong to the Lord our God, but the things that are revealed belong to us and to our children for ever, to do all the words of this law.
 30:1	And it shall come to pass when all these things shall have come upon thee, the blessing and the curse, which I have set before thy face, and thou shalt call them to mind among all the nations, wherein the Lord shall have scattered thee,
 30:2	and shalt return to the Lord thy God, and shalt hearken to his voice, according to all things which I charge thee this day, with all thy heart, and with all thy soul;
 30:3	then the Lord shall heal thine iniquities, and shall pity thee, and shall again gather thee out from all the nations, among which the Lord has scattered thee.
@@ -833,7 +833,7 @@
 30:17	But if thy heart change, and thou wilt not hearken, and thou shalt go astray and worship other gods, and serve them,
 30:18	I declare to you this day, that ye shall utterly perish, and ye shall by no means live long upon the land, into which ye go over Jordan to inherit it.
 30:19	I call both heaven and earth to witness this day against you, I have set before you life and death, the blessing and the curse: choose thou life, that thou and thy seed may live;
-30:20	to love the Lord thy God, to hearken to his voice, and cleave to him; for this is thy life, and the length of thy days, that thou shouldest dwell upon the land, which the Lord sware to thy fathers, Abraam, and Isaac, and Jacob, to give to them. Deuteronomy < 30 > *30:1 Gr. receive them into thine heart. †30:9 Gr. belly. ‡30:11 See Rom. 10. 6,7,8. Public Domain
+30:20	to love the Lord thy God, to hearken to his voice, and cleave to him; for this is thy life, and the length of thy days, that thou shouldest dwell upon the land, which the Lord sware to thy fathers, Abraam, and Isaac, and Jacob, to give to them.
 31:1	And Moses finished speaking all these words to all the children of Israel;
 31:2	and said to them, I am this day a hundred and twenty years old; I shall not be able any longer to come in or go out; and the Lord said to me, Thou shalt not go over this Jordan.
 31:3	The Lord thy God who goes before thee, he shall destroy these nations before thee, and thou shalt inherit them: and it shall be Joshua that goes before thy face, as the Lord has spoken.
@@ -863,7 +863,7 @@
 31:27	For I know thy provocation, and thy stiff neck; for yet during my life with you at this day, ye have been provoking in your conduct toward God: how shall ye not also be so after my death?
 31:28	Gather together to me the heads of your tribes, and your elders, and your judges, and your officers, that I may speak in their ears all these words; and I call both heaven and earth to witness against them.
 31:29	For I know that after my death ye will utterly transgress, and turn aside out of the way which I have commanded you; and evils shall come upon you in the latter days, because ye will do evil before the Lord, to provoke him to anger by the works of your hands.
-31:30	And Moses spoke all the words of this song even to the end, in the ears of the whole assembly. Deuteronomy < 31 > *31:5 i. e. the nations. ✡31:6 Heb. 13. 5. †31:26 Gr. within thee. ‡31:29 Gr. at the end of the days. Public Domain
+31:30	And Moses spoke all the words of this song even to the end, in the ears of the whole assembly.
 32:1	Attend, O heaven, and I will speak; and let the earth hear the words out of my mouth.
 32:2	Let my speech be looked for as the rain, and my words come down as dew, as the shower upon the herbage, and as snow upon the grass.
 32:3	For I have called on the name of the Lord: assign ye greatness to our God.
@@ -915,7 +915,7 @@
 32:49	Go up to the mount Abarim, this mountain Nabau which is in the land of Moab over against Jericho, and behold the land of Chanaan, which I give to the sons of Israel:
 32:50	and die in the mount whither thou goest up, and be added to thy people; as Aaron thy brother died in mount Or, and was added to his people.
 32:51	Because ye disobeyed my word among the children of Israel, at the waters of strife of Cades in the wilderness of Sin; because ye sanctified me not among the sons of Israel.
-32:52	Thou shalt see the land before thee, but thou shalt not enter into it. Deuteronomy < 32 > *32:4 Gr. judgments. †32:7 Gr. in ages of ages. ✡32:21 Rom. 10. 9. ‡32:23 Gr. cause my weapons to war together against them. §32:24 Gr. downfall, or falling away. **32:30 Gr. shall. ✡32:35 Rom. 12. 19. ††32:36 Gr. paralysed. ‡‡32:42 Alex. ἐθνῶν, Gentiles. ✡32:43 Rom. 15. 10. Public Domain
+32:52	Thou shalt see the land before thee, but thou shalt not enter into it.
 33:1	And this is the blessing with which Moses the man of God blessed the children of Israel before his death.
 33:2	And he said, The Lord is come from Sina, and has appeared from Seir to us, and has hasted out of the mount of Pharan, with the ten thousands of Cades; on his right hand were his angels with him.
 33:3	And he spared his people, and all his sanctified ones are under thy hands; and they are under thee; and he received of his words
@@ -944,7 +944,7 @@
 33:26	There is not any such as the God of the beloved; he who rides upon the heaven is thy helper, and the magnificent One of the firmament.
 33:27	And the rule of God shall protect thee, and that under the strength of the everlasting arms; and he shall cast forth the enemy from before thy face, saying, Perish.
 33:28	And Israel shall dwell in confidence alone on the land of Jacob, with corn and wine; and the sky shall be misty with dew upon thee.
-33:29	Blessed art thou, O Israel; who is like to thee, O people saved by the Lord? thy helper shall hold his shield over thee, and his sword is thy boast; and thine enemies shall speak falsely to thee, and thou shalt tread upon their neck. Deuteronomy < 33 > *33:2 Heb. קרש, saints. Public Domain
+33:29	Blessed art thou, O Israel; who is like to thee, O people saved by the Lord? thy helper shall hold his shield over thee, and his sword is thy boast; and thine enemies shall speak falsely to thee, and thou shalt tread upon their neck.
 34:1	And Moses went up from Araboth Moab to the mount of Nabau, to the top of Phasga, which is before Jericho; and the Lord shewed him all the mount of Galaad to Dan, and all the land of Nephthali,
 34:2	and all the land of Ephraim and Manasse, and all the land of Juda to the farthest sea;
 34:3	and the wilderness, and the country round about Jericho, the city of palm-trees, to Segor.
@@ -956,4 +956,4 @@
 34:9	And Joshua the son of Naue was filled with the spirit of knowledge, for Moses had laid his hands upon him; and the children of Israel hearkened to him; and they did as the Lord commanded Moses.
 34:10	And there rose up no more a prophet in Israel like Moses, whom the Lord knew face to face,
 34:11	in all the signs and wonders, which the Lord sent him to work in Egypt on Pharao, and his servants, and all his land;
-34:12	the great wonders, and the mighty hand which Moses displayed before all Israel. Deuteronomy < 34 > Public Domain
+34:12	the great wonders, and the mighty hand which Moses displayed before all Israel.

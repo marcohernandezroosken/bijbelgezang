@@ -16,7 +16,7 @@
 1:15	That which is crooked cannot be made straight: and deficiency cannot be numbered.
 1:16	I spoke in my heart, saying, Behold, I am increased, and have acquired wisdom beyond all who were before me in Jerusalem: also I applied my heart to know wisdom and knowledge.
 1:17	And my heart knew much—wisdom, and knowledge, parables and understanding: I perceived that this also is waywardness of spirit.
-1:18	For in the abundance of wisdom is abundance of knowledge; and he that increases knowledge will increase sorrow. Ecclesiastes < 1 > Public Domain
+1:18	For in the abundance of wisdom is abundance of knowledge; and he that increases knowledge will increase sorrow.
 2:1	I said in my heart, Come now, I will prove thee with mirth, and behold thou good: and, behold, this is also vanity.
 2:2	I said to laughter, Madness: and to mirth, Why doest thou this?
 2:3	And I examined whether my heart would excite my flesh as with wine, (though my heart guided me in wisdom,) and I desired to lay hold of mirth, until I should see of what kind is the good to the sons of men, which they should do under the sun all the days of their life.
@@ -42,7 +42,7 @@
 2:23	For all his days are days of sorrows, and vexation of spirit is his; in the night also his heart rests not. This is also vanity.
 2:24	A man has nothing really good to eat, and to drink, and to shew his soul as good in his trouble. This also I saw, that it is from the hand of God.
 2:25	For who shall eat, or who shall drink, without him?
-2:26	For God has given to the man who is good in his sight, wisdom, and knowledge, and joy: but he has given to the sinner trouble, to add and to heap up, that he may give to him that is good before God; for this is also vanity and waywardness of spirit. Ecclesiastes < 2 > Public Domain
+2:26	For God has given to the man who is good in his sight, wisdom, and knowledge, and joy: but he has given to the sinner trouble, to add and to heap up, that he may give to him that is good before God; for this is also vanity and waywardness of spirit.
 3:1	To all things there is a time, and a season for every matter under heaven.
 3:2	A time of birth, and a time to die; a time to plant, and a time to pluck up what has been planted;
 3:3	a time to kill, and a time to heal; a time to pull down, and a time to build up;
@@ -64,7 +64,7 @@
 3:19	Also to them is the event of the sons of man, and the event of the brute; one event befalls them: as is the death of the one, so also the death of the other; and there is one breath to all: and what has the man more than the brute? nothing; for all is vanity.
 3:20	All go to one place; all were formed of the dust, and all will return to dust.
 3:21	And who has seen the spirit of the sons of man, whether it goes upward? and the spirit of the beast, whether it goes downward to the earth?
-3:22	And I saw that there was no good, but that wherein a man shall rejoice in his works, for it is his portion, for who shall bring him to see any thing of that which shall be after him? Ecclesiastes < 3 > Public Domain
+3:22	And I saw that there was no good, but that wherein a man shall rejoice in his works, for it is his portion, for who shall bring him to see any thing of that which shall be after him?
 4:1	So I returned, and saw all the oppressions that were done under the sun: and behold the tear of the oppressed, and they had no comforter; and on the side of them that oppressed them was power; but they had no comforter:
 4:2	and I praised all the dead that had already died more than the living, as many as are alive until now.
 4:3	Better also than both these is he who has not yet been, who has not seen all the evil work that is done under the sun.
@@ -81,7 +81,7 @@
 4:14	For he shall come forth out of the house of the prisoners to reign, because he also that was in his kingdom has become poor.
 4:15	I beheld all the living who were walking under the sun, with the second youth who shall stand up in each one's place.
 4:16	There is no end to all the people, to all who were before them: and the last shall not rejoice in him: for this also is vanity and waywardness of spirit.
-4:17	Keep thy foot, whensoever thou goest to the house of God; and when thou art near to hear, let thy sacrifice be better than the gift of fools: for they know not that they are doing evil. Ecclesiastes < 4 > Public Domain
+4:17	Keep thy foot, whensoever thou goest to the house of God; and when thou art near to hear, let thy sacrifice be better than the gift of fools: for they know not that they are doing evil.
 5:1	Be not hasty with thy mouth, and let not thine heart be swift to utter anything before God; for God is in heaven above, and thou upon earth: therefore let thy words be few.
 5:2	For through the multitude of trial a dream comes; and a fool's voice is with a multitude of words.
 5:3	Whenever thou shalt vow a vow to God, defer not to pay it; for he has no pleasure in fools: pay thou therefore whatsoever thou shalt have vowed.
@@ -100,7 +100,7 @@
 5:16	Yea, all his days are in darkness, and in mourning, and much sorrow, and infirmity, and wrath.
 5:17	Behold, I have seen good, that it is a fine thing for a man to eat and to drink, and to see good in all his labour in which he may labour under the sun, all the number of the days of his life which God has given to him: for it is his portion.
 5:18	Yea, and as for every man to whom God has given wealth and possessions, and has given him power to eat thereof, and to receive his portion, and to rejoice in his labour; this is the gift of God.
-5:19	For he shall not much remember the days of his life; for God troubles him in the mirth of his heart. Ecclesiastes < 5 > Public Domain
+5:19	For he shall not much remember the days of his life; for God troubles him in the mirth of his heart.
 6:1	There is an evil which I have seen under the sun, and it is abundant with man:
 6:2	a man to whom God shall give wealth, and substance, and honour, and he wants nothing for his soul of all things that he shall desire, yet God shall not give him power to eat of it, for a stranger shall devour it: this is vanity, and an evil infirmity.
 6:3	If a man beget a hundred children, and live many years, yea, however abundant the days of his years shall be, yet if his soul shall not be satisfied with good, and also he have no burial; I said, An untimely birth is better than he.
@@ -112,7 +112,7 @@
 6:9	The sight of the eyes is better than that which wanders in soul: this is also vanity, and waywardness of spirit.
 6:10	If anything has been, its name has already been called: and it is known what man is; neither can he contend with him who is stronger than he.
 6:11	For there are many things which increase vanity.
-6:12	What advantage has a man? for who knows what is good for a man in his life, during the number of the life of the days of his vanity? and he has spent them as a shadow; for who shall tell a man what shall be after him under the sun? Ecclesiastes < 6 > Public Domain
+6:12	What advantage has a man? for who knows what is good for a man in his life, during the number of the life of the days of his vanity? and he has spent them as a shadow; for who shall tell a man what shall be after him under the sun?
 7:1	A good name is better than good oil; and the day of death than the day of birth.
 7:2	It is better to go to the house of mourning, than to go to the banquet house: since this is the end of every man; and the living man will apply good warning to his heart.
 7:3	Sorrow is better than laughter: for by the sadness of the countenance the heart will be made better.
@@ -141,7 +141,7 @@
 7:26	And I find her to be, and I will pronounce to be more bitter than death the woman which is a snare, and her heart nets, who has a band in her hands: he that is good in the sight of God shall be delivered from her; but the sinner shall be caught by her.
 7:27	Behold, this have I found, said the Preacher, seeking by one at a time to find out the account,
 7:28	which my soul sought after, but I found not: for I have found one man of a thousand; but a woman in all these I have not found.
-7:29	But, behold, this have I found, that God made man upright; but they have sought out many devices. Who knows the wise? and who knows the interpretation of a saying? Ecclesiastes < 7 > Public Domain
+7:29	But, behold, this have I found, that God made man upright; but they have sought out many devices. Who knows the wise? and who knows the interpretation of a saying?
 8:1	A man's wisdom will lighten his countenance; but a man of shameless countenance will be hated.
 8:2	Observe the commandment of the king, and that because of the word of the oath of God.
 8:3	Be not hasty; thou shalt go forth out of his presence: stand not in an evil matter; for he will do whatsoever he shall please,
@@ -158,7 +158,7 @@
 8:14	There is a vanity which is done upon the earth; that there are righteous persons to whom it happens according to the doing of the ungodly; and there are ungodly men, to whom it happens according to the doing of the just: I said, This is also vanity.
 8:15	Then I praised mirth, because there is no good for a man under the sun, but to eat, and drink, and be merry: and this shall attend him in his labour all the days of his life, which God has given him under the sun.
 8:16	Whereupon I set my heart to know wisdom, and to perceive the trouble that was wrought upon the earth: for there is that neither by day nor night sees sleep with his eyes.
-8:17	And I beheld all the works of God, that a man shall not be able to discover the work which is wrought under the sun; whatsoever things a man shall endeavour to seek, however a man may labour to seek it, yet he shall not find it; yea, how much soever a wise man may speak of knowing it, he shall not be able to find it: for I applied all this to my heart, and my heart has seen all this. Ecclesiastes < 8 > Public Domain
+8:17	And I beheld all the works of God, that a man shall not be able to discover the work which is wrought under the sun; whatsoever things a man shall endeavour to seek, however a man may labour to seek it, yet he shall not find it; yea, how much soever a wise man may speak of knowing it, he shall not be able to find it: for I applied all this to my heart, and my heart has seen all this.
 9:1	I saw that the righteous, and the wise, and their works, are in the hand of God: yea, there is no man that knows either love or hatred, though all are before their face.
 9:2	Vanity is in all: there is one event to the righteous, and to the wicked; to the good, and to the bad; both to the pure, and to the impure; both to him that sacrifices, and to him that sacrifices not: as is the good, so is the sinner: as is the swearer, even so is he that fears an oath.
 9:3	There is this evil in all that is done under the sun, that there is one event to all: yea, the heart of the sons of men is filled with evil, and madness is in their heart during their life, and after that they go to the dead.
@@ -176,7 +176,7 @@
 9:15	and should find in it a poor wise man, and he should save the city through his wisdom: yet no man would remember that poor man.
 9:16	And I said, Wisdom is better than power: yet the wisdom of the poor man is set at nought, and his words not listened to.
 9:17	The words of the wise are heard in quiet more than the cry of them that rule in folly.
-9:18	Wisdom is better than weapons of war: and one sinner will destroy much good. Ecclesiastes < 9 > Public Domain
+9:18	Wisdom is better than weapons of war: and one sinner will destroy much good.
 10:1	Pestilent flies will corrupt a preparation of sweet ointment: and a little wisdom is more precious than great glory of folly.
 10:2	A wise man's heart is at his right hand; but a fool's heart at his left.
 10:3	Yea, and whenever a fool walks by the way, his heart will fail him, and all that he thinks of is folly.
@@ -196,7 +196,7 @@
 10:17	Blessed art thou, O land, whose king is a son of nobles, and whose princes shall eat seasonably, for strength, and shall not be ashamed.
 10:18	By slothful neglect a building will be brought low: and by idleness of the hands the house will fall to pieces.
 10:19	Men prepare bread for laughter, and wine and oil that the living should rejoice: but to money all things will humbly yield obedience.
-10:20	Even in thy conscience, curse not the king; and curse not the rich in thy bedchamber: for a bird of the air shall carry thy voice, and that which has wings shall report thy speech. Ecclesiastes < 10 > Public Domain
+10:20	Even in thy conscience, curse not the king; and curse not the rich in thy bedchamber: for a bird of the air shall carry thy voice, and that which has wings shall report thy speech.
 11:1	Send forth thy bread upon the face of the water: for thou shalt find it after many days.
 11:2	Give a portion to seven, and also to eight; for thou knowest not what evil there shall be upon the earth.
 11:3	If the clouds be filled with rain, they pour it out upon the earth: and if a tree fall southward, or if it fall northward, in the place where the tree shall fall, there it shall be.
@@ -206,7 +206,7 @@
 11:7	Moreover the light is sweet, and it is good for the eyes to see the sun.
 11:8	For even if a man should live many years, and rejoice in them all; yet let him remember the days of darkness; for they shall be many. All that comes is vanity.
 11:9	Rejoice, O young man, in thy youth; and let thy heart cheer thee in the days of thy youth, and walk in the ways of thy heart blameless, but not in the sight of thine eyes: yet know that for all these things God will bring thee into judgment.
-11:10	Therefore remove sorrow from thy heart, and put away evil from thy flesh: for youth and folly are vanity. Ecclesiastes < 11 > Public Domain
+11:10	Therefore remove sorrow from thy heart, and put away evil from thy flesh: for youth and folly are vanity.
 12:1	And remember thy Creator in the days of thy youth, before the days of evil come, and the years overtake thee in which thou shalt say, I have no pleasure in them.
 12:2	While the sun and light are not darkened, nor the moon and the stars; nor the clouds return after the rain:
 12:3	in the day wherein the keepers of the house shall tremble, and the mighty men shall become bent, and the grinding women cease because they have become few, and the women looking out at the windows be dark;
@@ -220,4 +220,4 @@
 12:11	The words of the wise are as goads, and as nails firmly fastened, which have been given from one shepherd by agreement.
 12:12	And moreover, my son, guard thyself by means of them: of making many books there is no end; and much study is a weariness of the flesh.
 12:13	Hear the end of the matter, the sum: Fear God, and keep his commandments: for this is the whole man.
-12:14	For God will bring every work into judgment, with everything that has been overlooked, whether it be good, or whether it be evil. Ecclesiastes < 12 > Public Domain
+12:14	For God will bring every work into judgment, with everything that has been overlooked, whether it be good, or whether it be evil.

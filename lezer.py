@@ -142,10 +142,14 @@ CSS = """
 .par .zing{display:block;font-size:.85em;margin:.2em 0}
 .par .zing a{color:var(--accent)}
 .par .c.lit{background:rgba(var(--accent-rgb),.11);border-radius:5px;box-shadow:0 0 0 .2em rgba(var(--accent-rgb),.11)}
+.par.two{background:linear-gradient(var(--line),var(--line)) no-repeat calc(2em + (100% - 2em)/2) 0/1px 100%}
+.lzpar{display:inline-flex;align-items:center;gap:.3em;color:var(--accent);cursor:pointer;user-select:none}
+.lzpar input{accent-color:var(--accent)}
+#lzT2[hidden]{display:none}
 @media (max-width:700px){
- .par.two .vr{display:flex;flex-direction:column;padding-left:1.6em;margin-bottom:.55em}
- .par.two .c.tweede{font-size:.92em;color:var(--mute);border-left:2px solid var(--line);padding-left:.6em;margin-top:.15em}
- .par.two .c.tweede[lang=grc]{color:var(--ink)}
+ .par{font-size:.95em;line-height:1.55}
+ .par.two .vr{column-gap:1em;padding-left:1.35em}
+ .par.two{background-position:calc(1.35em + (100% - 1.35em)/2) 0}
  .lzbar{font-size:.85em}
 }
 .lz .naar{text-align:center;margin:-.6em 0 1.2em;font-size:.9em}
@@ -160,9 +164,9 @@ PLAY = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></s
 
 # de bediening; teksten via data-i -> lezer.js (Nederlands / Engels)
 BAR = f"""<div class="lzbar" id="lzbar">
-<div class="lzg"><div class="lzcols" role="group" aria-label="Teksten" data-i-aria="texts">
-<button type="button" data-col="g" data-i="greek">Grieks</button><button type="button" data-col="e" data-i="english">Engels</button><button type="button" data-col="n" data-i="dutch">Nederlands</button>
-</div><button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button></div>
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
 <div class="lzg"><button type="button" class="lzbtn" id="lzPrev" title="Vorig vers" data-i-title="prevv">‹‹</button><button type="button" class="lzbtn play" id="lzPlay">{PLAY}<span data-i="read">Voorlezen</span></button><button type="button" class="lzbtn" id="lzNext" title="Volgend vers" data-i-title="nextv">››</button></div>
 <div class="lzg"><select id="lzMode" aria-label="Voorlezen in" data-i-aria="readin"></select>
 <details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings">{GEAR}</summary><div class="instel-in">
@@ -398,7 +402,10 @@ def build(out_dir, odes=None):
                       for h, lab in nlh['zing']]
             naar = '<p class="naar nl-only">' + ' · '.join(links) + '</p>'
         bron = (f'<p class="bron"><span data-en="{html.escape(BRON_EN[deel])}">{BRON[deel]} {EN_BRON[deel]}</span>'
-                + (f'<span data-en="{html.escape(NL_BRON_EN)}">{NL_BRON}</span>' if nlh else '') + '</p>')
+                + (f'<span data-en="{html.escape(NL_BRON_EN)}">{NL_BRON}</span>' if nlh else '')
+                + (f'<span data-en="Read aloud: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}">'
+                   f'Voorgelezen: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}</span>' if au else '')
+                + '</p>')
         body = (nav() + f'<h1 class="ch" data-en="{html.escape(label_en(b, c))}">{html.escape(label(b, c))}</h1>'
                 + f'<p class="gtitel">{html.escape(titel)}</p>' + naar + strip + BAR
                 + f'<article class="par one" data-have="{have}" data-page="{stem_nl}" data-audio="{au}" {cred}>'

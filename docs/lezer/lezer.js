@@ -1,6 +1,7 @@
 /* lezer.js — de parallelle lezer (docs/lezer/, gebouwd door lezer.py; deze bron staat in tools/lezer.js).
  *
- * - Teksten: Grieks (g), Engels (e), Nederlands (n); 1 of 2 tegelijk, in de gekozen volgorde (bg_lz_cols).
+ * - Teksten: Grieks (g), Engels (e), Nederlands (n). Taal van de tekst (bg_lz_t1), Parallel aan/uit (bg_lz_par) en
+ *   de taal van de parallelle tekst (bg_lz_t2), per vers naast elkaar met een scheiding in het midden (Marco 15 dec.).
  * - Voorlezen (bg_lz_mode): één taal, of 'alt' = de twee getoonde teksten afwisselend (per vers of per hoofdstuk,
  *   bg_lz_per), in de getoonde volgorde. Hoofdstuk herhalen (bg_lz_repeat), autoplay naar het volgende
  *   hoofdstuk (bg_lz_auto, laadt de pagina met fetch op dezelfde plek zodat het geluid door kan gaan).
@@ -18,7 +19,7 @@
       texts: 'Teksten', fromhere: 'Lees vanaf hier', tovb: 'Voorleesbijbel', findbook: 'Zoek een boek…',
       alt: 'Afwisselend', autovoice: 'automatisch', recorded: 'ingesproken stem', novoice: 'Geen stem voor het {l} op dit apparaat; dat deel wordt overgeslagen.',
       notext: 'Deze tekst is (nog) niet beschikbaar voor dit hoofdstuk.', nospeech: 'Voorlezen wordt door deze browser niet ondersteund.',
-      notyet: 'nog niet vertaald' },
+      notyet: 'nog niet vertaald', textlang: 'Taal van de tekst', partlang: 'Taal van de parallelle tekst', parallel: 'Parallel' },
     en: { greek: 'Greek', english: 'English', dutch: 'Dutch', read: 'Read aloud', pause: 'Pause', resume: 'Resume',
       swap: 'Swap order', prevv: 'Previous verse', nextv: 'Next verse', readin: 'Read in', settings: 'Settings',
       repeat: 'Repeat chapter', auto: 'Autoplay: continue with the next chapter', per: 'Alternate per', verse: 'verse',
@@ -26,7 +27,7 @@
       texts: 'Texts', fromhere: 'Read from here', tovb: 'Dutch audio Bible', findbook: 'Find a book…',
       alt: 'Alternating', autovoice: 'automatic', recorded: 'recorded voice', novoice: 'No {l} voice on this device; that part is skipped.',
       notext: 'This text is not (yet) available for this chapter.', nospeech: 'This browser does not support reading aloud.',
-      notyet: 'not translated yet' }
+      notyet: 'not translated yet', textlang: 'Text language', partlang: 'Parallel text language', parallel: 'Parallel' }
   };
   var NAME = { g: 'greek', e: 'english', n: 'dutch' };
   var DIR = { g: 'el', e: 'en', n: 'nl' };
@@ -107,20 +108,15 @@
     i18n(document);
     if (!art) return;
     have = art.dataset.have.split(' ');
-    var saved = get('bg_lz_cols', 'g e').split(' ').filter(function (c) { return c; });
-    cols = saved.filter(function (c) { return have.indexOf(c) >= 0; });
-    if (!cols.length) cols = [have[0]];
-    document.querySelectorAll('.lzcols button').forEach(function (b) {
-      var k = b.dataset.col;
-      if (have.indexOf(k) < 0) { b.disabled = true; b.title = t('notyet'); }
-      b.addEventListener('click', function () {
-        var i = cols.indexOf(k);
-        if (i >= 0) { if (cols.length > 1) cols.splice(i, 1); }
-        else { cols.push(k); if (cols.length > 2) cols.shift(); }
-        saveCols(); apply(); restartIfPlaying();
-      });
-    });
-    $('lzSwap').addEventListener('click', function () { cols.reverse(); saveCols(); apply(); restartIfPlaying(); });
+    // taal van de tekst (bg_lz_t1), Parallel aan/uit (bg_lz_par) en de taal van de parallelle tekst (bg_lz_t2)
+    var t1 = get('bg_lz_t1', ''), t2 = get('bg_lz_t2', ''), par = get('bg_lz_par', '');
+    if (!t1 && par === '') { var old = get('bg_lz_cols', 'g e').split(' '); t1 = old[0] || 'g'; t2 = old[1] || 'e'; par = old.length > 1 ? '1' : '0'; }
+    t1 = t1 || 'g'; S.t1 = t1; S.t2 = t2 || (t1 === 'e' ? 'g' : 'e'); S.par = par !== '0';
+    var s1 = $('lzT1'), s2 = $('lzT2'), cp = $('lzPar');
+    s1.addEventListener('change', function () { S.t1 = s1.value; if (S.t2 === S.t1) S.t2 = other(S.t1); saveCols(); apply(); restartIfPlaying(); });
+    s2.addEventListener('change', function () { S.t2 = s2.value; if (S.t2 === S.t1) S.t1 = other(S.t2); saveCols(); apply(); restartIfPlaying(); });
+    cp.addEventListener('change', function () { S.par = cp.checked; saveCols(); apply(); restartIfPlaying(); });
+    $('lzSwap').addEventListener('click', function () { var x = S.t1; S.t1 = S.t2; S.t2 = x; saveCols(); apply(); restartIfPlaying(); });
     $('lzPlay').addEventListener('click', toggle);
     $('lzPrev').addEventListener('click', function () { jump(-1); });
     $('lzNext').addEventListener('click', function () { jump(1); });
@@ -141,7 +137,7 @@
     });
     var ul = $('lzLang');
     ul.value = lang();
-    ul.addEventListener('change', function () { put('bg_taal', ul.value); i18n(document); fillMode(); fillVoices(); cred(); });
+    ul.addEventListener('change', function () { put('bg_taal', ul.value); i18n(document); apply(); fillVoices(); cred(); });
     ['g', 'e', 'n'].forEach(function (k) {
       var s = $('lzV' + k);
       s.addEventListener('change', function () { put('bg_lz_voice_' + k, s.value); restartIfPlaying(); });
@@ -161,9 +157,25 @@
     setBtn();
   }
 
-  function saveCols() { put('bg_lz_cols', cols.join(' ')); }
+  function saveCols() { put('bg_lz_t1', S.t1); put('bg_lz_t2', S.t2); put('bg_lz_par', S.par ? '1' : '0'); }
+  function other(k) { return ['g', 'e', 'n'].filter(function (x) { return x !== k && have.indexOf(x) >= 0; })[0] || ['g', 'e', 'n'].filter(function (x) { return x !== k; })[0]; }
+  function fillLang(sel, val) {
+    sel.innerHTML = '';
+    ['g', 'e', 'n'].forEach(function (k) {
+      var o = document.createElement('option'); o.value = k;
+      o.textContent = t(NAME[k]) + (have.indexOf(k) < 0 ? ' (' + t('notyet') + ')' : '');
+      o.disabled = have.indexOf(k) < 0; sel.appendChild(o);
+    });
+    sel.value = val;
+  }
 
   function apply() {
+    // wat er getoond wordt: de gekozen taal, of (niet beschikbaar in dit hoofdstuk) de eerste die er wel is
+    var a = have.indexOf(S.t1) >= 0 ? S.t1 : (have.indexOf(S.t2) >= 0 && S.par ? S.t2 : have[0]);
+    var b = have.indexOf(S.t2) >= 0 && S.t2 !== a ? S.t2 : (have.indexOf(S.t1) >= 0 && S.t1 !== a ? S.t1 : other(a));
+    cols = S.par && have.length > 1 ? [a, b] : [a];
+    fillLang($('lzT1'), S.t1); fillLang($('lzT2'), S.t2);
+    $('lzPar').checked = S.par; $('lzT2').hidden = !S.par;
     art.classList.toggle('one', cols.length === 1);
     art.classList.toggle('two', cols.length === 2);
     document.querySelector('.wrap').classList.toggle('breed', cols.length === 2);
@@ -171,11 +183,9 @@
       var i = cols.indexOf(k);
       art.querySelectorAll('.c.' + k).forEach(function (c) {
         c.hidden = i < 0; c.style.order = i < 0 ? '' : i + 1;
-        c.classList.toggle('tweede', i === 1);
       });
     });
-    document.querySelectorAll('.lzcols button').forEach(function (b) { b.setAttribute('aria-pressed', cols.indexOf(b.dataset.col) >= 0 ? 'true' : 'false'); });
-    $('lzSwap').disabled = cols.length < 2;
+    $('lzSwap').disabled = !S.par;
     document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = cols.indexOf('n') < 0; });
     fillMode();
   }

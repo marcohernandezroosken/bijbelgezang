@@ -40,7 +40,7 @@
 1:51	The princes of Edom: prince Thamna, prince Golada, prince Jether,
 1:52	prince Elibamas, prince Elas, prince Phinon,
 1:53	prince Kenez, prince Thæman, prince Babsar, prince Magediel,
-1:54	prince Zaphoin. These are the princes of Edom. Chronicles I < 1 > Public Domain
+1:54	prince Zaphoin. These are the princes of Edom.
 2:1	These are the names of the sons of Israel;
 2:2	Ruben, Symeon, Levi, Juda, Issachar, Zabulon, Dan, Joseph, Benjamin, Nephthali, Gad, Aser.
 2:3	The sons of Juda; Er, Aunan, Selom. These three were born to him of the daughter of Sava the Chananitish woman: and Er, the first-born of Juda, was wicked before the Lord, and he slew him.
@@ -95,7 +95,7 @@
 2:52	And the sons of Sobal the father of Cariathiarim were Araa, and Æsi, and Ammanith,
 2:53	and Umasphaë, cities of Jair; Æthalim, and Miphithim, and Hesamathim, and Hemasaraim; from these went forth the Sarathæans, and the sons of Esthaam.
 2:54	The sons of Salomon; Bæthalaem, the Netophathite, Ataroth of the house of Joab, and half of the family of Malathi, Esari.
-2:55	The families of the scribes dwelling in Jabis; Thargathiim, and Samathiim, and Sochathim, these are the Kinæans that came of Hemath, the father of the house of Rechab. Chronicles I < 2 > Public Domain
+2:55	The families of the scribes dwelling in Jabis; Thargathiim, and Samathiim, and Sochathim, these are the Kinæans that came of Hemath, the father of the house of Rechab.
 3:1	Now these were the sons of David that were born to him in Chebron; the first-born Amnon, born of Achinaam the Jezraelitess; the second Damniel, of Abigaia the Carmelitess.
 3:2	The third, Abessalom, the son of Mocha the daughter of Tholmai king of Gedsur; the fourth, Adonia the son of Aggith.
 3:3	The fifth, Saphatia, the son of Abital; the sixth, Jethraam, born of Agla his wife.
@@ -119,7 +119,7 @@
 3:21	And the sons of Anania, Phalettia, and Jesias his son, Raphal his son, Orna his son, Abdia his son, Sechenias his son.
 3:22	And the son of Sechenias; Samaia: and the sons of Samaia; Chattus, and Joel, and Berri and Noadia, and Saphath, six.
 3:23	And the sons of Noadia: Elithenan, and Ezekia, and Ezricam, three.
-3:24	And the sons of Elithenan; Odolia, and Heliasebon, and Phadaia, and Akub, and Joanan, and Dalaaïa, and Anan, seven. Chronicles I < 3 > Public Domain
+3:24	And the sons of Elithenan; Odolia, and Heliasebon, and Phadaia, and Akub, and Joanan, and Dalaaïa, and Anan, seven.
 4:1	And the sons of Juda; Phares, Esrom, and Charmi, and Or, Subal,
 4:2	and Rada his son; and Subal begot Jeth; and Jeth begot Achimai, and Laad: these are the generations of the Arathites.
 4:3	And these are the sons of Ætam; Jezrael and Jesman, and Jebdas: and their sister's name was Eselebbon.
@@ -162,7 +162,7 @@
 4:40	And they found abundant and good pastures, and the land before them was wide, and there was peace and quietness; for there were some of the children of Cham who dwelt there before.
 4:41	And these who are written by name came in the days of Ezekias king of Juda, and they smote the people's houses, and the Minæans whom they found there, and utterly destroyed them until this day: and they dwelt in their place, because there was pasture there for their cattle.
 4:42	And some of them, even of the sons of Symeon, went to mount Seir, even five hundred men; and Phalaettia, and Noadia, and Raphaia, and Oziel, sons of Jesi, were their rulers.
-4:43	And they smote the remnant that were left of Amalec, until this day. Chronicles I < 4 > Public Domain
+4:43	And they smote the remnant that were left of Amalec, until this day.
 5:1	And the sons of Ruben the first-born of Israel (for he was the first-born; but because of his going up to his father's couch, his father gave his blessing to his son Joseph, even the son of Israel; and he was not reckoned as first-born;
 5:2	for Judas was very mighty even among his brethren, and one was to be a ruler out of him: but the blessing was Joseph's).
 5:3	The sons of Ruben the first-born of Israel; Enoch, and Phallus, Asrom, and Charmi.
@@ -203,7 +203,7 @@
 5:38	and Achitob begot Sadoc, and Sadoc begot Salom;
 5:39	and Salom begot Chelcias, and Chelcias begot Azarias;
 5:40	and Azarias begot Saraia, and Saraias begot Josadac.
-5:41	And Josadac went into captivity with Juda and Jerusalem under Nabuchodonosor. Chronicles I < 5 > Public Domain
+5:41	And Josadac went into captivity with Juda and Jerusalem under Nabuchodonosor.
 6:1	The sons of Levi: Gedson, Caath, and Merari.
 6:2	And these are the names of the sons of Gedson; Lobeni, and Semei.
 6:3	The sons of Caath; Ambram, and Issaar, Chebron, and Oziel.
@@ -269,7 +269,7 @@
 6:63	out of the country beyond Jordan; Jericho westward of Jordan: out of the tribe of Ruben; Bosor in the wilderness and her suburbs, and Jasa and her suburbs,
 6:64	and Kadmoth and her suburbs, and Maephla and her suburbs.
 6:65	Out of the tribe of Gad; Rammoth Galaad and her suburbs, and Maanaim and her suburbs,
-6:66	and Esebon and her suburbs, and Jazer and her suburbs. Chronicles I < 6 > Public Domain
+6:66	and Esebon and her suburbs, and Jazer and her suburbs.
 7:1	And as to the sons of Issachar, they were Thola, and Phua, and Jasub, and Semeron, four.
 7:2	And the sons of Thola; Ozi, Raphaia, and Jeriel, and Jamai, and Jemasan, and Samuel, chiefs of their fathers' houses belonging to Thola, men of might according to their generations; their number in the days of David was twenty and two thousand and six hundred.
 7:3	And the sons of Ozi; Jezraia: and the sons of Jezraia; Michael, Abdiu, and Joel, and Jesia, five, all rulers.
@@ -309,7 +309,7 @@
 7:37	and Basan, and Oa, and Sama, and Salisa, and Jethra, and Beëra.
 7:38	And the sons of Jether, Jephina, and Phaspha, and Ara.
 7:39	And the sons of Ola; Orech, Aniel, and Rasia.
-7:40	All these were the sons of Aser, all heads of families, choice, mighty men, chief leaders: their number for battle array—their number was twenty-six thousand men. Chronicles I < 7 > Public Domain
+7:40	All these were the sons of Aser, all heads of families, choice, mighty men, chief leaders: their number for battle array—their number was twenty-six thousand men.
 8:1	Now Benjamin begot Bale his first-born, and Asbel his second son, Aara the third, Noa the fourth,
 8:2	and Rapha the fifth.
 8:3	And the sons of Bale were, Adir, and Gera, and Abiud,
@@ -349,7 +349,7 @@
 8:37	and Mæsa begot Baana: Rhaphæa, was his son, Elasa his son, Esel his son.
 8:38	And Esel had six sons, and these were their names; Ezricam his first-born, and Ismael, and Saraia, and Abdia, and Anan, and Asa: all these were the sons of Esel.
 8:39	And the sons of Asel his brother; Ælam his first-born, and Jas the second, and Eliphalet the third.
-8:40	And the sons of Ælam were mighty men, bending the bow, and multiplying sons and grandsons, a hundred and fifty. All these were of the sons of Benjamin. Chronicles I < 8 > Public Domain
+8:40	And the sons of Ælam were mighty men, bending the bow, and multiplying sons and grandsons, a hundred and fifty. All these were of the sons of Benjamin.
 9:1	And this is all Israel, even their enrolment: and these are written down in the book of the kings of Israel and Juda, with the names of them that were carried away to Babylon for their transgressions.
 9:2	And they that dwelt before in their possessions in the cities of Israel, the priests, the Levites, and the appointed ones.
 9:3	And there dwelt in Jerusalem some of the children of Juda, and of the children of Benjamin, and of the children of Ephraim, and Manasse.
@@ -393,7 +393,7 @@
 9:41	And the sons of Micha were Phithon and Malach, and Tharach.
 9:42	And Achaz begot Jada: and Jada begot Galemeth, and Gazmoth, and Zambri; and Zambri begot Massa.
 9:43	And Massa begot Baana, and Rhaphaïa was his son, Elasa his son, Esel his son.
-9:44	And Esel had six sons, and these were their names; Esricam his first-born, and Ismael, and Saraia, and Abdia, and Anan, and Asa: these were the sons of Esel. Chronicles I < 9 > Public Domain
+9:44	And Esel had six sons, and these were their names; Esricam his first-born, and Ismael, and Saraia, and Abdia, and Anan, and Asa: these were the sons of Esel.
 10:1	Now the Philistines warred against Israel; and they fled from before the Philistines, and fell down slain in mount Gelbue.
 10:2	And the Philistines pursued after Saul, and after his sons; and the Philistines smote Jonathan, and Aminadab, and Melchisue, sons of Saul.
 10:3	And the battle prevailed against Saul, and the archers hit him with bows and arrows, and they were wounded of the bows.
@@ -407,7 +407,7 @@
 10:11	And all the dwellers in Galaad heard of all that the Philistines had done to Saul and to Israel.
 10:12	And all the mighty men rose up from Galaad, and they took the body of Saul, and the bodies of his sons, and brought them to Jabis, and buried their bones under the oak in Jabis, and fasted seven days.
 10:13	So Saul died for his transgressions, wherein he transgressed against God, against the word of the Lord, forasmuch as he kept it not, because Saul enquired of a wizard to seek counsel, and Samuel the prophet answered him:
-10:14	and he sought not the Lord: so he slew him, and turned the kingdom to David the son of Jesse. Chronicles I < 10 > Public Domain
+10:14	and he sought not the Lord: so he slew him, and turned the kingdom to David the son of Jesse.
 11:1	And all Israel came to David in Chebron, saying, Behold, we are thy bones and thy flesh.
 11:2	And heretofore when Saul was king, thou wast he that led Israel in and out, and the Lord of Israel said to thee, Thou shalt feed my people Israel, and thou shalt be for a ruler over Israel.
 11:3	And all the elders of Israel came to the king to Chebron; and king David made a covenant with them in Chebron before the Lord: and they anointed David to be king over Israel, according to the word of the Lord by Samuel.
@@ -454,7 +454,7 @@
 11:44	Ozia the Astarothite, Samatha and Jeiel sons of Chotham the Ararite,
 11:45	Jediel the son of Sameri, and Jozae his brother the Thosaite,
 11:46	Eliel the Maoite, and Jaribi, and Josia his son, Ellaam, and Jethama the Moabite,
-11:47	Daliel, and Obeth, and Jessiel of Mesobia. Chronicles I < 11 > Public Domain
+11:47	Daliel, and Obeth, and Jessiel of Mesobia.
 12:1	And these are they that came to Sikelag, when he yet kept himself close because of Saul the son of Kis; and these were among the mighty, aiding him in war,
 12:2	and using the bow with the right hand and with the left, and slingers with stones, and shooters with bows. Of the brethren of Saul of Benjamin,
 12:3	the chief was Achiezer, and Joas son of Asma the Gabathite, and Joel and Jophalet, sons of Asmoth, and Berchia, and Jeul of Anathoth,
@@ -495,7 +495,7 @@
 12:38	And from the country beyond Jordan, from Ruben, and the Gadites, and from the half-tribe of Manasse, a hundred and twenty thousand, with all weapons of war.
 12:39	All these were men of war, setting the army in battle array, with a peaceful mind towards him, and they came to Chebron to make David king over all Israel: and the rest of Israel were of one mind to make David king.
 12:40	And they were there three days eating and drinking, for their brethren had made preparations.
-12:41	And their neighbours, as far as Issachar and Zabulon and Nephthali, brought to them upon camels, and asses, and mules, and upon calves, victuals, meal, cakes of figs, raisins, wine, and oil, calves and sheep abundantly: for there was joy in Israel. Chronicles I < 12 > Public Domain
+12:41	And their neighbours, as far as Issachar and Zabulon and Nephthali, brought to them upon camels, and asses, and mules, and upon calves, victuals, meal, cakes of figs, raisins, wine, and oil, calves and sheep abundantly: for there was joy in Israel.
 13:1	And David took counsel with the captains of thousands and captains of hundreds, even with every commander.
 13:2	And David said to the whole congregation of Israel, If it seem good to you, and it should be prospered by the Lord our God, let us send to our brethren that are left in all the land of Israel, and let the priests the Levites who are with them in the cities of their possession come, and let them be gathered to us.
 13:3	And let us bring over to us the ark of our God; for men have not enquired at it since the days of Saul.
@@ -509,7 +509,7 @@
 13:11	And David was dispirited, because the Lord had made a breach on Oza: and he called that place the Breach of Oza until this day.
 13:12	And David feared God that day, saying, How shall I bring the ark of God in to myself?
 13:13	So David brought not the ark home to himself into the city of David, but he turned it aside into the house of Abeddara the Gethite.
-13:14	And the ark of God abode in the house of Abeddara three months: and God blessed Abeddara and all that he had. Chronicles I < 13 > Public Domain
+13:14	And the ark of God abode in the house of Abeddara three months: and God blessed Abeddara and all that he had.
 14:1	And Chiram king of Tyre sent messengers to David, and cedar timbers, and masons, and carpenters, to build a house for him.
 14:2	And David knew that the Lord had designed him to be king over Israel; because his kingdom was highly exalted, on account of his people Israel.
 14:3	And David took more wives in Jerusalem: and there were born to David more sons and daughters.
@@ -526,7 +526,7 @@
 14:14	And David enquired of God again; and God said to him, Thou shalt not go after them; turn away from them, and thou shalt come upon them near the pear trees.
 14:15	And it shall be, when thou shalt hear the sound of their tumult in the tops of the pear trees, then thou shalt go into the battle: for God has gone out before thee to smite the army of the Philistines.
 14:16	And he did as God commanded him: and he smote the army of the Philistines from Gabaon to Gazera.
-14:17	And the name of David was famous in all the land; and the Lord put the terror of him on all the nations. Chronicles I < 14 > Public Domain
+14:17	And the name of David was famous in all the land; and the Lord put the terror of him on all the nations.
 15:1	And David made for himself houses in the city of David, and he prepared a place for the ark of God, and made a tent for it.
 15:2	Then said David, It is not lawful for any to bear the ark of God, but the Levites; for the Lord has chosen them to bear the ark of the Lord, and to minister to him for ever.
 15:3	And David assembled all Israel at Jerusalem, to bring up the ark of the Lord to the place which he had prepared for it.
@@ -555,7 +555,7 @@
 15:26	And it came to pass when God strengthened the Levites bearing the ark of the covenant of the Lord, that they sacrificed seven calves and seven rams.
 15:27	And David was girt with a fine linen robe, and all the Levites who were bearing the ark of the covenant of the Lord, and the singers, and Chonenias the master of the band of singers; also upon David there was a robe of fine linen.
 15:28	And all Israel brought up the ark of the covenant of the Lord with shouting, and with the sound of a horn, and with trumpets, and with cymbals, playing loudly on lutes and harps.
-15:29	And the ark of the covenant of the Lord arrived, and came to the city of David; and Melchol the daughter of Saul looked down through the window, and saw king David dancing and playing: and she despised him in her heart. Chronicles I < 15 > Public Domain
+15:29	And the ark of the covenant of the Lord arrived, and came to the city of David; and Melchol the daughter of Saul looked down through the window, and saw king David dancing and playing: and she despised him in her heart.
 16:1	So they brought in the ark of God, and set it in the midst of the tabernacle which David pitched for it; and they offered whole-burnt-offerings and peace-offerings before God.
 16:2	And David finished offering up whole-burnt-offerings and peace-offerings, and blessed the people in the name of the Lord.
 16:3	And he divided to every man of Israel (both men and women), to every man one baker's loaf, and a cake.
@@ -598,7 +598,7 @@
 16:40	to offer up whole-burnt-offerings to the Lord on the altar of whole-burnt-offerings continually morning and evening, and according to all things written in the law of the Lord, which he commanded the children of Israel by Moses the servant of God.
 16:41	And with him were Æman and Idithun, and the rest chosen out by name to praise the Lord, for his mercy endures for ever.
 16:42	And with them there were trumpets and cymbals to sound aloud, and musical instruments for the songs of God: and the sons of Idithun were at the gate.
-16:43	And all the people went every one to his home: and David returned to bless his house. Chronicles I < 16 > Public Domain
+16:43	And all the people went every one to his home: and David returned to bless his house.
 17:1	And it came to pass as David dwelt in his house, that David said to Nathan the prophet, Behold, I dwell in a house of cedar, but the ark of the covenant of the Lord is under curtains of skins.
 17:2	And Nathan said to David, Do all that is in thy heart; for God is with thee.
 17:3	And it came to pass in that night, that the word of the Lord came to Nathan, saying,
@@ -625,7 +625,7 @@
 17:24	And let thy name be established and magnified for ever, men saying, Lord, Lord, Almighty God of Israel: and let the house of thy servant David be established before thee.
 17:25	For thou, O Lord my God, hast revealed to the ear of thy servant that thou wilt build him a house; therefore thy servant has found a willingness to pray before thee.
 17:26	And now, Lord, thou thyself art God, and thou hast spoken these good things concerning thy servant.
-17:27	And now thou hast begun to bless the house of thy servant, so that it should continue for ever before thee: for thou, Lord, hast blessed it, and do thou bless it for ever. Chronicles I < 17 > Public Domain
+17:27	And now thou hast begun to bless the house of thy servant, so that it should continue for ever before thee: for thou, Lord, hast blessed it, and do thou bless it for ever.
 18:1	And it came to pass afterwards, that David smote the Philistines, and routed them, and took Geth and its villages out of the hand of the Philistines.
 18:2	And he smote Moab; and the Moabites became servants to David, and tributaries.
 18:3	And David smote Adraazar king of Suba of Emath, as he was going to establish power toward the river Euphrates.
@@ -642,7 +642,7 @@
 18:14	So David reigned over all Israel; and he executed judgment and justice to all his people.
 18:15	And Joab the son of Saruia was over the army, and Josaphat the son of Achilud was recorder.
 18:16	And Sadoc son of Achitob, and Achimelech son of Abiathar, were the priests; and Susa was the scribe;
-18:17	and Banæas the son of Jodae was over the Cherethite and the Phelethite, and the sons of David were the chief deputies of the king. Chronicles I < 18 > Public Domain
+18:17	and Banæas the son of Jodae was over the Cherethite and the Phelethite, and the sons of David were the chief deputies of the king.
 19:1	And it came to pass after this, that Naas the king of the children of Ammon died, and Anan his son reigned in his stead.
 19:2	And David said, I will act kindly toward Anan the son of Naas, as his father acted kindly towards me. And David sent messengers to condole with him on the death of his father. So the servants of David came into the land of the children of Ammon to Anan, to comfort him.
 19:3	And the chiefs of the children of Ammon said to Anan, Is it to honour thy father before thee, that David has sent comforters to thee? Have not his servants come to thee that they might search the city, and to spy out the land?
@@ -661,7 +661,7 @@
 19:16	And the Syrian saw that Israel had defeated him, and he sent messengers, and they brought out the Syrians from beyond the river; and Sophath the commander-in-chief of the forces of Adraazar was before them.
 19:17	And it was told David; and he gathered all Israel, and crossed over Jordan, and came upon them, and set the battle in array against them. So David set his army in array to fight against the Syrians, and they fought against him.
 19:18	And the Syrians fled from before Israel; and David slew of the Syrians seven thousand riders in chariots, and forty thousand infantry, and he slew Sophath the commander-in-chief of the forces.
-19:19	And the servants of Adraazar saw that they were defeated before Israel, and they made peace with David and served him: and the Syrians would not any more help the children of Ammon. Chronicles I < 19 > Public Domain
+19:19	And the servants of Adraazar saw that they were defeated before Israel, and they made peace with David and served him: and the Syrians would not any more help the children of Ammon.
 20:1	And it came to pass at the return of the year, at the time of the going forth of kings to war, that Joab gathered the whole force of the army, and they ravaged the land of the children of Ammon; and he came and besieged Rabba. But David abode in Jerusalem. And Joab smote Rabba and destroyed it.
 20:2	And David took the crown of Molchom their king off his head, and the weight of it was found to be a talent of gold, and on it were precious stones; and it was placed on the head of David: and he brought out the spoils of the city which were very great.
 20:3	And he brought out the people that were in it, and sawed them asunder with saws, and cut them with iron axes, and with harrows: and thus David did to all the children of Ammon. And David and all his people returned to Jerusalem.
@@ -669,7 +669,7 @@
 20:5	And there was war again with the Philistines; and Eleanan the son of Jair smote Lachmi the brother of Goliath the Gittite, and the wood of his spear was as a weavers' beam.
 20:6	And there was again war in Geth, and there was a man of extraordinary size, and his fingers and toes were six on each hand and foot, four and twenty; and he was descended from the giants.
 20:7	And he defied Israel, and Jonathan the son of Samaa the brother of David slew him.
-20:8	These were born to Rapha in Geth; all four were giants, and they fell by the hand of David, and by the hand of his servants. Chronicles I < 20 > Public Domain
+20:8	These were born to Rapha in Geth; all four were giants, and they fell by the hand of David, and by the hand of his servants.
 21:1	And the devil stood up against Israel, and moved David to number Israel.
 21:2	And king David said to Joab and to the captains of the forces, Go, number Israel from Bersabee even to Dan, and bring me the account, and I shall know their number.
 21:3	And Joab said, May the Lord add to his people, a hundred-fold as many as they are, and let the eyes of my lord the king see it: all are the servants of my lord. Why does my lord seek this thing? do it not, lest it become a sin to Israel.
@@ -699,7 +699,7 @@
 21:27	And the Lord spoke to the angel; and he put up the sword into its sheath.
 21:28	At that time when David saw that the Lord answered him in the threshing-floor of Orna the Jebusite, he also sacrificed there.
 21:29	And the tabernacle of the Lord which Moses made in the wilderness, and the altar of whole-burnt-offerings, were at that time in the high place at Gabaon.
-21:30	And David could not go before it to enquire of God; for he hasted not because of the sword of the angel of the Lord. Chronicles I < 21 > Public Domain
+21:30	And David could not go before it to enquire of God; for he hasted not because of the sword of the angel of the Lord.
 22:1	And David said, This is the house of the Lord God, and this is the altar for whole-burnt-offering for Israel.
 22:2	And David gave orders to gather all the strangers that were in the land of Israel; and he appointed stone-hewers to hew polished stones to build the house to God.
 22:3	And David prepared much iron for the nails of the doors and the gates; the hinges also and brass in abundance, there was no weighing of it.
@@ -718,7 +718,7 @@
 22:16	in gold and silver, brass and iron, of which there is no number. Arise and do, and the Lord be with thee.
 22:17	And David charged all the chief men of Israel to help Solomon his son, saying,
 22:18	Is not the Lord with you? and he has given you rest round about, for he has given into your hands the inhabitants of the land; and the land is subdued before the Lord, and before his people.
-22:19	Now set your hearts and souls to seek after the Lord your God: and rise, and build a sanctuary to your God to carry in the ark of the covenant of the Lord, and the holy vessels of God, into the house that is to be built to the name of the Lord. Chronicles I < 22 > Public Domain
+22:19	Now set your hearts and souls to seek after the Lord your God: and rise, and build a sanctuary to your God to carry in the ark of the covenant of the Lord, and the holy vessels of God, into the house that is to be built to the name of the Lord.
 23:1	And David was old and full of days; and he made Solomon his son king over Israel in his stead.
 23:2	And he assembled all the chief men of Israel, and the priests, and the Levites.
 23:3	And the Levites numbered themselves from thirty years old and upward; and their number by their polls amounted to thirty and eight thousand men.
@@ -750,7 +750,7 @@
 23:29	and for the shew-bread, and for the fine flour of the meat-offering, and for the unleavened cakes, and for the fried cake, and for the dough, and for every measure;
 23:30	and to stand in the morning to praise and give thanks to the Lord, and so in the evening;
 23:31	and to be over all the whole-burnt-offerings that were offered up to the Lord on the sabbaths, and at the new moons, and at the feasts, by number, according to the order given to them, continually before the Lord.
-23:32	And they are to keep the charge of the tabernacle of witness, and the charge of the holy place, and the charges of the sons of Aaron their brethren, to minister in the house of the Lord. Chronicles I < 23 > Public Domain
+23:32	And they are to keep the charge of the tabernacle of witness, and the charge of the holy place, and the charges of the sons of Aaron their brethren, to minister in the house of the Lord.
 24:1	And they number the sons of Aaron in their division, Nadab, and Abiud, and Eleazar, and Ithamar.
 24:2	And Nadab and Abiud died before their father, and they had no sons: so Eleazar and Ithamar the sons of Aaron ministered as priests.
 24:3	And David distributed them, even Sadoc of the sons of Eleazar, and Achimelech of the sons of Ithamar, according to their numbering, according to their service, according to the houses of their fathers.
@@ -781,7 +781,7 @@
 24:28	To Mooli were born Eleazar, and Ithamar; and Eleazar died, and had no sons.
 24:29	For Kis; the sons of Kis; Jerameel.
 24:30	And the sons of Musi; Mooli, and Eder, and Jerimoth. These were the sons of the Levites according to the houses of their families.
-24:31	And they also received lots as their brethren the sons of Aaron before the king; Sadoc also, and Achimelech, and the chiefs of the families of the priests and of the Levites, principal heads of families, even as their younger brethren. Chronicles I < 24 > Public Domain
+24:31	And they also received lots as their brethren the sons of Aaron before the king; Sadoc also, and Achimelech, and the chiefs of the families of the priests and of the Levites, principal heads of families, even as their younger brethren.
 25:1	And king David and the captains of the host appointed to their services the sons of Asaph, and of Æman, and of Idithun, prophesiers with harps, and lutes, and cymbals: and their number was according to their polls serving in their ministrations.
 25:2	The sons of Asaph; Sacchur, Joseph, and Nathanias, and Erael: the sons of Asaph were next the king.
 25:3	To Idithun were reckoned the sons of Idithun, Godolias, and Suri, and Iseas, and Asabias, and Matthathias, six after their father Idithun, sounding loudly on the harp thanksgiving and praise to the Lord.
@@ -812,7 +812,7 @@
 25:28	the twenty-first Otheri, his sons and his brethren, twelve:
 25:29	the twenty-second Godollathi, his sons and his brethren, twelve:
 25:30	the twenty-third Meazoth, his sons and his brethren, twelve:
-25:31	the twenty-fourth Rometthiezer, his sons and his brethren, twelve. Chronicles I < 25 > Public Domain
+25:31	the twenty-fourth Rometthiezer, his sons and his brethren, twelve.
 26:1	And for the divisions of the gates: the sons of the Corites were Mosellemia, of the sons of Asaph.
 26:2	And Mosellemia's first-born son was Zacharias, the second Jadiel, the third Zabadia, the fourth Jenuel,
 26:3	the fifth Jolam, the sixth Jonathan, the seventh Elionai, the eighth Abdedom.
@@ -844,7 +844,7 @@
 26:29	For the Issaarites, Chonenia, and his sons were over the outward ministration over Israel, to record and to judge.
 26:30	For the Chebronites, Asabias and his brethren, a thousand and seven hundred mighty men, were over the charge of Israel beyond Jordan westward, for all the service of the Lord and work of the king.
 26:31	Of the family of Chebron Urias was chief, even of the Chebronites according to their generations, according to their families. In the fortieth year of his reign they were numbered, and there were found mighty men among them in Jazer of Galaad.
-26:32	And his brethren were two thousand seven hundred mighty men, chiefs of their families, and king David set them over the Rubenites, and the Gaddites, and the half-tribe of Manasse, for every ordinance of the Lord, and business of the king. Chronicles I < 26 > Public Domain
+26:32	And his brethren were two thousand seven hundred mighty men, chiefs of their families, and king David set them over the Rubenites, and the Gaddites, and the half-tribe of Manasse, for every ordinance of the Lord, and business of the king.
 27:1	Now the sons of Israel according to their number, heads of families, captains of thousands and captains of hundreds, and scribes ministering to the king, and for every affair of the king according to their divisions, for every ordinance of coming in and going out monthly, for all the months of the year, one division of them was twenty-four thousand.
 27:2	And over the first division of the first month was Isboaz the son of Zabdiel: in his division were twenty-four thousand.
 27:3	Of the sons of Tharez one was chief of all the captains of the host for the first month.
@@ -878,7 +878,7 @@
 27:31	And over the sheep was Jaziz the Agarite. All these were superintendents of the substance of king David.
 27:32	And Jonathan, David's uncle by the father's side, was a counsellor, a wise man: and Jeel the son of Achami was with the king's sons.
 27:33	Achitophel was the king's counsellor: and Chusi the chief friend of the king.
-27:34	And after this Achitophel Jodae the son of Banæas came next, and Abiathar: and Joab was the king's commander-in-chief. Chronicles I < 27 > Public Domain
+27:34	And after this Achitophel Jodae the son of Banæas came next, and Abiathar: and Joab was the king's commander-in-chief.
 28:1	And David assembled all the chief men of Israel, the chief of the judges, and all the chief men of the courses of attendance on the person of the king, and the captains of thousands and hundreds, and the treasurers, and the lords of his substance, and of all the king's property, and of his sons, together with the eunuchs, and the mighty men, and the warriors of the army, at Jerusalem.
 28:2	And David stood in the midst of the assembly, and said, Hear me, my brethren, and my people: it was in my heart to build a house of rest for the ark of the covenant of the Lord, and a place for the feet of our Lord, and I prepared materials suitable for the building:
 28:3	but God said, Thou shalt not build me a house to call my name upon it, for thou art a man of war, and hast shed blood.
@@ -899,7 +899,7 @@
 28:18	And he shewed him the weight of the utensils of the altar of incense, which was of pure gold, and the plan of the chariot of the cherubs that spread out their wings, and overshadowed the ark of the covenant of the Lord.
 28:19	David gave all to Solomon in the Lord's handwriting, according to the knowledge given him of the work of the pattern.
 28:20	And David said to Solomon his son, Be strong, and play the man, and do: fear not, neither be terrified; for the Lord my God is with thee; he will not forsake thee, and will not fail thee, until thou hast finished all the work of the service of the house of the Lord. And behold the pattern of the temple, even his house, and its treasury, and the upper chambers, and the inner store-rooms, and the place of propitiation, and the plan of the house of the Lord.
-28:21	And see, here are the courses of the priests and Levites for all the service of the house of the Lord, and there shall be with thee men for every workmanship, and every one of ready skill in every art: also the chief men and all the people, ready for all thy commands. Chronicles I < 28 > Public Domain
+28:21	And see, here are the courses of the priests and Levites for all the service of the house of the Lord, and there shall be with thee men for every workmanship, and every one of ready skill in every art: also the chief men and all the people, ready for all thy commands.
 29:1	And David the king said to all the congregation, Solomon my son, whom the Lord has chosen, is young and tender, and the work is great; for it is not for man, but for the Lord God.
 29:2	I have prepared according to all my might for the house of my God gold, silver, brass, iron, wood, onyx stones, and costly and variegated stones for setting, and every precious stone, and much Parian marble.
 29:3	And still farther, because I took pleasure in the house of my God, I have gold and silver which I have procured for myself, and, behold, I have given them to the house of my God over and above, beyond what I have prepared for the holy house.
@@ -929,4 +929,4 @@
 29:27	seven years in Chebron, and thirty-three years in Jerusalem.
 29:28	And he died in a good old age, full of days, in wealth, and glory: and Solomon his son reigned in his stead.
 29:29	And the rest of the acts of David, the former and the latter, are written in the history of Samuel the seer, and in the history of Nathan the prophet, and in the history of Gad the seer,
-29:30	concerning all his reign, and his power, and the times which went over him, and over Israel, and over all the kingdoms of the earth. Chronicles I < 29 > Public Domain
+29:30	concerning all his reign, and his power, and the times which went over him, and over Israel, and over all the kingdoms of the earth.

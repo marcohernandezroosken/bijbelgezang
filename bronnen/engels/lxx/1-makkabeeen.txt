@@ -62,7 +62,7 @@
 1:61	And they hanged the infants about their necks, and rifled their houses, and slew them that had circumcised them.
 1:62	Howbeit many in Israel were fully resolved and confirmed in themselves not to eat any unclean thing.
 1:63	Wherefore they chose rather to die, that they might not be defiled with meats, and that they might not profane the holy covenant: so then they died.
-1:64	And there was very great wrath upon Israel. Maccabees I < 1 > Public Domain
+1:64	And there was very great wrath upon Israel.
 2:1	In those days arose Mattathias the son of John, the son of Simeon, a priest of the sons of Joarib, from Jerusalem, and dwelt in Modin.
 2:2	And he had five sons, Joannan, called Caddis:
 2:3	Simon, called Thassi:
@@ -132,7 +132,7 @@
 2:67	Take also unto you all those that observe the law, and avenge ye the wrong of your people.
 2:68	Recompense fully the heathen, and take heed to the commandments of the law.
 2:69	So he blessed them, and was gathered to his fathers.
-2:70	And he died in the hundred forty and sixth year, and his sons buried him in the sepulchres of his fathers at Modin, and all Israel made great lamentation for him. Maccabees I < 2 > Public Domain
+2:70	And he died in the hundred forty and sixth year, and his sons buried him in the sepulchres of his fathers at Modin, and all Israel made great lamentation for him.
 3:1	Then his son Judas, called Maccabeus, rose up in his stead.
 3:2	And all his brethren helped him, and so did all they that held with his father, and they fought with cheerfulness the battle of Israel.
 3:3	So he gat his people great honour, and put on a breastplate as a giant, and girt his warlike harness about him, and he made battles, protecting the host with his sword.
@@ -192,7 +192,7 @@
 3:57	So the camp removed, and pitched upon the south side of Emmaus.
 3:58	And Judas said, Arm yourselves, and be valiant men, and see that ye be in readiness against the morning, that ye may fight with these nations, that are assembled together against us to destroy us and our sanctuary:
 3:59	for it is better for us to die in battle, than to behold the calamities of our people and our sanctuary.
-3:60	Nevertheless, as the will of God is in heaven, so let him do. Maccabees I < 3 > Public Domain
+3:60	Nevertheless, as the will of God is in heaven, so let him do.
 4:1	Then took Gorgias five thousand footmen, and a thousand of the best horsemen, and removed out of the camp by night;
 4:2	to the end he might rush in upon the camp of the Jews, and smite them suddenly. And the men of the fortress were his guides.
 4:3	Now when Judas heard thereof, he himself removed, and the valiant men with him, that he might smite the king's army which was at Emmaus,
@@ -253,7 +253,7 @@
 4:58	Thus was there very great gladness among the people, for that the reproach of the heathen was put away.
 4:59	Moreover Judas and his brethren with the whole congregation of Israel ordained, that the days of the dedication of the altar should be kept in their season from year to year by the space of eight days, from the five and twentieth day of the month Casleu, with mirth and gladness.
 4:60	At that time also they builded up the mount Sion with high walls and strong towers round about, lest the Gentiles should come and tread it down, as they had done before.
-4:61	And they set there a garrison to keep it, and fortified Bethsura to preserve it; that the people might have a defence against Idumea. Maccabees I < 4 > Public Domain
+4:61	And they set there a garrison to keep it, and fortified Bethsura to preserve it; that the people might have a defence against Idumea.
 5:1	Now when the nations round about heard that the altar was built, and the sanctuary renewed as before, it displeased them very much.
 5:2	Wherefore they thought to destroy the generation of Jacob that was among them, and thereupon they began to slay and destroy the people.
 5:3	Then Judas fought against the children of Esau in Idumea at Acrabattine, because they besieged Israel: and he gave them a great overthrow, and abated their courage, and took their spoils.
@@ -321,7 +321,7 @@
 5:65	Afterward went Judas forth with his brethren, and fought against the children of Esau in the land toward the south, where he smote Hebron, and the towns thereof, and pulled down the fortress of it, and burned the towers thereof round about.
 5:66	From thence he removed to go into the land of the Philistines, and passed through Samaria.
 5:67	At that time certain priests, desirous to shew their valour, were slain in battle, for that they went out to fight unadvisedly.
-5:68	So Judas turned to Azotus in the land of the Philistines, and when he had pulled down their altars, and burned their carved images with fire, and spoiled their cities, he returned into the land of Judea. Maccabees I < 5 > Public Domain
+5:68	So Judas turned to Azotus in the land of the Philistines, and when he had pulled down their altars, and burned their carved images with fire, and spoiled their cities, he returned into the land of Judea.
 6:1	About that time king Antiochus travelling through the high countries heard say, that Elymais in the country of Persia was a city greatly renowned for riches, silver, and gold;
 6:2	and that there was in it a very rich temple, wherein were coverings of gold, and breastplates, and shields, which Alexander, son of Philip, the Macedonian king, who reigned first among the Grecians, had left there:
 6:3	wherefore he came and sought to take the city, and to spoil it; but he was not able, because they of the city, having had warning thereof,
@@ -384,7 +384,7 @@
 6:60	So the king and the princes were content: wherefore he sent unto them to make peace; and they accepted thereof.
 6:61	Also the king and the princes made an oath unto them: whereupon they went out of the strong hold.
 6:62	Then the king entered into mount Sion: but when he saw the strength of the place, he brake his oath that he had made, and gave commandment to pull down the wall round about.
-6:63	Afterward departed he in all haste, and returned unto Antiochia, where he found Philip to be master of the city: so he fought against him, and took the city by force. Maccabees I < 6 > Public Domain
+6:63	Afterward departed he in all haste, and returned unto Antiochia, where he found Philip to be master of the city: so he fought against him, and took the city by force.
 7:1	In the hundred and one and fiftieth year Demetrius the son of Seleucus departed from Rome, and came up with a few men unto a city of the sea coast, and reigned there.
 7:2	And as he entered into the palace of his ancestors, so it was, that his forces had taken Antiochus and Lysias, to bring them unto him.
 7:3	Wherefore, when he knew it, he said, Let me not see their faces.
@@ -434,7 +434,7 @@
 7:47	Afterwards they took the spoils, and the prey, and smote off Nicanor's head, and his right hand, which he stretched out so proudly, and brought them away, and hanged them up toward Jerusalem.
 7:48	For this cause the people rejoiced greatly, and kept that day as a day of great gladness.
 7:49	Moreover they ordained to keep yearly this day, being the thirteenth of Adar.
-7:50	Thus the land of Juda was in rest a little while. Maccabees I < 7 > Public Domain
+7:50	Thus the land of Juda was in rest a little while.
 8:1	Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them;
 8:2	and that they were men of great valour. It was told him also of their wars and noble acts which they had done among the Galatians, and how they had conquered them, and brought them under tribute;
 8:3	and what they had done in the country of Spain, for the winning of the mines of the silver and gold which is there;
@@ -466,7 +466,7 @@
 8:29	According to these articles did the Romans make a covenant with the people of the Jews.
 8:30	Howbeit if hereafter the one party or the other shall think meet to add or diminish any thing, they may do it at their pleasures, and whatsoever they shall add or take away shall be ratified.
 8:31	And as touching the evils that king Demetrius doeth to the Jews, we have written unto him, saying, Wherefore hast thou made thy yoke heavy upon our friends and confederates the Jews?
-8:32	If therefore they complain any more against thee, we will do them justice, and fight with thee by sea and by land. Maccabees I < 8 > Public Domain
+8:32	If therefore they complain any more against thee, we will do them justice, and fight with thee by sea and by land.
 9:1	Furthermore when Demetrius heard that Nicanor and his host were slain in battle, he sent Bacchides and Alcimus into the land of Judea the second time, and with them the chief strength of his host:
 9:2	who went forth by the way that leadeth to Galgala, and pitched their tents before Masaloth, which is in Arbela, and after they had won it, they slew much people.
 9:3	Also the first month of the hundred fifty and second year they encamped before Jerusalem:
@@ -539,7 +539,7 @@
 9:70	Whereof when Jonathan had knowledge, he sent ambassadors unto him, to the end he should make peace with him, and deliver them the prisoners.
 9:71	Which thing he accepted, and did according to his demands, and sware unto him that he would never do him harm all the days of his life.
 9:72	When therefore he had restored unto him the prisoners that he had taken aforetime out of the land of Judea, he returned and went his way into his own land, neither came he any more into their borders.
-9:73	Thus the sword ceased from Israel: but Jonathan dwelt at Machmas, and began to govern the people; and he destroyed the ungodly men out of Israel. Maccabees I < 9 > Public Domain
+9:73	Thus the sword ceased from Israel: but Jonathan dwelt at Machmas, and began to govern the people; and he destroyed the ungodly men out of Israel.
 10:1	In the hundred and sixtieth year Alexander, the son of Antiochus surnamed Epiphanes, went up and took Ptolemais: for the people had received him, by means whereof he reigned there.
 10:2	Now when king Demetrius heard thereof, he gathered together an exceeding great host, and went forth against him to fight.
 10:3	Moreover Demetrius sent letters unto Jonathan with loving words, so as he magnified him.
@@ -628,7 +628,7 @@
 10:86	And from thence Jonathan removed his host, and camped against Ascalon, where the men of the city came forth, and met him with great pomp.
 10:87	After this returned Jonathan and his host unto Jerusalem, having many spoils.
 10:88	Now when king Alexander heard these things, he honoured Jonathan yet more,
-10:89	and sent him a buckle of gold, as the use is to be given to such as are of the king's blood: he gave him also Accaron with the borders thereof in possession. Maccabees I < 10 > Public Domain
+10:89	and sent him a buckle of gold, as the use is to be given to such as are of the king's blood: he gave him also Accaron with the borders thereof in possession.
 11:1	And the king of Egypt gathered together a great host, like the sand that lieth upon the sea shore, and many ships, and went about through deceit to get Alexander's kingdom, and join it to his own.
 11:2	Whereupon he took his journey into Syria in peaceable manner, so as they of the cities opened unto him, and met him: for king Alexander had commanded them so to do, because he was his father in law.
 11:3	Now as Ptolemee entered into the cities, he set in every one of them a garrison of soldiers to keep it.
@@ -702,7 +702,7 @@
 11:71	Then Jonathan rent his clothes, and cast earth upon his head, and prayed.
 11:72	Afterwards turning again to battle, he put them to flight, and so they ran away.
 11:73	Now when his own men that were fled saw this, they turned again unto him, and with him pursued them to Cades, even unto their own tents, and there they camped.
-11:74	So there were slain of the heathen that day about three thousand men: but Jonathan returned to Jerusalem. Maccabees I < 11 > Public Domain
+11:74	So there were slain of the heathen that day about three thousand men: but Jonathan returned to Jerusalem.
 12:1	Now when Jonathan saw that the time served him, he chose certain men, and sent them to Rome, for to confirm and renew the friendship that they had with them.
 12:2	He sent letters also to the Lacedemonians, and to other places, for the same purpose.
 12:3	So they went unto Rome, and entered into the senate, and said, Jonathan the high priest, and the people of the Jews, sent us unto you, to the end ye should renew the friendship, which ye had with them, and league, as in former time.
@@ -755,7 +755,7 @@
 12:50	But when they knew that Jonathan and they that were with him were taken and slain, they encouraged one another, and went close together, prepared to fight.
 12:51	They therefore that followed upon them, perceiving that they were ready to fight for their lives, turned back again.
 12:52	Whereupon they all came into the land of Judea peaceably, and there they bewailed Jonathan, and them that were with him, and they were sore afraid; wherefore all Israel made great lamentation.
-12:53	Then all the heathen that were round about them sought to destroy them: for said they, They have no captain, nor any to help them: now therefore let us make war upon them, and take away their memorial from among men. Maccabees I < 12 > Public Domain
+12:53	Then all the heathen that were round about them sought to destroy them: for said they, They have no captain, nor any to help them: now therefore let us make war upon them, and take away their memorial from among men.
 13:1	Now when Simon heard that Tryphon had gathered together a great host to invade the land of Judea, and destroy it,
 13:2	and saw that the people was in great trembling and fear, he went up to Jerusalem, and gathered the people together,
 13:3	and gave them exhortation, saying, Ye yourselves know what great things I, and my brethren, and my father's house, have done for the laws and the sanctuary, the battles also and troubles which we have seen,
@@ -808,7 +808,7 @@
 13:50	Then cried they to Simon, beseeching him to be at one with them: which thing he granted them; and when he had put them out from thence, he cleansed the tower from pollutions;
 13:51	and entered into it the three and twentieth day of the second month, in the hundred seventy and first year, with thanksgiving, and branches of palm trees, and with harps, and cymbals, and with viols, and hymns, and songs: because there was destroyed a great enemy out of Israel.
 13:52	He ordained also that that day should be kept every year with gladness. Moreover the hill of the temple that was by the tower he made stronger than it was, and there he dwelt himself with his company.
-13:53	And when Simon saw that John his son was a valiant man, he made him captain of all the hosts; and he dwelt in Gazara. Maccabees I < 13 > Public Domain
+13:53	And when Simon saw that John his son was a valiant man, he made him captain of all the hosts; and he dwelt in Gazara.
 14:1	Now in the hundred threescore and twelfth year king Demetrius gathered his forces together, and went into Media, to get him help to fight against Tryphon.
 14:2	But when Arsaces, the king of Persia and Media, heard that Demetrius was entered within his borders, he sent one of his princes to take him alive:
 14:3	who went and smote the host of Demetrius, and took him, and brought him to Arsaces, by whom he was put in ward.
@@ -857,7 +857,7 @@
 14:46	Thus it liked all the people to deal with Simon, and to do as hath been said.
 14:47	Then Simon accepted hereof, and was well pleased to be high priest, and captain and governor of the Jews and priests, and to defend them all.
 14:48	So they commanded that this writing should be put in tables of brass, and that they should be set up within the compass of the sanctuary in a conspicuous place;
-14:49	also that the copies thereof should be laid up in the treasury, to the end that Simon and his sons might have them. Maccabees I < 14 > Public Domain
+14:49	also that the copies thereof should be laid up in the treasury, to the end that Simon and his sons might have them.
 15:1	Moreover Antiochus son of Demetrius the king sent letters from the isles of the sea unto Simon the priest and prince of the Jews, and to all the people;
 15:2	the contents whereof were these: King Antiochus to Simon the high priest and prince of his nation, and to the people of the Jews, greeting:
 15:3	Forasmuch as certain pestilent men have usurped the kingdom of our fathers, and my purpose is to challenge it again, that I may restore it to the old estate, and to that end have gathered a multitude of foreign soldiers together, and prepared ships of war;
@@ -898,7 +898,7 @@
 15:38	Then the king made Cendebeus captain of the sea coast, and gave him an host of footmen and horsemen,
 15:39	and commanded him to remove his host toward Judea: also he commanded him to build up Cedron, and to fortify the gates, and to war against the people; but as for the king himself, he pursued Tryphon.
 15:40	So Cendebeus came to Jamnia, and began to provoke the people, and to invade Judea, and to take the people prisoners, and slay them.
-15:41	And when he had built up Cedron, he set horsemen there, and an host of footmen, to the end that issuing out they might make outroads upon the ways of Judea, as the king had commanded him. Maccabees I < 15 > Public Domain
+15:41	And when he had built up Cedron, he set horsemen there, and an host of footmen, to the end that issuing out they might make outroads upon the ways of Judea, as the king had commanded him.
 16:1	Then came up John from Gazara, and told Simon his father what Cendebeus had done.
 16:2	Wherefore Simon called his two eldest sons, Judas and John, and said unto them, I, and my brethren, and my father's house, have ever from our youth unto this day fought against the enemies of Israel; and things have prospered so well in our hands, that we have delivered Israel oftentimes.
 16:3	But now I am old, and ye, by God's mercy, are of a sufficient age: be ye instead of me and my brother, and go and fight for our nation, and the help from heaven be with you.
@@ -922,4 +922,4 @@
 16:21	Now one had run afore to Gazara, and told John that his father and brethren were slain, and, quoth he, Ptolemee hath sent to slay thee also.
 16:22	Hereof when he heard, he was sore astonished: so he laid hands on them that were come to destroy him, and slew them; for he knew that they sought to make him away.
 16:23	As concerning the rest of the acts of John, and his wars, and worthy deeds which he did, and the building of the walls which he made, and his doings,
-16:24	behold, these are written in the chronicles of his priesthood, from the time he was made high priest after his father. Maccabees I < 16 > Public Domain
+16:24	behold, these are written in the chronicles of his priesthood, from the time he was made high priest after his father.
