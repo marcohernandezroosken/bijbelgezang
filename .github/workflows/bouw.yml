@@ -16,6 +16,7 @@ on:
       - "latex/opmaak/**"
       - "requirements.txt"
       - ".github/workflows/bouw.yml"
+      - "docs/lezer/audio/*/index.json"
   workflow_dispatch:
 
 permissions:
