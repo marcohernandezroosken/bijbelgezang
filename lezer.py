@@ -454,7 +454,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                  f'aria-label="Vorige: {html.escape(label(*prev))}">‹</a>') if prev else '<span class="prev"></span>'
             n = (f'<a class="next" href="{href(*nxt)}" title="{html.escape(label(*nxt))}" data-en="{html.escape(label_en(*nxt))}" '
                  f'aria-label="Volgende: {html.escape(label(*nxt))}">›</a>') if nxt else '<span class="next"></span>'
-            return (f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{slug}" data-i="home">Voorleesbijbel</a>'
+            return (f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{slug}">{"Septuaginta Bijbel" if nl_site else "Septuagint Bible"}</a>'
                     f'{n}</nav>')
         strip = ''
         if len(hfst) > 1:

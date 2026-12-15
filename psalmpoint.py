@@ -2286,7 +2286,9 @@ html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=aut
 html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
 @media print{.thema{display:none}}
 """
-THEMA_CSS = THEMA_CSS + TAAL_CSS
+THEMA_CSS = THEMA_CSS + TAAL_CSS + """
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+"""   # de home-knop = de banier 'Septuaginta Bijbel' in het klein (Marco 15 dec.)
 THEMA_KNOP_EN = (THEMA_KNOP.replace('aria-label="Weergave"', 'aria-label="Display"')
                  .replace('title="Licht" aria-label="Licht"', 'title="Light" aria-label="Light"')
                  .replace('title="Donker" aria-label="Donker"', 'title="Dark" aria-label="Dark"')

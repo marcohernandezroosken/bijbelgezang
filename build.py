@@ -252,7 +252,7 @@ def build():
         nxt = songs[k + 1] if k + 1 < len(songs) else None
         nav = {"prev": ("../" + prev[1], prev[2]) if prev else None,
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
-               "home": ("../index.html", "Zingen"),
+               "home": ("../index.html", "Septuaginta Bijbel"),
                "read": read.get(rel), "osmd": "../osmd.min.js"}
         en_stem = f"psalm{key}" if isinstance(key, int) else key
         en_ps = os.path.exists(os.path.join(BRENTON_SRC, en_stem + ".txt"))
@@ -369,13 +369,13 @@ def brenton(a, available):
                        "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui] if isinstance(key, int) else BRON_KJV[ui],
                        "keuze": None, "pt": None}
                 if ui == "nl":
-                    nav["home"] = ("../index.html", "Zingen")
+                    nav["home"] = ("../index.html", "Septuaginta Bijbel")
                     nav["read"] = (f"../lezer/{lees}", "", "Luister in Voorleesbijbel")
                     nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{stem}.html", "nl")
                     nav["tekst"] = ([("nl", "Nederlands", f"../{nl_rel}", False)] if nl_rel else []) + \
                                    [("en", "English (Brenton)" if isinstance(key, int) else "English (KJV)", f"{stem}.html", True)]
                 else:
-                    nav["home"] = ("../index.html", "Sing")
+                    nav["home"] = ("../index.html", "Septuagint Bible")
                     nav["read"] = (f"../bible/{lees}", "", "Listen in the Read-aloud Bible")
                     nav["taalknop"] = pp.taal_knop(f"../../{nl_rel}" if nl_rel else f"../../brenton/{stem}.html", "#", "en")
                 pp.render_sing_html(meta, verses, os.path.join(d, f"{stem}.html"),
