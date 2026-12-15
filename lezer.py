@@ -520,9 +520,9 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                  'also alternately. In the settings you can mark the Greek words that have an entry in the concordance.')
     alleen = ('<label class="alleen-knop"><input type="checkbox" id="alleenNl" checked> Alleen hoofdstukken met '
               'Nederlandse vertaling</label>' if nl_site else '')
-    nav_site = (f'<a href="{root}index.html">Zingen</a><a href="index.html" class="on" aria-current="page">Voorleesbijbel</a>'
+    nav_site = (f'<a href="{root}index.html">Psalmboek</a><a href="index.html" class="on" aria-current="page">Voorleesbijbel</a>'
                 if nl_site else
-                f'<a href="{root}en/index.html">Sing</a><a href="index.html" class="on" aria-current="page">Read-aloud Bible</a>')
+                f'<a href="{root}en/index.html">Psalter</a><a href="index.html" class="on" aria-current="page">Read-aloud Bible</a>')
     bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} {NL_BRON}'
                  if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>

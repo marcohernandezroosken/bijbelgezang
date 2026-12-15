@@ -428,7 +428,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Septuaginta Bijbel — Zingen</title>
+<title>Septuaginta Bijbel — Psalmboek</title>
 {pp.THEMA_HEAD}
 <style>{PAGE_CSS}{pp.THEMA_CSS}</style>
 </head>
@@ -437,7 +437,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <div class="wrap">
   <header class="site">
     <h1>Septuaginta Bijbel</h1>
-    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Zingen</a><a href="lezer/index.html">Voorleesbijbel</a></nav>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Psalmboek</a><a href="lezer/index.html">Voorleesbijbel</a></nav>
   </header>
   <div class="intro">
     <p>Zing psalmen en bijbelse gezangen, vertaald uit de Griekse Septuaginta en gezet naar <i>Cantus Planus</i>.</p>
@@ -481,7 +481,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Septuagint Bible — Sing</title>
+<title>Septuagint Bible — Psalter</title>
 {pp.THEMA_HEAD}
 <style>{PAGE_CSS}{pp.THEMA_CSS}</style>
 </head>
@@ -490,7 +490,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <div class="wrap">
   <header class="site">
     <h1>Septuagint Bible</h1>
-    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Sing</a><a href="bible/index.html">Read-aloud Bible</a></nav>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Psalter</a><a href="bible/index.html">Read-aloud Bible</a></nav>
   </header>
   <div class="intro">
     <p>Sing the Psalms from the Greek Septuagint, in Brenton’s English translation (1851), and other biblical songs, set to

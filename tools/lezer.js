@@ -289,7 +289,7 @@
   function stopSound() {
     S.gen++;
     if (synth) synth.cancel();
-    S.target = null; if (S.a) S.a.pause();
+    S.target = null; S.brug = false; if (S.a) { S.a.pause(); S.a.loop = false; S.a.muted = false; }
     clearInterval(S.poll);
   }
   // iOS: geluid en spraak mogen alleen starten vanuit een tik; ontgrendel ze dus meteen bij de eerste tik
@@ -377,15 +377,40 @@
     if (S.a) return S.a;
     var a = S.a = new Audio(STIL);
     a.addEventListener('timeupdate', check); a.addEventListener('ended', check);
+    a.addEventListener('ended', function () { if (S.brug) stilte(); });
     return a;
   }
+  // Brug tussen twee stukken (andere taal laden, Piper rekent, volgend hoofdstuk): het element NIET pauzeren, want met een
+  // vergrendeld scherm schort iOS/Android de pagina dan op en komt er geen volgend stuk meer (Marco 15 dec.). Hij speelt
+  // gedempt door, en als de mp3 op is een stille lus, tot het volgende stuk begint.
+  function stilteUrl() {
+    if (S.stil) return S.stil;
+    var n = 16000, b = new ArrayBuffer(44 + n), d = new DataView(b), w = function (o, x) { for (var i = 0; i < 4; i++) d.setUint8(o + i, x.charCodeAt(i)); };
+    w(0, 'RIFF'); d.setUint32(4, 36 + n, true); w(8, 'WAVE'); w(12, 'fmt '); d.setUint32(16, 16, true); d.setUint16(20, 1, true);
+    d.setUint16(22, 1, true); d.setUint32(24, 8000, true); d.setUint32(28, 8000, true); d.setUint16(32, 1, true); d.setUint16(34, 8, true);
+    w(36, 'data'); d.setUint32(40, n, true); for (var i = 0; i < n; i++) d.setUint8(44 + i, 128);
+    return (S.stil = URL.createObjectURL(new Blob([b], { type: 'audio/wav' })));
+  }
+  function stilte() {
+    var a = el();
+    a.dataset.url = ''; a.loop = true; a.muted = false; a.src = stilteUrl();
+    var p = a.play(); if (p && p.catch) p.catch(function () { });
+  }
+  function brug() {
+    var a = S.a;
+    if (!a || a.paused) return;
+    S.brug = true;
+    if (a.ended || a.loop) return;
+    a.muted = true;
+  }
+  function klaar(a) { S.brug = false; a.loop = false; a.muted = false; }
   function check() {
     var a = S.a, t = S.target;
     if (!t || t.gen !== S.gen) return;
     if (a.currentTime >= t.end || a.ended) {
       S.target = null;
       t.done();
-      if (!S.target && S.a && !S.a.paused) S.a.pause();
+      if (!S.target && S.a && !S.a.paused) { if (S.playing) brug(); else S.a.pause(); }
     }
   }
   function blob(url, cb, fail) {
@@ -403,16 +428,17 @@
       var target = { gen: gen, end: seg[1], done: done };
       // doorlopend: zelfde mp3, speelt al, en dit vers begint (bijna) waar hij nu is
       if (a.dataset.url === url && !a.paused && seg[0] > a.currentTime - 0.8 && seg[0] < a.currentTime + 1) {
-        S.target = target; a.playbackRate = rate(k); return;
+        klaar(a); S.target = target; a.playbackRate = rate(k); return;
       }
       var go = function () {
         if (gen !== S.gen) return;
-        a.currentTime = seg[0]; a.playbackRate = rate(k);
+        klaar(a); a.currentTime = seg[0]; a.playbackRate = rate(k);
         S.target = target;
         var p = a.play(); if (p && p.catch) p.catch(function () { if (gen === S.gen) { S.target = null; fallback(); } });
         clearInterval(S.poll); S.poll = setInterval(check, 100);
       };
       if (a.dataset.url === url) return go();
+      if (a.paused || a.src === STIL) { stilte(); S.brug = true; }
       blob(url, function (b) {
         if (gen !== S.gen) return;
         a.dataset.url = url; a.src = b;
@@ -444,13 +470,14 @@
     var c = s[0].querySelector('.c.' + s[1]); return c ? plain(c, s[1]) : null;
   }
   function playPiper(id, k, i, gen, done, fallback) {
+    if (el().paused || S.a.src === STIL) { stilte(); S.brug = true; }       // sessie levend houden terwijl Piper rekent
     piperWav(id, piperText(i)).then(function (url) {
       if (gen !== S.gen) return;
       msg('');
       // het volgende Engelse stuk alvast maken
       for (var j = i + 1; j < S.steps.length && j < i + 4; j++) if (piperId(S.steps[j][1]) === id) { piperWav(id, piperText(j)).catch(function () { }); break; }
       var a = el();
-      a.dataset.url = ''; a.src = url; a.playbackRate = rate(k);
+      klaar(a); a.dataset.url = ''; a.src = url; a.playbackRate = rate(k);
       S.target = { gen: gen, end: 1e9, done: done };
       var p = a.play(); if (p && p.catch) p.catch(function () { if (gen === S.gen) { S.target = null; fallback(); } });
       a.addEventListener('playing', function f() { a.removeEventListener('playing', f); a.playbackRate = rate(k); });

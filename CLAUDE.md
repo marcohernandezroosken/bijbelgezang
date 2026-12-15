@@ -295,7 +295,7 @@ Woorden met een concordantie-ingang worden een link: NT op lemma (`lemma:` in de
 Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordantie.
 
 ## Nederlandse en Engelse site, Zingen + Voorleesbijbel (Marco 15 dec. 2026)
-- Naam/banier: **Septuaginta Bijbel** (EN: Septuagint Bible) met twee helften: **Zingen** (beginpagina, docs/index.html)
+- Naam/banier: **Septuaginta Bijbel** (EN: Septuagint Bible) met twee helften: **Psalmboek** (EN: Psalter; tot 15 dec. "Zingen") (beginpagina, docs/index.html)
   en **Voorleesbijbel** (docs/lezer/; EN: Read-aloud Bible). Concordantie niet meer in het menu.
 - Nederlands op het gewone adres, Engels onder **docs/en/** (index.html, psalms/, bible/). Schakelaar NL | EN rechtsboven op
   elke pagina (`pp.taal_knop`, CSS `TAAL_CSS` in THEMA_CSS) naar dezelfde pagina in de andere taal; zet ook `bg_taal`.
