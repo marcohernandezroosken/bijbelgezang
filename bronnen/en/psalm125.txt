@@ -1,0 +1,31 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       125 (126)
+psalmtitle:    A Song of Degrees.
+toon:          VI
+pointering:    palmer
+transpose:     G
+
+1. When the Lord turned the captivity |of
+   Sion, we became as |com|for|ted |ones.
+
+2. Then was our mouth filled with joy, and our tongue with exul|ta|tion:
+   then would they say a|mong |the |Gen|tiles,
+
+3. The Lord has done great things a|mong |them.
+   The Lord has done great things for us, we be|came |joy|ful.
+
+4. Turn, O Lord, our cap|ti|vi=ty,
+   as the |streams |in |the |south.
+
+5. They that |sow |in
+   tears |shall |reap |in |joy.
+
+6. They went on and wept as they cast |their |seeds;
+   but they shall surely come with exultation, bringing |their |sheaves |with |them.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

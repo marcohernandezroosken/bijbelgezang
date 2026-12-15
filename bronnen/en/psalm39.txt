@@ -1,0 +1,66 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       39 (40)
+psalmtitle:    For the end, a Psalm of David.
+toon:          VI
+pointering:    palmer
+transpose:     G
+
+2. I wai/ted patiently for the |Lord;
+   and he attended to me, and hearkened to |my |sup|pli|ca=tion.
+
+3. And he brought me up out of a pit of misery, and from miry |clay:
+   and he set my feet on a rock, and ordered my |go|ings |a|right.
+
+4. And he put a new song into my mouth, even a hymn to |our |God:
+   many shall see it, and fear, and shall |hope |in |the |Lord.
+
+5. Blessed is the man whose hope is the name of the |Lord,
+   and who has not regarded vanities and |false |fren|zies.
+
+6. O Lord my God, thou hast multiplied thy wonderful works, †
+   and in thy thoughts there is none who shall be likened to |thee:
+   I declared and spoke of them: they ex|cee|ded |num|ber.
+
+7. Sacrifice and offering thou wouldest not; but a body hast thou pre|pared |me:
+   whole-burnt-offering and sacrifice for sin thou |didst |not |re|quire.
+
+8. Then I said, Behold, |I |come:
+   in the volume of the book it is written con|cern|ing |me,
+
+9. I desired to do thy will, O |my |God,
+   and thy law in the |midst |of |mine |heart.
+
+10. I have preached righteousness in the great congregation; |lo!
+   I will not refrain my lips; O Lord, thou knowest |my |righ|teous|ness.
+
+11. I have not hid thy truth within my heart, and I have declared thy sal|va|tion;
+   I have not hid thy mercy and thy truth from the |great |cong|re|ga=tion.
+
+12. But thou, Lord, remove not thy compassion |far |from =me;
+   thy mercy and thy truth have helped me con|ti|nual|ly.
+
+13. For innumerable evils have encompassed me; †
+   my transgressions have taken hold of me, and I could |not |see;
+   they are multiplied more than the hairs of my head; and my |heart |has |failed |me.
+
+14. Be pleased, O Lord, to de|li|ver =me;
+   O Lord, draw |nigh |to |help |me.
+
+15. Let those that seek my soul, to destroy it, be ashamed and confounded to|ge|ther;
+   let those that wish me evil be turned backward and |put |to |shame.
+
+16. Let those that say to me, Aha, a|ha,
+   quickly receive |shame |for |their |re=ward.
+
+17. Let all those that seek thee, O Lord, exult and re|joice |in =thee;
+   and let them that love thy salvation say continually, The Lord |be |mag|ni|fied.
+
+18. But I am poor and needy; the Lord will take |care |of =me;
+   thou art my helper, and my defender, O my |God, |de|lay |not.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

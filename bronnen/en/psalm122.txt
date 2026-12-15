@@ -1,0 +1,26 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       122 (123)
+psalmtitle:    A Song of Degrees.
+toon:          II.1
+pointering:    palmer
+transpose:     G
+
+1. Un/to thee who dwellest in |heav|en
+   have I lifted |up |mine |eyes.
+
+2. Behold, as the eyes of servants are directed to the hands of their masters, †
+   and as the eyes of a maid-servant to the hands of her |mis|tress;
+   so our eyes are directed to the Lord our God, until he have mercy |u|pon |us.
+
+3. Have pity upon us, O Lord, have pity upon |us:
+   for we are exceedingly |filled |with |con=tempt.
+
+4. Yea, our soul has been exceedingly |filled |with =it:
+   let the reproach be to them that are at ease, and con|tempt |to |the =proud.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the =throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A=men.

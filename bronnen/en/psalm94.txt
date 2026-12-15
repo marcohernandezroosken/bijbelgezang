@@ -1,0 +1,46 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       94 (95)
+psalmtitle:    The praise of a Song by David.
+toon:          III.5
+pointering:    palmer
+transpose:     G
+
+1. Come, let us exult in the |Lord; |let |us
+   make a joyful noise to God |our |Sa|viour.
+
+2. Let us come before his presence |with |than|ksgiv|ing,
+   and make a joyful noise to |him |with |psalms.
+
+3. For the Lord is a great God, and a great king |o|ver |all |gods:
+   for the Lord will not cast off |his |peo|ple.
+
+4. For the ends of the earth |are |in |his |hands;
+   and the heights of the |moun|tains |are =his.
+
+5. For the sea is his, |and |he |made |it:
+   and his hands formed the |dry |land.
+
+6. Come, let us worship and fall |down |be|fore |him;
+   and weep before the Lord |that |made |us.
+
+7. For |he |is |our |God;
+   and we are the people of his pasture, and the |sheep |of |his =hand.
+
+8. To-day, if ye will hear his voice, harden not your hearts, as in |the |pro|vo|ca=tion,
+   according to the day of irritation in the |wil|der|ness:
+
+9. where your |fa|thers |tem|pted =me,
+   proved me, and |saw |my |works.
+
+10. Forty years was I grieved with this gene|ra|tion, |and |said,
+   They do always err in their heart, and they have not |known |my |ways.
+
+11. So I |sware |in |my |wrath,
+   They shall not enter into |my |rest.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth upon |the |throne,
+   and |un|to |the |Lamb
+   for ever and ever. |A|men.

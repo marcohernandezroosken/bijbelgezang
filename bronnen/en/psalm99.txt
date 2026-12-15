@@ -1,0 +1,28 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       99 (100)
+psalmtitle:    A Psalm for Thanksgiving.
+toon:          V.2
+pointering:    palmer
+transpose:     G
+
+1. Make a joyful |noise |to
+   the |Lord, |all |the |earth.
+
+2. Serve the Lord with |glad|ness;
+   come before his presence |with |e|xul|ta=tion.
+
+3. Know that the Lord he is God; he made us, and not we our|selves;
+   we are his people, and the |sheep |of |his |pas=ture.
+
+4. Enter into his gates with thanksgiving, and his courts with |hymns;
+   give thanks to |him, |praise |his |name.
+
+5. For the Lord is good, his mercy is for |e|ver;
+   and his truth endures to generation |and |ge|ne|ra=tion.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

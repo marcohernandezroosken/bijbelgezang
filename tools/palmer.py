@@ -23,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import psalmpoint as pp
 import pyphen
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 DIC = pyphen.Pyphen(lang="nl_NL", left=1, right=1)
 ZWAK = set("""de het een en of van te in op aan voor met tot om uit bij door naar onder over na
@@ -57,9 +58,22 @@ def kern(tok):
     return m.group(1), m.group(2), m.group(3)
 
 
+# Taal van de bron (15 dec.): "nl" (de eigen vertaling) of "en" (Brentons psalmen, tools/engels.py)
+TAAL = "nl"
+HEEL_ZWAK_EN = set("the a an and or nor of to in on at by with from into unto upon for as".split())
+
+
+def zet_taal(t):
+    global TAAL
+    TAAL = t
+
+
 def lettergrepen(core):
     if not core:
         return []
+    if TAAL == "en":
+        import engels
+        return engels.lettergrepen(core)
     if pp.is_grieks(core) and unicodedata.normalize("NFC", core).lower() not in LEX:
         return pp.grieks(core)
     key = unicodedata.normalize("NFC", core).lower()
@@ -92,6 +106,9 @@ def lettergrepen(core):
 
 def klemtoon(core, sy):
     """Index of the stressed syllable of a word, or None for a weak word."""
+    if TAAL == "en":
+        import engels
+        return engels.klemtoon(core, sy)
     low = unicodedata.normalize("NFC", core).lower()
     if low in LEX:
         return LEX[low][1]
@@ -269,7 +286,7 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
         c = KOST_MELISME_WEG if d == 1 and melisme else KOST_VERSIMPELD[d]
         if n <= 2 and d in (1, -1):              # korte formule (Marco 18.38): liever één weg dan één
             c = min(c, KOST_KORT[d])             # erbij: 'verstandig |maakt', niet 'ver|standig maakt'
-        if soort[f] == "zwak" and woord and woord[f] in HEEL_ZWAK:
+        if soort[f] == "zwak" and woord and woord[f] in (HEEL_ZWAK_EN if TAAL == "en" else HEEL_ZWAK):
             c += KOST_HEEL_ZWAK if n > 2 else KOST_HEEL_ZWAK_KORT
         else:
             c += KOST_EERSTE_NOOT[soort[f]]
@@ -339,7 +356,7 @@ def soort(sy, k, j):
     if k is None:
         return "zwak" if len(sy) == 1 or j == 0 else "eind" if j == len(sy) - 1 else "midden"
     if j < k:
-        return "voorvoegsel" if j == 0 and sy[0].lower() in ONBEKLEMTOOND_VOOR else "midden"
+        return "voorvoegsel" if j == 0 and TAAL != "en" and sy[0].lower() in ONBEKLEMTOOND_VOOR else "midden"
     if j == k + 2 and j < len(sy) - 1:                 # secondary stress: AF-ge-BRO-ken
         return "neven"
     return "eind" if j == len(sy) - 1 else "midden"
@@ -532,6 +549,8 @@ def pointeer_regel(text, meta, rol, intro_n=0, merge=False, vast=None):
     tries = [intro_n] + ([intro_n - 1] if merge and intro_n > 1 else []) + [0] if intro_n else [0]
     for k in tries:
         out, kort = _pointeer_regel(text, meta, rol, k, vast)
+        if k and not pp.FORMSEP.search(out):           # de intonatie liet geen lettergreep voor de formule over
+            kort = True
         if not kort:
             return out
     return _pointeer_regel(text, meta, rol, tries[0], vast)[0]

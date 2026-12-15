@@ -1,0 +1,28 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       92 (93)
+psalmtitle:    For the day before the Sabbath, when the land was first inhabited, the praise of a Song by David.
+toon:          VIII.2
+pointering:    palmer
+transpose:     G
+
+1. The Lord reigns; he has clothed himself with honour: the Lord has clothed and girded himself with |strength;
+   for he has established the world, which |shall |not |be |moved.
+
+2. Thy throne is prepared of |old:
+   thou art |from |e|ver|last=ing.
+
+3. The rivers have lifted up, |O |Lord,
+   the rivers have |lif|ted |up |their =voices,
+
+4. at the voices of many waters: the billows of the sea are |won|der=ful:
+   the Lord is wonderful |in |high |places.
+
+5. Thy testimonies are made very |sure:
+   holiness becomes thine house, O |Lord, |for |e|ver.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

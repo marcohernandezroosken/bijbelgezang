@@ -1,0 +1,44 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       63 (64)
+psalmtitle:    For the end, a Psalm of David.
+toon:          II.1
+pointering:    palmer
+transpose:     G
+
+2. Hear my prayer, O God, when I make my petition to |thee;
+   deliver my soul from fear of the |e|ne|my.
+
+3. Thou hast sheltered me from the conspiracy of them that do |wicked|ly;
+   from the multitude of them that work i|ni|qui|ty;
+
+4. who have sharpened their tongues as a |sword;
+   they have bent their bow ma|li|cious|ly;
+
+5. to shoot in secret at the |blame|less;
+   they will shoot him suddenly, and |will |not |fear.
+
+6. They have set up for themselves an evil matter, they have given counsel to |hide |snares;
+   they have said, Who |shall |see |them?
+
+7. They have searched out i|ni|qui=ty;
+   they have wearied themselves with searching diligently, †
+   a man shall approach and the |heart |is |deep,
+
+8. and God shall be e|xal|ted,
+   their wounds were caused by the weapon of the |foo|lish |chil=dren,
+
+9. and their tongues have set him at |nought,
+   all that saw them |were |trou|bled;
+
+10. and every man was a|larmed,
+   and they related the works of God, and under|stood |his |deeds.
+
+11. The righteous shall rejoice in the Lord, and |hope |on =him,
+   and all the upright in heart |shall |be |praised.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the =throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A=men.

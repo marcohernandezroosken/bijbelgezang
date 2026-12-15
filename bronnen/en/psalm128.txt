@@ -1,0 +1,37 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       128 (129)
+psalmtitle:    A Song of Degrees.
+toon:          VII.7
+pointering:    palmer
+transpose:     G
+
+1. Ma/ny a time have |they |warred |a|gainst
+   me from my youth, let |Is|ra|el |now =say:
+
+2. Many a time have they warred against |me |from |my |youth:
+   and yet they prevailed |not |a|gainst |me.
+
+3. The sinners |wrought |u|pon |my =back:
+   they prolonged their i|ni|qui|ty.
+
+4. The |righ|teous |Lord |has =cut
+   asunder the |necks |of |sin|ners.
+
+5. Let all |that |hate |Si|on
+   be put to |shame |and |turned |back.
+
+6. Let them be as the |grass |of |the |house-=tops,
+   which withers before |it |is |plucked |up.
+
+7. Wherewith the reaper |fills |not |his |hand,
+   nor he that makes up the |sheaves, |his |bo|som.
+
+8. Neither do they that go by say, The blessing of the Lord |be |u|pon |you:
+   we have blessed you in the |name |of |the |Lord.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the |throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.

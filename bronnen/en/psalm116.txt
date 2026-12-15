@@ -1,0 +1,19 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       116 (117)
+psalmtitle:    Alleluia.
+toon:          V.1
+pointering:    palmer
+transpose:     G
+
+1. Praise the Lord, |all |ye
+   nations: praise |him, |all |ye |peoples.
+
+2. For his mercy has been abundant to|ward |us:
+   and the truth of the Lord en|dures |for |e|ver.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

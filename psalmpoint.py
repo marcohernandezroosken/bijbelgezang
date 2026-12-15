@@ -1160,7 +1160,13 @@ def build_formula_xml(meta, verses):
     return m21ToXml.GeneralObjectExporter(sc).parse().decode("utf-8")
 
 
-def osmd_fragment(meta, verses):
+def osmd_lib():
+    """De OSMD-bibliotheek (één gedeeld bestand docs/osmd.min.js, 15 dec.: niet meer in elke pagina)."""
+    import showscore
+    return open(os.path.join(os.path.dirname(showscore.__file__), "opensheetmusicdisplay.min.js"), encoding="utf-8").read()
+
+
+def osmd_fragment(meta, verses, osmd_src=None):
     """An HTML fragment that renders the tone formula with OSMD (via showscore).
     Returns None if music21 / showscore are not installed."""
     import os
@@ -1173,7 +1179,7 @@ def osmd_fragment(meta, verses):
         return None
     pkg = os.path.dirname(showscore.__file__)
     loader = open(os.path.join(pkg, "showscore.js")).read()
-    osmd = open(os.path.join(pkg, "opensheetmusicdisplay.min.js"), encoding="utf-8").read()
+    osmd = "" if osmd_src else open(os.path.join(pkg, "opensheetmusicdisplay.min.js"), encoding="utf-8").read()
     rules = ["RenderTimeSignatures", "RenderMeasureNumbers", "RenderPartNames"]
     before = "".join(f"openSheetMusicDisplay.EngravingRules.{r}=false;" for r in rules)
     # after render: shorten the full-height barlines into centred half-height "semi-lines"
@@ -1203,9 +1209,15 @@ def osmd_fragment(meta, verses):
     opts = {"autoResize": False, "backend": "svg", "drawTitle": False, "drawPartNames": False,
             "drawingParameters": "compacttight", "defaultColorMusic": NOTE_HEX,
             "renderSingleHorizontalStaffline": True}      # one line; SVG scales via CSS
+    po = {"div_id": "tone-staff", "offline_script": osmd, "xml_data": xml}
+    if osmd_src:                                 # gedeeld bestand: laden met <script src>
+        po = {"div_id": "tone-staff", "osmd_src": osmd_src, "xml_data": xml}
+        loader = loader.replace("loadOSMDLibrary().then(renderScore);",
+                                "var s=document.createElement('script');s.src=python_options.osmd_src;"
+                                "s.onload=function(){renderScore(window.opensheetmusicdisplay);};document.head.appendChild(s);")
+        loader = re.sub(r'\n\s*console\.log\([^\n]*', '', loader)
     script = (loader.replace("$$osmd_options", json.dumps(opts))
-              .replace("$$python_options", json.dumps(
-                  {"div_id": "tone-staff", "offline_script": osmd, "xml_data": xml})))
+              .replace("$$python_options", json.dumps(po)))
     return ('<div class="music"><div id="tone-staff"></div></div>'
             f'<script>{script}</script>')
 
@@ -1850,6 +1862,21 @@ def is_grieks(core):
     return core[:1].isupper() and ("\u0301" in nfd or "\u0308" in nfd)
 
 
+TEKST_TAAL = "nl"          # taal van de gezongen tekst: "en" = Brentons psalmen (zet_tekst_taal)
+
+
+def zet_tekst_taal(t):
+    """Taal van de gezongen tekst (lettergrepen, klemtoon in tools/palmer.py)."""
+    global TEKST_TAAL
+    TEKST_TAAL = t
+    try:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+        import palmer
+        palmer.zet_taal(t)
+    except Exception:
+        pass
+
+
 def syllabify(piece):
     """Greek names with an accent or diaeresis go by `grieks` (Dau-íd, A-bra-ä́m).
     Split a word (or word-piece) into syllables by a vowel-group heuristic, keeping
@@ -1857,6 +1884,13 @@ def syllabify(piece):
     cluster leaves one consonant with the previous syllable (so bloedverwant -> bloed,
     ver, want; verblijven -> ver, blij, ven)."""
     core = piece.strip(".,;:!?“”‘’'\"()[]")
+    if TEKST_TAAL == "en" and core:                 # Engelse tekst (Brenton): tools/engels.py
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+        import engels
+        i = piece.index(core)
+        sy = engels.lettergrepen(core) or [core]
+        sy[0], sy[-1] = piece[:i] + sy[0], sy[-1] + piece[i + len(core):]
+        return sy
     if core and is_grieks(core):
         i = piece.index(core)
         sy = grieks(core)
@@ -2140,16 +2174,45 @@ document.addEventListener('change',function(e){if(e.target&&e.target.id==='showN
 if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeObserver(hl).observe(m);}})();</script>"""
 
 
-def site_footer(thema=True):
+def site_footer(thema=True, taal="nl", bron=None):
     """The licence notice + feedback link at the bottom of every page (also used by build.py).
-    thema=False: the light/dark choice is in the settings menu (meezing-pagina, Marco 10 dec.)."""
-    return ('<footer class="site-foot">'
-            '<p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik '
-            'onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, '
-            'met naamsvermelding.</p>'
-            '<p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p>'
-            + (THEMA_KNOP if thema else "") +
-            '</footer>')
+    thema=False: the light/dark choice is in the settings menu (meezing-pagina, Marco 10 dec.).
+    taal="en": Engelse site (15 dec.); bron = een eigen regel over de tekst (Brenton: publiek domein)."""
+    if taal == "en":
+        lic = ('<p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under '
+               '<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, '
+               'with attribution.</p>')
+        fb = '<p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p>'
+    else:
+        lic = ('<p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik '
+               'onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, '
+               'met naamsvermelding.</p>')
+        fb = '<p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p>'
+    return ('<footer class="site-foot">' + (f'<p>{bron}</p>' if bron else '') + lic + fb
+            + ((THEMA_KNOP_EN if taal == "en" else THEMA_KNOP) if thema else "") + '</footer>')
+
+
+# --- Taal van de site (Marco 15 dec.): Nederlands op het gewone adres, Engels onder /en/ ------------------
+def taal_knop(nl, en, cur):
+    """De schakelaar NL | EN rechtsboven: nl/en = de zelfde pagina in de andere taal (relatieve link).
+    Zet ook bg_taal (de concordantie en de lezer volgen de laatst bezochte taal)."""
+    a = lambda href, code, lab: (f'<a href="{esc(href)}" hreflang="{code}" lang="{code}"'
+                                 + (' class="on" aria-current="true"' if code == cur else '') + f'>{lab}</a>')
+    return (f'<nav class="taalknop" aria-label="{"Language" if cur == "en" else "Taal"}">' + a(nl, "nl", "NL") + a(en, "en", "EN")
+            + "</nav><script>try{localStorage.setItem('bg_taal',%s)}catch(e){}</script>" % json_dumps(cur))
+
+
+TAAL_CSS = """
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+"""
 
 
 # --- Donkere modus (Marco 8 dec.) -------------------------------------------------------------
@@ -2223,6 +2286,13 @@ html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=aut
 html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
 @media print{.thema{display:none}}
 """
+THEMA_CSS = THEMA_CSS + TAAL_CSS
+THEMA_KNOP_EN = (THEMA_KNOP.replace('aria-label="Weergave"', 'aria-label="Display"')
+                 .replace('title="Licht" aria-label="Licht"', 'title="Light" aria-label="Light"')
+                 .replace('title="Donker" aria-label="Donker"', 'title="Dark" aria-label="Dark"')
+                 .replace('title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst"',
+                          'title="Automatic: dark from an hour before sunset until sunrise"')
+                 .replace('aria-label="Automatisch"', 'aria-label="Automatic"'))
 
 
 SING_CSS = """
@@ -2684,10 +2754,21 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         meta = dict(meta, pt_stijl="versimpeld")
     if meta.get("pt_stijl") == "versimpeld":            # versimpelde pointing: geen vette klemtonen
         body.append('<style>.acc{font-weight:inherit}</style>')
-    frag = osmd_fragment(meta, verses)
+    frag = osmd_fragment(meta, verses, (nav or {}).get("osmd"))
     if frag:
         body.append(frag)
     options, base_m = transpose_options(meta)
+    ui = (nav or {}).get("ui", "nl")
+    tekst = (nav or {}).get("tekst")                 # tekstkeuze Nederlands | Brenton (Marco 15 dec.)
+    tekst_html = ""
+    if tekst:
+        opt = "".join(f'<option value="{esc(v)}" data-href="{esc(h)}"{" selected" if cur else ""}>{esc(l)}</option>'
+                      for v, l, h, cur in tekst)
+        tekst_html = ('<label class="trsel">Tekst <select id="txSel">' + opt + '</select></label>'
+                      "<script>(function(){var s=document.getElementById('txSel');if(!s)return;"
+                      "s.addEventListener('change',function(){var o=s.options[s.selectedIndex];"
+                      "try{localStorage.setItem('bg_zingtekst',s.value);}catch(e){}"
+                      "location.href=o.getAttribute('data-href')+location.hash;});})();</script>")
     body.append('<div class="sing">'
                 '<button id="singBtn" class="playbtn"><svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>Zing mee</button>'
                 # alle instellingen in een menu achter het tandwiel, alleen de speelknop in beeld (Marco 10 dec.)
@@ -2705,7 +2786,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 + "".join(f'<option value="{i}"></option>' for i in range(1, 8))
                 + '</datalist>'
                 '<output id="tempoVal">4 / 7</output></label>'
-                + pt_menu(pt) +
+                + tekst_html + pt_menu(pt) +
                 '<label class="toggle"><input id="showNotes" type="checkbox" role="switch" checked>'   # standaard aan (Marco 9 dec.; was uit)
                 '<span class="sw" aria-hidden="true"></span>Toon noten</label>'
                 '<label class="toggle"><input id="autoplay" type="checkbox" role="switch">'
@@ -2713,7 +2794,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '<div class="instel-thema"><span>Weergave</span>' + THEMA_KNOP + '</div>'
                 '</div></details></div>')
     if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
-        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">Luister in Voorleesbijbel</a></p>')
+        lab = nav["read"][2] if len(nav["read"]) > 2 else "Luister in Voorleesbijbel"
+        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">{esc(lab)}</a></p>')
     if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein
         body.append(f'<p class="psalmtitle intext">{esc(meta["psalmtitle"])}</p>')
     for rb in meta.get("lead_rubrics", []):
@@ -2750,16 +2832,46 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         for rb in v.get("rubrics", []):
             body.append(f'<p class="rubric">{esc(rb)}</p>')
     script = INSTR_JS + SING_JS % (json.dumps(seq), base_m)
-    title = f"{meta['label']} {meta['chapter']}".strip() + " — Bijbelse gezangen"
+    title = f"{meta['label']} {meta['chapter']}".strip() + (" — Biblical Chants" if ui == "en" else " — Bijbelse gezangen")
     rec = ' data-rec="fade"' if st.get("lijn") else ""   # recitatie zonder lijn: variant (fade/stip/stiplicht/vaag)
-    doc = (f'<!DOCTYPE html>\n<html lang="nl"{rec}><head><meta charset="utf-8">'
+    tk = (nav or {}).get("taalknop", "")
+    doc = (f'<!DOCTYPE html>\n<html lang="{ui}"{rec}><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
            f'<title>{esc(title)}</title>{THEMA_HEAD}{keuze_head(keuze)}{pt_head(pt)}<style>{css}{THEMA_CSS}</style></head>'
-           f'<body><main class="psalm">\n' + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS + site_footer(thema=False)
+           f'<body>{tk}<main class="psalm"{" lang=" + chr(34) + "en" + chr(34) if TEKST_TAAL == "en" and ui != "en" else ""}>\n'
+           + nav_html(nav) + "\n".join(body) + nav_html(nav) + PNAV_JS
+           + site_footer(thema=False, taal=ui, bron=(nav or {}).get("bron"))
            + (LIJN_JS.replace("__LW__", f"{LINE_W_LIJN * u:.4f}") if st.get("lijn") else "")
            + f'\n</main><script>{script}</script></body></html>\n')
+    if ui == "en":
+        doc = vertaal_en(doc)
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
+
+
+# De bediening van de meezing-pagina in het Engels (Engelse site, 15 dec.): vaste teksten vervangen.
+UI_EN = [
+    ('"Zing mee"', '"Sing along"'), ('"Pauze"', '"Pause"'), ('"Verder"', '"Resume"'), ('"Volgende: "', '"Next: "'),
+    ('</svg>Zing mee</button>', '</svg>Sing along</button>'),
+    ('aria-label="Instellingen" title="Instellingen"', 'aria-label="Settings" title="Settings"'),
+    ('<label class="trsel">Toonhoogte <', '<label class="trsel">Pitch <'),
+    ('<label class="trsel instr">Klank <', '<label class="trsel instr">Sound <'),
+    ('>Ney (fluit)<', '>Ney (flute)<'), ('>Lier<', '>Lyre<'), ('>Orgel (zacht)<', '>Organ (soft)<'), ('>Koor (aah)<', '>Choir (aah)<'),
+    ('"Orgel (zacht)"', '"Organ (soft)"'), ('"Koor (aah)"', '"Choir (aah)"'), ('["lier","Lier"]', '["lier","Lyre"]'),
+    ('"Ney (fluit)"', '"Ney (flute)"'),
+    ('<label class="trsel">Tekst <', '<label class="trsel">Text <'),
+    ('</span>Toon noten</label>', '</span>Show notes</label>'),
+    ('</span>Autoplay: volgend gezang</label>', '</span>Autoplay: next chant</label>'),
+    ('<div class="instel-thema"><span>Weergave</span>', '<div class="instel-thema"><span>Display</span>'),
+    ('aria-label="Vorige: ', 'aria-label="Previous: '), ('aria-label="Volgende: ', 'aria-label="Next: '),
+]
+
+
+def vertaal_en(doc):
+    for a, b in UI_EN:
+        doc = doc.replace(a, b)
+    doc = doc.replace(THEMA_KNOP, THEMA_KNOP_EN)
+    return re.sub(r'(<p class="tone[^"]*">)Toon ', r'\1Tone ', doc)
 
 
 def render_html(meta, verses, out, size, step_pt, mode, verse_gap_em):

@@ -1,0 +1,29 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       14 (15)
+psalmtitle:    A Psalm of David.
+toon:          VIII.5
+pointering:    palmer
+transpose:     G
+
+1. O Lord, who shall sojourn in thy taber|na|cle?
+   and who shall dwell in thy |ho|ly |moun|tain?
+
+2. He that walks blameless, and works |righ|teous=ness,
+   who speaks |truth |in |his |heart.
+
+3. Who has not spoken craftily with his tongue, neither has done evil to his |neigh|bour,
+   nor taken up a reproach against them that dwelt |nea|rest |to |him.
+
+4. In his sight an evil-worker is set at nought, but he honours them that fear the |Lord.
+   He swears to his neighbour, and disap|points |him |not.
+
+5. He has not lent his money on usury, †
+   and has not received bribes against the |in|no=cent.
+   He that does these things shall |ne|ver |be |moved.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

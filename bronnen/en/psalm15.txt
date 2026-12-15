@@ -1,0 +1,47 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       15 (16)
+psalmtitle:    A writing of David.
+toon:          I.1
+pointering:    palmer
+transpose:     G
+
+1. Keep me, O |Lord; |for
+   I |have |hoped |in |thee.
+
+2. I said to the Lord, Thou art |my |Lord;
+   for thou hast no |need |of |my |good=ness.
+
+3. On behalf of the saints that are in |his |land,
+   he has magnified all his |plea|sure |in |them.
+
+4. Their weaknesses have been multiplied; afterward they |has|ted.
+   I will by no means assemble their bloody meetings, †
+   neither will I make mention of their |names |with |my |lips.
+
+5. The Lord is the portion of mine inheritance and of |my |cup:
+   thou art he that restores my in|he|ri|tance |to =me.
+
+6. The lines have fallen to me in the |best |places,
+   yea, I have a most excellent |he|ri|tage.
+
+7. I will bless the Lord who has ins|truc|ted =me;
+   my reins too have chastened me |e|ven |till |night.
+
+8. I foresaw the Lord always before |my |face;
+   for he is on my right hand, that I |should |not |be |moved.
+
+9. Therefore my heart rejoiced and my tongue e|xul|ted;
+   moreover also my flesh |shall |rest |in |hope:
+
+10. because thou wilt not leave my soul in |hell,
+   neither wilt thou suffer thine Holy One to |see |cor|rup|tion.
+
+11. Thou hast made known to me the ways of life; thou wilt fill me with joy with thy |coun|te=nance:
+   at thy right hand there are de|lights |for |e|ver.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

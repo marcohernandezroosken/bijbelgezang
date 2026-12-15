@@ -1,0 +1,28 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       69 (70)
+psalmtitle:    For the end, by David for a remembrance, that the Lord may save me.
+toon:          IV.5
+pointering:    palmer
+transpose:     G
+
+2. Draw nigh, |O
+   |God, |to |my |help.
+
+3. Let them be ashamed and confounded |that |seek |my |soul:
+   let them be turned backward and put to shame, |that |wish |me |e|vil.
+
+4. Let them that say to me, A|ha, |a|ha,
+   be turned back and put to |shame |im|me|diate|ly.
+
+5. Let all that seek thee exult and |be |glad |in |thee:
+   and let those that love thy salvation say continually, Let |God |be |mag|ni|fied.
+
+6. But I am poor and needy; |O |God, |help |me:
+   thou art my helper and deliverer, |O |Lord, |de|lay |not.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that |sit|teth |u|pon |the =throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.

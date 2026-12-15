@@ -1,0 +1,39 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       4
+psalmtitle:    For the end, a Song of David among the Psalms.
+toon:          VIII.1
+pointering:    palmer
+transpose:     G
+
+2. When I called upon him, the God of my righteousness |heard |me:
+   thou hast made room for me in tribulation; pity me, and |hear|ken |to |my =prayer.
+
+3. O ye sons of men, how long will ye be slow of |heart?
+   wherefore do ye love vanity, and |seek |false|hood?
+~ Pause
+
+4. But know ye that the Lord has done wondrous things for his holy |one:
+   the Lord will hear me when |I |cry |to |him.
+
+5. Be ye angry, and |sin |not;
+   feel compunction upon your beds for what ye |say |in |your |hearts.
+~ Pause
+
+6. Offer the sacrifice of |righ|teous=ness,
+   and |trust |in |the |Lord.
+
+7. Many say, Who will shew us |good |things?
+   the light of thy countenance, O Lord, has been mani|fes|ted |to|wards =us.
+
+8. Thou hast put gladness into |my |heart:
+   they have been satisfied with the fruit of their |corn |and |wine |and =oil.
+
+9. I will both lie down in peace and |sleep:
+   for thou, Lord, only hast caused me to |dwell |se|cure|ly.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

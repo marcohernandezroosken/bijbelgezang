@@ -1,0 +1,79 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       102 (103)
+psalmtitle:    A Psalm of David.
+toon:          VI
+pointering:    palmer
+transpose:     G
+
+1. Bless the Lord, O my soul; and |all |that
+   is within me, bless |his |ho|ly |name.
+
+2. Bless the Lord, O |my |soul,
+   and forget not |all |his |prai|ses:
+
+3. who forgives all thy trans|gres|sions,
+   who heals all |thy |di|sea|ses;
+
+4. who redeems thy life from cor|rup|tion;
+   who crowns thee with mercy |and |com|pas|sion;
+
+5. who satisfies thy desire with |good |things:
+   so that thy youth shall be renewed like that |of |the |ea|gle.
+
+6. The Lord executes |mer|cy
+   and judgment for all |that |are |in|jured.
+
+7. He made known his ways to |Mo|ses,
+   his will to the children of |Is|ra|el.
+
+8. The Lord is compassionate and |pi|ti=ful,
+   long-suffering, and |full |of |mer|cy.
+
+9. He will not be always |ang|ry;
+   neither will he be |wrath|ful |for |e=ver.
+
+10. He has not dealt with us according to |our |sins,
+   nor recompensed us according to our i|ni|qui|ties.
+
+11. For as the heaven is high above the |earth,
+   the Lord has so increased his mercy toward |them |that |fear |him.
+
+12. As far as the east is from the |west,
+   so far has he removed our trans|gres|sions |from |us.
+
+13. As a father pities his |chil|dren,
+   the Lord pities |them |that |fear |him.
+
+14. For he knows |our |frame:
+   remember |that |we |are |dust.
+
+15. As for man, his days are as |grass;
+   as a flower of the field, so |shall |he |flou|rish.
+
+16. For the wind passes over it, and it shall |not |be;
+   and it shall know |its |place |no |more.
+
+17. But the mercy of the Lord is from generation to generation upon them that |fear |him,
+   and his righteousness to |chil|dren's |chil|dren;
+
+18. to them that keep his |co|ve=nant,
+   and remember his com|mand|ments |to |do =them.
+
+19. The Lord has prepared his throne in the |heav|en;
+   and his kingdom |rules |o|ver |all.
+
+20. Bless the Lord, all ye his angels, mighty in |strength,
+   who perform his bidding, ready to hearken to the |voice |of |his |words.
+
+21. Bless the Lord, all ye |his |hosts;
+   ye ministers of his |that |do |his |will.
+
+22. Bless the Lord, all his works, in every place of his do|mi|nion:
+   bless the |Lord, |O |my |soul.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

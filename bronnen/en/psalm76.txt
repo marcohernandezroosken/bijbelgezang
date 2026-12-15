@@ -1,0 +1,77 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       76 (77)
+psalmtitle:    For the end, for Idithun, a Psalm of Asaph.
+toon:          II.1
+pointering:    palmer
+transpose:     G
+
+2. I cried to the Lord with my |voice, |yea,
+   my voice was addressed to God; and he gave |heed |to |me.
+
+3. In the day of mine affliction I earnestly sought the |Lord;
+   even with my hands by night before him, and I was not deceived; †
+   my soul refused to be |com|for|ted.
+
+4. I remembered God, and re|joiced;
+   I poured out my complaint, and my |soul |fain|ted.
+~ Pause
+
+5. All mine enemies set a watch a|gainst |me:
+   I was troubled, and |spoke |not.
+
+6. I considered the days of |old,
+   and remembered |an|cient |years.
+
+7. And I me|di|ta=ted;
+   I communed with my heart by night, and diligently searched my |spi|rit, |say=ing,
+
+8. Will the Lord cast off for |e|ver?
+   and will he be well |pleased |no |more?
+
+9. Will he cut off his mercy for |e|ver,
+   even for ever and |e|ver?
+
+10. Will God forget to |pi|ty?
+   or will he shut up his compassions |in |his |wrath?
+~ Pause
+
+11. And I said, Now I have be|gun;
+   this is the change of the right hand of the |Most |High.
+
+12. I remembered the works of the |Lord;
+   for I will remember thy wonders from the be|ginn|ing.
+
+13. And I will meditate on all |thy |works,
+   and will consider |thy |do|ings.
+
+14. O God, thy way is in the |san|ctua=ry;
+   who is a great |God |as |our =God?
+
+15. Thou art the God that doest |won|ders;
+   thou hast made known thy power a|mong |the |na=tions.
+
+16. Thou hast with thine arm redeemed thy |peo|ple,
+   the sons of Jacob and |Jo|seph.
+~ Pause
+
+17. The waters saw thee, O God, the waters saw thee, and |feared;
+   and the depths |were |trou|bled.
+
+18. There was an abundant sound of |wa|ters:
+   the clouds uttered a voice; for thine arrows |went |a|broad.
+
+19. The voice of thy thunder was abroad, and around thy lightnings appeared to the |world;
+   the earth |trem|bled |and =quaked.
+
+20. Thy way is in the sea, and thy paths in many |wa|ters,
+   and thy footsteps |can|not |be =known.
+
+21. Thou didst guide thy people as |sheep
+   by the hand of Moses and |Aa|ron.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the =throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A=men.

@@ -26,6 +26,11 @@ SRC = os.path.join(ROOT, "bronnen")
 OUT = os.path.join(ROOT, "docs")
 PSALM_DIR = os.path.join(OUT, "psalmen")
 ODE_DIR = os.path.join(OUT, "oden")
+BRENTON_SRC = os.path.join(SRC, "en")              # Brentons psalmen (tools/brenton_psalmen.py)
+BRENTON_DIR = os.path.join(OUT, "brenton")         # ... met Nederlandse bediening
+EN_DIR = os.path.join(OUT, "en")                   # de Engelse site (Marco 15 dec.)
+BRON_BRENTON = {"nl": "Tekst: Brentons Septuaginta (Londen, 1851; publiek domein); doxologie: King James Version.",
+                "en": "Text: Brenton’s Septuagint (London, 1851; public domain); doxology: King James Version."}
 
 # Hymnes en oden (alles uit de Schrift), in bijbelse volgorde:
 # (nummer, naam, bestand)  ->  bronnen/<bestand>.txt  ->  docs/oden/<bestand>.html
@@ -73,6 +78,15 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .sitenav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
  padding:.35em 1.1em;font-size:.92em;line-height:1.3;transition:background .15s,color .15s}
 .sitenav a:hover{background:var(--accent);color:var(--paper)}
+.sitenav.hoofd a{font-size:1.05em;padding:.4em 1.5em}
+.sitenav.hoofd a.on{background:var(--accent);color:var(--paper)}
+.tekstkeuze{display:flex;justify-content:center;margin:-.2em 0 1em}
+.tekstkeuze button{font:inherit;font-size:.88em;border:1px solid var(--accent);background:transparent;color:var(--accent);
+ padding:.3em 1em;cursor:pointer}
+.tekstkeuze button:first-child{border-radius:999px 0 0 999px}
+.tekstkeuze button:last-child{border-radius:0 999px 999px 0;border-left:0}
+.tekstkeuze button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
+.intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
 .toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 .toplink a:hover{opacity:.7}
@@ -136,6 +150,22 @@ def melodieen(path, rel, meta, verses):
         etoon = em["toon"].split()[-1] if em["toon"] else toon
         out.append((f"{base}-eigen{ext}", f"Eigen ({etoon})", em, ev))
     return out
+
+
+def doorverwijzen(d, naar):
+    """De oude Voorleesbijbel (docs/bijbel/) is samengevoegd met de lezer: elke pagina verwijst door naar
+    dezelfde pagina in docs/lezer/ (bestaande links blijven werken, ook met #vers)."""
+    n = 0
+    for f in glob.glob(os.path.join(d, "*.html")):
+        doel = naar + os.path.basename(f)
+        doc = ('<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
+               f'<meta http-equiv="refresh" content="0; url={doel}"><link rel="canonical" href="{doel}">'
+               f'<title>Voorleesbijbel</title><script>location.replace({doel!r}+location.hash)</script></head>'
+               f'<body><p><a href="{doel}">Voorleesbijbel</a></p></body></html>\n')
+        with open(f, "w", encoding="utf-8") as fh:
+            fh.write(doc)
+        n += 1
+    print(f"gezet: bijbel/ -> {naar} ({n} doorverwijzingen)")
 
 
 def psalm_number(path):
@@ -209,7 +239,7 @@ def build():
         for part in ch["parts"]:
             if part["sung"]:
                 anchor = f"#v{part['first']}" if ch.get("partial") and part.get("first") else ""
-                read[part["sung"][0][3:]] = ("../bijbel/" + bijbel.href(ch) + anchor, bijbel.title(ch))
+                read[part["sung"][0][3:]] = ("../lezer/" + bijbel.href(ch) + anchor, bijbel.title(ch))
     # previous / next by name, in the order of the site: psalms 1..151, then the odes
     for k, (key, rel, name, meta, verses) in enumerate(songs):
         prev = songs[k - 1] if k else None
@@ -217,7 +247,12 @@ def build():
         nav = {"prev": ("../" + prev[1], prev[2]) if prev else None,
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
                "home": ("../index.html", "Bijbelse gezangen"),
-               "read": read.get(rel)}
+               "read": read.get(rel), "osmd": "../osmd.min.js"}
+        en_ps = isinstance(key, int) and os.path.exists(os.path.join(BRENTON_SRC, f"psalm{key}.txt"))
+        nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/psalm{key}.html" if en_ps else "../en/index.html", "nl")
+        if en_ps:
+            nav["tekst"] = [("nl", "Nederlands", f"psalm{key}.html", True),
+                            ("en", "English (Brenton)", f"../brenton/psalm{key}.html", False)]
         src = os.path.join(SRC, (f"psalm{key}" if isinstance(key, int) else key) + ".txt")
         mel = melodieen(src, rel, meta, verses) if (meta["alternatief"] or meta["psalmgewijs"]
                                                      or meta["toon"]) else []
@@ -257,6 +292,8 @@ def build():
         available[key] = rel
         print("gezet:", rel)
 
+    brenton_nums = brenton(a, available)
+
     if pdf_items:
         pdf_items.sort(key=lambda t: t[0])
         refresh_staffs([os.path.join(OUT, f"psalmen/psalm{n}.html") for n, _, _ in pdf_items])
@@ -271,12 +308,13 @@ def build():
 
     bijbel.build(os.path.join(SRC, "bijbel"), os.path.join(OUT, "bijbel"),
                  [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES])
+    doorverwijzen(os.path.join(OUT, "bijbel"), "../lezer/")   # Voorleesbijbel = de lezer (Marco 15 dec.)
     import concordantie
     concordantie.build(os.path.join(ROOT, "concordantie"), os.path.join(OUT, "concordantie"))
     import lezer
     lezer.build(os.path.join(OUT, "lezer"),
                 [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES])
-    write_index(available)
+    write_index(available, brenton_nums)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")
 
@@ -292,15 +330,61 @@ def build():
         print("let op: geen lualatex; docs/bijbel.pdf en docs/psalmboek.pdf niet bijgewerkt")
 
 
-def write_index(available):
-    cells = []
-    for n in range(1, 152):                       # 151 psalmen, rooster 10 breed
-        if n in available:
-            cells.append(f'<a class="cell" href="{available[n]}">{n}</a>')
-        else:
-            cells.append(f'<span class="cell off">{n}</span>')
-    grid = "\n".join(cells)
+def brenton(a, available):
+    """Brentons psalmen (Engels) als meezing-pagina's: docs/brenton/ (Nederlandse bediening, tekstkeuze bij Zingen)
+    en docs/en/psalms/ (de Engelse site). Bronnen: tools/brenton_psalmen.py -> bronnen/en/."""
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import brenton_psalmen
+    brenton_psalmen.main()
+    with open(os.path.join(OUT, "osmd.min.js"), "w", encoding="utf-8") as f:
+        f.write(pp.osmd_lib())
+    paths = sorted(glob.glob(os.path.join(BRENTON_SRC, "psalm*.txt")), key=lambda p: psalm_number(p) or 0)
+    nums = [psalm_number(p) for p in paths]
+    pp.zet_tekst_taal("en")
+    try:
+        for ui, d, osmd in (("nl", BRENTON_DIR, "../osmd.min.js"), ("en", os.path.join(EN_DIR, "psalms"), "../../osmd.min.js")):
+            os.makedirs(d, exist_ok=True)
+            for k, (n, path) in enumerate(zip(nums, paths)):
+                meta, verses = pp.parse_file(path)
+                pr = nums[k - 1] if k else None
+                nx = nums[k + 1] if k + 1 < len(nums) else None
+                nl_has = n in available
+                nav = {"prev": (f"psalm{pr}.html", f"Psalm {pr}") if pr else None,
+                       "next": (f"psalm{nx}.html", f"Psalm {nx}") if nx else None,
+                       "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui], "keuze": None, "pt": None}
+                if ui == "nl":
+                    nav["home"] = ("../index.html", "Bijbelse gezangen")
+                    nav["read"] = (f"../lezer/psalmen-{n}.html", "", "Luister in Voorleesbijbel")
+                    nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/psalm{n}.html", "nl")
+                    nav["tekst"] = ([("nl", "Nederlands", f"../{available[n]}", False)] if nl_has else []) + \
+                                   [("en", "English (Brenton)", f"psalm{n}.html", True)]
+                else:
+                    nav["home"] = ("../index.html", "Biblical Chants")
+                    nav["read"] = (f"../bible/psalmen-{n}.html", "", "Listen in the Audio Bible")
+                    nav["taalknop"] = pp.taal_knop(f"../../{available[n]}" if nl_has else f"../../brenton/psalm{n}.html",
+                                                   "#", "en")
+                pp.render_sing_html(meta, verses, os.path.join(d, f"psalm{n}.html"),
+                                    a.size, a.step, a.style, a.versegap, nav)
+    finally:
+        pp.zet_tekst_taal("nl")
+    print(f"gezet: brenton/ en en/psalms/ ({len(nums)} psalmen)")
+    return nums
 
+
+def write_index(available, brenton_nums=()):
+    """De beginpagina = Zingen (Marco 15 dec.: twee onderdelen, Zingen en Voorleesbijbel), Nederlands en Engels.
+    Nederlands: tekstkeuze Nederlands | English (Brenton) boven het rooster (bg_zingtekst)."""
+    brenton_nums = set(brenton_nums)
+    cells = []
+    for n in range(1, 152):                       # 151 psalmen
+        nl = available.get(n)
+        en = f"brenton/psalm{n}.html" if n in brenton_nums else None
+        attr = (f' data-nl="{nl or ""}" data-en="{en or ""}"')
+        if nl:
+            cells.append(f'<a class="cell" href="{nl}"{attr}>{n}</a>')
+        else:
+            cells.append(f'<span class="cell off"{attr}>{n}</span>')
+    grid = "\n".join(cells)
     odes = []
     for n, title, slug in ODES:
         inner = (f'<span class="n">{n}</span>'
@@ -310,7 +394,17 @@ def write_index(available):
         else:
             odes.append(f'<li class="off">{inner}</li>')
     odes_html = "\n".join(odes)
-
+    keuze = ('<div class="tekstkeuze" role="group" aria-label="Tekst">'
+             '<button type="button" data-t="nl">Nederlands</button><button type="button" data-t="en">English (Brenton)</button></div>'
+             if brenton_nums else '')
+    js = """<script>(function(){var g=document.querySelector('.grid'),k=document.querySelector('.tekstkeuze');if(!k)return;
+function zet(t){k.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t);});
+g.querySelectorAll('.cell').forEach(function(c){var h=c.getAttribute('data-'+t),n;
+if(h&&c.tagName!=='A'||!h&&c.tagName==='A'){n=document.createElement(h?'a':'span');
+for(var i=0;i<c.attributes.length;i++)n.setAttribute(c.attributes[i].name,c.attributes[i].value);n.textContent=c.textContent;c.replaceWith(n);c=n;}
+if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});}
+var t='nl';try{t=localStorage.getItem('bg_zingtekst')==='en'?'en':'nl';}catch(e){}zet(t);
+k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('bg_zingtekst',b.dataset.t);}catch(e){}zet(b.dataset.t);});})();</script>"""
     doc = f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -321,16 +415,19 @@ def write_index(available):
 <style>{PAGE_CSS}{pp.THEMA_CSS}</style>
 </head>
 <body>
+{pp.taal_knop("index.html", "en/index.html", "nl")}
 <div class="wrap">
   <header class="site">
     <h1>Bijbelse gezangen</h1>
-    <nav class="sitenav"><a href="bijbel/index.html">Septuaginta Voorleesbijbel</a><a href="lezer/index.html">Griekse lezer</a><a href="concordantie/index.html">Concordantie</a></nav>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Zingen</a><a href="lezer/index.html">Voorleesbijbel</a></nav>
   </header>
 
   <h2>Psalmen</h2>
+  {keuze}
   <div class="grid">
 {grid}
   </div>
+  {js}
 
   <h2>Hymnes en oden</h2>
   <ul class="odes">
@@ -342,6 +439,39 @@ def write_index(available):
 </html>
 """
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
+        f.write(doc)
+    # de Engelse beginpagina
+    cells = "\n".join(f'<a class="cell" href="psalms/psalm{n}.html">{n}</a>' if n in brenton_nums
+                      else f'<span class="cell off">{n}</span>' for n in range(1, 152))
+    doc = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Biblical Chants</title>
+{pp.THEMA_HEAD}
+<style>{PAGE_CSS}{pp.THEMA_CSS}</style>
+</head>
+<body>
+{pp.taal_knop("../index.html", "index.html", "en")}
+<div class="wrap">
+  <header class="site">
+    <h1>Biblical Chants</h1>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Sing</a><a href="bible/index.html">Audio Bible</a></nav>
+  </header>
+  <p class="intro">The Psalms of the Septuagint in Brenton’s English translation (1851), pointed to the Gregorian psalm tones: the text lights up syllable by syllable while the tone sounds.</p>
+
+  <h2>Psalms</h2>
+  <div class="grid">
+{cells}
+  </div>
+  {pp.site_footer(taal="en")}
+</div>
+</body>
+</html>
+"""
+    os.makedirs(EN_DIR, exist_ok=True)
+    with open(os.path.join(EN_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(doc)
 
 

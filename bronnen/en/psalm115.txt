@@ -1,0 +1,42 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       115
+psalmtitle:    Alleluia.
+toon:          VIII.1
+pointering:    palmer
+transpose:     G
+
+1. I be/lieved, wherefore |I |have
+   spoken: but I was |great|ly |af|flic=ted.
+
+2. And I said in mine a|maze|ment,
+   Every |man |is |a |liar.
+
+3. What shall I render to the |Lord |for =all
+   the things wherein he has re|war|ded |me?
+
+4. I will take the cup of sal|va|tion,
+   and call upon the |name |of |the |Lord.
+   I will pay my vows to the |Lord,
+   in the presence of |all |his |peo|ple.
+
+6. Precious in the |sight |of =the
+   Lord is the |death |of |his |saints.
+
+7. O Lord, I am thy servant; I am thy servant, and the son of thine |han|dmaid:
+   thou hast burst my |bonds |a|sun|der.
+
+8. I will offer to thee the sacrifice of |praise,
+   and will call upon the |name |of |the |Lord.
+
+9. I will pay my vows unto the |Lord,
+   in the presence of |all |his |peo|ple,
+
+10. in the courts of the |Lord's |house,
+   in the midst of thee, Je|ru|sa|lem.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

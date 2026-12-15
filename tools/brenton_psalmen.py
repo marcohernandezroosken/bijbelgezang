@@ -1,0 +1,209 @@
+#!/usr/bin/env python3
+"""Brentons psalmen (Engels, 1851, publiek domein) als meezing-bronnen: bronnen/en/psalm<N>.txt (N = LXX).
+
+    python3 tools/brenton_psalmen.py            # alle 151, opnieuw gemaakt en gepointeerd
+
+Werkwijze (Marco 15 dec. 2026: "kan gewoon worden gepoint bij de algoritmes die we nu al hebben"):
+  - tekst uit bronnen/engels/lxx/psalmen.txt (zelfde versnummers als het Grieks);
+  - het opschrift (vers 1, of het begin ervan: "A Psalm of David.", "Alleluia.") wordt `psalmtitle:`;
+    "Pause." (Diapsalma) wordt een rubriek `~ Pause`;
+  - elk vers in twee halfregels (mediatie en slot), gesplitst bij het leesteken dat het vers het best in tweeën
+    deelt (; : . ? ! sterker dan een komma); een lange halfregel krijgt een buiging (†) bij een leesteken;
+  - toon: die van de Nederlandse bron als die er is (zonder '-nl'), anders de standaardtoon uit standaardtonen.md;
+  - de doxologie Openb. 5:13 (KJV) zoals in de Nederlandse psalmen;
+  - pointering met tools/palmer.py (versimpelde pointering), met Engelse lettergrepen en klemtoon (tools/engels.py).
+Niet met de hand bewerken: dit script maakt de bestanden opnieuw.
+"""
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+sys.path.insert(0, ROOT)
+import engels  # noqa: E402
+import palmer  # noqa: E402
+
+SRC = os.path.join(ROOT, "bronnen", "engels", "lxx", "psalmen.txt")
+OUT = os.path.join(ROOT, "bronnen", "en")
+TITEL = re.compile(r"^(?:(?:For the end|A Psalm|A Song|Song of|A song|A Prayer|A writing|Praise of|The praise|Of David|By David|"
+                   r"For David|For Solomon|For Asaph|For the day|When the house|A Psalm for|David's|This Psalm|Alleluia)\b)")
+DOXO = ["Rev. 5:13 Blessing, and honour, and glory, and |power,",
+        "   be unto him that sitteth upon the |throne,",
+        "   and unto the |Lamb",
+        "   for ever and ever. |Amen."]
+
+
+def lees():
+    ps = {}
+    for line in open(SRC, encoding="utf-8"):
+        if "\t" not in line:
+            continue
+        ref, t = line.rstrip("\n").split("\t", 1)
+        c, v = ref.split(":")
+        ps.setdefault(int(c), []).append((v, t.strip()))
+    return ps
+
+
+def tonen():
+    """{LXX-nummer: (MT, standaardtoon)} uit standaardtonen.md."""
+    out = {}
+    for line in open(os.path.join(ROOT, "standaardtonen.md"), encoding="utf-8"):
+        m = re.match(r"^\|\s*(\d+)\s*\|\s*([\d–\-/ ]+?)\s*\|[^|]*\|\s*([IVX]+(?:\.\d+)?(?:-nl)?)\s*\|", line)
+        if m:
+            out[int(m.group(1))] = (m.group(2).replace(" ", ""), m.group(3))
+    return out
+
+
+def nl_toon(n):
+    p = os.path.join(ROOT, "bronnen", f"psalm{n}.txt")
+    if not os.path.exists(p):
+        return None
+    for line in open(p, encoding="utf-8"):
+        m = re.match(r"^toon\s*:\s*(\S+)", line)
+        if m:
+            return m.group(1)
+    return None
+
+
+def opschrift(verzen):
+    """-> (opschrift, verzen zonder opschrift). Het opschrift loopt door over vers 2 als vers 1 op een
+    komma eindigt (50:1-2 'For the end, a Psalm of David, / when Nathan ...')."""
+    v1, t1 = verzen[0]
+    if not TITEL.match(t1) or len(verzen) < 2:
+        return "", verzen
+    # het opschrift eindigt bij de eerste punt waarna de tekst begint
+    zinnen = re.split(r"(?<=\.)\s+", t1)
+    if len(zinnen) == 1:
+        titel, rest = t1, verzen[1:]
+        if titel.endswith(",") and rest and re.match(r"^(when|in|on|for|by|of|concerning)\b", rest[0][1]):
+            titel = titel + " " + rest[0][1]
+            rest = rest[1:]
+        return titel.rstrip(",;"), rest
+    k = 1
+    while k < len(zinnen) and TITEL.match(zinnen[k]) and k < 2:
+        k += 1
+    if zinnen[0].startswith(("For the end.",)) and len(zinnen) > 2 and zinnen[1].startswith("Destroy not"):
+        k = 2
+    titel = " ".join(zinnen[:k])
+    tekst = " ".join(zinnen[k:])
+    if not tekst:
+        return titel, verzen[1:]
+    return titel, [(v1, tekst)] + verzen[1:]
+
+
+def lgr(w):
+    _, core, _ = palmer.kern(w)
+    return max(1, len(engels.lettergrepen(core))) if core else 0
+
+
+STERK = {";": 3.0, ":": 3.0, "?": 3.2, "!": 3.2, ".": 3.4, "—": 2.0, ",": 1.4}
+
+
+def kracht(w):
+    w = w.rstrip("’”'\")")
+    if w.endswith((";—", ":—", ",—")):
+        return 3.0
+    return STERK.get(w[-1:], 0.0)
+
+
+def splits(words, min_l=3, leesteken=False):
+    """Beste breekpunt (index van het eerste woord van deel 2) in een rij woorden, of None."""
+    syl = [lgr(w) for w in words]
+    tot = sum(syl)
+    best = None
+    acc = 0
+    for i in range(1, len(words)):
+        acc += syl[i - 1]
+        if acc < min_l or tot - acc < min_l:
+            continue
+        k = 2.5 * kracht(words[i - 1])
+        if not k and words[i].lower() in ("and", "but", "for", "that", "who", "which", "when", "because"):
+            k = 0.8
+        if leesteken and kracht(words[i - 1]) < 1.4:
+            continue
+        c = abs(acc - (tot - acc)) / tot * 6 - k
+        if best is None or c < best[0]:
+            best = (c, i)
+    return best[1] if best else None
+
+
+def halfregel(words, flex=22):
+    """-> [regels]; een lange halfregel krijgt een buiging: de eerste regel eindigt op ' †'."""
+    if sum(lgr(w) for w in words) > flex:
+        i = splits(words, 6, True)
+        if i is not None:
+            return [" ".join(words[:i]) + " †"] + halfregel(words[i:], flex)
+    # '|' vóór het laatste woord: gemarkeerd, palmer.py zet de echte pointering
+    return [" ".join(words[:-1] + ["|" + words[-1]])]
+
+
+def vers(t, eerste=False):
+    words = t.split()
+    if len(words) < 2:
+        return [t, None]
+    i = splits(words, 9 if eerste else 4)          # vers 1: ruimte voor intonatie + mediatie
+    if i is None:
+        i = max(1, len(words) // 2)
+    return halfregel(words[:i]), halfregel(words[i:])
+
+
+def maak(n, verzen, mt, toon):
+    titel, verzen = opschrift(verzen)
+    out = ["# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);",
+           "# niet met de hand bewerken",
+           "label:         Psalm",
+           f"chapter:       {n}" + (f" ({mt})" if mt and mt != str(n) else ""),
+           ]
+    if titel:
+        out.append(f"psalmtitle:    {titel}")
+    out += [f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
+    for v, t in verzen:
+        pause = bool(re.search(r"\bPause[.:]", t))
+        t = re.sub(r"\s*\bPause[.:]\s*", " ", t).strip()
+        if not t:
+            if pause:
+                out.insert(len(out) - 1, "~ Pause")
+            continue
+        a, b = vers(t, eerste=not any(re.match(r"^\d+\. ", x) for x in out))
+        regels = a + (b or [])
+        if not v.isdigit() and out and out[-1] == "":     # onderverzen (115:4a): in hetzelfde vers
+            out.pop()
+            out += ["   " + r for r in regels]
+            if pause:
+                out.append("~ Pause")
+            out.append("")
+            continue
+        out.append(f"{v}. " + regels[0])
+        out += ["   " + r for r in regels[1:]]
+        if pause:
+            out.append("~ Pause")
+        out.append("")
+    out += DOXO
+    return "\n".join(out) + "\n"
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    palmer.zet_taal("en")
+    tt = tonen()
+    ps = lees()
+    for n in sorted(ps):
+        mt, std = tt.get(n, ("", "VIII.1"))
+        toon = (nl_toon(n) or std).removesuffix("-nl")
+        path = os.path.join(OUT, f"psalm{n}.txt")
+        txt = maak(n, ps[n], mt, toon)
+        open(path, "w", encoding="utf-8").write(txt)
+        palmer.herpointeer(path)
+        import psalmpoint as pp
+        m, vs = pp.parse_file(path)
+        for v in vs:
+            if v["number"] and v["number"][0].isdigit() and len(v["marked"]) % 2:
+                print(f"let op: {os.path.basename(path)} vers {v['number']}: {len(v['marked'])} halfregels met noten")
+    palmer.zet_taal("nl")
+    print(f"gezet: bronnen/en/ ({len(ps)} psalmen, Brenton)")
+
+
+if __name__ == "__main__":
+    main()

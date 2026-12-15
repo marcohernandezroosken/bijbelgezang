@@ -1,0 +1,66 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       89 (90)
+psalmtitle:    A Prayer of Moses the man of God.
+toon:          IV.5
+pointering:    palmer
+transpose:     G
+
+1. Lord, thou |hast |been
+   our refuge in |all |ge|ne|ra|tions.
+
+2. Before the |moun|tains |e|xis=ted,
+   and before the earth and the world were formed, even from |age |to |age, |Thou |art.
+
+3. Turn not man |back |to |his |low =place,
+   whereas thou saidst, Re|turn, |ye |sons |of |men?
+
+4. For a thousand years in thy sight are as the yesterday |which |is |past,
+   and as a |watch |in |the |night.
+
+5. Years shall be |va|ni|ty |to =them:
+   let the morning |pass |a|way |as |grass.
+
+6. In the morning let it flower, and |pass |a|way:
+   in the evening let it droop, let it be |wi|thered |and |dried |up.
+
+7. For we have perished |in |thine |an|ger,
+   and in thy wrath |we |have |been |trou|bled.
+
+8. Thou hast set our trans|gres|sions |be|fore =thee:
+   our age is in the |light |of |thy |coun|te=nance.
+
+9. For all our days are gone, and we have passed a|way |in |thy |wrath:
+   our years have spun out their |tale |as |a |spi|der.
+
+10. As for the days of our years, in them are seventy years; †
+   and if men should be in |strength, |eigh|ty |years:
+   and the greater part of them would be labour and trouble; †
+   for weakness overtakes us, and |we |shall |be |chas|tened.
+
+11. |Who |knows |the
+   |pow|er |of |thy |wrath?
+
+12. and who knows how to number his days because of the |fear |of |thy |wrath?
+   So manifest thy right hand, and those that are instructed in |wis|dom |in |the |heart.
+
+13. Return, |O |Lord, |how |long?
+   and be intreated con|cern|ing |thy |ser|vants.
+
+14. We have been satisfied in the morning |with |thy |mer|cy;
+   and we did e|xult |and |re|joice:
+
+15. let us re|joice |in |all |our =days,
+   in return for the days wherein thou didst afflict us, the years whe|rein |we |saw |e|vil.
+
+16. And look upon thy servants, and |u|pon |thy |works;
+   and |guide |their |chil|dren.
+
+17. And let the brightness of the Lord our God |be |u|pon |us:
+   and do thou direct for us the |works |of |our |hands.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that |sit|teth |u|pon |the =throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.

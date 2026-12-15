@@ -1,0 +1,50 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       59 (60)
+psalmtitle:    For the end, for them that shall yet be changed; for an inscription by David for instruction, when he had burned Mesopotamia of Syria, and Syria Sobal, and Joab had returned and smitten in the valley of salt twelve thousand.
+toon:          VI
+pointering:    palmer
+transpose:     G
+
+3. O God, thou hast rejected and des|troyed |us;
+   thou hast been angry, yet |hast |pi|tied |us.
+
+4. Thou hast shaken the earth, and |trou|bled =it;
+   heal its breaches, for it |has |been |sha|ken.
+
+5. Thou hast shewn thy people |hard |things:
+   thou hast made us drink the wine of as|to|nish|ment.
+
+6. Thou hast given a token to them that |fear |thee,
+   that they might |flee |from |the |bow.
+~ Pause
+
+7. That thy beloved ones may be de|li|vered;
+   save with thy right |hand, |and |hear |me.
+
+8. God has spoken in his |ho|li=ness;
+   I will rejoice, and divide Sicima, and measure out the |val|ley |of |tents.
+
+9. Galaad is mine, and Manasse |is |mine;
+   and Ephraim is the |strength |of |my |head;
+
+10. Judas is my king; Moab is the caldron of |my |hope;
+   over Idumea will I stretch out my shoe; the Philistines have been sub|jec|ted |to |me.
+
+11. Who will lead me into the fortified |ci|ty?
+   who will guide me as |far |as |I|du=mea?
+
+12. Wilt not thou, O God, who hast cast |us |off?
+   and wilt not thou, O God, go |forth |with |our |forces?
+
+13. Give us help from |trou|ble:
+   for vain is the de|li|ve|rance |of =man.
+
+14. In God will we do |va|liant=ly;
+   and he shall bring to nought them |that |ha|rass |us.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

@@ -1,0 +1,37 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       120 (121)
+psalmtitle:    A Song of Degrees.
+toon:          V.2
+pointering:    palmer
+transpose:     G
+
+1. I lif/ted up mine |eyes |to
+   the mountains, whence |my |help |shall |come.
+
+2. My help shall come from the |Lord,
+   who made the |heav|en |and |the =earth.
+
+3. Let not thy foot |be |moved;
+   and let not thy |kee|per |slum|ber.
+
+4. Behold, he that keeps |Is|ra=el
+   shall not |slum|ber |nor |sleep.
+
+5. The Lord shall |keep |thee:
+   the Lord is thy shelter upon |thy |right |hand.
+
+6. The sun shall not burn thee by |day,
+   neither the |moon |by |night.
+
+7. May the Lord preserve thee from all |e|vil:
+   the Lord |shall |keep |thy |soul.
+
+8. The Lord shall keep thy coming in, and thy going |out,
+   from henceforth and |e|ven |for |e=ver.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

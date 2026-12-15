@@ -1,0 +1,40 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       147
+psalmtitle:    Alleluia, a Psalm of Aggæus and Zacharias.
+toon:          VIII.1
+pointering:    palmer
+transpose:     G
+
+1. Praise the Lord, O Je|ru|sa=lem;
+   praise thy |God, |O |Si|on.
+
+2. For he has strengthened the bars of |thy |gates;
+   he has blessed thy |chil|dren |wi|thin =thee.
+
+3. He makes thy borders |peace|ful,
+   and fills thee with the |flour |of |wheat.
+
+4. He sends his oracle to the |earth:
+   his word |will |run |swift|ly.
+
+5. He gives snow |like |wool:
+   he scatters the |mist |like |a|shes.
+
+6. Casting forth his ice like |mor|sels:
+   who shall |stand |be|fore |his =cold?
+
+7. He shall send out his word, and |melt |them:
+   he shall blow with his wind, and the |wa|ters |shall |flow.
+
+8. He sends his word to |Ja|cob,
+   his ordinances and judgments to |Is|ra|el.
+
+9. He has not done so to any other |na|tion;
+   and he has not shewn |them |his |judg|ments.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

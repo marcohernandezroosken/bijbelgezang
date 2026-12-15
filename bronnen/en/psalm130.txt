@@ -1,0 +1,23 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       130 (131)
+psalmtitle:    A Song of Degrees.
+toon:          VIII.1
+pointering:    palmer
+transpose:     G
+
+1. O Lord, my heart is not exalted, neither have mine eyes been haughtily |raised:
+   neither have I exercised myself in great matters, nor in things too |won|der|ful |for =me.
+
+2. I shall have sinned if I have not been humble, but have exalted |my |soul:
+   according to the relation of a weaned child to his mother, †
+   so wilt thou |re|com|pense |my =soul.
+
+3. Let Israel hope in the |Lord,
+   from henceforth |and |for |e|ver.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

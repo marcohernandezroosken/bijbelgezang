@@ -1,0 +1,87 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       30 (31)
+psalmtitle:    For the end, a Psalm of David, an utterance of extreme fear.
+toon:          II.1
+pointering:    palmer
+transpose:     G
+
+2. O Lord, I have hoped in thee; let me never be a|shamed:
+   deliver me in thy righteousness and |res|cue |me.
+
+3. Incline thine ear to me; make haste to |res|cue =me:
+   be thou to me for a protecting God, and for a house of refuge to |save |me.
+
+4. For thou art my strength and my |re|fuge;
+   and thou shalt guide me for thy name's sake, and main|tain |me.
+
+5. Thou shalt bring me out of the snare which they have hidden for |me;
+   for thou, O Lord, art my de|fen|der.
+
+6. Into thine hands I will commit my |spi|rit:
+   thou hast redeemed me, O Lord |God |of |truth.
+
+7. Thou hast hated them that idly persist in |va|ni=ties:
+   but I have |hoped |in |the =Lord.
+
+8. I will exult and be glad in thy |mer|cy:
+   for thou hast looked upon mine affliction; thou hast saved my soul from dis|tres|ses.
+
+9. And thou hast not shut me up into the hands of the |e|ne=my:
+   thou hast set my feet in a |wide |place.
+
+10. Pity me, O Lord, for I am af|flic|ted:
+   my eye is troubled with indignation, my soul and |my |bel|ly.
+
+11. For my life is spent with grief, and my years with |groan|ings:
+   my strength has been weakened through poverty, and my bones |are |trou|bled.
+
+12. I became a reproach among all mine enemies, †
+   but exceedingly so to my neighbours, and a fear to mine ac|quain|tance:
+   they that saw me without |fled |from |me.
+
+13. I have been forgotten as a dead man out of |mind:
+   I am become as a |bro|ken |ves=sel.
+
+14. For I heard the slander of many that dwelt round a|bout:
+   when they were gathered together against me, they took counsel to |take |my |life.
+
+15. But I hoped in thee, |O |Lord:
+   I said, Thou |art |my |God.
+
+16. My lots are in |thy |hands:
+   deliver me from the hand of mine |e|ne|mies,
+
+17. and from them that persecute |me.
+   Make thy face to shine upon thy servant: save me in |thy |mer|cy.
+
+18. O Lord, let me not be ashamed, for I have called upon |thee:
+   let the ungodly be ashamed, and brought |down |to |Hades.
+
+19. Let the deceitful lips be|come |dumb,
+   which speak iniquity against the righteous with |pride |and |scorn.
+
+20. How abundant is the multitude of thy goodness, †
+   O Lord, which thou hast laid up for them that |fear |thee!
+   thou hast wrought it out for them that hope on thee, in the presence of the |sons |of |men.
+
+21. Thou wilt hide them in the secret of thy presence from the vexation of |man:
+   thou wilt screen them in a tabernacle from the contra|dic|tion |of =tongues.
+
+22. Blessed be the |Lord:
+   for he has magnified his mercy in a fortified |ci|ty.
+
+23. But I said in my extreme fear, I am cast out from the sight of |thine |eyes:
+   therefore thou didst hearken, O Lord, to the voice of my supplication when I |cried |to |thee.
+
+24. Love the Lord, all ye |his |saints:
+   for the Lord seeks for truth, and renders a reward to them that deal |ve|ry |proud=ly.
+
+25. Be of good courage, and let your heart be |streng|thened,
+   all ye that |hope |in |the =Lord.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the =throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A=men.

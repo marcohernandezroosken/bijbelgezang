@@ -1,0 +1,58 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       91 (92)
+psalmtitle:    A Psalm of a Song for the Sabbath-day.
+toon:          V.2
+pointering:    palmer
+transpose:     G
+
+2. It is a good thing to give thanks to the |Lord,
+   and to sing praises to thy name, |O |thou |Most |High;
+
+3. to proclaim thy mercy in the |morn|ing,
+   and |thy |truth |by |night,
+
+4. on a psaltery of |ten |strings,
+   with a |song |on |the |harp.
+
+5. For thou, O Lord, hast made me glad with |thy |work:
+   and in the operations of thy hands |will |I |e|xult.
+
+6. How have thy works been magnified, |O |Lord!
+   thy thoughts |are |ve|ry |deep.
+
+7. A foolish man will |not |know,
+   and a senseless man will |not |un|der|stand =this.
+
+8. When the sinners spring up as the grass, and all the workers of iniquity |have |watched;
+   it is that they may be utterly des|troyed |for |e|ver.
+
+9. But thou, |O |Lord,
+   art most |high |for |e|ver.
+
+10. For, behold, thine enemies shall |pe|rish;
+   and all the workers of iniquity |shall |be |scat|tered.
+
+11. But my horn shall be exalted as the horn of a |u|ni=corn;
+   and mine old age with |rich |mer|cy.
+
+12. And mine eye has seen mine |e|ne=mies,
+   and mine ear shall hear the wicked that rise |up |a|gainst |me.
+
+13. The righteous shall flourish as a |palm-|tree:
+   he shall be increased as the cedar in |Li|ba|nus.
+
+14. They that are planted in the |house |of =the
+   Lord shall flourish in the |courts |of |our |God.
+
+15. Then shall they be increased in a fine |old |age;
+   and they shall be prosperous; that |they |may |de|clare
+
+16. that the Lord my God is |righ|teous,
+   and there is no i|ni|qui|ty |in =him.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

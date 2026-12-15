@@ -1,0 +1,123 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       68 (69)
+psalmtitle:    For the end, a Psalm of David, for alternate strains.
+toon:          I.5
+pointering:    palmer
+transpose:     G
+
+2. Save me, O God; |for |the
+   waters have |come |in |to |my =soul.
+
+3. I am stuck fast in deep mire, and there is no |stand|ing:
+   I am come in to the depths of the sea, and a storm |has |o|ver|whelmed =me.
+
+4. I am weary of crying, my throat has be|come |hoarse;
+   mine eyes have failed by my |wait|ing |on |my =God.
+
+5. They that hate me without a cause are more than the hairs of |my |head:
+   my enemies that persecute me unrighteously are strengthened: †
+   then I restored that which I |took |not |a|way.
+
+6. O God, thou knowest my |foo|lish=ness;
+   and my transgressions are not |hid|den |from |thee.
+
+7. Let not them that wait on thee, O Lord of hosts, be ashamed on my ac|count:
+   let not them that seek thee, be ashamed on my account, O God of |Is|ra|el.
+
+8. For I have suffered reproach for |thy |sake;
+   shame has |co|vered |my |face.
+
+9. I became strange to my |bre|thren,
+   and a stranger to my |mo|ther's |chil|dren.
+
+10. For the zeal of thine house has eaten |me |up;
+   and the reproaches of them that reproached thee are |fal|len |u|pon =me.
+
+11. And I bowed down my soul with |fast|ing,
+   and that was |made |my |re|proach.
+
+12. And I put on sackcloth for my |co|ver=ing;
+   and I became a |pro|verb |to |them.
+
+13. They that sit in the gate talked a|gainst |me,
+   and they that drank wine |sang |a|gainst |me.
+
+14. But I will cry to thee, O Lord, in my prayer; O God, it is a propitious |time:
+   in the multitude of thy mercy hear me, in the truth of |thy |sal|va|tion.
+
+15. Save me from the mire, that I stick not in |it:
+   let me be delivered from them that hate me, and from the |deep |wa|ters.
+
+16. Let not the waterflood drown me, nor let the deep swallow |me |up;
+   neither let the well shut its |mouth |u|pon |me.
+
+17. Hear me, O Lord; for thy mercy |is |good:
+   according to the multitude of thy compassions |look |u|pon |me.
+
+18. And turn not away thy face from thy |ser|vant;
+   for I am afflicted: hear |me |spee|di|ly.
+
+19. Draw nigh to my soul and re|deem |it:
+   deliver me because of |mine |e|ne|mies.
+
+20. For thou knowest my reproach, and my shame, and my con|fu|sion;
+   all that afflict me |are |be|fore |thee.
+
+21. My soul has waited for reproach and |mi|se=ry;
+   and I waited for one to grieve with me, but there was none; †
+   and for one to comfort me, |but |I |found |none.
+
+22. They gave me also gall for |my |food,
+   and made me drink vinegar |for |my |thirst.
+
+23. Let their table before them be for a |snare,
+   and for a recompence, and for a |stumbl|ing-|block.
+
+24. Let their eyes be darkened that they should |not |see;
+   and bow down their back con|ti|nual|ly.
+
+25. Pour out thy wrath upon |them,
+   and let the fury of thine anger |take |hold |on |them.
+
+26. Let their habitation be made |de|so=late;
+   and let there be no inhabitant |in |their |tents:
+
+27. because they persecuted him whom thou hast |smit|ten;
+   and they have added to the |grief |of |my |wounds.
+
+28. Add iniquity to their i|ni|qui=ty;
+   and let them not come into |thy |righ|teous|ness.
+
+29. Let them be blotted out of the book of the |liv|ing,
+   and let them not be written |with |the |righ|teous.
+
+30. I am poor and |sor|row=ful;
+   but the salvation of thy countenance |has |helped |me.
+
+31. I will praise the name of my God with a |song,
+   I will magnify |him |with |praise;
+
+32. and this shall please God |more |than
+   a young calf having |horns |and |hoofs.
+
+33. Let the poor see and re|joice;
+   seek the Lord diligently, and |ye |shall |live.
+
+34. For the Lord hears the |poor,
+   and does not set at nought |his |fet|tered |ones.
+
+35. Let the heavens and the earth |praise |him,
+   the sea, and all things |mov|ing |in |them.
+
+36. For God will save Sion, and the cities of Judea shall |be |built;
+   and men shall dwell there, and in|he|rit |it.
+
+37. And the seed of his servants shall pos|sess |it,
+   and they that love his name |shall |dwell |the|rein.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

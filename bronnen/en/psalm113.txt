@@ -1,0 +1,91 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       113
+psalmtitle:    Alleluia.
+toon:          VIII.1
+pointering:    palmer
+transpose:     G
+
+1. At the going forth of Israel from |E|gypt,
+   of the house of Jacob from a |bar|ba|rous |peo=ple,
+
+2. Judea became his |san|ctua=ry,
+   and Israel |his |do|mi|nion.
+
+3. The sea saw and |fled:
+   |Jor|dan |was |turned =back.
+
+4. The mountains skipped |like |rams,
+   and the |hills |like |lambs.
+
+5. What ailed thee, O sea, that thou |fled|dest?
+   and thou Jordan, that |thou |wast |turned |back?
+
+6. Ye mountains, that ye skipped |like |rams,
+   and |ye |hills, |like |lambs?
+
+7. The earth trembled at the presence of the |Lord,
+   at the presence of the |God |of |Ja|cob;
+
+8. who turned the rock into pools of |wa|ter,
+   and the flint into |foun|tains |of |wa=ter.
+
+9. Not to us, O Lord, not to us, but to thy name give |glo|ry,
+   because of thy |mer|cy |and |thy =truth;
+
+10. lest at any time the nations |should |say,
+   |Where |is |their |God?
+
+11. But our God has done in heaven and on |earth,
+   what|soe|ver |he |has =pleased.
+
+12. The idols of the nations are silver and |gold,
+   the |works |of |men's |hands.
+
+13. They have a mouth, but they cannot |speak;
+   they have eyes, but |they |can|not |see:
+
+14. they have ears, but they cannot |hear;
+   they have noses, but |they |can|not |smell;
+
+15. they have hands, but they cannot |han|dle;
+   they have feet, but they cannot walk: they cannot |speak |through |their |throat.
+
+16. Let those that make them become |like |to =them,
+   and all |who |trust |in |them.
+
+17. The house of Israel trusts in the |Lord:
+   he is their helper |and |de|fen|der.
+
+18. The house of Aaron trusts in the |Lord:
+   he is their helper |and |de|fen|der.
+
+19. They that fear the Lord trust in the |Lord:
+   he is their helper |and |de|fen|der.
+
+20. The Lord has remembered us, and |bless|ed =us:
+   he has blessed the house of Israel, he has blessed the |house |of |Aa|ron.
+
+21. He has blessed them that fear the |Lord,
+   |both |small |and |great.
+
+22. The Lord add |bless|ings =to
+   you and |to |your |chil|dren.
+
+23. Blessed are ye of the |Lord,
+   who made the |heav|en |and |the =earth.
+
+24. The heaven of heavens belongs to the |Lord:
+   but he has given the earth to the |sons |of |men.
+
+25. The dead shall not praise thee, |O |Lord,
+   nor any that |go |down |to |Hades.
+
+26. But we, the living, will bless the |Lord,
+   from henceforth |and |for |e|ver.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

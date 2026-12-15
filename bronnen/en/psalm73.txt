@@ -1,0 +1,82 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       73 (74)
+psalmtitle:    A Psalm of instruction for Asaph.
+toon:          III.5
+pointering:    palmer
+transpose:     G
+
+1. Where/fore hast thou rejected us, O |God, |for |e|ver?
+   wherefore is thy wrath kindled against the sheep of |thy |pas|ture?
+
+2. Remember thy congregation which thou hast purchased from |the |be|ginn|ing;
+   thou didst ransom the rod of thine inheritance; this mount Sion wherein |thou |hast |dwelt.
+
+3. Lift up thine hands against their |pride |con|ti|nual=ly;
+   because of all that the enemy has done wickedly in thy |ho|ly |places.
+
+4. And they that hate thee have boasted in the |midst |of |thy |feast;
+   they have set up their |stan|dards |for =signs,
+
+5. ig|no|rant|ly |as =it
+   were in the |en|trance |a=bove;
+
+6. they cut down its doors at once with axes as in a |wood |of |trees;
+   they have broken it down with hatchet and |stone |cut|ter.
+
+7. They have burnt thy sanctuary with |fire |to |the |ground;
+   they have profaned the habitation of |thy |name.
+
+8. They have said in their heart, even all their |kindred |to|ge|ther,
+   Come, let us abolish the feasts of the |Lord |from |the =earth.
+
+9. We have not seen our signs; there is no |lon|ger |a |pro=phet;
+   and God will not know us |a|ny |more.
+
+10. How long, O God, shall the |e|ne|my |re=proach?
+   shall the enemy provoke thy name for |e|ver?
+
+11. Wherefore turnest thou a|way |thine |hand,
+   and thy right hand from the midst of thy bosom for |e|ver?
+
+12. But God is |our |King |of |old;
+   he has wrought salvation in the |midst |of |the =earth.
+
+13. Thou didst establish the |sea, |in |thy |might,
+   thou didst break to pieces the heads of the dragons in the |wa|ter.
+
+14. Thou didst break to pieces the |heads |of |the |dra=gon;
+   thou didst give him for meat to the Ethiopian |na|tions.
+
+15. Thou didst cleave |foun|tains |and |tor=rents;
+   thou driedst up mighty |ri|vers.
+
+16. The day is thine, and the |night |is |thine;
+   thou hast prepared the |sun |and |the =moon.
+
+17. Thou hast made all the |bor|ders |of |the =earth;
+   thou hast made |sum|mer |and =spring.
+
+18. Remember |this |thy |crea|tion:
+   an enemy has reproached the Lord, and a foolish people has pro|voked |thy |name.
+
+19. Deliver not to the wild beasts a soul that |gives |praise |to |thee:
+   forget not for ever the |souls |of |thy =poor.
+
+20. Look upon |thy |co|ve|nant:
+   for the dark places of the earth are filled with the habitations of i|ni|qui|ty.
+
+21. Let not the afflicted and shamed one |be |re|jec|ted:
+   the poor and needy shall |praise |thy |name.
+
+22. Arise, O |God, |plead |thy |cause:
+   remember thy reproaches that come from the foolish one |all |the |day.
+
+23. Forget not the |voice |of |thy |sup=pliants:
+   let the pride of them that hate thee continually ascend be|fore |thee.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth upon |the |throne,
+   and |un|to |the |Lamb
+   for ever and ever. |A|men.

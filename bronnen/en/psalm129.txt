@@ -1,0 +1,37 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       129 (130)
+psalmtitle:    A Song of Degrees.
+toon:          I.6
+pointering:    palmer
+transpose:     G
+
+1. Out of the |depths |have
+   I |cried |to |thee, |O =Lord.
+
+2. O Lord, hearken to |my |voice;
+   let thine ears be attentive to the voice of |my |sup|pli|ca=tion.
+
+3. If thou, O Lord, shouldest mark i|ni|qui=ties,
+   O |Lord, |who |shall |stand?
+
+4. For with thee is for|give|ness:
+   for |thy |name's |sake
+
+5. have I waited for thee, |O |Lord,
+   my soul has |wai|ted |for |thy =word.
+
+6. My soul has hoped in the |Lord;
+   from the morning |watch |till |night.
+
+7. Let Israel hope in the |Lord:
+   for with the Lord is mercy, and with him is |plen|teous |re|dem=ption.
+
+8. And he shall redeem |Is|ra=el
+   from all his i|ni|qui|ties.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

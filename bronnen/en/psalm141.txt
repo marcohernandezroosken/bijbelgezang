@@ -1,0 +1,34 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       141 (142)
+psalmtitle:    A Psalm of instruction for David, when he was in the cave,—a Prayer.
+toon:          III.4
+pointering:    palmer
+transpose:     G
+
+2. I cried to the Lord with |my |voice; |with |my
+   voice I made supplication |to |the |Lord.
+
+3. I will pour out before him |my |sup|pli|ca=tion:
+   I will declare before him mine af|flic|tion.
+
+4. When my spirit was fainting within me, then thou |kne|west |my |paths;
+   in the very way wherein I was walking, they hid a |snare |for |me.
+
+5. I looked on my right hand, and behold, for there was none |that |no|ticed |me;
+   refuge failed me; and there was none that |cared |for |my =soul.
+
+6. I cried unto thee, O Lord, and said, |Thou |art |my |hope,
+   my portion in the land of the |liv|ing.
+
+7. Attend to my supplication, for I am |brought |ve|ry |low;
+   deliver me from them that persecute me; for they are |stron|ger |than =I.
+
+8. Bring my soul out of prison, that I may give thanks to |thy |name, |O |Lord;
+   the righteous shall wait for me, until thou |re|com|pense =me.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the =throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A=men.

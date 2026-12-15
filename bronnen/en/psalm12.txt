@@ -1,0 +1,29 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       12 (13)
+psalmtitle:    For the end, a Psalm of David.
+toon:          II.1
+pointering:    palmer
+transpose:     G
+
+2. How long, O Lord, wilt thou forget me? for |e|ver?
+   how long wilt thou turn away thy |face |from |me?
+
+3. How long shall I take counsel in my soul, having sorrows in my heart |dai|ly?
+   how long shall my enemy be exalted |o|ver |me?
+
+4. Look on me, hearken to me, O Lord |my |God:
+   lighten mine eyes, lest I |sleep |in |death;
+
+5. lest at any time mine enemy say, I have prevailed a|gainst |him:
+   my persecutors will exult if ever I |should |be |moved.
+
+6. But I have hoped in thy mercy; my heart shall exult in thy sal|va|tion.
+   I will sing to the Lord who has dealt bountifully with me, †
+   and I will sing psalms to the name of the |Lord |most |high.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the =throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A=men.

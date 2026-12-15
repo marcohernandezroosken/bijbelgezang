@@ -1,0 +1,52 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       61 (62)
+psalmtitle:    For the end, a Psalm of David for Idithun.
+toon:          IV.6
+pointering:    palmer
+transpose:     G
+
+2. Shall not my soul be sub|jec|ted |to
+   God? for of him is my sal|va=tion.
+
+3. For he is my |God |and |my |Sa=viour;
+   my helper, I shall not be moved very |much.
+
+4. How long will ye as|sault |a |man?
+   ye are all slaughtering as with a bowed wall and a broken |hedge.
+
+5. They only took counsel to set at |nought |mine |ho|nour:
+   I ran in thirst: with their mouth they blessed, but with their heart they |curs=ed.
+~ Pause
+
+6. Nevertheless do thou, my soul, be sub|jec|ted |to |God;
+   for of him is my patient |hope.
+
+7. For he is my |God |and |my |Sa=viour;
+   my helper, I shall not be |moved.
+
+8. In God is my salvation |and |my |glo|ry:
+   he is the God of my help, and my hope is in |God.
+
+9. Hope in him, all ye congregation |of |the |peo|ple;
+   pour out your hearts before him, for God is our |hel=per.
+~ Pause
+
+10. But the sons of men are vain; †
+   the sons of men are false, so as to be deceitful |in |the |ba|lances;
+   they are all alike formed out of |va=ni=ty.
+
+11. Trust not in unrighteousness, and lust not |af|ter |rob|be=ries:
+   if wealth should flow in, set not your heart upon |it.
+
+12. God has spoken once, and I have |heard |these |two |things,
+   that power is of |God;
+
+13. and mercy |is |thine, |O |Lord;
+   for thou wilt recompense every one according to his |works.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth upon the |throne,
+   and |un|to |the |Lamb
+   for ever and ever. |A=men.

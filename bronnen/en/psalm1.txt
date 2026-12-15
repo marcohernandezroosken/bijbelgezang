@@ -1,0 +1,31 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       1
+toon:          I.4
+pointering:    palmer
+transpose:     G
+
+1. Bless/ed is the man who has not walked in the counsel of the un|god|ly,
+   and has not stood in the way of sinners, and has not sat in the |seat |of |e|vil =men.
+
+2. But his pleasure is in the law of the |Lord;
+   and in his law will he meditate |day |and |night.
+
+3. And he shall be as a tree planted by the brooks of waters, †
+   which shall yield its fruit in its season, and its leaf shall not |fall |off;
+   and whatsoever he shall do |shall |be |pros|pered.
+
+4. Not so the ungodly;—not |so:
+   but rather as the chaff which the wind scatters away from the |face |of |the |earth.
+
+5. Therefore the ungodly shall not rise in |judg|ment,
+   nor sinners in the |coun|sel |of |the =just.
+
+6. For the Lord knows the way of the |righ|teous;
+   but the way of the un|god|ly |shall |pe=rish.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

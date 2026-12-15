@@ -1,0 +1,31 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       150
+psalmtitle:    Alleluia.
+toon:          V.2
+pointering:    palmer
+transpose:     G
+
+1. Praise God in his holy places: |praise |him
+   in the firmament of |his |pow|er.
+
+2. Praise him on account of his mighty |acts:
+   praise him according to his a|bun|dant |great|ness.
+
+3. Praise him with the sound of a |trum|pet:
+   praise him with |psal|te|ry |and =harp.
+
+4. Praise him with timbrel and |dance:
+   praise him with stringed instruments |and |the |or|gan.
+
+5. Praise him with melodious |cym|bals:
+   praise him with |loud |cym|bals.
+
+6. Let every |thing
+   that has |breath |praise |the |Lord.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

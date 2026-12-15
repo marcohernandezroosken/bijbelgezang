@@ -1,0 +1,50 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       31 (32)
+psalmtitle:    A Psalm of instruction by David.
+toon:          VI
+pointering:    palmer
+transpose:     G
+
+1. Bless/ed are they whose trans|gres|sions =are
+   forgiven, and whose |sins |are |co|vered.
+
+2. Blessed is the man to whom the Lord will not im|pute |sin,
+   and in whose mouth |there |is |no |guile.
+
+3. Because I kept silence, my bones |waxed |old,
+   from my |cry|ing |all |the =day.
+
+4. For day and night thy hand was heavy upon |me:
+   I became thoroughly miserable while a thorn was |fas|tened |in |me.
+~ Pause
+
+5. I acknowledged my sin, and hid not mine i|ni|qui=ty:
+   I said, I will confess mine iniquity to the Lord against myself; †
+   and thou forgavest the ungodliness |of |my |heart.
+~ Pause
+
+6. Therefore shall every holy one pray to thee in a |fit |time:
+   only in the deluge of many waters they shall not |come |nigh |to |him.
+
+7. Thou art my refuge from the affliction that encompasses |me;
+   my joy, to deliver me from them that |have |com|passed |me.
+~ Pause
+
+8. I will instruct thee and guide thee in this way wherein thou |shalt |go:
+   I will fix mine |eyes |u|pon |thee.
+
+9. Be ye not as horse and mule, which have no under|stand|ing:
+   but thou must constrain their jaws with bit and curb, lest they should |come |nigh |to |thee.
+
+10. Many are the scourges of the |sin|ner:
+   but him that hopes in the Lord mercy shall |com|pass |a|bout.
+
+11. Be glad in the Lord, and exult, ye |righ|teous:
+   and glory, all ye that are u|pright |in |heart.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

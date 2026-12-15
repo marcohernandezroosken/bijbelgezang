@@ -1,0 +1,71 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       79 (80)
+psalmtitle:    For the end, for alternate strains, a testimony for Asaph, a Psalm concerning the Assyrian.
+toon:          III.1
+pointering:    palmer
+transpose:     G
+
+2. At/tend, O Shepherd of Israel, who guidest |Jo|seph |like |a =flock;
+   thou who sittest upon the cherubs, |ma|ni|fest |thy=self;
+
+3. before Ephraim and Benjamin |and |Ma|nasse,
+   stir up thy power, and come to de|li|ver |us.
+
+4. Turn us, O God, and cause |thy |face |to |shine;
+   and we shall |be |de|li|vered.
+
+5. O |Lord |God |of |hosts,
+   how long art thou angry with the |prayer |of |thy |ser=vant?
+
+6. Thou wilt feed us with |bread |of |tears;
+   and wilt cause us to drink |tears |by |mea|sure.
+
+7. Thou hast made us a |strife |to |our |neigh=bours;
+   and our enemies |have |mocked |at |us.
+
+8. Turn us, O Lord God of hosts, and cause |thy |face |to |shine;
+   and |we |shall |be |saved.
+~ Pause
+
+9. Thou hast transplanted a vine |out |of |E|gypt:
+   thou hast cast out the heathen, and |plan|ted |it.
+
+10. Thou madest a |way |be|fore |it,
+   and didst cause its roots to strike, and the land |was |filled |with |it.
+
+11. Its shadow |co|vered |the |moun=tains,
+   and its shoots equalled the |good|ly |ce|dars.
+
+12. It sent forth its |bran|ches |to |the =sea,
+   and its |shoots |to |the |ri=ver.
+
+13. Wherefore hast thou |bro|ken |down |its =hedge,
+   while all that pass by the |way |pluck |it?
+
+14. The boar out of the wood |has |laid |it |waste,
+   and the wild beast |has |de|voured |it.
+
+15. O God of hosts, |turn, |we |pray |thee:
+   look on us from heaven, and behold and |vi|sit |this |vine;
+
+16. and restore that which thy right |hand |has |plan|ted:
+   and look on the son of man whom thou didst |streng|then |for |thy=self.
+
+17. It is burnt with |fire |and |dug |up:
+   they shall perish at the re|buke |of |thy |pre=sence.
+
+18. Let thy hand be upon the |man |of |thy |right =hand,
+   and upon the son of man whom thou didst |streng|then |for |thy=self.
+
+19. So will we not de|part |from |thee:
+   thou shalt quicken us, and we will |call |u|pon |thy =name.
+
+20. Turn us, O Lord God of hosts, and make |thy |face |to |shine;
+   and |we |shall |be |saved.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the |throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.

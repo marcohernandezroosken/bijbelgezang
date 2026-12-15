@@ -1,0 +1,40 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       114
+psalmtitle:    Alleluia.
+toon:          VIII.1
+pointering:    palmer
+transpose:     G
+
+1. I am well pleased, because the |Lord |will
+   hearken to the voice of |my |sup|pli|ca=tion.
+
+2. Because he has inclined his |ear |to =me,
+   therefore will I call upon |him |while |I |live.
+
+3. The pangs of death compassed me; the dangers of hell |found |me:
+   I found af|flic|tion |and |sor=row.
+
+4. Then I called on the name of the |Lord:
+   O Lord, de|li|ver |my |soul.
+
+5. The Lord is merciful and |righ|teous;
+   yea, our |God |has |pi|ty.
+
+6. The Lord preserves the |sim|ple:
+   I was brought low, and he de|li|vered |me.
+
+7. Return to thy rest, O |my |soul;
+   for the Lord has dealt boun|ti|ful|ly |with =thee.
+
+8. For he has delivered my soul from |death,
+   mine eyes from tears, and my |feet |from |fall|ing.
+
+9. I shall be well-pleasing be|fore
+   the Lord in the |land |of |the |liv=ing.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

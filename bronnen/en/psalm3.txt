@@ -1,0 +1,40 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       3
+psalmtitle:    A Psalm of David, when he fled from the presence of his son Abessalom.
+toon:          VII.1
+pointering:    palmer
+transpose:     G
+
+2. O Lord, why are they |that |af|flict |me
+   multiplied? many rise |up |a|gainst |me.
+
+3. Many say con|cern|ing |my |soul,
+   There is no deliverance for |him |in |his |God.
+~ Pause
+
+4. But thou, O Lord, |art |my |hel|per:
+   my glory, and the one that |lifts |up |my |head.
+
+5. I cried to the |Lord |with |my |voice,
+   and he heard me out of his |ho|ly |moun|tain.
+~ Pause
+
+6. I lay down and |slept; |I |a|waked;
+   for the |Lord |will |help |me.
+
+7. I will not be afraid of ten |thou|sands |of |peo=ple,
+   who beset |me |round |a|bout.
+
+8. Arise, Lord; de|li|ver |me, |my =God:
+   for thou hast smitten all who were without cause mine enemies; †
+   thou hast broken the |teeth |of |sin|ners.
+
+9. Deliverance |is |the |Lord's,
+   and thy blessing is upon |thy |peo|ple.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the |throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.

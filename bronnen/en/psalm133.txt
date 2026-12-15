@@ -1,0 +1,22 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);
+# niet met de hand bewerken
+label:         Psalm
+chapter:       133 (134)
+psalmtitle:    A Song of Degrees.
+toon:          VII.6
+pointering:    palmer
+transpose:     G
+
+1. Be/hold now, bless ye the Lord, all the |ser|vants |of |the =Lord,
+   who stand in the house of the Lord, in the courts of the |house |of |our |God.
+
+2. Lift up your hands by night in the |san|ctua|ries,
+   and |bless |the |Lord.
+
+3. May the Lord, who made |heav|en |and |earth,
+   bless thee |out |of |Si|on.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the |throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.
