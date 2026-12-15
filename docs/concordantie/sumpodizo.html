@@ -25,6 +25,8 @@ d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
 window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
 pas();setInterval(pas,60000);addEventListener("pageshow",pas);
 addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
 <style>
 :root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
 *{box-sizing:border-box}
@@ -105,7 +107,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 
 .conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
 .conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
-.conc .meta span+span::before{content:" · "}
+.conc .meta>span+span::before{content:" · "}
 .conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
 .conc h3{font-size:1em;margin:1.2em 0 .3em}
 .conc p{margin:0 0 .8em}
@@ -120,6 +122,12 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
 .conc li .en u{color:var(--ink)}
 .conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
 .conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
  text-underline-offset:3px}
 .conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
@@ -163,40 +171,53 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 </head>
 <body>
 <div class="wrap conc">
-<p class="terug"><a href="index.html">Concordantie</a> · <a href="../lezer/index.html">Griekse lezer</a> · <a href="../index.html">Bijbelse gezangen</a></p>
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
 <h1>συμποδίζω</h1>
-<p class="meta"><span>werkwoord</span><span>LXX 7</span><span>psalm 17: vers 40 (Rahlfs)</span></p>
-<p>Per vers: de Griekse tekst (συμποδίζω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat συμποδίζω weergeeft onderstreept.</p>
-<p>Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904) en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt συμποδίζω niet voor.</p>
-<h2>A. Letterlijk: iemand de voeten (of handen en voeten) samenbinden</h2>
-<p class="vert">Mogelijke vertalingen: <b>vastbinden · knevelen · de voeten samenbinden</b></p>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 7</span><span><span class="l-nl" lang="nl">psalm 17: vers 40 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 40 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (συμποδίζω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat συμποδίζω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt συμποδίζω niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (συμποδίζω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders συμποδίζω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). συμποδίζω does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Letterlijk: iemand de voeten (of handen en voeten) samenbinden</span><span class="l-en" lang="en">A. Literal: binding someone's feet (or hands and feet) together</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>vastbinden · knevelen · de voeten samenbinden</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>bind · tie up · bind the feet together</b></p>
 <ul>
 <li><strong>Gen 22:9</strong> <span class="gr">ἦλθον ἐπὶ τὸν τόπον ὃν εἶπεν αὐτῷ ὁ θεός καὶ ᾠκοδόμησεν ἐκεῖ Αβρααμ θυσιαστήριον καὶ ἐπέθηκεν τὰ ξύλα καὶ <strong>συμποδίσας</strong> Ισαακ τὸν υἱὸν αὐτοῦ ἐπέθηκεν αὐτὸν ἐπὶ τὸ θυσιαστήριον ἐπάνω τῶν ξύλων</span><span class="en">came to the place which God spoke of to him; and there Abraam built the altar, and laid the wood on it, and having <u>bound the feet</u> of Isaac his son <u>together</u>, he laid him on the altar upon the wood.</span></li>
-<li><strong>Tob(S) 8:3</strong> <span class="gr">καὶ ἡ ὀσμὴ τοῦ ἰχθύος ἐκώλυσεν καὶ ἀπέδραμεν τὸ δαιμόνιον ἄνω εἰς τὰ μέρη Αἰγύπτου καὶ βαδίσας Ραφαηλ <strong>συνεπόδισεν</strong> αὐτὸν ἐκεῖ καὶ ἐπέδησεν παραχρῆμα</span><span class="en">— <em>[Brenton vertaalt de andere tekstvorm van Tobit (BA); daar geen Engelse tekst bij deze vorm.]</em></span></li>
-<li><strong>Zach 13:3</strong> <span class="gr">καὶ ἔσται ἐὰν προφητεύσῃ ἄνθρωπος ἔτι καὶ ἐρεῖ πρὸς αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτόν οὐ ζήσῃ ὅτι ψευδῆ ἐλάλησας ἐπ᾿ ὀνόματι κυρίου καὶ <strong>συμποδιοῦσιν</strong> αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτὸν ἐν τῷ προφητεύειν αὐτόν</span><span class="en">And it shall come to pass, if a man will yet prophesy, that his father and his mother which gave birth to him shall say to him, Thou shalt not live; for thou hast spoken lies in the name of the Lord: and his father and his mother who gave him birth shall <u>bind</u> him as he is prophesying.</span></li>
-<li><strong>Dan(OG) 3:20</strong> <span class="gr">καὶ ἄνδρας ἰσχυροτάτους τῶν ἐν τῇ δυνάμει ἐπέταξε <strong>συμποδίσαντας</strong> τὸν Σεδραχ Μισαχ Αβδεναγω ἐμβαλεῖν εἰς τὴν κάμινον τοῦ πυρὸς τὴν καιομένην</span><span class="en">— <em>[Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.]</em></span></li>
-<li><strong>Dan(OG) 3:21</strong> <span class="gr">τότε οἱ ἄνδρες ἐκεῖνοι <strong>συνεποδίσθησαν</strong> ἔχοντες τὰ ὑποδήματα αὐτῶν καὶ τὰς τιάρας αὐτῶν ἐπὶ τῶν κεφαλῶν αὐτῶν σὺν τῷ ἱματισμῷ αὐτῶν καὶ ἐβλήθησαν εἰς τὴν κάμινον</span><span class="en">— <em>[Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.]</em></span></li>
-<li><strong>Dan(OG) 3:22</strong> <span class="gr">ἐπειδὴ τὸ πρόσταγμα τοῦ βασιλέως ἤπειγεν καὶ ἡ κάμινος ἐξεκαύθη ὑπὲρ τὸ πρότερον ἑπταπλασίως καὶ οἱ ἄνδρες οἱ προχειρισθέντες <strong>συμποδίσαντες</strong> αὐτοὺς καὶ προσαγαγόντες τῇ καμίνῳ ἐνεβάλοσαν εἰς αὐτήν</span><span class="en">— <em>[Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.]</em></span></li>
-<li><strong>Dan(OG) 3:23</strong> <span class="gr">τοὺς μὲν οὖν ἄνδρας τοὺς <strong>συμποδίσαντας</strong> τοὺς περὶ τὸν Αζαριαν ἐξελθοῦσα ἡ φλὸξ ἐκ τῆς καμίνου ἐνεπύρισε καὶ ἀπέκτεινεν αὐτοὶ δὲ συνετηρήθησαν</span><span class="en">— <em>[Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.]</em></span></li>
+<li><strong>Tob(S) 8:3</strong> <span class="gr">καὶ ἡ ὀσμὴ τοῦ ἰχθύος ἐκώλυσεν καὶ ἀπέδραμεν τὸ δαιμόνιον ἄνω εἰς τὰ μέρη Αἰγύπτου καὶ βαδίσας Ραφαηλ <strong>συνεπόδισεν</strong> αὐτὸν ἐκεῖ καὶ ἐπέδησεν παραχρῆμα</span><span class="en">—</span><span class="nb l-nl" lang="nl">Brenton vertaalt de andere tekstvorm van Tobit (BA); daar geen Engelse tekst bij deze vorm.</span><span class="nb l-en" lang="en">Brenton translates the other text form of Tobit (BA); no English text for this form.</span></li>
+<li><strong><span class="l-nl" lang="nl">Zach 13:3</span><span class="l-en" lang="en">Zech 13:3</span></strong> <span class="gr">καὶ ἔσται ἐὰν προφητεύσῃ ἄνθρωπος ἔτι καὶ ἐρεῖ πρὸς αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτόν οὐ ζήσῃ ὅτι ψευδῆ ἐλάλησας ἐπ᾿ ὀνόματι κυρίου καὶ <strong>συμποδιοῦσιν</strong> αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτὸν ἐν τῷ προφητεύειν αὐτόν</span><span class="en">And it shall come to pass, if a man will yet prophesy, that his father and his mother which gave birth to him shall say to him, Thou shalt not live; for thou hast spoken lies in the name of the Lord: and his father and his mother who gave him birth shall <u>bind</u> him as he is prophesying.</span></li>
+<li><strong>Dan(OG) 3:20</strong> <span class="gr">καὶ ἄνδρας ἰσχυροτάτους τῶν ἐν τῇ δυνάμει ἐπέταξε <strong>συμποδίσαντας</strong> τὸν Σεδραχ Μισαχ Αβδεναγω ἐμβαλεῖν εἰς τὴν κάμινον τοῦ πυρὸς τὴν καιομένην</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.</span><span class="nb l-en" lang="en">Old Greek (OG); Brenton translates Theodotion, which has a different verb here.</span></li>
+<li><strong>Dan(OG) 3:21</strong> <span class="gr">τότε οἱ ἄνδρες ἐκεῖνοι <strong>συνεποδίσθησαν</strong> ἔχοντες τὰ ὑποδήματα αὐτῶν καὶ τὰς τιάρας αὐτῶν ἐπὶ τῶν κεφαλῶν αὐτῶν σὺν τῷ ἱματισμῷ αὐτῶν καὶ ἐβλήθησαν εἰς τὴν κάμινον</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.</span><span class="nb l-en" lang="en">Old Greek (OG); Brenton translates Theodotion, which has a different verb here.</span></li>
+<li><strong>Dan(OG) 3:22</strong> <span class="gr">ἐπειδὴ τὸ πρόσταγμα τοῦ βασιλέως ἤπειγεν καὶ ἡ κάμινος ἐξεκαύθη ὑπὲρ τὸ πρότερον ἑπταπλασίως καὶ οἱ ἄνδρες οἱ προχειρισθέντες <strong>συμποδίσαντες</strong> αὐτοὺς καὶ προσαγαγόντες τῇ καμίνῳ ἐνεβάλοσαν εἰς αὐτήν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.</span><span class="nb l-en" lang="en">Old Greek (OG); Brenton translates Theodotion, which has a different verb here.</span></li>
+<li><strong>Dan(OG) 3:23</strong> <span class="gr">τοὺς μὲν οὖν ἄνδρας τοὺς <strong>συμποδίσαντας</strong> τοὺς περὶ τὸν Αζαριαν ἐξελθοῦσα ἡ φλὸξ ἐκ τῆς καμίνου ἐνεπύρισε καὶ ἀπέκτεινεν αὐτοὶ δὲ συνετηρήθησαν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.</span><span class="nb l-en" lang="en">Old Greek (OG); Brenton translates Theodotion, which has a different verb here.</span></li>
 </ul>
-<h2>B. Vijanden die ten val komen of neergeworpen worden</h2>
-<p class="vert">Mogelijke vertalingen: <b>doen struikelen · ten val brengen · kluisteren</b></p>
+<h2><span class="l-nl" lang="nl">B. Vijanden die ten val komen of neergeworpen worden</span><span class="l-en" lang="en">B. Enemies brought down or thrown to the ground</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>doen struikelen · ten val brengen · kluisteren</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>trip up · bring down · fetter</b></p>
 <ul>
 <li><strong>Ps 17:40</strong> <span class="gr">καὶ περιέζωσάς με δύναμιν εἰς πόλεμον <strong>συνεπόδισας</strong> πάντας τοὺς ἐπανιστανομένους ἐπ᾿ ἐμὲ ὑποκάτω μου</span><span class="en">For thou hast girded me with strength for war: thou hast <u>beaten down</u> under me all that rose up against me.</span></li>
 <li><strong>Ps 19:9</strong> <span class="gr">αὐτοὶ <strong>συνεποδίσθησαν</strong> καὶ ἔπεσαν ἡμεῖς δὲ ἀνέστημεν καὶ ἀνωρθώθημεν</span><span class="en">They are <u>overthrown</u> and fallen: but we are risen, and have been set upright.</span></li>
 <li><strong>Ps 77:31</strong> <span class="gr">καὶ ὀργὴ τοῦ θεοῦ ἀνέβη ἐπ᾿ αὐτοὺς καὶ ἀπέκτεινεν ἐν τοῖς πίοσιν αὐτῶν καὶ τοὺς ἐκλεκτοὺς τοῦ Ισραηλ <strong>συνεπόδισεν</strong></span><span class="en">then the indignation of God rose up against them, and slew the fattest of them, and <u>overthrew</u> the choice men of Israel.</span></li>
 </ul>
-<h2>C. Iemand binden of in toom houden, zonder geweld</h2>
-<p class="vert">Mogelijke vertalingen: <b>in toom houden · beteugelen · binden</b></p>
+<h2><span class="l-nl" lang="nl">C. Iemand binden of in toom houden, zonder geweld</span><span class="l-en" lang="en">C. Binding or restraining someone, without violence</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>in toom houden · beteugelen · binden</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>restrain · curb · bind</b></p>
 <ul>
-<li><strong>Spr 20:11</strong> <span class="gr">καὶ ὁ ποιῶν αὐτὰ ἐν τοῖς ἐπιτηδεύμασιν αὐτοῦ <strong>συμποδισθήσεται</strong> νεανίσκος μετὰ ὁσίου καὶ εὐθεῖα ἡ ὁδὸς αὐτοῦ</span><span class="en">A youth when in company with a godly man, will be <u>restrained</u> in his devices, and then his way will be straight.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 20:11</span><span class="l-en" lang="en">Prov 20:11</span></strong> <span class="gr">καὶ ὁ ποιῶν αὐτὰ ἐν τοῖς ἐπιτηδεύμασιν αὐτοῦ <strong>συμποδισθήσεται</strong> νεανίσκος μετὰ ὁσίου καὶ εὐθεῖα ἡ ὁδὸς αὐτοῦ</span><span class="en">A youth when in company with a godly man, will be <u>restrained</u> in his devices, and then his way will be straight.</span></li>
 <li><strong>Hos 11:3</strong> <span class="gr">καὶ ἐγὼ <strong>συνεπόδισα</strong> τὸν Εφραιμ ἀνέλαβον αὐτὸν ἐπὶ τὸν βραχίονά μου καὶ οὐκ ἔγνωσαν ὅτι ἴαμαι αὐτούς</span><span class="en">Yet I <u>bound the feet</u> of Ephraim, I took him on my arm; but they knew not that I healed them.</span></li>
 </ul>
-<h2>Analyse uit lexicons</h2>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
 <h3>Liddell–Scott–Jones</h3>
 <blockquote>συμποδίζω: tie the feet together, bind hand and foot, τινα Ar. Ra. 1512; σ. τινὰ χεῖράς τε καὶ πόδας καὶ κεφαλήν Pl. R. 615e; cf. συμπεδάω. — Pass., ἀμφοῖν ποδοῖν σ. Luc. Ocyp. 149; to be entangled in a net, of dogs, X. Mem. 3.11.8. II. metaph., entangle, enchain, μέθῃ τινά Pl. R. 488c. — Pass., ὑπό τινος σ. ἐν τοῖς λόγοις Id. Grg. 482e, cf. Tht. 165e.</blockquote>
-<p class="bron"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
 <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
 </div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
 </body>
 </html>

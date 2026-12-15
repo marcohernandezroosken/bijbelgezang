@@ -1,19 +1,18 @@
 ---
 lemma: ἀντιλογία
 soort: zelfstandig naamwoord
+kind: noun
 voorkomens: LXX 20 · NT 4
-psalm 17: vers 44 (Rahlfs)
+psalm 17: 44
 ---
 
 # ἀντιλογία
 
-Per vers: de Griekse tekst (ἀντιλογία vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἀντιλογία weergeeft onderstreept.
-
-Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904) en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἀντιλογία niet voor.
-
 ## A. Een geschil tussen partijen dat beslecht moet worden
+EN: A dispute between parties that has to be settled
 
 Mogelijke vertalingen: geschil · twistzaak · rechtszaak
+Possible translations: dispute · controversy · lawsuit
 
 - **Ex 18:16** ὅταν γὰρ γένηται αὐτοῖς **ἀντιλογία** καὶ ἔλθωσι πρός με διακρίνω ἕκαστον καὶ συμβιβάζω αὐτοὺς τὰ προστάγματα τοῦ θεοῦ καὶ τὸν νόμον αὐτοῦ
   For whenever there is a <u>dispute</u> among them, and they come to me, I give judgment upon each, and I teach them the ordinances of God and his law.
@@ -33,8 +32,10 @@ Mogelijke vertalingen: geschil · twistzaak · rechtszaak
   For men verily swear by the greater: and an oath for confirmation is to them an end of all <u>strife</u>. *(KJV)*
 
 ## B. "Water van ἀντιλογία" (Kades)
+EN: "Water of ἀντιλογία" (Kadesh)
 
 Mogelijke vertalingen: water van twist · water van tegenspraak · water van onenigheid
+Possible translations: water of strife · water of contradiction · water of dispute
 
 - **Num 20:13** τοῦτο ὕδωρ **ἀντιλογίας** ὅτι ἐλοιδορήθησαν οἱ υἱοὶ Ισραηλ ἔναντι κυρίου καὶ ἡγιάσθη ἐν αὐτοῖς
   This is the water of <u>Strife</u>, because the children of Israel spoke insolently before the Lord, and he was sanctified in them.
@@ -50,8 +51,10 @@ Mogelijke vertalingen: water van twist · water van tegenspraak · water van one
   They provoked him also at the water of <u>Strife</u>, and Moses was hurt for their sakes;
 
 ## C. Tegenspraak of twist van mensen in het algemeen
+EN: Contradiction or strife among people in general
 
 Mogelijke vertalingen: tegenspraak · twist · weerspannigheid
+Possible translations: contradiction · strife · rebellion
 
 - **Deut 1:12** πῶς δυνήσομαι μόνος φέρειν τὸν κόπον ὑμῶν καὶ τὴν ὑπόστασιν ὑμῶν καὶ τὰς **ἀντιλογίας** ὑμῶν
   How shall I alone be able to bear your labour, and your burden, and your <u>gainsayings</u>?
@@ -73,15 +76,18 @@ Mogelijke vertalingen: tegenspraak · twist · weerspannigheid
   Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the <u>gainsaying</u> of Core. *(KJV)*
 
 ## Analyse uit lexicons
+EN: Analysis from lexicons
 
 ### Liddell–Scott–Jones
 
 > ἀντιλογία, ἡ, contradiction, controversy, ἀ. χρησμῶν πέρι λέγειν Hdt. 8.77; ἡμέας . . ἐς ἀ. παρέξομεν will offer ourselves to argue the point, Id. 9.87 […]; ἀ. καὶ λοιδορία D. 40.32; ἀντιλογίαν ἔχει it is open to contradiction, Arist. Rh. 1418b25 […]: in pl., opposing arguments, Ar. Ra. 775; δι᾿ ἀντιλογιῶν καταλλαγῆναι Th. 4.59 […]; ἄνευ -ίας without dispute, BGU 1133.15 (Aug.), etc. 2. later, quarrel, dispute, PPetr. 2 p.56 (iii B.C.), PGrenf. 1.38.8 (ii/i B.C.), Ep. Hebr. 12.3, etc. 3. right, claim […], POxy. 1892 (vi A.D.).
 
 *Bron: Liddell, Scott & Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].*
+*Source: Liddell, Scott & Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].*
 
 ### Abbott-Smith
 
 > ἀντιλογία, -ας, ἡ (< ἀντιλέγω), […] gain-saying, strife (the latter sense being found in π.; v. MM, VGT, s.v.; cf. Field, Notes, 106): He 6:16, 7:7, 12:3, Ju 11.
 
 *Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].*
+*Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].*

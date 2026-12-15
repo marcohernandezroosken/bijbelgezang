@@ -1,19 +1,18 @@
 ---
 lemma: ἀνορθόω
 soort: werkwoord
+kind: verb
 voorkomens: LXX 14 · deutero 2 · NT 3
-psalm 17: vers 36 (Rahlfs)
+psalm 17: 36
 ---
 
 # ἀνορθόω
 
-Per vers: de Griekse tekst (ἀνορθόω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἀνορθόω weergeeft onderstreept.
-
-Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904) en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἀνορθόω niet voor.
-
 ## A. Een troon, huis of de aarde (blijvend) oprichten en vastzetten
+EN: Setting up and making firm (for good) a throne, a house or the earth
 
 Mogelijke vertalingen: oprichten · bevestigen · vestigen
+Possible translations: set up · establish · make firm
 
 - **2 Kon(2 Sam) 7:13** αὐτὸς οἰκοδομήσει μοι οἶκον τῷ ὀνόματί μου καὶ **ἀνορθώσω** τὸν θρόνον αὐτοῦ ἕως εἰς τὸν αἰῶνα
   He shall build for me a house to my name, and I will <u>set up</u> his throne even for ever.
@@ -37,8 +36,10 @@ Mogelijke vertalingen: oprichten · bevestigen · vestigen
   After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will <u>set it up</u>: *(KJV)*
 
 ## B. Mensen (of wat gevallen is) weer overeind zetten
+EN: Setting people (or what has fallen) upright again
 
 Mogelijke vertalingen: overeind zetten · oprichten · herstellen
+Possible translations: raise up · set upright · restore
 
 - **Ps 17:36** καὶ ἔδωκάς μοι ὑπερασπισμὸν σωτηρίας μου καὶ ἡ δεξιά σου ἀντελάβετό μου καὶ ἡ παιδεία σου **ἀνώρθωσέν** με εἰς τέλος καὶ ἡ παιδεία σου αὐτή με διδάξει
   And thou hast made me secure in my salvation: and thy right hand has helped me, and thy correction has <u>upheld</u> me to the end; yea, thy correction itself shall instruct me.
@@ -56,8 +57,10 @@ Mogelijke vertalingen: overeind zetten · oprichten · herstellen
   Wherefore <u>lift up</u> the hands which hang down, and the feeble knees; *(KJV)*
 
 ## C. Lichamelijk: rechtop gaan staan of rijzen
+EN: Physical: standing up straight or rising
 
 Mogelijke vertalingen: rechtop zetten · doen rijzen · oprichten
+Possible translations: straighten · make to rise · set upright
 
 - **Sir 27:14** λαλιὰ πολυόρκου **ἀνορθώσει** τρίχας καὶ ἡ μάχη αὐτῶν ἐμφραγμὸς ὠτίων
   The talk of him that sweareth much maketh the hair <u>stand upright</u>; and their brawls make one stop his ears.
@@ -65,15 +68,18 @@ Mogelijke vertalingen: rechtop zetten · doen rijzen · oprichten
   increase; I have made thee as the springing grass of the field. So thou didst increase and grow, and didst enter into great cities: thy breasts were <u>set</u>, and thy hair grew, whereas thou wast naked and bare.
 
 ## Analyse uit lexicons
+EN: Analysis from lexicons
 
 ### Liddell–Scott–Jones
 
 > ἀνορθόω, aor. ἀνώρθωσα E. Alc. 1138, Isoc. 5.64, etc. […]: set up again, restore, rebuild, τὸν νηόν Hdt. 1.19; τὸ τεῖχος 7.208; τὸ στρατόπεδον Th. 6.88, etc.; τὸ σῶμά τινος E. Ba. 364. — Med., ἀνορθοῦσθαι τὰ πίπτοντα τῶν οἰκοδομημάτων have them rebuilt, Arist. Pol. 1322b20. 2. restore to health or well being, πόλιν S. OT 46; τινά Pl. Lg. 919d. 3. set straight again, set right, correct, τινά E. Supp. 1228; τὰ ἀλλότρια κακά Pl. R. 346e.
 
 *Bron: Liddell, Scott & Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].*
+*Source: Liddell, Scott & Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].*
 
 ### Abbott-Smith
 
 > ἀν-ορθόω, -ῶ (ἀνά, ὀρθόω, to set straight, set up), […] to set upright or straight again, restore: of persons, Lk 13:13, He 12:12; of things, σκηνήν, Ac 15:16 (MM, VGT, s.v.; Cremer, 807).
 
 *Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].*
+*Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].*

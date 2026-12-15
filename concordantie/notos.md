@@ -1,26 +1,27 @@
 ---
 lemma: νῶτος
 soort: zelfstandig naamwoord
+kind: noun
 voorkomens: LXX 43 · deutero 5 · NT 1
-psalm 17: vers 41 (Rahlfs)
+psalm 17: 41
 ---
 
 # νῶτος
 
-Per vers: de Griekse tekst (νῶτος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat νῶτος weergeeft onderstreept.
-
-Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904) en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt νῶτος niet voor.
-
 ## A. De rug van mens of dier (lichaamsdeel; last, slagen, buigen)
+EN: The back of a person or animal (part of the body; burden, blows, bowing)
 
 Mogelijke vertalingen: rug · schouders · lijf
+Possible translations: back · shoulders · body
 
 - **Gen 9:23** καὶ λαβόντες Σημ καὶ Ιαφεθ τὸ ἱμάτιον ἐπέθεντο ἐπὶ τὰ δύο **νῶτα** αὐτῶν καὶ ἐπορεύθησαν ὀπισθοφανῶς καὶ συνεκάλυψαν τὴν γύμνωσιν τοῦ πατρὸς αὐτῶν καὶ τὸ πρόσωπον αὐτῶν ὀπισθοφανές καὶ τὴν γύμνωσιν τοῦ πατρὸς αὐτῶν οὐκ εἶδον
   And Sem and Japheth having taken a garment, put it on both their <u>backs</u> and went backwards, and covered the nakedness of their father; and their face was backward, and they saw not the nakedness of their father.
 - **1 Kon(1 Sam) 4:18** καὶ ἐγένετο ὡς ἐμνήσθη τῆς κιβωτοῦ τοῦ θεοῦ καὶ ἔπεσεν ἀπὸ τοῦ δίφρου ὀπισθίως ἐχόμενος τῆς πύλης καὶ συνετρίβη ὁ **νῶτος** αὐτοῦ καὶ ἀπέθανεν ὅτι πρεσβύτης ὁ ἄνθρωπος καὶ βαρύς καὶ αὐτὸς ἔκρινεν τὸν Ισραηλ εἴκοσι ἔτη
   And it came to pass, when he mentioned the ark of God, that he fell from the seat backward near the gate, and his <u>back</u> was broken, and he died, for he was an old man and heavy: and he judged Israel twenty years.
 - **4 Makk 11:19** καὶ ὀβελίσκους ὀξεῖς πυρώσαντες τοῖς **νώτοις** προσέφερον καὶ τὰ πλευρὰ διαπείραντες αὐτοῦ τὰ σπλάγχνα διέκαιον
-  — *[Niet in Brenton.]*
+  —
+  NB: Niet in Brenton.
+  Note: Not in Brenton.
 - **Ps 65:11** εἰσήγαγες ἡμᾶς εἰς τὴν παγίδα ἔθου θλίψεις ἐπὶ τὸν **νῶτον** ἡμῶν
   Thou broughtest us into the snare; thou laidest afflictions on our <u>back</u>.
 - **Ps 68:24** σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν καὶ τὸν **νῶτον** αὐτῶν διὰ παντὸς σύγκαμψον
@@ -32,7 +33,9 @@ Mogelijke vertalingen: rug · schouders · lijf
 - **Sir 21:15** λόγον σοφὸν ἐὰν ἀκούσῃ ἐπιστήμων αἰνέσει αὐτὸν καὶ ἐπ᾿ αὐτὸν προσθήσει ἤκουσεν ὁ σπαταλῶν καὶ ἀπήρεσεν αὐτῷ καὶ ἀπέστρεψεν αὐτὸν ὀπίσω τοῦ **νώτου** αὐτοῦ
   If a skilful man hear a wise word, he will commend it, and add unto it: but when one of no understanding heareth it, it displeaseth him, and he casteth it behind his <u>back</u>.
 - **PsSal 10:2** ὁ ἑτοιμάζων **νῶτον** εἰς μάστιγας καθαρισθήσεται χρηστὸς γὰρ ὁ κύριος τοῖς ὑπομένουσιν παιδείαν
-  — *[Niet in Brenton.]*
+  —
+  NB: Niet in Brenton.
+  Note: Not in Brenton.
 - **Jes 50:6** τὸν **νῶτόν** μου δέδωκα εἰς μάστιγας τὰς δὲ σιαγόνας μου εἰς ῥαπίσματα τὸ δὲ πρόσωπόν μου οὐκ ἀπέστρεψα ἀπὸ αἰσχύνης ἐμπτυσμάτων
   I gave my <u>back</u> to scourges, and my cheeks to blows; and I turned not away my face from the shame of spitting:
 - **Ezech 1:18** οὐδ᾿ οἱ **νῶτοι** αὐτῶν καὶ ὕψος ἦν αὐτοῖς καὶ εἶδον αὐτά καὶ οἱ **νῶτοι** αὐτῶν πλήρεις ὀφθαλμῶν κυκλόθεν τοῖς τέσσαρσιν
@@ -43,15 +46,19 @@ Mogelijke vertalingen: rug · schouders · lijf
   Let their eyes be darkened, that they may not see, and bow down their <u>back</u> alway. *(KJV)*
 
 ## B. De rug toekeren: vluchten of zich afkeren
+EN: Turning the back: fleeing or turning away
 
 Mogelijke vertalingen: de rug toekeren · op de vlucht slaan · zich afkeren
+Possible translations: turn the back · take to flight · turn away
 
 - **Gen 49:8** Ιουδα σὲ αἰνέσαισαν οἱ ἀδελφοί σου αἱ χεῖρές σου ἐπὶ **νώτου** τῶν ἐχθρῶν σου προσκυνήσουσίν σοι οἱ υἱοὶ τοῦ πατρός σου
   Juda, thy brethren have praised thee, and thy hands shall be on the <u>back</u> of thine enemies; thy father's sons shall do thee reverence.
 - **2 Kon(2 Sam) 22:41** καὶ τοὺς ἐχθρούς μου ἔδωκάς μοι **νῶτον** τοὺς μισοῦντάς με καὶ ἐθανάτωσας αὐτούς
   And thou hast caused mine enemies <u>to flee</u> before me, even them that hated me, and thou hast slain them.
 - **2 Esdr 19:29** καὶ ἐπεμαρτύρω αὐτοῖς ἐπιστρέψαι αὐτοὺς εἰς τὸν νόμον σου καὶ οὐκ ἤκουσαν ἀλλὰ ἐν ταῖς ἐντολαῖς σου καὶ ἐν τοῖς κρίμασί σου ἡμάρτοσαν ἃ ποιήσας αὐτὰ ἄνθρωπος ζήσεται ἐν αὐτοῖς καὶ ἔδωκαν **νῶτον** ἀπειθοῦντα καὶ τράχηλον αὐτῶν ἐσκλήρυναν καὶ οὐκ ἤκουσαν
-  And thou didst testify against them, to bring them back to thy law: but they hearkened not, but sinned against thy commandments and thy judgments, which if a man do, he shall live in them; and they <u>turned their back</u>, and hardened their neck, and heard not. *[Bij Brenton Nehemia 9:29.]*
+  And thou didst testify against them, to bring them back to thy law: but they hearkened not, but sinned against thy commandments and thy judgments, which if a man do, he shall live in them; and they <u>turned their back</u>, and hardened their neck, and heard not.
+  NB: Bij Brenton Nehemia 9:29.
+  Note: Brenton: Neh 9:29.
 - **Ps 17:41** καὶ τοὺς ἐχθρούς μου ἔδωκάς μοι **νῶτον** καὶ τοὺς μισοῦντάς με ἐξωλέθρευσας
   And thou hast made mine enemies <u>turn their backs</u> before me; and thou hast destroyed them that hated me.
 - **Ps 20:13** ὅτι θήσεις αὐτοὺς **νῶτον** ἐν τοῖς περιλοίποις σου ἑτοιμάσεις τὸ πρόσωπον αὐτῶν
@@ -66,8 +73,10 @@ Mogelijke vertalingen: de rug toekeren · op de vlucht slaan · zich afkeren
   And they turned the <u>back</u> to me, and not the face: whereas I taught them early in the morning, but they hearkened no more to receive instruction.
 
 ## C. Een verharde rug: halsstarrigheid
+EN: A hardened back: stubbornness
 
 Mogelijke vertalingen: nek · harde rug · halsstarrigheid
+Possible translations: neck · stiff back · stubbornness
 
 - **4 Kon(2 Kon) 17:14** καὶ οὐκ ἤκουσαν καὶ ἐσκλήρυναν τὸν **νῶτον** αὐτῶν ὑπὲρ τὸν **νῶτον** τῶν πατέρων αὐτῶν
   But they hearkened not, and made their <u>neck</u> harder than the <u>neck</u> of their fathers.
@@ -75,11 +84,15 @@ Mogelijke vertalingen: nek · harde rug · halsstarrigheid
   and return from their <u>stiff neck</u>, and from their wicked deeds: for they shall remember the way of their fathers, which sinned before the Lord.
 
 ## D. Achterzijde of oppervlak van een plaats of voorwerp (κατὰ νώτου = achter)
+EN: Rear side or surface of a place or object (κατὰ νώτου = behind)
 
 Mogelijke vertalingen: achter · achterzijde · rand
+Possible translations: behind · rear · rim
 
 - **Ex 37:12** ἱστία πεντεκαίδεκα πήχεων τὸ κατὰ **νώτου** καὶ οἱ στῦλοι αὐτῶν τρεῖς καὶ αἱ βάσεις αὐτῶν τρεῖς
-  And on the east side curtains of fifty cubits of fifteen cubits <u>behind</u>, *[Bij Brenton Ex 37:11.]*
+  And on the east side curtains of fifty cubits of fifteen cubits <u>behind</u>,
+  NB: Bij Brenton Ex 37:11.
+  Note: Brenton: Exod 37:11.
 - **Ex 37:13** καὶ ἐπὶ τοῦ **νώτου** τοῦ δευτέρου ἔνθεν καὶ ἔνθεν κατὰ τὴν πύλην τῆς αὐλῆς αὐλαῖαι πεντεκαίδεκα πήχεων καὶ οἱ στῦλοι αὐτῶν τρεῖς καὶ αἱ βάσεις αὐτῶν τρεῖς
   And at the second <u>back</u> on this side and on that by the gate of the court, curtains of fifteen cubits, their pillars three and their sockets three;
 - **Num 34:11** καὶ καταβήσεται τὰ ὅρια ἀπὸ Σεπφαμ Αρβηλα ἀπὸ ἀνατολῶν ἐπὶ πηγάς καὶ καταβήσεται τὰ ὅρια Βηλα ἐπὶ **νώτου** θαλάσσης Χεναρα ἀπὸ ἀνατολῶν
@@ -99,11 +112,15 @@ Mogelijke vertalingen: achter · achterzijde · rand
 - **Joz 18:18** καὶ διελεύσεται κατὰ **νώτου** Βαιθαραβα ἀπὸ βορρᾶ καὶ καταβήσεται
   and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over <u>behind</u> Bætharaba northward, and shall go down to the borders behind the sea northward.
 - **Joz 18:19** ἐπὶ τὰ ὅρια ἐπὶ **νώτου** Βαιθαγλα ἀπὸ βορρᾶ καὶ ἔσται ἡ διέξοδος τῶν ὁρίων ἐπὶ λοφιὰν τῆς θαλάσσης τῶν ἁλῶν ἐπὶ βορρᾶν εἰς μέρος τοῦ Ιορδάνου ἀπὸ λιβός ταῦτα τὰ ὅριά ἐστιν ἀπὸ λιβός
-  and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over behind Bætharaba northward, and shall go down to the borders <u>behind</u> the sea northward. *[Bij Brenton aan het eind van Joz 18:18.]*
+  and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over behind Bætharaba northward, and shall go down to the borders <u>behind</u> the sea northward.
+  NB: Bij Brenton aan het eind van Joz 18:18.
+  Note: Brenton: at the end of Josh 18:18.
 - **3 Kon(1 Kon) 7:19** καὶ τὸ ἔργον τῶν τροχῶν ἔργον τροχῶν ἅρματος αἱ χεῖρες αὐτῶν καὶ οἱ **νῶτοι** αὐτῶν καὶ ἡ πραγματεία αὐτῶν τὰ πάντα χωνευτά
   And the work of the wheels was as the work of chariot wheels: their axles, and their <u>felloes</u>, and the rest of their work, were all molten.
 - **3 Makk 3:24** διὸ καὶ τεκμηρίοις καλῶς πεπεισμένοι τούτους κατὰ πάντα δυσνοεῖν ἡμῖν τρόπον καὶ προνοούμενοι μήποτε αἰφνιδίου μετέπειτα ταραχῆς ἐνστάσης ἡμῖν τοὺς δυσσεβεῖς τούτους κατὰ **νώτου** προδότας καὶ βαρβάρους ἔχωμεν πολεμίους
-  — *[Niet in Brenton.]*
+  —
+  NB: Niet in Brenton.
+  Note: Not in Brenton.
 - **Job 15:26** ἔδραμεν δὲ ἐναντίον αὐτοῦ ὕβρει ἐν πάχει **νώτου** ἀσπίδος αὐτοῦ
   And he has run against him with insolence, on the thickness of the <u>back</u> of his shield.
 - **Jes 17:12** οὐαὶ πλῆθος ἐθνῶν πολλῶν ὡς θάλασσα κυμαίνουσα οὕτως ταραχθήσεσθε καὶ **νῶτος** ἐθνῶν πολλῶν ὡς ὕδωρ ἠχήσει
@@ -122,15 +139,18 @@ Mogelijke vertalingen: achter · achterzijde · rand
   And he brought me into the entrance of the place <u>behind</u> the gate, into the chamber of the sanctuary belonging to the priests, that looks toward the north: and, behold, there was a place set apart.
 
 ## Analyse uit lexicons
+EN: Analysis from lexicons
 
 ### Liddell–Scott–Jones
 
 > νῶτον, τό, or νῶτος, ὁ, pl. always νῶτα, τά in early writers (οἱ νῶτοι LXX 3 Ki. 7.19(33)) […]: back, both of men and animals: sg., of a man, Il. 5.147, 13.289, etc.; of a boar […]; of horses […]; of an eagle, Pi. P. 1.9 […]; of men in battle, τὰ νῶτα ἐντρέψαι to turn the back, i.e. flee, Hdt. 7.211; νῶτον ἐπιστρέψαι Orac. ib. 141; […] δοτέον τὰ ν. Plu. 2.787f; δεῖξαι νῶτα Id. Marc. 12 […]; κατὰ νώτου in rear, κατὰ νώτου γενέσθαι τινός Hdt. 1.9, 10; τὸ στρατόπεδον κατὰ ν. λαβεῖν ib. 75 […]. II. metaph., any wide surface, esp. of the sea, ἐπ᾿ εὐρέα νῶτα θαλάσσης Il. 2.159 […]; also of the land […]; of the sky […]. 2. ridge of a hill or rock, Pi. O. 7.87 […]; of a chariot, E. Tr. 572 […]. 3. nave of a wheel, LXX l.c. 4. back of a page […].
 
 *Bron: Liddell, Scott & Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].*
+*Source: Liddell, Scott & Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].*
 
 ### Abbott-Smith
 
 > νῶτος, -ου, ὁ, in Att. most freq. τὸ νῶτον, and in pl. always τὰ νῶτα, [in LXX, ὁ ν., pl., οἱ νῶτοι, and τὰ νῶτα, …] the back: Ro 11:10 (LXX).
 
 *Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].*
+*Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].*

@@ -25,6 +25,8 @@ d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
 window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
 pas();setInterval(pas,60000);addEventListener("pageshow",pas);
 addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
 <style>
 :root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
 *{box-sizing:border-box}
@@ -105,7 +107,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 
 .conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
 .conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
-.conc .meta span+span::before{content:" · "}
+.conc .meta>span+span::before{content:" · "}
 .conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
 .conc h3{font-size:1em;margin:1.2em 0 .3em}
 .conc p{margin:0 0 .8em}
@@ -120,6 +122,12 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
 .conc li .en u{color:var(--ink)}
 .conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
 .conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
  text-underline-offset:3px}
 .conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
@@ -163,50 +171,64 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 </head>
 <body>
 <div class="wrap conc">
-<p class="terug"><a href="index.html">Concordantie</a> · <a href="../lezer/index.html">Griekse lezer</a> · <a href="../index.html">Bijbelse gezangen</a></p>
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
 <h1>ἀνορθόω</h1>
-<p class="meta"><span>werkwoord</span><span>LXX 14 · deutero 2 · NT 3</span><span>psalm 17: vers 36 (Rahlfs)</span></p>
-<p>Per vers: de Griekse tekst (ἀνορθόω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἀνορθόω weergeeft onderstreept.</p>
-<p>Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904) en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἀνορθόω niet voor.</p>
-<h2>A. Een troon, huis of de aarde (blijvend) oprichten en vastzetten</h2>
-<p class="vert">Mogelijke vertalingen: <b>oprichten · bevestigen · vestigen</b></p>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 14 · deutero 2 · NT 3</span><span><span class="l-nl" lang="nl">psalm 17: vers 36 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 36 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ἀνορθόω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἀνορθόω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἀνορθόω niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ἀνορθόω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ἀνορθόω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). ἀνορθόω does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Een troon, huis of de aarde (blijvend) oprichten en vastzetten</span><span class="l-en" lang="en">A. Setting up and making firm (for good) a throne, a house or the earth</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>oprichten · bevestigen · vestigen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>set up · establish · make firm</b></p>
 <ul>
-<li><strong>2 Kon(2 Sam) 7:13</strong> <span class="gr">αὐτὸς οἰκοδομήσει μοι οἶκον τῷ ὀνόματί μου καὶ <strong>ἀνορθώσω</strong> τὸν θρόνον αὐτοῦ ἕως εἰς τὸν αἰῶνα</span><span class="en">He shall build for me a house to my name, and I will <u>set up</u> his throne even for ever.</span></li>
-<li><strong>2 Kon(2 Sam) 7:16</strong> <span class="gr">καὶ πιστωθήσεται ὁ οἶκος αὐτοῦ καὶ ἡ βασιλεία αὐτοῦ ἕως αἰῶνος ἐνώπιον ἐμοῦ καὶ ὁ θρόνος αὐτοῦ ἔσται <strong>ἀνωρθωμένος</strong> εἰς τὸν αἰῶνα</span><span class="en">And his house shall be made sure, and his kingdom for ever before me, and his throne shall be <u>set up</u> for ever.</span></li>
-<li><strong>1 Kron 17:12</strong> <span class="gr">αὐτὸς οἰκοδομήσει μοι οἶκον καὶ <strong>ἀνορθώσω</strong> τὸν θρόνον αὐτοῦ ἕως αἰῶνος</span><span class="en">He shall build me a house, and I will <u>set up</u> his throne for ever.</span></li>
-<li><strong>1 Kron 17:14</strong> <span class="gr">καὶ πιστώσω αὐτὸν ἐν οἴκῳ μου καὶ ἐν βασιλείᾳ αὐτοῦ ἕως αἰῶνος καὶ ὁ θρόνος αὐτοῦ ἔσται <strong>ἀνωρθωμένος</strong> ἕως αἰῶνος</span><span class="en">And I will establish him in my house and in his kingdom for ever; and his throne shall be <u>set up</u> for ever.</span></li>
-<li><strong>1 Kron 17:24</strong> <span class="gr">λεγόντων κύριε κύριε παντοκράτωρ θεὸς Ισραηλ καὶ ὁ οἶκος Δαυιδ παιδός σου <strong>ἀνωρθωμένος</strong> ἐναντίον σου</span><span class="en">And let thy name be established and magnified for ever, men saying, Lord, Lord, Almighty God of Israel: and let the house of thy servant David be <u>established</u> before thee.</span></li>
-<li><strong>1 Kron 22:10</strong> <span class="gr">οὗτος οἰκοδομήσει οἶκον τῷ ὀνόματί μου καὶ οὗτος ἔσται μοι εἰς υἱὸν κἀγὼ αὐτῷ εἰς πατέρα καὶ <strong>ἀνορθώσω</strong> θρόνον βασιλείας αὐτοῦ ἐν Ισραηλ ἕως αἰῶνος</span><span class="en">He shall build a house to my name; and he shall be a son to me, and I will be a father to him; and I will <u>establish</u> the throne of his kingdom in Israel for ever.</span></li>
-<li><strong>Spr 24:3</strong> <span class="gr">μετὰ σοφίας οἰκοδομεῖται οἶκος καὶ μετὰ συνέσεως <strong>ἀνορθοῦται</strong></span><span class="en">A house is built by wisdom, and is <u>set up</u> by understanding.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 7:13</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 7:13</span></strong> <span class="gr">αὐτὸς οἰκοδομήσει μοι οἶκον τῷ ὀνόματί μου καὶ <strong>ἀνορθώσω</strong> τὸν θρόνον αὐτοῦ ἕως εἰς τὸν αἰῶνα</span><span class="en">He shall build for me a house to my name, and I will <u>set up</u> his throne even for ever.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 7:16</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 7:16</span></strong> <span class="gr">καὶ πιστωθήσεται ὁ οἶκος αὐτοῦ καὶ ἡ βασιλεία αὐτοῦ ἕως αἰῶνος ἐνώπιον ἐμοῦ καὶ ὁ θρόνος αὐτοῦ ἔσται <strong>ἀνωρθωμένος</strong> εἰς τὸν αἰῶνα</span><span class="en">And his house shall be made sure, and his kingdom for ever before me, and his throne shall be <u>set up</u> for ever.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 17:12</span><span class="l-en" lang="en">1 Chr 17:12</span></strong> <span class="gr">αὐτὸς οἰκοδομήσει μοι οἶκον καὶ <strong>ἀνορθώσω</strong> τὸν θρόνον αὐτοῦ ἕως αἰῶνος</span><span class="en">He shall build me a house, and I will <u>set up</u> his throne for ever.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 17:14</span><span class="l-en" lang="en">1 Chr 17:14</span></strong> <span class="gr">καὶ πιστώσω αὐτὸν ἐν οἴκῳ μου καὶ ἐν βασιλείᾳ αὐτοῦ ἕως αἰῶνος καὶ ὁ θρόνος αὐτοῦ ἔσται <strong>ἀνωρθωμένος</strong> ἕως αἰῶνος</span><span class="en">And I will establish him in my house and in his kingdom for ever; and his throne shall be <u>set up</u> for ever.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 17:24</span><span class="l-en" lang="en">1 Chr 17:24</span></strong> <span class="gr">λεγόντων κύριε κύριε παντοκράτωρ θεὸς Ισραηλ καὶ ὁ οἶκος Δαυιδ παιδός σου <strong>ἀνωρθωμένος</strong> ἐναντίον σου</span><span class="en">And let thy name be established and magnified for ever, men saying, Lord, Lord, Almighty God of Israel: and let the house of thy servant David be <u>established</u> before thee.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 22:10</span><span class="l-en" lang="en">1 Chr 22:10</span></strong> <span class="gr">οὗτος οἰκοδομήσει οἶκον τῷ ὀνόματί μου καὶ οὗτος ἔσται μοι εἰς υἱὸν κἀγὼ αὐτῷ εἰς πατέρα καὶ <strong>ἀνορθώσω</strong> θρόνον βασιλείας αὐτοῦ ἐν Ισραηλ ἕως αἰῶνος</span><span class="en">He shall build a house to my name; and he shall be a son to me, and I will be a father to him; and I will <u>establish</u> the throne of his kingdom in Israel for ever.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 24:3</span><span class="l-en" lang="en">Prov 24:3</span></strong> <span class="gr">μετὰ σοφίας οἰκοδομεῖται οἶκος καὶ μετὰ συνέσεως <strong>ἀνορθοῦται</strong></span><span class="en">A house is built by wisdom, and is <u>set up</u> by understanding.</span></li>
 <li><strong>Jer 10:12</strong> <span class="gr">κύριος ὁ ποιήσας τὴν γῆν ἐν τῇ ἰσχύι αὐτοῦ ὁ <strong>ἀνορθώσας</strong> τὴν οἰκουμένην ἐν τῇ σοφίᾳ αὐτοῦ καὶ τῇ φρονήσει αὐτοῦ ἐξέτεινεν τὸν οὐρανὸν</span><span class="en">It is the Lord that made the earth by his strength, who <u>set up</u> the world by his wisdom, and by his understanding stretched out the sky,</span></li>
 <li><strong>Jer 40:2</strong> <span class="gr">οὕτως εἶπεν κύριος ποιῶν γῆν καὶ πλάσσων αὐτὴν τοῦ <strong>ἀνορθῶσαι</strong> αὐτήν κύριος ὄνομα αὐτῷ</span><span class="en">Thus saith the Lord, who made the earth and formed it, to <u>establish</u> it; the Lord is his name;</span></li>
-<li><strong>Hand 15:16</strong> <span class="gr">Μετὰ ταῦτα ἀναστρέψω καὶ ἀνοικοδομήσω τὴν σκηνὴν Δαυεὶδ τὴν πεπτωκυῖαν, καὶ τὰ κατεστραμμένα αὐτῆς ἀνοικοδομήσω καὶ <strong>ἀνορθώσω</strong> αὐτήν,</span><span class="en">After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will <u>set it up</u>: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 15:16</span><span class="l-en" lang="en">Acts 15:16</span></strong> <span class="gr">Μετὰ ταῦτα ἀναστρέψω καὶ ἀνοικοδομήσω τὴν σκηνὴν Δαυεὶδ τὴν πεπτωκυῖαν, καὶ τὰ κατεστραμμένα αὐτῆς ἀνοικοδομήσω καὶ <strong>ἀνορθώσω</strong> αὐτήν,</span><span class="en">After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will <u>set it up</u>: <em>(KJV)</em></span></li>
 </ul>
-<h2>B. Mensen (of wat gevallen is) weer overeind zetten</h2>
-<p class="vert">Mogelijke vertalingen: <b>overeind zetten · oprichten · herstellen</b></p>
+<h2><span class="l-nl" lang="nl">B. Mensen (of wat gevallen is) weer overeind zetten</span><span class="l-en" lang="en">B. Setting people (or what has fallen) upright again</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>overeind zetten · oprichten · herstellen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>raise up · set upright · restore</b></p>
 <ul>
 <li><strong>Ps 17:36</strong> <span class="gr">καὶ ἔδωκάς μοι ὑπερασπισμὸν σωτηρίας μου καὶ ἡ δεξιά σου ἀντελάβετό μου καὶ ἡ παιδεία σου <strong>ἀνώρθωσέν</strong> με εἰς τέλος καὶ ἡ παιδεία σου αὐτή με διδάξει</span><span class="en">And thou hast made me secure in my salvation: and thy right hand has helped me, and thy correction has <u>upheld</u> me to the end; yea, thy correction itself shall instruct me.</span></li>
 <li><strong>Ps 19:9</strong> <span class="gr">αὐτοὶ συνεποδίσθησαν καὶ ἔπεσαν ἡμεῖς δὲ ἀνέστημεν καὶ <strong>ἀνωρθώθημεν</strong></span><span class="en">They are overthrown and fallen: but we are risen, and have been <u>set upright</u>.</span></li>
 <li><strong>Ps 144:14</strong> <span class="gr">ὑποστηρίζει κύριος πάντας τοὺς καταπίπτοντας καὶ <strong>ἀνορθοῖ</strong> πάντας τοὺς κατερραγμένους</span><span class="en">The Lord supports all that are falling, and <u>sets up</u> all that are broken down.</span></li>
 <li><strong>Ps 145:8</strong> <span class="gr">κύριος <strong>ἀνορθοῖ</strong> κατερραγμένους κύριος σοφοῖ τυφλούς κύριος ἀγαπᾷ δικαίους</span><span class="en">the Lord gives wisdom to the blind: The Lord <u>sets up</u> the broken down: the Lord loves the righteous: the Lord preserves the strangers;</span></li>
 <li><strong>Sir 11:12</strong> <span class="gr">ἔστιν νωθρὸς προσδεόμενος ἀντιλήμψεως ὑστερῶν ἰσχύι καὶ πτωχείᾳ περισσεύει καὶ οἱ ὀφθαλμοὶ κυρίου ἐπέβλεψαν αὐτῷ εἰς ἀγαθά καὶ <strong>ἀνώρθωσεν</strong> αὐτὸν ἐκ ταπεινώσεως αὐτοῦ</span><span class="en">Again, there is another that is slow, and hath need of help, wanting ability, and full of poverty; yet the eye of the Lord looked upon him for good, and <u>set him up</u> from his low estate,</span></li>
-<li><strong>Lk 13:13</strong> <span class="gr">καὶ ἐπέθηκεν αὐτῇ τὰς χεῖρας· καὶ παραχρῆμα <strong>ἀνορθώθη</strong>, καὶ ἐδόξαζεν τὸν Θεόν.</span><span class="en">And he laid his hands on her: and immediately she was <u>made straight</u>, and glorified God. <em>(KJV)</em></span></li>
-<li><strong>Hebr 12:12</strong> <span class="gr">Διὸ τὰς παρειμένας χεῖρας καὶ τὰ παραλελυμένα γόνατα <strong>ἀνορθώσατε</strong>,</span><span class="en">Wherefore <u>lift up</u> the hands which hang down, and the feeble knees; <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 13:13</span><span class="l-en" lang="en">Luke 13:13</span></strong> <span class="gr">καὶ ἐπέθηκεν αὐτῇ τὰς χεῖρας· καὶ παραχρῆμα <strong>ἀνορθώθη</strong>, καὶ ἐδόξαζεν τὸν Θεόν.</span><span class="en">And he laid his hands on her: and immediately she was <u>made straight</u>, and glorified God. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 12:12</span><span class="l-en" lang="en">Heb 12:12</span></strong> <span class="gr">Διὸ τὰς παρειμένας χεῖρας καὶ τὰ παραλελυμένα γόνατα <strong>ἀνορθώσατε</strong>,</span><span class="en">Wherefore <u>lift up</u> the hands which hang down, and the feeble knees; <em>(KJV)</em></span></li>
 </ul>
-<h2>C. Lichamelijk: rechtop gaan staan of rijzen</h2>
-<p class="vert">Mogelijke vertalingen: <b>rechtop zetten · doen rijzen · oprichten</b></p>
+<h2><span class="l-nl" lang="nl">C. Lichamelijk: rechtop gaan staan of rijzen</span><span class="l-en" lang="en">C. Physical: standing up straight or rising</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>rechtop zetten · doen rijzen · oprichten</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>straighten · make to rise · set upright</b></p>
 <ul>
 <li><strong>Sir 27:14</strong> <span class="gr">λαλιὰ πολυόρκου <strong>ἀνορθώσει</strong> τρίχας καὶ ἡ μάχη αὐτῶν ἐμφραγμὸς ὠτίων</span><span class="en">The talk of him that sweareth much maketh the hair <u>stand upright</u>; and their brawls make one stop his ears.</span></li>
-<li><strong>Ezech 16:7</strong> <span class="gr">πληθύνου καθὼς ἡ ἀνατολὴ τοῦ ἀγροῦ δέδωκά σε καὶ ἐπληθύνθης καὶ ἐμεγαλύνθης καὶ εἰσῆλθες εἰς πόλεις πόλεων οἱ μαστοί σου <strong>ἀνωρθώθησαν</strong> καὶ ἡ θρίξ σου ἀνέτειλεν σὺ δὲ ἦσθα γυμνὴ καὶ ἀσχημονοῦσα</span><span class="en">increase; I have made thee as the springing grass of the field. So thou didst increase and grow, and didst enter into great cities: thy breasts were <u>set</u>, and thy hair grew, whereas thou wast naked and bare.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 16:7</span><span class="l-en" lang="en">Ezek 16:7</span></strong> <span class="gr">πληθύνου καθὼς ἡ ἀνατολὴ τοῦ ἀγροῦ δέδωκά σε καὶ ἐπληθύνθης καὶ ἐμεγαλύνθης καὶ εἰσῆλθες εἰς πόλεις πόλεων οἱ μαστοί σου <strong>ἀνωρθώθησαν</strong> καὶ ἡ θρίξ σου ἀνέτειλεν σὺ δὲ ἦσθα γυμνὴ καὶ ἀσχημονοῦσα</span><span class="en">increase; I have made thee as the springing grass of the field. So thou didst increase and grow, and didst enter into great cities: thy breasts were <u>set</u>, and thy hair grew, whereas thou wast naked and bare.</span></li>
 </ul>
-<h2>Analyse uit lexicons</h2>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
 <h3>Liddell–Scott–Jones</h3>
 <blockquote>ἀνορθόω, aor. ἀνώρθωσα E. Alc. 1138, Isoc. 5.64, etc. […]: set up again, restore, rebuild, τὸν νηόν Hdt. 1.19; τὸ τεῖχος 7.208; τὸ στρατόπεδον Th. 6.88, etc.; τὸ σῶμά τινος E. Ba. 364. — Med., ἀνορθοῦσθαι τὰ πίπτοντα τῶν οἰκοδομημάτων have them rebuilt, Arist. Pol. 1322b20. 2. restore to health or well being, πόλιν S. OT 46; τινά Pl. Lg. 919d. 3. set straight again, set right, correct, τινά E. Supp. 1228; τὰ ἀλλότρια κακά Pl. R. 346e.</blockquote>
-<p class="bron"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
 <h3>Abbott-Smith</h3>
 <blockquote>ἀν-ορθόω, -ῶ (ἀνά, ὀρθόω, to set straight, set up), […] to set upright or straight again, restore: of persons, Lk 13:13, He 12:12; of things, σκηνήν, Ac 15:16 (MM, VGT, s.v.; Cremer, 807).</blockquote>
-<p class="bron"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
 <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
 </div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
 </body>
 </html>

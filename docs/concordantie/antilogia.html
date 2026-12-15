@@ -25,6 +25,8 @@ d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
 window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
 pas();setInterval(pas,60000);addEventListener("pageshow",pas);
 addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
 <style>
 :root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
 *{box-sizing:border-box}
@@ -105,7 +107,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 
 .conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
 .conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
-.conc .meta span+span::before{content:" · "}
+.conc .meta>span+span::before{content:" · "}
 .conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
 .conc h3{font-size:1em;margin:1.2em 0 .3em}
 .conc p{margin:0 0 .8em}
@@ -120,6 +122,12 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
 .conc li .en u{color:var(--ink)}
 .conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
 .conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
  text-underline-offset:3px}
 .conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
@@ -163,25 +171,30 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 </head>
 <body>
 <div class="wrap conc">
-<p class="terug"><a href="index.html">Concordantie</a> · <a href="../lezer/index.html">Griekse lezer</a> · <a href="../index.html">Bijbelse gezangen</a></p>
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
 <h1>ἀντιλογία</h1>
-<p class="meta"><span>zelfstandig naamwoord</span><span>LXX 20 · NT 4</span><span>psalm 17: vers 44 (Rahlfs)</span></p>
-<p>Per vers: de Griekse tekst (ἀντιλογία vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἀντιλογία weergeeft onderstreept.</p>
-<p>Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904) en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἀντιλογία niet voor.</p>
-<h2>A. Een geschil tussen partijen dat beslecht moet worden</h2>
-<p class="vert">Mogelijke vertalingen: <b>geschil · twistzaak · rechtszaak</b></p>
+<p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span>LXX 20 · NT 4</span><span><span class="l-nl" lang="nl">psalm 17: vers 44 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 44 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ἀντιλογία vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἀντιλογία weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἀντιλογία niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ἀντιλογία in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ἀντιλογία underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). ἀντιλογία does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Een geschil tussen partijen dat beslecht moet worden</span><span class="l-en" lang="en">A. A dispute between parties that has to be settled</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>geschil · twistzaak · rechtszaak</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>dispute · controversy · lawsuit</b></p>
 <ul>
-<li><strong>Ex 18:16</strong> <span class="gr">ὅταν γὰρ γένηται αὐτοῖς <strong>ἀντιλογία</strong> καὶ ἔλθωσι πρός με διακρίνω ἕκαστον καὶ συμβιβάζω αὐτοὺς τὰ προστάγματα τοῦ θεοῦ καὶ τὸν νόμον αὐτοῦ</span><span class="en">For whenever there is a <u>dispute</u> among them, and they come to me, I give judgment upon each, and I teach them the ordinances of God and his law.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 18:16</span><span class="l-en" lang="en">Exod 18:16</span></strong> <span class="gr">ὅταν γὰρ γένηται αὐτοῖς <strong>ἀντιλογία</strong> καὶ ἔλθωσι πρός με διακρίνω ἕκαστον καὶ συμβιβάζω αὐτοὺς τὰ προστάγματα τοῦ θεοῦ καὶ τὸν νόμον αὐτοῦ</span><span class="en">For whenever there is a <u>dispute</u> among them, and they come to me, I give judgment upon each, and I teach them the ordinances of God and his law.</span></li>
 <li><strong>Deut 17:8</strong> <span class="gr">ἐὰν δὲ ἀδυνατήσῃ ἀπὸ σοῦ ῥῆμα ἐν κρίσει ἀνὰ μέσον αἷμα αἵματος καὶ ἀνὰ μέσον κρίσις κρίσεως καὶ ἀνὰ μέσον ἁφὴ ἁφῆς καὶ ἀνὰ μέσον <strong>ἀντιλογία</strong> <strong>ἀντιλογίας</strong> ῥήματα κρίσεως ἐν ταῖς πόλεσιν ὑμῶν καὶ ἀναστὰς ἀναβήσῃ εἰς τὸν τόπον ὃν ἂν ἐκλέξηται κύριος ὁ θεός σου ἐπικληθῆναι τὸ ὄνομα αὐτοῦ ἐκεῖ</span><span class="en">And if a matter shall be too hard for thee in judgment, between blood and blood, and between cause and cause, and between stroke and stroke, and between <u>contradiction</u> and <u>contradiction</u>, matters of judgment in your cities;</span></li>
 <li><strong>Deut 19:17</strong> <span class="gr">καὶ στήσονται οἱ δύο ἄνθρωποι οἷς ἐστιν αὐτοῖς ἡ <strong>ἀντιλογία</strong> ἔναντι κυρίου καὶ ἔναντι τῶν ἱερέων καὶ ἔναντι τῶν κριτῶν οἳ ἐὰν ὦσιν ἐν ταῖς ἡμέραις ἐκείναις</span><span class="en">then shall the two men between whom the <u>controversy</u> is, stand before the Lord, and before the priests, and before the judges, who may be in those days.</span></li>
 <li><strong>Deut 21:5</strong> <span class="gr">καὶ προσελεύσονται οἱ ἱερεῖς οἱ Λευῖται ὅτι αὐτοὺς ἐπέλεξεν κύριος ὁ θεός σου παρεστηκέναι αὐτῷ καὶ εὐλογεῖν ἐπὶ τῷ ὀνόματι αὐτοῦ καὶ ἐπὶ τῷ στόματι αὐτῶν ἔσται πᾶσα <strong>ἀντιλογία</strong> καὶ πᾶσα ἁφή</span><span class="en">And the priests the Levites shall come, because the Lord God has chosen them to stand by him, and to bless in his name, and by their word shall every <u>controversy</u> and every stroke be decided.</span></li>
 <li><strong>Deut 25:1</strong> <span class="gr">ἐὰν δὲ γένηται <strong>ἀντιλογία</strong> ἀνὰ μέσον ἀνθρώπων καὶ προσέλθωσιν εἰς κρίσιν καὶ κρίνωσιν καὶ δικαιώσωσιν τὸν δίκαιον καὶ καταγνῶσιν τοῦ ἀσεβοῦς</span><span class="en">And if there should be a <u>dispute</u> between men, and they should come forward to judgment, and the judges judge, and justify the righteous, and condemn the wicked:</span></li>
-<li><strong>2 Kon(2 Sam) 15:4</strong> <span class="gr">καὶ εἶπεν Αβεσσαλωμ τίς με καταστήσει κριτὴν ἐν τῇ γῇ καὶ ἐπ᾿ ἐμὲ ἐλεύσεται πᾶς ἀνήρ ᾧ ἐὰν ᾖ <strong>ἀντιλογία</strong> καὶ κρίσις καὶ δικαιώσω αὐτόν</span><span class="en">And Abessalom said, O that one would make me a judge in the land; then every man who had a <u>dispute</u> or a cause would come to me, and I would judge him!</span></li>
-<li><strong>Spr 18:18</strong> <span class="gr"><strong>ἀντιλογίας</strong> παύει κλῆρος ἐν δὲ δυνάσταις ὁρίζει</span><span class="en">A silent man quells <u>strifes</u>, and determines between great powers.</span></li>
-<li><strong>Hebr 6:16</strong> <span class="gr">ἄνθρωποι γὰρ κατὰ τοῦ μείζονος ὀμνύουσιν, καὶ πάσης αὐτοῖς <strong>ἀντιλογίας</strong> πέρας εἰς βεβαίωσιν ὁ ὅρκος·</span><span class="en">For men verily swear by the greater: and an oath for confirmation is to them an end of all <u>strife</u>. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 15:4</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 15:4</span></strong> <span class="gr">καὶ εἶπεν Αβεσσαλωμ τίς με καταστήσει κριτὴν ἐν τῇ γῇ καὶ ἐπ᾿ ἐμὲ ἐλεύσεται πᾶς ἀνήρ ᾧ ἐὰν ᾖ <strong>ἀντιλογία</strong> καὶ κρίσις καὶ δικαιώσω αὐτόν</span><span class="en">And Abessalom said, O that one would make me a judge in the land; then every man who had a <u>dispute</u> or a cause would come to me, and I would judge him!</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 18:18</span><span class="l-en" lang="en">Prov 18:18</span></strong> <span class="gr"><strong>ἀντιλογίας</strong> παύει κλῆρος ἐν δὲ δυνάσταις ὁρίζει</span><span class="en">A silent man quells <u>strifes</u>, and determines between great powers.</span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 6:16</span><span class="l-en" lang="en">Heb 6:16</span></strong> <span class="gr">ἄνθρωποι γὰρ κατὰ τοῦ μείζονος ὀμνύουσιν, καὶ πάσης αὐτοῖς <strong>ἀντιλογίας</strong> πέρας εἰς βεβαίωσιν ὁ ὅρκος·</span><span class="en">For men verily swear by the greater: and an oath for confirmation is to them an end of all <u>strife</u>. <em>(KJV)</em></span></li>
 </ul>
-<h2>B. "Water van ἀντιλογία" (Kades)</h2>
-<p class="vert">Mogelijke vertalingen: <b>water van twist · water van tegenspraak · water van onenigheid</b></p>
+<h2><span class="l-nl" lang="nl">B. "Water van ἀντιλογία" (Kades)</span><span class="l-en" lang="en">B. "Water of ἀντιλογία" (Kadesh)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>water van twist · water van tegenspraak · water van onenigheid</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>water of strife · water of contradiction · water of dispute</b></p>
 <ul>
 <li><strong>Num 20:13</strong> <span class="gr">τοῦτο ὕδωρ <strong>ἀντιλογίας</strong> ὅτι ἐλοιδορήθησαν οἱ υἱοὶ Ισραηλ ἔναντι κυρίου καὶ ἡγιάσθη ἐν αὐτοῖς</span><span class="en">This is the water of <u>Strife</u>, because the children of Israel spoke insolently before the Lord, and he was sanctified in them.</span></li>
 <li><strong>Num 27:14</strong> <span class="gr">διότι παρέβητε τὸ ῥῆμά μου ἐν τῇ ἐρήμῳ Σιν ἐν τῷ ἀντιπίπτειν τὴν συναγωγὴν ἁγιάσαι με οὐχ ἡγιάσατέ με ἐπὶ τῷ ὕδατι ἔναντι αὐτῶν τοῦτό ἐστιν ὕδωρ <strong>ἀντιλογίας</strong> Καδης ἐν τῇ ἐρήμῳ Σιν</span><span class="en">because ye transgressed my commandment in the wilderness of Sin, when the congregation resisted and refused to sanctify me; ye sanctified me not at the water before them. This is the water of <u>Strife</u> in Cades in the wilderness of Sin.</span></li>
@@ -190,27 +203,36 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <li><strong>Ps 80:8</strong> <span class="gr">ἐν θλίψει ἐπεκαλέσω με καὶ ἐρρυσάμην σε ἐπήκουσά σου ἐν ἀποκρύφῳ καταιγίδος ἐδοκίμασά σε ἐπὶ ὕδατος <strong>ἀντιλογίας</strong> διάψαλμα</span><span class="en">Thou didst call upon me in trouble, and I delivered thee; I heard thee in the secret place of the storm: I proved thee at the water of <u>Strife</u>. Pause.</span></li>
 <li><strong>Ps 105:32</strong> <span class="gr">καὶ παρώργισαν αὐτὸν ἐφ᾿ ὕδατος <strong>ἀντιλογίας</strong> καὶ ἐκακώθη Μωυσῆς δι᾿ αὐτούς</span><span class="en">They provoked him also at the water of <u>Strife</u>, and Moses was hurt for their sakes;</span></li>
 </ul>
-<h2>C. Tegenspraak of twist van mensen in het algemeen</h2>
-<p class="vert">Mogelijke vertalingen: <b>tegenspraak · twist · weerspannigheid</b></p>
+<h2><span class="l-nl" lang="nl">C. Tegenspraak of twist van mensen in het algemeen</span><span class="l-en" lang="en">C. Contradiction or strife among people in general</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>tegenspraak · twist · weerspannigheid</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>contradiction · strife · rebellion</b></p>
 <ul>
 <li><strong>Deut 1:12</strong> <span class="gr">πῶς δυνήσομαι μόνος φέρειν τὸν κόπον ὑμῶν καὶ τὴν ὑπόστασιν ὑμῶν καὶ τὰς <strong>ἀντιλογίας</strong> ὑμῶν</span><span class="en">How shall I alone be able to bear your labour, and your burden, and your <u>gainsayings</u>?</span></li>
 <li><strong>Ps 17:44</strong> <span class="gr">ῥύσῃ με ἐξ <strong>ἀντιλογιῶν</strong> λαοῦ καταστήσεις με εἰς κεφαλὴν ἐθνῶν λαός ὃν οὐκ ἔγνων ἐδούλευσέν μοι</span><span class="en">Deliver me from the <u>gainsayings</u> of the people: thou shalt make me head of the Gentiles: a people whom I knew not served me,</span></li>
 <li><strong>Ps 30:21</strong> <span class="gr">κατακρύψεις αὐτοὺς ἐν ἀποκρύφῳ τοῦ προσώπου σου ἀπὸ ταραχῆς ἀνθρώπων σκεπάσεις αὐτοὺς ἐν σκηνῇ ἀπὸ <strong>ἀντιλογίας</strong> γλωσσῶν</span><span class="en">Thou wilt hide them in the secret of thy presence from the vexation of man: thou wilt screen them in a tabernacle from the <u>contradiction</u> of tongues.</span></li>
 <li><strong>Ps 54:10</strong> <span class="gr">καταπόντισον κύριε καὶ καταδίελε τὰς γλώσσας αὐτῶν ὅτι εἶδον ἀνομίαν καὶ <strong>ἀντιλογίαν</strong> ἐν τῇ πόλει</span><span class="en">Destroy, O Lord, and divide their tongues: for I have seen iniquity and <u>gainsaying</u> in the city.</span></li>
 <li><strong>Ps 79:7</strong> <span class="gr">ἔθου ἡμᾶς εἰς <strong>ἀντιλογίαν</strong> τοῖς γείτοσιν ἡμῶν καὶ οἱ ἐχθροὶ ἡμῶν ἐμυκτήρισαν ἡμᾶς</span><span class="en">Thou hast made us a <u>strife</u> to our neighbours; and our enemies have mocked at us.</span></li>
-<li><strong>Spr 17:11</strong> <span class="gr"><strong>ἀντιλογίας</strong> ἐγείρει πᾶς κακός ὁ δὲ κύριος ἄγγελον ἀνελεήμονα ἐκπέμψει αὐτῷ</span><span class="en">Every bad man stirs up <u>strifes</u>: but the Lord will send out against him an unmerciful messenger.</span></li>
-<li><strong>Hebr 7:7</strong> <span class="gr">χωρὶς δὲ πάσης <strong>ἀντιλογίας</strong> τὸ ἔλαττον ὑπὸ τοῦ κρείττονος εὐλογεῖται.</span><span class="en">And without all <u>contradiction</u> the less is blessed of the better. <em>(KJV)</em></span></li>
-<li><strong>Hebr 12:3</strong> <span class="gr">ἀναλογίσασθε γὰρ τὸν τοιαύτην ὑπομεμενηκότα ὑπὸ τῶν ἁμαρτωλῶν εἰς ἑαυτὸν <strong>ἀντιλογίαν</strong>, ἵνα μὴ κάμητε ταῖς ψυχαῖς ὑμῶν ἐκλυόμενοι.</span><span class="en">For consider him that endured such <u>contradiction</u> of sinners against himself, lest ye be wearied and faint in your minds. <em>(KJV)</em></span></li>
-<li><strong>Jud 1:11</strong> <span class="gr">οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν, καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν, καὶ τῇ <strong>ἀντιλογίᾳ</strong> τοῦ Κόρε ἀπώλοντο.</span><span class="en">Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the <u>gainsaying</u> of Core. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 17:11</span><span class="l-en" lang="en">Prov 17:11</span></strong> <span class="gr"><strong>ἀντιλογίας</strong> ἐγείρει πᾶς κακός ὁ δὲ κύριος ἄγγελον ἀνελεήμονα ἐκπέμψει αὐτῷ</span><span class="en">Every bad man stirs up <u>strifes</u>: but the Lord will send out against him an unmerciful messenger.</span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 7:7</span><span class="l-en" lang="en">Heb 7:7</span></strong> <span class="gr">χωρὶς δὲ πάσης <strong>ἀντιλογίας</strong> τὸ ἔλαττον ὑπὸ τοῦ κρείττονος εὐλογεῖται.</span><span class="en">And without all <u>contradiction</u> the less is blessed of the better. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 12:3</span><span class="l-en" lang="en">Heb 12:3</span></strong> <span class="gr">ἀναλογίσασθε γὰρ τὸν τοιαύτην ὑπομεμενηκότα ὑπὸ τῶν ἁμαρτωλῶν εἰς ἑαυτὸν <strong>ἀντιλογίαν</strong>, ἵνα μὴ κάμητε ταῖς ψυχαῖς ὑμῶν ἐκλυόμενοι.</span><span class="en">For consider him that endured such <u>contradiction</u> of sinners against himself, lest ye be wearied and faint in your minds. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Jud 1:11</span><span class="l-en" lang="en">Jude 1:11</span></strong> <span class="gr">οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν, καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν, καὶ τῇ <strong>ἀντιλογίᾳ</strong> τοῦ Κόρε ἀπώλοντο.</span><span class="en">Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the <u>gainsaying</u> of Core. <em>(KJV)</em></span></li>
 </ul>
-<h2>Analyse uit lexicons</h2>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
 <h3>Liddell–Scott–Jones</h3>
 <blockquote>ἀντιλογία, ἡ, contradiction, controversy, ἀ. χρησμῶν πέρι λέγειν Hdt. 8.77; ἡμέας . . ἐς ἀ. παρέξομεν will offer ourselves to argue the point, Id. 9.87 […]; ἀ. καὶ λοιδορία D. 40.32; ἀντιλογίαν ἔχει it is open to contradiction, Arist. Rh. 1418b25 […]: in pl., opposing arguments, Ar. Ra. 775; δι᾿ ἀντιλογιῶν καταλλαγῆναι Th. 4.59 […]; ἄνευ -ίας without dispute, BGU 1133.15 (Aug.), etc. 2. later, quarrel, dispute, PPetr. 2 p.56 (iii B.C.), PGrenf. 1.38.8 (ii/i B.C.), Ep. Hebr. 12.3, etc. 3. right, claim […], POxy. 1892 (vi A.D.).</blockquote>
-<p class="bron"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
 <h3>Abbott-Smith</h3>
 <blockquote>ἀντιλογία, -ας, ἡ (&lt; ἀντιλέγω), […] gain-saying, strife (the latter sense being found in π.; v. MM, VGT, s.v.; cf. Field, Notes, 106): He 6:16, 7:7, 12:3, Ju 11.</blockquote>
-<p class="bron"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
 <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
 </div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
 </body>
 </html>

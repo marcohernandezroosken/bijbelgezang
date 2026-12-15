@@ -25,6 +25,8 @@ d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
 window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
 pas();setInterval(pas,60000);addEventListener("pageshow",pas);
 addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
 <style>
 :root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
 *{box-sizing:border-box}
@@ -105,7 +107,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 
 .conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
 .conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
-.conc .meta span+span::before{content:" · "}
+.conc .meta>span+span::before{content:" · "}
 .conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
 .conc h3{font-size:1em;margin:1.2em 0 .3em}
 .conc p{margin:0 0 .8em}
@@ -120,6 +122,12 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
 .conc li .en u{color:var(--ink)}
 .conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
 .conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
  text-underline-offset:3px}
 .conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
@@ -163,18 +171,34 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 </head>
 <body>
 <div class="wrap conc">
-<p class="terug"><a href="../index.html">Bijbelse gezangen</a> · <a href="../lezer/index.html">Griekse lezer</a></p>
-<h1>Concordantie</h1>
-<p class="uitleg">Woordstudies: alle vindplaatsen van een Grieks woord, met de Griekse verstekst en de Engelse tekst van Brenton (Septuaginta) of de KJV (Nieuwe Testament).</p>
-<p class="uitleg klein">Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo) en het Nieuwe Testament (Nestle 1904), gecontroleerd met een zoektocht op woordvorm in die teksten, in de Griekse tekst van Brenton en in het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89).</p>
+<p class="terug"><a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></h1>
+<p class="uitleg"><span class="l-nl" lang="nl">Woordstudies: alle vindplaatsen van een Grieks woord, met de Griekse verstekst en de Engelse tekst van Brenton (Septuaginta) of de KJV (Nieuwe Testament).</span><span class="l-en" lang="en">Word studies: every occurrence of a Greek word, with the Greek text of the verse and the English text of Brenton (Septuagint) or the KJV (New Testament).</span></p>
+<p class="uitleg klein"><span class="l-nl" lang="nl">Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo) en het Nieuwe Testament (Nestle 1904), gecontroleerd met een zoektocht op woordvorm in die teksten, in de Griekse tekst van Brenton en in het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89).</span><span class="l-en" lang="en">Searched by lemma in the lemmatised Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon) and the New Testament (Nestle 1904), checked by a search on word forms in those texts, in Brenton's Greek text and in the Greek 1 Enoch (Swete: chapters 1–32 and 89).</span></p>
 <ul class="woorden">
-<li><a href="anorthoo.html">ἀνορθόω</a><span class="info">werkwoord · LXX 14 · deutero 2 · NT 3 · psalm 17: vers 36 (Rahlfs)</span></li>
-<li><a href="antilogia.html">ἀντιλογία</a><span class="info">zelfstandig naamwoord · LXX 20 · NT 4 · psalm 17: vers 44 (Rahlfs)</span></li>
-<li><a href="ichnos.html">ἴχνος</a><span class="info">zelfstandig naamwoord · LXX 21 · deutero 10 · NT 3 · psalm 17: vers 37 (Rahlfs)</span></li>
-<li><a href="notos.html">νῶτος</a><span class="info">zelfstandig naamwoord · LXX 43 · deutero 5 · NT 1 · psalm 17: vers 41 (Rahlfs)</span></li>
-<li><a href="sumpodizo.html">συμποδίζω</a><span class="info">werkwoord · LXX 7 · psalm 17: vers 40 (Rahlfs)</span></li>
+<li><a href="anorthoo.html">ἀνορθόω</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 14 · deutero 2 · NT 3 · psalm 17: vers 36 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 14 · deutero 2 · NT 3 · Psalm 17: verse 36 (Rahlfs)</span></span></li>
+<li><a href="antilambano.html">ἀντιλαμβάνω</a><span class="info"><span class="l-nl" lang="nl">werkwoord (meestal medium: ἀντιλαμβάνομαι) · LXX 40 · deutero 13 · NT 3 · 1 Henoch 1 · psalm 17: vers 36 (Rahlfs)</span><span class="l-en" lang="en">verb (mostly middle: ἀντιλαμβάνομαι) · LXX 40 · deutero 13 · NT 3 · 1 Enoch 1 · Psalm 17: verse 36 (Rahlfs)</span></span></li>
+<li><a href="antilogia.html">ἀντιλογία</a><span class="info"><span class="l-nl" lang="nl">zelfstandig naamwoord · LXX 20 · NT 4 · psalm 17: vers 44 (Rahlfs)</span><span class="l-en" lang="en">noun · LXX 20 · NT 4 · Psalm 17: verse 44 (Rahlfs)</span></span></li>
+<li><a href="diabema.html">διάβημα</a><span class="info"><span class="l-nl" lang="nl">zelfstandig naamwoord · LXX 16 · deutero 1 · psalm 17: vers 37 (Rahlfs)</span><span class="l-en" lang="en">noun · LXX 16 · deutero 1 · Psalm 17: verse 37 (Rahlfs)</span></span></li>
+<li><a href="epanistemi.html">ἐπανίστημι</a><span class="info"><span class="l-nl" lang="nl">werkwoord (intransitief: opstaan tegen) · LXX 36 · deutero 5 · NT 2 · psalm 17: verzen 40, 49 (Rahlfs)</span><span class="l-en" lang="en">verb (intransitive: rise up against) · LXX 36 · deutero 5 · NT 2 · Psalm 17: verses 40, 49 (Rahlfs)</span></span></li>
+<li><a href="ichnos.html">ἴχνος</a><span class="info"><span class="l-nl" lang="nl">zelfstandig naamwoord · LXX 21 · deutero 10 · NT 3 · psalm 17: vers 37 (Rahlfs)</span><span class="l-en" lang="en">noun · LXX 21 · deutero 10 · NT 3 · Psalm 17: verse 37 (Rahlfs)</span></span></li>
+<li><a href="katadioko.html">καταδιώκω</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 79 · deutero 8 · NT 1 · psalm 17: vers 38 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 79 · deutero 8 · NT 1 · Psalm 17: verse 38 (Rahlfs)</span></span></li>
+<li><a href="katartizo.html">καταρτίζω</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 17 · NT 13 · alleen Brenton 2 · psalm 17: vers 34 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 17 · NT 13 · Brenton only 2 · Psalm 17: verse 34 (Rahlfs)</span></span></li>
+<li><a href="notos.html">νῶτος</a><span class="info"><span class="l-nl" lang="nl">zelfstandig naamwoord · LXX 43 · deutero 5 · NT 1 · psalm 17: vers 41 (Rahlfs)</span><span class="l-en" lang="en">noun · LXX 43 · deutero 5 · NT 1 · Psalm 17: verse 41 (Rahlfs)</span></span></li>
+<li><a href="perizonnumi.html">περιζώννυμι</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 33 · deutero 4 · NT 6 · psalm 17: verzen 33, 40 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 33 · deutero 4 · NT 6 · Psalm 17: verses 33, 40 (Rahlfs)</span></span></li>
+<li><a href="platuno.html">πλατύνω</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 20 · deutero 2 · NT 3 · psalm 17: vers 37 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 20 · deutero 2 · NT 3 · Psalm 17: verse 37 (Rahlfs)</span></span></li>
+<li><a href="puroo.html">πυρόω</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 19 · deutero 9 · NT 6 · alleen Brenton 1 · psalm 17: vers 31 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 19 · deutero 9 · NT 6 · Brenton only 1 · Psalm 17: verse 31 (Rahlfs)</span></span></li>
+<li><a href="sumpodizo.html">συμποδίζω</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 7 · psalm 17: vers 40 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 7 · Psalm 17: verse 40 (Rahlfs)</span></span></li>
+<li><a href="huperaspismos.html">ὑπερασπισμός</a><span class="info"><span class="l-nl" lang="nl">zelfstandig naamwoord · LXX 3 · deutero 1 · psalm 17: vers 36 (Rahlfs)</span><span class="l-en" lang="en">noun · LXX 3 · deutero 1 · Psalm 17: verse 36 (Rahlfs)</span></span></li>
 </ul>
 <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
 </div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
 </body>
 </html>
