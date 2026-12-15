@@ -19,7 +19,7 @@
       texts: 'Teksten', fromhere: 'Lees vanaf hier', tovb: 'Voorleesbijbel', findbook: 'Zoek een boek…',
       alt: 'Afwisselend', autovoice: 'automatisch', recorded: 'ingesproken stem', novoice: 'Geen stem voor het {l} op dit apparaat; dat deel wordt overgeslagen.',
       notext: 'Deze tekst is (nog) niet beschikbaar voor dit hoofdstuk.', nospeech: 'Voorlezen wordt door deze browser niet ondersteund.',
-      notyet: 'nog niet vertaald', textlang: 'Taal van de tekst', partlang: 'Taal van de parallelle tekst', parallel: 'Parallel' },
+      notyet: 'nog niet vertaald', piperload: 'Stem laden ({p}%); dit gebeurt maar één keer.', piperfail: 'De Piper-stem kon niet laden; de stem van het apparaat leest voor.', piper: 'Piper (in de browser)', textlang: 'Taal van de tekst', partlang: 'Taal van de parallelle tekst', parallel: 'Parallel' },
     en: { greek: 'Greek', english: 'English', dutch: 'Dutch', read: 'Read aloud', pause: 'Pause', resume: 'Resume',
       swap: 'Swap order', prevv: 'Previous verse', nextv: 'Next verse', readin: 'Read in', settings: 'Settings',
       repeat: 'Repeat chapter', auto: 'Autoplay: continue with the next chapter', per: 'Alternate per', verse: 'verse',
@@ -27,11 +27,24 @@
       texts: 'Texts', fromhere: 'Read from here', tovb: 'Dutch audio Bible', findbook: 'Find a book…',
       alt: 'Alternating', autovoice: 'automatic', recorded: 'recorded voice', novoice: 'No {l} voice on this device; that part is skipped.',
       notext: 'This text is not (yet) available for this chapter.', nospeech: 'This browser does not support reading aloud.',
-      notyet: 'not translated yet', textlang: 'Text language', partlang: 'Parallel text language', parallel: 'Parallel' }
+      notyet: 'not translated yet', piperload: 'Loading voice ({p}%); this happens only once.', piperfail: 'The Piper voice could not be loaded; the device voice is used.', piper: 'Piper (in the browser)', textlang: 'Text language', partlang: 'Parallel text language', parallel: 'Parallel' }
   };
   var NAME = { g: 'greek', e: 'english', n: 'dutch' };
   var DIR = { g: 'el', e: 'en', n: 'nl' };
   var PRE = { g: ['el'], e: ['en-gb', 'en'], n: ['nl-nl', 'nl'] };
+  // Engels zonder ingesproken audio: Piper in de browser (Marco 15 dec.: mannelijk, licht). Alleen stemmen met een vrije
+  // licentie: John, Norman en Bryce (publiek domein), Northern English Male (CC BY-SA 4.0, OpenSLR 83).
+  var PIPER = [['en_US-john-medium', 'John (US)', 'public domain'], ['en_US-norman-medium', 'Norman (US)', 'public domain'],
+    ['en_US-bryce-medium', 'Bryce (US)', 'public domain'], ['en_GB-northern_english_male-medium', 'Northern English Male (GB)', 'CC BY-SA 4.0, OpenSLR 83']];
+  // mannelijke stemmen van het apparaat (terugval); vrouwelijke overslaan waar de naam het verraadt
+  var MAN = /\bmale\b|daniel|arthur|oliver|fred\b|alex\b|aaron|gordon|rishi|thomas|guy\b|ryan|christopher|eric\b|brian|george|stefanos|nathan|evan\b|tom\b|reed|rocko|eddy|grandpa|ralph|lee\b|james|william|liam|andrew|davis|roger|steffan|tony|jacob|nikos|giorgos|xander|frank|ruben|maarten|bart|colin|noah|matthew|mark\b|david|paul|richard|sean|connor|mitchell|prabhat|ravi|william|roger/i;
+  var VROUW = /female|woman|zira|hazel|susan|libby|sonia|maisie|jenny|aria|samantha|karen|moira|tessa|kate|serena|martha|fiona|victoria|melina|claire|ellen|fenna|colette|xenia|joanna|salli|kimberly|ivy|emma|amy|olivia|natasha|catherine|heera|veena|neerja|ava\b|allison|nicky|zoe|siri|google\b(?! uk english male)/i;
+  function piperId(k) {
+    if (k !== 'e') return null;
+    var w = get('bg_lz_voice_e', '');
+    if (w.indexOf('piper:') === 0) return w.slice(6);
+    return w === '' ? PIPER[0][0] : null;
+  }
   var synth = window.speechSynthesis || null;
 
   function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
@@ -98,7 +111,13 @@
     for (var p = 0; p < PRE[k].length; p++) {
       var m = vs.filter(function (v) { return v.lang.toLowerCase().replace('_', '-').indexOf(PRE[k][p]) === 0; });
       var good = m.filter(function (v) { return /natural|neural|premium|enhanced|google|online/i.test(v.name); });
+      var man = function (l) { return l.filter(function (v) { return MAN.test(v.name) && !/female/i.test(v.name); }); };
+      if (man(good).length) return man(good)[0];
+      if (man(m).length) return man(m)[0];
+      good = good.filter(function (v) { return !VROUW.test(v.name); });
       if (good.length) return good[0];
+      var nv = m.filter(function (v) { return !VROUW.test(v.name); });
+      if (nv.length) return nv[0];
       if (m.length) return m[0];
     }
     return null;
@@ -152,7 +171,7 @@
     }
     ['g', 'e', 'n'].forEach(function (k) {
       var s = $('lzV' + k);
-      s.addEventListener('change', function () { put('bg_lz_voice_' + k, s.value); restartIfPlaying(); });
+      s.addEventListener('change', function () { put('bg_lz_voice_' + k, s.value); cred(); restartIfPlaying(); });
     });
     if (synth) synth.addEventListener ? synth.addEventListener('voiceschanged', fillVoices) : (synth.onvoiceschanged = fillVoices);
     fillVoices(); cred();
@@ -229,6 +248,9 @@
       var rec = (art.dataset.audio || '').split(' ').indexOf(k) >= 0;
       s.innerHTML = '';
       var a = document.createElement('option'); a.value = ''; a.textContent = rec ? t('recorded') : t('autovoice'); s.appendChild(a);
+      if (k === 'e') PIPER.forEach(function (p) {
+        var o = document.createElement('option'); o.value = 'piper:' + p[0]; o.textContent = 'Piper: ' + p[1]; s.appendChild(o);
+      });
       voices(k).forEach(function (v) {
         var o = document.createElement('option'); o.value = v.voiceURI; o.textContent = v.name + ' (' + v.lang + ')'; s.appendChild(o);
       });
@@ -240,7 +262,10 @@
   function cred() {
     if (!art) return;
     var out = [];
-    ['g', 'e', 'n'].forEach(function (k) { var c = art.getAttribute('data-cred-' + k); if (c) out.push(t(NAME[k]) + ': ' + c); });
+    var au = (art.dataset.audio || '').split(' ');
+    ['g', 'e', 'n'].forEach(function (k) { var c = art.getAttribute('data-cred-' + k); if (c && au.indexOf(k) >= 0) out.push(t(NAME[k]) + ': ' + c); });
+    var pid = piperId('e'), rec = (art.dataset.audio || '').split(' ').indexOf('e') >= 0 && !get('bg_lz_voice_e', '');
+    if (pid && !rec && have.indexOf('e') >= 0) PIPER.forEach(function (p) { if (p[0] === pid) out.push(t('english') + ': ' + t('piper') + ', ' + p[1] + ' (' + p[2] + ')'); });
     $('lzCred').textContent = out.join(' · ');
   }
 
@@ -316,8 +341,10 @@
     }
     var gen = ++S.gen, done = function () { if (gen !== S.gen || !S.playing) return; S.i++; step(); };
     var rec = (art.dataset.audio || '').split(' ').indexOf(k) >= 0 && !get('bg_lz_voice_' + k, '');
-    if (rec) return playRec(k, row.dataset.v, gen, done, function () { speak(k, plain(cell, k), gen, done); });
-    speak(k, plain(cell, k), gen, done);
+    var dev = function () { speak(k, plain(cell, k), gen, done); };
+    var pid = piperId(k), viaPiper = pid && !S.piperKapot ? function () { playPiper(pid, k, S.i, gen, done, dev); } : dev;
+    if (rec) return playRec(k, row.dataset.v, gen, done, viaPiper);
+    viaPiper();
   }
   function speak(k, text, gen, done) {
     if (!synth) { msg(t('nospeech')); S.playing = false; setBtn(); return; }
@@ -394,6 +421,46 @@
       }, function () { fallback(); });
     });
   }
+  // Piper: per vers een wav in de browser maken (het volgende vers alvast), afspelen met hetzelfde audio-element
+  function piperMod() {
+    if (!S.piperP) S.piperP = import(new URL(BASE() + 'piper/piper.js', location.href).href);
+    return S.piperP;
+  }
+  function piperWav(id, text) {
+    S.pw = S.pw || {};
+    var key = id + '|' + text;
+    if (!S.pw[key]) {
+      S.pw[key] = piperMod().then(function (m) {
+        return m.synth(id, text, function (p) {
+          if (p.total && /\.onnx$/.test(p.url)) msg(t('piperload').replace('{p}', Math.round(p.loaded * 100 / p.total)));
+        });
+      }).then(function (b) { return URL.createObjectURL(b); });
+      S.pw[key].catch(function () { delete S.pw[key]; });
+    }
+    return S.pw[key];
+  }
+  function piperText(i) {
+    var s = S.steps[i]; if (!s) return null;
+    var c = s[0].querySelector('.c.' + s[1]); return c ? plain(c, s[1]) : null;
+  }
+  function playPiper(id, k, i, gen, done, fallback) {
+    piperWav(id, piperText(i)).then(function (url) {
+      if (gen !== S.gen) return;
+      msg('');
+      // het volgende Engelse stuk alvast maken
+      for (var j = i + 1; j < S.steps.length && j < i + 4; j++) if (piperId(S.steps[j][1]) === id) { piperWav(id, piperText(j)).catch(function () { }); break; }
+      var a = el();
+      a.dataset.url = ''; a.src = url; a.playbackRate = rate(k);
+      S.target = { gen: gen, end: 1e9, done: done };
+      var p = a.play(); if (p && p.catch) p.catch(function () { if (gen === S.gen) { S.target = null; fallback(); } });
+      a.addEventListener('playing', function f() { a.removeEventListener('playing', f); a.playbackRate = rate(k); });
+      clearInterval(S.poll); S.poll = setInterval(check, 100);
+    }).catch(function () {
+      if (gen !== S.gen) return;
+      S.piperKapot = true; msg(t('piperfail')); fallback();
+    });
+  }
+
   // bediening op het vergrendelscherm / in de meldingen
   function mediaSession() {
     if (!('mediaSession' in navigator)) return;
