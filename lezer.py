@@ -264,7 +264,20 @@ def lees(path):
             continue
         p = line.split('\t')
         c, v = p[0].split(':', 1)
-        chs.setdefault(c, []).append((v, p[1], p[2].split() if len(p) > 2 else None, para))
+        lm = p[2].split() if len(p) > 2 else None
+        rij = chs.setdefault(c, [])
+        eerder = next((k for k, x in enumerate(rij) if x[0] == v), None)
+        if eerder is not None:
+            # hetzelfde versnummer twee keer (in de bron over een alinea heen gesplitst): samenvoegen; een kort
+            # opschrift als 'Ἀλληλούϊα.' vóór vers 1 (psalm 118) wordt een kop (vers 0)
+            ov, ot, ol, op = rij[eerder]
+            if v == '1' and eerder == 0 and len(ot) < 40:
+                rij[0] = ('0', ot, ol, op)
+            else:
+                rij[eerder] = (ov, ot + ' ' + p[1], (ol or []) + (lm or []) if ol is not None else None, op)
+                para = False
+                continue
+        rij.append((v, p[1], lm, para))
         para = False
     return titel, chs
 

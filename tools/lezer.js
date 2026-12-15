@@ -140,7 +140,7 @@
       r.value = rate(k); o.textContent = Math.round(rate(k) * 100) + '%';
       r.addEventListener('input', function () {
         put('bg_lz_rate_' + k, r.value); o.textContent = Math.round(r.value * 100) + '%';
-        if (S.au[k]) S.au[k].playbackRate = +r.value;
+        if (S.a && S.target) S.a.playbackRate = rate(k);
       });
     });
     // woorden uit de concordantie aanwijzen (Marco 15 dec.: schakelaar; de concordantie staat niet meer in het menu)
@@ -264,7 +264,7 @@
   function stopSound() {
     S.gen++;
     if (synth) synth.cancel();
-    Object.keys(S.au).forEach(function (k) { S.au[k].pause(); });
+    S.target = null; if (S.a) S.a.pause();
     clearInterval(S.poll);
   }
   // iOS: geluid en spraak mogen alleen starten vanuit een tik; ontgrendel ze dus meteen bij de eerste tik
@@ -272,11 +272,7 @@
   function unlock() {
     if (S.unlocked) return;
     S.unlocked = true;
-    ['g', 'e', 'n'].forEach(function (k) {
-      if (S.au[k]) return;
-      var a = S.au[k] = new Audio(STIL);
-      var p = a.play(); if (p && p.then) p.then(function () { if (a.src === STIL) a.pause(); }).catch(function () { });
-    });
+    var a = el(), p = a.play(); if (p && p.then) p.then(function () { if (a.src === STIL) a.pause(); }).catch(function () { });
     if (synth) { try { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); } catch (e) { } }
   }
   function toggle() {
@@ -306,7 +302,7 @@
   }
   function play() {
     if (!S.steps.length) { msg(t('notext')); return; }
-    S.playing = true; S.paused = false; setBtn(); msg('');
+    S.playing = true; S.paused = false; setBtn(); msg(''); mediaSession();
     step();
   }
   function step() {
@@ -346,30 +342,69 @@
     fetch(BASE() + 'audio/' + DIR[k] + '/' + page + '.json').then(function (r) { return r.ok ? r.json() : null; })
       .then(function (m) { S.man[key] = m; cb(m); }).catch(function () { S.man[key] = null; cb(null); });
   }
+  // Ingesproken audio: één audio-element voor alle talen (blijft ook met vergrendeld scherm spelen: iOS en Android
+  // laten een element dat al met een tik is gestart doorgaan). Het einde van een vers wordt bewaakt met timeupdate (dat
+  // vuurt ook op de achtergrond) en een interval; volgt het volgende vers in dezelfde mp3 direct, dan speelt hij gewoon
+  // door zonder te pauzeren of te springen (Marco 15 dec.: doorlezen bij vergrendeld scherm).
+  function el() {
+    if (S.a) return S.a;
+    var a = S.a = new Audio(STIL);
+    a.addEventListener('timeupdate', check); a.addEventListener('ended', check);
+    return a;
+  }
+  function check() {
+    var a = S.a, t = S.target;
+    if (!t || t.gen !== S.gen) return;
+    if (a.currentTime >= t.end || a.ended) {
+      S.target = null;
+      t.done();
+      if (!S.target && S.a && !S.a.paused) S.a.pause();
+    }
+  }
+  function blob(url, cb, fail) {
+    S.blobs = S.blobs || {};
+    if (S.blobs[url]) return cb(S.blobs[url]);
+    // de hele mp3 als blob: dan kan er altijd per vers gesprongen worden (ook zonder Range-ondersteuning)
+    fetch(url).then(function (r) { if (!r.ok) throw 0; return r.blob(); })
+      .then(function (bl) { S.blobs[url] = URL.createObjectURL(bl); cb(S.blobs[url]); }).catch(fail);
+  }
   function playRec(k, v, gen, done, fallback) {
     manifest(k, function (m) {
       if (gen !== S.gen) return;
       if (!m || !m.v || !m.v[v]) return fallback();
-      var a = S.au[k] || (S.au[k] = new Audio()), url = new URL(BASE() + 'audio/' + DIR[k] + '/' + m.src, location.href).href;
-      var seg = m.v[v], go = function () {
+      var a = el(), url = new URL(BASE() + 'audio/' + DIR[k] + '/' + m.src, location.href).href, seg = m.v[v];
+      var target = { gen: gen, end: seg[1], done: done };
+      // doorlopend: zelfde mp3, speelt al, en dit vers begint (bijna) waar hij nu is
+      if (a.dataset.url === url && !a.paused && seg[0] > a.currentTime - 0.8 && seg[0] < a.currentTime + 1) {
+        S.target = target; a.playbackRate = rate(k); return;
+      }
+      var go = function () {
+        if (gen !== S.gen) return;
         a.currentTime = seg[0]; a.playbackRate = rate(k);
-        a.play().catch(function () { fallback(); });
-        clearInterval(S.poll);
-        S.poll = setInterval(function () {
-          if (gen !== S.gen) return clearInterval(S.poll);
-          if (a.currentTime >= seg[1] - 0.02 || a.ended) { clearInterval(S.poll); a.pause(); done(); }
-        }, 40);
+        S.target = target;
+        var p = a.play(); if (p && p.catch) p.catch(function () { if (gen === S.gen) { S.target = null; fallback(); } });
+        clearInterval(S.poll); S.poll = setInterval(check, 100);
       };
       if (a.dataset.url === url) return go();
-      // de hele mp3 als blob: dan kan er altijd per vers gesprongen worden (ook zonder Range-ondersteuning)
-      fetch(url).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (bl) {
+      blob(url, function (b) {
         if (gen !== S.gen) return;
-        if (a.dataset.blob) URL.revokeObjectURL(a.dataset.blob);
-        a.dataset.url = url; a.dataset.blob = a.src = URL.createObjectURL(bl);
+        a.dataset.url = url; a.src = b;
         a.addEventListener('loadedmetadata', function f() { a.removeEventListener('loadedmetadata', f); go(); });
         a.load();
-      }).catch(function () { fallback(); });
+      }, function () { fallback(); });
     });
+  }
+  // bediening op het vergrendelscherm / in de meldingen
+  function mediaSession() {
+    if (!('mediaSession' in navigator)) return;
+    try {
+      var h = document.querySelector('h1.ch');
+      navigator.mediaSession.metadata = new MediaMetadata({ title: h ? h.textContent : document.title, artist: 'Septuaginta Bijbel' });
+      navigator.mediaSession.setActionHandler('play', function () { if (!S.playing) toggle(); });
+      navigator.mediaSession.setActionHandler('pause', function () { if (S.playing) toggle(); });
+      navigator.mediaSession.setActionHandler('nexttrack', function () { jump(1); });
+      navigator.mediaSession.setActionHandler('previoustrack', function () { jump(-1); });
+    } catch (e) { }
   }
   function finish() {
     unlit();
