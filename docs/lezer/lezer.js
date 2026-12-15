@@ -256,9 +256,9 @@
   }
   function setBtn() {
     var b = $('lzPlay'); if (!b) return;
-    b.querySelector('span').textContent = S.playing ? t('pause') : (S.steps.length && S.i > 0 ? t('resume') : t('read'));
+    b.querySelector('span').textContent = S.playing ? t('pause') : (S.paused ? t('resume') : t('read'));
     b.querySelector('svg').innerHTML = S.playing ? '<path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/>' : '<path d="M2 1l7 4-7 4z"/>';
-    document.querySelector('.lzbar').classList.toggle('on', S.playing);
+    document.querySelector('.lzbar').classList.toggle('on', S.playing || !!S.paused);   // ook bij pauze in beeld (Marco 15 dec.)
   }
   function unlit() { art.querySelectorAll('.lit').forEach(function (e) { e.classList.remove('lit'); }); }
   function stopSound() {
@@ -281,7 +281,7 @@
   }
   function toggle() {
     unlock();
-    if (S.playing) { S.playing = false; stopSound(); setBtn(); return; }
+    if (S.playing) { S.playing = false; S.paused = true; stopSound(); setBtn(); return; }
     if (!S.steps.length || S.i >= S.steps.length) { S.steps = buildSteps(); S.i = 0; }
     play();
   }
@@ -306,7 +306,7 @@
   }
   function play() {
     if (!S.steps.length) { msg(t('notext')); return; }
-    S.playing = true; setBtn(); msg('');
+    S.playing = true; S.paused = false; setBtn(); msg('');
     step();
   }
   function step() {
