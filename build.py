@@ -87,6 +87,7 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tekstkeuze button:last-child{border-radius:0 999px 999px 0;border-left:0}
 .tekstkeuze button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
 .intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
+.intro p{margin:0 0 .7em;text-align:left}
 .toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
 .toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 .toplink a:hover{opacity:.7}
@@ -422,6 +423,17 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
     <h1>Septuaginta Bijbel</h1>
     <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Zingen</a><a href="lezer/index.html">Voorleesbijbel</a></nav>
   </header>
+  <div class="intro">
+    <p>Zing psalmen en bijbelse gezangen, vertaald uit de Griekse Septuaginta en gezet naar <i>Cantus Planus</i>.</p>
+    <p><i>Cantus Planus</i> is een van de oudste zangvormen in de kerk, die makkelijk te leren is en de zanger helpt zich te
+    concentreren op Gods heilige woord. De melodieën die hier gebruikt zijn (uit Palmers <i>Sarum Rite</i>) bestonden in ieder
+    geval al in 1000 na Christus en zijn waarschijnlijk ouder. De traditie van het zingen van de psalmen en andere
+    bijbelgezangen op een simpele melodie vindt haar oorsprong in de tijd van de Christus en de vroege kerk.</p>
+    <p>De Septuaginta is een vertaling van het Oude Testament uit het Hebreeuws naar het oud-Grieks. Dit is de versie van de
+    Bijbel die door Jezus, de apostelen, de vroege kerk en de kerkvaders, waaronder Augustinus, het meest gebruikt werd.</p>
+    <p>Kortom, deze gezangen bieden de mogelijkheid om in lijn met de kerk van alle eeuwen het pure woord van God te
+    overdenken en Hem zo te aanbidden.</p>
+  </div>
 
   <h2>Psalmen</h2>
   {keuze}
