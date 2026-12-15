@@ -472,7 +472,17 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
     <h1>Septuagint Bible</h1>
     <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Sing</a><a href="bible/index.html">Read-aloud Bible</a></nav>
   </header>
-  <p class="intro">The Psalms of the Septuagint in Brenton’s English translation (1851), pointed to the Gregorian psalm tones: the text lights up syllable by syllable while the tone sounds.</p>
+  <div class="intro">
+    <p>Sing the Psalms from the Greek Septuagint, in Brenton’s English translation (1851), set to <i>Cantus Planus</i>.</p>
+    <p><i>Cantus Planus</i> is one of the oldest forms of singing in the church. It is easy to learn and helps the singer to
+    concentrate on God’s holy word. The melodies used here (from Palmer’s <i>Sarum Rite</i>) existed at least by AD 1000 and
+    are probably older. The tradition of singing the Psalms and other biblical songs to a simple melody has its origin in the
+    time of Christ and the early church.</p>
+    <p>The Septuagint is a translation of the Old Testament from Hebrew into ancient Greek. It is the version of the Bible
+    most used by Jesus, the apostles, the early church and the church fathers, among them Augustine.</p>
+    <p>In short, these chants offer the opportunity to meditate on the pure word of God in line with the church of all ages,
+    and so to worship Him.</p>
+  </div>
 
   <h2>Psalms</h2>
   <div class="grid">
