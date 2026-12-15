@@ -138,6 +138,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
  user-select:none}
 .par .vn:hover{text-decoration:underline}
 .par .c[lang=grc]{font-size:1.03em}
+.par .c:not(.leeg){cursor:pointer}
 .par .c.leeg::before{content:"—";color:var(--line)}
 .par .pb{display:block}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
@@ -156,6 +157,8 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .par .zing a{color:var(--accent)}
 .par .c.lit{background:rgba(var(--accent-rgb),.11);border-radius:5px;box-shadow:0 0 0 .2em rgba(var(--accent-rgb),.11)}
 .par.two{background:linear-gradient(var(--line),var(--line)) no-repeat calc(2em + (100% - 2em)/2) 0/1px 100%}
+.lzbar .instel-in label.snel{margin:-.45em 0 0 .8em;font-size:.82em}
+#lzT1,#lzT2{max-width:8.5em}
 .lzpar{display:inline-flex;align-items:center;gap:.3em;color:var(--accent);cursor:pointer;user-select:none}
 .lzpar input{accent-color:var(--accent)}
 #lzT2[hidden]{display:none}

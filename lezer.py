@@ -125,6 +125,7 @@ CSS = """
  user-select:none}
 .par .vn:hover{text-decoration:underline}
 .par .c[lang=grc]{font-size:1.03em}
+.par .c:not(.leeg){cursor:pointer}
 .par .c.leeg::before{content:"—";color:var(--line)}
 .par .pb{display:block}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
@@ -143,6 +144,8 @@ CSS = """
 .par .zing a{color:var(--accent)}
 .par .c.lit{background:rgba(var(--accent-rgb),.11);border-radius:5px;box-shadow:0 0 0 .2em rgba(var(--accent-rgb),.11)}
 .par.two{background:linear-gradient(var(--line),var(--line)) no-repeat calc(2em + (100% - 2em)/2) 0/1px 100%}
+.lzbar .instel-in label.snel{margin:-.45em 0 0 .8em;font-size:.82em}
+#lzT1,#lzT2{max-width:8.5em}
 .lzpar{display:inline-flex;align-items:center;gap:.3em;color:var(--accent);cursor:pointer;user-select:none}
 .lzpar input{accent-color:var(--accent)}
 #lzT2[hidden]{display:none}
@@ -173,11 +176,13 @@ BAR = f"""<div class="lzbar" id="lzbar">
 <label class="chk"><input type="checkbox" id="lzRepeat"> <span data-i="repeat">Hoofdstuk herhalen</span></label>
 <label class="chk"><input type="checkbox" id="lzAuto"> <span data-i="auto">Autoplay: daarna het volgende hoofdstuk</span></label>
 <label><span data-i="per">Afwisselen per</span> <select id="lzPer"><option value="v" data-i="verse">vers</option><option value="h" data-i="chapter">hoofdstuk</option></select></label>
-<label><span data-i="rate">Snelheid</span> <input type="range" id="lzRate" min="0.6" max="1.4" step="0.05"> <output id="lzRateOut"></output></label>
 <div class="kop" data-i="voices">Stemmen</div>
 <label><span data-i="greek">Grieks</span> <select id="lzVg" data-lang="g"></select></label>
+<label class="snel"><span data-i="rate">Snelheid</span> <input type="range" id="lzRg" min="0.4" max="1.4" step="0.05"> <output id="lzRog"></output></label>
 <label><span data-i="english">Engels</span> <select id="lzVe" data-lang="e"></select></label>
+<label class="snel"><span data-i="rate">Snelheid</span> <input type="range" id="lzRe" min="0.4" max="1.4" step="0.05"> <output id="lzRoe"></output></label>
 <label><span data-i="dutch">Nederlands</span> <select id="lzVn" data-lang="n"></select></label>
+<label class="snel"><span data-i="rate">Snelheid</span> <input type="range" id="lzRn" min="0.4" max="1.4" step="0.05"> <output id="lzRon"></output></label>
 <p class="stemcred" id="lzCred"></p>
 <label><span data-i="uilang">Taal van de site</span> <select id="lzLang"><option value="nl">Nederlands</option><option value="en">English</option></select></label>
 </div></details></div>

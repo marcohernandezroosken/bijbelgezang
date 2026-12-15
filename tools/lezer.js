@@ -122,18 +122,21 @@
     $('lzNext').addEventListener('click', function () { jump(1); });
     var mode = $('lzMode');
     mode.addEventListener('change', function () { put('bg_lz_mode', mode.value); restartIfPlaying(); });
-    var rep = $('lzRepeat'), auto = $('lzAuto'), per = $('lzPer'), rate = $('lzRate'), ro = $('lzRateOut');
+    var rep = $('lzRepeat'), auto = $('lzAuto'), per = $('lzPer');
     rep.checked = get('bg_lz_repeat', '0') === '1';
     auto.checked = get('bg_lz_auto', '0') === '1';
     per.value = get('bg_lz_per', 'v');
-    rate.value = get('bg_lz_rate', '1');
-    ro.textContent = (+rate.value).toFixed(2) + '×';
     rep.addEventListener('change', function () { put('bg_lz_repeat', rep.checked ? '1' : '0'); if (rep.checked) { auto.checked = false; put('bg_lz_auto', '0'); } });
     auto.addEventListener('change', function () { put('bg_lz_auto', auto.checked ? '1' : '0'); if (auto.checked) { rep.checked = false; put('bg_lz_repeat', '0'); } });
     per.addEventListener('change', function () { put('bg_lz_per', per.value); restartIfPlaying(); });
-    rate.addEventListener('input', function () {
-      put('bg_lz_rate', rate.value); ro.textContent = (+rate.value).toFixed(2) + '×';
-      Object.keys(S.au).forEach(function (k) { S.au[k].playbackRate = +rate.value; });
+    // snelheid per taal (Marco 15 dec.: Grieks standaard langzamer)
+    ['g', 'e', 'n'].forEach(function (k) {
+      var r = $('lzR' + k), o = $('lzRo' + k);
+      r.value = rate(k); o.textContent = Math.round(rate(k) * 100) + '%';
+      r.addEventListener('input', function () {
+        put('bg_lz_rate_' + k, r.value); o.textContent = Math.round(r.value * 100) + '%';
+        if (S.au[k]) S.au[k].playbackRate = +r.value;
+      });
     });
     var ul = $('lzLang');
     ul.value = lang();
@@ -148,7 +151,13 @@
       var vn = ev.target.closest('.vn');
       if (vn) { unlock(); startAt(vn.parentNode); return; }
       var fn = ev.target.closest('.fn');
-      if (fn && fn.nextElementSibling) fn.nextElementSibling.hidden = !fn.nextElementSibling.hidden;
+      if (fn && fn.nextElementSibling) { fn.nextElementSibling.hidden = !fn.nextElementSibling.hidden; return; }
+      // klik op de tekst van een vers (niet op een link, niet bij tekst selecteren): voorlezen vanaf dat vers, in die taal
+      var cel = ev.target.closest('.c');
+      if (!cel || ev.target.closest('a') || cel.classList.contains('leeg')) return;
+      var sel = window.getSelection && getSelection(); if (sel && String(sel).length) return;
+      var k = ['g', 'e', 'n'].filter(function (x) { return cel.classList.contains(x); })[0];
+      unlock(); startAt(cel.parentNode, k);
     });
     var det = document.querySelector('.lzbar .instel');
     document.addEventListener('click', function (ev) { if (det.open && !det.contains(ev.target)) det.open = false; });
@@ -157,13 +166,15 @@
     setBtn();
   }
 
+  var RATE = { g: '0.7', e: '1', n: '1' };
+  function rate(k) { return +get('bg_lz_rate_' + k, RATE[k]); }
   function saveCols() { put('bg_lz_t1', S.t1); put('bg_lz_t2', S.t2); put('bg_lz_par', S.par ? '1' : '0'); }
   function other(k) { return ['g', 'e', 'n'].filter(function (x) { return x !== k && have.indexOf(x) >= 0; })[0] || ['g', 'e', 'n'].filter(function (x) { return x !== k; })[0]; }
   function fillLang(sel, val) {
     sel.innerHTML = '';
     ['g', 'e', 'n'].forEach(function (k) {
       var o = document.createElement('option'); o.value = k;
-      o.textContent = t(NAME[k]) + (have.indexOf(k) < 0 ? ' (' + t('notyet') + ')' : '');
+      o.textContent = t(NAME[k]); if (have.indexOf(k) < 0) o.title = t('notyet');
       o.disabled = have.indexOf(k) < 0; sel.appendChild(o);
     });
     sel.value = val;
@@ -264,10 +275,11 @@
     if (!S.steps.length || S.i >= S.steps.length) { S.steps = buildSteps(); S.i = 0; }
     play();
   }
-  function startAt(row) {
+  function startAt(row, k) {
     stopSound();
     S.steps = buildSteps();
-    var i = S.steps.findIndex(function (s) { return s[0] === row; });
+    var i = k ? S.steps.findIndex(function (s) { return s[0] === row && s[1] === k; }) : -1;
+    if (i < 0) i = S.steps.findIndex(function (s) { return s[0] === row; });
     S.i = i < 0 ? 0 : i;
     play();
   }
@@ -311,7 +323,7 @@
       if (j >= parts.length) return done();
       var u = new SpeechSynthesisUtterance(parts[j++]);
       if (v) { u.voice = v; u.lang = v.lang; } else u.lang = { g: 'el-GR', e: 'en-GB', n: 'nl-NL' }[k];
-      u.rate = +get('bg_lz_rate', '1');
+      u.rate = rate(k);
       u.onend = next;
       u.onerror = function (e) { if (e.error !== 'interrupted' && e.error !== 'canceled') next(); };
       S.u = u;                                   // anders ruimt Chrome hem op en komt onend nooit
@@ -330,7 +342,7 @@
       if (!m || !m.v || !m.v[v]) return fallback();
       var a = S.au[k] || (S.au[k] = new Audio()), url = new URL('audio/' + DIR[k] + '/' + m.src, location.href).href;
       var seg = m.v[v], go = function () {
-        a.currentTime = seg[0]; a.playbackRate = +get('bg_lz_rate', '1');
+        a.currentTime = seg[0]; a.playbackRate = rate(k);
         a.play().catch(function () { fallback(); });
         clearInterval(S.poll);
         S.poll = setInterval(function () {

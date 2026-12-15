@@ -274,7 +274,7 @@ met een scheidingslijn in het midden, OOK op mobiel (niet onder elkaar); zonder 
 Mannelijke voorleesstemmen (Marco 15 dec.: altijd mannelijk).
 Voorlezen (`bg_lz_mode`): één taal of afwisselend de twee getoonde teksten in de getoonde volgorde, per vers of per hoofdstuk
 (`bg_lz_per`); hoofdstuk herhalen (`bg_lz_repeat`), autoplay naar het volgende hoofdstuk (`bg_lz_auto`, fetch op dezelfde
-pagina), snelheid, stem per taal, klik op een versnummer = lees vanaf daar. Stem: ingesproken mp3 per hoofdstuk met tijden per vers
+pagina), snelheid PER TAAL (`bg_lz_rate_<g|e|n>`, Grieks standaard 70%, Marco 15 dec.), stem per taal, klik op een versnummer of op de tekst van een vers = lees vanaf daar (in die taal). Stem: ingesproken mp3 per hoofdstuk met tijden per vers
 (`docs/lezer/audio/<el|en|nl>/<slug>-<h>.mp3/.json`, gemaakt met `tools/lezer_audio.py <taal> <stem.onnx> "<bron>" <hoofdstukken>`,
 Piper; Grieks wordt monotonisch gemaakt) als die er is, anders de stem van het apparaat (Web Speech; Grieks ook monotonisch).
 Nederlands ingesproken met ronnie voor alle 40 hoofdstukken met eigen vertaling (opnieuw draaien na tekstwijzigingen:
