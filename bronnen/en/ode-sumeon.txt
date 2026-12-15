@@ -1,0 +1,23 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Ode of Sumeón
+chapter:       
+heading:       Lóukas 2:29–32
+toon:          III.1
+pointering:    palmer
+transpose:     G
+
+29. Lord, now lettest |thou |thy |ser|vant
+   depart in peace, ac|cord|ing |to |thy =word:
+
+30. For mine eyes have seen |thy |sal|va|tion,
+
+31. Which thou hast prepared before the |face |of |all |peo=ple;
+
+32. A light to |ligh|ten |the |Gen=tiles,
+   and the glory of thy people |Is|ra|el.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the |throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.

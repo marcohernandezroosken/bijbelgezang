@@ -69,6 +69,8 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tekstkeuze button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
 .intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .intro p{margin:0 0 .7em;text-align:left}
+.intro details.meer summary{cursor:pointer;color:var(--accent);text-align:left;margin:0 0 .7em;list-style-position:inside}
+.intro details.meer summary:hover{text-decoration:underline}
 .toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
 .toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 .toplink a:hover{opacity:.7}
@@ -125,15 +127,18 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
     <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Sing</a><a href="bible/index.html">Read-aloud Bible</a></nav>
   </header>
   <div class="intro">
-    <p>Sing the Psalms from the Greek Septuagint, in Brenton’s English translation (1851), set to <i>Cantus Planus</i>.</p>
-    <p><i>Cantus Planus</i> is one of the oldest forms of singing in the church. It is easy to learn and helps the singer to
-    concentrate on God’s holy word. The melodies used here (from Palmer’s <i>Sarum Rite</i>) existed at least by AD 1000 and
+    <p>Sing the Psalms from the Greek Septuagint, in Brenton’s English translation (1851), and other biblical songs, set to
+    plainchant.</p>
+    <details class="meer"><summary>Read more</summary>
+    <p>Plainchant is one of the oldest forms of singing in the church. It is easy to learn and helps the singer to
+    concentrate on God’s holy Word. The melodies used here (from Palmer’s <i>Sarum Rite</i>) existed at least by AD 1000 and
     are probably older. The tradition of singing the Psalms and other biblical songs to a simple melody has its origin in the
     time of Christ and the early church.</p>
     <p>The Septuagint is a translation of the Old Testament from Hebrew into ancient Greek. It is the version of the Bible
     most used by Jesus, the apostles, the early church and the church fathers, among them Augustine.</p>
-    <p>In short, these chants offer the opportunity to meditate on the pure word of God in line with the church of all ages,
+    <p>In short, these chants offer the opportunity to meditate on the pure Word of God in line with the church of all ages,
     and so to worship Him.</p>
+    </details>
   </div>
 
   <h2>Psalms</h2>
@@ -290,6 +295,16 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <a class="cell" href="psalms/psalm150.html">150</a>
 <a class="cell" href="psalms/psalm151.html">151</a>
   </div>
+
+  <h2>Hymns and odes</h2>
+  <ul class="odes">
+<li><a href="psalms/zaligsprekingen.html"><span class="n">1</span><span class="t">The Beatitudes</span></a></li>
+<li><a href="psalms/ode-mariam.html"><span class="n">2</span><span class="t">Ode of Mariám</span></a></li>
+<li><a href="psalms/ode-zacharias.html"><span class="n">3</span><span class="t">Ode of Zacharías</span></a></li>
+<li><a href="psalms/ode-sumeon.html"><span class="n">4</span><span class="t">Ode of Sumeón</span></a></li>
+<li><a href="psalms/ode-filippenzen.html"><span class="n">5</span><span class="t">Confession from Philippians</span></a></li>
+<li><a href="psalms/ode-kolossenzen.html"><span class="n">6</span><span class="t">Confession from Colossians</span></a></li>
+  </ul>
   <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
 </div>
 </body>

@@ -101,6 +101,8 @@ def _knip(word, low, g):
             cuts.append(b + 2)
         elif cons[-2:] in SAMEN:
             cuts.append(c - 2) if len(cons) > 2 else cuts.append(b)
+        elif len(cons) >= 3 and cons[-2:] not in VAST + ("dl", "tl") and cons[-2:] not in SAMEN:
+            cuts.append(c - 1)                          # hand-maid-en, not han-dmaiden
         elif cons[-3:] in VAST and len(cons) > 3:
             cuts.append(c - 3)
         elif cons[-2:] in VAST and len(cons) > 2:

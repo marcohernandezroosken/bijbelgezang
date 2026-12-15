@@ -57,7 +57,11 @@ def tonen():
 
 
 def nl_toon(n):
-    p = os.path.join(ROOT, "bronnen", f"psalm{n}.txt")
+    return nl_toon_bestand(f"psalm{n}")
+
+
+def nl_toon_bestand(naam):
+    p = os.path.join(ROOT, "bronnen", f"{naam}.txt")
     if not os.path.exists(p):
         return None
     for line in open(p, encoding="utf-8"):
@@ -144,6 +148,9 @@ def vers(t, eerste=False):
     if len(words) < 2:
         return [t, None]
     i = splits(words, 9 if eerste else 4)          # vers 1: ruimte voor intonatie + mediatie
+    kort = sum(lgr(w) for w in words) <= 14
+    if kort and (i is None or kracht(words[i - 1]) < 1.4):
+        return halfregel(words), None               # kort vers zonder leesteken: één halfregel (Magnificat 46/47)
     if i is None:
         i = max(1, len(words) // 2)
     return halfregel(words[:i]), halfregel(words[i:])
@@ -184,6 +191,50 @@ def maak(n, verzen, mt, toon):
     return "\n".join(out) + "\n"
 
 
+# De oden op de Engelse site (Marco 15 dec.: "uit de brenton+kjv"): NT-oden uit de KJV (bronnen/engels/nt/),
+# de toon van de Nederlandse ode (psalmgewijs, zonder '-nl'). (slug, Engelse naam, deel, boek, hfst, eerste, laatste,
+# vers met de inleiding (psalmtitle) of None, Engelse plaats)
+ODEN = [
+    ("zaligsprekingen", "The Beatitudes", "nt", "matteus", 5, 3, 12, None, "Matthaíos 5:3–12"),
+    ("ode-mariam", "Ode of Mariám", "nt", "lucas", 1, 46, 55, None, "Lóukas 1:46–55"),
+    ("ode-zacharias", "Ode of Zacharías", "nt", "lucas", 1, 68, 79, 67, "Lóukas 1:68–79"),
+    ("ode-sumeon", "Ode of Sumeón", "nt", "lucas", 2, 29, 32, None, "Lóukas 2:29–32"),
+    ("ode-filippenzen", "Confession from Philippians", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
+    ("ode-kolossenzen", "Confession from Colossians", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
+]
+
+
+def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
+    verzen, titel = [], ""
+    for line in open(os.path.join(ROOT, "bronnen", "engels", deel, boek + ".txt"), encoding="utf-8"):
+        if "\t" not in line:
+            continue
+        ref, t = line.rstrip("\n").split("\t", 1)
+        c, v = ref.split(":")
+        if int(c) == h and v.isdigit() and v1 <= int(v) <= v2:
+            verzen.append((v, t.strip()))
+        if lead and int(c) == h and v == str(lead):
+            titel = t.strip()
+    m = re.match(r"^(And \w+ said,)\s+(.*)$", verzen[0][1])      # Luke 1:46 'And Mary said, My soul ...'
+    if m:
+        titel, verzen[0] = m.group(1), (verzen[0][0], m.group(2)[:1].upper() + m.group(2)[1:])
+    out = ["# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);",
+           "# niet met de hand bewerken", f"label:         {naam}", "chapter:       "]
+    if titel:
+        out.append(f"psalmtitle:    {titel}")
+    out += [f"heading:       {plaats}", f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
+    eerste = True
+    for v, t in verzen:
+        a, b = vers(t, eerste=eerste)
+        eerste = False
+        regels = a + (b or [])
+        out.append(f"{v}. " + regels[0])
+        out += ["   " + r for r in regels[1:]]
+        out.append("")
+    out += DOXO
+    return "\n".join(out) + "\n"
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     palmer.zet_taal("en")
@@ -199,10 +250,15 @@ def main():
         import psalmpoint as pp
         m, vs = pp.parse_file(path)
         for v in vs:
-            if v["number"] and v["number"][0].isdigit() and len(v["marked"]) % 2:
+            if v["number"] and v["number"][0].isdigit() and not v["marked"]:
                 print(f"let op: {os.path.basename(path)} vers {v['number']}: {len(v['marked'])} halfregels met noten")
+    for slug, naam, deel, boek, h, v1, v2, lead, plaats in ODEN:
+        toon = (nl_toon_bestand(slug) or "VIII.1").removesuffix("-nl")
+        path = os.path.join(OUT, f"{slug}.txt")
+        open(path, "w", encoding="utf-8").write(maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon))
+        palmer.herpointeer(path)
     palmer.zet_taal("nl")
-    print(f"gezet: bronnen/en/ ({len(ps)} psalmen, Brenton)")
+    print(f"gezet: bronnen/en/ ({len(ps)} psalmen, Brenton; {len(ODEN)} oden, KJV)")
 
 
 if __name__ == "__main__":

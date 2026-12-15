@@ -31,6 +31,7 @@ BRENTON_DIR = os.path.join(OUT, "brenton")         # ... met Nederlandse bedieni
 EN_DIR = os.path.join(OUT, "en")                   # de Engelse site (Marco 15 dec.)
 BRON_BRENTON = {"nl": "Tekst: Brentons Septuaginta (Londen, 1851; publiek domein); doxologie: King James Version.",
                 "en": "Text: Brenton’s Septuagint (London, 1851; public domain); doxology: King James Version."}
+BRON_KJV = {"nl": "Tekst: King James Version (publiek domein).", "en": "Text: King James Version (public domain)."}
 
 # Hymnes en oden (alles uit de Schrift), in bijbelse volgorde:
 # (nummer, naam, bestand)  ->  bronnen/<bestand>.txt  ->  docs/oden/<bestand>.html
@@ -88,6 +89,8 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tekstkeuze button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
 .intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .intro p{margin:0 0 .7em;text-align:left}
+.intro details.meer summary{cursor:pointer;color:var(--accent);text-align:left;margin:0 0 .7em;list-style-position:inside}
+.intro details.meer summary:hover{text-decoration:underline}
 .toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
 .toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 .toplink a:hover{opacity:.7}
@@ -206,6 +209,8 @@ def build():
         latex2bron.main([])
     except latex2bron.lb.TexFout as e:
         raise SystemExit(f"fout in de LaTeX: {e}")
+    import brenton_psalmen                    # de Engelse bronnen eerst: de Nederlandse pagina's linken ernaar
+    brenton_psalmen.main()
     os.makedirs(PSALM_DIR, exist_ok=True)
     os.makedirs(ODE_DIR, exist_ok=True)
     extra = sys.argv[1:]
@@ -249,11 +254,13 @@ def build():
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
                "home": ("../index.html", "Zingen"),
                "read": read.get(rel), "osmd": "../osmd.min.js"}
-        en_ps = isinstance(key, int) and os.path.exists(os.path.join(BRENTON_SRC, f"psalm{key}.txt"))
-        nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/psalm{key}.html" if en_ps else "../en/index.html", "nl")
+        en_stem = f"psalm{key}" if isinstance(key, int) else key
+        en_ps = os.path.exists(os.path.join(BRENTON_SRC, en_stem + ".txt"))
+        nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{en_stem}.html" if en_ps else "../en/index.html", "nl")
         if en_ps:
-            nav["tekst"] = [("nl", "Nederlands", f"psalm{key}.html", True),
-                            ("en", "English (Brenton)", f"../brenton/psalm{key}.html", False)]
+            nav["tekst"] = [("nl", "Nederlands", os.path.basename(rel), True),
+                            ("en", "English (Brenton)" if isinstance(key, int) else "English (KJV)",
+                             f"../brenton/{en_stem}.html", False)]
         src = os.path.join(SRC, (f"psalm{key}" if isinstance(key, int) else key) + ".txt")
         mel = melodieen(src, rel, meta, verses) if (meta["alternatief"] or meta["psalmgewijs"]
                                                      or meta["toon"]) else []
@@ -293,7 +300,7 @@ def build():
         available[key] = rel
         print("gezet:", rel)
 
-    brenton_nums = brenton(a, available)
+    brenton_nums, brenton_oden = brenton(a, available)
 
     if pdf_items:
         pdf_items.sort(key=lambda t: t[0])
@@ -316,7 +323,7 @@ def build():
     odes_src = [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES]
     lezer.build(os.path.join(OUT, "lezer"), odes_src, "nl", os.path.join(EN_DIR, "bible"), brenton_nums)
     lezer.build(os.path.join(EN_DIR, "bible"), odes_src, "en", None, brenton_nums)
-    write_index(available, brenton_nums)
+    write_index(available, brenton_nums, brenton_oden)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")
 
@@ -333,50 +340,57 @@ def build():
 
 
 def brenton(a, available):
-    """Brentons psalmen (Engels) als meezing-pagina's: docs/brenton/ (Nederlandse bediening, tekstkeuze bij Zingen)
-    en docs/en/psalms/ (de Engelse site). Bronnen: tools/brenton_psalmen.py -> bronnen/en/."""
+    """Brentons psalmen en de oden (KJV) in het Engels als meezing-pagina's: docs/brenton/ (Nederlandse bediening,
+    tekstkeuze bij Zingen) en docs/en/psalms/ (de Engelse site). Bronnen: tools/brenton_psalmen.py -> bronnen/en/.
+    -> (psalmnummers, {ode-slug: Engelse naam})"""
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     import brenton_psalmen
-    brenton_psalmen.main()
     with open(os.path.join(OUT, "osmd.min.js"), "w", encoding="utf-8") as f:
         f.write(pp.osmd_lib())
     paths = sorted(glob.glob(os.path.join(BRENTON_SRC, "psalm*.txt")), key=lambda p: psalm_number(p) or 0)
     nums = [psalm_number(p) for p in paths]
+    # (sleutel, bestandsnaam, Engelse naam, Nederlandse pagina, leesplaats in de lezer)
+    items = [(n, f"psalm{n}", f"Psalm {n}", available.get(n), f"psalmen-{n}.html") for n in nums]
+    oden = {}
+    for slug, naam, deel, boek, h, v1, v2, lead, plaats in brenton_psalmen.ODEN:
+        if os.path.exists(os.path.join(BRENTON_SRC, slug + ".txt")):
+            items.append((slug, slug, naam, available.get(slug), f"{boek}-{h}.html#v{v1}"))
+            oden[slug] = naam
     pp.zet_tekst_taal("en")
     try:
         for ui, d, osmd in (("nl", BRENTON_DIR, "../osmd.min.js"), ("en", os.path.join(EN_DIR, "psalms"), "../../osmd.min.js")):
             os.makedirs(d, exist_ok=True)
-            for k, (n, path) in enumerate(zip(nums, paths)):
-                meta, verses = pp.parse_file(path)
-                pr = nums[k - 1] if k else None
-                nx = nums[k + 1] if k + 1 < len(nums) else None
-                nl_has = n in available
-                nav = {"prev": (f"psalm{pr}.html", f"Psalm {pr}") if pr else None,
-                       "next": (f"psalm{nx}.html", f"Psalm {nx}") if nx else None,
-                       "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui], "keuze": None, "pt": None}
+            for k, (key, stem, naam, nl_rel, lees) in enumerate(items):
+                meta, verses = pp.parse_file(os.path.join(BRENTON_SRC, stem + ".txt"))
+                pr = items[k - 1] if k else None
+                nx = items[k + 1] if k + 1 < len(items) else None
+                nav = {"prev": (f"{pr[1]}.html", pr[2]) if pr else None,
+                       "next": (f"{nx[1]}.html", nx[2]) if nx else None,
+                       "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui] if isinstance(key, int) else BRON_KJV[ui],
+                       "keuze": None, "pt": None}
                 if ui == "nl":
                     nav["home"] = ("../index.html", "Zingen")
-                    nav["read"] = (f"../lezer/psalmen-{n}.html", "", "Luister in Voorleesbijbel")
-                    nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/psalm{n}.html", "nl")
-                    nav["tekst"] = ([("nl", "Nederlands", f"../{available[n]}", False)] if nl_has else []) + \
-                                   [("en", "English (Brenton)", f"psalm{n}.html", True)]
+                    nav["read"] = (f"../lezer/{lees}", "", "Luister in Voorleesbijbel")
+                    nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{stem}.html", "nl")
+                    nav["tekst"] = ([("nl", "Nederlands", f"../{nl_rel}", False)] if nl_rel else []) + \
+                                   [("en", "English (Brenton)" if isinstance(key, int) else "English (KJV)", f"{stem}.html", True)]
                 else:
                     nav["home"] = ("../index.html", "Sing")
-                    nav["read"] = (f"../bible/psalmen-{n}.html", "", "Listen in the Read-aloud Bible")
-                    nav["taalknop"] = pp.taal_knop(f"../../{available[n]}" if nl_has else f"../../brenton/psalm{n}.html",
-                                                   "#", "en")
-                pp.render_sing_html(meta, verses, os.path.join(d, f"psalm{n}.html"),
+                    nav["read"] = (f"../bible/{lees}", "", "Listen in the Read-aloud Bible")
+                    nav["taalknop"] = pp.taal_knop(f"../../{nl_rel}" if nl_rel else f"../../brenton/{stem}.html", "#", "en")
+                pp.render_sing_html(meta, verses, os.path.join(d, f"{stem}.html"),
                                     a.size, a.step, a.style, a.versegap, nav)
     finally:
         pp.zet_tekst_taal("nl")
-    print(f"gezet: brenton/ en en/psalms/ ({len(nums)} psalmen)")
-    return nums
+    print(f"gezet: brenton/ en en/psalms/ ({len(nums)} psalmen, {len(oden)} oden)")
+    return nums, oden
 
 
-def write_index(available, brenton_nums=()):
+def write_index(available, brenton_nums=(), brenton_oden=None):
     """De beginpagina = Zingen (Marco 15 dec.: twee onderdelen, Zingen en Voorleesbijbel), Nederlands en Engels.
     Nederlands: tekstkeuze Nederlands | English (Brenton) boven het rooster (bg_zingtekst)."""
     brenton_nums = set(brenton_nums)
+    brenton_oden = brenton_oden or {}
     cells = []
     for n in range(1, 152):                       # 151 psalmen
         nl = available.get(n)
@@ -392,7 +406,8 @@ def write_index(available, brenton_nums=()):
         inner = (f'<span class="n">{n}</span>'
                  f'<span class="t">{_html.escape(title)}</span>')
         if slug in available:
-            odes.append(f'<li><a href="{available[slug]}">{inner}</a></li>')
+            en = f' data-nl="{available[slug]}" data-en="brenton/{slug}.html"' if slug in brenton_oden else ''
+            odes.append(f'<li><a href="{available[slug]}"{en}>{inner}</a></li>')
         else:
             odes.append(f'<li class="off">{inner}</li>')
     odes_html = "\n".join(odes)
@@ -404,7 +419,8 @@ function zet(t){k.querySelectorAll('button').forEach(function(b){b.setAttribute(
 g.querySelectorAll('.cell').forEach(function(c){var h=c.getAttribute('data-'+t),n;
 if(h&&c.tagName!=='A'||!h&&c.tagName==='A'){n=document.createElement(h?'a':'span');
 for(var i=0;i<c.attributes.length;i++)n.setAttribute(c.attributes[i].name,c.attributes[i].value);n.textContent=c.textContent;c.replaceWith(n);c=n;}
-if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});}
+if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});
+document.querySelectorAll('.odes a[data-en]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-'+t));});}
 var t='nl';try{t=localStorage.getItem('bg_zingtekst')==='en'?'en':'nl';}catch(e){}zet(t);
 k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('bg_zingtekst',b.dataset.t);}catch(e){}zet(b.dataset.t);});})();</script>"""
     doc = f"""<!DOCTYPE html>
@@ -425,6 +441,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
   </header>
   <div class="intro">
     <p>Zing psalmen en bijbelse gezangen, vertaald uit de Griekse Septuaginta en gezet naar <i>Cantus Planus</i>.</p>
+    <details class="meer"><summary>Lees meer</summary>
     <p><i>Cantus Planus</i> is een van de oudste zangvormen in de kerk, die makkelijk te leren is en de zanger helpt zich te
     concentreren op Gods heilige Woord. De melodieën die hier gebruikt zijn (uit Palmers <i>Sarum Rite</i>) bestonden in ieder
     geval al in 1000 na Christus en zijn waarschijnlijk ouder. De traditie van het zingen van de psalmen en andere
@@ -433,6 +450,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
     Bijbel die door Jezus, de apostelen, de vroege kerk en de kerkvaders, waaronder Augustinus, het meest gebruikt werd.</p>
     <p>Kortom, deze gezangen bieden de mogelijkheid om in lijn met de kerk van alle eeuwen het pure Woord van God te
     overdenken en Hem zo te aanbidden.</p>
+    </details>
   </div>
 
   <h2>Psalmen</h2>
@@ -454,6 +472,8 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(doc)
     # de Engelse beginpagina
+    odes_en = "\n".join(f'<li><a href="psalms/{slug}.html"><span class="n">{k}</span><span class="t">{_html.escape(naam)}</span></a></li>'
+                         for k, (slug, naam) in enumerate(brenton_oden.items(), 1))
     cells = "\n".join(f'<a class="cell" href="psalms/psalm{n}.html">{n}</a>' if n in brenton_nums
                       else f'<span class="cell off">{n}</span>' for n in range(1, 152))
     doc = f"""<!DOCTYPE html>
@@ -473,21 +493,29 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
     <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Sing</a><a href="bible/index.html">Read-aloud Bible</a></nav>
   </header>
   <div class="intro">
-    <p>Sing the Psalms from the Greek Septuagint, in Brenton’s English translation (1851), set to <i>Cantus Planus</i>.</p>
-    <p><i>Cantus Planus</i> is one of the oldest forms of singing in the church. It is easy to learn and helps the singer to
-    concentrate on God’s holy word. The melodies used here (from Palmer’s <i>Sarum Rite</i>) existed at least by AD 1000 and
+    <p>Sing the Psalms from the Greek Septuagint, in Brenton’s English translation (1851), and other biblical songs, set to
+    plainchant.</p>
+    <details class="meer"><summary>Read more</summary>
+    <p>Plainchant is one of the oldest forms of singing in the church. It is easy to learn and helps the singer to
+    concentrate on God’s holy Word. The melodies used here (from Palmer’s <i>Sarum Rite</i>) existed at least by AD 1000 and
     are probably older. The tradition of singing the Psalms and other biblical songs to a simple melody has its origin in the
     time of Christ and the early church.</p>
     <p>The Septuagint is a translation of the Old Testament from Hebrew into ancient Greek. It is the version of the Bible
     most used by Jesus, the apostles, the early church and the church fathers, among them Augustine.</p>
-    <p>In short, these chants offer the opportunity to meditate on the pure word of God in line with the church of all ages,
+    <p>In short, these chants offer the opportunity to meditate on the pure Word of God in line with the church of all ages,
     and so to worship Him.</p>
+    </details>
   </div>
 
   <h2>Psalms</h2>
   <div class="grid">
 {cells}
   </div>
+
+  <h2>Hymns and odes</h2>
+  <ul class="odes">
+{odes_en}
+  </ul>
   {pp.site_footer(taal="en")}
 </div>
 </body>

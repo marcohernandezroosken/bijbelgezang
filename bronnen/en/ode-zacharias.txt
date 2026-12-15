@@ -1,0 +1,49 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Ode of Zacharías
+chapter:       
+psalmtitle:    And his father Zacharias was filled with the Holy Ghost, and prophesied, saying,
+heading:       Lóukas 1:68–79
+toon:          II.1
+pointering:    palmer
+transpose:     G
+
+68. Bless/ed be the Lord God of |Is|ra=el;
+   for he hath visited and redeemed |his |peo|ple,
+
+69. And hath raised up an horn of sal|va|tion
+   for us in the house of his |ser|vant |Da=vid;
+
+70. As he spake by the mouth of his holy |pro|phets,
+   which have been since the |world |be|gan:
+
+71. That we should be saved from our |e|ne=mies,
+   and from the hand of all |that |hate |us;
+
+72. To perform the mercy promised to our |fa|thers,
+   and to remember his holy |co|ve|nant;
+
+73. The oath which he sware to our father |A|bra=ham,
+
+74. That he would |grant |un|to =us,
+   that we being delivered out of the hand of our enemies might serve him wi|thout |fear,
+
+75. In holiness and righteousness be|fore |him,
+   all the days of |our |life.
+
+76. And thou, child, shalt be called the prophet of the |Hi|ghest:
+   for thou shalt go before the face of the Lord to prepare |his |ways;
+
+77. To give knowledge of sal|va|tion |un=to
+   his people by the remission of |their |sins,
+
+78. Through the tender mercy |of |our |God;
+   whereby the dayspring from on high hath visited |us,
+
+79. To give light to them that sit in darkness and in the |sha|dow |of =death,
+   to guide our feet into the way of |peace.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth upon the |throne,
+   and |un|to |the =Lamb
+   for ever and ever. |A|men.
