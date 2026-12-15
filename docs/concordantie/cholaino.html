@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>χωλαίνω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>χωλαίνω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 3</span><span><span class="l-nl" lang="nl">psalm 17: vers 46 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 46 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (χωλαίνω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat χωλαίνω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt χωλαίνω niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (χωλαίνω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders χωλαίνω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). χωλαίνω does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Letterlijk mank worden</span><span class="l-en" lang="en">A. Literally becoming lame</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>mank worden · kreupel worden · verlamd raken</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>become lame · be crippled · be lamed</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 4:4</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 4:4</span></strong> <span class="gr">καὶ τῷ Ιωναθαν υἱῷ Σαουλ υἱὸς πεπληγὼς τοὺς πόδας υἱὸς ἐτῶν πέντε οὗτος ἐν τῷ ἐλθεῖν τὴν ἀγγελίαν Σαουλ καὶ Ιωναθαν τοῦ υἱοῦ αὐτοῦ ἐξ Ιεζραελ καὶ ἦρεν αὐτὸν ἡ τιθηνὸς αὐτοῦ καὶ ἔφυγεν καὶ ἐγένετο ἐν τῷ σπεύδειν αὐτὴν καὶ ἀναχωρεῖν καὶ ἔπεσεν καὶ <strong>ἐχωλάνθη</strong> καὶ ὄνομα αὐτῷ Μεμφιβοσθε</span><span class="en">And Jonathan Saul's son had a son lame of his feet, five years old, and he was in the way when the news of Saul and Jonathan his son came from Jezrael, and his nurse took him up, and fled; and it came to pass as he hasted and retreated, that he fell, and was <u>lamed</u>. And his name was Memphibosthe.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Figuurlijk hinken of wankelen: op twee gedachten hinken, vijanden die uit hun burchten wankelen</span><span class="l-en" lang="en">B. Figurative limping or faltering: halting between two opinions, enemies tottering from their strongholds</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>hinken · wankelen · strompelen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>halt · falter · stagger</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 18:21</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 18:21</span></strong> <span class="gr">καὶ προσήγαγεν Ηλιου πρὸς πάντας καὶ εἶπεν αὐτοῖς Ηλιου ἕως πότε ὑμεῖς <strong>χωλανεῖτε</strong> ἐπ᾿ ἀμφοτέραις ταῖς ἰγνύαις εἰ ἔστιν κύριος ὁ θεός πορεύεσθε ὀπίσω αὐτοῦ εἰ δὲ ὁ Βααλ αὐτός πορεύεσθε ὀπίσω αὐτοῦ καὶ οὐκ ἀπεκρίθη ὁ λαὸς λόγον</span><span class="en">And Eliu drew near to them all: and Eliu said to them, How long wilt ye <u>halt</u> on both feet? if the Lord be God, follow him; but if Baal, follow him. And the people answered not a word.</span></li>
+<li><strong>Ps 17:46</strong> <span class="gr">υἱοὶ ἀλλότριοι ἐπαλαιώθησαν καὶ <strong>ἐχώλαναν</strong> ἀπὸ τῶν τρίβων αὐτῶν</span><span class="en">The strange children waxed old, and fell away from their paths through <u>lameness</u>.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>χωλαίνω, fut. -ανῶ LXX 3 Ki. 18.21: aor. ἐχώλανα ib. Ps. 17(18).46: — to be or go lame, Pl. Lg. 795b, Hp.Mi. 374c, POxy. 465.39 (ii A.D.), etc. II. trans., make lame, Sch.T Il. 8.402: — Pass., ἐχωλάνθη LXX 2 Ki. 4.4.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>
