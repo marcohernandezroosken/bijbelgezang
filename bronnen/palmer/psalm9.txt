@@ -1,4 +1,4 @@
-# controle: dadb96c16802e875
+# controle: 36894cb1ccae07c8
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
@@ -93,7 +93,7 @@ transpose:     G
    onder zijn tong zijn |moei|te =en |zwoe|gen.
 
 29. Hij zit in de hinderlaag met de rijken, † om de onschuldige te doden op ver|bor|gen |plaat|sen;
-   zijn ogen aanschou|wen |de |po=ve|re.
+   zijn ogen aan|schou|wen =de |po=ve|re.
 
 30. Hij legt een hinderlaag in het verborgene als een leeuw |in |zijn |hol;
    hij legt een hinderlaag om de arme te vangen: † om de arme te vangen wanneer |hij |hem |weg|sleept.

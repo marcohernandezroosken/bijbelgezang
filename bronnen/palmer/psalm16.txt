@@ -1,4 +1,4 @@
-# controle: 0df6fc2a8e7d18d7
+# controle: e7baec6f60231ff7
 # GEGENEREERD uit tekst/psalmen/psalm016.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm016.md, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
@@ -15,7 +15,7 @@ transpose:     G
    dat niet uit bedrieglijke |lip|pen |komt.
 
 2. O, dat Mijn oordeel zou voortkomen |van |Uw |aan=ge|zicht!
-   Laten Mijn ogen op|recht|heid |aan=schou|wen.
+   Laten Mijn ogen op|recht|heid =aan|schou|wen.
 
 3. U beproefde Mijn hart: ’s |nachts |on=der|zocht =U |Mij;
    U beproefde Mij met vuur en vond in Mij |geen |on=recht|vaar=dig|heid,
@@ -35,7 +35,7 @@ transpose:     G
 8. Bewaak Mij als de pupil |van |het |oog;
    verschuil Mij in de schuilplaats |van |Uw |vleu|gels,
 
-9. voor het aangezicht van de oneerbiedigen die Mij |el|len=de |aan|doen;
+9. voor het aangezicht van de oneerbiedigen die Mij el|len|de |aan|doen;
    Mijn vijanden hebben Mijn |ziel |om|vat.
 
 10. Zij hebben zich om|slo|ten |in |vet;
@@ -57,7 +57,7 @@ transpose:     G
    en de overblijfselen hebben zij afgestaan aan hun |pas|ge|bo=re|nen.
 
 15. Maar Ik zal Uw aangezicht aanschouwen |met |recht|vaar=dig|heid;
-   Ik zal verzadigd zijn met het aanschouwen van |Uw |glo|rie.
+   Ik zal verzadigd zijn met het aanschouwen |van |Uw |glo|rie.
 
 Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
    zij de zegen |en |de |eer

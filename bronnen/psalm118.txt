@@ -1,4 +1,4 @@
-# controle: 686beacd936ad4f6
+# controle: 3504e5fde430e1eb
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -10,7 +10,7 @@ transpose:     G
 
 ~ 1 Alf
 1. Ge/luk/zalig zijn de onbe|vlek|ten |van |weg,
-   die voortgaan in de wet |van |de |Heer.
+   die voortgaan in de |wet |van |de =Heer.
 
 2. Gelukzalig zijn zij, die Zijn getuigenissen |na|speu|ren;
    met heel hun hart zullen zij |Hem |zoe|ken.
@@ -25,12 +25,12 @@ transpose:     G
    om Uw inzettingen in acht te |ne|men!
 
 6. Dan zou Ik |nooit |be|schaamd |wor=den,
-   terwijl Ik al Uw geboden |aan|schouw.
+   terwijl Ik al Uw ge|bo|den |aan=schouw.
 
 7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
    wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.
 
-8. Uw inzettingen zal Ik |in |acht |ne|men;
+8. Uw inzettingen zal Ik in |acht |ne|men;
    verlaat Mij toch niet ten |ui|ter|ste!
 ~ 2 Beth
 
@@ -63,7 +63,7 @@ transpose:     G
    Ik zal leven en Uw woorden in |acht |ne|men.
 
 18. Ont|slui|er |Mijn |o=gen,
-   en Ik zal Uw wonderen waarnemen |in |Uw |wet.
+   en Ik zal Uw wonderen waarnemen in |Uw |wet.
 
 19. Een bijwoner ben |Ik |op |het |land;
    verberg Uw geboden |niet |voor |Mij.
@@ -71,19 +71,19 @@ transpose:     G
 20. Mijn ziel heeft er|naar |ver|langd
    om Uw oordelen altijd te be|ge|ren.
 
-21. U heeft de hoogmoe|di|gen |be|straft;
+21. U heeft de hoog|moe|di|gen |be=straft;
    vervloekt zijn zij die afwijken van Uw ge|bo|den.
 
 22. Neem schande en minachting |van |Mij |weg,
    omdat Ik Uw getuigenissen ge|zocht |heb.
 
 23. Ja, want oversten hebben gezeten en kwaad over |Mij |ge|spro|ken,
-   maar Uw slaaf heeft een genoegen |in |Uw |wet.
+   maar Uw slaaf heeft een genoegen in |Uw |wet.
 
 24. Ja, want Uw getuigenissen zijn |Mijn |toe|wij|ding,
    en Uw inzettingen |Mijn |raad.
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
-   en de glo|rie |en |de |kracht
+   en de |glo|rie |en |de =kracht
    tot in de eeuwen van de eeuwen. |A|men!

@@ -1,4 +1,4 @@
-# controle: 95a578ad9a975a00
+# controle: ec33e57ea93049f8
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -8,7 +8,7 @@ toon:          III.5
 pointering:    palmer
 transpose:     G
 
-2. De he/melen vermelden de glo|rie |van |God;
+2. De he/melen vermelden de |glo|rie |van |God;
    en de standvastigheid verkondigt het werk van |Zijn |han|den.
 
 3. Dag na dag |stort |woor|den |uit;
@@ -34,7 +34,7 @@ transpose:     G
 9. de inzettingen van de Heer zijn oprecht, het hart |vro|lijk |ma|ken=de;
    het gebod van de Heer is stralend, verlichtende de |o|gen;
 
-10. de vreze van de Heer is zuiver, blijvende tot in de eeuwigheid van |de |eeu|wig|heid;
+10. de vreze van de Heer is zuiver, blijvende tot in de eeuwigheid van de |eeu|wig|heid;
    de oordelen van de Heer zijn waarachtig, volkomen ge|recht|vaar|digd;
 
 11. begeerlijker dan goud en |e|del|ste|nen,
@@ -50,11 +50,11 @@ transpose:     G
    zodat die niet heersen |o|ver |Mij.
    Dan zal Ik onbevlekt zijn, en gereinigd van |gro|te |zon|den,
 
-15. en dan zullen de orakelen van Mijn mond en de toewijding |van |Mijn |hart
+15. en dan zullen de orakelen van Mijn mond en de toewijding van |Mijn |hart
    voortdurend behaaglijk zijn voor |Uw |aan|ge|zicht,
    o Heer, Mijn Helper en Mijn |Los|ko|per!
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
-   en de glo|rie |en |de |kracht
+   en de |glo|rie |en |de =kracht
    tot in de eeuwen van de eeuwen. |A|men!

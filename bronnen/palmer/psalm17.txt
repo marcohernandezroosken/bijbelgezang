@@ -1,4 +1,4 @@
-# controle: 286986c50d535984
+# controle: 377cd0e3a4f274fb
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -22,7 +22,7 @@ transpose:     G
    en bergstromen van wetteloosheid ver|ont|rust|ten |Mij;
 
 6. barensnoden van Hades omsingel|den |Mij;
-   strikken van de dood |ach|ter|haal|den =Mij,
+   strikken van de |dood |ach=ter|haal|den =Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
    en Ik riep uit |tot |Mijn |God.

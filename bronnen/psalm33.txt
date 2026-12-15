@@ -1,4 +1,4 @@
-# controle: 74d87e09ea711ca9
+# controle: cdfc67e54ad15551
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -10,7 +10,7 @@ pointering:    palmer
 transpose:     G
 
 2. Ik zal de Heer altijd |ze|ge=nen;
-   Zijn lof zal voortdurend |in |Mijn |mond |zijn.
+   Zijn lof zal voortdurend in |Mijn |mond |zijn.
 
 3. Mijn ziel zal zich beroemen in de |Heer;
    laat de zachtmoedigen het horen en |vro|lijk |zijn!
@@ -53,10 +53,10 @@ transpose:     G
    zoek de vrede, en |jaag |haar |na.
 
 16. De ogen van de Heer zijn op de recht|vaar|di=gen,
-   en Zijn oren |tot |hun |ge|bed.
+   en Zijn oren tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
-   om hun gedachtenis van het land |uit |te |roei|en.
+   om hun gedachtenis van het |land |uit |te |roei=en.
 
 18. De rechtvaardigen riepen uit, en de Heer luisterde naar |hen,
    en verloste hen uit al hun ver|druk|kin|gen.

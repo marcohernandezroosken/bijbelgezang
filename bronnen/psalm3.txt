@@ -1,4 +1,4 @@
-# controle: fb0e417d841dc019
+# controle: d802f04cafb02520
 # GEGENEREERD uit tekst/psalmen/psalm003.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm003.md, niet dit bestand
 label:         Psalm
 chapter:       3
@@ -37,5 +37,5 @@ transpose:     G
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
-   en de glo|rie |en |de |kracht
+   en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

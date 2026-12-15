@@ -1,4 +1,4 @@
-# controle: bc3a64cb8bcbab89
+# controle: 492d38ae518fc605
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
@@ -56,7 +56,7 @@ transpose:     G
 
 14. De Heer is een Kracht voor degenen die Hem vrezen, †
    en Zijn Naam is voor degenen die Hem |vre|zen,
-   en Zijn testament, om hen die bekend |te |ma|ken.
+   en Zijn testament, om hen die be|kend |te |ma=ken.
 
 15. Mijn ogen zijn voortdurend op de |Heer,
    omdat Hij Mijn voeten uit de valstrik |zal |trek|ken.

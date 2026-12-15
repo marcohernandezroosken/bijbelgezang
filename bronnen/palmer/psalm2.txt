@@ -1,4 +1,4 @@
-# controle: bf734c9d0c075e79
+# controle: f034c39be213ed43
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -41,7 +41,7 @@ transpose:     G
    laat u tuchtigen, allen die het |land |oor|de=len.
 
 11. Dien de |Heer |met |vre|ze,
-   en verheug u met |be|ving.
+   en verheug u |met |be|ving.
 
 12. Grijp de tucht aan, zodat de |Heer |niet |toor|nig =wordt,
    en u allen vergaan van de rechtvaardige weg, † wanneer Zijn woede weldra |ont|brandt.

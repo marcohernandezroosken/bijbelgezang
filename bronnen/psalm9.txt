@@ -1,4 +1,4 @@
-# controle: 421bee578a586ba7
+# controle: 67cfca10bd2274ad
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
@@ -9,7 +9,7 @@ alternatief:   I.4
 pointering:    palmer
 transpose:     G
 
-2. Ik zal U openlijk belijden, o Heer, |met |heel |Mijn |hart;
+2. Ik zal U openlijk belijden, o Heer, met |heel |Mijn |hart;
    Ik zal al Uw |won|de|ren |ver=mel=den.
 
 3. Ik zal vrolijk zijn en Mij ver|heu|gen |in |U;
@@ -22,25 +22,25 @@ transpose:     G
    U zat op de troon, o U die recht|vaar|dig |oor|deelt.
 
 6. U bestrafte de natiën en de oneer|bie|di|ge |ver=ging;
-   hun naam is uitgewist tot in eeuwigheid, † ja, tot in de eeuwigheid van |de |eeu|wig|heid.
+   hun naam is uitgewist tot in eeuwigheid, † ja, tot in de eeuwigheid van de |eeu|wig|heid.
 
 7. De zwaarden van de vijanden hebben ten |ein|de |toe |ge=faald,
    en U heeft steden afgebroken; † hun gedachtenis is ver|nie|tigd |met |ge=raas.
 
 8. En de Heer zal tot in |eeu|wig|heid |blij=ven;
-   Hij heeft Zijn troon bereid |voor |het |oor|deel,
+   Hij heeft Zijn troon be|reid |voor |het |oor=deel,
 
 9. en Hij zal het rijk oordelen met recht|vaar|dig|heid;
    Hij zal de volken oordelen |met |op|recht|heid.
 
-10. En de Heer is een toevlucht geworden voor |de |po|ve|re,
+10. En de Heer is een toevlucht geworden voor de |po|ve|re,
    een Helper op de geschikte tijd, |in |ver|druk|king.
 
 11. En laat wie Uw Naam kennen |op |U |ho|pen,
    want U heeft hen niet verlaten, die U |zoe|ken, |o |Heer.
 
-12. Psalmzing voor de Heer, Die |in |Si|on |woont;
-   verkondig Zijn handelen onder |de |na|ti|ën,
+12. Psalmzing voor de Heer, Die in |Si|on |woont;
+   verkondig Zijn handelen onder de |na|ti|ën,
 
 13. omdat Hij hen gedacht, hun |bloed |wre|ken|de;
    Hij vergat het geroep van de |po|ve|ren |niet.
@@ -80,7 +80,7 @@ transpose:     G
 24. Want de zondaar roemt in de be|geer|tes |van |zijn =ziel,
    en wie onrecht pleegt, |ze|gent |zich|zelf.
 
-25. De zondaar heeft |de |Heer |ge|tergd:
+25. De zondaar heeft de |Heer |ge|tergd:
    “Hij zal niet wreken naar de volheid van Zijn toorn”; † God is niet tegen|o|ver |hem.
 
 26. Zijn wegen zijn |al|tijd |ont|hei=ligd;
@@ -93,18 +93,18 @@ transpose:     G
    onder zijn tong zijn |moei|te |en |zwoe=gen.
 
 29. Hij zit in de hinderlaag met de rijken, † om de onschuldige te doden op ver|bor|gen |plaat|sen;
-   zijn ogen aanschouwen |de |po|ve|re.
+   zijn ogen aanschouwen de |po|ve|re.
 
 30. Hij legt een hinderlaag in het verborgene als een |leeuw |in |zijn |hol;
    hij legt een hinderlaag om de arme te vangen: † om de arme te vangen wanneer |hij |hem |weg|sleept.
 
 31. In zijn eigen valstrik zal Hij hem ver|ne|de|ren;
-   hij zal buigen en vallen terwijl hij heerst over |de |po|ve|re.
+   hij zal buigen en vallen terwijl hij heerst over de |po|ve|re.
 
 32. Hij heeft in |zijn |hart |ge|zegd:
    “God is |het |ver|ge|ten;
    Hij heeft Zijn aangezicht |af|ge|wend,
-   zodat Hij |het |nooit |zou |zien.”
+   zodat Hij het |nooit |zou |zien.”
 
 33. Sta op, o Heer God, laat Uw hand opge|he|ven |wor|den;
    vergeet de |po|ve|ren |niet!
@@ -120,10 +120,10 @@ transpose:     G
 36. Verbrijzel de arm van de zondaar |en |de |bo|ze!
    Zijn zonde zal gewroken worden, † en hij zal daarom nooit meer ge|von|den |wor|den.
 
-37. De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid van |de |eeu|wig|heid;
+37. De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid van de |eeu|wig|heid;
    U allen zullen vergaan van Zijn land, |o |na|ti|ën!
 
-38. De Heer heeft geluisterd naar de begeerte van |de |po|ve|ren;
+38. De Heer heeft geluisterd naar de begeerte van de |po|ve|ren;
    Zijn oor was geneigd tot de bereidheid |van |hun |har|ten,
 
 39. om te oordelen voor de wees en de |ne|de|ri|ge,
@@ -131,5 +131,5 @@ transpose:     G
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
-   en de glo|rie |en |de |kracht
+   en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

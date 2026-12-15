@@ -1,4 +1,4 @@
-# controle: de552c806c6407f9
+# controle: 60711efcaf271979
 # GEGENEREERD uit tekst/psalmen/psalm094.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm094.md, niet dit bestand
 label:         Psalm
 chapter:       94 (95)
@@ -15,7 +15,7 @@ transpose:     G
 2. Laat ons naderen tot Zijn aangezicht met openlijke be|lij|de|nis,
    en laat ons met psalmen voor Hem |ju|be|len,
 
-3. want de Heer is |een |gro|te |God,
+3. want de Heer is een |gro|te |God,
    en een grote Koning boven alle |go|den,
 
 4. want in Zijn hand zijn de |ein|den |van |het =land;
@@ -34,7 +34,7 @@ transpose:     G
 8. Verhard uw harten niet zoals |in |de |op|stand,
    op de dag van de be|proe|ving,
 
-9. waarin uw vaders Mij op |de |proef |stel|den;
+9. waarin uw vaders Mij op de |proef |stel|den;
    zij beproefden Mij en zij zagen Mijn werken, veertig |jaar |lang.
 
 10. Ik was mishaagd over die generatie en zei:
@@ -46,5 +46,5 @@ transpose:     G
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
-   en de glo|rie |en |de |kracht
+   en de |glo|rie |en |de =kracht
    tot in de eeuwen van de eeuwen. |A|men!

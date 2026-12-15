@@ -1,4 +1,4 @@
-# controle: e4727891b5af3abf
+# controle: 90e9a93452fafa70
 # GEGENEREERD uit tekst/psalmen/psalm015.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm015.md, niet dit bestand
 label:         Psalm
 chapter:       15 (16)
@@ -22,7 +22,7 @@ transpose:     G
    Ik zal volstrekt niet bijeenkomen in hun synagogen van |bloed,
    noch zal Ik ooit hun namen gedenken |met |Mijn |lip|pen!
 
-5. De Heer is het deel van Mijn erfenis en van Mijn be|ker;
+5. De Heer is het deel van Mijn erfenis en van Mijn |be|ker;
    U bent degene die Mijn erfenis |aan |Mij |her|stelt.
 
 6. De koorden zijn voor Mij op de meest voortreffelijke plaatsen ge|val|len;
@@ -31,7 +31,7 @@ transpose:     G
 7. Ik zal de Heer zegenen, Die Mij verstandig |maakt;
    ja, zelfs tot in de nacht onderwijzen |Mij |Mijn |nie|ren.
 
-8. Het aangezicht van de Heer is voortdurend |voor |Mij,
+8. Het aangezicht van de Heer is voortdurend voor |Mij,
    want Hij is aan Mijn rechterhand, zodat Ik niet tot wankelen ge|bracht |zou |wor|den.
 
 9. Daarom is Mijn hart vrolijk geweest en heeft Mijn tong zich ver|heugd;

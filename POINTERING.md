@@ -336,6 +336,14 @@ eigen `|` in `tekst/` (§ 12) gaat voor. In de versimpelde pointing staan de kle
 en PDF), en in de notenbalk staat het accentstreepje alleen op de eerste noot (bij formules met een
 accent). Palmers pointing blijft ongewijzigd.
 
+**Bijgesteld 15 dec. (Marco: in psalm 16 en de doxologie werden goede klemtonen gemist):** een
+lidwoord, voorzetsel of voegwoord onder de eerste noot kost nu 1,7 (`KOST_HEEL_ZWAK`; *voor* en *na*
+horen er nu ook bij), zodat een echte klemtoon met één noot erbij of weg wint: `Neig Uw |oor tot Mijn
+gebed`, `wees hen voor en |werp hen neer`, `verzadigd met |kinderen`, `voor de |povere`. Een voornaamwoord
+blijft 0,5 (`die |Mijn hoofd opheft`). Twee noten erbij kost 3,4 (was 3,2), zodat `tienduizenden |van het
+volk` niet `tien|DUIzenden van =het =volk` wordt. Klemtonen erbij in tools/klemtoon.txt: GLO-rie,
+pu-PIL, el-LEN-de, aan-SCHOU-wen, BE-ker, BE-ving, hoog-MOE-dig en andere.
+
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
 `<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |

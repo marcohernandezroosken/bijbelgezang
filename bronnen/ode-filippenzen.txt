@@ -1,4 +1,4 @@
-# controle: 0d3e410103650e1d
+# controle: 0077f04557c135dd
 # GEGENEREERD uit tekst/filippenzen.md door tools/latex2bron.py; bewerk tekst/filippenzen.md, niet dit bestand
 label:         Belijdenis uit Filippenzen
 chapter:       
@@ -8,7 +8,7 @@ toon:          VII.1
 pointering:    palmer
 transpose:     G
 
-6. Hij, Die in de gestaltenis |van |God |zijn|de,
+6. Hij, Die in de gestaltenis van |God |zijn|de,
    het niet beschouwd heeft als iets om vast te grijpen, om aan God ge|lijk |te |zijn,
 
 7. maar Zichzelf heeft ontledigd, † de gestaltenis van een slaaf |aan|ne|men|de,
@@ -28,5 +28,5 @@ transpose:     G
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
-   en de glo|rie |en |de |kracht
+   en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

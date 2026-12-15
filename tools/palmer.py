@@ -236,11 +236,14 @@ STIJL = "versimpeld"
 # 'de |Heer', niet '|de |Heer'. Maar (feedback 18.22): niet herhalen is belangrijker dan de perfecte
 # klemtoon: '|Er |is |geen |God', '|geen |vre|ze |was'; en de formule begint niet vóór een leesteken
 # ('ge|zegd: Er is geen God' niet).
-KOST_VERSIMPELD = {0: 0.0, -1: 1.2, 1: 1.6, -2: 3.2}  # verschuiving t.o.v. precies passend
+KOST_VERSIMPELD = {0: 0.0, -1: 1.2, 1: 1.6, -2: 3.4}  # -2: 3,2 -> 3,4 (15 dec., bij KOST_HEEL_ZWAK 1,7)  # verschuiving t.o.v. precies passend
 KOST_EERSTE_NOOT = {"klem": 0.0, "zwak": 0.5, "neven": 1.2, "eind": 3.5, "midden": 3.5,
                     "voorvoegsel": 5.0}
-HEEL_ZWAK = set("""de het een en of van te in op aan met tot om uit bij door naar""".split())
-KOST_HEEL_ZWAK = 1.0                                    # lidwoord, voorzetsel, voegwoord
+HEEL_ZWAK = set("""de het een en of van te in op aan met tot om uit bij door naar voor na""".split())
+KOST_HEEL_ZWAK = 1.7                                    # lidwoord, voorzetsel, voegwoord
+# (Marco 15 dec., psalm 16: 'Neig Uw oor |tot Mijn gebed', 'wees hen voor |en werp hen neer' missen de
+# klemtoon; een echte klemtoon met één noot erbij (1,2) of weg (1,6) gaat nu vóór een lidwoord,
+# voorzetsel of voegwoord. Een voornaamwoord (|Mij, |Mijn) blijft 0,5, zoals Marco 13 dec. 21.55 koos.)
 KOST_HEEL_ZWAK_KORT = 2.0                               # ... bij een formule van 1-2 noten: 'de |Heer'
 # (Marco 13 dec. 21.55: liever de eerste noot op een onbelangrijk woord dan een noot erbij of weg,
 # 'tegen |Mij opstellen', 'die |Mijn hoofd opheft'; maar niet op een onbeklemtoonde lettergreep van

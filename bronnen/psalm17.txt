@@ -1,4 +1,4 @@
-# controle: 1efc90b6d22e71e6
+# controle: 75a342a1438dbe75
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -22,12 +22,12 @@ transpose:     G
    en bergstromen van wetteloosheid ver|ont|rust|ten |Mij;
 
 6. barensnoden van Hades omsingelden |Mij;
-   strikken van de dood |ach|ter|haal|den =Mij,
+   strikken van de dood achter|haal|den |Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
-   en Ik riep |uit |tot |Mijn |God.
+   en Ik |riep |uit |tot |Mijn =God.
    Hij luisterde naar Mijn stem vanuit Zijn heilig |hei|lig=dom,
-   en Mijn uitroep voor Hem drong tot |in |Zijn |o|ren,
+   en Mijn uitroep voor Hem drong tot in |Zijn |o|ren,
 
 8. en het land wankelde en begon te beven,
    en de fundamenten van bergen werden verontrust en |wan|kel=den
@@ -64,7 +64,7 @@ transpose:     G
    Hij nam Mij tot Zich uit vele |wa|te|ren.
 
 18. Hij verloste Mij van Mijn machtige |vij|an=den,
-   en van degenen die Mij haatten, omdat zij te standvastig |voor |Mij |wa|ren.
+   en van degenen die Mij haatten, omdat zij te standvastig voor |Mij |wa|ren.
 
 19. Zij achterhaalden Mij op de dag van Mijn mishan|de|ling,
    en de |Heer |werd |Mijn |Steun,
@@ -78,16 +78,16 @@ transpose:     G
    ja, naar de reinheid van Mijn handen ver|gold |Hij |Mij,
 
 22. want Ik heb de wegen van de Heer be|waakt,
-   en Ik ben niet oneerbiedig afgeweken |van |Mijn |God;
+   en Ik ben niet oneerbiedig afge|we|ken |van |Mijn =God;
 
-23. want al Zijn oordelen zijn |voor |Mij,
+23. want al Zijn oordelen zijn voor |Mij,
    en Zijn inzettingen heb Ik niet ver van |Mij |ver|wij|derd.
 
 24. En Ik zal onbevlekt zijn bij |Hem,
    en zal Mij behoeden voor Mijn |wet|te|loos|heid.
 
 25. En de Heer zal Mij vergelden naar Mijn recht|vaar|dig=heid,
-   en naar de reinheid van Mijn handen |voor |Zijn |o|gen.
+   en naar de reinheid van Mijn handen voor |Zijn |o|gen.
 
 26. Tegen de vromen zal Ik |vroom |zijn,
    en tegen de schuldelozen zal Ik |schul|de|loos |zijn;
@@ -106,7 +106,7 @@ transpose:     G
 
 31. Wat Mijn God betreft: Zijn weg is onbevlekt;
    de orakelen van de Heer zijn beproefd met |vuur;
-   Hij is een Verdediger van allen die |op |Hem |ho|pen.
+   Hij is een Verdediger van allen die op |Hem |ho|pen.
 
 32. Want wie is God behalve de |Heer?
    En wie is God be|hal|ve |on|ze =God?
@@ -132,7 +132,7 @@ transpose:     G
 38. Ik zal Mijn vijanden achtervolgen en |in|ha=len,
    en Ik zal niet terugkeren tot Ik |hen |ver|teerd |heb.
 
-39. Ik zal hen verdrijven † en zij zullen volstrekt niet staand blijven |voor |Mij;
+39. Ik zal hen verdrijven † en zij zullen volstrekt niet staand blijven voor |Mij;
    zij zullen aan Mijn |voe|ten |val|len.
 
 40. En U heeft Mij omgord met macht voor de |strijd;

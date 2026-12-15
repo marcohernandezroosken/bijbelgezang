@@ -1,4 +1,4 @@
-# controle: 9f14becc8223d606
+# controle: 7ffb5dd0e136562a
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -8,7 +8,7 @@ toon:          III.5
 pointering:    palmer
 transpose:     G
 
-2. De he/melen vermelden de glo|rie |van |God;
+2. De he/melen vermelden de |glo|rie |van |God;
    en de standvastigheid verkondigt het werk van |Zijn |han|den.
 
 3. Dag na |dag |stort |woor|den =uit;

@@ -1,4 +1,4 @@
-# controle: ebdf17d31f8c2997
+# controle: 86c9c70c78f213f2
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -26,7 +26,7 @@ transpose:     G
    en in Zijn woede zal Hij hen veront|rus|ten:
 
 6. “Ik echter ben door Hem aangesteld tot Koning op Sion, Zijn |hei|li|ge |berg,
-   verkondigende het besluit |van |de |Heer:
+   verkondigende het be|sluit |van |de =Heer:
 
 7. de Heer heeft |tot |Mij |ge|zegd:
    ‘U bent Mijn Zoon; vandaag heb Ik U |voort|ge|bracht.
@@ -41,7 +41,7 @@ transpose:     G
    laat u tuchtigen, allen die het land |oor|de|len.
 
 11. Dien de |Heer |met |vre|ze,
-   en verheug u |met |be|ving.
+   en verheug u met |be|ving.
 
 12. Grijp de tucht aan, zodat de Heer |niet |toor|nig |wordt,
    en u allen vergaan van de rechtvaardige weg, † wanneer Zijn woede |wel|dra |ont=brandt.
@@ -50,5 +50,5 @@ transpose:     G
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen |en |de |eer
-   en de glo|rie |en |de |kracht
+   en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A=men!

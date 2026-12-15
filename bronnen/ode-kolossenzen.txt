@@ -1,4 +1,4 @@
-# controle: 4873ab4ab9ac5582
+# controle: ad2b75be274eca9a
 # GEGENEREERD uit tekst/kolossenzen.md door tools/latex2bron.py; bewerk tekst/kolossenzen.md, niet dit bestand
 label:         Belijdenis uit Kolossenzen
 chapter:       
@@ -26,9 +26,9 @@ transpose:     G
 
 19. omdat het de Volheid behaagde om in Hem te |wo|nen,
 
-20. en door Hem alles met Zichzelf |te |ver|zoe|nen,
+20. en door Hem alles met Zich|zelf |te |ver|zoe=nen,
    vrede makende door het bloed van Zijn kruis, door |Hem,
-   hetzij wezens op het land, hetzij |in |de |he|mel.
+   hetzij wezens op het land, het|zij |in |de |he=mel.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer

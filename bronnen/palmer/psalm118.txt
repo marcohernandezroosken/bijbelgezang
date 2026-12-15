@@ -1,4 +1,4 @@
-# controle: 93a59f53f8ee6b03
+# controle: 2468f33fc4f9f94f
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -25,7 +25,7 @@ transpose:     G
    om Uw inzettingen in acht |te |ne|men!
 
 6. Dan zou Ik |nooit |be|schaamd |wor=den,
-   terwijl Ik al Uw gebo|den |aan|schouw.
+   terwijl Ik al Uw geboden |aan|schouw.
 
 7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
    wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.

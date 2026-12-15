@@ -1,4 +1,4 @@
-# controle: 6e2d9941b62a8ebc
+# controle: 15d2ca3ff5285e50
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)
@@ -29,7 +29,7 @@ transpose:     G
    een stormachtige wind, vuur en zwavel † zijn het deel |van |hun |drink|be=ker,
 
 7. want de Heer is rechtvaardig en heeft rechtvaardig|he|den |lief|ge=had;
-   Zijn aangezicht heeft op|recht|heid |aan|schouwd.
+   Zijn aangezicht heeft oprecht|heid |aan|schouwd.
 
 Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
    zij de zegen |en |de |eer

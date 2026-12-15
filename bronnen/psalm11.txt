@@ -1,4 +1,4 @@
-# controle: 2ed3857ed9d4aec0
+# controle: 66444b85c3567c91
 # GEGENEREERD uit tekst/psalmen/psalm011.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm011.md, niet dit bestand
 label:         Psalm
 chapter:       11 (12)
@@ -24,7 +24,7 @@ transpose:     G
 6. “Vanwege de ellende van de Arme en vanwege het kreunen van de |Po|ve=re,
    zal Ik nu opstaan, |zegt |de |Heer:
    Ik zal Hem in de redding |plaat|sen;
-   Ik zal vrijmoedig |voor |Hem |spre|ken.”
+   Ik zal vrijmoedig voor |Hem |spre|ken.”
 
 7. De orakelen van de Heer zijn zuivere orakelen: † zilver dat met vuur be|proefd |is;
    getoetst op het land: † |ze|ven|maal |ge=rei=nigd.

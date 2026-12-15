@@ -1,4 +1,4 @@
-# controle: afaea89ab0c39a43
+# controle: dfe608ee89665a08
 # GEGENEREERD uit tekst/psalmen/psalm005.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm005.md, niet dit bestand
 label:         Psalm
 chapter:       5
@@ -16,7 +16,7 @@ transpose:     G
    want tot U zal Ik |bid|den, |o |Heer.
 
 4. ’s Morgens zult U luisteren naar |Mijn |stem;
-   ’s morgens zal Ik bij U staan |en |aan|schou|wen,
+   ’s morgens zal Ik bij U |staan |en |aan|schou=wen,
 
 5. want U bent geen God Die een behagen heeft in wette|loos|heid,
    noch zal de kwaaddoener |bij |U |wo|nen.
