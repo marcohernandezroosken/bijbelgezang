@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bijbelse gezangen</title>
+<title>Septuaginta Bijbel — Zingen</title>
 <script>(function(){var d=document.documentElement,R=Math.PI/180;
 function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
 J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
@@ -59,6 +59,15 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .sitenav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
  padding:.35em 1.1em;font-size:.92em;line-height:1.3;transition:background .15s,color .15s}
 .sitenav a:hover{background:var(--accent);color:var(--paper)}
+.sitenav.hoofd a{font-size:1.05em;padding:.4em 1.5em}
+.sitenav.hoofd a.on{background:var(--accent);color:var(--paper)}
+.tekstkeuze{display:flex;justify-content:center;margin:-.2em 0 1em}
+.tekstkeuze button{font:inherit;font-size:.88em;border:1px solid var(--accent);background:transparent;color:var(--accent);
+ padding:.3em 1em;cursor:pointer}
+.tekstkeuze button:first-child{border-radius:999px 0 0 999px}
+.tekstkeuze button:last-child{border-radius:0 999px 999px 0;border-left:0}
+.tekstkeuze button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
+.intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
 .toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
 .toplink a:hover{opacity:.7}
@@ -95,169 +104,189 @@ html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
 html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
 html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
 @media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
 </style>
 </head>
 <body>
+<nav class="taalknop" aria-label="Taal"><a href="index.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="en/index.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
 <div class="wrap">
   <header class="site">
-    <h1>Bijbelse gezangen</h1>
-    <nav class="sitenav"><a href="bijbel/index.html">Septuaginta Voorleesbijbel</a><a href="lezer/index.html">Griekse lezer</a><a href="concordantie/index.html">Concordantie</a></nav>
+    <h1>Septuaginta Bijbel</h1>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Zingen</a><a href="lezer/index.html">Voorleesbijbel</a></nav>
   </header>
 
   <h2>Psalmen</h2>
+  <div class="tekstkeuze" role="group" aria-label="Tekst"><button type="button" data-t="nl">Nederlands</button><button type="button" data-t="en">English (Brenton)</button></div>
   <div class="grid">
-<a class="cell" href="psalmen/psalm1.html">1</a>
-<a class="cell" href="psalmen/psalm2.html">2</a>
-<a class="cell" href="psalmen/psalm3.html">3</a>
-<a class="cell" href="psalmen/psalm4.html">4</a>
-<a class="cell" href="psalmen/psalm5.html">5</a>
-<a class="cell" href="psalmen/psalm6.html">6</a>
-<a class="cell" href="psalmen/psalm7.html">7</a>
-<a class="cell" href="psalmen/psalm8.html">8</a>
-<a class="cell" href="psalmen/psalm9.html">9</a>
-<a class="cell" href="psalmen/psalm10.html">10</a>
-<a class="cell" href="psalmen/psalm11.html">11</a>
-<a class="cell" href="psalmen/psalm12.html">12</a>
-<a class="cell" href="psalmen/psalm13.html">13</a>
-<a class="cell" href="psalmen/psalm14.html">14</a>
-<a class="cell" href="psalmen/psalm15.html">15</a>
-<a class="cell" href="psalmen/psalm16.html">16</a>
-<a class="cell" href="psalmen/psalm17.html">17</a>
-<a class="cell" href="psalmen/psalm18.html">18</a>
-<span class="cell off">19</span>
-<span class="cell off">20</span>
-<span class="cell off">21</span>
-<span class="cell off">22</span>
-<span class="cell off">23</span>
-<a class="cell" href="psalmen/psalm24.html">24</a>
-<span class="cell off">25</span>
-<span class="cell off">26</span>
-<span class="cell off">27</span>
-<span class="cell off">28</span>
-<span class="cell off">29</span>
-<span class="cell off">30</span>
-<span class="cell off">31</span>
-<span class="cell off">32</span>
-<a class="cell" href="psalmen/psalm33.html">33</a>
-<span class="cell off">34</span>
-<span class="cell off">35</span>
-<span class="cell off">36</span>
-<span class="cell off">37</span>
-<span class="cell off">38</span>
-<a class="cell" href="psalmen/psalm39.html">39</a>
-<span class="cell off">40</span>
-<span class="cell off">41</span>
-<span class="cell off">42</span>
-<span class="cell off">43</span>
-<span class="cell off">44</span>
-<span class="cell off">45</span>
-<span class="cell off">46</span>
-<span class="cell off">47</span>
-<span class="cell off">48</span>
-<span class="cell off">49</span>
-<span class="cell off">50</span>
-<span class="cell off">51</span>
-<span class="cell off">52</span>
-<span class="cell off">53</span>
-<span class="cell off">54</span>
-<span class="cell off">55</span>
-<span class="cell off">56</span>
-<span class="cell off">57</span>
-<span class="cell off">58</span>
-<span class="cell off">59</span>
-<span class="cell off">60</span>
-<span class="cell off">61</span>
-<span class="cell off">62</span>
-<span class="cell off">63</span>
-<span class="cell off">64</span>
-<span class="cell off">65</span>
-<span class="cell off">66</span>
-<span class="cell off">67</span>
-<span class="cell off">68</span>
-<span class="cell off">69</span>
-<span class="cell off">70</span>
-<span class="cell off">71</span>
-<span class="cell off">72</span>
-<span class="cell off">73</span>
-<span class="cell off">74</span>
-<span class="cell off">75</span>
-<span class="cell off">76</span>
-<span class="cell off">77</span>
-<span class="cell off">78</span>
-<span class="cell off">79</span>
-<span class="cell off">80</span>
-<span class="cell off">81</span>
-<span class="cell off">82</span>
-<span class="cell off">83</span>
-<span class="cell off">84</span>
-<span class="cell off">85</span>
-<span class="cell off">86</span>
-<span class="cell off">87</span>
-<span class="cell off">88</span>
-<span class="cell off">89</span>
-<span class="cell off">90</span>
-<span class="cell off">91</span>
-<span class="cell off">92</span>
-<span class="cell off">93</span>
-<a class="cell" href="psalmen/psalm94.html">94</a>
-<span class="cell off">95</span>
-<span class="cell off">96</span>
-<a class="cell" href="psalmen/psalm97.html">97</a>
-<span class="cell off">98</span>
-<span class="cell off">99</span>
-<span class="cell off">100</span>
-<span class="cell off">101</span>
-<span class="cell off">102</span>
-<span class="cell off">103</span>
-<a class="cell" href="psalmen/psalm104.html">104</a>
-<span class="cell off">105</span>
-<span class="cell off">106</span>
-<span class="cell off">107</span>
-<span class="cell off">108</span>
-<span class="cell off">109</span>
-<span class="cell off">110</span>
-<span class="cell off">111</span>
-<span class="cell off">112</span>
-<span class="cell off">113</span>
-<span class="cell off">114</span>
-<span class="cell off">115</span>
-<a class="cell" href="psalmen/psalm116.html">116</a>
-<span class="cell off">117</span>
-<a class="cell" href="psalmen/psalm118.html">118</a>
-<span class="cell off">119</span>
-<span class="cell off">120</span>
-<span class="cell off">121</span>
-<span class="cell off">122</span>
-<span class="cell off">123</span>
-<span class="cell off">124</span>
-<span class="cell off">125</span>
-<span class="cell off">126</span>
-<span class="cell off">127</span>
-<span class="cell off">128</span>
-<span class="cell off">129</span>
-<span class="cell off">130</span>
-<span class="cell off">131</span>
-<span class="cell off">132</span>
-<span class="cell off">133</span>
-<span class="cell off">134</span>
-<span class="cell off">135</span>
-<span class="cell off">136</span>
-<span class="cell off">137</span>
-<span class="cell off">138</span>
-<span class="cell off">139</span>
-<span class="cell off">140</span>
-<span class="cell off">141</span>
-<span class="cell off">142</span>
-<span class="cell off">143</span>
-<span class="cell off">144</span>
-<span class="cell off">145</span>
-<span class="cell off">146</span>
-<span class="cell off">147</span>
-<span class="cell off">148</span>
-<span class="cell off">149</span>
-<span class="cell off">150</span>
-<span class="cell off">151</span>
+<a class="cell" href="psalmen/psalm1.html" data-nl="psalmen/psalm1.html" data-en="brenton/psalm1.html">1</a>
+<a class="cell" href="psalmen/psalm2.html" data-nl="psalmen/psalm2.html" data-en="brenton/psalm2.html">2</a>
+<a class="cell" href="psalmen/psalm3.html" data-nl="psalmen/psalm3.html" data-en="brenton/psalm3.html">3</a>
+<a class="cell" href="psalmen/psalm4.html" data-nl="psalmen/psalm4.html" data-en="brenton/psalm4.html">4</a>
+<a class="cell" href="psalmen/psalm5.html" data-nl="psalmen/psalm5.html" data-en="brenton/psalm5.html">5</a>
+<a class="cell" href="psalmen/psalm6.html" data-nl="psalmen/psalm6.html" data-en="brenton/psalm6.html">6</a>
+<a class="cell" href="psalmen/psalm7.html" data-nl="psalmen/psalm7.html" data-en="brenton/psalm7.html">7</a>
+<a class="cell" href="psalmen/psalm8.html" data-nl="psalmen/psalm8.html" data-en="brenton/psalm8.html">8</a>
+<a class="cell" href="psalmen/psalm9.html" data-nl="psalmen/psalm9.html" data-en="brenton/psalm9.html">9</a>
+<a class="cell" href="psalmen/psalm10.html" data-nl="psalmen/psalm10.html" data-en="brenton/psalm10.html">10</a>
+<a class="cell" href="psalmen/psalm11.html" data-nl="psalmen/psalm11.html" data-en="brenton/psalm11.html">11</a>
+<a class="cell" href="psalmen/psalm12.html" data-nl="psalmen/psalm12.html" data-en="brenton/psalm12.html">12</a>
+<a class="cell" href="psalmen/psalm13.html" data-nl="psalmen/psalm13.html" data-en="brenton/psalm13.html">13</a>
+<a class="cell" href="psalmen/psalm14.html" data-nl="psalmen/psalm14.html" data-en="brenton/psalm14.html">14</a>
+<a class="cell" href="psalmen/psalm15.html" data-nl="psalmen/psalm15.html" data-en="brenton/psalm15.html">15</a>
+<a class="cell" href="psalmen/psalm16.html" data-nl="psalmen/psalm16.html" data-en="brenton/psalm16.html">16</a>
+<a class="cell" href="psalmen/psalm17.html" data-nl="psalmen/psalm17.html" data-en="brenton/psalm17.html">17</a>
+<a class="cell" href="psalmen/psalm18.html" data-nl="psalmen/psalm18.html" data-en="brenton/psalm18.html">18</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm19.html">19</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm20.html">20</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm21.html">21</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm22.html">22</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm23.html">23</span>
+<a class="cell" href="psalmen/psalm24.html" data-nl="psalmen/psalm24.html" data-en="brenton/psalm24.html">24</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm25.html">25</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm26.html">26</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm27.html">27</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm28.html">28</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm29.html">29</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm30.html">30</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm31.html">31</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm32.html">32</span>
+<a class="cell" href="psalmen/psalm33.html" data-nl="psalmen/psalm33.html" data-en="brenton/psalm33.html">33</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm34.html">34</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm35.html">35</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm36.html">36</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm37.html">37</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm38.html">38</span>
+<a class="cell" href="psalmen/psalm39.html" data-nl="psalmen/psalm39.html" data-en="brenton/psalm39.html">39</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm40.html">40</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm41.html">41</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm42.html">42</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm43.html">43</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm44.html">44</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm45.html">45</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm46.html">46</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm47.html">47</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm48.html">48</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm49.html">49</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm50.html">50</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm51.html">51</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm52.html">52</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm53.html">53</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm54.html">54</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm55.html">55</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm56.html">56</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm57.html">57</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm58.html">58</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm59.html">59</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm60.html">60</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm61.html">61</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm62.html">62</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm63.html">63</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm64.html">64</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm65.html">65</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm66.html">66</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm67.html">67</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm68.html">68</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm69.html">69</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm70.html">70</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm71.html">71</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm72.html">72</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm73.html">73</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm74.html">74</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm75.html">75</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm76.html">76</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm77.html">77</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm78.html">78</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm79.html">79</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm80.html">80</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm81.html">81</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm82.html">82</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm83.html">83</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm84.html">84</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm85.html">85</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm86.html">86</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm87.html">87</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm88.html">88</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm89.html">89</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm90.html">90</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm91.html">91</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm92.html">92</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm93.html">93</span>
+<a class="cell" href="psalmen/psalm94.html" data-nl="psalmen/psalm94.html" data-en="brenton/psalm94.html">94</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm95.html">95</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm96.html">96</span>
+<a class="cell" href="psalmen/psalm97.html" data-nl="psalmen/psalm97.html" data-en="brenton/psalm97.html">97</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm98.html">98</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm99.html">99</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm100.html">100</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm101.html">101</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm102.html">102</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm103.html">103</span>
+<a class="cell" href="psalmen/psalm104.html" data-nl="psalmen/psalm104.html" data-en="brenton/psalm104.html">104</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm105.html">105</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm106.html">106</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm107.html">107</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm108.html">108</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm109.html">109</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm110.html">110</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm111.html">111</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm112.html">112</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm113.html">113</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm114.html">114</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm115.html">115</span>
+<a class="cell" href="psalmen/psalm116.html" data-nl="psalmen/psalm116.html" data-en="brenton/psalm116.html">116</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm117.html">117</span>
+<a class="cell" href="psalmen/psalm118.html" data-nl="psalmen/psalm118.html" data-en="brenton/psalm118.html">118</a>
+<span class="cell off" data-nl="" data-en="brenton/psalm119.html">119</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm120.html">120</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm121.html">121</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm122.html">122</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm123.html">123</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm124.html">124</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm125.html">125</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm126.html">126</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm127.html">127</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm128.html">128</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm129.html">129</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm130.html">130</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm131.html">131</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm132.html">132</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm133.html">133</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm134.html">134</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm135.html">135</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm136.html">136</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm137.html">137</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm138.html">138</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm139.html">139</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm140.html">140</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm141.html">141</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm142.html">142</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm143.html">143</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm144.html">144</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm145.html">145</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm146.html">146</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm147.html">147</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm148.html">148</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm149.html">149</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm150.html">150</span>
+<span class="cell off" data-nl="" data-en="brenton/psalm151.html">151</span>
   </div>
+  <script>(function(){var g=document.querySelector('.grid'),k=document.querySelector('.tekstkeuze');if(!k)return;
+function zet(t){k.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t);});
+g.querySelectorAll('.cell').forEach(function(c){var h=c.getAttribute('data-'+t),n;
+if(h&&c.tagName!=='A'||!h&&c.tagName==='A'){n=document.createElement(h?'a':'span');
+for(var i=0;i<c.attributes.length;i++)n.setAttribute(c.attributes[i].name,c.attributes[i].value);n.textContent=c.textContent;c.replaceWith(n);c=n;}
+if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});}
+var t='nl';try{t=localStorage.getItem('bg_zingtekst')==='en'?'en':'nl';}catch(e){}zet(t);
+k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('bg_zingtekst',b.dataset.t);}catch(e){}zet(b.dataset.t);});})();</script>
 
   <h2>Hymnes en oden</h2>
   <ul class="odes">

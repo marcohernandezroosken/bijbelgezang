@@ -2832,7 +2832,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         for rb in v.get("rubrics", []):
             body.append(f'<p class="rubric">{esc(rb)}</p>')
     script = INSTR_JS + SING_JS % (json.dumps(seq), base_m)
-    title = f"{meta['label']} {meta['chapter']}".strip() + (" — Biblical Chants" if ui == "en" else " — Bijbelse gezangen")
+    title = f"{meta['label']} {meta['chapter']}".strip() + (" — Septuagint Bible" if ui == "en" else " — Septuaginta Bijbel")
     rec = ' data-rec="fade"' if st.get("lijn") else ""   # recitatie zonder lijn: variant (fade/stip/stiplicht/vaag)
     tk = (nav or {}).get("taalknop", "")
     doc = (f'<!DOCTYPE html>\n<html lang="{ui}"{rec}><head><meta charset="utf-8">'

@@ -32,6 +32,7 @@ import bijbel
 import psalmpoint as pp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+CONC = '../concordantie/'          # map van de concordantie, gezien vanuit de pagina's (build zet hem)
 
 LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'), ('Numeri', 'numeri'),
        ('Deuteronomium', 'deuteronomium'), ('Jozua', 'jozua'), ('Richteren', 'richteren'), ('Ruth', 'ruth'),
@@ -49,6 +50,28 @@ LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'),
        ('Brief van Jeremia', 'brief-van-jeremia'), ('Ezechiël', 'ezechiel'), ('Susanna', 'susanna'),
        ('Daniël', 'daniel'), ('Bel en de draak', 'bel')]
 NT = [(n, s) for n, s, _ in bijbel.NT]
+# Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Ioudíth"),
+# op de Nederlandse en de Engelse site. (Nederlandse naam, Engelse naam)
+NAAM = {'jozua': ('Iesóus Naué', 'Iesóus Naué'), 'ruth': ('Routh', 'Routh'),
+        '1-samuel': ('1 Samouél (1 Koninkrijken)', '1 Samouél (1 Kingdoms)'),
+        '2-samuel': ('2 Samouél (2 Koninkrijken)', '2 Samouél (2 Kingdoms)'),
+        '1-esdras': ('1 Ésdras', '1 Ésdras'), '2-esdras': ('2 Ésdras (Ésdras en Neemías)', '2 Ésdras (Ésdras and Neemías)'),
+        'esther': ('Esthér', 'Esthér'), 'judit': ('Ioudíth', 'Ioudíth'), 'tobit': ('Tobít', 'Tobít'),
+        'gebed-van-manasse': ('Gebed van Manassés', 'Prayer of Manassés'), 'job': ('Iób', 'Iób'),
+        'wijsheid': ('Wijsheid van Salomón', 'Wisdom of Salomón'), 'sirach': ('Sirách', 'Sirách'),
+        'hosea': ('Oseé', 'Oseé'), 'amos': ('Amós', 'Amós'), 'micha': ('Michaías', 'Michaías'), 'joel': ('Ioél', 'Ioél'),
+        'obadja': ('Abdióu', 'Abdióu'), 'jona': ('Ionás', 'Ionás'), 'nahum': ('Naóum', 'Naóum'),
+        'habakuk': ('Ambakóum', 'Ambakóum'), 'sefanja': ('Sofonías', 'Sofonías'), 'haggai': ('Aggaíos', 'Aggaíos'),
+        'zacharia': ('Zacharías', 'Zacharías'), 'maleachi': ('Malachías', 'Malachías'), 'jesaja': ('Esaḯas', 'Esaḯas'),
+        'jeremia': ('Ieremías', 'Ieremías'), 'baruch': ('Baróuch', 'Baróuch'),
+        'brief-van-jeremia': ('Brief van Ieremías', 'Letter of Ieremías'), 'ezechiel': ('Iezekiél', 'Iezekiél'),
+        'susanna': ('Sousánna', 'Sousánna'), 'daniel': ('Daniél', 'Daniél')}
+NAAM_EN_NT = {'matteus': 'Matthaíos', 'marcus': 'Márkos', 'lucas': 'Lóukas', 'johannes': 'Ioánnes',
+              'jakobus': 'Iákobos', '1-petrus': '1 Pétros', '2-petrus': '2 Pétros', '1-johannes': '1 Ioánnes',
+              '2-johannes': '2 Ioánnes', '3-johannes': '3 Ioánnes', 'judas': 'Ióudas', '1-timoteus': '1 Timótheos',
+              '2-timoteus': '2 Timótheos', 'titus': 'Títos', 'filemon': 'Filémon'}
+OUDE_NAAM = {s: n for n, s in LXX}                 # voor het zoekveld: 'judit' vindt Ioudíth
+LXX = [(NAAM.get(s, (n,))[0], s) for n, s in LXX]
 EN_LXX = {'3-makkabeeen': '3 Maccabees', '4-makkabeeen': '4 Maccabees'}     # Brenton heeft ze niet in het Engels
 
 # kolommen: g = Grieks, e = Engels, n = Nederlands; map van de ingesproken audio per taal
@@ -155,6 +178,20 @@ CSS = """
  .par.two{background-position:calc(1.35em + (100% - 1.35em)/2) 0}
  .lzbar{font-size:.85em}
 }
+.sitenav.hoofd a{font-size:1.02em;padding:.38em 1.4em}
+.sitenav.hoofd a.on{background:var(--accent);color:var(--paper)}
+/* Nederlandse site: wat (nog) niet vertaald is, grijs (Marco 15 dec.) */
+.book.zonder summary .t{color:var(--mute);opacity:.75}
+.cell.zonder{color:var(--mute);opacity:.55;border-style:dashed}
+#boeken.alleen .cell.zonder{display:none}
+.book .nlcnt{font-size:.78em;color:var(--accent);margin-left:.6em;white-space:nowrap}
+.filter{display:flex;flex-wrap:wrap;gap:.6em 1.2em;align-items:center;justify-content:center}
+.alleen-knop{font-size:.9em;color:var(--mute);display:inline-flex;gap:.4em;align-items:center;cursor:pointer}
+.alleen-knop input{accent-color:var(--accent);width:auto!important;margin:0;padding:0;flex:none}
+.filter input[type=search]{flex:1 1 16em}
+.par.one .vr:has(> .c.leeg:not([hidden])){display:none}
+/* woorden uit de concordantie: alleen aangewezen als de schakelaar aanstaat */
+html:not(.cw-aan) .lz a.cw{color:inherit;text-decoration:none;font-weight:inherit;pointer-events:none;cursor:text}
 .lz .naar{text-align:center;margin:-.6em 0 1.2em;font-size:.9em}
 .lz .naar a{color:var(--accent)}
 """
@@ -184,7 +221,7 @@ BAR = f"""<div class="lzbar" id="lzbar">
 <label><span data-i="dutch">Nederlands</span> <select id="lzVn" data-lang="n"></select></label>
 <label class="snel"><span data-i="rate">Snelheid</span> <input type="range" id="lzRn" min="0.4" max="1.4" step="0.05"> <output id="lzRon"></output></label>
 <p class="stemcred" id="lzCred"></p>
-<label><span data-i="uilang">Taal van de site</span> <select id="lzLang"><option value="nl">Nederlands</option><option value="en">English</option></select></label>
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
 </div></details></div>
 <p class="lzmsg" id="lzMsg" aria-live="polite"></p>
 </div>"""
@@ -242,7 +279,7 @@ def woord(w, lemma, lem, vorm):
     if hit:
         m = re.match(r'^(\W*)(.*?)(\W*)$', w)
         a, kern, z = m.groups() if m else ('', w, '')
-        return (f'{html.escape(a)}<a class="cw" href="../concordantie/{hit[0]}.html" '
+        return (f'{html.escape(a)}<a class="cw" href="{CONC}{hit[0]}.html" '
                 f'title="Concordantie: {html.escape(hit[1])}">{html.escape(kern)}</a>{html.escape(z)}')
     return e
 
@@ -290,42 +327,57 @@ def inline_nl(t):
     return re.sub(r'<sup class="fn" id="fnr(\d+)"><a href="#fn\d+">\d+</a></sup>', fn, s)
 
 
-def page(title, body, wide=False, lang='nl'):
+def page(title, body, wide=False, lang='nl', base='', knop=''):
     return f"""<!DOCTYPE html>
-<html lang="{lang}">
+<html lang="{lang}" data-site="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{html.escape(title)}</title>
 {pp.THEMA_HEAD}
-<link rel="stylesheet" href="lezer.css">
+<link rel="stylesheet" href="{base}lezer.css">
 </head>
 <body>
+{knop}
 <div class="wrap lz{' wide' if wide else ''}">
 {body}
 {pp.PNAV_JS}
-{pp.site_footer()}
+{pp.site_footer(taal=lang)}
 </div>
-<script src="lezer.js"></script>
+<script src="{base}lezer.js"></script>
 </body>
 </html>
 """
 
 
-def build(out_dir, odes=None):
+def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
+    """site='nl': docs/lezer/ (de Voorleesbijbel, met lezer.css/js en de audio); site='en': docs/en/bible/, die de
+    bestanden van docs/lezer/ gebruikt. en_dir = de Engelse map (voor de taalschakelaar, vanuit de Nederlandse)."""
     src = os.path.join(HERE, 'bronnen', 'grieks')
     if not os.path.isdir(src):
         return
     os.makedirs(out_dir, exist_ok=True)
-    open(os.path.join(out_dir, 'lezer.css'), 'w', encoding='utf-8').write(bijbel.CSS + CSS + pp.THEMA_CSS)
-    open(os.path.join(out_dir, 'lezer.js'), 'w', encoding='utf-8').write(
-        open(os.path.join(HERE, 'tools', 'lezer.js'), encoding='utf-8').read())
+    nl_site = site == 'nl'
+    lz_dir = out_dir if nl_site else os.path.join(os.path.dirname(os.path.dirname(out_dir)), 'lezer')
+    base = '' if nl_site else os.path.relpath(lz_dir, out_dir).replace(os.sep, '/') + '/'
+    ander = os.path.relpath(en_dir if nl_site else lz_dir, out_dir).replace(os.sep, '/') + '/' if (en_dir or not nl_site) else None
+    root = os.path.relpath(os.path.dirname(lz_dir), out_dir).replace(os.sep, '/') + '/'   # docs/
+    global CONC
+    CONC = root + 'concordantie/'
+    brenton = set(brenton)
+    knop = (lambda name: pp.taal_knop(name, ander + name, 'nl')) if nl_site else (lambda name: pp.taal_knop(ander + name, name, 'en'))
+    if not ander:
+        knop = lambda name: ''
+    if nl_site:
+        open(os.path.join(out_dir, 'lezer.css'), 'w', encoding='utf-8').write(bijbel.CSS + CSS + pp.THEMA_CSS)
+        open(os.path.join(out_dir, 'lezer.js'), 'w', encoding='utf-8').write(
+            open(os.path.join(HERE, 'tools', 'lezer.js'), encoding='utf-8').read())
     lem, vorm = concordantie()
     nl = nederlands(odes)
     # ingesproken audio: welke hoofdstukken hebben een mp3 per taal, en de bronvermelding van de stem
     audio, stem = {}, {}
     for k, d in KOL.items():
-        ad = os.path.join(out_dir, 'audio', d)
+        ad = os.path.join(lz_dir, 'audio', d)
         audio[k] = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(ad, '*.json')) if not f.endswith('index.json')}
         cred = os.path.join(ad, 'STEM.txt')
         stem[k] = open(cred, encoding='utf-8').read().strip() if os.path.exists(cred) else ''
@@ -338,6 +390,7 @@ def build(out_dir, odes=None):
             titel, chs = lees(f)
             fe = os.path.join(HERE, 'bronnen', 'engels', deel, slug + '.txt')
             etitel, echs = lees(fe) if os.path.exists(fe) else (EN_LXX.get(slug, naam), {})
+            etitel = NAAM[slug][1] if slug in NAAM else NAAM_EN_NT.get(slug, etitel)
             boeken.append((deel, naam, slug, titel, list(chs), chs, etitel, echs))
     seq = [(b, c) for b in boeken for c in b[4]]
     href = lambda b, c: f'{b[2]}-{c}.html'
@@ -388,12 +441,13 @@ def build(out_dir, odes=None):
                  f'aria-label="Vorige: {html.escape(label(*prev))}">‹</a>') if prev else '<span class="prev"></span>'
             n = (f'<a class="next" href="{href(*nxt)}" title="{html.escape(label(*nxt))}" data-en="{html.escape(label_en(*nxt))}" '
                  f'aria-label="Volgende: {html.escape(label(*nxt))}">›</a>') if nxt else '<span class="next"></span>'
-            return (f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{slug}" data-i="home">Griekse lezer</a>'
+            return (f'<nav class="pnav {cls}">{p}<a class="home" href="index.html#{slug}" data-i="home">Voorleesbijbel</a>'
                     f'{n}</nav>')
         strip = ''
         if len(hfst) > 1:
             strip = '<nav class="strip">' + ''.join(
-                f'<span class="cell cur">{x}</span>' if x == c else f'<a class="cell" href="{href(b, x)}">{x}</a>'
+                f'<span class="cell cur">{x}</span>' if x == c else
+                f'<a class="cell{" zonder" if nl_site and (slug, int(x) if x.isdigit() else x) not in nl else ""}" href="{href(b, x)}">{x}</a>'
                 for x in hfst) + '</nav>'
         have = 'g' + (' e' if en else '') + (' n' if nlh else '')
         name = href(b, c)
@@ -401,11 +455,15 @@ def build(out_dir, odes=None):
         au = ' '.join(k for k in KOL if stem_nl in audio[k])
         cred = ' '.join(f'data-cred-{k}="{html.escape(stem[k])}"' for k in KOL if stem[k])
         naar = ''
-        if nlh:
-            links = [f'<a href="../bijbel/{slug}-{c}.html" data-i="tovb">Voorleesbijbel</a>']
-            links += [f'<a href="{html.escape(h)}">{"Zing mee" + (": " + html.escape(lab) if lab else "")}</a>'
-                      for h, lab in nlh['zing']]
+        ps = slug == 'psalmen' and c.isdigit() and int(c) in brenton
+        if nl_site and nlh and nlh['zing']:
+            links = [f'<a href="{html.escape(root + h[3:] if h.startswith("../") else h)}">{"Zing mee" + (": " + html.escape(lab) if lab else "")}</a>'
+                     for h, lab in nlh['zing']]
             naar = '<p class="naar nl-only">' + ' · '.join(links) + '</p>'
+        elif nl_site and ps:
+            naar = f'<p class="naar"><a href="{root}brenton/psalm{c}.html">Zing mee (Engels, Brenton)</a></p>'
+        elif not nl_site and ps:
+            naar = f'<p class="naar"><a href="{root}en/psalms/psalm{c}.html">Sing along</a></p>'
         bron = (f'<p class="bron"><span data-en="{html.escape(BRON_EN[deel])}">{BRON[deel]} {EN_BRON[deel]}</span>'
                 + (f'<span data-en="{html.escape(NL_BRON_EN)}">{NL_BRON}</span>' if nlh else '')
                 + (f'<span data-en="Read aloud: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}">'
@@ -413,55 +471,75 @@ def build(out_dir, odes=None):
                 + '</p>')
         body = (nav() + f'<h1 class="ch" data-en="{html.escape(label_en(b, c))}">{html.escape(label(b, c))}</h1>'
                 + f'<p class="gtitel">{html.escape(titel)}</p>' + naar + strip + BAR
-                + f'<article class="par one" data-have="{have}" data-page="{stem_nl}" data-audio="{au}" {cred}>'
+                + f'<article class="par one" data-have="{have}" data-page="{stem_nl}" data-audio="{au}" data-base="{base}" {cred}>'
                 + ''.join(rijen) + '</article>'
                 + bron + nav('bottom'))
         written.add(name)
-        doc = page(f'{label(b, c)} — Griekse lezer', body)
+        doc = (page(f'{label(b, c)} — Voorleesbijbel', body, base=base, knop=knop(name)) if nl_site else
+               page(f'{label_en(b, c)} — Read-aloud Bible', body, lang='en', base=base, knop=knop(name)))
         path = os.path.join(out_dir, name)
         if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
             open(path, 'w', encoding='utf-8').write(doc)
-    # index
+    # index (Marco 15 dec.): Nederlandse site: boeken en hoofdstukken zonder Nederlandse vertaling grijs, en een
+    # schakelaar "alleen vertaalde hoofdstukken" (standaard aan, bg_vb_alleen)
+    nl_ch = {(sl, str(h)) for (sl, h) in nl}
     secties = []
     for deel, kop, kop_en in (('lxx', 'Septuaginta', 'Septuagint'), ('nt', 'Nieuwe Testament', 'New Testament')):
         items = []
         for b in boeken:
             if b[0] != deel:
                 continue
-            cells = ''.join(f'<a class="cell" href="{href(b, x)}">{x}</a>' for x in b[4])
-            items.append(f'<details class="book" id="{b[2]}" data-name="{html.escape(bijbel.zoeknaam(b[1]) + " | " + b[6].lower())}">'
-                         f'<summary><span class="t" data-en="{html.escape(b[6])}">{html.escape(b[1])}</span>'
+            met = [x for x in b[4] if (b[2], x) in nl_ch]
+            zonder = lambda x: nl_site and (b[2], x) not in nl_ch
+            cells = ''.join(f'<a class="cell{" zonder" if zonder(x) else ""}" href="{href(b, x)}">{x}</a>' for x in b[4])
+            bcls = 'book' + (' zonder' if nl_site and not met else '')
+            n_tekst = (f'<span class="nlcnt">{len(met)} van {len(b[4])} vertaald</span>' if nl_site and met
+                       and len(b[4]) > 1 else '')
+            items.append(f'<details class="{bcls}" id="{b[2]}" data-name="{html.escape(bijbel.zoeknaam(b[1]) + " | " + bijbel.zoeknaam(b[6]) + " | " + bijbel.zoeknaam(OUDE_NAAM.get(b[2], b[1])))}">'
+                         f'<summary><span class="t" data-en="{html.escape(b[6])}">{html.escape(b[1])}</span>{n_tekst}'
                          f'<span class="cnt">{html.escape(b[3])}</span></summary>'
                          f'<div class="grid">{cells}</div></details>')
         secties.append(f'<h2 data-en="{kop_en}">{kop}</h2>' + ''.join(items))
-    uitleg_nl = ('Lees het Grieks, het Engels en (waar die er is) de Nederlandse vertaling, één tekst of twee naast elkaar, '
-                 'en laat ze voorlezen, ook afwisselend. Rood onderstreepte Griekse woorden hebben een ingang in de '
-                 'concordantie: klik erop.')
-    uitleg_en = ('Read the Greek, the English and (where available) the Dutch translation, one text or two side by side, '
-                 'and have them read aloud, also alternately. Greek words underlined in red have an entry in the '
-                 'concordance: click them.')
-    body = f"""<header class="site"><h1 data-i="home">Griekse lezer</h1>
-<nav class="sitenav"><a href="../index.html" data-en="Biblical chants">Bijbelse gezangen</a><a href="../bijbel/index.html" data-en="Septuagint audio Bible (Dutch)">Septuaginta Voorleesbijbel</a><a href="../concordantie/index.html" data-en="Concordance">Concordantie</a></nav></header>
-<p class="uitleg"><span data-en="{html.escape(uitleg_en)}">{uitleg_nl}</span><br>
-<span data-en="{html.escape(BRON_EN['lxx'] + ' New Testament: ' + BRON_EN['nt'])}">Septuaginta: {BRON['lxx']} {EN_BRON['lxx']} Nieuwe Testament: {BRON['nt']} {EN_BRON['nt']} {NL_BRON}</span></p>
-<div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook"></div>
-{''.join(secties)}
+    uitleg_nl = ('Lees de Bijbel in het Nederlands, het Grieks of het Engels, één tekst of twee naast elkaar (Parallel), '
+                 'en laat hem voorlezen, ook afwisselend. In de instellingen kunt u de Griekse woorden aanwijzen die een '
+                 'ingang in de concordantie hebben.')
+    uitleg_en = ('Read the Bible in Greek or English, one text or two side by side (Parallel), and have it read aloud, '
+                 'also alternately. In the settings you can mark the Greek words that have an entry in the concordance.')
+    alleen = ('<label class="alleen-knop"><input type="checkbox" id="alleenNl" checked> Alleen hoofdstukken met '
+              'Nederlandse vertaling</label>' if nl_site else '')
+    nav_site = (f'<a href="{root}index.html">Zingen</a><a href="index.html" class="on" aria-current="page">Voorleesbijbel</a>'
+                if nl_site else
+                f'<a href="{root}en/index.html">Sing</a><a href="index.html" class="on" aria-current="page">Read-aloud Bible</a>')
+    bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} {NL_BRON}'
+                 if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} {NL_BRON_EN}')
+    body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
+<nav class="sitenav hoofd">{nav_site}</nav></header>
+<p class="uitleg">{uitleg_nl if nl_site else uitleg_en}<br>{bronregel}</p>
+<div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook">{alleen}</div>
+<div id="boeken">{''.join(secties)}</div>
 <p class="empty" id="none" hidden>—</p>
 <script>
-(function(){{var q=document.getElementById('q'),none=document.getElementById('none');
+(function(){{var q=document.getElementById('q'),none=document.getElementById('none'),al=document.getElementById('alleenNl'),bk=document.getElementById('boeken');
 var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d)d.open=true;
-q.addEventListener('input',function(){{var v=q.value.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''),n=0;
-document.querySelectorAll('.book').forEach(function(b){{var hit=!v||b.dataset.name.indexOf(v)>=0;
-b.hidden=!hit;if(hit)n++;if(v&&hit)b.open=true;}});
-document.querySelectorAll('h2').forEach(function(h){{var e=h.nextElementSibling,any=false;
+function filter(){{var v=q.value.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''),n=0,a=al&&al.checked;
+bk.classList.toggle('alleen',!!a);
+document.querySelectorAll('.book').forEach(function(b){{var hit=(!v||b.dataset.name.indexOf(v)>=0)&&!(a&&b.classList.contains('zonder'));
+b.hidden=!hit;if(hit)n++;if((v||a)&&hit)b.open=true;}});
+document.querySelectorAll('#boeken h2').forEach(function(h){{var e=h.nextElementSibling,any=false;
 while(e&&e.classList.contains('book')){{if(!e.hidden)any=true;e=e.nextElementSibling;}}h.hidden=!any;}});
-none.hidden=n>0;}});}})();
+none.hidden=n>0;}}
+if(al){{try{{al.checked=localStorage.getItem('bg_vb_alleen')!=='0';}}catch(e){{}}
+al.addEventListener('change',function(){{try{{localStorage.setItem('bg_vb_alleen',al.checked?'1':'0');}}catch(e){{}}
+if(!al.checked)document.querySelectorAll('.book').forEach(function(b){{b.open=false;}});filter();}});}}
+q.addEventListener('input',filter);filter();}})();
 </script>"""
-    open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page('Griekse lezer', body))
+    open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(
+        page('Septuaginta Bijbel — Voorleesbijbel', body, base=base, knop=knop('index.html')) if nl_site else
+        page('Septuagint Bible — Read-aloud Bible', body, lang='en', base=base, knop=knop('index.html')))
     for f in glob.glob(os.path.join(out_dir, '*-*.html')):
         if os.path.basename(f) not in written:
             os.remove(f)
-    print(f'gezet: lezer ({len(seq)} hoofdstukken, {n_nl} met eigen vertaling, '
+    print(f'gezet: {"lezer" if nl_site else "en/bible"} ({len(seq)} hoofdstukken, {n_nl} met eigen vertaling, '
           f'{n_links} woorden naar de concordantie)')
 
 

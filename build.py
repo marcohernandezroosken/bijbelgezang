@@ -246,7 +246,7 @@ def build():
         nxt = songs[k + 1] if k + 1 < len(songs) else None
         nav = {"prev": ("../" + prev[1], prev[2]) if prev else None,
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
-               "home": ("../index.html", "Bijbelse gezangen"),
+               "home": ("../index.html", "Zingen"),
                "read": read.get(rel), "osmd": "../osmd.min.js"}
         en_ps = isinstance(key, int) and os.path.exists(os.path.join(BRENTON_SRC, f"psalm{key}.txt"))
         nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/psalm{key}.html" if en_ps else "../en/index.html", "nl")
@@ -312,8 +312,9 @@ def build():
     import concordantie
     concordantie.build(os.path.join(ROOT, "concordantie"), os.path.join(OUT, "concordantie"))
     import lezer
-    lezer.build(os.path.join(OUT, "lezer"),
-                [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES])
+    odes_src = [(os.path.join(SRC, slug + ".txt"), slug, name) for _, name, slug in ODES]
+    lezer.build(os.path.join(OUT, "lezer"), odes_src, "nl", os.path.join(EN_DIR, "bible"), brenton_nums)
+    lezer.build(os.path.join(EN_DIR, "bible"), odes_src, "en", None, brenton_nums)
     write_index(available, brenton_nums)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print("gezet: index.html")
@@ -353,14 +354,14 @@ def brenton(a, available):
                        "next": (f"psalm{nx}.html", f"Psalm {nx}") if nx else None,
                        "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui], "keuze": None, "pt": None}
                 if ui == "nl":
-                    nav["home"] = ("../index.html", "Bijbelse gezangen")
+                    nav["home"] = ("../index.html", "Zingen")
                     nav["read"] = (f"../lezer/psalmen-{n}.html", "", "Luister in Voorleesbijbel")
                     nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/psalm{n}.html", "nl")
                     nav["tekst"] = ([("nl", "Nederlands", f"../{available[n]}", False)] if nl_has else []) + \
                                    [("en", "English (Brenton)", f"psalm{n}.html", True)]
                 else:
-                    nav["home"] = ("../index.html", "Biblical Chants")
-                    nav["read"] = (f"../bible/psalmen-{n}.html", "", "Listen in the Audio Bible")
+                    nav["home"] = ("../index.html", "Sing")
+                    nav["read"] = (f"../bible/psalmen-{n}.html", "", "Listen in the Read-aloud Bible")
                     nav["taalknop"] = pp.taal_knop(f"../../{available[n]}" if nl_has else f"../../brenton/psalm{n}.html",
                                                    "#", "en")
                 pp.render_sing_html(meta, verses, os.path.join(d, f"psalm{n}.html"),
@@ -410,7 +411,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bijbelse gezangen</title>
+<title>Septuaginta Bijbel — Zingen</title>
 {pp.THEMA_HEAD}
 <style>{PAGE_CSS}{pp.THEMA_CSS}</style>
 </head>
@@ -418,7 +419,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 {pp.taal_knop("index.html", "en/index.html", "nl")}
 <div class="wrap">
   <header class="site">
-    <h1>Bijbelse gezangen</h1>
+    <h1>Septuaginta Bijbel</h1>
     <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Zingen</a><a href="lezer/index.html">Voorleesbijbel</a></nav>
   </header>
 
@@ -448,7 +449,7 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Biblical Chants</title>
+<title>Septuagint Bible — Sing</title>
 {pp.THEMA_HEAD}
 <style>{PAGE_CSS}{pp.THEMA_CSS}</style>
 </head>
@@ -456,8 +457,8 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 {pp.taal_knop("../index.html", "index.html", "en")}
 <div class="wrap">
   <header class="site">
-    <h1>Biblical Chants</h1>
-    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Sing</a><a href="bible/index.html">Audio Bible</a></nav>
+    <h1>Septuagint Bible</h1>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Sing</a><a href="bible/index.html">Read-aloud Bible</a></nav>
   </header>
   <p class="intro">The Psalms of the Septuagint in Brenton’s English translation (1851), pointed to the Gregorian psalm tones: the text lights up syllable by syllable while the tone sounds.</p>
 

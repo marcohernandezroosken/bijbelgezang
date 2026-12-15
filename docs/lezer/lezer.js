@@ -1,7 +1,7 @@
 /* lezer.js — de parallelle lezer (docs/lezer/, gebouwd door lezer.py; deze bron staat in tools/lezer.js).
  *
- * - Teksten: Grieks (g), Engels (e), Nederlands (n). Taal van de tekst (bg_lz_t1), Parallel aan/uit (bg_lz_par) en
- *   de taal van de parallelle tekst (bg_lz_t2), per vers naast elkaar met een scheiding in het midden (Marco 15 dec.).
+ * - Teksten: Grieks (g), Engels (e), Nederlands (n). Taal van de tekst (bg_vb_t1; Engelse site bg_vb_en_t1), Parallel aan/uit (bg_vb_par) en
+ *   de taal van de parallelle tekst (bg_vb_t2), per vers naast elkaar met een scheiding in het midden (Marco 15 dec.).
  * - Voorlezen (bg_lz_mode): één taal, of 'alt' = de twee getoonde teksten afwisselend (per vers of per hoofdstuk,
  *   bg_lz_per), in de getoonde volgorde. Hoofdstuk herhalen (bg_lz_repeat), autoplay naar het volgende
  *   hoofdstuk (bg_lz_auto, laadt de pagina met fetch op dezelfde plek zodat het geluid door kan gaan).
@@ -15,7 +15,7 @@
     nl: { greek: 'Grieks', english: 'Engels', dutch: 'Nederlands', read: 'Voorlezen', pause: 'Pauze', resume: 'Verder',
       swap: 'Volgorde omwisselen', prevv: 'Vorig vers', nextv: 'Volgend vers', readin: 'Voorlezen in', settings: 'Instellingen',
       repeat: 'Hoofdstuk herhalen', auto: 'Autoplay: daarna het volgende hoofdstuk', per: 'Afwisselen per', verse: 'vers',
-      chapter: 'hoofdstuk', rate: 'Snelheid', voices: 'Stemmen', uilang: 'Taal van de site', home: 'Griekse lezer',
+      chapter: 'hoofdstuk', rate: 'Snelheid', voices: 'Stemmen', uilang: 'Taal van de site', home: 'Voorleesbijbel', cw: 'Woorden uit de concordantie aanwijzen (Grieks)',
       texts: 'Teksten', fromhere: 'Lees vanaf hier', tovb: 'Voorleesbijbel', findbook: 'Zoek een boek…',
       alt: 'Afwisselend', autovoice: 'automatisch', recorded: 'ingesproken stem', novoice: 'Geen stem voor het {l} op dit apparaat; dat deel wordt overgeslagen.',
       notext: 'Deze tekst is (nog) niet beschikbaar voor dit hoofdstuk.', nospeech: 'Voorlezen wordt door deze browser niet ondersteund.',
@@ -23,7 +23,7 @@
     en: { greek: 'Greek', english: 'English', dutch: 'Dutch', read: 'Read aloud', pause: 'Pause', resume: 'Resume',
       swap: 'Swap order', prevv: 'Previous verse', nextv: 'Next verse', readin: 'Read in', settings: 'Settings',
       repeat: 'Repeat chapter', auto: 'Autoplay: continue with the next chapter', per: 'Alternate per', verse: 'verse',
-      chapter: 'chapter', rate: 'Speed', voices: 'Voices', uilang: 'Site language', home: 'Greek reader',
+      chapter: 'chapter', rate: 'Speed', voices: 'Voices', uilang: 'Site language', home: 'Read-aloud Bible', cw: 'Show words from the concordance (Greek)',
       texts: 'Texts', fromhere: 'Read from here', tovb: 'Dutch audio Bible', findbook: 'Find a book…',
       alt: 'Alternating', autovoice: 'automatic', recorded: 'recorded voice', novoice: 'No {l} voice on this device; that part is skipped.',
       notext: 'This text is not (yet) available for this chapter.', nospeech: 'This browser does not support reading aloud.',
@@ -37,7 +37,12 @@
   function get(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
   function $(id) { return document.getElementById(id); }
-  function lang() { return get('bg_taal', 'nl') === 'en' ? 'en' : 'nl'; }
+  function BASE() { return (art && art.dataset.base) || ''; }   // map van lezer.css/audio (Engelse site: ../../lezer/)
+  // taal van de site: vast per adres (Nederlands: docs/lezer/, Engels: docs/en/bible/, Marco 15 dec.)
+  function lang() { var d = document.documentElement.dataset.site; return d ? d : (get('bg_taal', 'nl') === 'en' ? 'en' : 'nl'); }
+  // tekstkeuze per site, met nieuwe sleutels (bg_vb_*): Nederlands begint met de eigen vertaling, Engels met Engels + Grieks
+  function K(k) { return (lang() === 'en' ? 'bg_vb_en_' : 'bg_vb_') + k; }
+  var VOORKEUR = { nl: ['n', 'e', 'g'], en: ['e', 'g', 'n'] };
   function t(k) { return (T[lang()] || T.nl)[k] || T.nl[k] || k; }
 
   // ---- taal van de site ----
@@ -108,10 +113,10 @@
     i18n(document);
     if (!art) return;
     have = art.dataset.have.split(' ');
-    // taal van de tekst (bg_lz_t1), Parallel aan/uit (bg_lz_par) en de taal van de parallelle tekst (bg_lz_t2)
-    var t1 = get('bg_lz_t1', ''), t2 = get('bg_lz_t2', ''), par = get('bg_lz_par', '');
-    if (!t1 && par === '') { var old = get('bg_lz_cols', 'g e').split(' '); t1 = old[0] || 'g'; t2 = old[1] || 'e'; par = old.length > 1 ? '1' : '0'; }
-    t1 = t1 || 'g'; S.t1 = t1; S.t2 = t2 || (t1 === 'e' ? 'g' : 'e'); S.par = par !== '0';
+    // taal van de tekst, Parallel aan/uit en de taal van de parallelle tekst (per site, zie K)
+    var en = lang() === 'en';
+    S.t1 = get(K('t1'), en ? 'e' : 'n'); S.t2 = get(K('t2'), 'g'); S.par = get(K('par'), en ? '1' : '0') !== '0';
+    if (S.t2 === S.t1) S.t2 = other(S.t1);
     var s1 = $('lzT1'), s2 = $('lzT2'), cp = $('lzPar');
     s1.addEventListener('change', function () { S.t1 = s1.value; if (S.t2 === S.t1) S.t2 = other(S.t1); saveCols(); apply(); restartIfPlaying(); });
     s2.addEventListener('change', function () { S.t2 = s2.value; if (S.t2 === S.t1) S.t1 = other(S.t2); saveCols(); apply(); restartIfPlaying(); });
@@ -138,9 +143,13 @@
         if (S.au[k]) S.au[k].playbackRate = +r.value;
       });
     });
-    var ul = $('lzLang');
-    ul.value = lang();
-    ul.addEventListener('change', function () { put('bg_taal', ul.value); i18n(document); apply(); fillVoices(); cred(); });
+    // woorden uit de concordantie aanwijzen (Marco 15 dec.: schakelaar; de concordantie staat niet meer in het menu)
+    var cw = $('lzCw');
+    if (cw) {
+      cw.checked = get('bg_vb_cw', '0') === '1';
+      document.documentElement.classList.toggle('cw-aan', cw.checked);
+      cw.addEventListener('change', function () { put('bg_vb_cw', cw.checked ? '1' : '0'); document.documentElement.classList.toggle('cw-aan', cw.checked); });
+    }
     ['g', 'e', 'n'].forEach(function (k) {
       var s = $('lzV' + k);
       s.addEventListener('change', function () { put('bg_lz_voice_' + k, s.value); restartIfPlaying(); });
@@ -168,7 +177,7 @@
 
   var RATE = { g: '0.7', e: '1', n: '1' };
   function rate(k) { return +get('bg_lz_rate_' + k, RATE[k]); }
-  function saveCols() { put('bg_lz_t1', S.t1); put('bg_lz_t2', S.t2); put('bg_lz_par', S.par ? '1' : '0'); }
+  function saveCols() { put(K('t1'), S.t1); put(K('t2'), S.t2); put(K('par'), S.par ? '1' : '0'); }
   function other(k) { return ['g', 'e', 'n'].filter(function (x) { return x !== k && have.indexOf(x) >= 0; })[0] || ['g', 'e', 'n'].filter(function (x) { return x !== k; })[0]; }
   function fillLang(sel, val) {
     sel.innerHTML = '';
@@ -182,7 +191,8 @@
 
   function apply() {
     // wat er getoond wordt: de gekozen taal, of (niet beschikbaar in dit hoofdstuk) de eerste die er wel is
-    var a = have.indexOf(S.t1) >= 0 ? S.t1 : (have.indexOf(S.t2) >= 0 && S.par ? S.t2 : have[0]);
+    var pref = VOORKEUR[lang()].filter(function (k) { return have.indexOf(k) >= 0; });
+    var a = have.indexOf(S.t1) >= 0 ? S.t1 : (have.indexOf(S.t2) >= 0 && S.par ? S.t2 : pref[0]);
     var b = have.indexOf(S.t2) >= 0 && S.t2 !== a ? S.t2 : (have.indexOf(S.t1) >= 0 && S.t1 !== a ? S.t1 : other(a));
     cols = S.par && have.length > 1 ? [a, b] : [a];
     fillLang($('lzT1'), S.t1); fillLang($('lzT2'), S.t2);
@@ -333,14 +343,14 @@
   function manifest(k, cb) {
     var page = art.dataset.page, key = k + '/' + page;
     if (S.man[key] !== undefined) return cb(S.man[key]);
-    fetch('audio/' + DIR[k] + '/' + page + '.json').then(function (r) { return r.ok ? r.json() : null; })
+    fetch(BASE() + 'audio/' + DIR[k] + '/' + page + '.json').then(function (r) { return r.ok ? r.json() : null; })
       .then(function (m) { S.man[key] = m; cb(m); }).catch(function () { S.man[key] = null; cb(null); });
   }
   function playRec(k, v, gen, done, fallback) {
     manifest(k, function (m) {
       if (gen !== S.gen) return;
       if (!m || !m.v || !m.v[v]) return fallback();
-      var a = S.au[k] || (S.au[k] = new Audio()), url = new URL('audio/' + DIR[k] + '/' + m.src, location.href).href;
+      var a = S.au[k] || (S.au[k] = new Audio()), url = new URL(BASE() + 'audio/' + DIR[k] + '/' + m.src, location.href).href;
       var seg = m.v[v], go = function () {
         a.currentTime = seg[0]; a.playbackRate = rate(k);
         a.play().catch(function () { fallback(); });

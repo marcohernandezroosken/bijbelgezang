@@ -289,6 +289,26 @@ Woorden met een concordantie-ingang worden een link: NT op lemma (`lemma:` in de
 (alle vetgedrukte Griekse vormen in de .md, ook zonder ν ἐφελκυστικόν). Nieuwe ingang = vanzelf nieuwe links.
 Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordantie.
 
+## Nederlandse en Engelse site, Zingen + Voorleesbijbel (Marco 15 dec. 2026)
+- Naam/banier: **Septuaginta Bijbel** (EN: Septuagint Bible) met twee helften: **Zingen** (beginpagina, docs/index.html)
+  en **Voorleesbijbel** (docs/lezer/; EN: Read-aloud Bible). Concordantie niet meer in het menu.
+- Nederlands op het gewone adres, Engels onder **docs/en/** (index.html, psalms/, bible/). Schakelaar NL | EN rechtsboven op
+  elke pagina (`pp.taal_knop`, CSS `TAAL_CSS` in THEMA_CSS) naar dezelfde pagina in de andere taal; zet ook `bg_taal`.
+- **Brenton zingen**: `tools/brenton_psalmen.py` maakt bronnen/en/psalm<N>.txt (alle 151) uit bronnen/engels/lxx/psalmen.txt:
+  opschrift -> psalmtitle, "Pause." -> `~ Pause`, vers in twee halfregels bij het sterkste leesteken (buiging † bij >22
+  lettergrepen), toon = die van de Nederlandse bron (zonder -nl) of standaardtonen.md, doxologie Openb. 5:13 KJV, pointering met
+  palmer.py (`palmer.zet_taal("en")`, lettergrepen/klemtoon uit `tools/engels.py`, cmudict). build.py (`brenton`) roept het aan en
+  zet docs/brenton/ (Nederlandse bediening) en docs/en/psalms/ (Engelse bediening, `vertaal_en`/`UI_EN` in psalmpoint.py).
+  Tekstkeuze Nederlands | English (Brenton) in het instellingenmenu van de zangpagina en boven het rooster (`bg_zingtekst`).
+- OSMD staat één keer in docs/osmd.min.js (`nav["osmd"]`), niet meer in elke pagina.
+- **Voorleesbijbel = de lezer**: docs/bijbel/*.html zijn doorverwijzingen naar docs/lezer/ (`doorverwijzen` in build.py).
+  lezer.py bouwt twee keer: `site='nl'` (docs/lezer/, met lezer.css/js en audio) en `site='en'` (docs/en/bible/, gebruikt
+  ../../lezer/). `<html data-site>` bepaalt de taal in lezer.js; tekstkeuze per site in `bg_vb_*` (NL: Nederlands, geen
+  parallel; EN: Engels + Grieks parallel); zonder Nederlands in een hoofdstuk eerst Engels. NL-index: zonder vertaling grijs
+  (`.zonder`), schakelaar "Alleen hoofdstukken met Nederlandse vertaling" standaard aan (`bg_vb_alleen`). Concordantiewoorden
+  alleen aangewezen met de schakelaar in de instellingen (`bg_vb_cw`, `html.cw-aan`).
+- Boeknamen die persoonsnamen zijn: Griekse transliteratie (`NAAM` in lezer.py: Ioudíth, Tobít, Iób, Esaḯas, ...).
+
 ## Conventies
 - **Nummering = Septuaginta.** Bestandsnaam `psalm<N>` gebruikt het LXX-nummer; in de
   header staat `chapter: N (MT)` (bv. `11 (12)`). Het rooster op index gebruikt 1..151.
