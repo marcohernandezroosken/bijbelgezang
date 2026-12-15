@@ -8,3 +8,4 @@ latex/*.log
 latex/*.toc
 latex/*.out
 latex/*.pdf
+node_modules/

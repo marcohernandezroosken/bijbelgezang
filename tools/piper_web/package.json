@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "description": "Piper in de browser voor de Voorleesbijbel; bouwen met bouw.sh",
+  "dependencies": {
+    "@mintplex-labs/piper-tts-web": "1.0.5",
+    "@diffusionstudio/piper-wasm": "1.0.0",
+    "onnxruntime-web": "1.31.1",
+    "esbuild": "^0.25.0"
+  }
+}
