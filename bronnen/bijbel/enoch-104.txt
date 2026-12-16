@@ -1,4 +1,4 @@
-# controle: 9427e089aeab0ce1
+# controle: 0833a8aa45b41d2e
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 104
@@ -13,5 +13,5 @@ hoofdstuk: 104
 [9] Dwaal niet in uw hart en lieg niet en verander de woorden van de waarheid niet. Spreek geen leugens tegen de ⟦woorden van⟧ de Heilige en geef geen lof aan uw ⟦beelden⟧. Want ⟦alle leugens⟧ leiden niet tot een rechtvaardige bepaling, en alle ⟦dwaling⟧ […]
 [10] […] van de waarheid veranderen en overschrijven de zondaars, en zij veranderen de velen. En zij liegen en vormen grote verzinsels, en zij schrijven de geschriften uit op hun eigen naam.
 [11] En mochten zij al mijn woorden naar waarheid op hun naam schrijven, en niets van deze woorden wegnemen of veranderen, maar naar waarheid alles schrijven wat ik hun plechtig betuig.
-[12] En opnieuw ken ik een tweede geheimenis: aan rechtvaardigen en heiligen en verstandigen zullen mijn boeken gegeven worden tot verblijding in de waarheid,
+[12] En opnieuw ken ik een tweede geheimenis: aan rechtvaardigen en vromen en verstandigen zullen mijn boeken gegeven worden tot verblijding in de waarheid,
 [13] en zij zullen ze geloven en zich daarin verblijden. En alle rechtvaardigen zullen zich verheugen om daaruit alle wegen van de waarheid te leren.

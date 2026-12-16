@@ -1,4 +1,4 @@
-# controle: 2b862a1435aca05a
+# controle: 7a7ecb0a9f80c589
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 10
@@ -12,7 +12,7 @@ hoofdstuk: 10
 [7] Het land dat de boodschappers hebben verwoest zal worden genezen. Maak de genezing van het land bekend, zodat zij de wond genezen, zodat niet alle zonen van de mensen omkomen door heel het geheim dat de Wachters hebben opgedragen en aan hun zonen hebben geleerd.
 [8] Heel het land is verlaten, verwoest door de werken die Azaél geleerd heeft. Schrijf alle zonden op zijn naam.”
 [9] De Heer zei tegen Gabriél: “Ga naar de Mazereërs, naar de onechten en de zonen van de ontucht. Verdelg de zonen van de Wachters uit het midden van de mensen. Zend hen een oorlog van ondergang in. Want een lange tijd van leven is niet voor hen weggelegd.
-[10] Geen verzoek zal hun vaders ten deel vallen, ook geen verzoek over hen, hoewel zij hopen eeuwig te leven en ieder van hen vijfhonderd jaar te leven.”
+[10] Geen verzoek zal hun vaders ten deel vallen, ook geen verzoek over hen, want zij hopen eeuwig te leven en ieder van hen vijfhonderd jaar te leven.”
 [11] En Hij zei *tegen* Michaél: “Ga en maak het bekend aan Semiazás en aan de anderen bij hem die zich met de vrouwen hebben vermengd en zich aan hen hebben verontreinigd in hun onreinheid.
 [12] Wanneer hun zonen afgeslacht zijn en zij de ondergang van hun geliefden zien, bind hen dan zeventig generaties in de dalen van het land tot aan de dag van hun oordeel en voleinding, totdat het oordeel van de eeuw der eeuwen is voltrokken.
 [13] Dan zullen zij worden weggevoerd naar de chaos van vuur, naar de pijniging en naar de gevangenis waarin zij voor eeuwig worden opgesloten.

@@ -1,4 +1,4 @@
-# controle: cb9345ca9d00b786
+# controle: 309ca2e08d35d36a
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 106
@@ -20,5 +20,5 @@ hoofdstuk: 106
 [15] En er zal grote toorn over het land zijn, en een vloed, en er zal één jaar lang grote ondergang zijn.
 [16] En dit kind dat geboren is, zal worden overgelaten, en zijn drie kinderen zullen worden gered, wanneer wie op het land zijn, gestorven zijn.
 [17] En zij baren *kinderen* die niet op geesten lijken, maar vleselijk zijn. […] En Hij zal het land tot rust brengen, weg van het verderf dat erin is.
-[18] En zeg nu tegen Lámech dat het naar recht en godsvrucht uw kind is. ⟦En⟧ noem zijn naam ⟦Nóë⟧, want hij zal uw overblijfsel zijn, bij wie u allen tot rust zullen komen, evenals zijn zonen, weg van het verderf van het land, en weg van alle zondaars, en weg van alle voleindingen op het land […]
+[18] En zeg nu tegen Lámech dat het naar recht en vroom uw kind is. ⟦En⟧ noem zijn naam ⟦Nóë⟧, want hij zal uw overblijfsel zijn, bij wie u allen tot rust zullen komen, evenals zijn zonen, weg van het verderf van het land, en weg van alle zondaars, en weg van alle voleindingen op het land […]
 [19] […] Hij heeft mij *dit* getoond en ⟦bekendgemaakt, en op⟧ de tafelen van de hemel heb ik ⟦ze gelezen⟧.

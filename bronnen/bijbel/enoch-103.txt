@@ -1,4 +1,4 @@
-# controle: 55c9df66db8fa755
+# controle: 78559fb3567c3f27
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 103
@@ -11,7 +11,7 @@ hoofdstuk: 103
 [6] zijn zij gestorven, en in hun leven is er geen oordeel geweest.”
 [7] U allen weten zelf dat *zij* uw zielen naar Hades zullen neerbrengen,
 [8] en daar zullen zij zijn in grote benauwdheid en in duisternis en in een strik en in een brandende vlam. En uw zielen zullen binnengaan in een groot oordeel, in alle generaties van de eeuw. Wee u allen, voor u allen is er geen verblijding.
-[9] Want zeg niet, rechtvaardigen, die heilig zijn in *uw* leven: “In de dagen van de verdrukking hebben wij ons met moeite ingespannen, en wij zijn verteerd en zijn gering in aantal geworden, en een helper hebben wij niet gevonden.
+[9] Want zeg niet, rechtvaardigen, die vroom zijn in *uw* leven: “In de dagen van de verdrukking hebben wij ons met moeite ingespannen, en wij zijn verteerd en zijn gering in aantal geworden, en een helper hebben wij niet gevonden.
 [10] Wij zijn verbrijzeld en vergaan, en wij hebben de hoop opgegeven nog redding te kennen, dag aan dag.
 [11] Wij hoopten het hoofd te worden; wij zijn de staart geworden. Wij hebben ons werkend ingespannen en wij hebben niet over onze lonen beschikt. Wij zijn voedsel geworden voor zondaars. ⟦De wettelozen⟧ hebben het juk op ons verzwaard.
 [12] Zij die over ons heersen, onze vijanden, steken ons met prikkels en sluiten ons in.

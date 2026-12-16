@@ -1,4 +1,4 @@
-# controle: 146a4c161cbbd522
+# controle: c7d3ac38c88dc839
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 102
@@ -7,9 +7,9 @@ hoofdstuk: 102
 [2] zullen u allen door een machtig geluid dooreengeschud worden en vrezen. En het hele land *zal* beven en sidderen en in verwarring raken,
 [3] en de boodschappers *zullen* volbrengen wat hun opgedragen is, en de hemel en de lichten *zullen* beven en sidderen, *en* alle zonen van het land *evenzo*. En voor u allen, zondaars, tot in de eeuwigheid vervloekten, is er geen verblijding.
 [4] Houd moed, zielen van de gestorven rechtvaardigen, van de rechtvaardigen en de eerbiedigen.
-[5] En wees niet bedroefd dat uw zielen met droefheid zijn neergedaald naar Hades, en dat het lichaam van uw vlees in uw leven niet werd bejegend naar uw heiligheid. Want de dagen waarin u allen leefden, waren dagen van zondaars en vervloekten op het land.
+[5] En wees niet bedroefd dat uw zielen met droefheid zijn neergedaald naar Hades, en dat het lichaam van uw vlees in uw leven niet werd bejegend naar uw vroomheid. Want de dagen waarin u allen leefden, waren dagen van zondaars en vervloekten op het land.
 [6] Wanneer u allen sterven, zullen de zondaars zeggen: “Eerbiedigen zijn overeenkomstig hun lot gestorven, en wat is hun ten deel gevallen vanwege hun werken?
-[7] Ook zij zijn net als wij gestorven. Zie dan hoe zij met droefheid en duisternis sterven. En wat is hun méér ten deel gevallen?
+[7] Ook zij zijn net als wij gestorven. Zie dan hoe zij met droefheid en duisternis sterven. En wat is hun meer ten deel gevallen?
 [8] Laat hen van nu af opstaan en gered worden; dan zullen zij ons tot in de eeuwigheid zien eten en drinken.”
 [9] Dus *is het zaak* te roven en te zondigen en te plunderen en te verwerven en goede dagen ⟦te zien⟧.
 [10] Zie dan, u allen die *uzelf* rechtvaardigen, hoe hun ondergang geweest is, want geen rechtvaardigheid is in hen gevonden, totdat zij stierven en vergingen.

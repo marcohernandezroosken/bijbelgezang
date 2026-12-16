@@ -1,4 +1,4 @@
-# controle: 0c65798241528ac3
+# controle: 9bcd2b9d8b22f966
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 5
@@ -10,5 +10,5 @@ hoofdstuk: 5
 [5] Daarom zullen u allen uw dagen vervloeken, ⟦en de jaren⟧ van uw leven zullen vergaan, en de jaren van uw ondergang zullen talrijk worden onder een vloek voor alle eeuwen. Er zal voor u allen geen genade en vrede zijn.
 [6] Dan zullen uw namen voor alle rechtvaardigen tot een eeuwige vloek zijn. Allen die vervloeken, zullen bij u allen vervloeken, en alle zondaars en oneerbiedigen zullen bij u allen zweren. Alle ⟦zondelozen⟧ zullen zich verblijden. Voor hen zal er kwijtschelding van zonden zijn, alle genade, vrede en mildheid. Voor hen zal er redding en goed licht zijn, en zij zullen het land erven. Voor u allen die zondaars zijn, zal er geen redding zijn, maar op u allen komt ondergang, een vloek.
 [7] Voor de uitverkorenen zal er licht, gunst en vrede zijn, en zij zullen het land erven. Maar voor u allen, de oneerbiedigen, zal er een vloek zijn.
-[8] Dan zal aan de uitverkorenen licht en gunst gegeven worden, en zij zullen het land erven. Dan zal aan alle uitverkorenen wijsheid gegeven worden en zij zullen allen leven. Zij zullen beslist niet meer zondigen, noch in strijd met de waarheid, noch uit hoogmoed. In de verlichte mens zal licht zijn, en in de verstandige mens inzicht. Zij zullen geen misstap begaan,
+[8] Dan zal aan de uitverkorenen licht en gunst gegeven worden, en zij zullen het land erven. Dan zal aan alle uitverkorenen wijsheid gegeven worden en zij zullen allen leven. Zij zullen beslist niet meer zondigen, noch in strijd met de waarheid[^Letterlijk: *niet naar waarheid* (οὐ κατ᾽ ἀλήθειαν). Mogelijk een schrijffout voor οὐ κατὰ λήθην: *noch uit vergetelheid*.], noch uit hoogmoed. In de verlichte mens zal licht zijn, en in de verstandige mens inzicht. Zij zullen geen misstap begaan,
 [9] noch zondigen, alle dagen van hun leven. Zij zullen beslist niet sterven in toornige woede, maar het getal van de dagen van hun leven volmaken. Hun leven zal toenemen in vrede en de jaren van hun vreugde zullen talrijk worden in gejuich en eeuwige vrede, alle dagen van hun leven.

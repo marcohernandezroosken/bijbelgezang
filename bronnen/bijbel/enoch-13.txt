@@ -1,4 +1,4 @@
-# controle: 957bb39770908ce3
+# controle: 40ad55af0aee956a
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 13
@@ -9,7 +9,7 @@ hoofdstuk: 13
 [4] En zij verzochten mij om voor hen een verzoekschrift te schrijven, zodat zij vergeving zouden krijgen, en om hun verzoekschrift voor te lezen voor het aangezicht van de Heer van de hemel.
 [5] Want zij kunnen niet meer spreken of hun ogen naar de hemel opheffen, uit schaamte over wat zij gezondigd hadden en waarover zij veroordeeld waren.
 [6] Toen schreef ik hun verzoekschrift en hun smeekbeden op, over hun geesten en over de dingen waarom zij smeken, zodat zij vergeving en uitstel zouden krijgen.
-[7] En ik ging en ging zitten bij de wateren van Dan, in het land Dan, dat rechts van Hermoneïm ligt, naar het westen. Ik las het geschrift met hun smeekbeden voor.
+[7] En ik ging en ging zitten bij de wateren van Dan, in het land Dan, dat rechts van Hermoniím[^Het handschrift heeft Ἑρμωνειείμ; in 6:6 Ἑρμονιείμ.] ligt, naar het westen. Ik las het geschrift met hun smeekbeden voor.
 [8] Toen ik in slaap viel, zie, kwamen dromen over mij en overvielen visioenen mij. Ik zag visioenen van toorn. En er kwam een stem, die zei: “Spreek tot de zonen van de hemel om hen terecht te wijzen.”
 [9] En toen ik wakker werd, ging ik naar hen toe. Zij zaten allen bijeen, rouwend in Ebelsatá, tussen de Libanon en Senisél, met hun gezicht bedekt.
 [10] Voor hun aangezicht maakte ik hun alle visioenen bekend die ik in mijn slaap had gezien, en ik begon de woorden van rechtvaardigheid te spreken, terwijl ik de Wachters van de hemel terechtwees.
