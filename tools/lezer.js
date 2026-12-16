@@ -18,7 +18,7 @@
       chapter: 'hoofdstuk', rate: 'Snelheid', voices: 'Stemmen', uilang: 'Taal van de site', home: 'Voorleesbijbel', cw: 'Woorden uit de concordantie aanwijzen (Grieks)',
       texts: 'Teksten', fromhere: 'Lees vanaf hier', tovb: 'Voorleesbijbel', findbook: 'Zoek een boek…',
       alt: 'Afwisselend', autovoice: 'automatisch', recorded: 'ingesproken stem', novoice: 'Geen stem voor het {l} op dit apparaat; dat deel wordt overgeslagen.',
-      notext: 'Deze tekst is (nog) niet beschikbaar voor dit hoofdstuk.', nospeech: 'Voorlezen wordt door deze browser niet ondersteund.',
+      prep: 'Voorbereiden…', notext: 'Deze tekst is (nog) niet beschikbaar voor dit hoofdstuk.', nospeech: 'Voorlezen wordt door deze browser niet ondersteund.',
       notyet: 'nog niet vertaald', piperload: 'Stem laden ({p}%); dit gebeurt maar één keer.', piperfail: 'De Piper-stem kon niet laden; de stem van het apparaat leest voor.', piper: 'Piper (in de browser)', textlang: 'Taal van de tekst', partlang: 'Taal van de parallelle tekst', parallel: 'Parallel' },
     en: { greek: 'Greek', english: 'English', dutch: 'Dutch', read: 'Read aloud', pause: 'Pause', resume: 'Resume',
       swap: 'Swap order', prevv: 'Previous verse', nextv: 'Next verse', readin: 'Read in', settings: 'Settings',
@@ -26,7 +26,7 @@
       chapter: 'chapter', rate: 'Speed', voices: 'Voices', uilang: 'Site language', home: 'Read-aloud Bible', cw: 'Show words from the concordance (Greek)',
       texts: 'Texts', fromhere: 'Read from here', tovb: 'Dutch audio Bible', findbook: 'Find a book…',
       alt: 'Alternating', autovoice: 'automatic', recorded: 'recorded voice', novoice: 'No {l} voice on this device; that part is skipped.',
-      notext: 'This text is not (yet) available for this chapter.', nospeech: 'This browser does not support reading aloud.',
+      prep: 'Preparing…', notext: 'This text is not (yet) available for this chapter.', nospeech: 'This browser does not support reading aloud.',
       notyet: 'not translated yet', piperload: 'Loading voice ({p}%); this happens only once.', piperfail: 'The Piper voice could not be loaded; the device voice is used.', piper: 'Piper (in the browser)', textlang: 'Text language', partlang: 'Parallel text language', parallel: 'Parallel' }
   };
   var NAME = { g: 'greek', e: 'english', n: 'dutch' };
@@ -335,7 +335,52 @@
   function play() {
     if (!S.steps.length) { msg(t('notext')); return; }
     S.playing = true; S.paused = false; setBtn(); msg(''); mediaSession();
-    step();
+    var gen = S.gen;
+    combineer(function () { if (gen === S.gen && S.playing) { msg(''); step(); } });
+  }
+  // Afwisselend voorlezen met twee ingesproken talen (Marco 16 dec.: stopte met vergrendeld scherm in parallelmodus):
+  // in plaats van per vers van mp3 te wisselen (nieuwe bron laden lukt niet als de telefoon de pagina heeft stilgezet)
+  // worden de verzen vooraf in de juiste volgorde aan elkaar geplakt tot één geluidsbestand. Dan speelt er één bestand
+  // door en hoeft op de achtergrond alleen de snelheid per taal te wisselen.
+  function combineer(cb) {
+    S.comb = null;
+    var page = art.dataset.page, au = (art.dataset.audio || '').split(' '), ks = [];
+    S.steps.forEach(function (s) { if (ks.indexOf(s[1]) < 0) ks.push(s[1]); });
+    var ok = ks.length > 1 && ks.every(function (k) { return au.indexOf(k) >= 0 && !get('bg_lz_voice_' + k, ''); });
+    var AC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    if (!ok || !AC || !window.Promise) return cb();
+    var key = page + '|' + S.steps.map(function (s) { return s[0].dataset.v + s[1]; }).join(',');
+    if (S.combs && S.combs[key]) { S.comb = S.combs[key]; return cb(); }
+    msg(t('prep'));
+    if (el().paused || S.a.src === STIL) { stilte(); S.brug = true; }
+    var SR = 22050, ctx = new AC(1, 1, SR);
+    var dec = function (b) { return new Promise(function (y, n) { var r = ctx.decodeAudioData(b, y, n); if (r && r.then) r.then(y, n); }); };
+    Promise.all(ks.map(function (k) {
+      return new Promise(function (y, n) { manifest(k, function (m) { m && m.v ? y(m) : n(); }); }).then(function (m) {
+        return fetch(new URL(BASE() + 'audio/' + DIR[k] + '/' + m.src, location.href).href)
+          .then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(dec)
+          .then(function (buf) { return { k: k, m: m, d: buf.getChannelData(0) }; });
+      });
+    })).then(function (lijst) {
+      var per = {}; lijst.forEach(function (x) { per[x.k] = x; });
+      var gap = Math.round(0.35 * SR), delen = [], n = 0, map = {};
+      for (var i = 0; i < S.steps.length; i++) {
+        var x = per[S.steps[i][1]], seg = x.m.v[S.steps[i][0].dataset.v];
+        if (!seg) throw 0;
+        var a = Math.floor(seg[0] * SR), b = Math.min(x.d.length, Math.ceil(seg[1] * SR));
+        map[i] = [n / SR, (n + b - a) / SR];
+        delen.push(x.d.subarray(a, b)); n += b - a + gap;
+      }
+      var buf = new ArrayBuffer(44 + n * 2), dv = new DataView(buf), w = function (o, z) { for (var j = 0; j < 4; j++) dv.setUint8(o + j, z.charCodeAt(j)); };
+      w(0, 'RIFF'); dv.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true);
+      dv.setUint16(22, 1, true); dv.setUint32(24, SR, true); dv.setUint32(28, SR * 2, true); dv.setUint16(32, 2, true); dv.setUint16(34, 16, true);
+      w(36, 'data'); dv.setUint32(40, n * 2, true);
+      var pcm = new Int16Array(buf, 44, n), o = 0;
+      delen.forEach(function (d) { for (var j = 0; j < d.length; j++) { var v = d[j]; pcm[o + j] = v >= 1 ? 32767 : v <= -1 ? -32768 : v * 32767; } o += d.length + gap; });
+      if (S.combs) Object.keys(S.combs).forEach(function (q) { URL.revokeObjectURL(S.combs[q].url); });
+      S.combs = {}; S.comb = S.combs[key] = { key: key, page: page, url: URL.createObjectURL(new Blob([buf], { type: 'audio/wav' })), map: map };
+      cb();
+    }).catch(function () { cb(); });
   }
   function step() {
     if (!S.playing) return;
@@ -350,6 +395,9 @@
     var rec = (art.dataset.audio || '').split(' ').indexOf(k) >= 0 && !get('bg_lz_voice_' + k, '');
     var dev = function () { speak(k, plain(cell, k), gen, done); };
     var pid = piperId(k), viaPiper = pid && !S.piperKapot ? function () { playPiper(pid, k, S.i, gen, done, dev); } : dev;
+    var c = S.comb;
+    if (rec && c && c.page === art.dataset.page && c.map[S.i] && c.key.split('|')[1] === S.steps.map(function (s) { return s[0].dataset.v + s[1]; }).join(','))
+      return playSeg(c.url, c.map[S.i], k, gen, done, viaPiper);
     if (rec) return playRec(k, row.dataset.v, gen, done, viaPiper);
     viaPiper();
   }
@@ -431,7 +479,12 @@
     manifest(k, function (m) {
       if (gen !== S.gen) return;
       if (!m || !m.v || !m.v[v]) return fallback();
-      var a = el(), url = new URL(BASE() + 'audio/' + DIR[k] + '/' + m.src, location.href).href, seg = m.v[v];
+      playSeg(new URL(BASE() + 'audio/' + DIR[k] + '/' + m.src, location.href).href, m.v[v], k, gen, done, fallback);
+    });
+  }
+  function playSeg(url, seg, k, gen, done, fallback) {
+    {
+      var a = el();
       var target = { gen: gen, end: seg[1], done: done };
       // doorlopend: zelfde mp3, speelt al, en dit vers begint (bijna) waar hij nu is
       if (a.dataset.url === url && !a.paused && seg[0] > a.currentTime - 0.8 && seg[0] < a.currentTime + 1) {
@@ -446,13 +499,14 @@
       };
       if (a.dataset.url === url) return go();
       if (a.paused || a.src === STIL) { stilte(); S.brug = true; }
+      if (url.indexOf('blob:') === 0) S.blobs = S.blobs || {}, S.blobs[url] = url;
       blob(url, function (b) {
         if (gen !== S.gen) return;
         a.dataset.url = url; a.src = b;
         a.addEventListener('loadedmetadata', function f() { a.removeEventListener('loadedmetadata', f); go(); });
         a.load();
       }, function () { fallback(); });
-    });
+    }
   }
   // Piper: per vers een wav in de browser maken (het volgende vers alvast), afspelen met hetzelfde audio-element
   function piperMod() {
