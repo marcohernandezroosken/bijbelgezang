@@ -1,0 +1,37 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Song of Tobít I
+chapter:       
+psalmtitle:    Then Tobit wrote a prayer of rejoicing, and said,
+heading:       Tobít 13:1–8
+transpose:     G
+
+1. Blessed be God that liveth for
+   ever, and blessed be his kingdom.
+
+2. For he doth scourge, and hath mercy: he leadeth down to hell, and bringeth up again:
+   neither is there any that can avoid his hand.
+
+3. Confess him before the Gentiles, ye children of Israel:
+   for he hath scattered us among them.
+
+4. There declare his greatness, and extol him before all the living:
+   for he is our Lord, and he is the God our Father for ever.
+
+5. And he will scourge us for our iniquities, and will have mercy again,
+   and will gather us out of all nations, among whom he hath scattered us.
+
+6. If ye turn to him with your whole heart, and with your whole mind, and deal uprightly before him, then will he turn unto you, and will not hide his face from you. †
+   Therefore see what he will do with you, and confess him with your whole mouth, †
+   and praise the Lord of might, and extol the everlasting King.
+   In the land of my captivity do I praise him, and declare his might and majesty to a sinful nation. †
+   O ye sinners, turn and do justice before him: †
+   who can tell if he will accept you, and have mercy on you?
+
+7. I will extol my God, and my soul shall praise the King of heaven,
+   and shall rejoice in his greatness.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

@@ -356,6 +356,13 @@ def brenton(a, available):
         if os.path.exists(os.path.join(BRENTON_SRC, slug + ".txt")):
             items.append((slug, slug, naam, available.get(slug), f"{boek}-{h}.html#v{v1}"))
             oden[slug] = naam
+    import cantica                               # de canticles van het jaarplan (alleen Engels, Marco 16 dec.)
+    ot_cant = {c[0] for c in cantica.OT}
+    for slug, naam_nl, naam, ranges in cantica.ALLE:
+        if os.path.exists(os.path.join(BRENTON_SRC, slug + ".txt")):
+            d0, boek, h, v1, _ = ranges[0]
+            items.append((slug, slug, naam, None, f"{boek}-{h}.html#v{v1}"))
+            oden[slug] = naam
     pp.zet_tekst_taal("en")
     try:
         for ui, d, osmd in (("nl", BRENTON_DIR, "../osmd.min.js"), ("en", os.path.join(EN_DIR, "psalms"), "../../osmd.min.js")):
@@ -366,14 +373,14 @@ def brenton(a, available):
                 nx = items[k + 1] if k + 1 < len(items) else None
                 nav = {"prev": (f"{pr[1]}.html", pr[2]) if pr else None,
                        "next": (f"{nx[1]}.html", nx[2]) if nx else None,
-                       "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui] if isinstance(key, int) else BRON_KJV[ui],
+                       "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui] if isinstance(key, int) or key in ot_cant else BRON_KJV[ui],
                        "keuze": None, "pt": None}
                 if ui == "nl":
                     nav["home"] = ("../index.html", "Septuaginta Bijbel")
                     nav["read"] = (f"../lezer/{lees}", "", "Luister in Voorleesbijbel")
                     nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{stem}.html", "nl")
                     nav["tekst"] = ([("nl", "Nederlands", f"../{nl_rel}", False)] if nl_rel else []) + \
-                                   [("en", "English (Brenton)" if isinstance(key, int) else "English (KJV)", f"{stem}.html", True)]
+                                   [("en", "English (Brenton)" if isinstance(key, int) or key in ot_cant else "English (KJV)", f"{stem}.html", True)]
                 else:
                     nav["home"] = ("../index.html", "Septuagint Bible")
                     nav["read"] = (f"../bible/{lees}", "", "Listen in the Read-aloud Bible")
@@ -472,8 +479,12 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
         f.write(doc)
     # de Engelse beginpagina
-    odes_en = "\n".join(f'<li><a href="psalms/{slug}.html"><span class="n">{k}</span><span class="t">{_html.escape(naam)}</span></a></li>'
-                         for k, (slug, naam) in enumerate(brenton_oden.items(), 1))
+    import cantica
+    ot_c = {c[0] for c in cantica.OT}
+    li = lambda lijst: "\n".join(f'<li><a href="psalms/{slug}.html"><span class="n">{k}</span><span class="t">{_html.escape(naam)}</span></a></li>'
+                                  for k, (slug, naam) in enumerate(lijst, 1))
+    odes_en = li([x for x in brenton_oden.items() if x[0] not in ot_c])
+    ot_en = li([x for x in brenton_oden.items() if x[0] in ot_c])
     cells = "\n".join(f'<a class="cell" href="psalms/psalm{n}.html">{n}</a>' if n in brenton_nums
                       else f'<span class="cell off">{n}</span>' for n in range(1, 152))
     doc = f"""<!DOCTYPE html>
@@ -515,6 +526,11 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
   <h2>Hymns and odes</h2>
   <ul class="odes">
 {odes_en}
+  </ul>
+
+  <h2>Old Testament canticles</h2>
+  <ul class="odes">
+{ot_en}
   </ul>
   {pp.site_footer(taal="en")}
 </div>

@@ -1,0 +1,46 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Confessions from Timótheos
+chapter:       
+heading:       1 Timótheos 1:15–17; 2:5–6; 3:16; 6:15–16; 2 Timótheos 2:11–13
+transpose:     G
+
+1 Tim. 1:15 This is a faithful saying, and worthy of all acceptation,
+   that Christ Jesus came into the world to save sinners; of whom I am chief.
+
+16. Howbeit for this cause I obtained mercy, †
+   that in me first Jesus Christ might shew forth all longsuffering,
+   for a pattern to them which should hereafter believe on him to life everlasting.
+
+17. Now unto the King eternal, immortal, invisible,
+   the only wise God, be honour and glory for ever and ever. Amen.
+
+1 Tim. 2:5 For there is one God,
+   and one mediator between God and men, the man Christ Jesus;
+
+6. Who gave himself a ransom for all,
+   to be testified in due time.
+
+1 Tim. 3:16 And without controversy great is the mystery of godliness:
+   God was manifest in the flesh, justified in the Spirit, seen of angels, †
+   preached unto the Gentiles, believed on in the world, received up into glory.
+
+1 Tim. 6:15 Which in his times he shall shew, who is the blessed and only Potentate,
+   the King of kings, and Lord of lords;
+
+16. Who only hath immortality, dwelling in the light which no man can approach unto;
+   whom no man hath seen, nor can see: to whom be honour and power everlasting. Amen.
+
+2 Tim. 2:11 It is a faithful saying:
+   For if we be dead with him, we shall also live with him:
+
+12. If we suffer, we shall also reign with him:
+   if we deny him, he also will deny us:
+
+13. If we believe not, yet he abideth faithful:
+   he cannot deny himself.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

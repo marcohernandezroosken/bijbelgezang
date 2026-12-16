@@ -323,6 +323,22 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   alleen aangewezen met de schakelaar in de instellingen (`bg_vb_cw`, `html.cw-aan`).
 - Boeknamen die persoonsnamen zijn: Griekse transliteratie (`NAAM` in lezer.py: Ioudíth, Tobít, Iób, Esaḯas, ...).
 
+## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026)
+- `tools/jaarplan.py` = het plan (Marco's chronologische volgorde, met de aanpassingen uit het Claude-document "Jaarplan lezen en
+  zingen (voorstel)"): OT (LXX, orthodoxe canon zonder 4 Makk, met Enóch vooraan) 1x, NT 2x (dag 1–183, 184–365), hele hoofdstukken
+  verdeeld op Griekse woorden. Zingen: 's ochtends een NT-canticle (cyclus `CYCLUS` in tools/cantica.py), 's avonds een psalm of een
+  OT-canticle; alle psalmen (118 in 11 delen; 9, 17, 68, 77, 88, 105 in 2) en alle 31 OT-canticles 2x per jaar (canticle op de leesdag
+  en 182 dagen later), waar nodig twee korte naburige psalmen op één dag. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
+- `lezer.py` (`jaarplan_json`) schrijft docs/lezer/jaarplan.json (boeknamen, zang-links relatief aan docs/, dagen). lezer.js: blok
+  "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel (NL en EN), met ‹ › per dag; een hoofdstuk met `?plan=<dag><n|o|a>`
+  (n = ochtend/NT, o = avond/OT, a = beide) krijgt een planbalk en loopt na het voorlezen vanzelf naar het volgende hoofdstuk van die dag
+  (`planVerder`, ook zonder Autoplay); aan het eind wordt het lied aangewezen. NL zingt de Engelse tekst (docs/brenton/) waar er geen
+  Nederlandse is (label "Engels").
+- `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
+  (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/ en docs/brenton/; Engelse beginpagina: "Hymns and odes" en "Old Testament
+  canticles". Nog RECTO TONO: tonen nooit zelf doorvoeren; Marco's keuze komt in `TONEN`. NT-cyclus: Marco kiest nog (keuzepagina
+  artifact "Kies de NT-canticles").
+
 ## Conventies
 - **Nummering = Septuaginta.** Bestandsnaam `psalm<N>` gebruikt het LXX-nummer; in de
   header staat `chapter: N (MT)` (bv. `11 (12)`). Het rooster op index gebruikt 1..151.

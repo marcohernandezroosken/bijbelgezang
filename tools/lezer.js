@@ -134,6 +134,7 @@
   function init() {
     art = document.querySelector('article.par');
     i18n(document);
+    planInit();
     if (!art) return;
     have = art.dataset.have.split(' ');
     // taal van de tekst, Parallel aan/uit en de taal van de parallelle tekst (per site, zie K)
@@ -509,13 +510,14 @@
   function finish() {
     unlit();
     if ($('lzRepeat').checked) { S.i = 0; S.steps = buildSteps(); return step(); }
+    if (S.plan) return planVerder();
     if ($('lzAuto').checked) return nextChapter();
     S.playing = false; S.i = 0; setBtn();
   }
-  function nextChapter() {
+  function nextChapter(naar) {
     var n = document.querySelector('.pnav a.next');
-    if (!n) { S.playing = false; setBtn(); return; }
-    var url = n.href;
+    if (!n && !naar) { S.playing = false; setBtn(); return; }
+    var url = naar || n.href;
     fetch(url).then(function (r) { return r.text(); }).then(function (txt) {
       var d = new DOMParser().parseFromString(txt, 'text/html'), w = document.querySelector('.wrap'), nw = d.querySelector('.wrap');
       if (!nw) { location.href = url; return; }
@@ -524,6 +526,119 @@
       init();
       S.steps = buildSteps(); S.i = 0; play();
     }).catch(function () { location.href = url; });
+  }
+
+  // ---- jaarplan (Marco 16 dec.): 's ochtends het NT + een NT-canticle, 's avonds het OT + een psalm of OT-canticle ----
+  var PT = {
+    nl: { today: 'Vandaag', day: 'dag', morning: 'Ochtend', evening: 'Avond', read: 'Lezen', sing: 'Zingen',
+      startm: 'Begin de ochtend', starte: 'Begin de avond', both: 'Beide lezingen achter elkaar', plan: 'Bijbel in een jaar',
+      of: 'van', then: 'Daarna zingen', en: 'Engels', prev: 'Vorige dag', next: 'Volgende dag', back: 'Terug naar vandaag',
+      hint: 'Druk op Voorlezen: de volgende hoofdstukken van vandaag volgen vanzelf.', done: 'De lezing van vandaag is klaar; zing nu het lied hierboven.',
+      nt: 'Nieuwe Testament', ot: 'Oude Testament',
+      intro: 'In een jaar het Nieuwe Testament twee keer en de Septuaginta één keer, in de volgorde waarin de boeken geschreven zijn of zich afspelen; alle psalmen en canticles twee keer.' },
+    en: { today: 'Today', day: 'day', morning: 'Morning', evening: 'Evening', read: 'Read', sing: 'Sing',
+      startm: 'Start the morning', starte: 'Start the evening', both: 'Both readings one after the other', plan: 'Bible in a year',
+      of: 'of', then: 'Then sing', en: 'English', prev: 'Previous day', next: 'Next day', back: 'Back to today',
+      hint: 'Press Read aloud: the next chapters of today follow by themselves.', done: 'Today’s reading is finished; now sing the song above.',
+      nt: 'New Testament', ot: 'Old Testament',
+      intro: 'In one year the New Testament twice and the Septuagint once, in the order in which the books were written or take place; all psalms and canticles twice.' }
+  };
+  function pt(k) { return (PT[lang()] || PT.nl)[k]; }
+  function PBASE() { return art ? BASE() : (lang() === 'en' ? '../../lezer/' : ''); }
+  function ROOT() { return lang() === 'en' ? '../../' : '../'; }
+  function esc(x) { return String(x).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function planData(cb) {
+    if (S.pd) return cb(S.pd);
+    fetch(PBASE() + 'jaarplan.json').then(function (r) { return r.json(); }).then(function (d) { S.pd = d; cb(d); }).catch(function () { });
+  }
+  function dagnr(d) {               // 1 januari = 1; in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag
+    var y = d.getFullYear(), n = Math.round((new Date(y, d.getMonth(), d.getDate()) - new Date(y, 0, 1)) / 864e5) + 1;
+    if (new Date(y, 1, 29).getMonth() === 1 && n > 59) n--;
+    return Math.min(n, 365);
+  }
+  function boekNaam(d, slug) { var b = d.boek[slug]; return b ? b[lang() === 'en' ? 1 : 0] : slug; }
+  function hoofdstukken(d, lijst) {        // [[slug, h], ...] -> 'Genesis 1–3; Exodus 1'
+    var out = [], cur = null;
+    lijst.forEach(function (x) {
+      if (cur && cur.s === x[0]) cur.b = x[1]; else { cur = { s: x[0], a: x[1], b: x[1] }; out.push(cur); }
+    });
+    return out.map(function (g) {
+      var een = d.boek[g.s] && d.boek[g.s][2] === 1;
+      return boekNaam(d, g.s) + (een ? '' : ' ' + g.a + (g.b !== g.a ? '–' + g.b : ''));
+    }).join('; ');
+  }
+  function zangLink(d, k, cls) {
+    var z = d.zang[k][lang() === 'en' ? 'en' : 'nl'];
+    return '<a class="' + (cls || '') + '" href="' + esc(ROOT() + z[1]) + '">' + esc(z[0]) + '</a>' +
+      (z[2] ? ' <span class="pl-en">' + esc(pt('en')) + '</span>' : '');
+  }
+  function lijst(d, n, deel) { var x = d.dagen[n - 1]; return deel === 'n' ? x.n : deel === 'o' ? x.o : x.n.concat(x.o); }
+  function href(x, n, deel) { return x[0] + '-' + x[1] + '.html?plan=' + n + deel; }
+  function datum(n) {
+    var y = new Date().getFullYear(), d = new Date(y, 0, n);
+    if (new Date(y, 1, 29).getMonth() === 1 && n >= 60) d = new Date(y, 0, n + 1);
+    try { return d.toLocaleDateString(lang() === 'en' ? 'en-GB' : 'nl-NL', { weekday: 'long', day: 'numeric', month: 'long' }); } catch (e) { return ''; }
+  }
+  function vandaag(n) {
+    var box = $('vandaag'); if (!box) return;
+    planData(function (d) {
+      var x = d.dagen[n - 1], deel = function (k, titel, lezing, zang, start) {
+        var l = lijst(d, n, k);
+        return '<div class="pl-deel"><h3>' + esc(titel) + ' <small>' + esc(k === 'n' ? pt('nt') : pt('ot')) + '</small></h3>' +
+          '<p><span class="pl-k">' + esc(pt('read')) + '</span> <a href="' + esc(href(l[0], n, k)) + '">' + esc(hoofdstukken(d, l)) + '</a></p>' +
+          '<p><span class="pl-k">' + esc(pt('sing')) + '</span> ' + zang.map(function (z) { return zangLink(d, z); }).join(' · ') + '</p>' +
+          '<a class="lzbtn play" href="' + esc(href(l[0], n, k)) + '">' + PLAYSVG + esc(start) + '</a></div>';
+      };
+      var tn = dagnr(new Date());
+      box.innerHTML = '<div class="pl-kop"><button type="button" class="lzbtn" id="plPrev" title="' + esc(pt('prev')) + '" aria-label="' + esc(pt('prev')) + '">‹</button>' +
+        '<h2>' + esc(n === tn ? pt('today') : datum(n)) + ' <small>' + esc(pt('plan')) + ', ' + esc(pt('day')) + ' ' + n + (n === tn ? ' · ' + esc(datum(n)) : '') + '</small></h2>' +
+        '<button type="button" class="lzbtn" id="plNext" title="' + esc(pt('next')) + '" aria-label="' + esc(pt('next')) + '">›</button></div>' +
+        '<div class="pl-grid">' + deel('n', pt('morning'), x.n, [x.c], pt('startm')) + deel('o', pt('evening'), x.o, x.z, pt('starte')) + '</div>' +
+        '<p class="pl-voet"><a class="lzbtn" href="' + esc(href(x.n[0], n, 'a')) + '">' + PLAYSVG + esc(pt('both')) + '</a>' +
+        (n !== tn ? ' <button type="button" class="lzbtn" id="plNu">' + esc(pt('back')) + '</button>' : '') + '</p>' +
+        '<p class="pl-intro">' + esc(pt('intro')) + '</p>';
+      $('plPrev').onclick = function () { vandaag(n === 1 ? 365 : n - 1); };
+      $('plNext').onclick = function () { vandaag(n === 365 ? 1 : n + 1); };
+      if ($('plNu')) $('plNu').onclick = function () { vandaag(tn); };
+    });
+  }
+  var PLAYSVG = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>';
+  function planInit() {
+    if ($('vandaag')) { vandaag(dagnr(new Date())); return; }
+    var m = /[?&]plan=(\d+)([noa])/.exec(location.search);
+    S.plan = null;
+    if (!m || !art) return;
+    var n = Math.max(1, Math.min(365, +m[1])), deel = m[2], page = art.dataset.page;
+    S.plan = { n: n, deel: deel };
+    planData(function (d) {
+      var l = lijst(d, n, deel), i = l.findIndex(function (x) { return x[0] + '-' + x[1] === page; });
+      if (i < 0) { S.plan = null; return; }
+      S.plan.lijst = l; S.plan.i = i;
+      var x = d.dagen[n - 1], zang = deel === 'n' ? [x.c] : deel === 'o' ? x.z : [x.c].concat(x.z);
+      var bar = document.createElement('div');
+      bar.className = 'planbar';
+      var titel = deel === 'n' ? pt('morning') : deel === 'o' ? pt('evening') : pt('morning') + ' + ' + pt('evening');
+      bar.innerHTML = '<p class="pl-r1"><a href="index.html#vandaag">' + esc(pt('plan')) + '</a> · ' + esc(pt('day')) + ' ' + n + ' · <b>' + esc(titel) + '</b> · ' +
+        (i + 1) + ' ' + esc(pt('of')) + ' ' + l.length + ': ' + esc(hoofdstukken(d, l)) + '</p>' +
+        '<p class="pl-r2">' + (i > 0 ? '<a class="lzbtn" href="' + esc(href(l[i - 1], n, deel)) + '">‹</a> ' : '') +
+        (i + 1 < l.length ? '<a class="lzbtn" href="' + esc(href(l[i + 1], n, deel)) + '">›</a> ' : '') +
+        '<span class="pl-k">' + esc(pt('then')) + ':</span> ' + zang.map(function (z) { return zangLink(d, z, 'pl-zing'); }).join(' · ') + '</p>' +
+        '<p class="pl-hint" id="plHint">' + esc(i + 1 < l.length ? pt('hint') : '') + '</p>';
+      var old = document.querySelector('.planbar'); if (old) old.remove();
+      var h = document.querySelector('h1.ch'); h.parentNode.insertBefore(bar, h);
+    });
+  }
+  function planVerder() {
+    var p = S.plan;
+    if (p && p.lijst && p.i + 1 < p.lijst.length) {
+      var x = p.lijst[p.i + 1];
+      return nextChapter(new URL(href(x, p.n, p.deel), location.href).href);
+    }
+    S.playing = false; S.i = 0; setBtn();
+    var hint = $('plHint');
+    if (hint) { hint.textContent = pt('done'); hint.classList.add('klaar'); }
+    document.querySelectorAll('.planbar .pl-zing').forEach(function (a) { a.classList.add('klaar'); });
+    var b = document.querySelector('.planbar'); if (b) b.scrollIntoView({ block: 'center', behavior: 'smooth' });
   }
 
   ['wheel', 'touchmove'].forEach(function (e) { addEventListener(e, function () { S.userScroll = Date.now(); }, { passive: true }); });

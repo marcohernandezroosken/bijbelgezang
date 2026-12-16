@@ -1,0 +1,35 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Grace has appeared
+chapter:       
+heading:       Títos 2:11–14; 3:4–7
+transpose:     G
+
+Tit. 2:11 For the grace of God that
+   bringeth salvation hath appeared to all men,
+
+12. Teaching us that, denying ungodliness and worldly lusts,
+   we should live soberly, righteously, and godly, in this present world;
+
+13. Looking for that blessed hope,
+   and the glorious appearing of the great God and our Saviour Jesus Christ;
+
+14. Who gave himself for us, that he might redeem us from all iniquity,
+   and purify unto himself a peculiar people, zealous of good works.
+
+Tit. 3:4 But after that the kindness and love
+   of God our Saviour toward man appeared,
+
+5. Not by works of righteousness which we have done, but according to his mercy he saved us,
+   by the washing of regeneration, and renewing of the Holy Ghost;
+
+6. Which he shed on us abundantly
+   through Jesus Christ our Saviour;
+
+7. That being justified by his grace,
+   we should be made heirs according to the hope of eternal life.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

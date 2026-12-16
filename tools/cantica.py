@@ -1,0 +1,115 @@
+"""Nieuwe canticles voor het jaarplan (Marco 16 dec. 2026): de nieuwtestamentische cyclus (20 stuks, waarvan 6 al
+bestonden) en 31 oudtestamentische canticles (Septuaginta-boek Oden + het katholieke getijdengebed).
+
+Ze staan (voorlopig) alleen in het Engels: KJV voor het NT, Brenton voor het OT, gemaakt door tools/brenton_psalmen.py
+(bronnen/en/<slug>.txt -> docs/en/psalms/ en docs/brenton/). Marco vertaalt ze later zelf.
+Toon: nog niet gekozen (tonen nooit zelf doorvoeren, eerst voorstellen): recto tono tot Marco een toon kiest; een toon
+in TONEN hieronder zet de canticle in die toon.
+
+Elk item: (slug, Nederlandse naam, Engelse naam, [(deel, boek, hoofdstuk, eerste, laatste), ...])
+Versnummers volgen de bronnen in bronnen/engels/ (Brenton-telling voor de LXX).
+"""
+
+NT = [
+    ("cant-proloog", "Proloog van Ioánnes", "Prologue of Ioánnes", [("nt", "johannes", 1, 1, 14)]),
+    ("cant-romeinen-8", "Niets zal ons scheiden", "Nothing shall separate us", [("nt", "romeinen", 8, 31, 39)]),
+    ("cant-romeinen-11", "Lof van Gods wijsheid", "The depth of God's wisdom", [("nt", "romeinen", 11, 33, 36)]),
+    ("cant-liefde", "Lied van de liefde", "Song of love", [("nt", "1-korintiers", 13, 4, 13)]),
+    ("cant-efeziers-1", "Lofzang uit Efeziërs", "Hymn from Ephesians", [("nt", "efeziers", 1, 3, 14)]),
+    ("cant-efeziers-2", "Hij is onze vrede", "He is our peace", [("nt", "efeziers", 2, 14, 18)]),
+    ("cant-timotheos", "Belijdenissen uit Timótheos", "Confessions from Timótheos",
+     [("nt", "1-timoteus", 1, 15, 17), ("nt", "1-timoteus", 2, 5, 6), ("nt", "1-timoteus", 3, 16, 16),
+      ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
+    ("cant-titos", "Verschenen genade", "Grace has appeared", [("nt", "titus", 2, 11, 14), ("nt", "titus", 3, 4, 7)]),
+    ("cant-hebreeen", "De Zoon, afstraling van Gods glorie", "The Son, brightness of God's glory", [("nt", "hebreeen", 1, 1, 4)]),
+    ("cant-petros", "Christus leed voor u", "Christ suffered for us", [("nt", "1-petrus", 2, 21, 25)]),
+    ("cant-god-is-liefde", "God is liefde", "God is love", [("nt", "1-johannes", 4, 7, 16)]),
+    ("cant-troon", "Lied voor de troon en het Lam", "Song before the throne and the Lamb",
+     [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14)]),
+    ("cant-overwinning", "Lied van de overwinning", "Song of victory",
+     [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18), ("nt", "openbaring", 12, 10, 12),
+      ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 2), ("nt", "openbaring", 19, 5, 8)]),
+    ("cant-doxologieen", "Doxologieën", "Doxologies",
+     [("nt", "romeinen", 16, 25, 27), ("nt", "hebreeen", 13, 20, 21), ("nt", "judas", 1, 24, 25)]),
+]
+
+OT = [
+    ("cant-mouses-zee", "Lied van Moüsés bij de zee", "Song of Moüsés at the sea", [("lxx", "exodus", 15, 1, 19)]),
+    ("cant-mouses-1", "Lied van Moüsés I", "Song of Moüsés I", [("lxx", "deuteronomium", 32, 1, 21)]),
+    ("cant-mouses-2", "Lied van Moüsés II", "Song of Moüsés II", [("lxx", "deuteronomium", 32, 22, 43)]),
+    ("cant-anna", "Lied van Anna", "Song of Anna", [("lxx", "1-samuel", 2, 1, 10)]),
+    ("cant-david", "Lofprijzing van David", "Blessing of David", [("lxx", "1-kronieken", 29, 10, 13)]),
+    ("cant-tobit-1", "Lofzang van Tobít I", "Song of Tobít I", [("lxx", "tobit", 13, 1, 8)]),
+    ("cant-tobit-2", "Lofzang van Tobít II", "Song of Tobít II", [("lxx", "tobit", 13, 9, 18)]),
+    ("cant-ioudith", "Lied van Ioudíth", "Song of Ioudíth", [("lxx", "judit", 16, 2, 17)]),
+    ("cant-wijsheid", "Gebed om wijsheid", "Prayer for wisdom", [("lxx", "wijsheid", 9, 1, 12)]),
+    ("cant-sirach", "Gebed voor het volk", "Prayer for the people", [("lxx", "sirach", 33, 1, 11), ("lxx", "sirach", 36, 17, 22)]),
+    ("cant-esaias-2", "De berg van de Heere", "The mountain of the Lord", [("lxx", "jesaja", 2, 2, 5)]),
+    ("cant-wijngaard", "Lied van de wijngaard", "Song of the vineyard", [("lxx", "jesaja", 5, 1, 9)]),
+    ("cant-esaias-12", "Dank voor redding", "Thanksgiving for salvation", [("lxx", "jesaja", 12, 1, 6)]),
+    ("cant-esaias-26a", "Lied van de sterke stad", "Song of the strong city", [("lxx", "jesaja", 26, 1, 7)]),
+    ("cant-esaias-26b", "Gebed in de nacht", "Prayer in the night", [("lxx", "jesaja", 26, 8, 20)]),
+    ("cant-esaias-33", "Wie kan wonen bij het vuur", "Who shall dwell with the fire", [("lxx", "jesaja", 33, 13, 16)]),
+    ("cant-ezekias", "Lied van Ezekías", "Song of Ezekías", [("lxx", "jesaja", 38, 10, 20)]),
+    ("cant-esaias-40", "De Heere komt met kracht", "The Lord comes with strength", [("lxx", "jesaja", 40, 10, 17)]),
+    ("cant-esaias-42", "Een nieuw lied", "A new song", [("lxx", "jesaja", 42, 10, 16)]),
+    ("cant-esaias-45", "Elke knie zal buigen", "Every knee shall bow", [("lxx", "jesaja", 45, 15, 25)]),
+    ("cant-sion", "Vreugde over Sion", "Joy over Sion", [("lxx", "jesaja", 61, 10, 11), ("lxx", "jesaja", 62, 1, 5)]),
+    ("cant-jerusalem", "Troost van Jerusalem", "Comfort of Jerusalem", [("lxx", "jesaja", 66, 10, 14)]),
+    ("cant-ieremias-14", "Klacht van het volk", "Lament of the people", [("lxx", "jeremia", 14, 17, 21)]),
+    ("cant-herder", "De Herder verzamelt Israël", "The Shepherd gathers Israel", [("lxx", "jeremia", 38, 10, 14)]),
+    ("cant-nieuw-hart", "Een nieuw hart", "A new heart", [("lxx", "ezechiel", 36, 24, 28)]),
+    ("cant-azarias", "Gebed van Azarías", "Prayer of Azarías", [("lxx", "daniel", 3, 26, 45)]),
+    ("cant-gezegend", "Gezegend bent U", "Blessed art thou", [("lxx", "daniel", 3, 52, 56)]),
+    ("cant-drie-jongemannen", "Lied van de drie jongemannen", "Song of the three young men", [("lxx", "daniel", 3, 57, 88)]),
+    ("cant-ionas", "Gebed van Ionás", "Prayer of Ionás", [("lxx", "jona", 2, 3, 10)]),
+    ("cant-ambakoum", "Gebed van Ambakóum", "Prayer of Ambakóum", [("lxx", "habakuk", 3, 2, 19)]),
+    ("cant-manasses", "Gebed van Manassés", "Prayer of Manassés", [("lxx", "gebed-van-manasse", 1, 1, 15)]),
+]
+
+# toon per canticle zodra Marco er een kiest (bv. "cant-proloog": "VIII.1"); zonder toon: recto tono
+TONEN = {}
+
+# de bestaande oden in de NT-cyclus (Nederlandse pagina in docs/oden/, Engelse in docs/en/psalms/)
+BESTAAND = {
+    "zaligsprekingen": ("Zaligsprekingen", "The Beatitudes"),
+    "ode-mariam": ("Ode van Mariám", "Ode of Mariám"),
+    "ode-zacharias": ("Ode van Zacharías", "Ode of Zacharías"),
+    "ode-sumeon": ("Ode van Sumeón", "Ode of Sumeón"),
+    "ode-filippenzen": ("Belijdenis uit Filippenzen", "Confession from Philippians"),
+    "ode-kolossenzen": ("Belijdenis uit Kolossenzen", "Confession from Colossians"),
+}
+
+# de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
+CYCLUS = ["zaligsprekingen", "ode-mariam", "ode-zacharias", "ode-sumeon", "cant-proloog", "cant-romeinen-8",
+          "cant-romeinen-11", "cant-liefde", "cant-efeziers-1", "cant-efeziers-2", "ode-filippenzen", "ode-kolossenzen",
+          "cant-timotheos", "cant-titos", "cant-hebreeen", "cant-petros", "cant-god-is-liefde", "cant-troon",
+          "cant-overwinning", "cant-doxologieen"]
+
+ALLE = NT + OT
+
+NAMEN_NL = {"johannes": "Ioánnes", "romeinen": "Romeinen", "1-korintiers": "1 Korintiërs", "efeziers": "Efeziërs",
+            "1-timoteus": "1 Timótheos", "2-timoteus": "2 Timótheos", "titus": "Títos", "hebreeen": "Hebreeën",
+            "1-petrus": "1 Pétros", "1-johannes": "1 Ioánnes", "openbaring": "Openbaring", "judas": "Ióudas",
+            "exodus": "Exodus", "deuteronomium": "Deuteronomium", "1-samuel": "1 Koninkrijken", "1-kronieken": "1 Kronieken",
+            "tobit": "Tobít", "judit": "Ioudíth", "wijsheid": "Wijsheid", "sirach": "Sirách", "jesaja": "Esaḯas",
+            "jeremia": "Ieremías", "ezechiel": "Iezekiél", "daniel": "Daniél", "jona": "Ionás", "habakuk": "Ambakóum",
+            "gebed-van-manasse": "Gebed van Manassés"}
+NAMEN_EN = dict(NAMEN_NL, romeinen="Romans", efeziers="Ephesians", hebreeen="Hebrews", openbaring="Revelation",
+                deuteronomium="Deuteronomy", wijsheid="Wisdom", **{"1-korintiers": "1 Corinthians", "1-samuel": "1 Kingdoms",
+                "1-kronieken": "1 Chronicles", "gebed-van-manasse": "Prayer of Manassés"})
+
+
+def plaats(ranges, namen):
+    """'Romeinen 16:25–27; Hebreeën 13:20–21' uit de ranges; namen = {boekslug: naam}."""
+    out, vorig = [], None
+    for deel, boek, h, a, b in ranges:
+        v = f"{a}" if a == b else f"{a}–{b}"
+        if (boek, h) == vorig:
+            out[-1] += f", {v}"
+        elif vorig and boek == vorig[0]:
+            out.append(f"{h}:{v}")
+        else:
+            out.append(f"{namen.get(boek, boek)} {h}:{v}")
+        vorig = (boek, h)
+    return "; ".join(out)

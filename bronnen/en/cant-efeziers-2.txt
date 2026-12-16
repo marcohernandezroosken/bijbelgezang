@@ -1,0 +1,27 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         He is our peace
+chapter:       
+heading:       Ephesians 2:14–18
+transpose:     G
+
+14. For he is our peace, who hath made both one,
+   and hath broken down the middle wall of partition between us;
+
+15. Having abolished in his flesh the enmity, †
+   even the law of commandments contained in ordinances;
+   for to make in himself of twain one new man, so making peace;
+
+16. And that he might reconcile both unto God in one body by the cross,
+   having slain the enmity thereby:
+
+17. And came and preached peace to you which were afar off,
+   and to them that were nigh.
+
+18. For through him we both have access
+   by one Spirit unto the Father.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

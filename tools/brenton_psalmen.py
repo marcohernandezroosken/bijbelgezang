@@ -235,6 +235,55 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
     return "\n".join(out) + "\n"
 
 
+# afkortingen voor het eerste vers van elk stuk in een canticle uit meer plaatsen ("Rev. 5:9")
+AFK = {"romeinen": "Rom.", "hebreeen": "Heb.", "judas": "Jude.", "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.",
+       "titus": "Tit.", "openbaring": "Rev.", "sirach": "Sir.", "jesaja": "Isa."}
+
+
+def maak_cant(slug, naam, ranges, plaats, toon):
+    """Een canticle uit tools/cantica.py (één of meer stukken). Zonder toon: recto tono (geen '|')."""
+    verzen, titel = [], ""
+    for deel, boek, h, v1, v2 in ranges:
+        eerste_stuk = True
+        for line in open(os.path.join(ROOT, "bronnen", "engels", deel, boek + ".txt"), encoding="utf-8"):
+            if "\t" not in line:
+                continue
+            ref, t = line.rstrip("\n").split("\t", 1)
+            c, v = ref.split(":")
+            if int(c) == h and v.isdigit() and v1 <= int(v) <= v2:
+                lab = v
+                if len(ranges) > 1 and eerste_stuk:
+                    lab = f"{AFK.get(boek, boek[:3].title() + '.')} {h}:{v}"
+                eerste_stuk = False
+                verzen.append((lab, t.strip()))
+    # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
+    m = re.match(r"^((?:Then|And|and) .{3,110}?(?:said|saying|spoke),)\s+(.*)$", verzen[0][1])
+    if m and m.group(1).lower() == "and said,":
+        verzen[0] = (verzen[0][0], m.group(2)[:1].upper() + m.group(2)[1:])
+    elif m:
+        titel, verzen[0] = m.group(1), (verzen[0][0], m.group(2)[:1].upper() + m.group(2)[1:])
+    verzen[0] = (verzen[0][0], verzen[0][1][:1].upper() + verzen[0][1][1:])
+    out = ["# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);",
+           "# niet met de hand bewerken", f"label:         {naam}", "chapter:       "]
+    if titel:
+        out.append(f"psalmtitle:    {titel}")
+    out += [f"heading:       {plaats}"]
+    out += ([f"toon:          {toon}", "pointering:    palmer"] if toon else []) + ["transpose:     G", ""]
+    eerste = True
+    for v, t in verzen:
+        a, b = vers(t, eerste=eerste)
+        eerste = False
+        regels = a + (b or [])
+        if not toon:
+            regels = [r.replace("|", "") for r in regels]
+        sep = " " if not v.isdigit() else ". "
+        out.append(f"{v}{sep}" + regels[0])
+        out += ["   " + r for r in regels[1:]]
+        out.append("")
+    out += DOXO if toon else [r.replace("|", "") for r in DOXO]
+    return "\n".join(out) + "\n"
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     palmer.zet_taal("en")
@@ -257,8 +306,15 @@ def main():
         path = os.path.join(OUT, f"{slug}.txt")
         open(path, "w", encoding="utf-8").write(maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon))
         palmer.herpointeer(path)
+    import cantica
+    for slug, naam_nl, naam_en, ranges in cantica.ALLE:
+        toon = cantica.TONEN.get(slug)
+        path = os.path.join(OUT, f"{slug}.txt")
+        open(path, "w", encoding="utf-8").write(maak_cant(slug, naam_en, ranges, cantica.plaats(ranges, cantica.NAMEN_EN), toon))
+        if toon:
+            palmer.herpointeer(path)
     palmer.zet_taal("nl")
-    print(f"gezet: bronnen/en/ ({len(ps)} psalmen, Brenton; {len(ODEN)} oden, KJV)")
+    print(f"gezet: bronnen/en/ ({len(ps)} psalmen, Brenton; {len(ODEN)} oden, KJV; {len(cantica.ALLE)} canticles)")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,64 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Song of victory
+chapter:       
+psalmtitle:    And the seventh angel sounded; and there were great voices in heaven, saying,
+heading:       Revelation 11:15, 17–18; 12:10–12; 15:3–4; 19:1–2, 5–8
+transpose:     G
+
+Rev. 11:15 The kingdoms of this world are become the kingdoms of our Lord, and of his Christ;
+   and he shall reign for ever and ever.
+
+Rev. 11:17 Saying, We give thee thanks, O LORD God Almighty, which art, and wast, and art to come;
+   because thou hast taken to thee thy great power, and hast reigned.
+
+18. And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, †
+   and that thou shouldest give reward unto thy servants the prophets, †
+   and to the saints, and them that fear thy name, small and great;
+   and shouldest destroy them which destroy the earth.
+
+Rev. 12:10 And I heard a loud voice saying in heaven, Now is come salvation, †
+   and strength, and the kingdom of our God, and the power of his Christ:
+   for the accuser of our brethren is cast down, †
+   which accused them before our God day and night.
+
+11. And they overcame him by the blood of the Lamb, and by the word of their testimony;
+   and they loved not their lives unto the death.
+
+12. Therefore rejoice, ye heavens, and ye that dwell in them. †
+   Woe to the inhabiters of the earth and of the sea!
+   for the devil is come down unto you, having great wrath, †
+   because he knoweth that he hath but a short time.
+
+Rev. 15:3 And they sing the song of Moses the servant of God, and the song of the Lamb, †
+   saying, Great and marvellous are thy works, Lord God Almighty;
+   just and true are thy ways, thou King of saints.
+
+4. Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy:
+   for all nations shall come and worship before thee; for thy judgments are made manifest.
+
+Rev. 19:1 And after these things I heard a great voice of much people in heaven, †
+   saying, Alleluia;
+   Salvation, and glory, and honour, and power, unto the Lord our God:
+
+2. For true and righteous are his judgments:
+   for he hath judged the great whore, which did corrupt the earth with her fornication, †
+   and hath avenged the blood of his servants at her hand.
+
+Rev. 19:5 And a voice came out of the throne, saying, Praise our God,
+   all ye his servants, and ye that fear him, both small and great.
+
+6. And I heard as it were the voice of a great multitude, and as the voice of many waters, †
+   and as the voice of mighty thunderings, saying, Alleluia:
+   for the Lord God omnipotent reigneth.
+
+7. Let us be glad and rejoice, and give honour to him:
+   for the marriage of the Lamb is come, and his wife hath made herself ready.
+
+8. And to her was granted that she should be arrayed in fine linen, clean and white:
+   for the fine linen is the righteousness of saints.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

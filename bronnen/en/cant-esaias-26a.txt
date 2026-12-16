@@ -1,0 +1,31 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Song of the strong city
+chapter:       
+heading:       Esaḯas 26:1–7
+transpose:     G
+
+1. In that day they shall sing this song in the land of Judea;
+   Behold a strong city; and he shall make salvation its wall and bulwark.
+
+2. Open ye the gates,
+   let the nation enter that keeps righteousness, and keeps truth,
+
+3. supporting truth, and keeping peace:
+   for on thee, O Lord,
+
+4. they have trusted with confidence for ever,
+   the great, the eternal God;
+
+5. who hast humbled and brought down them that dwell on high,
+   thou shalt cast down strong cities, and bring them to the ground.
+
+6. And the feet of the meek and lowly shall trample them.
+
+7. The way of the godly is made straight:
+   the way of the godly is also prepared.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

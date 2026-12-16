@@ -1,0 +1,50 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Every knee shall bow
+chapter:       
+heading:       Esaḯas 45:15–25
+transpose:     G
+
+15. For thou art God, yet we knew it not,
+   the God of Israel, the Saviour.
+
+16. All that are opposed to him shall be ashamed and confounded, and shall walk in shame:
+   ye isles, keep a feast to me.
+
+17. Israel is saved by the Lord with an everlasting salvation:
+   they shall not be ashamed nor confounded for evermore.
+
+18. Thus saith the Lord that made the heaven, this God that created the earth, and made it;
+   he marked it out, he made it not in vain, but formed it to be inhabited: †
+   I am the Lord, and there is none beside.
+
+19. I have not spoken in secret, nor in a dark place of the earth: †
+   I said not to the seed of Jacob, Seek vanity:
+   I, even I, am the Lord, speaking righteousness, and proclaiming truth.
+
+20. Assemble yourselves and come; take counsel together, ye that escape of the nations:
+   they that set up wood, even their graven image, †
+   have no knowledge, nor they who pray to gods that do not save.
+
+21. If they will declare, let them draw nigh, that they may know together, †
+   who has caused these things to be heard from the beginning: then was it told you.
+   I am God, and there is not another beside me; †
+   a just God and a Saviour; there is none but me.
+
+22. Turn ye to me, and ye shall be saved, ye that come from the end of the earth:
+   I am God, and there is none other.
+
+23. By myself I swear, righteousness shall surely proceed out of my mouth; †
+   my words shall not be frustrated;
+   that to me every knee shall bend, and every tongue shall swear by God,
+
+24. saying, Righteousness and glory shall come to him:
+   and all that remove them from their borders shall be ashamed.
+
+25. By the Lord shall they be justified,
+   and in God shall all the seed of the children of Israel be glorified.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

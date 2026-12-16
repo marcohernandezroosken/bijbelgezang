@@ -1,0 +1,28 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Blessing of David
+chapter:       
+psalmtitle:    And king David blessed the Lord before the congregation, saying,
+heading:       1 Chronicles 29:10–13
+transpose:     G
+
+10. Blessed art thou, O Lord God of Israel,
+   our Father, from everlasting and to everlasting.
+
+11. Thine, O Lord, is the greatness, and the power, †
+   and the glory, and the victory, and the might:
+   for thou art Lord of all things that are in heaven and upon the earth: †
+   before thy face every king and nation is troubled.
+
+12. From thee come wealth and glory: †
+   thou, O Lord, rulest over all, †
+   the Lord of all dominion, and in thy hand is strength and rule;
+   and thou art almighty with thy hand to increase and establish all things.
+
+13. And now, Lord, we give thanks to thee,
+   and praise thy glorious name.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

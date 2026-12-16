@@ -1,0 +1,29 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Comfort of Jerusalem
+chapter:       
+heading:       Esaḯas 66:10–14
+transpose:     G
+
+10. Rejoice, O Jerusalem, †
+   and all ye that love her hold in her a general assembly:
+   rejoice greatly with her, all that now mourn over her:
+
+11. that ye may suck, and be satisfied with the breast of her consolation;
+   that ye may milk out, and delight yourselves with the influx of her glory.
+
+12. For thus saith the Lord, Behold, I turn toward them as a river of peace, †
+   and as a torrent bringing upon them in a flood the glory of the Gentiles:
+   their children shall be borne upon the shoulders, and comforted on the knees.
+
+13. As if his mother should comfort one, so will I also comfort you;
+   and ye shall be comforted in Jerusalem.
+
+14. And ye shall see, and your heart shall rejoice, and your bones shall thrive like grass:
+   and the hand of the Lord shall be known to them that fear him, †
+   and he shall threaten the disobedient.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

@@ -211,6 +211,33 @@ CSS = """
 /* woorden uit de concordantie: alleen aangewezen als de schakelaar aanstaat */
 html:not(.cw-aan) .lz a.cw{color:inherit;text-decoration:none;font-weight:inherit;pointer-events:none;cursor:text}
 .lz .naar{text-align:center;margin:-.6em 0 1.2em;font-size:.9em}
+/* jaarplan (Marco 16 dec.): blok 'Vandaag' op de index, balk bovenaan een hoofdstuk */
+.vandaag{margin:1.2em 0 1.6em;padding:1em 1.1em 1.1em;border:1px solid rgba(var(--accent-rgb),.35);border-radius:14px;
+ background:rgba(var(--accent-rgb),.05)}
+.vandaag:empty{display:none}
+.pl-kop{display:flex;align-items:center;justify-content:space-between;gap:.6em}
+.pl-kop h2{margin:0;border:0;padding:0;text-align:center;font-size:1.3em;text-transform:none;letter-spacing:0}
+.pl-kop h2 small{display:block;font-size:.62em;color:var(--mute);font-weight:400;letter-spacing:.02em}
+.pl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:.8em 1.4em;margin:.8em 0 .4em}
+.pl-deel h3{margin:0 0 .3em;color:var(--accent);font-size:1.08em}
+.pl-deel h3 small{color:var(--mute);font-weight:400;font-size:.78em;margin-left:.3em}
+.pl-deel p{margin:.2em 0}
+.pl-deel .lzbtn{display:inline-block;margin-top:.55em;text-decoration:none}
+.vandaag a{color:var(--accent)}
+.vandaag a.lzbtn.play,.planbar a.lzbtn.play{color:var(--paper)}
+.pl-k{color:var(--mute);font-size:.85em;margin-right:.2em}
+.pl-en{font-size:.72em;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:0 .45em;vertical-align:.1em}
+.pl-voet{text-align:center;margin:.7em 0 .2em}
+.pl-voet .lzbtn{text-decoration:none;display:inline-block}
+.pl-intro{color:var(--mute);font-size:.8em;text-align:center;margin:.6em 0 0}
+.planbar{border:1px solid rgba(var(--accent-rgb),.35);border-radius:12px;padding:.55em .9em;margin:0 0 1em;font-size:.9em;
+ background:rgba(var(--accent-rgb),.05);text-align:center}
+.planbar p{margin:.15em 0}
+.planbar a{color:var(--accent)}
+.planbar .lzbtn{text-decoration:none;display:inline-block;padding:.1em .7em}
+.planbar .pl-hint{color:var(--mute);font-size:.85em}
+.planbar .pl-hint.klaar{color:var(--accent);font-weight:600}
+.planbar a.pl-zing.klaar{background:var(--accent);color:var(--paper);border-radius:999px;padding:.2em .8em;text-decoration:none}
 .lz .naar a{color:var(--accent)}
 """
 
@@ -423,6 +450,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             etitel, echs = lees(fe) if os.path.exists(fe) else (EN_LXX.get(slug, naam), {})
             etitel = NAAM[slug][1] if slug in NAAM else NAAM_EN_NT.get(slug, etitel)
             boeken.append((deel, naam, slug, titel, list(chs), chs, etitel, echs))
+    if nl_site:
+        jaarplan_json(lz_dir, boeken, nl, root_dir=os.path.dirname(lz_dir))
     seq = [(b, c) for b in boeken for c in b[4]]
     href = lambda b, c: f'{b[2]}-{c}.html'
     label = lambda b, c: b[1] if len(b[4]) == 1 else f'{b[1]} {c}'
@@ -555,6 +584,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                  if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enóch: {BRON_EN["overig"]} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
+<section class="vandaag" id="vandaag" aria-live="polite"></section>
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}<br>{bronregel}</p>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook">{alleen}</div>
 <div id="boeken">{''.join(secties)}</div>
@@ -582,6 +612,57 @@ q.addEventListener('input',filter);filter();}})();
             os.remove(f)
     print(f'gezet: {"lezer" if nl_site else "en/bible"} ({len(seq)} hoofdstukken, {n_nl} met eigen vertaling, '
           f'{n_links} woorden naar de concordantie)')
+
+
+def jaarplan_json(lz_dir, boeken, nl, root_dir):
+    """docs/lezer/jaarplan.json voor het blok 'Vandaag' en het doorlopen van de lezingen (tools/jaarplan.py, lezer.js).
+    Zang-links zijn relatief aan docs/; de Nederlandse site zingt de Engelse tekst (docs/brenton/) waar er (nog) geen
+    Nederlandse is."""
+    import sys
+    sys.path.insert(0, os.path.join(HERE, 'tools'))
+    import jaarplan
+    import cantica
+    import brenton_psalmen
+    dagen = jaarplan.plan()
+    boek = {b[2]: [b[1], b[6], len(b[4])] for b in boeken}
+    plaats_oud = {o[0]: o[8] for o in brenton_psalmen.ODEN}
+    bestaat = lambda rel: os.path.exists(os.path.join(root_dir, rel))
+    zang = {}
+
+    def ps_key(p, a, b, rub):
+        k = f'ps{p}' + (f':{a}-{b}' if a else '')
+        if k not in zang:
+            vs = f':{a}–{b}' if a else ''
+            nlv = nl.get(('psalmen', p), {}).get('v', {})
+            nums = [int(v) for v in nlv if v.isdigit()]
+            ned = bestaat(f'psalmen/psalm{p}.html') and nums and max(nums) >= (b or 0)
+            zang[k] = {'nl': [f'Psalm {p}{vs}' + (f' ({rub})' if rub else ''),
+                              f'psalmen/psalm{p}.html' if ned else f'brenton/psalm{p}.html', 0 if ned else 1],
+                       'en': [f'Psalm {p}{vs}', f'en/psalms/psalm{p}.html', 0]}
+        return k
+
+    def c_key(slug):
+        if slug not in zang:
+            if slug in cantica.BESTAAND:
+                nlnaam, ennaam = cantica.BESTAAND[slug]
+                pl = plaats_oud.get(slug, '')
+                ned = bestaat(f'oden/{slug}.html')
+                zang[slug] = {'nl': [f'{nlnaam} ({pl})', f'oden/{slug}.html' if ned else f'brenton/{slug}.html', 0 if ned else 1],
+                              'en': [f'{ennaam} ({pl})', f'en/psalms/{slug}.html', 0]}
+            else:
+                c = next(x for x in cantica.ALLE if x[0] == slug)
+                zang[slug] = {'nl': [f'{c[1]} ({cantica.plaats(c[3], cantica.NAMEN_NL)})', f'brenton/{slug}.html', 1],
+                              'en': [f'{c[2]} ({cantica.plaats(c[3], cantica.NAMEN_EN)})', f'en/psalms/{slug}.html', 0]}
+        return slug
+    uit = []
+    for d in dagen:
+        z = [ps_key(*x[1:]) if x[0] == 'ps' else c_key(x[1]) for x in d['z']]
+        uit.append({'n': d['n'], 'o': d['o'], 'z': z, 'c': c_key(d['c'])})
+    data = {'boek': boek, 'zang': zang, 'dagen': uit}
+    txt = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    path = os.path.join(lz_dir, 'jaarplan.json')
+    if not os.path.exists(path) or open(path, encoding='utf-8').read() != txt:
+        open(path, 'w', encoding='utf-8').write(txt)
 
 
 def verzen(slug, c, taal, odes=None, _cache={}):

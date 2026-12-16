@@ -1,0 +1,25 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Who shall dwell with the fire
+chapter:       
+heading:       Esaḯas 33:13–16
+transpose:     G
+
+13. They that are afar off shall hear what I
+   have done; they that draw nigh shall know my strength.
+
+14. The sinners in Sion have departed; trembling shall seize the ungodly.
+   Who will tell you that a fire is kindled? Who will tell you of the eternal place?
+
+15. He that walks in righteousness, speaking rightly, †
+   hating transgression and iniquity, and shaking his hands from gifts,
+   stopping his ears that he should not hear the judgment of blood, †
+   shutting his eyes that he should not see injustice;
+
+16. he shall dwell in a high cave of a strong rock:
+   bread shall be given him, and his water shall be sure.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

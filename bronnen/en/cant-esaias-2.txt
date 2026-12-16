@@ -1,0 +1,27 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         The mountain of the Lord
+chapter:       
+heading:       Esaḯas 2:2–5
+transpose:     G
+
+2. For in the last days the mountain of the Lord shall be glorious, †
+   and the house of God shall be on the top of the mountains,
+   and it shall be exalted above the hills; and all nations shall come to it.
+
+3. And many nations shall go and say, Come, †
+   and let us go up to the mountain of the Lord, and to the house of the God of Jacob;
+   and he will tell us his way, and we will walk in it: †
+   for out of Sion shall go forth the law, and the word of the Lord out of Jerusalem.
+
+4. And he shall judge among the nations, and shall rebuke many people: †
+   and they shall beat their swords into plough-shares, and their spears into sickles:
+   and nation shall not take up sword against nation, neither shall they learn to war any more.
+
+5. And now, O house of Jacob, come,
+   and let us walk in the light of the Lord.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

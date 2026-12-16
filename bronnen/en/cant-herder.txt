@@ -1,0 +1,28 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         The Shepherd gathers Israel
+chapter:       
+heading:       Ieremías 38:10–14
+transpose:     G
+
+10. Hear the words of the Lord, ye nations, and proclaim them to the islands afar off;
+   say, He that scattered Israel will also gather him, †
+   and keep him as one that feeds his flock.
+
+11. For the Lord has ransomed Jacob,
+   he has rescued him out of the hand of them that were stronger than he.
+
+12. And they shall come, and shall rejoice in the mount of Sion, and shall come to the good things of the Lord, †
+   even to a land of corn, and wine, and fruits, and cattle, and sheep:
+   and their soul shall be as a fruitful tree; and they shall hunger no more.
+
+13. Then shall the virgins rejoice in the assembly of youth, and the old men shall rejoice;
+   and I will turn their mourning into joy, and will make them merry.
+
+14. I will expand and cheer with wine the soul of the priests the sons of Levi,
+   and my people shall be satisfied with my good things: thus saith the Lord.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

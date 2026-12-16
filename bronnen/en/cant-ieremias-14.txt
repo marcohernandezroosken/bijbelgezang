@@ -1,0 +1,29 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Lament of the people
+chapter:       
+heading:       Ieremías 14:17–21
+transpose:     G
+
+17. And thou shalt speak this word to them; Let your eyes shed tears day and night, and let them not cease:
+   for the daughter of my people has been sorely bruised, and her plague is very grievous.
+
+18. If I go forth into the plain, then behold the slain by the sword!
+   and if I enter into the city, then behold the distress of famine! †
+   for priest and prophet have gone to a land which they knew not.
+
+19. Hast thou utterly rejected Juda? and has thy soul departed from Sion? †
+   wherefore hast thou smitten us, and there is no healing for us?
+   we waited for peace, but there was no prosperity; †
+   for a time of healing, and behold trouble!
+
+20. We know, O Lord, our sins, and the iniquities of our fathers:
+   for we have sinned before thee.
+
+21. Refrain for thy name's sake, destroy not the throne of thy glory:
+   remember, break not thy covenant with us.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

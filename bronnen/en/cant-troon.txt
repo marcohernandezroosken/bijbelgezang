@@ -1,0 +1,40 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Song before the throne and the Lamb
+chapter:       
+heading:       Revelation 4:8, 11; 5:9–14
+transpose:     G
+
+Rev. 4:8 And the four beasts had each of them six wings about him; and they were full of eyes within:
+   and they rest not day and night, saying, Holy, holy, †
+   holy, LORD God Almighty, which was, and is, and is to come.
+
+Rev. 4:11 Thou art worthy, O Lord, to receive glory and honour and power:
+   for thou hast created all things, and for thy pleasure they are and were created.
+
+Rev. 5:9 And they sung a new song, saying, †
+   Thou art worthy to take the book, and to open the seals thereof:
+   for thou wast slain, and hast redeemed us to God by thy blood out of every kindred, †
+   and tongue, and people, and nation;
+
+10. And hast made us unto our God kings and priests:
+   and we shall reign on the earth.
+
+11. And I beheld, and I heard the voice of many angels round about the throne and the beasts and the elders:
+   and the number of them was ten thousand times ten thousand, and thousands of thousands;
+
+12. Saying with a loud voice, Worthy is the Lamb that was slain to receive power,
+   and riches, and wisdom, and strength, and honour, and glory, and blessing.
+
+13. And every creature which is in heaven, and on the earth, †
+   and under the earth, and such as are in the sea, and all that are in them,
+   heard I saying, Blessing, and honour, and glory, and power, †
+   be unto him that sitteth upon the throne, and unto the Lamb for ever and ever.
+
+14. And the four beasts said, Amen.
+   And the four and twenty elders fell down and worshipped him that liveth for ever and ever.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

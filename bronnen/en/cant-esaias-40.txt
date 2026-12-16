@@ -1,0 +1,36 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         The Lord comes with strength
+chapter:       
+heading:       Esaḯas 40:10–17
+transpose:     G
+
+10. Behold the Lord! The Lord is coming with strength, and his arm is with power:
+   behold, his reward is with him, and his work before him.
+
+11. He shall tend his flock as a shepherd,
+   and he shall gather the lambs with his arm, and shall soothe them that are with young.
+
+12. Who has measured the water in his hand, †
+   and the heaven with a span, and all the earth in a handful?
+   Who has weighed the mountains in scales, and the forests in a balance?
+
+13. Who has known the mind of the Lord?
+   and who has been his counsellor, to instruct him?
+
+14. Or with whom has he taken counsel, and he has instructed him?
+   or who has taught him judgment, or who has taught him the way of understanding;
+
+15. since all the nations are counted as a drop from a bucket,
+   and as the turning of a balance, and shall be counted as spittle?
+
+16. And Libanus is not enough to burn,
+   nor all beasts enough for a whole-burnt offering:
+
+17. and all the nations are as nothing,
+   and counted as nothing.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

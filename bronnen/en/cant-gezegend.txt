@@ -1,0 +1,28 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Blessed art thou
+chapter:       
+heading:       Daniél 3:52–56
+transpose:     G
+
+52. Blessed art thou, O Lord God of our fathers: †
+   and to be praised and exalted above all for ever.
+   And blessed is thy glorious and holy name: †
+   and to be praised and exalted above all for ever.
+
+53. Blessed art thou in the temple of thy holy glory:
+   and to be praised and glorified above all for ever.
+
+54. Blessed art thou that beholdest the depths, and sittest upon the cherubim:
+   and to be praised and exalted above all for ever.
+
+55. Blessed art thou on the glorious throne of thy kingdom:
+   and to be praised and glorified above all for ever.
+
+56. Blessed art thou in the firmament of heaven:
+   and above all to be praised and glorified for ever.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.
