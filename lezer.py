@@ -81,23 +81,27 @@ KOL = {'g': 'el', 'e': 'en', 'n': 'nl'}
 BRON = {'lxx': 'Grieks van de Septuaginta-uitgave van Brenton (Londen, 1851; publiek domein).',
         'nt': 'Nestle 1904 (biblicalhumanities.org, CC0).',
         'overig': 'Grieks van 1 Enóch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
-                  'Chester Beatty–Michigan, P.Oxy. 2069); versgrenzen en tekens bewerkt.'}
+                  'Chester Beatty–Michigan); versgrenzen en tekens bewerkt.'}
 BRON_EN = {'lxx': 'Greek and English: Brenton’s edition of the Septuagint (London, 1851; public domain).',
            'nt': 'Greek: Nestle 1904 (biblicalhumanities.org, CC0). English: King James Version (public domain).',
            'overig': 'Greek of 1 Enóch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
-                     'Chester Beatty–Michigan, P.Oxy. 2069); verse divisions and signs adapted.'}
+                     'Chester Beatty–Michigan); verse divisions and signs adapted. English: AI translation from the Greek '
+                     '(provisional); 97:1–5 after R. H. Charles (1917, from the Ethiopic; public domain).'}
 EN_BRON = {'lxx': 'Engels: Brentons vertaling (1851; publiek domein).',
-           'nt': 'Engels: King James Version (publiek domein).', 'overig': ''}
+           'nt': 'Engels: King James Version (publiek domein).',
+           'overig': 'Engels: AI-vertaling uit het Grieks (voorlopig); 97:1–5 naar R. H. Charles (1917, uit het Ethiopisch; '
+                     'publiek domein).'}
 NL_BRON = 'Nederlands: vertaling van Marco Hernandez Roosken (CC BY-NC 4.0).'
 NL_BRON_EN = 'Dutch: translation by Marco Hernandez Roosken (CC BY-NC 4.0).'
 # Enóch (Marco 16 dec. 2026): de Nederlandse tekst is een AI-vertaling; Marco vertaalt Enóch zelf als eerste na de psalmen
 AI_BOEKEN = {'enoch'}
+OPMAAK_EN = {'enoch'}    # Engels met opmaak zoals tekst/ (*cursief*, [^voetnoot]); Brenton/KJV zijn platte tekst
 AI_BRON = 'Nederlands: AI-vertaling (voorlopig), nog niet de vertaling van Marco Hernandez Roosken.'
 AI_BRON_EN = 'Dutch: AI translation (provisional), not yet the translation by Marco Hernandez Roosken.'
-AI_LET = ('De Nederlandse tekst van Enóch is een voorlopige vertaling, gemaakt met AI uit het Grieks. '
+AI_LET = ('De Nederlandse en Engelse tekst van Enóch zijn voorlopige vertalingen, gemaakt met AI uit het Grieks. '
           'Zodra de psalmen klaar zijn, vertaalt Marco Hernandez Roosken Enóch als eerste boek zelf.')
-AI_LET_EN = ('The Dutch text of Enoch is a provisional translation, made with AI from the Greek. '
-             'Once the psalms are finished, Marco Hernandez Roosken will translate Enoch himself, as the first book.')
+AI_LET_EN = ('The Dutch and English texts of Enóch are provisional translations, made with AI from the Greek. '
+             'Once the psalms are finished, Marco Hernandez Roosken will translate Enóch himself, as the first book.')
 
 CSS = """
 :root{--accent-rgb:140,43,31;--note:#49494b}
@@ -490,7 +494,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                 words = [woord(w, l, lem, vorm) for w, l in zip(ws, lm)]
                 n_links += sum('class="cw"' in x for x in words)
                 cel_g = ' '.join(words)
-            cel_e = html.escape(en.get(v, ''))
+            cel_e = (inline_nl(en[v]) if slug in OPMAAK_EN else html.escape(en[v])) if v in en else ''
             cel_n = nlv.get(v, '')
             vn = '' if v == '0' else f'<span class="vn" title="Lees vanaf hier" data-i-title="fromhere">{html.escape(v)}</span>'
             cel = lambda k, t, lang: (f'<div class="c {k}{"" if t else " leeg"}" lang="{lang}">{t}</div>')
@@ -535,7 +539,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                 + '</p>')
         body = (nav() + f'<h1 class="ch" data-en="{html.escape(label_en(b, c))}">{html.escape(label(b, c))}</h1>'
                 + f'<p class="gtitel">{html.escape(titel)}</p>'
-                + (f'<p class="ai-let"><b data-en="AI translation.">AI-vertaling.</b> <span data-en="{html.escape(AI_LET_EN)}">{html.escape(AI_LET)}</span></p>' if slug in AI_BOEKEN and nlh else '')
+                + (f'<p class="ai-let"><b data-en="AI translation.">AI-vertaling.</b> <span data-en="{html.escape(AI_LET_EN)}">{html.escape(AI_LET)}</span></p>' if slug in AI_BOEKEN and (nlh or en) else '')
                 + naar + strip + BAR
                 + f'<article class="par one" data-have="{have}" data-page="{stem_nl}" data-audio="{au}" data-base="{base}" {cred}>'
                 + ''.join(rijen) + '</article>'

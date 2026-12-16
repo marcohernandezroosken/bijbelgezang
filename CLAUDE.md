@@ -274,7 +274,9 @@ Teksten per vers uitgelijnd (rij per vers, `.vr` met cellen `.c.g/.c.e/.c.n`):
   Enóch zelf als eerste na de psalmen): `AI_BOEKEN`/`AI_LET`/`AI_BRON` in lezer.py geven een melding boven de tekst, een
   badge "AI-vertaling" in de index (zonder "x van y vertaald") en een eigen bronregel.
   97:1–5 (Marco 16 dec.): inleiding vóór de Brief, alleen Nederlands, vertaald uit Charles' Engels (Ethiopisch), met voetnoot. Alleen hoofdstukken met Grieks; in bijbel.py als ("Enóch", "enoch", 107).
-  Nog geen Engels (keuze Marco open). Ethiopische aanvullingen via Charles uit het pakket zijn niet opgenomen.
+  Engels (Marco 16 dec.): `bronnen/engels/lxx/enoch.txt`, AI-werkvertaling uit het Grieks die Marco aanleverde (gemaakt op basis van
+  projectmap henoch/enoch-vertaling-feedback.md), 97:1–5 naar Charles; met opmaak (*cursief*, [^voetnoot], ⟦…⟧), daarom via
+  `OPMAAK_EN` in lezer.py door inline_nl. Ethiopische aanvullingen via Charles uit het pakket zijn niet opgenomen.
 - Nederlands: Marco's vertaling via `bijbel.load_chapters` (zelfde bron als de Voorleesbijbel); psalmopschrift = vers 1 als
   de psalm bij vers 2 begint (Brenton-telling). De Voorleesbijbel linkt per hoofdstuk naar de lezer ("Lees naast het Grieks en Engels").
 Op de pagina (Marco 15 dec., 2e versie na zijn feedback): keuzelijst "taal van de tekst" (`bg_lz_t1`), schakelaar Parallel
