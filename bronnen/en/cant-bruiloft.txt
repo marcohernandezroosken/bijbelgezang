@@ -1,13 +1,33 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of the marriage of the Lamb
+label:         Alleluia, the marriage of the Lamb
 chapter:       
-psalmtitle:    And a voice came out of the throne, saying,
-heading:       Revelation 19:5–8; 21:3–5; 22:17, 20
+psalmtitle:    And they sing the song of Moses the servant of God, and the song of the Lamb, saying,
+heading:       Revelation 15:3–4; 19:1–8
 transpose:     G
 
-Rev. 19:5 Praise our God, all ye his servants, and
-   ye that fear him, both small and great.
+Rev. 15:3 Great and marvellous are thy works, Lord God Almighty;
+   just and true are thy ways, thou King of saints.
+
+4. Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy:
+   for all nations shall come and worship before thee; for thy judgments are made manifest.
+
+Rev. 19:1 And after these things I heard a great voice of much people in heaven, †
+   saying, Alleluia;
+   Salvation, and glory, and honour, and power, unto the Lord our God:
+
+2. For true and righteous are his judgments:
+   for he hath judged the great whore, which did corrupt the earth with her fornication, †
+   and hath avenged the blood of his servants at her hand.
+
+3. And again they said, Alleluia.
+   And her smoke rose up for ever and ever.
+
+4. And the four and twenty elders and the four beasts fell down and worshipped God that sat on the throne, saying, Amen;
+   Alleluia.
+
+5. And a voice came out of the throne, saying, Praise our God,
+   all ye his servants, and ye that fear him, both small and great.
 
 6. And I heard as it were the voice of a great multitude, and as the voice of many waters, †
    and as the voice of mighty thunderings, saying, Alleluia:
@@ -18,25 +38,6 @@ Rev. 19:5 Praise our God, all ye his servants, and
 
 8. And to her was granted that she should be arrayed in fine linen, clean and white:
    for the fine linen is the righteousness of saints.
-
-Rev. 21:3 And I heard a great voice out of heaven saying, †
-   Behold, the tabernacle of God is with men,
-   and he will dwell with them, and they shall be his people, †
-   and God himself shall be with them, and be their God.
-
-4. And God shall wipe away all tears from their eyes;
-   and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: †
-   for the former things are passed away.
-
-5. And he that sat upon the throne said, Behold, I make all things new.
-   And he said unto me, Write: for these words are true and faithful.
-
-Rev. 22:17 And the Spirit and the bride say, Come. And let him that heareth say, Come.
-   And let him that is athirst come. †
-   And whosoever will, let him take the water of life freely.
-
-Rev. 22:20 He which testifieth these things saith, Surely I come quickly.
-   Amen. Even so, come, Lord Jesus.
 
 Rev. 5:13 Blessing, and honour, and glory, and power,
    be unto him that sitteth upon the throne,

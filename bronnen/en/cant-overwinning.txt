@@ -1,12 +1,30 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of the kingdom
+label:         Song of victory
 chapter:       
-psalmtitle:    And the seventh angel sounded; and there were great voices in heaven, saying,
-heading:       Revelation 11:15, 17–18; 12:10–12; 15:3–4; 19:1–2
+heading:       Revelation 7:13–17; 11:15, 17–18; 12:10–12
 transpose:     G
 
-Rev. 11:15 The kingdoms of this world are become the kingdoms of our Lord, and of his Christ;
+Rev. 7:13 And one of the elders answered, saying unto me,
+   What are these which are arrayed in white robes? and whence came they?
+
+14. And I said unto him, Sir, thou knowest.
+   And he said to me, These are they which came out of great tribulation, †
+   and have washed their robes, and made them white in the blood of the Lamb.
+
+15. Therefore are they before the throne of God, and serve him day and night in his temple:
+   and he that sitteth on the throne shall dwell among them.
+
+16. They shall hunger no more, neither thirst any more;
+   neither shall the sun light on them, nor any heat.
+
+17. For the Lamb which is in the midst of the throne shall feed them, †
+   and shall lead them unto living fountains of waters:
+   and God shall wipe away all tears from their eyes.
+
+Rev. 11:15 And the seventh angel sounded; †
+   and there were great voices in heaven, saying, †
+   The kingdoms of this world are become the kingdoms of our Lord, and of his Christ;
    and he shall reign for ever and ever.
 
 Rev. 11:17 Saying, We give thee thanks, O LORD God Almighty, which art, and wast, and art to come;
@@ -29,21 +47,6 @@ Rev. 12:10 And I heard a loud voice saying in heaven, Now is come salvation, †
    Woe to the inhabiters of the earth and of the sea!
    for the devil is come down unto you, having great wrath, †
    because he knoweth that he hath but a short time.
-
-Rev. 15:3 And they sing the song of Moses the servant of God, and the song of the Lamb, †
-   saying, Great and marvellous are thy works, Lord God Almighty;
-   just and true are thy ways, thou King of saints.
-
-4. Who shall not fear thee, O Lord, and glorify thy name? for thou only art holy:
-   for all nations shall come and worship before thee; for thy judgments are made manifest.
-
-Rev. 19:1 And after these things I heard a great voice of much people in heaven, †
-   saying, Alleluia;
-   Salvation, and glory, and honour, and power, unto the Lord our God:
-
-2. For true and righteous are his judgments:
-   for he hath judged the great whore, which did corrupt the earth with her fornication, †
-   and hath avenged the blood of his servants at her hand.
 
 Rev. 5:13 Blessing, and honour, and glory, and power,
    be unto him that sitteth upon the throne,

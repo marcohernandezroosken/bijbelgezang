@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song before the throne and the Lamb
 chapter:       
-heading:       Revelation 4:8, 11; 5:9–14; 7:10, 12
+heading:       Revelation 4:8, 11; 5:9–14; 7:9–12
 transpose:     G
 
 Rev. 4:8 And the four beasts had each of them six wings about him; and they were full of eyes within:
@@ -34,10 +34,18 @@ Rev. 5:9 And they sung a new song, saying, †
 14. And the four beasts said, Amen.
    And the four and twenty elders fell down and worshipped him that liveth for ever and ever.
 
-Rev. 7:10 And cried with a loud voice, saying,
+Rev. 7:9 After this I beheld, and, lo, a great multitude, †
+   which no man could number, of all nations, and kindreds,
+   and people, and tongues, stood before the throne, †
+   and before the Lamb, clothed with white robes, and palms in their hands;
+
+10. And cried with a loud voice, saying,
    Salvation to our God which sitteth upon the throne, and unto the Lamb.
 
-Rev. 7:12 Saying, Amen: Blessing, and glory, and wisdom, and thanksgiving, and honour,
+11. And all the angels stood round about the throne, and about the elders and the four beasts,
+   and fell before the throne on their faces, and worshipped God,
+
+12. Saying, Amen: Blessing, and glory, and wisdom, and thanksgiving, and honour,
    and power, and might, be unto our God for ever and ever. Amen.
 
 Rev. 5:13 Blessing, and honour, and glory, and power,

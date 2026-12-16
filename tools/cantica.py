@@ -11,6 +11,9 @@ Versnummers volgen de bronnen in bronnen/engels/ (Brenton-telling voor de LXX).
 """
 
 NT = [
+    ("cant-onzevader", "Het gebed des Heeren", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
+    ("cant-pascha", "Paaslied (Christus ons Pascha)", "Easter anthem (Christ our passover)",
+     [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
     ("cant-proloog", "Proloog van Ioánnes", "Prologue of Ioánnes", [("nt", "johannes", 1, 1, 14)]),
     ("cant-romeinen-8", "Niets zal ons scheiden", "Nothing shall separate us", [("nt", "romeinen", 8, 31, 39)]),
     ("cant-romeinen-11", "Lof van Gods wijsheid", "The depth of God's wisdom", [("nt", "romeinen", 11, 33, 36)]),
@@ -26,13 +29,12 @@ NT = [
     ("cant-god-is-liefde", "God is liefde", "God is love", [("nt", "1-johannes", 4, 7, 16)]),
     ("cant-troon", "Lied voor de troon en het Lam", "Song before the throne and the Lamb",
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
-      ("nt", "openbaring", 7, 10, 10), ("nt", "openbaring", 7, 12, 12)]),
-    ("cant-overwinning", "Lied van het koninkrijk", "Song of the kingdom",
-     [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18), ("nt", "openbaring", 12, 10, 12),
-      ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 2)]),
-    ("cant-bruiloft", "Lied van de bruiloft van het Lam", "Song of the marriage of the Lamb",
-     [("nt", "openbaring", 19, 5, 8), ("nt", "openbaring", 21, 3, 5), ("nt", "openbaring", 22, 17, 17),
-      ("nt", "openbaring", 22, 20, 20)]),
+      ("nt", "openbaring", 7, 9, 12)]),
+    ("cant-overwinning", "Lied van de overwinning", "Song of victory",
+     [("nt", "openbaring", 7, 13, 17), ("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
+      ("nt", "openbaring", 12, 10, 12)]),
+    ("cant-bruiloft", "Halleluia, de bruiloft van het Lam", "Alleluia, the marriage of the Lamb",
+     [("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
      [("lxx", "jesaja", 6, 3, 3), ("nt", "openbaring", 4, 8, 8), ("nt", "lucas", 2, 14, 14),
       ("nt", "matteus", 21, 9, 9)]),
@@ -88,10 +90,9 @@ BESTAAND = {
 }
 
 # de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
-CYCLUS = ["zaligsprekingen", "ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "cant-proloog", "cant-romeinen-8",
-          "cant-romeinen-11", "cant-liefde", "cant-efeziers-1", "cant-efeziers-2", "ode-filippenzen", "ode-kolossenzen",
-          "cant-timotheos", "cant-titos", "cant-hebreeen", "cant-petros", "cant-god-is-liefde", "cant-troon",
-          "cant-overwinning", "cant-bruiloft", "cant-doxologieen"]
+CYCLUS = ["ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "zaligsprekingen", "cant-onzevader",
+          "cant-pascha", "cant-liefde", "ode-filippenzen", "ode-kolossenzen", "cant-timotheos", "cant-petros",
+          "cant-troon", "cant-overwinning", "cant-bruiloft"]   # keuze Marco 16 dec. (+ Lied van de engelen)
 
 ALLE = NT + OT
 

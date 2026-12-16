@@ -237,7 +237,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
 
 # afkortingen voor het eerste vers van elk stuk in een canticle uit meer plaatsen ("Rev. 5:9")
 AFK = {"romeinen": "Rom.", "hebreeen": "Heb.", "judas": "Jude.", "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.",
-       "titus": "Tit.", "openbaring": "Rev.", "sirach": "Sir.", "jesaja": "Isa.", "lucas": "Lk.", "matteus": "Mt."}
+       "titus": "Tit.", "openbaring": "Rev.", "sirach": "Sir.", "jesaja": "Isa.", "lucas": "Lk.", "matteus": "Mt.", "1-korintiers": "1 Cor."}
 
 
 def maak_cant(slug, naam, ranges, plaats, toon):
@@ -258,6 +258,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 verzen.append((lab, t.strip()))
     # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
     m = re.match(r"^((?:Then|And|and) .{3,110}?(?:said|saying|spoke),)\s+(.*)$", verzen[0][1])
+    m = m or re.match(r"^(After this manner .{3,40}?:)\s+(.*)$", verzen[0][1])   # Mt. 6:9
     if m and m.group(1).lower() == "and said,":
         verzen[0] = (verzen[0][0], m.group(2)[:1].upper() + m.group(2)[1:])
     elif m:

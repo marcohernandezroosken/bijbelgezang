@@ -1,0 +1,25 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         The Lord's Prayer
+chapter:       
+psalmtitle:    After this manner therefore pray ye:
+heading:       Matthew 6:9–13
+transpose:     G
+
+9. Our Father which art in heaven, Hallowed be thy name.
+
+10. Thy kingdom come.
+   Thy will be done in earth, as it is in heaven.
+
+11. Give us this day our daily bread.
+
+12. And forgive us our debts,
+   as we forgive our debtors.
+
+13. And lead us not into temptation, but deliver us from evil:
+   For thine is the kingdom, and the power, and the glory, for ever. Amen.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.
