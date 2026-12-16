@@ -31,7 +31,7 @@ NT = [
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
       ("nt", "openbaring", 7, 9, 12)]),
     ("cant-overwinning", "Lied van de overwinning", "Song of victory",
-     [("nt", "openbaring", 7, 13, 17), ("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
+     [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
       ("nt", "openbaring", 12, 10, 12)]),
     ("cant-bruiloft", "Halleluia, de bruiloft van het Lam", "Alleluia, the marriage of the Lamb",
      [("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
@@ -79,6 +79,13 @@ OT = [
 # toon per canticle zodra Marco er een kiest (bv. "cant-proloog": "VIII.1"); zonder toon: recto tono
 TONEN = {}
 
+# Marco 16 dec.: een los "Amen" komt achter de vorige zangregel; de tekst ertussen vervalt (niet als rubriek).
+# WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.
+# AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
+WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
+            ("openbaring", "19:4"): "*"}
+AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
+
 # de bestaande oden in de NT-cyclus (Nederlandse pagina in docs/oden/, Engelse in docs/en/psalms/)
 BESTAAND = {
     "zaligsprekingen": ("Zaligsprekingen", "The Beatitudes"),
@@ -117,22 +124,14 @@ VERTELLING = {
     ("openbaring", "5:12"): ("Saying with a loud voice,", ""),
     ("openbaring", "5:13"): ("And every creature which is in heaven, and on the earth, and under the earth, and such as are in "
                             "the sea, and all that are in them, heard I saying,", ""),
-    ("openbaring", "5:14"): ("And the four beasts said,", "And the four and twenty elders fell down and worshipped him that "
-                            "liveth for ever and ever."),
     ("openbaring", "7:9"): ("*", ""),
     ("openbaring", "7:10"): ("And cried with a loud voice, saying,", ""),
-    ("openbaring", "7:11"): ("*", ""),
-    ("openbaring", "7:12"): ("Saying,", ""),
-    ("openbaring", "7:13"): ("And one of the elders answered, saying unto me,", ""),
-    ("openbaring", "7:14"): ("And I said unto him, Sir, thou knowest. And he said to me,", ""),
     ("openbaring", "11:15"): ("And the seventh angel sounded; and there were great voices in heaven, saying,", ""),
     ("openbaring", "11:17"): ("Saying,", ""),
     ("openbaring", "12:10"): ("And I heard a loud voice saying in heaven,", ""),
     ("openbaring", "15:3"): ("And they sing the song of Moses the servant of God, and the song of the Lamb, saying,", ""),
     ("openbaring", "19:1"): ("And after these things I heard a great voice of much people in heaven, saying,", ""),
     ("openbaring", "19:3"): ("And again they said,", ""),
-    ("openbaring", "19:4"): ("And the four and twenty elders and the four beasts fell down and worshipped God that sat on the "
-                            "throne, saying,", ""),
     ("openbaring", "19:5"): ("And a voice came out of the throne, saying,", ""),
     ("openbaring", "19:6"): ("And I heard as it were the voice of a great multitude, and as the voice of many waters, and as "
                             "the voice of mighty thunderings, saying,", ""),

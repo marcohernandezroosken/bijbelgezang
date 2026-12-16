@@ -258,6 +258,15 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                     lab = f"{AFK.get(boek, boek[:3].title() + '.')} {h}:{v}"
                 eerste_stuk = False
                 t, voor, na = t.strip(), "", ""
+                if (boek, ref) in cantica.AANHANGEN:
+                    l, tt, vv, nn = verzen[-1]
+                    verzen[-1] = (l, tt + " " + cantica.AANHANGEN[(boek, ref)], vv, nn)
+                weg = cantica.WEGLATEN.get((boek, ref))
+                if weg == "*":
+                    continue
+                if weg:
+                    assert t.startswith(weg), (boek, ref, weg)
+                    t = t[len(weg):].strip()
                 begin, eind = cantica.VERTELLING.get((boek, ref), ("", ""))
                 if begin == "*":
                     voor, t = t, ""

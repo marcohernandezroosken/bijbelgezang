@@ -2,25 +2,8 @@
 # niet met de hand bewerken
 label:         Song of victory
 chapter:       
-heading:       Revelation 7:13–17; 11:15, 17–18; 12:10–12
+heading:       Revelation 11:15, 17–18; 12:10–12
 transpose:     G
-
-~ And one of the elders answered, saying unto me,
-Rev. 7:13 What are these which are arrayed in white robes? and whence came they?
-
-~ And I said unto him, Sir, thou knowest. And he said to me,
-14. These are they which came out of great tribulation,
-   and have washed their robes, and made them white in the blood of the Lamb.
-
-15. Therefore are they before the throne of God, and serve him day and night in his temple:
-   and he that sitteth on the throne shall dwell among them.
-
-16. They shall hunger no more, neither thirst any more;
-   neither shall the sun light on them, nor any heat.
-
-17. For the Lamb which is in the midst of the throne shall feed them, †
-   and shall lead them unto living fountains of waters:
-   and God shall wipe away all tears from their eyes.
 
 ~ And the seventh angel sounded; and there were great voices in heaven, saying,
 Rev. 11:15 The kingdoms of this world are become the kingdoms of our Lord, and of his Christ;
