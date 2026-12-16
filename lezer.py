@@ -48,10 +48,9 @@ LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'),
        ('Sefanja', 'sefanja'), ('Haggaï', 'haggai'), ('Zacharia', 'zacharia'), ('Maleachi', 'maleachi'),
        ('Jesaja', 'jesaja'), ('Jeremia', 'jeremia'), ('Baruch', 'baruch'), ('Klaagliederen', 'klaagliederen'),
        ('Brief van Jeremia', 'brief-van-jeremia'), ('Ezechiël', 'ezechiel'), ('Susanna', 'susanna'),
-       ('Daniël', 'daniel'), ('Bel en de draak', 'bel')]
+       ('Daniël', 'daniel'), ('Bel en de draak', 'bel'),
+       ('Enóch', 'enoch')]   # Griekse delen van 1 Enóch, achteraan bij de profeten (Marco 16 dec.)
 NT = [(n, s) for n, s, _ in bijbel.NT]
-# buiten de Septuaginta (Marco 16 dec.): de Griekse delen van 1 Enóch
-OVERIG = [('Enóch', 'enoch')]
 # Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Ioudíth"),
 # op de Nederlandse en de Engelse site. (Nederlandse naam, Engelse naam)
 NAAM = {'jozua': ('Iesóus Naué', 'Iesóus Naué'), 'ruth': ('Routh', 'Routh'),
@@ -401,7 +400,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
         cred = os.path.join(ad, 'STEM.txt')
         stem[k] = open(cred, encoding='utf-8').read().strip() if os.path.exists(cred) else ''
     boeken = []           # (deel, naam, slug, griekse titel, [hoofdstukken], chs, engelse titel, engelse chs)
-    for deel, lijst in (('lxx', LXX), ('nt', NT), ('overig', OVERIG)):
+    for deel, lijst in (('lxx', LXX), ('nt', NT)):
         for naam, slug in lijst:
             f = os.path.join(src, deel, slug + '.txt')
             if not os.path.exists(f):
@@ -483,7 +482,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             naar = f'<p class="naar"><a href="{root}brenton/psalm{c}.html">Zing mee (Engels, Brenton)</a></p>'
         elif not nl_site and ps:
             naar = f'<p class="naar"><a href="{root}en/psalms/psalm{c}.html">Sing along</a></p>'
-        bron = (f'<p class="bron"><span data-en="{html.escape(BRON_EN[deel])}">{BRON[deel]} {EN_BRON[deel]}</span>'
+        bd = 'overig' if slug == 'enoch' else deel       # Enóch: eigen bron (OCP), geen Brenton
+        bron = (f'<p class="bron"><span data-en="{html.escape(BRON_EN[bd])}">{BRON[bd]} {EN_BRON[bd]}</span>'
                 + (f'<span data-en="{html.escape(NL_BRON_EN)}">{NL_BRON}</span>' if nlh else '')
                 + (f'<span data-en="Read aloud: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}">'
                    f'Voorgelezen: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}</span>' if au else '')
@@ -503,8 +503,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     # schakelaar "alleen vertaalde hoofdstukken" (standaard aan, bg_vb_alleen)
     nl_ch = {(sl, str(h)) for (sl, h) in nl}
     secties = []
-    for deel, kop, kop_en in (('lxx', 'Septuaginta', 'Septuagint'), ('nt', 'Nieuwe Testament', 'New Testament'),
-                              ('overig', 'Buiten de Septuaginta', 'Outside the Septuagint')):
+    for deel, kop, kop_en in (('lxx', 'Septuaginta', 'Septuagint'), ('nt', 'Nieuwe Testament', 'New Testament')):
         items = []
         for b in boeken:
             if b[0] != deel:
@@ -572,7 +571,7 @@ def verzen(slug, c, taal, odes=None, _cache={}):
         if not h:
             return []
         return [(v, plat(t)) for v, t in h['v'].items()]
-    deel = 'nt' if slug in {s for _, s in NT} else 'overig' if slug in {s for _, s in OVERIG} else 'lxx'
+    deel = 'nt' if slug in {s for _, s in NT} else 'lxx'
     f = os.path.join(HERE, 'bronnen', 'grieks' if taal == 'g' else 'engels', deel, slug + '.txt')
     if not os.path.exists(f):
         return []

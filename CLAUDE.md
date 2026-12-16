@@ -266,8 +266,8 @@ Teksten per vers uitgelijnd (rij per vers, `.vr` met cellen `.c.g/.c.e/.c.n`):
 - Engels (Marco 15 dec.): `bronnen/engels/lxx/*.txt` = Brentons Engelse vertaling (zelfde uitgave, dus dezelfde versnummers;
   onderverzen als Esther 1:1b gesplitst; de regel '<Boek> < h > ... Public Domain' achter het laatste vers eruit; geen Engels voor 3–4 Makk), `bronnen/engels/nt/*.txt` = KJV; eenmalig met
   `tools/engels_bron.py` uit github ctatum20/brenton-septuagint-data en aruljohn/Bible-kjv.
-- **Enóch** (Marco 16 dec.): de Griekse delen van 1 Enóch, apart blok "Buiten de Septuaginta" (`OVERIG` in lezer.py, deel
-  `overig`). Grieks: `bronnen/grieks/overig/enoch.txt` uit de Online Critical Pseudepigrapha (CC BY 4.0; Akhmim 1–32,
+- **Enóch** (Marco 16 dec.): de Griekse delen van 1 Enóch, achteraan bij de profeten (Marco 16 dec.; laatste in `LXX` in
+  lezer.py, eigen bronregel via `BRON['overig']`). Grieks: `bronnen/grieks/lxx/enoch.txt` uit de Online Critical Pseudepigrapha (CC BY 4.0; Akhmim 1–32,
   Syncellus 6:6, Vat. gr. 1809 89:42–49, Chester Beatty–Michigan 97–107, P.Oxy. 2069-snippers), eenmalig uit
   verzen-parallel.json van Marco's pakket; editietekens ([ ], { }, . . .) bewust laten staan. Nederlands: `tekst/enoch.md`
   (⟦…⟧ = vertaalde editieaanvulling, […] = gat). Alleen hoofdstukken met Grieks; in bijbel.py als ("Enóch", "enoch", 107).
