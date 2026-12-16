@@ -90,6 +90,14 @@ EN_BRON = {'lxx': 'Engels: Brentons vertaling (1851; publiek domein).',
            'nt': 'Engels: King James Version (publiek domein).', 'overig': ''}
 NL_BRON = 'Nederlands: vertaling van Marco Hernandez Roosken (CC BY-NC 4.0).'
 NL_BRON_EN = 'Dutch: translation by Marco Hernandez Roosken (CC BY-NC 4.0).'
+# Enóch (Marco 16 dec. 2026): de Nederlandse tekst is een AI-vertaling; Marco vertaalt Enóch zelf als eerste na de psalmen
+AI_BOEKEN = {'enoch'}
+AI_BRON = 'Nederlands: AI-vertaling (voorlopig), nog niet de vertaling van Marco Hernandez Roosken.'
+AI_BRON_EN = 'Dutch: AI translation (provisional), not yet the translation by Marco Hernandez Roosken.'
+AI_LET = ('De Nederlandse tekst van Enóch is een voorlopige vertaling, gemaakt met AI uit het Grieks. '
+          'Zodra de psalmen klaar zijn, vertaalt Marco Hernandez Roosken Enóch als eerste boek zelf.')
+AI_LET_EN = ('The Dutch text of Enoch is a provisional translation, made with AI from the Greek. '
+             'Once the psalms are finished, Marco Hernandez Roosken will translate Enoch himself, as the first book.')
 
 CSS = """
 :root{--accent-rgb:140,43,31;--note:#49494b}
@@ -104,6 +112,11 @@ CSS = """
 .lz .uitleg{color:var(--mute);text-align:center;font-size:.85em;margin:-.4em 0 1.4em}
 .lz .bron{color:var(--mute);font-size:.8em;text-align:center;margin-top:2em}
 .lz .bron span{display:block}
+.lz .ai-let{border:1px solid var(--accent);border-left-width:4px;border-radius:6px;padding:.6em .9em;margin:0 auto 1.4em;
+ max-width:40em;font-size:.88em;line-height:1.5}
+.lz .ai-let b{color:var(--accent)}
+.lz .ai{display:inline-block;margin-left:.6em;padding:0 .5em;border:1px solid var(--accent);border-radius:999px;
+ color:var(--accent);font-size:.72em;vertical-align:middle;letter-spacing:.03em}
 .sitenav{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em .8em;margin:.6em 0 0}
 .sitenav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
  padding:.25em .9em;font-size:.88em}
@@ -484,12 +497,15 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             naar = f'<p class="naar"><a href="{root}en/psalms/psalm{c}.html">Sing along</a></p>'
         bd = 'overig' if slug == 'enoch' else deel       # Enóch: eigen bron (OCP), geen Brenton
         bron = (f'<p class="bron"><span data-en="{html.escape(BRON_EN[bd])}">{BRON[bd]} {EN_BRON[bd]}</span>'
-                + (f'<span data-en="{html.escape(NL_BRON_EN)}">{NL_BRON}</span>' if nlh else '')
+                + ((f'<span data-en="{html.escape(AI_BRON_EN)}">{AI_BRON}</span>' if slug in AI_BOEKEN else
+                    f'<span data-en="{html.escape(NL_BRON_EN)}">{NL_BRON}</span>') if nlh else '')
                 + (f'<span data-en="Read aloud: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}">'
                    f'Voorgelezen: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}</span>' if au else '')
                 + '</p>')
         body = (nav() + f'<h1 class="ch" data-en="{html.escape(label_en(b, c))}">{html.escape(label(b, c))}</h1>'
-                + f'<p class="gtitel">{html.escape(titel)}</p>' + naar + strip + BAR
+                + f'<p class="gtitel">{html.escape(titel)}</p>'
+                + (f'<p class="ai-let"><b data-en="AI translation.">AI-vertaling.</b> <span data-en="{html.escape(AI_LET_EN)}">{html.escape(AI_LET)}</span></p>' if slug in AI_BOEKEN and nlh else '')
+                + naar + strip + BAR
                 + f'<article class="par one" data-have="{have}" data-page="{stem_nl}" data-audio="{au}" data-base="{base}" {cred}>'
                 + ''.join(rijen) + '</article>'
                 + bron + nav('bottom'))
@@ -513,9 +529,11 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             cells = ''.join(f'<a class="cell{" zonder" if zonder(x) else ""}" href="{href(b, x)}">{x}</a>' for x in b[4])
             bcls = 'book' + (' zonder' if nl_site and not met else '')
             n_tekst = (f'<span class="nlcnt">{len(met)} van {len(b[4])} vertaald</span>' if nl_site and met
-                       and len(b[4]) > 1 else '')
+                       and len(b[4]) > 1 and b[2] not in AI_BOEKEN else '')
             items.append(f'<details class="{bcls}" id="{b[2]}" data-name="{html.escape(bijbel.zoeknaam(b[1]) + " | " + bijbel.zoeknaam(b[6]) + " | " + bijbel.zoeknaam(OUDE_NAAM.get(b[2], b[1])))}">'
-                         f'<summary><span class="t" data-en="{html.escape(b[6])}">{html.escape(b[1])}</span>{n_tekst}'
+                         f'<summary><span class="t" data-en="{html.escape(b[6])}">{html.escape(b[1])}</span>'
+                         + (f'<span class="ai" title="AI-vertaling (voorlopig)" data-en="AI translation">AI-vertaling</span>'
+                            if b[2] in AI_BOEKEN else '') + f'{n_tekst}'
                          f'<span class="cnt">{html.escape(b[3])}</span></summary>'
                          f'<div class="grid">{cells}</div></details>')
         secties.append(f'<h2 data-en="{kop_en}">{kop}</h2>' + ''.join(items))

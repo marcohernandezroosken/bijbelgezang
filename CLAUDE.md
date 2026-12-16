@@ -270,7 +270,9 @@ Teksten per vers uitgelijnd (rij per vers, `.vr` met cellen `.c.g/.c.e/.c.n`):
   lezer.py, eigen bronregel via `BRON['overig']`). Grieks: `bronnen/grieks/lxx/enoch.txt` uit de Online Critical Pseudepigrapha (CC BY 4.0; Akhmim 1–32,
   Syncellus 6:6, Vat. gr. 1809 89:42–49, Chester Beatty–Michigan 97–107, P.Oxy. 2069-snippers weggelaten op verzoek van Marco), eenmalig uit
   verzen-parallel.json van Marco's pakket; editietekens ([ ], { }, . . .) bewust laten staan. Nederlands: `tekst/enoch.md`
-  (⟦…⟧ = vertaalde editieaanvulling, […] = gat). Alleen hoofdstukken met Grieks; in bijbel.py als ("Enóch", "enoch", 107).
+  (⟦…⟧ = vertaalde editieaanvulling, […] = gat). Het Nederlands is een AI-vertaling (Marco 16 dec.: zo aangeven; hij vertaalt
+  Enóch zelf als eerste na de psalmen): `AI_BOEKEN`/`AI_LET`/`AI_BRON` in lezer.py geven een melding boven de tekst, een
+  badge "AI-vertaling" in de index (zonder "x van y vertaald") en een eigen bronregel. Alleen hoofdstukken met Grieks; in bijbel.py als ("Enóch", "enoch", 107).
   Nog geen Engels (keuze Marco open). Ethiopische aanvullingen via Charles uit het pakket zijn niet opgenomen.
 - Nederlands: Marco's vertaling via `bijbel.load_chapters` (zelfde bron als de Voorleesbijbel); psalmopschrift = vers 1 als
   de psalm bij vers 2 begint (Brenton-telling). De Voorleesbijbel linkt per hoofdstuk naar de lezer ("Lees naast het Grieks en Engels").
