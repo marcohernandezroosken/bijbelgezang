@@ -1,4 +1,4 @@
-# controle: dda51c6eb50b2c22
+# controle: 51a2c948378d2c3f
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enóch
 hoofdstuk: 32
@@ -8,4 +8,4 @@ hoofdstuk: 32
 [3] Ik kwam bij de tuin van de rechtvaardigheid. Ik zag, ver van deze bomen, andere bomen, groter en talrijker, twee daar, zeer groot, mooi, glorieus en luisterrijk; en de boom van het inzicht, waarvan heiligen de vrucht eten en groot inzicht verkrijgen.
 [4] In hoogte leek die boom op een kegelboom. Zijn bladeren leken echter op die van een johannesbroodboom. Zijn vrucht was als zeer aangename druiventrossen, en zijn geur drong ver van de boom door.
 [5] Toen zei ik: “Hoe mooi is de boom en hoe aangenaam om te zien!”
-[6] Toen antwoordde Rafaél, de heilige boodschapper die bij mij was: “*Dit is* de boom van het inzicht, waarvan uw vader heeft gegeten …”
+[6] Toen antwoordde Rafaél, de heilige boodschapper die bij mij was: “*Dit is* de boom van het inzicht, waarvan uw vader heeft gegeten.”[^Hier eindigt de tekst in het handschrift (Akhmim), midden in de zin; de rest van de bladzijde is leeg.]
