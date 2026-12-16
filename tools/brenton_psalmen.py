@@ -237,7 +237,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
 
 # afkortingen voor het eerste vers van elk stuk in een canticle uit meer plaatsen ("Rev. 5:9")
 AFK = {"romeinen": "Rom.", "hebreeen": "Heb.", "judas": "Jude.", "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.",
-       "titus": "Tit.", "openbaring": "Rev.", "sirach": "Sir.", "jesaja": "Isa."}
+       "titus": "Tit.", "openbaring": "Rev.", "sirach": "Sir.", "jesaja": "Isa.", "lucas": "Lk.", "matteus": "Mt."}
 
 
 def maak_cant(slug, naam, ranges, plaats, toon):

@@ -1,0 +1,44 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Song of the marriage of the Lamb
+chapter:       
+psalmtitle:    And a voice came out of the throne, saying,
+heading:       Revelation 19:5–8; 21:3–5; 22:17, 20
+transpose:     G
+
+Rev. 19:5 Praise our God, all ye his servants, and
+   ye that fear him, both small and great.
+
+6. And I heard as it were the voice of a great multitude, and as the voice of many waters, †
+   and as the voice of mighty thunderings, saying, Alleluia:
+   for the Lord God omnipotent reigneth.
+
+7. Let us be glad and rejoice, and give honour to him:
+   for the marriage of the Lamb is come, and his wife hath made herself ready.
+
+8. And to her was granted that she should be arrayed in fine linen, clean and white:
+   for the fine linen is the righteousness of saints.
+
+Rev. 21:3 And I heard a great voice out of heaven saying, †
+   Behold, the tabernacle of God is with men,
+   and he will dwell with them, and they shall be his people, †
+   and God himself shall be with them, and be their God.
+
+4. And God shall wipe away all tears from their eyes;
+   and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: †
+   for the former things are passed away.
+
+5. And he that sat upon the throne said, Behold, I make all things new.
+   And he said unto me, Write: for these words are true and faithful.
+
+Rev. 22:17 And the Spirit and the bride say, Come. And let him that heareth say, Come.
+   And let him that is athirst come. †
+   And whosoever will, let him take the water of life freely.
+
+Rev. 22:20 He which testifieth these things saith, Surely I come quickly.
+   Amen. Even so, come, Lord Jesus.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.

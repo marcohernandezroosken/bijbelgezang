@@ -25,10 +25,17 @@ NT = [
     ("cant-petros", "Christus leed voor u", "Christ suffered for us", [("nt", "1-petrus", 2, 21, 25)]),
     ("cant-god-is-liefde", "God is liefde", "God is love", [("nt", "1-johannes", 4, 7, 16)]),
     ("cant-troon", "Lied voor de troon en het Lam", "Song before the throne and the Lamb",
-     [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14)]),
-    ("cant-overwinning", "Lied van de overwinning", "Song of victory",
+     [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
+      ("nt", "openbaring", 7, 10, 10), ("nt", "openbaring", 7, 12, 12)]),
+    ("cant-overwinning", "Lied van het koninkrijk", "Song of the kingdom",
      [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18), ("nt", "openbaring", 12, 10, 12),
-      ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 2), ("nt", "openbaring", 19, 5, 8)]),
+      ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 2)]),
+    ("cant-bruiloft", "Lied van de bruiloft van het Lam", "Song of the marriage of the Lamb",
+     [("nt", "openbaring", 19, 5, 8), ("nt", "openbaring", 21, 3, 5), ("nt", "openbaring", 22, 17, 17),
+      ("nt", "openbaring", 22, 20, 20)]),
+    ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
+     [("lxx", "jesaja", 6, 3, 3), ("nt", "openbaring", 4, 8, 8), ("nt", "lucas", 2, 14, 14),
+      ("nt", "matteus", 21, 9, 9)]),
     ("cant-doxologieen", "Doxologieën", "Doxologies",
      [("nt", "romeinen", 16, 25, 27), ("nt", "hebreeen", 13, 20, 21), ("nt", "judas", 1, 24, 25)]),
 ]
@@ -81,21 +88,21 @@ BESTAAND = {
 }
 
 # de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
-CYCLUS = ["zaligsprekingen", "ode-mariam", "ode-zacharias", "ode-sumeon", "cant-proloog", "cant-romeinen-8",
+CYCLUS = ["zaligsprekingen", "ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "cant-proloog", "cant-romeinen-8",
           "cant-romeinen-11", "cant-liefde", "cant-efeziers-1", "cant-efeziers-2", "ode-filippenzen", "ode-kolossenzen",
           "cant-timotheos", "cant-titos", "cant-hebreeen", "cant-petros", "cant-god-is-liefde", "cant-troon",
-          "cant-overwinning", "cant-doxologieen"]
+          "cant-overwinning", "cant-bruiloft", "cant-doxologieen"]
 
 ALLE = NT + OT
 
 NAMEN_NL = {"johannes": "Ioánnes", "romeinen": "Romeinen", "1-korintiers": "1 Korintiërs", "efeziers": "Efeziërs",
             "1-timoteus": "1 Timótheos", "2-timoteus": "2 Timótheos", "titus": "Títos", "hebreeen": "Hebreeën",
-            "1-petrus": "1 Pétros", "1-johannes": "1 Ioánnes", "openbaring": "Openbaring", "judas": "Ióudas",
+            "1-petrus": "1 Pétros", "1-johannes": "1 Ioánnes", "openbaring": "Openbaring", "judas": "Ióudas", "lucas": "Lóukas", "matteus": "Matthaíos",
             "exodus": "Exodus", "deuteronomium": "Deuteronomium", "1-samuel": "1 Koninkrijken", "1-kronieken": "1 Kronieken",
             "tobit": "Tobít", "judit": "Ioudíth", "wijsheid": "Wijsheid", "sirach": "Sirách", "jesaja": "Esaḯas",
             "jeremia": "Ieremías", "ezechiel": "Iezekiél", "daniel": "Daniél", "jona": "Ionás", "habakuk": "Ambakóum",
             "gebed-van-manasse": "Gebed van Manassés"}
-NAMEN_EN = dict(NAMEN_NL, romeinen="Romans", efeziers="Ephesians", hebreeen="Hebrews", openbaring="Revelation",
+NAMEN_EN = dict(NAMEN_NL, romeinen="Romans", efeziers="Ephesians", hebreeen="Hebrews", openbaring="Revelation", lucas="Luke", matteus="Matthew",
                 deuteronomium="Deuteronomy", wijsheid="Wisdom", **{"1-korintiers": "1 Corinthians", "1-samuel": "1 Kingdoms",
                 "1-kronieken": "1 Chronicles", "gebed-van-manasse": "Prayer of Manassés"})
 

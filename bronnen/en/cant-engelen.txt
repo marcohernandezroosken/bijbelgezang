@@ -1,0 +1,26 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Song of the angels (Sanctus and Gloria)
+chapter:       
+psalmtitle:    And one cried to the other, and they said,
+heading:       Esaḯas 6:3; Revelation 4:8; Luke 2:14; Matthew 21:9
+transpose:     G
+
+Isa. 6:3 Holy, holy, holy, is the Lord of hosts:
+   the whole earth is full of his glory.
+
+Rev. 4:8 And the four beasts had each of them six wings about him; and they were full of eyes within:
+   and they rest not day and night, saying, Holy, holy, †
+   holy, LORD God Almighty, which was, and is, and is to come.
+
+Lk. 2:14 Glory to God in the highest,
+   and on earth peace, good will toward men.
+
+Mt. 21:9 And the multitudes that went before, and that followed, †
+   cried, saying, Hosanna to the son of David:
+   Blessed is he that cometh in the name of the Lord; Hosanna in the highest.
+
+Rev. 5:13 Blessing, and honour, and glory, and power,
+   be unto him that sitteth upon the throne,
+   and unto the Lamb
+   for ever and ever. Amen.
