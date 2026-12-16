@@ -5,8 +5,8 @@ chapter:
 heading:       1 Pétros 2:21–25
 transpose:     G
 
-21. For even hereunto were ye called:
-   because Christ also suffered for us, †
+~ For even hereunto were ye called:
+21. Because Christ also suffered for us,
    leaving us an example, that ye should follow his steps:
 
 22. Who did no sin,

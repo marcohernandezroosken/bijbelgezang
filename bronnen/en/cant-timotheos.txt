@@ -5,12 +5,11 @@ chapter:
 heading:       1 Timótheos 1:15–17; 2:5–6; 3:16; 6:15–16; 2 Timótheos 2:11–13
 transpose:     G
 
-1 Tim. 1:15 This is a faithful saying, and worthy of all acceptation,
-   that Christ Jesus came into the world to save sinners; of whom I am chief.
+~ This is a faithful saying, and worthy of all acceptation, that
+1 Tim. 1:15 Christ Jesus came into the world to
+   save sinners; of whom I am chief.
 
-16. Howbeit for this cause I obtained mercy, †
-   that in me first Jesus Christ might shew forth all longsuffering,
-   for a pattern to them which should hereafter believe on him to life everlasting.
+~ 16 Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting.
 
 17. Now unto the King eternal, immortal, invisible,
    the only wise God, be honour and glory for ever and ever. Amen.
@@ -21,18 +20,20 @@ transpose:     G
 6. Who gave himself a ransom for all,
    to be testified in due time.
 
-1 Tim. 3:16 And without controversy great is the mystery of godliness:
-   God was manifest in the flesh, justified in the Spirit, seen of angels, †
+~ And without controversy great is the mystery of godliness:
+1 Tim. 3:16 God was manifest in the flesh, justified in the Spirit, seen of angels,
    preached unto the Gentiles, believed on in the world, received up into glory.
 
-1 Tim. 6:15 Which in his times he shall shew, who is the blessed and only Potentate,
+~ Which in his times he shall shew,
+1 Tim. 6:15 Who is the blessed and only Potentate,
    the King of kings, and Lord of lords;
 
 16. Who only hath immortality, dwelling in the light which no man can approach unto;
    whom no man hath seen, nor can see: to whom be honour and power everlasting. Amen.
 
-2 Tim. 2:11 It is a faithful saying:
-   For if we be dead with him, we shall also live with him:
+~ It is a faithful saying:
+2 Tim. 2:11 For if we be dead with him,
+   we shall also live with him:
 
 12. If we suffer, we shall also reign with him:
    if we deny him, he also will deny us:

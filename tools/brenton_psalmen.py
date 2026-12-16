@@ -146,7 +146,7 @@ def halfregel(words, flex=22):
 def vers(t, eerste=False):
     words = t.split()
     if len(words) < 2:
-        return [t, None]
+        return [t], None
     i = splits(words, 9 if eerste else 4)          # vers 1: ruimte voor intonatie + mediatie
     kort = sum(lgr(w) for w in words) <= 14
     if kort and (i is None or kracht(words[i - 1]) < 1.4):
@@ -241,8 +241,10 @@ AFK = {"romeinen": "Rom.", "hebreeen": "Heb.", "judas": "Jude.", "1-timoteus": "
 
 
 def maak_cant(slug, naam, ranges, plaats, toon):
-    """Een canticle uit tools/cantica.py (één of meer stukken). Zonder toon: recto tono (geen '|')."""
-    verzen, titel = [], ""
+    """Een canticle uit tools/cantica.py (één of meer stukken). Zonder toon: recto tono (geen '|').
+    Verhalende woorden (cantica.VERTELLING) worden een rubriek: cursief, niet gezongen."""
+    import cantica
+    verzen, titel = [], ""          # (label, gezongen tekst, rubriek ervoor, rubriek erna)
     for deel, boek, h, v1, v2 in ranges:
         eerste_stuk = True
         for line in open(os.path.join(ROOT, "bronnen", "engels", deel, boek + ".txt"), encoding="utf-8"):
@@ -255,15 +257,27 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if len(ranges) > 1 and eerste_stuk:
                     lab = f"{AFK.get(boek, boek[:3].title() + '.')} {h}:{v}"
                 eerste_stuk = False
-                verzen.append((lab, t.strip()))
+                t, voor, na = t.strip(), "", ""
+                begin, eind = cantica.VERTELLING.get((boek, ref), ("", ""))
+                if begin == "*":
+                    voor, t = t, ""
+                elif begin:
+                    assert t.startswith(begin), (boek, ref, begin)
+                    voor, t = begin, t[len(begin):].strip()
+                if eind:
+                    assert t.endswith(eind), (boek, ref, eind)
+                    na, t = eind, t[:-len(eind)].strip()
+                verzen.append((lab, t[:1].upper() + t[1:], voor, na))
     # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
-    m = re.match(r"^((?:Then|And|and) .{3,110}?(?:said|saying|spoke),)\s+(.*)$", verzen[0][1])
-    m = m or re.match(r"^(After this manner .{3,40}?:)\s+(.*)$", verzen[0][1])   # Mt. 6:9
-    if m and m.group(1).lower() == "and said,":
-        verzen[0] = (verzen[0][0], m.group(2)[:1].upper() + m.group(2)[1:])
-    elif m:
-        titel, verzen[0] = m.group(1), (verzen[0][0], m.group(2)[:1].upper() + m.group(2)[1:])
-    verzen[0] = (verzen[0][0], verzen[0][1][:1].upper() + verzen[0][1][1:])
+    lab0, t0, voor0, na0 = verzen[0]
+    if not voor0:
+        m = re.match(r"^((?:Then|And|and) .{3,110}?(?:said|saying|spoke),)\s+(.*)$", t0)
+        m = m or re.match(r"^(After this manner .{3,40}?:)\s+(.*)$", t0)   # Mt. 6:9
+        if m and m.group(1).lower() == "and said,":
+            t0 = m.group(2)
+        elif m:
+            titel, t0 = m.group(1), m.group(2)
+        verzen[0] = (lab0, t0[:1].upper() + t0[1:], voor0, na0)
     out = ["# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);",
            "# niet met de hand bewerken", f"label:         {naam}", "chapter:       "]
     if titel:
@@ -271,7 +285,12 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     out += [f"heading:       {plaats}"]
     out += ([f"toon:          {toon}", "pointering:    palmer"] if toon else []) + ["transpose:     G", ""]
     eerste = True
-    for v, t in verzen:
+    for v, t, voor, na in verzen:
+        if not t:                                   # alleen verhaal: rubriek met het versnummer
+            out += [f"~ {v} {voor}", ""]
+            continue
+        if voor:
+            out.append(f"~ {voor}")
         a, b = vers(t, eerste=eerste)
         eerste = False
         regels = a + (b or [])
@@ -280,6 +299,8 @@ def maak_cant(slug, naam, ranges, plaats, toon):
         sep = " " if not v.isdigit() else ". "
         out.append(f"{v}{sep}" + regels[0])
         out += ["   " + r for r in regels[1:]]
+        if na:
+            out.append(f"~ {na}")
         out.append("")
     out += DOXO if toon else [r.replace("|", "") for r in DOXO]
     return "\n".join(out) + "\n"

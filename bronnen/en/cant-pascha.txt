@@ -5,8 +5,8 @@ chapter:
 heading:       1 Corinthians 5:7–8; Romans 6:9–11; 1 Corinthians 15:20–22
 transpose:     G
 
-1 Cor. 5:7 Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened.
-   For even Christ our passover is sacrificed for us:
+~ Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even
+1 Cor. 5:7 Christ our passover is sacrificed for us:
 
 8. Therefore let us keep the feast, not with old leaven, †
    neither with the leaven of malice and wickedness;

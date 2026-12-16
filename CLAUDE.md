@@ -336,7 +336,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   Nederlandse is (label "Engels").
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/ en docs/brenton/; Engelse beginpagina: "Hymns and odes" en "Old Testament
-  canticles". Nog RECTO TONO: tonen nooit zelf doorvoeren; Marco's keuze komt in `TONEN`. NT-cyclus: Marco kiest nog (keuzepagina
+  canticles". Verhalende woorden ("And they sung a new song, saying,", "It is a faithful saying:") zijn rubrieken, niet gezongen (Marco 16 dec.; `VERTELLING` in tools/cantica.py). NT-cyclus = keuze Marco 16 dec. (15 liederen; Openbaring in drie delen). Nog RECTO TONO: tonen nooit zelf doorvoeren; Marco's keuze komt in `TONEN`. NT-cyclus: Marco kiest nog (keuzepagina
   artifact "Kies de NT-canticles").
 
 ## Conventies

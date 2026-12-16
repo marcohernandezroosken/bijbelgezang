@@ -96,6 +96,48 @@ CYCLUS = ["ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "zaligspr
 
 ALLE = NT + OT
 
+
+# Verhalende woorden worden niet gezongen (Marco 16 dec.): ze staan als rubriek (cursief, niet gezongen) boven het vers.
+# (boek, "h:v") -> (begin, eind): begin/eind = letterlijke tekst aan het begin/eind van het vers die niet gezongen wordt;
+# "*" als begin = het hele vers is verhaal.
+VERTELLING = {
+    ("1-korintiers", "5:7"): ("Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even", ""),
+    ("1-timoteus", "1:15"): ("This is a faithful saying, and worthy of all acceptation, that", ""),
+    ("1-timoteus", "1:16"): ("*", ""),
+    ("1-timoteus", "3:16"): ("And without controversy great is the mystery of godliness:", ""),
+    ("1-timoteus", "6:15"): ("Which in his times he shall shew,", ""),
+    ("2-timoteus", "2:11"): ("It is a faithful saying:", ""),
+    ("1-petrus", "2:21"): ("For even hereunto were ye called:", ""),
+    ("jesaja", "6:3"): ("And one cried to the other, and they said,", ""),
+    ("matteus", "21:9"): ("And the multitudes that went before, and that followed, cried, saying,", ""),
+    ("openbaring", "4:8"): ("And the four beasts had each of them six wings about him; and they were full of eyes within: "
+                           "and they rest not day and night, saying,", ""),
+    ("openbaring", "5:9"): ("And they sung a new song, saying,", ""),
+    ("openbaring", "5:11"): ("*", ""),
+    ("openbaring", "5:12"): ("Saying with a loud voice,", ""),
+    ("openbaring", "5:13"): ("And every creature which is in heaven, and on the earth, and under the earth, and such as are in "
+                            "the sea, and all that are in them, heard I saying,", ""),
+    ("openbaring", "5:14"): ("And the four beasts said,", "And the four and twenty elders fell down and worshipped him that "
+                            "liveth for ever and ever."),
+    ("openbaring", "7:9"): ("*", ""),
+    ("openbaring", "7:10"): ("And cried with a loud voice, saying,", ""),
+    ("openbaring", "7:11"): ("*", ""),
+    ("openbaring", "7:12"): ("Saying,", ""),
+    ("openbaring", "7:13"): ("And one of the elders answered, saying unto me,", ""),
+    ("openbaring", "7:14"): ("And I said unto him, Sir, thou knowest. And he said to me,", ""),
+    ("openbaring", "11:15"): ("And the seventh angel sounded; and there were great voices in heaven, saying,", ""),
+    ("openbaring", "11:17"): ("Saying,", ""),
+    ("openbaring", "12:10"): ("And I heard a loud voice saying in heaven,", ""),
+    ("openbaring", "15:3"): ("And they sing the song of Moses the servant of God, and the song of the Lamb, saying,", ""),
+    ("openbaring", "19:1"): ("And after these things I heard a great voice of much people in heaven, saying,", ""),
+    ("openbaring", "19:3"): ("And again they said,", ""),
+    ("openbaring", "19:4"): ("And the four and twenty elders and the four beasts fell down and worshipped God that sat on the "
+                            "throne, saying,", ""),
+    ("openbaring", "19:5"): ("And a voice came out of the throne, saying,", ""),
+    ("openbaring", "19:6"): ("And I heard as it were the voice of a great multitude, and as the voice of many waters, and as "
+                            "the voice of mighty thunderings, saying,", ""),
+}
+
 NAMEN_NL = {"johannes": "Ioánnes", "romeinen": "Romeinen", "1-korintiers": "1 Korintiërs", "efeziers": "Efeziërs",
             "1-timoteus": "1 Timótheos", "2-timoteus": "2 Timótheos", "titus": "Títos", "hebreeen": "Hebreeën",
             "1-petrus": "1 Pétros", "1-johannes": "1 Ioánnes", "openbaring": "Openbaring", "judas": "Ióudas", "lucas": "Lóukas", "matteus": "Matthaíos",
