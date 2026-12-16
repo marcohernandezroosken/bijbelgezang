@@ -34,16 +34,20 @@
   var PRE = { g: ['el'], e: ['en-gb', 'en'], n: ['nl-nl', 'nl'] };
   // Engels zonder ingesproken audio: Piper in de browser (Marco 15 dec.: mannelijk, licht). Alleen stemmen met een vrije
   // licentie: John, Norman en Bryce (publiek domein), Northern English Male (CC BY-SA 4.0, OpenSLR 83).
-  var PIPER = [['en_US-john-medium', 'John (US)', 'public domain'], ['en_US-norman-medium', 'Norman (US)', 'public domain'],
-    ['en_US-bryce-medium', 'Bryce (US)', 'public domain'], ['en_GB-northern_english_male-medium', 'Northern English Male (GB)', 'CC BY-SA 4.0, OpenSLR 83']];
+  // Nederlands (Marco 16 dec.): ronnie (dezelfde stem als de ingesproken hoofdstukken), Pim en Alex; alle drie CC0.
+  var PIPERS = {
+    e: [['en_US-john-medium', 'John (US)', 'public domain'], ['en_US-norman-medium', 'Norman (US)', 'public domain'],
+      ['en_US-bryce-medium', 'Bryce (US)', 'public domain'], ['en_GB-northern_english_male-medium', 'Northern English Male (GB)', 'CC BY-SA 4.0, OpenSLR 83']],
+    n: [['nl_NL-ronnie-medium', 'Ronnie', 'CC0'], ['nl_NL-pim-medium', 'Pim', 'CC0'], ['nl_NL-alex-medium', 'Alex', 'CC0']]
+  };
   // mannelijke stemmen van het apparaat (terugval); vrouwelijke overslaan waar de naam het verraadt
   var MAN = /\bmale\b|daniel|arthur|oliver|fred\b|alex\b|aaron|gordon|rishi|thomas|guy\b|ryan|christopher|eric\b|brian|george|stefanos|nathan|evan\b|tom\b|reed|rocko|eddy|grandpa|ralph|lee\b|james|william|liam|andrew|davis|roger|steffan|tony|jacob|nikos|giorgos|xander|frank|ruben|maarten|bart|colin|noah|matthew|mark\b|david|paul|richard|sean|connor|mitchell|prabhat|ravi|william|roger/i;
   var VROUW = /female|woman|zira|hazel|susan|libby|sonia|maisie|jenny|aria|samantha|karen|moira|tessa|kate|serena|martha|fiona|victoria|melina|claire|ellen|fenna|colette|xenia|joanna|salli|kimberly|ivy|emma|amy|olivia|natasha|catherine|heera|veena|neerja|ava\b|allison|nicky|zoe|siri|google\b(?! uk english male)/i;
   function piperId(k) {
-    if (k !== 'e') return null;
-    var w = get('bg_lz_voice_e', '');
+    if (!PIPERS[k]) return null;
+    var w = get('bg_lz_voice_' + k, '');
     if (w.indexOf('piper:') === 0) return w.slice(6);
-    return w === '' ? PIPER[0][0] : null;
+    return w === '' ? PIPERS[k][0][0] : null;
   }
   var synth = window.speechSynthesis || null;
 
@@ -227,7 +231,7 @@
     });
     $('lzSwap').disabled = !S.par;
     document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = cols.indexOf('n') < 0; });
-    fillMode();
+    fillMode(); cred();
   }
 
   function fillMode() {
@@ -248,7 +252,7 @@
       var rec = (art.dataset.audio || '').split(' ').indexOf(k) >= 0;
       s.innerHTML = '';
       var a = document.createElement('option'); a.value = ''; a.textContent = rec ? t('recorded') : t('autovoice'); s.appendChild(a);
-      if (k === 'e') PIPER.forEach(function (p) {
+      (PIPERS[k] || []).forEach(function (p) {
         var o = document.createElement('option'); o.value = 'piper:' + p[0]; o.textContent = 'Piper: ' + p[1]; s.appendChild(o);
       });
       voices(k).forEach(function (v) {
@@ -264,8 +268,10 @@
     var out = [];
     var au = (art.dataset.audio || '').split(' ');
     ['g', 'e', 'n'].forEach(function (k) { var c = art.getAttribute('data-cred-' + k); if (c && au.indexOf(k) >= 0) out.push(t(NAME[k]) + ': ' + c); });
-    var pid = piperId('e'), rec = (art.dataset.audio || '').split(' ').indexOf('e') >= 0 && !get('bg_lz_voice_e', '');
-    if (pid && !rec && have.indexOf('e') >= 0) PIPER.forEach(function (p) { if (p[0] === pid) out.push(t('english') + ': ' + t('piper') + ', ' + p[1] + ' (' + p[2] + ')'); });
+    Object.keys(PIPERS).forEach(function (k) {
+      var pid = piperId(k), rec = au.indexOf(k) >= 0 && !get('bg_lz_voice_' + k, '');
+      if (pid && !rec && (cols || []).indexOf(k) >= 0) PIPERS[k].forEach(function (p) { if (p[0] === pid) out.push(t(NAME[k]) + ': ' + t('piper') + ', ' + p[1] + ' (' + p[2] + ')'); });
+    });
     $('lzCred').textContent = out.join(' · ');
   }
 

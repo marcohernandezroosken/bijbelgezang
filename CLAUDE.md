@@ -289,7 +289,7 @@ en licentie): Grieks `pocket:kostas` = Pocket TTS Greek (huggingface myned-ai/po
 onder elk hoofdstuk), Engels `kokoro:bm_george` = Kokoro-82M (Apache 2.0, via kokoro-onnx; modelbestanden uit github
 thewh1teagle/kokoro-onnx release model-files-v1.0 in ~/kokoro). Ingesproken: dezelfde 40 hoofdstukken (`nl` als argument).
 Downloaden van Hugging Face vraagt in de Claude-omgeving ook de hosts *.hf.co (toegestaan 15 dec.). Omvang ±0,25 MB per minuut
-(32 kbit/s): de hele Bijbel ingesproken past niet op Pages. De rest: Engels met **Piper in de browser** (Marco 15 dec.;
+(32 kbit/s): de hele Bijbel ingesproken past niet op Pages. De rest: Engels en Nederlands met **Piper in de browser** (Marco 15/16 dec.; eigen lus in tools/piper_web/piper.js, modellen rechtstreeks uit rhasspy/piper-voices, ook Piper 1.5 (phoneme_id_map + vowel_clusters); Nederlands: Ronnie (standaard), Pim, Alex, alle CC0;
 `docs/lezer/piper/`, gebouwd met `sh tools/piper_web/bouw.sh` uit @mintplex-labs/piper-tts-web + onnxruntime-web + espeak-wasm,
 alles zelf gehost; model eenmalig van Hugging Face, bewaard in OPFS; per vers een wav, het volgende vers alvast; stemkeuze
 `piper:<id>` in `bg_lz_voice_e`, standaard John; alleen mannelijk en vrije licentie: John, Norman, Bryce (publiek domein),
