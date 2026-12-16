@@ -1,0 +1,11 @@
+# controle: ea0145b9ed0f3404
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 26
+
+[1] Vandaar trok ik naar het midden van het land. Ik zag een gezegende plaats, *waar iets* was afgehouwen.
+[2] Daar zag ik een heilige berg. Onder de berg *was* water uit het oosten, en zijn afloop was naar het zuiden.
+[3] Naar het oosten zag ik een andere berg, hoger dan deze, en daartussen een diep ravijn zonder breedte. Water loopt erdoorheen, beneden onder de berg.
+[4] Ten westen daarvan *zag ik* een andere berg, lager dan deze en zonder hoogte. Daartussen *lag* een diep en droog ravijn, en aan de uiteinden van de drie bergen *lag* een ander diep en droog ravijn.
+[5] Alle ravijnen *waren* diep, van harde rots. Er was geen boom in geplant.
+[6] Ik verwonderde mij over het ravijn, en ik verwonderde mij zeer.

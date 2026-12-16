@@ -1,0 +1,8 @@
+# controle: 4d5aa24e4e926122
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 19
+
+[1] En Ouriél zei tegen mij: “Hier zullen de boodschappers staan die zich met de vrouwen hebben vermengd. En hun geesten, die vele gedaanten aannemen, richten onder de mensen verderf aan en zullen hen misleiden om aan de daimonen te offeren, tot het grote oordeel waarin zij voor de voleinding geoordeeld zullen worden.
+[2] En de vrouwen van hen, van de boodschappers die overtreden hebben, zullen sirenen worden.”
+[3] En ik, Enóch, heb alleen de dingen gezien die te aanschouwen waren, de uiteinden van alles. Geen enkel mens zal zien zoals ik heb gezien.

@@ -1,0 +1,9 @@
+# controle: 1c72543f72cf3427
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 8
+
+[1] Azaél leerde de mensen zwaarden te maken, wapens, schilden en borstpantsers, onderricht van boodschappers. Hij wees hun de metalen en de bewerking ervan, armbanden, sieraden, oogschmink en het mooi maken van de oogleden, allerlei uitgelezen stenen en verfstoffen.
+[2] Er ontstond grote oneerbiedigheid. Zij bedreven ontucht, dwaalden af en gingen te gronde op al hun wegen.
+[3] Semiazás leerde bezweringen en het snijden van wortels; Armarós het opheffen van bezweringen; Barakiél sterrenwichelarij; Chochiél het duiden van tekens; Sathiél het waarnemen van sterren; Seriél het neerhalen van de maan.
+[4] Terwijl de mensen dus te gronde gingen, steeg de schreeuw op naar de hemelen.

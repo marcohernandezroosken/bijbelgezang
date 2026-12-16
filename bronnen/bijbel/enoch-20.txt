@@ -1,0 +1,13 @@
+# controle: 2cc8a85ea3272b4c
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 20
+
+[1] Boodschappers van de machten.
+[2] Ouriél, een van de heilige boodschappers, die over de wereld en de Tartarus is *aangesteld*.
+[3] Rafaél, een van de heilige boodschappers, die over de geesten van de mensen is *aangesteld*.
+[4] Ragouél, een van de heilige boodschappers, die straf voltrekt aan de wereld van de lichten.
+[5] Michaél, een van de heilige boodschappers, aangesteld over de goede dingen van het volk en over de chaos.
+[6] Sariél, een van de heilige boodschappers, die over de geesten is *aangesteld* die in de geest zondigen.
+[7] Gabriél, een van de heilige boodschappers, die over het paradijs, de draken en de Cherubin is *aangesteld*. Zeven namen van aartsboodschappers.
+[8] Remiél, een van de heilige boodschappers, die God heeft aangesteld over hen die opstaan.

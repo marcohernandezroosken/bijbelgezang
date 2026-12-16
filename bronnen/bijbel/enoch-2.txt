@@ -1,0 +1,8 @@
+# controle: 5b5df052d15c6efa
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 2
+
+[1] Let op alle werken in de hemel: hoe zij hun wegen niet hebben veranderd. Let op de lichten in de hemel: hoe alles opkomt en ondergaat, elk op de vastgestelde tijd op zijn plaats gesteld. Op hun feesttijden verschijnen ze en ze overtreden hun eigen orde niet.
+[2] Zie het land en denk na over de werken die daarop gebeuren, van het begin tot de voleinding: hoe vergankelijk ze zijn, hoe ze niet veranderen, niets van wat op het land is, maar hoe alle werken van God zich aan u allen vertonen.
+[3] Zie de zomer en de winter […].

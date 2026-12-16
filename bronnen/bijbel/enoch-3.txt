@@ -1,0 +1,6 @@
+# controle: 8ea8ab45bf2efb79
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 3
+
+[1] […] Neem waar en zie alle bomen […].

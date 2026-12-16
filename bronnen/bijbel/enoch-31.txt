@@ -1,0 +1,8 @@
+# controle: e6331f8f5c01bec2
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 31
+
+[1] Ik zag andere bergen, met daarop boomgaarden, en daaruit vloeide een sap dat sarran en galbanum wordt genoemd.
+[2] Voorbij deze bergen zag ik nog een berg, naar het oosten toe, bij de uiteinden van het land. Alle bomen waren vol ervan, in de vorm van amandelen.
+[3] Wanneer ze worden fijngewreven, *is het* daarom welriekender dan alle specerijen.

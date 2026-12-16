@@ -1,0 +1,8 @@
+# controle: 46bbfd00617d03f3
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 30
+
+[1] Voorbij deze *plaatsen* trok ik ver naar het oosten. Ik zag een andere grote plaats, een ravijn met water,
+[2] waarin ook bomen *stonden*, met de kleur van specerijen die leken op de mastiekboom.
+[3] Aan de randen van deze ravijnen zag ik kaneel *tussen* de specerijen. Voorbij deze *plaatsen* trok ik naar het oosten.

@@ -1,0 +1,11 @@
+# controle: 160c7020ffce2b9c
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 7
+
+[1] Zij namen vrouwen voor zichzelf; ieder van hen koos vrouwen voor zichzelf. Zij begonnen bij hen naar binnen te gaan en zich aan hen te verontreinigen. Zij leerden hun tovermiddelen, bezweringen en het snijden van wortels, en wezen hun de kruiden aan.
+[2] Die werden zwanger en baarden grote reuzen van drieduizend el.
+[3] Die verslonden de opbrengst van de arbeid van de mensen. Toen de mensen niet meer in staat waren hen te onderhouden,
+[4] keerden de reuzen zich driest tegen hen en verslonden de mensen.
+[5] Zij begonnen te zondigen tegen de vogels, de wilde dieren, de kruipende dieren en de vissen, en elkaars vlees te verslinden. Ook dronken zij het bloed.
+[6] Toen diende het land een klacht in tegen de wettelozen.

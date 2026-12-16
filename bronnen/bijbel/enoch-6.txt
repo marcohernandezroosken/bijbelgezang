@@ -1,0 +1,13 @@
+# controle: 6c1cff855f6e1ffc
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 6
+
+[1] En het gebeurde, toen de zonen van de mensen talrijk geworden waren, dat er in die dagen dochters geboren werden, mooi en sierlijk.
+[2] De boodschappers, zonen van de hemel, zagen hen en begeerden hen. Zij zeiden tegen elkaar: “Kom, laten wij voor onszelf vrouwen uit de mensen kiezen en voor onszelf kinderen verwekken.”
+[3] Semeiazás, hun overste, zei tegen hen: “Ik vrees dat u allen dit niet zullen willen doen en dat ik alleen schuldig zal zijn aan een grote zonde.”
+[4] Daarop antwoordden zij hem allen: “Laten wij allen een eed zweren en elkaar allen onder een vloek stellen om niet van dit voornemen af te keren totdat wij het hebben uitgevoerd en deze daad hebben gedaan.”
+[5] Toen zwoeren zij allen samen en stelden elkaar daarbij onder een vloek.
+[6] Het waren tweehonderd die in de dagen van Iáred neerdaalden op de top van het gebergte Hermoniëim. Zij noemden de berg Hermóm, omdat zij daarop hadden gezworen en elkaar onder een vloek hadden gesteld.
+[7] Dit zijn de namen van hun oversten: Semiazá, hij was hun overste, Arathák, Kimbrá, Sammané, Daneïél, Arearós, Semiél, Iomeiél, Chochariél, Ezekiél, Batriél, Sathiél, Atriél, Tamiél, Barakiél, Ananthná, Thoniél, Ramiél, Aséäl, Rakeiél en Touriél.
+[8] Dit zijn hun aanvoerders over tien.

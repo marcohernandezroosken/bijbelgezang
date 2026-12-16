@@ -1,0 +1,11 @@
+# controle: 555f67981c1678da
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 24
+
+[1] Hij wees mij bergen van vuur die ’s nachts brandden.
+[2] Ik ging daaraan voorbij en zag zeven bergen, alle glorieus en van elkaar verschillend. Hun stenen *waren* kostbaar door hun schoonheid, alle kostbaar, glorieus en mooi van vorm. Drie *waren* naar het oosten, in één *geheel* verankerd, en drie naar het zuiden, in één *geheel*. En *er waren* diepe en ruwe ravijnen, die niet aan elkaar grensden.
+[3] Midden tussen deze *was* een zevende berg. Die stak in hoogte boven *de andere* uit en leek op de zetel van een troon. Bomen, mooi van vorm, stonden eromheen.
+[4] Daartussen was een boom die ik nog nooit had geroken. Geen ander had zich erover verheugd, en niets anders leek erop. Hij had een geur, welriekender dan alle specerijen. Zijn bladeren, zijn bloesem en de boom zelf vergaan niet, tot in eeuwigheid. Wat zijn vrucht betreft, *die was* als trossen van dadelpalmen.
+[5] Toen zei ik: “Hoe mooi en welriekend is deze boom! Hoe fraai zijn de bladeren, en zijn bloesems, hoe fraai om te zien!”
+[6] Toen antwoordde Michaél mij, een van de heilige boodschappers die bij mij was en die hun leider was.

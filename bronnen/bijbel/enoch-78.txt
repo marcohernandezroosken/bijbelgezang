@@ -1,0 +1,7 @@
+# controle: c0e6eecb0060fa5a
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 78
+
+[1] […] roept / noemt⟦…⟧ […] (woordvorm onvolledig)
+[8] […] dag van […] en in […] van heel […] dag […] en […] zevende he⟦mel⟧ […]

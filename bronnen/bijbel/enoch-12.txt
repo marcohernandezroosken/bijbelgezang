@@ -1,0 +1,11 @@
+# controle: e08e33b3b6a63bae
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 12
+
+[1] Vóór deze woorden werd Enóch weggenomen. Niemand van de mensen wist waarheen hij weggenomen was, waar hij was en wat er met hem gebeurd was.
+[2] En zijn werken waren bij de Wachters, en bij de heiligen waren zijn dagen.
+[3] En ik, Enóch, stond de Heer van de majesteit, de Koning van de eeuwen, te zegenen. En zie, de Wachters van de grote Heilige riepen mij:
+[4] “Enóch, schrijver van rechtvaardigheid, ga en zeg tegen de Wachters van de hemel, die de hoge hemel, het heiligdom van het eeuwige verblijf, hebben verlaten, zich met de vrouwen hebben verontreinigd, hetzelfde doen als de zonen van het land en zich vrouwen hebben genomen: ‘U allen hebben het land zwaar verwoest,
+[5] en voor u allen zal er geen vrede of vergeving zijn. Wat hun zonen betreft, over wie zij zich verblijden:
+[6] zij zullen zien hoe hun geliefden worden gedood. Over de ondergang van hun zonen zullen zij zuchten en voor eeuwig smeken, maar genade en vrede zullen zij niet krijgen.’”

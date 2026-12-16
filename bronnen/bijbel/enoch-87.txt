@@ -1,0 +1,8 @@
+# controle: b3ce206da33bd9c4
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 87
+
+[1] […] een ander […] begon ieder […]
+[2] […] opkijkend […] naar de hemel […] in *een* visioen en zi⟦e⟧ […] uit de hemel […]
+[3] […] van mij⟦n⟧ hand […] van zonen van de […]

@@ -1,0 +1,7 @@
+# controle: 0e2e51ee83ec0bd0
+# GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
+boek: Enóch
+hoofdstuk: 86
+
+[1] […] opkijkend […] in *een* droom zag ik de […] en ik keek toe […] uit de hemel […] van de groten […]
+[2] […] de […] de weide […] en zij began⟦nen⟧ […]
