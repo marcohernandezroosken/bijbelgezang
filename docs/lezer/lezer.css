@@ -89,6 +89,11 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .lz .uitleg{color:var(--mute);text-align:center;font-size:.85em;margin:-.4em 0 1.4em}
 .lz .bron{color:var(--mute);font-size:.8em;text-align:center;margin-top:2em}
 .lz .bron span{display:block}
+.lz .ai-let{border:1px solid var(--accent);border-left-width:4px;border-radius:6px;padding:.6em .9em;margin:0 auto 1.4em;
+ max-width:40em;font-size:.88em;line-height:1.5}
+.lz .ai-let b{color:var(--accent)}
+.lz .ai{display:inline-block;margin-left:.6em;padding:0 .5em;border:1px solid var(--accent);border-radius:999px;
+ color:var(--accent);font-size:.72em;vertical-align:middle;letter-spacing:.03em}
 .sitenav{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em .8em;margin:.6em 0 0}
 .sitenav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
  padding:.25em .9em;font-size:.88em}
