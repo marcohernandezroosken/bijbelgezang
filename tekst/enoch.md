@@ -327,32 +327,7 @@
 [3] Ik kwam bij de tuin van de rechtvaardigheid. Ik zag, ver van deze bomen, andere bomen, groter en talrijker, twee daar, zeer groot, mooi, glorieus en luisterrijk; en de boom van het inzicht, waarvan heiligen de vrucht eten en groot inzicht verkrijgen.
 [4] In hoogte leek die boom op een kegelboom. Zijn bladeren leken echter op die van een johannesbroodboom. Zijn vrucht was als zeer aangename druiventrossen, en zijn geur drong ver van de boom door.
 [5] Toen zei ik: “Hoe mooi is de boom en hoe aangenaam om te zien!”
-[6] Toen antwoordde Rafaél, de heilige boodschapper die bij mij was: “*Dit is* de boom van het inzicht, waarvan uw vader heeft gegeten …”
-
-## 77
-
-[7] […] de Rode Z⟦ee⟧ […]
-[8] […] naar de […] veel […] zee […] bij de Rode Z⟦ee⟧ […]
-
-## 78
-
-[1] […] roept / noemt⟦…⟧ […] (woordvorm onvolledig)
-[8] […] dag van […] en in […] van heel […] dag […] en […] zevende he⟦mel⟧ […]
-
-## 85
-
-[10] […] en […] de andere […]
-
-## 86
-
-[1] […] opkijkend […] in *een* droom zag ik de […] en ik keek toe […] uit de hemel […] van de groten […]
-[2] […] de […] de weide […] en zij began⟦nen⟧ […]
-
-## 87
-
-[1] […] een ander […] begon ieder […]
-[2] […] opkijkend […] naar de hemel […] in *een* visioen en zi⟦e⟧ […] uit de hemel […]
-[3] […] van mij⟦n⟧ hand […] van zonen van de […]
+[6] Toen antwoordde Rafaél, de heilige boodschapper die bij mij was: “*Dit is* de boom van het inzicht, waarvan uw vader heeft gegeten.”[^Hier eindigt de tekst in het handschrift (Akhmim), midden in de zin; de rest van de bladzijde is leeg.]
 
 ## 89
 
