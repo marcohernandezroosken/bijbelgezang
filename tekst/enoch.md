@@ -31,18 +31,18 @@
 [5] Daarom zullen u allen uw dagen vervloeken, ⟦en de jaren⟧ van uw leven zullen vergaan, en de jaren van uw ondergang zullen talrijk worden onder een vloek voor alle eeuwen. Er zal voor u allen geen genade en vrede zijn.
 [6] Dan zullen uw namen voor alle rechtvaardigen tot een eeuwige vloek zijn. Allen die vervloeken, zullen bij u allen vervloeken, en alle zondaars en oneerbiedigen zullen bij u allen zweren. Alle ⟦zondelozen⟧ zullen zich verblijden. Voor hen zal er kwijtschelding van zonden zijn, alle genade, vrede en mildheid. Voor hen zal er redding en goed licht zijn, en zij zullen het land erven. Voor u allen die zondaars zijn, zal er geen redding zijn, maar op u allen komt ondergang, een vloek.
 [7] Voor de uitverkorenen zal er licht, gunst en vrede zijn, en zij zullen het land erven. Maar voor u allen, de oneerbiedigen, zal er een vloek zijn.
-[8] Dan zal aan de uitverkorenen licht en gunst gegeven worden, en zij zullen het land erven. Dan zal aan alle uitverkorenen wijsheid gegeven worden en zij zullen allen leven. Zij zullen beslist niet meer zondigen, noch in strijd met de waarheid, noch uit hoogmoed. In de verlichte mens zal licht zijn, en in de verstandige mens inzicht. Zij zullen geen misstap begaan,
+[8] Dan zal aan de uitverkorenen licht en gunst gegeven worden, en zij zullen het land erven. Dan zal aan alle uitverkorenen wijsheid gegeven worden en zij zullen allen leven. Zij zullen beslist niet meer zondigen, noch in strijd met de waarheid[^Letterlijk: *niet naar waarheid* (οὐ κατ᾽ ἀλήθειαν). Mogelijk een schrijffout voor οὐ κατὰ λήθην: *noch uit vergetelheid*.], noch uit hoogmoed. In de verlichte mens zal licht zijn, en in de verstandige mens inzicht. Zij zullen geen misstap begaan,
 [9] noch zondigen, alle dagen van hun leven. Zij zullen beslist niet sterven in toornige woede, maar het getal van de dagen van hun leven volmaken. Hun leven zal toenemen in vrede en de jaren van hun vreugde zullen talrijk worden in gejuich en eeuwige vrede, alle dagen van hun leven.
 
 ## 6
 
 [1] En het gebeurde, toen de zonen van de mensen talrijk geworden waren, dat er in die dagen dochters geboren werden, mooi en sierlijk.
 [2] De boodschappers, zonen van de hemel, zagen hen en begeerden hen. Zij zeiden tegen elkaar: “Kom, laten wij voor onszelf vrouwen uit de mensen kiezen en voor onszelf kinderen verwekken.”
-[3] Semeiazás, hun overste, zei tegen hen: “Ik vrees dat u allen dit niet zullen willen doen en dat ik alleen schuldig zal zijn aan een grote zonde.”
+[3] Semiazás, hun overste, zei tegen hen: “Ik vrees dat u allen dit niet zullen willen doen en dat ik alleen schuldig zal zijn aan een grote zonde.”
 [4] Daarop antwoordden zij hem allen: “Laten wij allen een eed zweren en elkaar allen onder een vloek stellen om niet van dit voornemen af te keren totdat wij het hebben uitgevoerd en deze daad hebben gedaan.”
 [5] Toen zwoeren zij allen samen en stelden elkaar daarbij onder een vloek.
-[6] Het waren tweehonderd die in de dagen van Iáred neerdaalden op de top van het gebergte Hermoniëim. Zij noemden de berg Hermóm, omdat zij daarop hadden gezworen en elkaar onder een vloek hadden gesteld.
-[7] Dit zijn de namen van hun oversten: Semiazá, hij was hun overste, Arathák, Kimbrá, Sammané, Daneïél, Arearós, Semiél, Iomeiél, Chochariél, Ezekiél, Batriél, Sathiél, Atriél, Tamiél, Barakiél, Ananthná, Thoniél, Ramiél, Aséäl, Rakeiél en Touriél.
+[6] Het waren tweehonderd die in de dagen van Iáred neerdaalden op de top van het gebergte Hermoniím. Zij noemden de berg Hermóm, omdat zij daarop hadden gezworen en elkaar onder een vloek hadden gesteld.
+[7] Dit zijn de namen van hun oversten: Semiazá, hij was hun overste, Arathák, Kimbrá, Sammané, Daniél, Arearós, Semiél, Iomiél, Chochariél, Ezekiél, Batriél, Sathiél, Atriél, Tamiél, Barakiél, Ananthná, Thoniél, Ramiél, Aséäl, Rakiél en Touriél.
 [8] Dit zijn hun aanvoerders over tien.
 
 ## 7
@@ -58,7 +58,7 @@
 
 [1] Azaél leerde de mensen zwaarden te maken, wapens, schilden en borstpantsers, onderricht van boodschappers. Hij wees hun de metalen en de bewerking ervan, armbanden, sieraden, oogschmink en het mooi maken van de oogleden, allerlei uitgelezen stenen en verfstoffen.
 [2] Er ontstond grote oneerbiedigheid. Zij bedreven ontucht, dwaalden af en gingen te gronde op al hun wegen.
-[3] Semiazás leerde bezweringen en het snijden van wortels; Armarós het opheffen van bezweringen; Barakiél sterrenwichelarij; Chochiél het duiden van tekens; Sathiél het waarnemen van sterren; Seriél het neerhalen van de maan.
+[3] Semiazás leerde bezweringen en het snijden van wortels; Armarós het opheffen van bezweringen; Barakiél sterrenwichelarij; Chochiél het duiden van tekens; Sathiél het waarnemen van sterren; Seriél het neerhalen van de maan[^σεληναγωγία: de maan door toverij naar beneden halen. Zo alleen in het Akhmim-handschrift; elders vaak opgevat als *de loop* of *de tekens van de maan*.].
 [4] Terwijl de mensen dus te gronde gingen, steeg de schreeuw op naar de hemelen.
 
 ## 9
@@ -86,7 +86,7 @@
 [7] Het land dat de boodschappers hebben verwoest zal worden genezen. Maak de genezing van het land bekend, zodat zij de wond genezen, zodat niet alle zonen van de mensen omkomen door heel het geheim dat de Wachters hebben opgedragen en aan hun zonen hebben geleerd.
 [8] Heel het land is verlaten, verwoest door de werken die Azaél geleerd heeft. Schrijf alle zonden op zijn naam.”
 [9] De Heer zei tegen Gabriél: “Ga naar de Mazereërs, naar de onechten en de zonen van de ontucht. Verdelg de zonen van de Wachters uit het midden van de mensen. Zend hen een oorlog van ondergang in. Want een lange tijd van leven is niet voor hen weggelegd.
-[10] Geen verzoek zal hun vaders ten deel vallen, ook geen verzoek over hen, hoewel zij hopen eeuwig te leven en ieder van hen vijfhonderd jaar te leven.”
+[10] Geen verzoek zal hun vaders ten deel vallen, ook geen verzoek over hen, want zij hopen eeuwig te leven en ieder van hen vijfhonderd jaar te leven.”
 [11] En Hij zei *tegen* Michaél: “Ga en maak het bekend aan Semiazás en aan de anderen bij hem die zich met de vrouwen hebben vermengd en zich aan hen hebben verontreinigd in hun onreinheid.
 [12] Wanneer hun zonen afgeslacht zijn en zij de ondergang van hun geliefden zien, bind hen dan zeventig generaties in de dalen van het land tot aan de dag van hun oordeel en voleinding, totdat het oordeel van de eeuw der eeuwen is voltrokken.
 [13] Dan zullen zij worden weggevoerd naar de chaos van vuur, naar de pijniging en naar de gevangenis waarin zij voor eeuwig worden opgesloten.
@@ -122,7 +122,7 @@
 [4] En zij verzochten mij om voor hen een verzoekschrift te schrijven, zodat zij vergeving zouden krijgen, en om hun verzoekschrift voor te lezen voor het aangezicht van de Heer van de hemel.
 [5] Want zij kunnen niet meer spreken of hun ogen naar de hemel opheffen, uit schaamte over wat zij gezondigd hadden en waarover zij veroordeeld waren.
 [6] Toen schreef ik hun verzoekschrift en hun smeekbeden op, over hun geesten en over de dingen waarom zij smeken, zodat zij vergeving en uitstel zouden krijgen.
-[7] En ik ging en ging zitten bij de wateren van Dan, in het land Dan, dat rechts van Hermoneïm ligt, naar het westen. Ik las het geschrift met hun smeekbeden voor.
+[7] En ik ging en ging zitten bij de wateren van Dan, in het land Dan, dat rechts van Hermoniím[^Het handschrift heeft Ἑρμωνειείμ; in 6:6 Ἑρμονιείμ.] ligt, naar het westen. Ik las het geschrift met hun smeekbeden voor.
 [8] Toen ik in slaap viel, zie, kwamen dromen over mij en overvielen visioenen mij. Ik zag visioenen van toorn. En er kwam een stem, die zei: “Spreek tot de zonen van de hemel om hen terecht te wijzen.”
 [9] En toen ik wakker werd, ging ik naar hen toe. Zij zaten allen bijeen, rouwend in Ebelsatá, tussen de Libanon en Senisél, met hun gezicht bedekt.
 [10] Voor hun aangezicht maakte ik hun alle visioenen bekend die ik in mijn slaap had gezien, en ik begon de woorden van rechtvaardigheid te spreken, terwijl ik de Wachters van de hemel terechtwees.
@@ -216,7 +216,7 @@
 ## 20
 
 [1] Boodschappers van de machten.
-[2] Ouriél, een van de heilige boodschappers, die over de wereld en de Tartarus is *aangesteld*.
+[2] Ouriél, een van de heilige boodschappers, die over de wereld en de Tártaros is *aangesteld*.
 [3] Rafaél, een van de heilige boodschappers, die over de geesten van de mensen is *aangesteld*.
 [4] Ragouél, een van de heilige boodschappers, die straf voltrekt aan de wereld van de lichten.
 [5] Michaél, een van de heilige boodschappers, aangesteld over de goede dingen van het volk en over de chaos.
@@ -245,13 +245,13 @@
 [4] Deze plaatsen hebben zij gemaakt om hen vast te houden tot de dag van hun oordeel, tot de vaststelling en de vastgestelde tijd waarin het grote oordeel over hen zal plaatsvinden.”
 [5] Ik zag dode mensen die een verzoek deden. Zijn stem drong door tot de hemel en deed een verzoek.
 [6] Ik vroeg Rafaél, de boodschapper die bij mij was: “Van wie is deze geest die een verzoek doet, dat zijn stem zo doordringt en een verzoek doet tot aan de hemel?”
-[7] Hij antwoordde mij: “Dit is de geest die is uitgegaan uit Abel, die Kaïn, zijn broer, heeft vermoord. Abel doet een verzoek over hem totdat *hij* zijn zaad van het oppervlak van het land vernietigt; en uit het zaad van de mensen is zijn zaad verdwenen.”
+[7] Hij antwoordde mij: “Dit is de geest die is uitgegaan uit Ábel, die Káïn, zijn broer, heeft vermoord. Ábel doet een verzoek over hem totdat *hij* zijn zaad van het oppervlak van het land vernietigt; en uit het zaad van de mensen is zijn zaad verdwenen.”
 [8] Toen vroeg ik over alle omringende holten: “Waarom zijn ze van elkaar gescheiden?”
 [9] Hij antwoordde mij: “Deze drie zijn gemaakt om de geesten van de doden te scheiden. En zo werd *een plaats* afgezonderd voor de geesten van de rechtvaardigen, waar de waterbron daarin licht is.
 [10] En zo werd *een plaats* geschapen voor de zondaars, wanneer zij sterven en in het land worden begraven, terwijl er tijdens hun leven geen oordeel over hen is gekomen.
 [11] Hier worden hun geesten afgezonderd voor deze grote foltering, tot de grote dag van het oordeel, van de geselslagen en van de folteringen van de vervloekten, tot in eeuwigheid. Er was vergelding voor de geesten. Daar zal hij hen binden tot in eeuwigheid.
 [12] En zo werd *een plaats* afgezonderd voor de geesten van hen die een verzoek doen, die aangifte doen van hun ondergang wanneer zij vermoord worden in de dagen van de zondaars.
-[13] En zo werd *een plaats* geschapen voor de geesten van de mensen die niet eerbiedig maar zondig zullen zijn en deelgenoten zullen zijn van de wettelozen. Wat de geesten betreft: degenen van hen die hier verdrukt zijn, worden minder gestraft. Zij zullen op de dag van het oordeel niet worden bestraft en zullen hiervandaan niet opstaan.”
+[13] En zo werd *een plaats* geschapen voor de geesten van de mensen die niet vroom maar zondig zullen zijn en deelgenoten zullen zijn van de wettelozen. Wat de geesten betreft: degenen van hen die hier verdrukt zijn, worden minder gestraft. Zij zullen op de dag van het oordeel niet worden bestraft en zullen hiervandaan niet opstaan.”
 [14] Toen zegende ik de Heer van de Glorie. Ik zei: “Gezegend bent U, Heer van de rechtvaardigheid, Die over de eeuw heerst.”
 
 ## 23
@@ -275,7 +275,7 @@
 [1] Hij zei tegen mij: “Enóch, wat vraagt u, en waarom verwonderde u zich over de geur van de boom? Waarom wilt u de waarheid weten?”
 [2] Toen antwoordde ik hem: “Ik wil over alles weten, maar het allermeest over deze boom.”
 [3] Hij antwoordde: “Deze hoge berg, waarvan de top lijkt op de troon van God, is de zetel waarop de grote Heer, de Heilige van de Glorie, de Koning van de eeuw, gaat zitten wanneer Hij neerdaalt om ten goede naar het land om te zien.
-[4] En *dit is* de boom van de welriekende geur. Geen vlees heeft de bevoegdheid hem aan te raken tot het grote oordeel, waarin *er* vergelding voor allen en voltooiing tot in eeuwigheid *zal zijn*. Dan zal aan rechtvaardigen en eerbiedigen gegeven worden
+[4] En *dit is* de boom van de welriekende geur. Geen vlees heeft de bevoegdheid hem aan te raken tot het grote oordeel, waarin *er* vergelding voor allen en voltooiing tot in eeuwigheid *zal zijn*. Dan zal aan rechtvaardigen en vromen gegeven worden
 [5] zijn vrucht, aan de uitverkorenen tot leven, naar het noorden toe. Hij zal worden overgeplant naar een heilige plaats bij het huis van God, de Koning van de eeuw.
 [6] Dan zullen zij vrolijk zijn, zich vrolijk makend, en zich verblijden en de heilige plaats binnengaan. Zijn geuren *zullen* in hun beenderen *zijn*. Zij zullen in het land langer leven dan uw vaderen geleefd hebben. In hun dagen zullen folteringen, slagen en geselslagen hen niet raken.”
 [7] Toen zegende ik de God van de Glorie, de Koning van de eeuw, Die zulke dingen voor rechtvaardige mensen heeft bereid. Hij schiep ze en zei dat Hij ze hun zou geven.
@@ -316,7 +316,7 @@
 
 ## 31
 
-[1] Ik zag andere bergen, met daarop boomgaarden, en daaruit vloeide een sap dat sarran en galbanum wordt genoemd.
+[1] Ik zag andere bergen, met daarop bosjes van bomen, en daaruit vloeide een nectar die sarran en galbanum wordt genoemd.
 [2] Voorbij deze bergen zag ik nog een berg, naar het oosten toe, bij de uiteinden van het land. Alle bomen waren vol ervan, in de vorm van amandelen.
 [3] Wanneer ze worden fijngewreven, *is het* daarom welriekender dan alle specerijen.
 
@@ -441,9 +441,9 @@
 [2] zullen u allen door een machtig geluid dooreengeschud worden en vrezen. En het hele land *zal* beven en sidderen en in verwarring raken,
 [3] en de boodschappers *zullen* volbrengen wat hun opgedragen is, en de hemel en de lichten *zullen* beven en sidderen, *en* alle zonen van het land *evenzo*. En voor u allen, zondaars, tot in de eeuwigheid vervloekten, is er geen verblijding.
 [4] Houd moed, zielen van de gestorven rechtvaardigen, van de rechtvaardigen en de eerbiedigen.
-[5] En wees niet bedroefd dat uw zielen met droefheid zijn neergedaald naar Hades, en dat het lichaam van uw vlees in uw leven niet werd bejegend naar uw heiligheid. Want de dagen waarin u allen leefden, waren dagen van zondaars en vervloekten op het land.
+[5] En wees niet bedroefd dat uw zielen met droefheid zijn neergedaald naar Hades, en dat het lichaam van uw vlees in uw leven niet werd bejegend naar uw vroomheid. Want de dagen waarin u allen leefden, waren dagen van zondaars en vervloekten op het land.
 [6] Wanneer u allen sterven, zullen de zondaars zeggen: “Eerbiedigen zijn overeenkomstig hun lot gestorven, en wat is hun ten deel gevallen vanwege hun werken?
-[7] Ook zij zijn net als wij gestorven. Zie dan hoe zij met droefheid en duisternis sterven. En wat is hun méér ten deel gevallen?
+[7] Ook zij zijn net als wij gestorven. Zie dan hoe zij met droefheid en duisternis sterven. En wat is hun meer ten deel gevallen?
 [8] Laat hen van nu af opstaan en gered worden; dan zullen zij ons tot in de eeuwigheid zien eten en drinken.”
 [9] Dus *is het zaak* te roven en te zondigen en te plunderen en te verwerven en goede dagen ⟦te zien⟧.
 [10] Zie dan, u allen die *uzelf* rechtvaardigen, hoe hun ondergang geweest is, want geen rechtvaardigheid is in hen gevonden, totdat zij stierven en vergingen.
@@ -459,7 +459,7 @@
 [6] zijn zij gestorven, en in hun leven is er geen oordeel geweest.”
 [7] U allen weten zelf dat *zij* uw zielen naar Hades zullen neerbrengen,
 [8] en daar zullen zij zijn in grote benauwdheid en in duisternis en in een strik en in een brandende vlam. En uw zielen zullen binnengaan in een groot oordeel, in alle generaties van de eeuw. Wee u allen, voor u allen is er geen verblijding.
-[9] Want zeg niet, rechtvaardigen, die heilig zijn in *uw* leven: “In de dagen van de verdrukking hebben wij ons met moeite ingespannen, en wij zijn verteerd en zijn gering in aantal geworden, en een helper hebben wij niet gevonden.
+[9] Want zeg niet, rechtvaardigen, die vroom zijn in *uw* leven: “In de dagen van de verdrukking hebben wij ons met moeite ingespannen, en wij zijn verteerd en zijn gering in aantal geworden, en een helper hebben wij niet gevonden.
 [10] Wij zijn verbrijzeld en vergaan, en wij hebben de hoop opgegeven nog redding te kennen, dag aan dag.
 [11] Wij hoopten het hoofd te worden; wij zijn de staart geworden. Wij hebben ons werkend ingespannen en wij hebben niet over onze lonen beschikt. Wij zijn voedsel geworden voor zondaars. ⟦De wettelozen⟧ hebben het juk op ons verzwaard.
 [12] Zij die over ons heersen, onze vijanden, steken ons met prikkels en sluiten ons in.
@@ -479,7 +479,7 @@
 [9] Dwaal niet in uw hart en lieg niet en verander de woorden van de waarheid niet. Spreek geen leugens tegen de ⟦woorden van⟧ de Heilige en geef geen lof aan uw ⟦beelden⟧. Want ⟦alle leugens⟧ leiden niet tot een rechtvaardige bepaling, en alle ⟦dwaling⟧ […]
 [10] […] van de waarheid veranderen en overschrijven de zondaars, en zij veranderen de velen. En zij liegen en vormen grote verzinsels, en zij schrijven de geschriften uit op hun eigen naam.
 [11] En mochten zij al mijn woorden naar waarheid op hun naam schrijven, en niets van deze woorden wegnemen of veranderen, maar naar waarheid alles schrijven wat ik hun plechtig betuig.
-[12] En opnieuw ken ik een tweede geheimenis: aan rechtvaardigen en heiligen en verstandigen zullen mijn boeken gegeven worden tot verblijding in de waarheid,
+[12] En opnieuw ken ik een tweede geheimenis: aan rechtvaardigen en vromen en verstandigen zullen mijn boeken gegeven worden tot verblijding in de waarheid,
 [13] en zij zullen ze geloven en zich daarin verblijden. En alle rechtvaardigen zullen zich verheugen om daaruit alle wegen van de waarheid te leren.
 
 ## 106
@@ -501,7 +501,7 @@
 [15] En er zal grote toorn over het land zijn, en een vloed, en er zal één jaar lang grote ondergang zijn.
 [16] En dit kind dat geboren is, zal worden overgelaten, en zijn drie kinderen zullen worden gered, wanneer wie op het land zijn, gestorven zijn.
 [17] En zij baren *kinderen* die niet op geesten lijken, maar vleselijk zijn. […] En Hij zal het land tot rust brengen, weg van het verderf dat erin is.
-[18] En zeg nu tegen Lámech dat het naar recht en godsvrucht uw kind is. ⟦En⟧ noem zijn naam ⟦Nóë⟧, want hij zal uw overblijfsel zijn, bij wie u allen tot rust zullen komen, evenals zijn zonen, weg van het verderf van het land, en weg van alle zondaars, en weg van alle voleindingen op het land […]
+[18] En zeg nu tegen Lámech dat het naar recht en vroom uw kind is. ⟦En⟧ noem zijn naam ⟦Nóë⟧, want hij zal uw overblijfsel zijn, bij wie u allen tot rust zullen komen, evenals zijn zonen, weg van het verderf van het land, en weg van alle zondaars, en weg van alle voleindingen op het land […]
 [19] […] Hij heeft mij *dit* getoond en ⟦bekendgemaakt, en op⟧ de tafelen van de hemel heb ik ⟦ze gelezen⟧.
 
 ## 107
