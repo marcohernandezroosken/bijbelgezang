@@ -81,16 +81,6 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .sitenav a:hover{background:var(--accent);color:var(--paper)}
 .sitenav.hoofd a{font-size:1.05em;padding:.4em 1.5em}
 .sitenav.hoofd a.on{background:var(--accent);color:var(--paper)}
-.tekstkeuze{display:flex;justify-content:center;align-items:center;gap:.6em;margin:.2em 0 1.2em;font-size:.92em;color:var(--mute)}
-.tekstkeuze .lbl{cursor:pointer}
-.tekstkeuze .lbl.on{color:var(--accent);font-weight:600}
-.tekstkeuze button{position:relative;width:2.8em;height:1.5em;border-radius:999px;border:1px solid var(--accent);
- background:transparent;cursor:pointer;padding:0;flex:none}
-.tekstkeuze button::after{content:"";position:absolute;top:.15em;left:.15em;width:1.1em;height:1.1em;border-radius:50%;
- background:var(--accent);transition:left .15s}
-.tekstkeuze button[aria-checked=true]{background:var(--accent)}
-.tekstkeuze button[aria-checked=true]::after{left:1.5em;background:var(--paper)}
-html:not(.zt-en) .zt-en-only, html.zt-en .zt-nl-only{display:none}
 .intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .intro p{margin:0 0 .7em;text-align:left}
 .intro details.meer summary{cursor:pointer;color:var(--accent);text-align:left;margin:0 0 .7em;list-style-position:inside}
@@ -261,10 +251,6 @@ def build():
         en_stem = f"psalm{key}" if isinstance(key, int) else key
         en_ps = os.path.exists(os.path.join(BRENTON_SRC, en_stem + ".txt"))
         nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{en_stem}.html" if en_ps else "../en/index.html", "nl")
-        if en_ps:
-            nav["tekst"] = [("nl", "Nederlands", os.path.basename(rel), True),
-                            ("en", "English (Brenton)" if isinstance(key, int) else "English (KJV)",
-                             f"../brenton/{en_stem}.html", False)]
         src = os.path.join(SRC, (f"psalm{key}" if isinstance(key, int) else key) + ".txt")
         mel = melodieen(src, rel, meta, verses) if (meta["alternatief"] or meta["psalmgewijs"]
                                                      or meta["toon"]) else []
@@ -369,7 +355,8 @@ def brenton(a, available):
             oden[slug] = naam
     pp.zet_tekst_taal("en")
     try:
-        for ui, d, osmd in (("nl", BRENTON_DIR, "../osmd.min.js"), ("en", os.path.join(EN_DIR, "psalms"), "../../osmd.min.js")):
+        # Marco 16 dec. (avond): de Nederlandse site toont alleen Nederlands; Engels alleen op de Engelse site (geen docs/brenton/ meer)
+        for ui, d, osmd in (("en", os.path.join(EN_DIR, "psalms"), "../../osmd.min.js"),):
             os.makedirs(d, exist_ok=True)
             for k, (key, stem, naam, nl_rel, lees) in enumerate(items):
                 meta, verses = pp.parse_file(os.path.join(BRENTON_SRC, stem + ".txt"))
@@ -388,7 +375,7 @@ def brenton(a, available):
                 else:
                     nav["home"] = ("../index.html", "Septuagint Bible")
                     nav["read"] = (f"../bible/{lees}", "", "Listen in the Read-aloud Bible")
-                    nav["taalknop"] = pp.taal_knop(f"../../{nl_rel}" if nl_rel else f"../../brenton/{stem}.html", "#", "en")
+                    nav["taalknop"] = pp.taal_knop(f"../../{nl_rel}" if nl_rel else "../../index.html", "#", "en")
                 pp.render_sing_html(meta, verses, os.path.join(d, f"{stem}.html"),
                                     a.size, a.step, a.style, a.versegap, nav)
     finally:
@@ -399,14 +386,13 @@ def brenton(a, available):
 
 def write_index(available, brenton_nums=(), brenton_oden=None):
     """De beginpagina = Zingen (Marco 15 dec.: twee onderdelen, Zingen en Voorleesbijbel), Nederlands en Engels.
-    Nederlands: tekstkeuze Nederlands | English (Brenton) boven het rooster (bg_zingtekst)."""
+    Nederlands: alleen Nederlandse inhoud (Marco 16 dec.); Engels (Brenton, alle canticles) alleen op docs/en/."""
     brenton_nums = set(brenton_nums)
     brenton_oden = brenton_oden or {}
     cells = []
     for n in range(1, 152):                       # 151 psalmen
         nl = available.get(n)
-        en = f"brenton/psalm{n}.html" if n in brenton_nums else None
-        attr = (f' data-nl="{nl or ""}" data-en="{en or ""}"')
+        attr = ""
         if nl:
             cells.append(f'<a class="cell" href="{nl}"{attr}>{n}</a>')
         else:
@@ -417,37 +403,10 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
         inner = (f'<span class="n">{n}</span>'
                  f'<span class="t">{_html.escape(title)}</span>')
         if slug in available:
-            en = f' data-nl="{available[slug]}" data-en="brenton/{slug}.html"' if slug in brenton_oden else ''
-            odes.append(f'<li><a href="{available[slug]}"{en}>{inner}</a></li>')
+            odes.append(f'<li><a href="{available[slug]}">{inner}</a></li>')
         else:
             odes.append(f'<li class="off">{inner}</li>')
     odes_html = "\n".join(odes)
-    # Engels (Marco 16 dec.): één schakelaar Nederlands/English; bij English ook alle canticles (Engelse tekst, docs/brenton/)
-    import cantica
-    ot_c = {c[0] for c in cantica.OT}
-    nl_naam = {slug: t for _, t, slug in ODES}
-    nl_naam.update({c[0]: c[1] for c in cantica.ALLE})
-    li_en = lambda lijst: "\n".join(f'<li><a href="brenton/{slug}.html"><span class="n">{k}</span>'
-                                     f'<span class="t">{_html.escape(nl_naam.get(slug, naam))}</span></a></li>'
-                                     for k, (slug, naam) in enumerate(lijst, 1))
-    odes_en_nl = li_en([x for x in brenton_oden.items() if x[0] not in ot_c])
-    ot_en_nl = li_en([x for x in brenton_oden.items() if x[0] in ot_c])
-    keuze = ('<div class="tekstkeuze"><span class="lbl" data-t="nl">Nederlands</span>'
-             '<button type="button" role="switch" aria-checked="false" aria-label="Engelse tekst (Brenton/KJV)"></button>'
-             '<span class="lbl" data-t="en">English</span></div>'
-             if brenton_nums else '')
-    js = """<script>(function(){var g=document.querySelector('.grid'),k=document.querySelector('.tekstkeuze');if(!k)return;
-var sw=k.querySelector('button');
-function zet(t){sw.setAttribute('aria-checked',t==='en');document.documentElement.classList.toggle('zt-en',t==='en');
-k.querySelectorAll('.lbl').forEach(function(l){l.classList.toggle('on',l.dataset.t===t);});
-g.querySelectorAll('.cell').forEach(function(c){var h=c.getAttribute('data-'+t),n;
-if(h&&c.tagName!=='A'||!h&&c.tagName==='A'){n=document.createElement(h?'a':'span');
-for(var i=0;i<c.attributes.length;i++)n.setAttribute(c.attributes[i].name,c.attributes[i].value);n.textContent=c.textContent;c.replaceWith(n);c=n;}
-if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});}
-function kies(t){try{localStorage.setItem('bg_zingtekst',t);}catch(e){}zet(t);}
-var t='nl';try{t=localStorage.getItem('bg_zingtekst')==='en'?'en':'nl';}catch(e){}zet(t);
-sw.addEventListener('click',function(){kies(sw.getAttribute('aria-checked')==='true'?'nl':'en');});
-k.querySelectorAll('.lbl').forEach(function(l){l.addEventListener('click',function(){kies(l.dataset.t);});});})();</script>"""
     doc = f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -478,24 +437,15 @@ k.querySelectorAll('.lbl').forEach(function(l){l.addEventListener('click',functi
     </details>
   </div>
 
-  {keuze}
   <h2>Psalmen</h2>
   <div class="grid">
 {grid}
   </div>
 
   <h2>Hymnes en oden</h2>
-  <ul class="odes zt-nl-only">
+  <ul class="odes">
 {odes_html}
   </ul>
-  <ul class="odes zt-en-only">
-{odes_en_nl}
-  </ul>
-  <h2 class="zt-en-only">Canticles uit het Oude Testament</h2>
-  <ul class="odes zt-en-only">
-{ot_en_nl}
-  </ul>
-  {js}
   {pp.site_footer()}
 </div>
 </body>

@@ -524,8 +524,6 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             links = [f'<a href="{html.escape(root + h[3:] if h.startswith("../") else h)}">{"Zing mee" + (": " + html.escape(lab) if lab else "")}</a>'
                      for h, lab in nlh['zing']]
             naar = '<p class="naar nl-only">' + ' · '.join(links) + '</p>'
-        elif nl_site and ps:
-            naar = f'<p class="naar"><a href="{root}brenton/psalm{c}.html">Zing mee (Engels, Brenton)</a></p>'
         elif not nl_site and ps:
             naar = f'<p class="naar"><a href="{root}en/psalms/psalm{c}.html">Sing along</a></p>'
         bd = 'overig' if slug == 'enoch' else deel       # Enóch: eigen bron (OCP), geen Brenton
@@ -584,7 +582,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                  if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enóch: {BRON_EN["overig"]} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
-<section class="vandaag" id="vandaag" aria-live="polite"></section>
+{'' if nl_site else '<section class="vandaag" id="vandaag" aria-live="polite"></section>'}
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}<br>{bronregel}</p>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook">{alleen}</div>
 <div id="boeken">{''.join(secties)}</div>

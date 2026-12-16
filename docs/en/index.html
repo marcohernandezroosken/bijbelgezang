@@ -61,16 +61,6 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .sitenav a:hover{background:var(--accent);color:var(--paper)}
 .sitenav.hoofd a{font-size:1.05em;padding:.4em 1.5em}
 .sitenav.hoofd a.on{background:var(--accent);color:var(--paper)}
-.tekstkeuze{display:flex;justify-content:center;align-items:center;gap:.6em;margin:.2em 0 1.2em;font-size:.92em;color:var(--mute)}
-.tekstkeuze .lbl{cursor:pointer}
-.tekstkeuze .lbl.on{color:var(--accent);font-weight:600}
-.tekstkeuze button{position:relative;width:2.8em;height:1.5em;border-radius:999px;border:1px solid var(--accent);
- background:transparent;cursor:pointer;padding:0;flex:none}
-.tekstkeuze button::after{content:"";position:absolute;top:.15em;left:.15em;width:1.1em;height:1.1em;border-radius:50%;
- background:var(--accent);transition:left .15s}
-.tekstkeuze button[aria-checked=true]{background:var(--accent)}
-.tekstkeuze button[aria-checked=true]::after{left:1.5em;background:var(--paper)}
-html:not(.zt-en) .zt-en-only, html.zt-en .zt-nl-only{display:none}
 .intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .intro p{margin:0 0 .7em;text-align:left}
 .intro details.meer summary{cursor:pointer;color:var(--accent);text-align:left;margin:0 0 .7em;list-style-position:inside}
