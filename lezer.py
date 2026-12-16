@@ -443,7 +443,11 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                 if v in gezien:
                     continue
                 vorige = extra[k - 1] if k else None
-                pos = next((j + 1 for j, (w, _) in enumerate(orde) if w == vorige), 0 if v == '0' else len(orde))
+                pos = next((j + 1 for j, (w, _) in enumerate(orde) if w == vorige), None)
+                if pos is None:                  # geen voorganger: vóór het eerstvolgende vers dat er al staat
+                    na = next((w for w in extra[k + 1:] if w in gezien), None)
+                    pos = (0 if v == '0' else
+                           next((j for j, (w, _) in enumerate(orde) if w == na), len(orde)))
                 orde.insert(pos, (v, False))
                 gezien.add(v)
         gr = {v: (t, lm) for v, t, lm, _ in chs[c]}

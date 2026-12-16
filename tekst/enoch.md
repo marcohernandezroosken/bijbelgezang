@@ -342,6 +342,11 @@
 
 ## 97
 
+[1] Rechtvaardigen, geloof dat de zondaars te schande zullen worden en zullen omkomen op de dag van de onrechtvaardigheid.[^Vers 1–5 ontbreken in het Grieks (het handschrift begint midden in vers 6). Ze staan hier als inleiding, vertaald uit de Ethiopische tekst via de Engelse vertaling van R.H. Charles (1917, publiek domein); dit is dus geen vertaling uit het Grieks.]
+[2] Laat het u allen bekend zijn, zondaars, dat de Allerhoogste aan uw verderf gedenkt, en de engelen van de hemel verheugen zich over uw verderf.
+[3] Wat zullen u allen doen, zondaars, en waarheen zullen u allen vluchten op die dag van het oordeel, wanneer u allen de stem van het gebed van de rechtvaardigen horen?
+[4] Ja, het zal u allen vergaan zoals hen tegen wie dit woord een getuigenis zal zijn: “U allen zijn metgezellen van zondaars geweest.”
+[5] En in die dagen zal het gebed van de rechtvaardigen tot de Heer reiken, en voor u allen zullen de dagen van uw oordeel komen,
 [6] […] En *alle* woorden van uw wetteloosheden *zullen worden voorgelezen* voor de grote Heilige, voor uw aangezicht. Dan zal *Hij* alle werken wegnemen die aan de wetteloosheid hebben deelgenomen.
 [7] Wee u allen, zondaars, die midden op de zee en op het droge zijn. Een kwade gedachtenis *is er* voor u allen.
 [8] Wee u allen, die goud en zilver verwerven zonder rechtvaardigheid. En u allen zullen zeggen: “Met rijkdom zijn wij rijk geworden, en bezittingen hebben wij verkregen en in bezit genomen,
