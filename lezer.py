@@ -50,6 +50,8 @@ LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'),
        ('Brief van Jeremia', 'brief-van-jeremia'), ('Ezechiël', 'ezechiel'), ('Susanna', 'susanna'),
        ('Daniël', 'daniel'), ('Bel en de draak', 'bel')]
 NT = [(n, s) for n, s, _ in bijbel.NT]
+# buiten de Septuaginta (Marco 16 dec.): de Griekse delen van 1 Enóch
+OVERIG = [('Enóch', 'enoch')]
 # Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Ioudíth"),
 # op de Nederlandse en de Engelse site. (Nederlandse naam, Engelse naam)
 NAAM = {'jozua': ('Iesóus Naué', 'Iesóus Naué'), 'ruth': ('Routh', 'Routh'),
@@ -65,7 +67,7 @@ NAAM = {'jozua': ('Iesóus Naué', 'Iesóus Naué'), 'ruth': ('Routh', 'Routh'),
         'zacharia': ('Zacharías', 'Zacharías'), 'maleachi': ('Malachías', 'Malachías'), 'jesaja': ('Esaḯas', 'Esaḯas'),
         'jeremia': ('Ieremías', 'Ieremías'), 'baruch': ('Baróuch', 'Baróuch'),
         'brief-van-jeremia': ('Brief van Ieremías', 'Letter of Ieremías'), 'ezechiel': ('Iezekiél', 'Iezekiél'),
-        'susanna': ('Sousánna', 'Sousánna'), 'daniel': ('Daniél', 'Daniél')}
+        'susanna': ('Sousánna', 'Sousánna'), 'daniel': ('Daniél', 'Daniél'), 'enoch': ('Enóch', 'Enóch')}
 NAAM_EN_NT = {'matteus': 'Matthaíos', 'marcus': 'Márkos', 'lucas': 'Lóukas', 'johannes': 'Ioánnes',
               'jakobus': 'Iákobos', '1-petrus': '1 Pétros', '2-petrus': '2 Pétros', '1-johannes': '1 Ioánnes',
               '2-johannes': '2 Ioánnes', '3-johannes': '3 Ioánnes', 'judas': 'Ióudas', '1-timoteus': '1 Timótheos',
@@ -78,11 +80,15 @@ EN_LXX = {'3-makkabeeen': '3 Maccabees', '4-makkabeeen': '4 Maccabees'}     # Br
 KOL = {'g': 'el', 'e': 'en', 'n': 'nl'}
 
 BRON = {'lxx': 'Grieks van de Septuaginta-uitgave van Brenton (Londen, 1851; publiek domein).',
-        'nt': 'Nestle 1904 (biblicalhumanities.org, CC0).'}
+        'nt': 'Nestle 1904 (biblicalhumanities.org, CC0).',
+        'overig': 'Grieks van 1 Enóch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
+                  'Chester Beatty–Michigan, P.Oxy. 2069); versgrenzen en tekens bewerkt.'}
 BRON_EN = {'lxx': 'Greek and English: Brenton’s edition of the Septuagint (London, 1851; public domain).',
-           'nt': 'Greek: Nestle 1904 (biblicalhumanities.org, CC0). English: King James Version (public domain).'}
+           'nt': 'Greek: Nestle 1904 (biblicalhumanities.org, CC0). English: King James Version (public domain).',
+           'overig': 'Greek of 1 Enóch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
+                     'Chester Beatty–Michigan, P.Oxy. 2069); verse divisions and signs adapted.'}
 EN_BRON = {'lxx': 'Engels: Brentons vertaling (1851; publiek domein).',
-           'nt': 'Engels: King James Version (publiek domein).'}
+           'nt': 'Engels: King James Version (publiek domein).', 'overig': ''}
 NL_BRON = 'Nederlands: vertaling van Marco Hernandez Roosken (CC BY-NC 4.0).'
 NL_BRON_EN = 'Dutch: translation by Marco Hernandez Roosken (CC BY-NC 4.0).'
 
@@ -395,7 +401,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
         cred = os.path.join(ad, 'STEM.txt')
         stem[k] = open(cred, encoding='utf-8').read().strip() if os.path.exists(cred) else ''
     boeken = []           # (deel, naam, slug, griekse titel, [hoofdstukken], chs, engelse titel, engelse chs)
-    for deel, lijst in (('lxx', LXX), ('nt', NT)):
+    for deel, lijst in (('lxx', LXX), ('nt', NT), ('overig', OVERIG)):
         for naam, slug in lijst:
             f = os.path.join(src, deel, slug + '.txt')
             if not os.path.exists(f):
@@ -497,7 +503,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     # schakelaar "alleen vertaalde hoofdstukken" (standaard aan, bg_vb_alleen)
     nl_ch = {(sl, str(h)) for (sl, h) in nl}
     secties = []
-    for deel, kop, kop_en in (('lxx', 'Septuaginta', 'Septuagint'), ('nt', 'Nieuwe Testament', 'New Testament')):
+    for deel, kop, kop_en in (('lxx', 'Septuaginta', 'Septuagint'), ('nt', 'Nieuwe Testament', 'New Testament'),
+                              ('overig', 'Buiten de Septuaginta', 'Outside the Septuagint')):
         items = []
         for b in boeken:
             if b[0] != deel:
@@ -523,8 +530,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     nav_site = (f'<a href="{root}index.html">Psalmboek</a><a href="index.html" class="on" aria-current="page">Voorleesbijbel</a>'
                 if nl_site else
                 f'<a href="{root}en/index.html">Psalter</a><a href="index.html" class="on" aria-current="page">Read-aloud Bible</a>')
-    bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} {NL_BRON}'
-                 if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} {NL_BRON_EN}')
+    bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} Enóch: {BRON["overig"]} {NL_BRON}'
+                 if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enóch: {BRON_EN["overig"]} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}<br>{bronregel}</p>
@@ -565,7 +572,7 @@ def verzen(slug, c, taal, odes=None, _cache={}):
         if not h:
             return []
         return [(v, plat(t)) for v, t in h['v'].items()]
-    deel = 'nt' if slug in {s for _, s in NT} else 'lxx'
+    deel = 'nt' if slug in {s for _, s in NT} else 'overig' if slug in {s for _, s in OVERIG} else 'lxx'
     f = os.path.join(HERE, 'bronnen', 'grieks' if taal == 'g' else 'engels', deel, slug + '.txt')
     if not os.path.exists(f):
         return []

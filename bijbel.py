@@ -43,6 +43,8 @@ OT = [
     ("Jona", "jona", 4), ("Micha", "micha", 7), ("Nahum", "nahum", 3), ("Habakuk", "habakuk", 3),
     ("Sefanja", "sefanja", 3), ("Haggaï", "haggai", 2), ("Zacharia", "zacharia", 14),
     ("Maleachi", "maleachi", 4),
+    # Griekse delen van 1 Enóch (Marco 16 dec. 2026): alleen hoofdstukken met Grieks hebben een bron
+    ("Enóch", "enoch", 107),
 ]
 NT = [
     ("Matthaíos", "matteus", 28), ("Márkos", "marcus", 16), ("Lóukas", "lucas", 24),
