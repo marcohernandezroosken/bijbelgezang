@@ -344,33 +344,50 @@
   // door en hoeft op de achtergrond alleen de snelheid per taal te wisselen.
   function combineer(cb) {
     S.comb = null;
-    var page = art.dataset.page, au = (art.dataset.audio || '').split(' '), ks = [];
-    S.steps.forEach(function (s) { if (ks.indexOf(s[1]) < 0) ks.push(s[1]); });
-    var ok = ks.length > 1 && ks.every(function (k) { return au.indexOf(k) >= 0 && !get('bg_lz_voice_' + k, ''); });
+    var page = art.dataset.page, au = (art.dataset.audio || '').split(' ');
     var AC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
-    if (!ok || !AC || !window.Promise) return cb();
+    if (!AC || !window.Promise || !S.steps.length) return cb();
+    // per stap de bron: ingesproken mp3 (r), Piper (p); de stem van het apparaat kan niet mee (dan niet samenvoegen)
+    var srt = S.steps.map(function (s) {
+      var k = s[1];
+      if (au.indexOf(k) >= 0 && !get('bg_lz_voice_' + k, '')) return 'r';
+      return piperId(k) && !S.piperKapot ? 'p' : null;
+    });
+    if (srt.indexOf(null) >= 0) return cb();
+    var piper = srt.indexOf('p') >= 0, ks = [];
+    S.steps.forEach(function (s) { if (ks.indexOf(s[1]) < 0) ks.push(s[1]); });
+    if (!piper && ks.length < 2) return cb();       // één ingesproken taal: speelt al als één mp3
     var key = page + '|' + S.steps.map(function (s) { return s[0].dataset.v + s[1]; }).join(',');
     if (S.combs && S.combs[key]) { S.comb = S.combs[key]; return cb(); }
-    msg(t('prep'));
-    if (el().paused || S.a.src === STIL) { stilte(); S.brug = true; }
     var SR = 22050, ctx = new AC(1, 1, SR);
     var dec = function (b) { return new Promise(function (y, n) { var r = ctx.decodeAudioData(b, y, n); if (r && r.then) r.then(y, n); }); };
-    Promise.all(ks.map(function (k) {
-      return new Promise(function (y, n) { manifest(k, function (m) { m && m.v ? y(m) : n(); }); }).then(function (m) {
+    var mp3 = {};
+    var rec = function (k) {
+      if (!mp3[k]) mp3[k] = new Promise(function (y, n) { manifest(k, function (m) { m && m.v ? y(m) : n(); }); }).then(function (m) {
         return fetch(new URL(BASE() + 'audio/' + DIR[k] + '/' + m.src, location.href).href)
           .then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(dec)
-          .then(function (buf) { return { k: k, m: m, d: buf.getChannelData(0) }; });
+          .then(function (buf) { return { m: m, d: buf.getChannelData(0) }; });
       });
-    })).then(function (lijst) {
-      var per = {}; lijst.forEach(function (x) { per[x.k] = x; });
-      var gap = Math.round(0.35 * SR), delen = [], n = 0, map = {};
-      for (var i = 0; i < S.steps.length; i++) {
-        var x = per[S.steps[i][1]], seg = x.m.v[S.steps[i][0].dataset.v];
-        if (!seg) throw 0;
-        var a = Math.floor(seg[0] * SR), b = Math.min(x.d.length, Math.ceil(seg[1] * SR));
-        map[i] = [n / SR, (n + b - a) / SR];
-        delen.push(x.d.subarray(a, b)); n += b - a + gap;
-      }
+      return mp3[k];
+    };
+    var stap = function (i) {
+      var s = S.steps[i], k = s[1];
+      if (srt[i] === 'r') return rec(k).then(function (x) {
+        var seg = x.m.v[s[0].dataset.v]; if (!seg) throw 0;
+        return x.d.subarray(Math.floor(seg[0] * SR), Math.min(x.d.length, Math.ceil(seg[1] * SR)));
+      });
+      return piperWav(piperId(k), piperText(i)).then(function (u) { return fetch(u); }).then(function (r) { return r.arrayBuffer(); })
+        .then(dec).then(function (buf) { return buf.getChannelData(0); });
+    };
+    // Piper: alle verzen van het hoofdstuk op volgorde maken (terwijl het eerste al speelt); ingesproken: alles tegelijk
+    var gen = S.gen, delen = [];
+    var volg = function (i) {
+      if (i >= S.steps.length) return Promise.resolve();
+      return stap(i).then(function (d) { delen[i] = d; if (piper && S.gen === gen && !S.comb) msg(t('prep') + ' ' + Math.round((i + 1) * 100 / S.steps.length) + '%'); return volg(i + 1); });
+    };
+    var maak = function () {
+      var gap = Math.round(0.35 * SR), n = 0, map = {};
+      delen.forEach(function (d, i) { map[i] = [n / SR, (n + d.length) / SR]; n += d.length + gap; });
       var buf = new ArrayBuffer(44 + n * 2), dv = new DataView(buf), w = function (o, z) { for (var j = 0; j < 4; j++) dv.setUint8(o + j, z.charCodeAt(j)); };
       w(0, 'RIFF'); dv.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true);
       dv.setUint16(22, 1, true); dv.setUint32(24, SR, true); dv.setUint32(28, SR * 2, true); dv.setUint16(32, 2, true); dv.setUint16(34, 16, true);
@@ -378,9 +395,22 @@
       var pcm = new Int16Array(buf, 44, n), o = 0;
       delen.forEach(function (d) { for (var j = 0; j < d.length; j++) { var v = d[j]; pcm[o + j] = v >= 1 ? 32767 : v <= -1 ? -32768 : v * 32767; } o += d.length + gap; });
       if (S.combs) Object.keys(S.combs).forEach(function (q) { URL.revokeObjectURL(S.combs[q].url); });
-      S.combs = {}; S.comb = S.combs[key] = { key: key, page: page, url: URL.createObjectURL(new Blob([buf], { type: 'audio/wav' })), map: map };
+      S.combs = {};
+      return (S.combs[key] = { key: key, page: page, url: URL.createObjectURL(new Blob([buf], { type: 'audio/wav' })), map: map });
+    };
+    if (piper) {
+      // meteen beginnen (per vers); is het hele hoofdstuk klaar, dan verder met één bestand (blijft spelen met vergrendeld scherm)
       cb();
-    }).catch(function () { cb(); });
+      volg(0).then(function () {
+        if (S.gen !== gen && (!S.steps.length || S.steps.map(function (s) { return s[0].dataset.v + s[1]; }).join(',') !== key.split('|')[1])) return;
+        var c = maak(); if (art.dataset.page === page) { S.comb = c; msg(''); }
+      }).catch(function () { msg(''); });
+      return;
+    }
+    msg(t('prep'));
+    if (el().paused || S.a.src === STIL) { stilte(); S.brug = true; }
+    Promise.all(S.steps.map(function (s, i) { return stap(i).then(function (d) { delen[i] = d; }); }))
+      .then(function () { S.comb = maak(); cb(); }).catch(function () { cb(); });
   }
   function step() {
     if (!S.playing) return;
@@ -396,7 +426,7 @@
     var dev = function () { speak(k, plain(cell, k), gen, done); };
     var pid = piperId(k), viaPiper = pid && !S.piperKapot ? function () { playPiper(pid, k, S.i, gen, done, dev); } : dev;
     var c = S.comb;
-    if (rec && c && c.page === art.dataset.page && c.map[S.i] && c.key.split('|')[1] === S.steps.map(function (s) { return s[0].dataset.v + s[1]; }).join(','))
+    if (c && c.page === art.dataset.page && c.map[S.i] && c.key.split('|')[1] === S.steps.map(function (s) { return s[0].dataset.v + s[1]; }).join(','))
       return playSeg(c.url, c.map[S.i], k, gen, done, viaPiper);
     if (rec) return playRec(k, row.dataset.v, gen, done, viaPiper);
     viaPiper();
