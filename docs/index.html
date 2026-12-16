@@ -61,12 +61,16 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .sitenav a:hover{background:var(--accent);color:var(--paper)}
 .sitenav.hoofd a{font-size:1.05em;padding:.4em 1.5em}
 .sitenav.hoofd a.on{background:var(--accent);color:var(--paper)}
-.tekstkeuze{display:flex;justify-content:center;margin:-.2em 0 1em}
-.tekstkeuze button{font:inherit;font-size:.88em;border:1px solid var(--accent);background:transparent;color:var(--accent);
- padding:.3em 1em;cursor:pointer}
-.tekstkeuze button:first-child{border-radius:999px 0 0 999px}
-.tekstkeuze button:last-child{border-radius:0 999px 999px 0;border-left:0}
-.tekstkeuze button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
+.tekstkeuze{display:flex;justify-content:center;align-items:center;gap:.6em;margin:.2em 0 1.2em;font-size:.92em;color:var(--mute)}
+.tekstkeuze .lbl{cursor:pointer}
+.tekstkeuze .lbl.on{color:var(--accent);font-weight:600}
+.tekstkeuze button{position:relative;width:2.8em;height:1.5em;border-radius:999px;border:1px solid var(--accent);
+ background:transparent;cursor:pointer;padding:0;flex:none}
+.tekstkeuze button::after{content:"";position:absolute;top:.15em;left:.15em;width:1.1em;height:1.1em;border-radius:50%;
+ background:var(--accent);transition:left .15s}
+.tekstkeuze button[aria-checked=true]{background:var(--accent)}
+.tekstkeuze button[aria-checked=true]::after{left:1.5em;background:var(--paper)}
+html:not(.zt-en) .zt-en-only, html.zt-en .zt-nl-only{display:none}
 .intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .intro p{margin:0 0 .7em;text-align:left}
 .intro details.meer summary{cursor:pointer;color:var(--accent);text-align:left;margin:0 0 .7em;list-style-position:inside}
@@ -142,8 +146,8 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
     </details>
   </div>
 
+  <div class="tekstkeuze"><span class="lbl" data-t="nl">Nederlands</span><button type="button" role="switch" aria-checked="false" aria-label="Engelse tekst (Brenton/KJV)"></button><span class="lbl" data-t="en">English</span></div>
   <h2>Psalmen</h2>
-  <div class="tekstkeuze" role="group" aria-label="Tekst"><button type="button" data-t="nl">Nederlands</button><button type="button" data-t="en">English (Brenton)</button></div>
   <div class="grid">
 <a class="cell" href="psalmen/psalm1.html" data-nl="psalmen/psalm1.html" data-en="brenton/psalm1.html">1</a>
 <a class="cell" href="psalmen/psalm2.html" data-nl="psalmen/psalm2.html" data-en="brenton/psalm2.html">2</a>
@@ -297,18 +301,9 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <span class="cell off" data-nl="" data-en="brenton/psalm150.html">150</span>
 <span class="cell off" data-nl="" data-en="brenton/psalm151.html">151</span>
   </div>
-  <script>(function(){var g=document.querySelector('.grid'),k=document.querySelector('.tekstkeuze');if(!k)return;
-function zet(t){k.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t);});
-g.querySelectorAll('.cell').forEach(function(c){var h=c.getAttribute('data-'+t),n;
-if(h&&c.tagName!=='A'||!h&&c.tagName==='A'){n=document.createElement(h?'a':'span');
-for(var i=0;i<c.attributes.length;i++)n.setAttribute(c.attributes[i].name,c.attributes[i].value);n.textContent=c.textContent;c.replaceWith(n);c=n;}
-if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});
-document.querySelectorAll('.odes a[data-en]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-'+t));});}
-var t='nl';try{t=localStorage.getItem('bg_zingtekst')==='en'?'en':'nl';}catch(e){}zet(t);
-k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('bg_zingtekst',b.dataset.t);}catch(e){}zet(b.dataset.t);});})();</script>
 
   <h2>Hymnes en oden</h2>
-  <ul class="odes">
+  <ul class="odes zt-nl-only">
 <li class="off"><span class="n">1</span><span class="t">Ode van Moüsés</span></li>
 <li><a href="oden/zaligsprekingen.html" data-nl="oden/zaligsprekingen.html" data-en="brenton/zaligsprekingen.html"><span class="n">2</span><span class="t">Zaligsprekingen</span></a></li>
 <li><a href="oden/ode-mariam.html" data-nl="oden/ode-mariam.html" data-en="brenton/ode-mariam.html"><span class="n">3</span><span class="t">Ode van Mariám</span></a></li>
@@ -317,6 +312,78 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
 <li><a href="oden/ode-filippenzen.html" data-nl="oden/ode-filippenzen.html" data-en="brenton/ode-filippenzen.html"><span class="n">6</span><span class="t">Belijdenis uit Filippenzen</span></a></li>
 <li><a href="oden/ode-kolossenzen.html" data-nl="oden/ode-kolossenzen.html" data-en="brenton/ode-kolossenzen.html"><span class="n">7</span><span class="t">Belijdenis uit Kolossenzen</span></a></li>
   </ul>
+  <ul class="odes zt-en-only">
+<li><a href="brenton/zaligsprekingen.html"><span class="n">1</span><span class="t">Zaligsprekingen</span></a></li>
+<li><a href="brenton/ode-mariam.html"><span class="n">2</span><span class="t">Ode van Mariám</span></a></li>
+<li><a href="brenton/ode-zacharias.html"><span class="n">3</span><span class="t">Ode van Zacharías</span></a></li>
+<li><a href="brenton/ode-sumeon.html"><span class="n">4</span><span class="t">Ode van Sumeón</span></a></li>
+<li><a href="brenton/ode-filippenzen.html"><span class="n">5</span><span class="t">Belijdenis uit Filippenzen</span></a></li>
+<li><a href="brenton/ode-kolossenzen.html"><span class="n">6</span><span class="t">Belijdenis uit Kolossenzen</span></a></li>
+<li><a href="brenton/cant-onzevader.html"><span class="n">7</span><span class="t">Het gebed des Heeren</span></a></li>
+<li><a href="brenton/cant-pascha.html"><span class="n">8</span><span class="t">Paaslied (Christus ons Pascha)</span></a></li>
+<li><a href="brenton/cant-proloog.html"><span class="n">9</span><span class="t">Proloog van Ioánnes</span></a></li>
+<li><a href="brenton/cant-romeinen-8.html"><span class="n">10</span><span class="t">Niets zal ons scheiden</span></a></li>
+<li><a href="brenton/cant-romeinen-11.html"><span class="n">11</span><span class="t">Lof van Gods wijsheid</span></a></li>
+<li><a href="brenton/cant-liefde.html"><span class="n">12</span><span class="t">Lied van de liefde</span></a></li>
+<li><a href="brenton/cant-efeziers-1.html"><span class="n">13</span><span class="t">Lofzang uit Efeziërs</span></a></li>
+<li><a href="brenton/cant-efeziers-2.html"><span class="n">14</span><span class="t">Hij is onze vrede</span></a></li>
+<li><a href="brenton/cant-timotheos.html"><span class="n">15</span><span class="t">Belijdenissen uit Timótheos</span></a></li>
+<li><a href="brenton/cant-titos.html"><span class="n">16</span><span class="t">Verschenen genade</span></a></li>
+<li><a href="brenton/cant-hebreeen.html"><span class="n">17</span><span class="t">De Zoon, afstraling van Gods glorie</span></a></li>
+<li><a href="brenton/cant-petros.html"><span class="n">18</span><span class="t">Christus leed voor u</span></a></li>
+<li><a href="brenton/cant-god-is-liefde.html"><span class="n">19</span><span class="t">God is liefde</span></a></li>
+<li><a href="brenton/cant-troon.html"><span class="n">20</span><span class="t">Lied voor de troon en het Lam</span></a></li>
+<li><a href="brenton/cant-overwinning.html"><span class="n">21</span><span class="t">Lied van de overwinning</span></a></li>
+<li><a href="brenton/cant-bruiloft.html"><span class="n">22</span><span class="t">Halleluia, de bruiloft van het Lam</span></a></li>
+<li><a href="brenton/cant-engelen.html"><span class="n">23</span><span class="t">Lied van de engelen (Sanctus en Gloria)</span></a></li>
+<li><a href="brenton/cant-doxologieen.html"><span class="n">24</span><span class="t">Doxologieën</span></a></li>
+  </ul>
+  <h2 class="zt-en-only">Canticles uit het Oude Testament</h2>
+  <ul class="odes zt-en-only">
+<li><a href="brenton/cant-mouses-zee.html"><span class="n">1</span><span class="t">Lied van Moüsés bij de zee</span></a></li>
+<li><a href="brenton/cant-mouses-1.html"><span class="n">2</span><span class="t">Lied van Moüsés I</span></a></li>
+<li><a href="brenton/cant-mouses-2.html"><span class="n">3</span><span class="t">Lied van Moüsés II</span></a></li>
+<li><a href="brenton/cant-anna.html"><span class="n">4</span><span class="t">Lied van Anna</span></a></li>
+<li><a href="brenton/cant-david.html"><span class="n">5</span><span class="t">Lofprijzing van David</span></a></li>
+<li><a href="brenton/cant-tobit-1.html"><span class="n">6</span><span class="t">Lofzang van Tobít I</span></a></li>
+<li><a href="brenton/cant-tobit-2.html"><span class="n">7</span><span class="t">Lofzang van Tobít II</span></a></li>
+<li><a href="brenton/cant-ioudith.html"><span class="n">8</span><span class="t">Lied van Ioudíth</span></a></li>
+<li><a href="brenton/cant-wijsheid.html"><span class="n">9</span><span class="t">Gebed om wijsheid</span></a></li>
+<li><a href="brenton/cant-sirach.html"><span class="n">10</span><span class="t">Gebed voor het volk</span></a></li>
+<li><a href="brenton/cant-esaias-2.html"><span class="n">11</span><span class="t">De berg van de Heere</span></a></li>
+<li><a href="brenton/cant-wijngaard.html"><span class="n">12</span><span class="t">Lied van de wijngaard</span></a></li>
+<li><a href="brenton/cant-esaias-12.html"><span class="n">13</span><span class="t">Dank voor redding</span></a></li>
+<li><a href="brenton/cant-esaias-26a.html"><span class="n">14</span><span class="t">Lied van de sterke stad</span></a></li>
+<li><a href="brenton/cant-esaias-26b.html"><span class="n">15</span><span class="t">Gebed in de nacht</span></a></li>
+<li><a href="brenton/cant-esaias-33.html"><span class="n">16</span><span class="t">Wie kan wonen bij het vuur</span></a></li>
+<li><a href="brenton/cant-ezekias.html"><span class="n">17</span><span class="t">Lied van Ezekías</span></a></li>
+<li><a href="brenton/cant-esaias-40.html"><span class="n">18</span><span class="t">De Heere komt met kracht</span></a></li>
+<li><a href="brenton/cant-esaias-42.html"><span class="n">19</span><span class="t">Een nieuw lied</span></a></li>
+<li><a href="brenton/cant-esaias-45.html"><span class="n">20</span><span class="t">Elke knie zal buigen</span></a></li>
+<li><a href="brenton/cant-sion.html"><span class="n">21</span><span class="t">Vreugde over Sion</span></a></li>
+<li><a href="brenton/cant-jerusalem.html"><span class="n">22</span><span class="t">Troost van Jerusalem</span></a></li>
+<li><a href="brenton/cant-ieremias-14.html"><span class="n">23</span><span class="t">Klacht van het volk</span></a></li>
+<li><a href="brenton/cant-herder.html"><span class="n">24</span><span class="t">De Herder verzamelt Israël</span></a></li>
+<li><a href="brenton/cant-nieuw-hart.html"><span class="n">25</span><span class="t">Een nieuw hart</span></a></li>
+<li><a href="brenton/cant-azarias.html"><span class="n">26</span><span class="t">Gebed van Azarías</span></a></li>
+<li><a href="brenton/cant-gezegend.html"><span class="n">27</span><span class="t">Gezegend bent U</span></a></li>
+<li><a href="brenton/cant-drie-jongemannen.html"><span class="n">28</span><span class="t">Lied van de drie jongemannen</span></a></li>
+<li><a href="brenton/cant-ionas.html"><span class="n">29</span><span class="t">Gebed van Ionás</span></a></li>
+<li><a href="brenton/cant-ambakoum.html"><span class="n">30</span><span class="t">Gebed van Ambakóum</span></a></li>
+<li><a href="brenton/cant-manasses.html"><span class="n">31</span><span class="t">Gebed van Manassés</span></a></li>
+  </ul>
+  <script>(function(){var g=document.querySelector('.grid'),k=document.querySelector('.tekstkeuze');if(!k)return;
+var sw=k.querySelector('button');
+function zet(t){sw.setAttribute('aria-checked',t==='en');document.documentElement.classList.toggle('zt-en',t==='en');
+k.querySelectorAll('.lbl').forEach(function(l){l.classList.toggle('on',l.dataset.t===t);});
+g.querySelectorAll('.cell').forEach(function(c){var h=c.getAttribute('data-'+t),n;
+if(h&&c.tagName!=='A'||!h&&c.tagName==='A'){n=document.createElement(h?'a':'span');
+for(var i=0;i<c.attributes.length;i++)n.setAttribute(c.attributes[i].name,c.attributes[i].value);n.textContent=c.textContent;c.replaceWith(n);c=n;}
+if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});}
+function kies(t){try{localStorage.setItem('bg_zingtekst',t);}catch(e){}zet(t);}
+var t='nl';try{t=localStorage.getItem('bg_zingtekst')==='en'?'en':'nl';}catch(e){}zet(t);
+sw.addEventListener('click',function(){kies(sw.getAttribute('aria-checked')==='true'?'nl':'en');});
+k.querySelectorAll('.lbl').forEach(function(l){l.addEventListener('click',function(){kies(l.dataset.t);});});})();</script>
   <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
 </div>
 </body>

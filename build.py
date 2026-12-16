@@ -81,12 +81,16 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .sitenav a:hover{background:var(--accent);color:var(--paper)}
 .sitenav.hoofd a{font-size:1.05em;padding:.4em 1.5em}
 .sitenav.hoofd a.on{background:var(--accent);color:var(--paper)}
-.tekstkeuze{display:flex;justify-content:center;margin:-.2em 0 1em}
-.tekstkeuze button{font:inherit;font-size:.88em;border:1px solid var(--accent);background:transparent;color:var(--accent);
- padding:.3em 1em;cursor:pointer}
-.tekstkeuze button:first-child{border-radius:999px 0 0 999px}
-.tekstkeuze button:last-child{border-radius:0 999px 999px 0;border-left:0}
-.tekstkeuze button[aria-pressed=true]{background:var(--accent);color:var(--paper)}
+.tekstkeuze{display:flex;justify-content:center;align-items:center;gap:.6em;margin:.2em 0 1.2em;font-size:.92em;color:var(--mute)}
+.tekstkeuze .lbl{cursor:pointer}
+.tekstkeuze .lbl.on{color:var(--accent);font-weight:600}
+.tekstkeuze button{position:relative;width:2.8em;height:1.5em;border-radius:999px;border:1px solid var(--accent);
+ background:transparent;cursor:pointer;padding:0;flex:none}
+.tekstkeuze button::after{content:"";position:absolute;top:.15em;left:.15em;width:1.1em;height:1.1em;border-radius:50%;
+ background:var(--accent);transition:left .15s}
+.tekstkeuze button[aria-checked=true]{background:var(--accent)}
+.tekstkeuze button[aria-checked=true]::after{left:1.5em;background:var(--paper)}
+html:not(.zt-en) .zt-en-only, html.zt-en .zt-nl-only{display:none}
 .intro{text-align:center;color:var(--mute);font-size:.92em;max-width:36em;margin:0 auto 1em}
 .intro p{margin:0 0 .7em;text-align:left}
 .intro details.meer summary{cursor:pointer;color:var(--accent);text-align:left;margin:0 0 .7em;list-style-position:inside}
@@ -418,18 +422,32 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
         else:
             odes.append(f'<li class="off">{inner}</li>')
     odes_html = "\n".join(odes)
-    keuze = ('<div class="tekstkeuze" role="group" aria-label="Tekst">'
-             '<button type="button" data-t="nl">Nederlands</button><button type="button" data-t="en">English (Brenton)</button></div>'
+    # Engels (Marco 16 dec.): één schakelaar Nederlands/English; bij English ook alle canticles (Engelse tekst, docs/brenton/)
+    import cantica
+    ot_c = {c[0] for c in cantica.OT}
+    nl_naam = {slug: t for _, t, slug in ODES}
+    nl_naam.update({c[0]: c[1] for c in cantica.ALLE})
+    li_en = lambda lijst: "\n".join(f'<li><a href="brenton/{slug}.html"><span class="n">{k}</span>'
+                                     f'<span class="t">{_html.escape(nl_naam.get(slug, naam))}</span></a></li>'
+                                     for k, (slug, naam) in enumerate(lijst, 1))
+    odes_en_nl = li_en([x for x in brenton_oden.items() if x[0] not in ot_c])
+    ot_en_nl = li_en([x for x in brenton_oden.items() if x[0] in ot_c])
+    keuze = ('<div class="tekstkeuze"><span class="lbl" data-t="nl">Nederlands</span>'
+             '<button type="button" role="switch" aria-checked="false" aria-label="Engelse tekst (Brenton/KJV)"></button>'
+             '<span class="lbl" data-t="en">English</span></div>'
              if brenton_nums else '')
     js = """<script>(function(){var g=document.querySelector('.grid'),k=document.querySelector('.tekstkeuze');if(!k)return;
-function zet(t){k.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t);});
+var sw=k.querySelector('button');
+function zet(t){sw.setAttribute('aria-checked',t==='en');document.documentElement.classList.toggle('zt-en',t==='en');
+k.querySelectorAll('.lbl').forEach(function(l){l.classList.toggle('on',l.dataset.t===t);});
 g.querySelectorAll('.cell').forEach(function(c){var h=c.getAttribute('data-'+t),n;
 if(h&&c.tagName!=='A'||!h&&c.tagName==='A'){n=document.createElement(h?'a':'span');
 for(var i=0;i<c.attributes.length;i++)n.setAttribute(c.attributes[i].name,c.attributes[i].value);n.textContent=c.textContent;c.replaceWith(n);c=n;}
-if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});
-document.querySelectorAll('.odes a[data-en]').forEach(function(a){a.setAttribute('href',a.getAttribute('data-'+t));});}
+if(h){c.setAttribute('href',h);c.className='cell';}else{c.removeAttribute('href');c.className='cell off';}});}
+function kies(t){try{localStorage.setItem('bg_zingtekst',t);}catch(e){}zet(t);}
 var t='nl';try{t=localStorage.getItem('bg_zingtekst')==='en'?'en':'nl';}catch(e){}zet(t);
-k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('bg_zingtekst',b.dataset.t);}catch(e){}zet(b.dataset.t);});})();</script>"""
+sw.addEventListener('click',function(){kies(sw.getAttribute('aria-checked')==='true'?'nl':'en');});
+k.querySelectorAll('.lbl').forEach(function(l){l.addEventListener('click',function(){kies(l.dataset.t);});});})();</script>"""
     doc = f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -460,17 +478,24 @@ k.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)re
     </details>
   </div>
 
-  <h2>Psalmen</h2>
   {keuze}
+  <h2>Psalmen</h2>
   <div class="grid">
 {grid}
   </div>
-  {js}
 
   <h2>Hymnes en oden</h2>
-  <ul class="odes">
+  <ul class="odes zt-nl-only">
 {odes_html}
   </ul>
+  <ul class="odes zt-en-only">
+{odes_en_nl}
+  </ul>
+  <h2 class="zt-en-only">Canticles uit het Oude Testament</h2>
+  <ul class="odes zt-en-only">
+{ot_en_nl}
+  </ul>
+  {js}
   {pp.site_footer()}
 </div>
 </body>
