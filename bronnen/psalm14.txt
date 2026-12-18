@@ -1,4 +1,4 @@
-# controle: 486fd37285a0da67
+# controle: 1ea06b9c699c949b
 # GEGENEREERD uit tekst/psalmen/psalm014.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm014.md, niet dit bestand
 label:         Psalm
 chapter:       14 (15)
@@ -13,11 +13,11 @@ transpose:     G
    En wie zal zich legeren op Uw |hei|li|ge |berg?
 
 2. Hij, Die onbevlekt voortgaat en rechtvaardigheid |werkt;
-   de waarheid sprekende |met |Zijn |hart
+   de waarheid |spre|ken|de |met =Zijn =hart
 
 3. Die niet bedrogen heeft met Zijn tong, †
    noch Zijn naaste kwaad aangedaan |heeft,
-   en geen laster tegen Zijn bloedverwant |heeft |aan|vaard.
+   en geen laster tegen Zijn |bloed|ver|want |heeft =aan=vaard.
 
 4. De kwaaddoener is veracht geweest tegenover Hem,
    maar wie de Heer vreest, |eert |Hij;

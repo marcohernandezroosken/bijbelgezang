@@ -1,4 +1,4 @@
-# controle: 492d38ae518fc605
+# controle: 56bd4065fd997577
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
@@ -9,7 +9,7 @@ alternatief:   II.1
 pointering:    palmer
 transpose:     G
 
-1. Tot U, o Heer, hef Ik Mijn ziel op, |Mijn |God.
+1. Tot U, o Heer, hef Ik Mijn ziel op, Mijn |God.
 
 2. Op U heb Ik Mijn ver|trou|wen |ge=steld;
    laat Mij niet beschaamd |wor|den,
@@ -18,7 +18,7 @@ transpose:     G
 3. Want allen die op U |wach|ten
    zullen ook beslist niet be|schaamd |wor|den;
    laat hen beschaamd |wor|den,
-   allen die wetteloosheid bedrijven zonder |oor|zaak.
+   allen die wetteloosheid bedrijven |zon|der |oor=zaak.
 
 4. O Heer, maak Mij Uw wegen be|kend,
    en leer Mij |Uw |pa|den.
@@ -32,16 +32,16 @@ transpose:     G
 
 7. Gedenk de zonden van Mijn jeugd niet, noch Mijn onwetendheid;
    gedenk Mij naar Uw ge|na|de,
-   omwille van Uw liefdadigheid, |o |Heer.
+   omwille van Uw lief|da|dig|heid, =o =Heer.
 
 8. Liefdadig en oprecht is de |Heer;
-   daarom zal Hij de zondaars een wet stellen |voor |de |weg.
+   daarom zal Hij de zondaars een wet |stel|len |voor =de =weg.
 
 9. Hij zal de zachtmoedigen gidsen in het |oor|deel;
    Hij zal de zachtmoedigen Zijn |weg |le|ren.
 
 10. Alle wegen van de Heer zijn genade en |waar|heid,
-   voor degenen die naar Zijn testament en Zijn getuigenissen |zoe|ken.
+   voor degenen die naar Zijn testament en Zijn getuige|nis|sen |zoe=ken.
 
 11. Omwille van Uw Naam, o Heer,
    maak toch verzoening voor Mijn |zon|den,
@@ -79,10 +79,10 @@ transpose:     G
 21. De onschuldigen en oprechten sluiten zich bij |Mij |aan,
    want Ik heb op U ge|wacht, |o |Heer.
 
-22. Koop Israël los, |o |God,
+22. Koop Israël los, o |God,
    uit al zijn ver|druk|kin|gen.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de zegen |en |de |eer
+   zij de |ze|gen |en =de =eer
    en de glorie en de |kracht
    tot in de eeuwen van de |eeu|wen. |A=men!

@@ -1,4 +1,4 @@
-# controle: ec33e57ea93049f8
+# controle: 4f41eb65c556830a
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -12,20 +12,20 @@ transpose:     G
    en de standvastigheid verkondigt het werk van |Zijn |han|den.
 
 3. Dag na dag |stort |woor|den |uit;
-   en nacht na nacht verkondigt |ken|nis.
+   en nacht na nacht ver|kon|digt |ken=nis.
 
 4. Er zijn geen ge|sprek|ken |noch |woor=den,
    waarin hun stemmen niet ge|hoord |wor|den.
 
 5. Tot het hele land is hun |toon |uit|ge|gaan;
-   en hun uitspraken tot de einden |van |het |rijk.
+   en hun uitspraken tot de |ein|den |van =het =rijk.
    In de zon heeft Hij Zijn tabernakel gezet;
 
 6. en als een bruidegom voortgaande |uit |Zijn |ka|mer,
-   zal Hij Zich verheugen als een reus om Zijn weg te |ren|nen.
+   zal Hij Zich verheugen als een reus om Zijn |weg |te |ren=nen.
 
 7. Zijn exodus is uit het hoogste van de hemel,
-   en Zijn bestemming weer in het hoogste |van |de |he|mel.
+   en Zijn bestemming weer in het |hoog|ste |van |de =he=mel.
    Er is niets wat verborgen zal zijn voor |Zijn |warm|te.
 
 8. De wet van de Heer is onbevlekt, be|ke|ren|de |zie=len;
@@ -41,10 +41,10 @@ transpose:     G
    en veel zoeter dan honing, ja, dan de |ho|ning|raad,
 
 12. want ook Uw |slaaf |be|waart |die;
-   in het bewaren daarvan ligt grote be|lo|ning.
+   in het bewaren daarvan ligt |gro|te |be=lo=ning.
 
 13. Wie zal zijn over|tre|din|gen |be=vat=ten?
-   Reinig Mij van Mijn verborgen |zon|den.
+   Reinig Mij van Mijn ver|bor|gen |zon=den.
 
 14. En spaar Uw slaaf van de |vreem|de|lin|gen,
    zodat die niet heersen |o|ver |Mij.
@@ -54,7 +54,7 @@ transpose:     G
    voortdurend behaaglijk zijn voor |Uw |aan|ge|zicht,
    o Heer, Mijn Helper en Mijn |Los|ko|per!
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
-   zij de zegen |en |de |eer
+Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+   zij de |ze|gen |en =de =eer
    en de |glo|rie |en |de =kracht
-   tot in de eeuwen van de eeuwen. |A|men!
+   tot in de eeuwen van de |eeu|wen. |A=men!

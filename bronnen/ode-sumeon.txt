@@ -1,4 +1,4 @@
-# controle: 42fc5dcf3c7b9a75
+# controle: 8b842d7d2592dc3b
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Sumeón
 chapter:       
@@ -18,7 +18,7 @@ transpose:     G
 32. een Licht tot openbaring voor de |na|ti|ën,
    en de Glorie van Uw |volk, |Is|ra|ël!”
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
    zij de |ze|gen |en |de =eer
    en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

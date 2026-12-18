@@ -7,14 +7,14 @@ toon:          I.1
 pointering:    palmer
 transpose:     G
 
-1. Give heed, O my people, to |my |law:
+1. Give heed, O my people, to my |law:
    incline your ear to the |words |of |my |mouth.
 
 2. I will open my mouth in |pa|rables:
-   I will utter dark sayings which have been from |the |be|ginn|ing.
+   I will utter dark sayings which have |been |from |the |be=ginn=ing.
 
 3. All which we have heard and |known,
-   and our fathers have de|clared |to |us.
+   and our fathers have |de|clared |to |us.
 
 4. They were not hid from their children to a second gene|ra|tion;
    the fathers declaring the praises of the Lord, †
@@ -23,8 +23,8 @@ transpose:     G
 5. And he raised up a testimony in Jacob, and appointed a law in |Is|ra=el,
    which he commanded our fathers, to make it |known |to |their |chil=dren:
 
-6. that another generation might know, even the sons which should |be |born;
-   and they should arise and declare them |to |their |chil|dren.
+6. that another generation might know, even the sons which should be |born;
+   and they should arise and declare |them |to |their |chil=dren.
 
 7. That they might set their hope on God, and not forget the works of |God,
    but diligently seek |his |com|mand|ments.
@@ -44,37 +44,37 @@ transpose:     G
 12. the miracles which he wrought before their |fa|thers,
    in the land of Egypt, in the |plain |of |Tanes.
 
-13. He clave the sea, and led |them |through:
-   he made the waters to stand as |in |a |bot|tle.
+13. He clave the sea, and led them |through:
+   he made the waters to |stand |as |in |a =bot=tle.
 
 14. And he guided them with a cloud by |day,
-   and all the night with a |light |of |fire.
+   and all the |night |with |a |light =of =fire.
 
 15. He clave a rock in the |wil|der=ness,
-   and made them drink as |in |a |great |deep.
+   and made them |drink |as |in |a =great =deep.
 
 16. And he brought water out of the |rock,
    and caused waters to flow |down |as |ri|vers.
 
-17. And they sinned yet more a|gainst |him;
-   they provoked the Most High in the |wil|der|ness.
+17. And they sinned yet more |a|gainst =him;
+   they provoked the Most |High |in |the |wil=der=ness.
 
-18. And they tempted God in |their |hearts,
+18. And they tempted God in their |hearts,
    in asking meat for the |de|sire |of |their =souls.
 
 19. They spoke also against God, and |said,
    Will God be able to prepare a table in the |wil|der|ness?
 
 20. Forasmuch as he smote the rock, and the waters flowed, and the torrents ran a|bun|dant=ly;
-   will he be able also to give bread, or prepare a table |for |his |peo|ple?
+   will he be able also to give bread, or prepare a |ta|ble |for |his =peo=ple?
 
-21. Therefore the Lord heard, and was pro|voked:
-   and fire was kindled in Jacob, and wrath went up a|gainst |Is|ra|el.
+21. Therefore the Lord heard, and was |pro|voked:
+   and fire was kindled in Jacob, and wrath went up |a|gainst |Is|ra=el.
 
 22. Because they believed not in |God,
    and trusted not in |his |sal|va|tion.
 
-23. Yet he commanded the clouds from a|bove,
+23. Yet he commanded the clouds from |a|bove,
    and opened the |doors |of |heav|en,
 
 24. and rained upon them manna to |eat,
@@ -84,13 +84,13 @@ transpose:     G
    he sent them pro|vi|sion |to |the =full.
 
 26. He removed the south wind from |heav|en;
-   and by his might he brought in |the |south-|west |wind.
+   and by his might he |brought |in |the |south-=west =wind.
 
 27. And he rained upon them flesh |like |dust,
    and feathered birds like the |sand |of |the |seas.
 
-28. And they fell into the midst of |their |camp,
-   |round |a|bout |their =tents.
+28. And they fell into the midst of their |camp,
+   round |a|bout |their |tents.
 
 29. So they ate, and were completely |filled;
    and he gave |them |their |de|sire.
@@ -98,7 +98,7 @@ transpose:     G
 30. They were not disappointed of their |de|sire:
    but when their food was |yet |in |their |mouth,
 
-31. then the indignation of God rose up a|gainst |them,
+31. then the indignation of God rose up |a|gainst =them,
    and slew the fattest of them, and overthrew the choice |men |of |Is|ra=el.
 
 32. In the midst of all this they sinned |yet |more,
@@ -113,26 +113,26 @@ transpose:     G
 35. And they remembered that God was their |hel|per,
    and the most high God was |their |re|dee|mer.
 
-36. Yet they loved him only with |their |mouth,
-   and lied to |him |with |their |tongue.
+36. Yet they loved him only with their |mouth,
+   and lied to |him |with |their |ton=gue.
 
 37. For their heart was not |right |with =him,
    neither were they steadfast in |his |co|ve|nant.
 
-38. But he is compassionate, and will forgive their sins, and will not des|troy |them:
+38. But he is compassionate, and will forgive their sins, and will not |des|troy =them:
    yea, he will frequently turn away his wrath, and will not kindle |all |his |an|ger.
 
-39. And he remembered that they |are |flesh;
-   a wind that passes away, |and |re|turns |not.
+39. And he remembered that they are |flesh;
+   a wind that passes away, and |re|turns |not.
 
 40. How often did they provoke him in the |wil|der=ness,
-   and anger him |in |a |dry |land!
+   and anger |him |in |a |dry =land!
 
 41. Yea, they turned back, and tempted |God,
    and provoked the Holy |One |of |Is|ra=el.
 
-42. They remembered not |his |hand,
-   the day in which he delivered them from the hand of |the |op|pres|sor.
+42. They remembered not his |hand,
+   the day in which he delivered them from the |hand |of |the |op=pres=sor.
 
 43. How he had wrought his signs in |E|gypt,
    and his wonders in the |field |of |Tanes:
@@ -141,10 +141,10 @@ transpose:     G
    and their streams, that |they |should |not |drink.
 
 45. He sent against them the dog-fly, and it |de|voured =them;
-   and the frog, |and |it |spoiled |them.
+   and the |frog, |and |it |spoiled =them.
 
 46. And he gave their fruit to the canker |worm,
-   and their labours |to |the |lo|cust.
+   and their |la|bours |to |the =lo=cust.
 
 47. He killed their vines with |hail,
    and their |sy|ca|mores |with =frost.
@@ -155,14 +155,14 @@ transpose:     G
 49. He sent out against them the fury of his anger, |wrath,
    and indignation, and affliction, a message by |e|vil |an|gels.
 
-50. He made a way for |his |wrath;
+50. He made a way for his |wrath;
    he spared not their souls from death, but consigned their |cat|tle |to |death;
 
 51. and smote every first-born in the land of |E|gypt;
    the first-fruits of their labours in the |tents |of |Cham.
 
 52. And he removed his people |like |sheep;
-   he led them as a flock in the |wil|der|ness.
+   he led them as a |flock |in |the |wil=der=ness.
 
 53. And he guided them with hope, and they |feared |not:
    but the sea covered |their |e|ne|mies.
@@ -175,7 +175,7 @@ transpose:     G
    and made the tribes of Israel to |dwell |in |their |tents.
 
 56. Yet they tempted and provoked the most |high |God,
-   and kept not his |tes|ti|mo|nies.
+   and kept not |his |tes|ti|mo=nies.
 
 57. And they turned back, and broke covenant, even as also their |fa|thers:
    they became |like |a |crooked |bow.
@@ -183,8 +183,8 @@ transpose:     G
 58. And they provoked him with their |high |places,
    and moved him to jealousy with their |gra|ven |i|mages.
 
-59. God heard and lightly re|gar|ded =them,
-   and greatly des|pised |Is|ra|el.
+59. God heard and lightly regarded |them,
+   and greatly |des|pised |Is|ra=el.
 
 60. And he rejected the tabernacle of |Se|lom,
    his tent where he |dwelt |a|mong |men.
@@ -193,7 +193,7 @@ transpose:     G
    and their beauty into the |e|ne|my's |hand.
 
 62. And he gave his people to the |sword;
-   and disdained his in|he|ri|tance.
+   and disdained |his |in|he|ri=tance.
 
 63. Fire devoured their |young |men;
    and their |vir|gins |mourned |not.
@@ -205,7 +205,7 @@ transpose:     G
    and as a mighty man who has been |hea|ted |with |wine.
 
 66. And he smote his enemies in the hinder |parts:
-   he brought on them a per|pe|tual |re|proach.
+   he brought on them a |per|pe|tual |re=proach.
 
 67. And he rejected the tabernacle of |Jo|seph,
    and chose not the |tribe |of |Eph|raim;
@@ -217,15 +217,15 @@ transpose:     G
    he founded it for |e|ver |on |the =earth.
 
 70. He chose David also his |ser|vant,
-   and took him up from the |flocks |of |sheep.
+   and took him |up |from |the |flocks =of =sheep.
 
 71. He took him from following the ewes great with |young,
-   to be the shepherd of Jacob his servant, and Israel his in|he|ri|tance.
+   to be the shepherd of Jacob his servant, and Israel |his |in|he|ri=tance.
 
-72. So he tended them in the innocency of |his |heart;
-   and guided them by the skilfulness |of |his |hands.
+72. So he tended them in the innocency of his |heart;
+   and guided them by the |skil|ful|ness |of =his =hands.
 
 Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
-   be unto him that sitteth |u|pon |the |throne,
+   be unto him that |sit|teth |u|pon =the =throne,
    and unto the |Lamb
    for ever and |e|ver. |A|men.

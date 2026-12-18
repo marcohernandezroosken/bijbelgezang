@@ -253,11 +253,15 @@ STIJL = "versimpeld"
 # 'de |Heer', niet '|de |Heer'. Maar (feedback 18.22): niet herhalen is belangrijker dan de perfecte
 # klemtoon: '|Er |is |geen |God', '|geen |vre|ze |was'; en de formule begint niet vóór een leesteken
 # ('ge|zegd: Er is geen God' niet).
-KOST_VERSIMPELD = {0: 0.0, -1: 1.2, 1: 1.6, -2: 3.4}  # -2: 3,2 -> 3,4 (15 dec., bij KOST_HEEL_ZWAK 1,7)  # verschuiving t.o.v. precies passend
+KOST_VERSIMPELD = {0: 0.0, -1: 1.2, 1: 2.6, -2: 2.0}  # verschuiving t.o.v. precies passend
+# Marco 18 dec.: bij formules van meer dan twee noten liever twee noten erbij (laatste noot herhaald)
+# dan de laatste noot weglaten (te vaak een verkorte slotformule, o.a. bij Zacharías): -2 (2,0)
+# gaat nu vóór +1 (2,6). Bij de korte formules (1-2 noten, 'G... A G') juist vaker één weg: de eerste
+# noot mag op de laatste klemtoon als die belangrijker is dan het woord ervoor (KOST_KORT[1] 1,0 -> 0,4).
 KOST_EERSTE_NOOT = {"klem": 0.0, "zwak": 0.5, "neven": 1.2, "eind": 3.5, "midden": 3.5,
                     "voorvoegsel": 5.0}
 HEEL_ZWAK = set("""de het een en of van te in op aan met tot om uit bij door naar voor na""".split())
-KOST_HEEL_ZWAK = 1.7                                    # lidwoord, voorzetsel, voegwoord
+KOST_HEEL_ZWAK = 2.8                                    # lidwoord, voorzetsel, voegwoord (18 dec.: 1,7 -> 2,8, nu +1 2,6 kost)
 # (Marco 15 dec., psalm 16: 'Neig Uw oor |tot Mijn gebed', 'wees hen voor |en werp hen neer' missen de
 # klemtoon; een echte klemtoon met één noot erbij (1,2) of weg (1,6) gaat nu vóór een lidwoord,
 # voorzetsel of voegwoord. Een voornaamwoord (|Mij, |Mijn) blijft 0,5, zoals Marco 13 dec. 21.55 koos.)
@@ -265,8 +269,9 @@ KOST_HEEL_ZWAK_KORT = 2.0                               # ... bij een formule va
 # (Marco 13 dec. 21.55: liever de eerste noot op een onbelangrijk woord dan een noot erbij of weg,
 # 'tegen |Mij opstellen', 'die |Mijn hoofd opheft'; maar niet op een onbeklemtoonde lettergreep van
 # een inhoudswoord: 'aangezicht |van het land', '|geven op Zijn tijd'.)
-KOST_KORT = {1: 1.0, -1: 1.6}                           # formules van één of twee noten
-KOST_MELISME_WEG = 0.8          # één noot weg als die laatste noot een melisme is: 'sprekende | met Zijn hart'
+KOST_KORT_ZWAK = 1.0
+KOST_KORT = {1: 0.4, -1: 1.6}                           # formules van één of twee noten (18 dec.: 1 -> 0,4)
+KOST_MELISME_WEG = 2.2          # één noot weg als die laatste noot een melisme is: 'sprekende | met Zijn hart'
 
 KOST_LEESTEKEN = 1.5                                    # formule begint vóór een leesteken
 
@@ -286,6 +291,8 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
         c = KOST_MELISME_WEG if d == 1 and melisme else KOST_VERSIMPELD[d]
         if n <= 2 and d in (1, -1):              # korte formule (Marco 18.38): liever één weg dan één
             c = min(c, KOST_KORT[d])             # erbij: 'verstandig |maakt', niet 'ver|standig maakt'
+            if d == 1 and soort[f] != "klem":    # 18 dec.: alleen goedkoop als de laatste klemtoon zo
+                c = max(c, KOST_KORT_ZWAK)       # de eerste noot krijgt ('aan Zijn |volk')
         if soort[f] == "zwak" and woord and woord[f] in (HEEL_ZWAK_EN if TAAL == "en" else HEEL_ZWAK):
             c += KOST_HEEL_ZWAK if n > 2 else KOST_HEEL_ZWAK_KORT
         else:

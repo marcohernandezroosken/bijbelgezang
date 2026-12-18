@@ -344,6 +344,13 @@ blijft 0,5 (`die |Mijn hoofd opheft`). Twee noten erbij kost 3,4 (was 3,2), zoda
 volk` niet `tien|DUIzenden van =het =volk` wordt. Klemtonen erbij in tools/klemtoon.txt: GLO-rie,
 pu-PIL, el-LEN-de, aan-SCHOU-wen, BE-ker, BE-ving, hoog-MOE-dig en andere.
 
+**Bijgesteld 18 dec. (Marco: te vaak een verkorte slotformule, o.a. bij Zacharías):** bij formules van
+meer dan twee noten gaan **twee noten erbij** (laatste noot twee keer herhaald, 2,0) vóór **één noot weg**
+(2,6; ook bij een slotmelisme, 2,2): `in de |weg |van |de =vre=de`, `|zal |voor|spoe|dig =zijn`. Een
+lidwoord, voorzetsel of voegwoord onder de eerste noot kost nu 2,8. Bij de **korte formules** (1–2 noten,
+`G… A G`) juist vaker één weg: de eerste noot op de laatste klemtoon als die belangrijker is dan het woord
+ervoor (0,4, alleen op een echte klemtoon): `o |Heer`, `Mijn |God`, `in Mijn |hart`, `Ik ben |ziek`.
+
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
 `<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |

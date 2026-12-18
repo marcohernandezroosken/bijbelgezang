@@ -1,4 +1,4 @@
-# controle: 75a342a1438dbe75
+# controle: 95b80e48ae3fc03a
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -9,7 +9,7 @@ alternatief:   I.2
 pointering:    palmer
 transpose:     G
 
-2. Ik zal U liefhebben, o Heer, |Mijn |Kracht!
+2. Ik zal U liefhebben, o Heer, Mijn |Kracht!
 
 3. De Heer is Mijn Standvastigheid, Mijn Toevlucht en |Mijn |Ver|los|sing;
    Mijn God is Mijn Helper en Ik zal op Hem |ho|pen;
@@ -22,12 +22,12 @@ transpose:     G
    en bergstromen van wetteloosheid ver|ont|rust|ten |Mij;
 
 6. barensnoden van Hades omsingelden |Mij;
-   strikken van de dood achter|haal|den |Mij,
+   strikken van de |dood |ach|ter|haal=den =Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
    en Ik |riep |uit |tot |Mijn =God.
    Hij luisterde naar Mijn stem vanuit Zijn heilig |hei|lig=dom,
-   en Mijn uitroep voor Hem drong tot in |Zijn |o|ren,
+   en Mijn uitroep voor Hem |drong |tot |in |Zijn =o=ren,
 
 8. en het land wankelde en begon te beven,
    en de fundamenten van bergen werden verontrust en |wan|kel=den
@@ -38,7 +38,7 @@ transpose:     G
    kolen werden door Hem |aan|ge|sto|ken,
 
 10. en Hij boog de hemel en daalde |neer,
-   en schemering was onder |Zijn |voe|ten,
+   en schemering was |on|der |Zijn |voe=ten,
 
 11. en Hij besteeg de Cherubin en |vloog;
    Hij vloog op de |vleu|gels |van |de =wind,
@@ -50,21 +50,21 @@ transpose:     G
    hagel en |vlam|men|de |ko=len,
 
 14. en de Heer donderde uit de |he|mel,
-   en de Allerhoogste ver|hief |Zijn |stem,
+   en de Aller|hoog|ste |ver|hief =Zijn =stem,
 
 15. en Hij stuurde Zijn pijlen uit en ver|strooi|de =hen,
    en Hij vermenigvuldigde bliksem en verontrustte |hen |te|za|men,
 
 16. en de waterbronnen werden |zicht|baar,
    en de fundamenten van het rijk werden ge|o|pen|baard,
-   vanwege Uw bestraffing, |o |Heer;
+   vanwege Uw bestraffing, o |Heer;
    vanwege het ademen van de |Geest |van |Uw |toorn.
 
 17. Hij zond boden uit van de hoogte en nam |Mij |op;
-   Hij nam Mij tot Zich uit vele |wa|te|ren.
+   Hij nam Mij tot Zich uit |ve|le |wa|te=ren.
 
 18. Hij verloste Mij van Mijn machtige |vij|an=den,
-   en van degenen die Mij haatten, omdat zij te standvastig voor |Mij |wa|ren.
+   en van degenen die Mij haatten, omdat zij te stand|vas|tig |voor |Mij =wa=ren.
 
 19. Zij achterhaalden Mij op de dag van Mijn mishan|de|ling,
    en de |Heer |werd |Mijn |Steun,
@@ -75,7 +75,7 @@ transpose:     G
    en van |wie |Mij |haat|ten.
 
 21. En de Heer vergold Mij naar Mijn recht|vaar|dig=heid;
-   ja, naar de reinheid van Mijn handen ver|gold |Hij |Mij,
+   ja, naar de reinheid van Mijn |han|den |ver|gold =Hij =Mij,
 
 22. want Ik heb de wegen van de Heer be|waakt,
    en Ik ben niet oneerbiedig afge|we|ken |van |Mijn =God;
@@ -87,7 +87,7 @@ transpose:     G
    en zal Mij behoeden voor Mijn |wet|te|loos|heid.
 
 25. En de Heer zal Mij vergelden naar Mijn recht|vaar|dig=heid,
-   en naar de reinheid van Mijn handen voor |Zijn |o|gen.
+   en naar de reinheid van Mijn |han|den |voor |Zijn =o=gen.
 
 26. Tegen de vromen zal Ik |vroom |zijn,
    en tegen de schuldelozen zal Ik |schul|de|loos |zijn;
@@ -98,7 +98,7 @@ transpose:     G
 28. want U zult het nederige volk |red|den,
    en de ogen van de hoogmoedigen heeft |U |ver|ne|derd.
 
-29. Want U zult Mijn lamp verlichten, o Heer |Mijn |God;
+29. Want U zult Mijn lamp verlichten, o Heer Mijn |God;
    U zult Mijn |duis|ter|nis |ver=lich=ten.
 
 30. Want door U zal Ik verlost worden van de plaats van be|proe|ving,
@@ -106,7 +106,7 @@ transpose:     G
 
 31. Wat Mijn God betreft: Zijn weg is onbevlekt;
    de orakelen van de Heer zijn beproefd met |vuur;
-   Hij is een Verdediger van allen die op |Hem |ho|pen.
+   Hij is een Verdediger van allen |die |op |Hem |ho=pen.
 
 32. Want wie is God behalve de |Heer?
    En wie is God be|hal|ve |on|ze =God?
@@ -118,7 +118,7 @@ transpose:     G
    en Mij op de |hoog|ten |doet |staan;
 
 35. Die Mijn handen leert om te |strij|den,
-   Ja, U heeft Mijn armen tot een bronzen |boog |ge|maakt.
+   Ja, U heeft Mijn armen tot een |bron|zen |boog |ge=maakt.
 
 36. En U heeft Mij verdediging tot Mijn redding ge|ge|ven,
    en Uw rechterhand heeft |Mij |on|der|steund,
@@ -142,7 +142,7 @@ transpose:     G
    en hen die Mij haatten heeft |U |uit|ge|roeid.
 
 42. Zij riepen uit en er was niemand om te |red|den;
-   ja, tot de Heer, en Hij luisterde |niet |naar |hen.
+   ja, tot de Heer, en Hij |luis|ter|de |niet =naar =hen.
 
 43. U zult Mij verlossen van het tegenspreken van het volk; †
    U zult Mij aanstellen als hoofd van de |na|ti=ën;

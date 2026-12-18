@@ -1,4 +1,4 @@
-# controle: 3504e5fde430e1eb
+# controle: 85ac84beff2b30e2
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -12,17 +12,17 @@ transpose:     G
 1. Ge/luk/zalig zijn de onbe|vlek|ten |van |weg,
    die voortgaan in de |wet |van |de =Heer.
 
-2. Gelukzalig zijn zij, die Zijn getuigenissen |na|speu|ren;
+2. Gelukzalig zijn zij, die Zijn getuige|nis|sen |na|speu=ren;
    met heel hun hart zullen zij |Hem |zoe|ken.
 
 3. Want de werkers van |wet|te|loos|heid
    zijn niet voortgegaan in |Zijn |we|gen.
 
 4. U heeft |ons |be|vo|len
-   om Uw geboden nauwlettend in acht te |ne|men.
+   om Uw geboden nauwlettend in |acht |te |ne=men.
 
 5. O, waren Mijn wegen |toch |recht |ge|maakt,
-   om Uw inzettingen in acht te |ne|men!
+   om Uw inzettingen in |acht |te |ne=men!
 
 6. Dan zou Ik |nooit |be|schaamd |wor=den,
    terwijl Ik al Uw ge|bo|den |aan=schouw.
@@ -30,15 +30,15 @@ transpose:     G
 7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
    wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.
 
-8. Uw inzettingen zal Ik in |acht |ne|men;
+8. Uw inzettingen zal |Ik |in |acht |ne=men;
    verlaat Mij toch niet ten |ui|ter|ste!
 ~ 2 Beth
 
 9. Waarmee zal een jongeman zijn |pad |recht |ma|ken?
-   Door Uw woorden in acht te |ne|men.
+   Door Uw woorden in |acht |te |ne=men.
 
 10. Met heel Mijn hart heb |Ik |U |ge|zocht;
-   verstoot Mij niet van Uw ge|bo|den.
+   verstoot Mij niet van |Uw |ge|bo=den.
 
 11. In Mijn hart heb Ik Uw |ora|ke|len |ver=bor=gen,
    zodat Ik niet tegen U zou |zon|di|gen.
@@ -47,7 +47,7 @@ transpose:     G
    leer Mij Uw |in|zet|tin=gen.
 
 13. |Met |Mijn |lip|pen
-   heb Ik al de oordelen van Uw mond ver|kon|digd.
+   heb Ik al de oordelen van Uw |mond |ver|kon=digd.
 
 14. In de weg van Uw getuigenissen heb Ik een ge|noe|gen |ge|had,
    zoals in vele |rijk|dom|men.
@@ -56,7 +56,7 @@ transpose:     G
    en Ik heb Uw wegen |waar|ge|no=men.
 
 16. Aan Uw inzettingen heb Ik |Mij |toe|ge|wijd;
-   Ik ben Uw woorden niet ver|ge|ten.
+   Ik ben Uw woorden |niet |ver|ge=ten.
 ~ 3 Gimel
 
 17. Ver|geld |Uw |slaaf;
@@ -68,22 +68,22 @@ transpose:     G
 19. Een bijwoner ben |Ik |op |het |land;
    verberg Uw geboden |niet |voor |Mij.
 
-20. Mijn ziel heeft er|naar |ver|langd
+20. Mijn ziel |heeft |er|naar |ver=langd
    om Uw oordelen altijd te be|ge|ren.
 
 21. U heeft de hoog|moe|di|gen |be=straft;
-   vervloekt zijn zij die afwijken van Uw ge|bo|den.
+   vervloekt zijn zij die afwijken van |Uw |ge|bo=den.
 
-22. Neem schande en minachting |van |Mij |weg,
+22. Neem schande en |min|ach|ting |van =Mij =weg,
    omdat Ik Uw getuigenissen ge|zocht |heb.
 
 23. Ja, want oversten hebben gezeten en kwaad over |Mij |ge|spro|ken,
-   maar Uw slaaf heeft een genoegen in |Uw |wet.
+   maar Uw slaaf heeft een ge|noe|gen |in =Uw =wet.
 
 24. Ja, want Uw getuigenissen zijn |Mijn |toe|wij|ding,
-   en Uw inzettingen |Mijn |raad.
+   en Uw inzet|tin|gen |Mijn =raad.
 
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
-   zij de zegen |en |de |eer
+Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+   zij de |ze|gen |en =de =eer
    en de |glo|rie |en |de =kracht
-   tot in de eeuwen van de eeuwen. |A|men!
+   tot in de eeuwen van de |eeu|wen. |A=men!
