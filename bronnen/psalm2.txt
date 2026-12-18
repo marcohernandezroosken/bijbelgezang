@@ -1,4 +1,4 @@
-# controle: 0c5b79c50207a64f
+# controle: a07c53b4d457866a
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -19,7 +19,7 @@ transpose:     G
 3. “Laat ons Hun |ke|tens |bre|ken,
    en Hun juk van |ons |wer|pen!”
 
-4. Hij die in de hemel woont, zal |spot|tend |om |hen =la=chen,
+4. Hij die in de hemel woont, zal spottend |om |hen |la|chen,
    en de Heer zal |hen |be|spot=ten.
 
 5. Dan zal Hij tot hen |spre|ken |in |Zijn =toorn,
@@ -28,10 +28,10 @@ transpose:     G
 6. “Ik echter ben door Hem aangesteld tot Koning op Sion, Zijn |hei|li|ge |berg,
    verkondigende het be|sluit |van |de =Heer:
 
-7. de Heer |heeft |tot |Mij |ge=zegd:
+7. de Heer heeft |tot |Mij |ge|zegd:
    ‘U bent Mijn Zoon; vandaag heb Ik U |voort|ge|bracht.
 
-8. Vraag het van Mij, en Ik zal U de natiën |ge|ven |tot |Uw =erf=deel,
+8. Vraag het van Mij, en Ik zal U de natiën geven |tot |Uw |erf|deel,
    en de einden van het land tot |Uw |be|zit=ting.
 
 9. U zult hen hoeden met een |ij|ze|ren |scep=ter;
@@ -41,14 +41,14 @@ transpose:     G
    laat u tuchtigen, allen die het land |oor|de|len.
 
 11. Dien de |Heer |met |vre|ze,
-   en verheug |u |met |be=ving.
+   en verheug u |met |be|ving.
 
 12. Grijp de tucht aan, zodat de Heer |niet |toor|nig |wordt,
    en u allen vergaan van de rechtvaardige weg, † wanneer Zijn woede |wel|dra |ont=brandt.
    Ge|luk|za|lig |zijn =al=len,
    die hun vertrouwen op Hem ge|steld |heb|ben!
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
-   zij de |ze|gen |en =de =eer
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de zegen |en |de |eer
    en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A=men!

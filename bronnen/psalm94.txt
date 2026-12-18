@@ -1,4 +1,4 @@
-# controle: c84f4655571d1036
+# controle: 2367029349b19b6b
 # GEGENEREERD uit tekst/psalmen/psalm094.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm094.md, niet dit bestand
 label:         Psalm
 chapter:       94 (95)
@@ -15,7 +15,7 @@ transpose:     G
 2. Laat ons naderen tot Zijn aangezicht met openlijke be|lij|de|nis,
    en laat ons met psalmen voor Hem |ju|be|len,
 
-3. want de Heer |is |een |gro|te =God,
+3. want de Heer is |een |gro|te |God,
    en een grote Koning boven |al|le |go=den,
 
 4. want in Zijn hand zijn de |ein|den |van |het =land;
@@ -31,10 +31,10 @@ transpose:     G
    en de |scha|pen |van |Zijn =hand.
    Vandaag, indien u allen Zijn stem |ho|ren: |luis=ter.
 
-8. Verhard uw harten niet |zo|als |in |de =op=stand,
+8. Verhard uw harten niet zoals |in |de |op|stand,
    op de dag van de be|proe|ving,
 
-9. waarin uw vaders |Mij |op |de |proef =stel=den;
+9. waarin uw vaders Mij op |de |proef |stel|den;
    zij beproefden Mij en zij zagen Mijn werken, |veer|tig |jaar =lang.
 
 10. Ik was mishaagd over die generatie en zei:
@@ -44,7 +44,7 @@ transpose:     G
 11. Zo heb Ik in Mijn |toorn |ge|zwo|ren:
    “Indien zij Mijn rust |zul|len |in=gaan!”
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
-   zij de |ze|gen |en =de =eer
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de zegen |en |de |eer
    en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A=men!

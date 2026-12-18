@@ -1,4 +1,4 @@
-# controle: 85ac84beff2b30e2
+# controle: a6300f79c70eac41
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -30,7 +30,7 @@ transpose:     G
 7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
    wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.
 
-8. Uw inzettingen zal |Ik |in |acht |ne=men;
+8. Uw inzettingen zal Ik |in |acht |ne|men;
    verlaat Mij toch niet ten |ui|ter|ste!
 ~ 2 Beth
 
@@ -63,7 +63,7 @@ transpose:     G
    Ik zal leven en Uw woorden in |acht |ne|men.
 
 18. Ont|slui|er |Mijn |o=gen,
-   en Ik zal Uw wonderen waarnemen in |Uw |wet.
+   en Ik zal Uw wonderen waarnemen |in |Uw |wet.
 
 19. Een bijwoner ben |Ik |op |het |land;
    verberg Uw geboden |niet |voor |Mij.
@@ -78,12 +78,12 @@ transpose:     G
    omdat Ik Uw getuigenissen ge|zocht |heb.
 
 23. Ja, want oversten hebben gezeten en kwaad over |Mij |ge|spro|ken,
-   maar Uw slaaf heeft een ge|noe|gen |in =Uw =wet.
+   maar Uw slaaf heeft een genoegen |in |Uw |wet.
 
 24. Ja, want Uw getuigenissen zijn |Mijn |toe|wij|ding,
    en Uw inzet|tin|gen |Mijn =raad.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
-   zij de |ze|gen |en =de =eer
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
+   zij de zegen |en |de |eer
    en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A=men!

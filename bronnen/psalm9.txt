@@ -1,4 +1,4 @@
-# controle: 2c780f06155d1ecd
+# controle: 29f9c51365e8d7af
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
@@ -9,7 +9,7 @@ alternatief:   I.4
 pointering:    palmer
 transpose:     G
 
-2. Ik zal U openlijk belijden, o Heer, met |heel |Mijn |hart;
+2. Ik zal U openlijk belijden, o Heer, |met |heel |Mijn |hart;
    Ik zal al Uw |won|de|ren |ver=mel=den.
 
 3. Ik zal vrolijk zijn en Mij ver|heu|gen |in |U;
@@ -22,7 +22,7 @@ transpose:     G
    U zat op de troon, o U die recht|vaar|dig |oor|deelt.
 
 6. U bestrafte de natiën en de oneer|bie|di|ge |ver=ging;
-   hun naam is uitgewist tot in eeuwigheid, † ja, tot in de eeuwigheid van de |eeu|wig|heid.
+   hun naam is uitgewist tot in eeuwigheid, † ja, tot in de eeuwigheid van |de |eeu|wig|heid.
 
 7. De zwaarden van de vijanden hebben ten |ein|de |toe |ge=faald,
    en U heeft steden afgebroken; † hun gedachtenis is ver|nie|tigd |met |ge=raas.
@@ -33,14 +33,14 @@ transpose:     G
 9. en Hij zal het rijk oordelen met recht|vaar|dig|heid;
    Hij zal de volken oordelen |met |op|recht|heid.
 
-10. En de Heer is een toevlucht geworden voor de |po|ve|re,
-   een Helper op de geschikte |tijd, |in |ver|druk=king.
+10. En de Heer is een toevlucht geworden voor |de |po|ve|re,
+   een Helper op de geschikte tijd, |in |ver|druk|king.
 
-11. En laat wie Uw Naam |ken|nen |op |U =ho=pen,
+11. En laat wie Uw Naam kennen |op |U |ho|pen,
    want U heeft hen niet verlaten, die U |zoe|ken, |o |Heer.
 
-12. Psalmzing voor de Heer, |Die |in |Si|on =woont;
-   verkondig Zijn handelen |on|der |de |na=ti=ën,
+12. Psalmzing voor de Heer, Die |in |Si|on |woont;
+   verkondig Zijn handelen onder |de |na|ti|ën,
 
 13. omdat Hij hen gedacht, hun |bloed |wre|ken|de;
    Hij vergat het geroep van de |po|ve|ren |niet.
@@ -49,16 +49,16 @@ transpose:     G
    o U, Die Mij opheft uit de |poor|ten |van |de =dood,
 
 15. zodat Ik al Uw lof zal verkondigen † in de poorten van de |doch|ters |van |Si=on;
-   Ik zal Mij ver|heu|gen |in |Uw =red=ding!
+   Ik zal Mij verheugen |in |Uw |red|ding!
 
 16. De natiën zijn vastgeklemd in het verderf dat |zij |ge|maakt |heb=ben;
    hun voet is gevangen in die strik die zij ver|bor|gen |had|den.
 
 17. De Heer wordt gekend, door hoe Hij |oor|de|len |uit=spreekt;
-   de zondaar is gevangen in de |wer|ken |van |zijn =han=den.
+   de zondaar is gevangen in de werken |van |zijn |han|den.
 ~ Ode van diapsalma
 
-18. De zondaars zullen teruggedreven |wor|den |tot |aan =Ha=des;
+18. De zondaars zullen teruggedreven worden |tot |aan |Ha|des;
    alle natiën die |God |ver|ge|ten,
 
 19. want de armen zullen niet volledig ver|ge|ten |wor|den;
@@ -72,7 +72,7 @@ transpose:     G
 ~ Diapsalma
 
 22. Waarom, o Heer, heeft U Zich ver te|rug|ge|trok|ken;
-   kijkt U weg van ons op de geschikte |tijd, |in |ver|druk=king?
+   kijkt U weg van ons op de geschikte tijd, |in |ver|druk|king?
 
 23. Terwijl de oneerbiedige hoogmoedig leeft, ont|brandt |de |ar|me;
    zij worden gevangen in de raadslagen die |zij |be|dacht |heb=ben.
@@ -80,7 +80,7 @@ transpose:     G
 24. Want de zondaar roemt in de be|geer|tes |van |zijn =ziel,
    en wie onrecht pleegt, |ze|gent |zich|zelf.
 
-25. De zondaar |heeft |de |Heer |ge=tergd:
+25. De zondaar heeft |de |Heer |ge|tergd:
    “Hij zal niet wreken naar de volheid van Zijn toorn”; † God is |niet |te|gen|o=ver =hem.
 
 26. Zijn wegen zijn |al|tijd |ont|hei=ligd;
@@ -93,18 +93,18 @@ transpose:     G
    onder zijn tong zijn |moei|te |en |zwoe=gen.
 
 29. Hij zit in de hinderlaag met de rijken, † om de onschuldige te doden op ver|bor|gen |plaat|sen;
-   zijn ogen aan|schou|wen |de |po=ve=re.
+   zijn ogen aanschouwen |de |po|ve|re.
 
 30. Hij legt een hinderlaag in het verborgene als een |leeuw |in |zijn |hol;
    hij legt een hinderlaag om de arme te vangen: † om de arme te vangen wanneer |hij |hem |weg|sleept.
 
 31. In zijn eigen valstrik zal Hij |hem |ver|ne|de=ren;
-   hij zal buigen en vallen terwijl hij heerst |o|ver |de |po=ve=re.
+   hij zal buigen en vallen terwijl hij heerst over |de |po|ve|re.
 
 32. Hij heeft in |zijn |hart |ge|zegd:
-   “God |is |het |ver|ge=ten;
+   “God is |het |ver|ge|ten;
    Hij heeft Zijn |aan|ge|zicht |af=ge=wend,
-   zodat |Hij |het |nooit |zou =zien.”
+   zodat Hij |het |nooit |zou |zien.”
 
 33. Sta op, o Heer God, laat Uw hand opge|he|ven |wor|den;
    vergeet de |po|ve|ren |niet!
@@ -117,19 +117,19 @@ transpose:     G
    Daarom heeft de arme zich |toe|ver|trouwd |aan =U;
    voor de wees bent U een |Hel|per |ge|weest.
 
-36. Verbrijzel de arm van de |zon|daar |en |de =bo=ze!
+36. Verbrijzel de arm van de zondaar |en |de |bo|ze!
    Zijn zonde zal gewroken worden, † en hij zal daarom nooit meer ge|von|den |wor|den.
 
-37. De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid van de |eeu|wig|heid;
+37. De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid van |de |eeu|wig|heid;
    U allen zullen vergaan van Zijn land, |o |na|ti|ën!
 
-38. De Heer heeft geluisterd naar de begeerte van de |po|ve|ren;
-   Zijn oor was geneigd tot de be|reid|heid |van |hun =har=ten,
+38. De Heer heeft geluisterd naar de begeerte van |de |po|ve|ren;
+   Zijn oor was geneigd tot de bereidheid |van |hun |har|ten,
 
 39. om te oordelen voor de wees en de |ne|de|ri|ge,
    zodat de mens niet langer zeer zou |roe|men |op |het =land.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

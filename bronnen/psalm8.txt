@@ -1,4 +1,4 @@
-# controle: ccf12b105ff50672
+# controle: f83b24987e953c86
 # GEGENEREERD uit tekst/psalmen/psalm008.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm008.md, niet dit bestand
 label:         Psalm
 chapter:       8
@@ -21,7 +21,7 @@ transpose:     G
    of de Zoon van de mens, dat |U |Hem |be|zoekt?
 
 6. U heeft Hem voor een korte tijd lager dan de boodschappers ge|maakt;
-   U heeft Hem met |glo|rie |en |eer =be=kroond,
+   U heeft Hem met glorie |en |eer |be|kroond,
 
 7. en U heeft Hem aangesteld over de werken van Uw |han|den;
    U heeft alles onderworpen |on|der |Zijn |voe=ten:
@@ -30,7 +30,7 @@ transpose:     G
    en verder ook het |vee |in |de |wei=de;
 
 9. de vogels in de hemel en de vissen in de |zee;
-   de schepsels die voortgaan door de |pa|den |van |de =zee=ën.
+   de schepsels die voortgaan door de paden |van |de |zee|ën.
 
 10. O Heer, onze |Heer,
    hoe wonderbaar is Uw |Naam |in |heel |het =land!

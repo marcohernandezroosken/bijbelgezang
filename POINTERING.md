@@ -351,6 +351,11 @@ lidwoord, voorzetsel of voegwoord onder de eerste noot kost nu 2,8. Bij de **kor
 `G… A G`) juist vaker één weg: de eerste noot op de laatste klemtoon als die belangrijker is dan het woord
 ervoor (0,4, alleen op een echte klemtoon): `o |Heer`, `Mijn |God`, `in Mijn |hart`, `Ik ben |ziek`.
 
+**Bijgesteld 18 dec. (avond, Marco):** bij lange formules mag de eerste noot vaker op een onbelangrijk woord
+vallen als dat een weglating of twee extra noten voorkomt: een lidwoord, voorzetsel of voegwoord onder de
+eerste noot kost nu 1,5 (was 2,8): `zij de zegen |en de eer`, `om Zijn genade |te gedenken`. Eén noot erbij
+(1,2) om een belangrijk woord te benadrukken blijft: `Neig Uw |oor tot Mijn gebed`. Korte formules ongewijzigd.
+
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
 `<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |

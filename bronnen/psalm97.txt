@@ -1,4 +1,4 @@
-# controle: 85dda925953aff79
+# controle: 39654ec47bd512c6
 # GEGENEREERD uit tekst/psalmen/psalm097.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm097.md, niet dit bestand
 label:         Psalm
 chapter:       97 (98)
@@ -30,13 +30,13 @@ transpose:     G
    Jubel tegenover de |Ko|ning, |de |Heer.
 
 7. Laat de zee beven met haar |vol|heid;
-   het rijk en degenen |die |in |haar |wo=nen.
+   het rijk en degenen die |in |haar |wo|nen.
 
 8. De rivieren zullen samen hun handen |klap|pen;
    laten de bergen |zich |ver|heu|gen,
 
 9. want Hij is gekomen om het land te |oor|de=len;
-   het rijk met rechtvaardigheid en de |vol|ken |met |op=recht=heid.
+   het rijk met rechtvaardigheid en de volken |met |op|recht|heid.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer

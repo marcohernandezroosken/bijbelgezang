@@ -1,4 +1,4 @@
-# controle: 1ea06b9c699c949b
+# controle: 92459f589e86e0a5
 # GEGENEREERD uit tekst/psalmen/psalm014.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm014.md, niet dit bestand
 label:         Psalm
 chapter:       14 (15)
@@ -21,7 +21,7 @@ transpose:     G
 
 4. De kwaaddoener is veracht geweest tegenover Hem,
    maar wie de Heer vreest, |eert |Hij;
-   Hij, Die zweert aan Zijn naaste en het |niet |ont|bindt.
+   Hij, Die zweert aan Zijn naaste en |het |niet |ont|bindt.
 
 5. Zijn goud heeft Hij niet gegeven tegen |ren|te,
    en Hij heeft geen geschenk ontvangen tegen de on|schul|di|ge.

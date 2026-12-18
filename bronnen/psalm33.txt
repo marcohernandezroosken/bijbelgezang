@@ -1,4 +1,4 @@
-# controle: 6c4bd2771482f69a
+# controle: d07eede45b99746d
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -10,10 +10,10 @@ pointering:    palmer
 transpose:     G
 
 2. Ik zal de Heer altijd |ze|ge=nen;
-   Zijn lof zal voort|du|rend |in |Mijn =mond =zijn.
+   Zijn lof zal voortdurend |in |Mijn |mond |zijn.
 
 3. Mijn ziel zal zich beroemen in de |Heer;
-   laat de zachtmoedigen het |ho|ren |en |vro=lijk =zijn!
+   laat de zachtmoedigen het horen |en |vro|lijk |zijn!
 
 4. Maak de Heer met Mij |groot,
    en laat ons Zijn Naam |sa|men |ver|ho=gen.
@@ -41,7 +41,7 @@ transpose:     G
 ~ Diapsalma
 
 12. Kom, kinderen, luister naar |Mij:
-   Ik zal u allen de vreze van de |Heer |le|ren.
+   Ik zal u allen de vreze van |de |Heer |le|ren.
 
 13. Wie is de man, die wil |le|ven,
    het liefhebbende om goede |da|gen |te |zien?
@@ -50,10 +50,10 @@ transpose:     G
    en uw lippen, zodat u |geen |be|drog |spreekt.
 
 15. Vermijd het kwaad, en doe het |goe|de;
-   zoek de vrede, en |jaag |haar |na.
+   zoek de vrede, |en |jaag |haar |na.
 
 16. De ogen van de Heer zijn op de recht|vaar|di=gen,
-   en Zijn |o|ren |tot |hun =ge=bed.
+   en Zijn oren |tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
    om hun gedachtenis van het |land |uit |te |roei=en.
@@ -62,7 +62,7 @@ transpose:     G
    en verloste hen uit al |hun |ver|druk|kin=gen.
 
 19. De Heer is nabij de gebrokenen van |har|te,
-   en Hij zal de nederigen van |geest |red|den.
+   en Hij zal de nederigen |van |geest |red|den.
 
 20. Vele zijn de verdrukkingen van de recht|vaar|di=gen,
    maar uit die allen zal de Heer |hen |ver|los|sen.

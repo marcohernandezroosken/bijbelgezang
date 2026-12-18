@@ -1,4 +1,4 @@
-# controle: 030cee56b42ede9a
+# controle: a0e807898474325a
 # GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4
@@ -9,14 +9,14 @@ pointering:    palmer
 transpose:     G
 
 2. Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid naar |Mij.
-   In verdrukking heeft U Mij verbreed; † ontferm U over Mij en |luis|ter |naar |Mijn =ge=bed.
+   In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister |naar |Mijn |ge|bed.
 
 3. O zonen van de mensen, hoe lang zullen u allen traag van |hart |zijn?
    Waarom hebben u allen de ijdelheid lief, † en zoeken u |al|len |de |leu=gen?
 ~ Diapsalma
 
 4. Weet ook, dat de Heer Zijn Vrome wonderlijk ge|maakt |heeft;
-   de Heer zal naar Mij luisteren, wanneer |Ik |tot |Hem |uit=roep.
+   de Heer zal naar Mij luisteren, wanneer Ik |tot |Hem |uit|roep.
 
 5. Wees toornig en zondig |niet;
    spreek in uw harten en wees op uw |bed|den |door|sto=ken.

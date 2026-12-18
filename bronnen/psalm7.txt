@@ -1,4 +1,4 @@
-# controle: ee6897f2a7b2119f
+# controle: df7214c6fd13d3f1
 # GEGENEREERD uit tekst/psalmen/psalm007.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm007.md, niet dit bestand
 label:         Psalm
 chapter:       7
@@ -13,7 +13,7 @@ transpose:     G
    red Mij van allen die Mij vervolgen, |en |ver|los |Mij,
 
 3. zodat hij Mijn ziel niet grijpt als een |leeuw,
-   terwijl er niemand is om Mij los te |ko|pen |of |te =red=den.
+   terwijl er niemand is om Mij los te kopen |of |te |red|den.
 
 4. O Heer, Mijn God, als Ik dit ge|daan |heb;
    als er onrechtvaardigheid in |Mijn |han|den |is;
@@ -28,7 +28,7 @@ transpose:     G
    naar de verordening, die |U |be|vo|len =heeft,
 
 8. en de vergadering van de volken zal U om|rin|gen,
-   en keer hierom |te|rug |naar |de =hoog=te.
+   en keer hierom terug |naar |de |hoog|te.
 
 9. De Heer zal de volken oordelen: † oordeel Mij, o |Heer,
    naar Mijn rechtvaardigheid en naar Mijn |on|schuld |in |Mij.
@@ -46,7 +46,7 @@ transpose:     G
    Hij heeft Zijn boog gespannen en |hem |voor|be|reid,
 
 14. en heeft daarin de middelen van de dood |voor|be=reid;
-   Zijn pijlen heeft Hij ge|smeed |voor |de |bran=den=den.
+   Zijn pijlen heeft Hij gesmeed voor |de |bran|den|den.
 
 15. Zie, hij was in barensnood met onrecht|vaar|dig=heid;
    hij heeft zwoegen verkregen en heeft wette|loos|heid |ge|baard.
@@ -58,7 +58,7 @@ transpose:     G
    en zijn onrechtvaardigheid zal neerkomen op zijn |ei|gen |sche|del!
 
 18. Ik zal de Heer openlijk belijden naar Zijn recht|vaar|dig=heid,
-   en zal psalmzingen voor de Naam van de Heer, de |Al|ler|hoog|ste!
+   en zal psalmzingen voor de Naam van de Heer, |de |Al|ler|hoog=ste!
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer

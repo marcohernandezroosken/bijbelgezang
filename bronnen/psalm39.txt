@@ -1,4 +1,4 @@
-# controle: f6d1162c695720d9
+# controle: 5730e71f18268258
 # GEGENEREERD uit tekst/psalmen/psalm039.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm039.md, niet dit bestand
 label:         Psalm
 chapter:       39 (40)
@@ -9,7 +9,7 @@ pointering:    palmer
 transpose:     G
 
 2. Ik heb wachtend gewacht op de |Heer,
-   en Hij heeft op Mij gelet en ge|luis|terd |naar |Mijn =ge=bed,
+   en Hij heeft op Mij gelet en geluisterd |naar |Mijn |ge|bed,
 
 3. en Hij heeft Mij uit de put van ellende ge|leid,
    en uit het |mod|de|ri|ge =slijk,
@@ -17,7 +17,7 @@ transpose:     G
    en Mijn |tre|den |ge|richt,
 
 4. en Hij heeft een nieuw lied in Mijn mond ge|plaatst:
-   een |hym|ne |aan |on=ze =God;
+   een hymne |aan |on|ze |God;
    velen zullen het zien en |vre|zen
    en |ho|pen |op |de =Heer.
 
@@ -73,7 +73,7 @@ transpose:     G
    “Moge de Heer |groot |ge|maakt |wor=den.”
 
 18. Maar Ik ben arm en |po|ver;
-   de Heer |zal |aan |Mij |den=ken;
+   de Heer zal |aan |Mij |den|ken;
    U bent Mijn Helper en Mijn Ver|de|di=ger,
    Mijn |God, |stel |niet |uit!
 

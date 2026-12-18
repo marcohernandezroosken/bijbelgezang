@@ -1,4 +1,4 @@
-# controle: 8896f7dff331863e
+# controle: 65381f91665ef5cc
 # GEGENEREERD uit tekst/psalmen/psalm003.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm003.md, niet dit bestand
 label:         Psalm
 chapter:       3
@@ -19,7 +19,7 @@ transpose:     G
 4. Maar U, o Heer, bent |Mijn |On|der|steu=ner;
    Mijn Glorie en Degene die |Mijn |hoofd |op|heft.
 
-5. Met Mijn stem riep |Ik |uit |tot |de =Heer,
+5. Met Mijn stem riep Ik |uit |tot |de |Heer,
    en Hij verhoorde Mij van Zijn |hei|li|ge |berg.
 ~ Diapsalma
 
@@ -35,7 +35,7 @@ transpose:     G
 9. De redding |is |van |de |Heer,
    en Uw zegen is |o|ver |Uw |volk.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

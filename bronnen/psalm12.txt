@@ -1,4 +1,4 @@
-# controle: 53f0bba9c0e03079
+# controle: 88d250face077918
 # GEGENEREERD uit tekst/psalmen/psalm012.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm012.md, niet dit bestand
 label:         Psalm
 chapter:       12 (13)
@@ -27,6 +27,6 @@ transpose:     G
    en Ik zal psalmzingen voor de Naam van de Heer, de Aller|hoog|ste!
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de |ze|gen |en =de =eer
+   zij de zegen |en |de |eer
    en de glorie en de |kracht
    tot in de eeuwen van de |eeu|wen. |A=men!

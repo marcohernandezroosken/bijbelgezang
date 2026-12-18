@@ -1,4 +1,4 @@
-# controle: 389440b59297b403
+# controle: 09d6cfbb55f92f6b
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)
@@ -19,8 +19,8 @@ transpose:     G
 
 4. De Heer is in Zijn |hei|lig |hei|lig=dom;
    de Heer: in de |he|mel |is |Zijn =troon.
-   Zijn ogen kijken aandachtig naar de |po|ve|re;
-   Zijn oogleden onderzoeken de |zo|nen |van |de =men=sen.
+   Zijn ogen kijken aandachtig naar |de |po|ve|re;
+   Zijn oogleden onderzoeken de zonen |van |de |men|sen.
 
 5. De Heer onderzoekt de rechtvaardige en de oneer|bie|di|ge,
    en wie onrechtvaardigheid liefheeft, haat |zijn |ei|gen |ziel.
@@ -31,7 +31,7 @@ transpose:     G
 7. want de Heer is rechtvaardig en heeft rechtvaardig|he|den |lief|ge=had;
    Zijn aangezicht heeft op|recht|heid |aan|schouwd.
 
-Op. 5:13 Aan Hem die op de troon |zit |en |aan |het =Lam
+Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de |ze|gen |en |de =eer
    en de |glo|rie |en |de =kracht
    tot in de eeuwen van de |eeu|wen. |A|men!

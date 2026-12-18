@@ -1,4 +1,4 @@
-# controle: 57a8fba99e02c9bd
+# controle: ad2b75be274eca9a
 # GEGENEREERD uit tekst/kolossenzen.md door tools/latex2bron.py; bewerk tekst/kolossenzen.md, niet dit bestand
 label:         Belijdenis uit Kolossenzen
 chapter:       
@@ -20,7 +20,7 @@ transpose:     G
    en Hij is vóór alles, † en alles |houdt |stand |in |Hem,
 
 18. en Hij is het Hoofd van de ge|meen|te;
-   Hij |Die |het |be|gin =is,
+   Hij Die |het |be|gin |is,
    de Eerstgeborene uit de |dood,
    zodat Hij in alles de eerste |plaats |zou |heb|ben,
 

@@ -261,7 +261,10 @@ KOST_VERSIMPELD = {0: 0.0, -1: 1.2, 1: 2.6, -2: 2.0}  # verschuiving t.o.v. prec
 KOST_EERSTE_NOOT = {"klem": 0.0, "zwak": 0.5, "neven": 1.2, "eind": 3.5, "midden": 3.5,
                     "voorvoegsel": 5.0}
 HEEL_ZWAK = set("""de het een en of van te in op aan met tot om uit bij door naar voor na""".split())
-KOST_HEEL_ZWAK = 2.8                                    # lidwoord, voorzetsel, voegwoord (18 dec.: 1,7 -> 2,8, nu +1 2,6 kost)
+KOST_HEEL_ZWAK = 1.5                                    # lidwoord, voorzetsel, voegwoord
+# (Marco 18 dec. avond: bij lange formules liever de eerste noot op een onbelangrijk woord dan een
+# noot weg of twee erbij: 'zij de zegen |en de eer', '|te gedenken'; wel één noot erbij (1,2) om een
+# belangrijk woord te benadrukken: 'Neig Uw |oor tot Mijn gebed'. Korte formules: KOST_HEEL_ZWAK_KORT.)
 # (Marco 15 dec., psalm 16: 'Neig Uw oor |tot Mijn gebed', 'wees hen voor |en werp hen neer' missen de
 # klemtoon; een echte klemtoon met één noot erbij (1,2) of weg (1,6) gaat nu vóór een lidwoord,
 # voorzetsel of voegwoord. Een voornaamwoord (|Mij, |Mijn) blijft 0,5, zoals Marco 13 dec. 21.55 koos.)
