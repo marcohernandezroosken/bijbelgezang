@@ -6,11 +6,11 @@ toon:          III.4
 pointering:    palmer
 transpose:     G
 
-1. Whe/re/fore |did |the |hea|then =rage,
-   and the nations |i|ma|gine =vain =things?
+1. Where/fore |did |the |hea|then =rage,
+   and the nations i|ma|gine |vain =things?
 
-2. The kings of the earth stood up, and the rulers gathered |them|selves |to|ge=ther,
-   against the Lord, and |a|gainst |his =Christ;
+2. The kings of the earth stood up, and the rulers gathered them|selves |to|ge|ther,
+   against the Lord, and a|gainst |his |Christ;
 
 3. saying, Let us |break |through |their |bonds,
    and cast away their |yoke |from |us.
@@ -25,7 +25,7 @@ transpose:     G
    on Sion his |ho|ly |moun=tain,
 
 7. declaring the |or|di|nance |of =the =Lord:
-   the Lord said to me, Thou art my Son, to-day have I |be|got|ten =thee.
+   the Lord said to me, Thou art my Son, to-day have I be|got|ten |thee.
 
 8. Ask of me, and I will give thee the heathen for |thine |in|he|ri=tance,
    and the ends of the earth for |thy |pos|ses=sion.
@@ -33,7 +33,7 @@ transpose:     G
 9. Thou shalt rule them with a |rod |of |i|ron;
    thou shalt dash them in pieces as a |pot|ter's |ves=sel.
 
-10. Now therefore |un|ders|tand, |ye =kings:
+10. Now therefore unders|tand, |ye |kings:
    be instructed, all ye that |judge |the |earth.
 
 11. |Serve |the |Lord |with =fear,
