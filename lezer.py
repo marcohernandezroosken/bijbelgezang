@@ -276,6 +276,11 @@ BAR = f"""<div class="lzbar" id="lzbar">
 </div>"""
 
 
+
+# Blok "Vandaag" (jaarplan) op de Engelse Voorleesbijbel. Marco 18 dec.: voorlopig uit tot het probleem met de
+# audiobijbel is opgelost; op True zetten om het weer te tonen (jaarplan.json wordt gewoon gebouwd).
+JAARPLAN_AAN = False
+
 def kaal(w):
     w = unicodedata.normalize('NFD', w)
     w = ''.join(c for c in w if not unicodedata.combining(c))
@@ -586,7 +591,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                  if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enóch: {BRON_EN["overig"]} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
-{'' if nl_site else '<section class="vandaag" id="vandaag" aria-live="polite"></section>'}
+{'' if nl_site or not JAARPLAN_AAN else '<section class="vandaag" id="vandaag" aria-live="polite"></section>'}
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}<br>{bronregel}</p>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook">{alleen}</div>
 <div id="boeken">{''.join(secties)}</div>

@@ -333,7 +333,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   OT-canticle; alle psalmen (118 in 11 delen; 9, 17, 68, 77, 88, 105 in 2) en alle 31 OT-canticles 2x per jaar (canticle op de leesdag
   en 182 dagen later), waar nodig twee korte naburige psalmen op één dag. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
 - `lezer.py` (`jaarplan_json`) schrijft docs/lezer/jaarplan.json (boeknamen, zang-links relatief aan docs/, dagen). lezer.js: blok
-  "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel, ALLEEN op de Engelse site (Marco 16 dec. avond), met ‹ › per dag; een hoofdstuk met `?plan=<dag><n|o|a>`
+  "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel, ALLEEN op de Engelse site (Marco 16 dec. avond; sinds 18 dec. tijdelijk UIT: `JAARPLAN_AAN` in lezer.py), met ‹ › per dag; een hoofdstuk met `?plan=<dag><n|o|a>`
   (n = ochtend/NT, o = avond/OT, a = beide) krijgt een planbalk en loopt na het voorlezen vanzelf naar het volgende hoofdstuk van die dag
   (`planVerder`, ook zonder Autoplay); aan het eind wordt het lied aangewezen.
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
