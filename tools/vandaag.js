@@ -13,10 +13,10 @@
   var q = /[?&]kaart=([123])/.exec(location.search);
   if (q) KAART = +q[1];
   var T = {
-    nl: { today: 'Vandaag', plan: 'Bijbel in een jaar', day: 'dag', morning: 'Ochtend', evening: 'Avond', nt: 'Nieuwe Testament',
+    nl: { today: 'Vandaag', yest: 'Gisteren', tom: 'Morgen', prev: 'Vorige dag', next: 'Volgende dag', plan: 'Bijbel in een jaar', day: 'dag', morning: 'Ochtend', evening: 'Avond', nt: 'Nieuwe Testament',
       ot: 'Oude Testament', read: 'lezing', song: 'gezang', all: 'Alles achter elkaar lezen', alt: 'of open hierboven elk onderdeel apart',
       en: 'Engels', page: 'lezer/plan/dag-', bible: 'lezer/' },
-    en: { today: 'Today', plan: 'Bible in a year', day: 'day', morning: 'Morning', evening: 'Evening', nt: 'New Testament',
+    en: { today: 'Today', yest: 'Yesterday', tom: 'Tomorrow', prev: 'Previous day', next: 'Next day', plan: 'Bible in a year', day: 'day', morning: 'Morning', evening: 'Evening', nt: 'New Testament',
       ot: 'Old Testament', read: 'reading', song: 'song', all: 'Read everything in one go', alt: 'or open each part above on its own',
       en: 'English', page: 'en/bible/plan/day-', bible: 'en/bible/' }
   }[SITE];
@@ -34,6 +34,10 @@
     '.vd .vd-kop{display:flex;align-items:baseline;gap:.5em;flex-wrap:wrap;margin:0 0 .6em}' +
     '.vd .vd-kop h2{margin:0;font-size:1.15em;color:var(--accent);border:0;padding:0;text-transform:none;letter-spacing:0;text-align:left}' +
     '.vd .vd-kop small{color:var(--mute,#6b645a);font-size:.85em}' +
+    '.vd .vd-nav{margin-left:auto;display:flex;gap:.35em}' +
+    '.vd .vd-nav button{font:inherit;font-family:system-ui,sans-serif;font-size:.78em;cursor:pointer;background:none;color:var(--accent);' +
+    'border:1px solid rgba(var(--accent-rgb,140,43,31),.45);border-radius:999px;padding:.15em .7em}' +
+    '.vd .vd-nav button:hover{background:rgba(var(--accent-rgb,140,43,31),.08)}' +
     '.vd .vd-voet{display:flex;align-items:center;gap:.4em .8em;flex-wrap:wrap;margin-top:.8em;' + S + 'font-size:.82em;color:var(--mute,#6b645a)}' +
     '.vd .vd-knop{display:inline-block;font-weight:600;background:var(--accent);color:var(--paper,#fefefb)!important;border-radius:999px;padding:.5em 1.1em;text-decoration:none!important}' +
     '.vd .vd-rij{display:flex;align-items:center;gap:.55em;padding:.42em 0}' +
@@ -80,13 +84,17 @@
       return '<div class="vd-rij">' + r.ic + '<span>' + r.html + '</span>' + (KAART === 3 ? '<span class="vd-soort">' + esc(r.soort) + '</span>' : '') + '</div>';
     }).join('');
   }
-  function maak(box, d, n) {
-    var x = d.dagen[n - 1], nu = new Date();
+  function maak(box, d, off) {         // off = dagen vanaf vandaag (Marco 19 dec.: knoppen gisteren en morgen)
+    var nu = new Date(); nu.setDate(nu.getDate() + off);
+    var n = dagnr(nu), x = d.dagen[n - 1];
     var ochtend = x.n.map(function (c) { return lezing(d, c); }).concat([zang(d, x.c)]);
     var avond = x.o.map(function (c) { return lezing(d, c); }).concat(x.z.map(function (k) { return zang(d, k); }));
     var datum = '';
     try { datum = nu.toLocaleDateString(SITE === 'en' ? 'en-GB' : 'nl-NL', { weekday: 'long', day: 'numeric', month: 'long' }); } catch (e) { }
-    var kop = '<div class="vd-kop"><h2>' + esc(T.today) + '</h2><small>' + esc(datum) + ' · ' + esc(T.plan) + ', ' + esc(T.day) + ' ' + n + '</small></div>';
+    var naam = off === 0 ? T.today : off === -1 ? T.yest : off === 1 ? T.tom : datum.charAt(0).toUpperCase() + datum.slice(1);
+    var kop = '<div class="vd-kop"><h2>' + esc(naam) + '</h2><small>' + esc(datum) + ' · ' + esc(T.plan) + ', ' + esc(T.day) + ' ' + n + '</small>' +
+      '<span class="vd-nav"><button type="button" data-d="-1">‹ ' + esc(off === 1 ? T.today : off === 0 ? T.yest : T.prev) + '</button>' +
+      '<button type="button" data-d="1">' + esc(off === -1 ? T.today : off === 0 ? T.tom : T.next) + ' ›</button></span></div>';
     var dl = function (ic, a, b) { return '<div class="vd-dl">' + ic + esc(a) + ' · ' + esc(b) + '</div>'; };
     var voet = '<div class="vd-voet"><a class="vd-knop" href="' + esc(ROOT + T.page + n + '.html') + '">' + esc(T.all) + ' ›</a><span>' + esc(T.alt) + '</span></div>';
     var h;
@@ -102,10 +110,13 @@
         '<div class="vd-vak">' + dl(MAAN, T.evening, T.ot) + rijen(avond) + '</div></div>' + voet + '</div>';
     }
     box.innerHTML = h;
+    box.querySelectorAll('.vd-nav button').forEach(function (b) {
+      b.onclick = function () { maak(box, d, off + (+b.dataset.d)); };
+    });
   }
   var box = document.getElementById('vandaag');
   if (!box) return;
   var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
   fetch(ROOT + 'lezer/jaarplan.json').then(function (r) { return r.json(); })
-    .then(function (d) { maak(box, d, dagnr(new Date())); }).catch(function () { });
+    .then(function (d) { maak(box, d, 0); }).catch(function () { });
 })();

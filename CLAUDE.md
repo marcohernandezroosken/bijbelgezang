@@ -121,7 +121,8 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   wat de mediatie zelf ook deed). Loopt de zang over een versnummer heen (vers begint met een slot,
   of de vorige regel eindigde op een pauze), dan vervalt de witruimte tussen die verzen (`verse join`).
 - `~ Diapsalma` = rubriek (cursief na het vers erboven, niet gezongen).
-- `§ Romans 6:9–11` = kop boven een stuk (`.perikoop`, klein kapitaal, rood); tools/brenton_psalmen.py zet die bij een canticle uit meer hoofdstukken bij elke hoofdstukwissel, de verzen houden dan alleen hun nummer (Marco 19 dec.).
+- `§ Romans 6` = kop boven een stuk (`.perikoop`, klein kapitaal, rood); tools/brenton_psalmen.py zet die bij een canticle uit meer hoofdstukken bij elke hoofdstukwissel, de verzen houden dan alleen hun nummer; de kop noemt alleen boek en hoofdstuk (Marco 19 dec.).
+- Rode verteltekst (rubriek of opschrift) in canticles begint met het versnummer (`~ 15 This is a faithful saying, ...`); heeft het gezongen vers eronder hetzelfde nummer, dan toont parse_file het daar niet nogmaals (Marco 19 dec.; niet bij een letterkop van één woord zoals `~ 1 Alf`).
 - Staff/formule bovenaan komt uit `mediation:`/`ending:` in de header als die er staan.
 
 ## Psalm 1–10 (uit LaTeX)
@@ -346,7 +347,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel, NL en EN (`JAARPLAN_AAN` in lezer.py), met ‹ › per dag, de lezingen,
   de twee gezangen en een link naar de dagpagina. **Kaartje Vandaag** (Marco 19 dec. avond): `tools/vandaag.js` (-> docs/lezer/vandaag.js,
   `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's van Psalmboek en Bijbel, NL en EN; kort: lezingen, gezangen,
-  knop naar de dagpagina. Elk hoofdstuk en gezang een eigen rij, ochtend (NT + canticle, zon) en avond (OT + psalm, maan) apart, knop "Alles achter elkaar lezen" (Marco 19 dec.). Drie vormen (`KAART` 1 twee vakken, 2 tijdlijn, 3 lijst; `?kaart=N` om te vergelijken); Marco kiest nog
+  knop naar de dagpagina. Elk hoofdstuk en gezang een eigen rij, ochtend (NT + canticle, zon) en avond (OT + psalm, maan) apart, knop "Alles achter elkaar lezen" (Marco 19 dec.); knoppen ‹ Gisteren / Morgen › bladeren per dag. Drie vormen (`KAART` 1 twee vakken, 2 tijdlijn, 3 lijst; `?kaart=N` om te vergelijken); Marco kiest nog
   (artifact "Kaartje Vandaag: drie vormen"), voorlopig 1. **Dagpagina** (Marco 19 dec., `leesplan` in lezer.py): docs/lezer/plan/dag-<n>.html
   (EN docs/en/bible/plan/day-<n>.html) = gewone weergave zoals een Bijbelhoofdstuk (taalkeuze, Parallel, versnummers, alinea's); lezer.js
   (`laadPlan`) haalt de hoofdstukken op uit de hoofdstukpagina's. Knop "Eenvoudige weergave" -> dag-<n>-eenvoudig.html (EN -simple), met
@@ -387,3 +388,6 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   Voor geluid/speler: start playback via klik op `#singBtn` en inspecteer `.syl.lit`.
 - Lever wijzigingen aan de gebruiker als weer te geven bestanden (de meezing-HTML).
 - Committen en pushen naar `main`; Pages werkt dan vanzelf bij.
+
+- **Bron- en licentieregels altijd onderaan** (Marco 19 dec.): in de lezer via `page(..., onder=...)` vlak boven de footer, onder de vorige/volgende-knoppen.
+- **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam, anders de eerste deelzin van de tekst (geen bedachte namen).

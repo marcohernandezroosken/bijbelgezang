@@ -513,7 +513,14 @@ def parse_file(path):
         if m:
             # a verse introduced by a reference label (e.g. "Op. 5:13"), such as the
             # doxology / Gloria, gets extra space above it
-            verses.append({"number": m.group(1), "lines": [], "alternate": mnum is None})
+            nr = m.group(1)
+            # rode verteltekst vlak erboven met hetzelfde versnummer ("~ 15 This is a faithful saying, ..."): het nummer
+            # staat daar al en wordt niet herhaald (Marco 19 dec.); niet bij een letterkop als '~ 1 Alf' (één woord)
+            vorige = (verses[-1].get("rubrics") or [""])[-1] if verses else \
+                ((meta.get("lead_rubrics") or [""])[-1] or meta.get("psalmtitle", ""))
+            if mnum and re.match(rf"^{re.escape(nr)} \S+ \S+", vorige):
+                nr = ""
+            verses.append({"number": nr, "lines": [], "alternate": mnum is None})
             line = m.group(2)
         if not verses:
             verses.append({"number": None, "lines": []})

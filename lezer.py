@@ -397,7 +397,8 @@ def inline_nl(t):
     return re.sub(r'<sup class="fn" id="fnr(\d+)"><a href="#fn\d+">\d+</a></sup>', fn, s)
 
 
-def page(title, body, wide=False, lang='nl', base='', knop=''):
+def page(title, body, wide=False, lang='nl', base='', knop='', onder=''):
+    # onder: bron- en licentieregels, altijd onderaan de pagina (Marco 19 dec.)
     return f"""<!DOCTYPE html>
 <html lang="{lang}" data-site="{lang}">
 <head>
@@ -412,6 +413,7 @@ def page(title, body, wide=False, lang='nl', base='', knop=''):
 <div class="wrap lz{' wide' if wide else ''}">
 {body}
 {pp.PNAV_JS}
+{onder}
 {pp.site_footer(taal=lang)}
 </div>
 <script src="{base}lezer.js"></script>
@@ -558,10 +560,10 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                 + naar + strip + BAR
                 + f'<article class="par one" data-have="{have}" data-page="{stem_nl}" data-audio="{au}" data-base="{base}" {cred}>'
                 + ''.join(rijen) + '</article>'
-                + bron + nav('bottom'))
+                + nav('bottom'))
         written.add(name)
-        doc = (page(f'{label(b, c)} — Bijbel', body, base=base, knop=knop(name)) if nl_site else
-               page(f'{label_en(b, c)} — Bible', body, lang='en', base=base, knop=knop(name)))
+        doc = (page(f'{label(b, c)} — Bijbel', body, base=base, knop=knop(name), onder=bron) if nl_site else
+               page(f'{label_en(b, c)} — Bible', body, lang='en', base=base, knop=knop(name), onder=bron))
         path = os.path.join(out_dir, name)
         if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
             open(path, 'w', encoding='utf-8').write(doc)
@@ -602,7 +604,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
 {f'<div id="vandaag"></div><script src="{base}vandaag.js" data-root="{root}" data-site="{site}"></script>' if JAARPLAN_AAN else ''}
-<p class="uitleg">{uitleg_nl if nl_site else uitleg_en}<br>{bronregel}</p>
+<p class="uitleg">{uitleg_nl if nl_site else uitleg_en}</p>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook">{alleen}</div>
 <div id="boeken">{''.join(secties)}</div>
 <p class="empty" id="none" hidden>—</p>
@@ -622,8 +624,8 @@ if(!al.checked)document.querySelectorAll('.book').forEach(function(b){{b.open=fa
 q.addEventListener('input',filter);filter();}})();
 </script>"""
     open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(
-        page('Septuaginta Bijbel — Bijbel', body, base=base, knop=knop('index.html')) if nl_site else
-        page('Septuagint Bible — Bible', body, lang='en', base=base, knop=knop('index.html')))
+        page('Septuaginta Bijbel — Bijbel', body, base=base, knop=knop('index.html'), onder=f'<p class="bron">{bronregel}</p>') if nl_site else
+        page('Septuagint Bible — Bible', body, lang='en', base=base, knop=knop('index.html'), onder=f'<p class="bron">{bronregel}</p>'))
     for f in glob.glob(os.path.join(out_dir, '*-*.html')):
         if os.path.basename(f) not in written:
             os.remove(f)
