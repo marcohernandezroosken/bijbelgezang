@@ -257,6 +257,9 @@ in woordstudie.py (ἴσνος -> ἴχνος, Spr 5:5 en 30:19), losse tokens i
 **Tweetalig** (Marco 15 dec.: alle beschrijvingen ook in het Engels, voor een latere Engelse site): in de .md staat onder elke kop een regel `EN: ...`, naast `Mogelijke vertalingen:` een regel `Possible translations:`, naast `*Bron:` een `*Source:`, en bij een vers `NB:`/`Note:`; de kop heeft `soort` en `kind`. Standaardinleiding en regel onder de titel maakt concordantie.py uit de kop. Schakelaar NL | EN bovenaan (`bg_taal` in localStorage, `html[data-taal]`, klassen `.l-nl`/`.l-en`); boekafkortingen in het Engels via `BOEK_EN`.
 
 ## Griekse lezer (Marco 15 dec. 2026), parallel en met voorlezen
+**19 dec. (Marco): de voorleesfunctie is van de site gehaald** (geen speler, stemmen, docs/lezer/audio, docs/lezer/piper of
+docs/bijbel/audio meer; tools/lezer.js is ingekort). Parallel staat nu per vers ONDER elkaar (naast elkaar brengt ElevenReader in de
+war). Wat hieronder over voorlezen/stemmen staat is historisch; de scripts (tools/lezer_audio.py, tools/piper_web/) staan er nog.
 `lezer.py` (aangeroepen door build.py, na concordantie) maakt `docs/lezer/index.html` (boeken, uitklapbaar, zoekveld) +
 `docs/lezer/<slug>-<hoofdstuk>.html` (1363 hoofdstukken) met gedeelde `lezer.css` en `lezer.js` (bron: `tools/lezer.js`).
 Teksten per vers uitgelijnd (rij per vers, `.vr` met cellen `.c.g/.c.e/.c.n`):
@@ -333,9 +336,11 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   OT-canticle; alle psalmen (118 in 11 delen; 9, 17, 68, 77, 88, 105 in 2) en alle 31 OT-canticles 2x per jaar (canticle op de leesdag
   en 182 dagen later), waar nodig twee korte naburige psalmen op één dag. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
 - `lezer.py` (`jaarplan_json`) schrijft docs/lezer/jaarplan.json (boeknamen, zang-links relatief aan docs/, dagen). lezer.js: blok
-  "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel, ALLEEN op de Engelse site (Marco 16 dec. avond; sinds 18 dec. tijdelijk UIT: `JAARPLAN_AAN` in lezer.py), met ‹ › per dag; een hoofdstuk met `?plan=<dag><n|o|a>`
-  (n = ochtend/NT, o = avond/OT, a = beide) krijgt een planbalk en loopt na het voorlezen vanzelf naar het volgende hoofdstuk van die dag
-  (`planVerder`, ook zonder Autoplay); aan het eind wordt het lied aangewezen.
+  "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel, NL en EN (`JAARPLAN_AAN` in lezer.py), met ‹ › per dag, de lezingen,
+  de twee gezangen en een link naar de dagpagina. **Dagpagina** (Marco 19 dec., `leesplan` in lezer.py): docs/lezer/plan/dag-<n>.html en
+  docs/en/bible/plan/day-<n>.html = één kale pagina met alle teksten van die dag (ochtend + avond, zonder versnummers; NL: eigen
+  vertaling, anders Engels), daarna "Daarna zingen" met de twee gezangen; `-gr.html` = met het Grieks onder elk vers. Bedoeld om voor te
+  laten lezen met een app zoals ElevenReader. Zonder Nederlandse zangpagina linkt NL naar en/psalms/ (label "Engels").
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament
   canticles". Verhalende woorden ("And they sung a new song, saying,", "It is a faithful saying:") zijn rubrieken, niet gezongen (Marco 16 dec.; `VERTELLING` in tools/cantica.py). NT-cyclus = keuze Marco 16 dec. (15 liederen; Openbaring in drie delen). Nog RECTO TONO: tonen nooit zelf doorvoeren; Marco's keuze komt in `TONEN`. NT-cyclus: Marco kiest nog (keuzepagina
