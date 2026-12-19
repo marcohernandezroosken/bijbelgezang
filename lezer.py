@@ -654,10 +654,10 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
 PLAN_T = {
     'nl': dict(titel='Bijbel in een jaar', dag='Dag', ochtend='Ochtend', avond='Avond', zingen='Daarna zingen',
                vorige='Vorige dag', volgende='Volgende dag', terug='Voorleesbijbel', engels='Engels', grieks='met Grieks eronder',
-               zonder='zonder Grieks', map='plan', bestand='dag', nt='Nieuwe Testament', ot='Oude Testament'),
+               zonder='zonder Grieks', lees='Leesweergave', simpel='Kale weergave', map='plan', bestand='dag', nt='Nieuwe Testament', ot='Oude Testament'),
     'en': dict(titel='Bible in a year', dag='Day', ochtend='Morning', avond='Evening', zingen='Then sing',
                vorige='Previous day', volgende='Next day', terug='Read-aloud Bible', engels='English', grieks='with Greek below',
-               zonder='without Greek', map='plan', bestand='day', nt='New Testament', ot='Old Testament'),
+               zonder='without Greek', lees='Reading view', simpel='Plain view', map='plan', bestand='day', nt='New Testament', ot='Old Testament'),
 }
 
 
@@ -689,24 +689,54 @@ def leesplan(out_dir, site, data, boeken, nl, root):
             tekst = [(v, schoon_en(slug, t)) for v, t, _, _ in b[7].get(c, [])]
             taal = 'en'
         gr = {v: t for v, t, _, _ in b[5].get(c, [])}
+        alinea = {v: a for v, _, _, a in b[5].get(c, [])} or {v: a for v, _, _, a in b[7].get(c, [])}
         naam = (b[1] if nlsite else b[6]) + ('' if len(b[4]) == 1 else f' {c}')
-        kop = esc(naam) + (f' <small>({T["engels"]})</small>' if nlsite and taal == 'en' else '')
-        out = [f'<h2>{kop}</h2>']
+        kop = (f'<a href="../{esc(slug)}-{esc(c)}.html">{esc(naam)}</a>'
+               + (f' <small>({T["engels"]})</small>' if nlsite and taal == 'en' else ''))
+        out = [f'<section>\n<h2>{kop}</h2>\n<div class="al">']
+        # Marco 19 dec.: dezelfde tekst in beide weergaven; de leesweergave voegt alleen met CSS versnummers
+        # (data-v, ::before) en doorlopende alinea's toe, zodat een voorleesapp nooit extra tekst krijgt
+        leeg = True
         for v, t in tekst:
-            if not t or v == '0' and not t:
+            if not t:
                 continue
-            out.append(f'<p lang="{taal}">{esc(t)}</p>')
+            if alinea.get(v) and not leeg:
+                out.append('</div>\n<div class="al">')
+            leeg = False
+            nr = '' if v == '0' else f' data-v="{esc(v)}"'
+            out.append(f'<p lang="{taal}"{nr}>{esc(t)}</p>')
             if grieks and v in gr:
                 out.append(f'<p lang="grc" class="gr">{esc(gr[v])}</p>')
         if not tekst and gr:            # geen vertaling (bv. 3 Makkabeeën in het Engels): het Grieks
-            out += [f'<p lang="grc" class="gr">{esc(t)}</p>' for t in gr.values()]
+            out += [f'<p lang="grc" class="gr" data-v="{esc(v)}">{esc(t)}</p>' for v, t in gr.items()]
+        out.append('</div>\n</section>')
         return '\n'.join(out)
 
     css = (':root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;'
            'padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}'
-           'h2{font-size:1.15em;margin:1.6em 0 .4em}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}'
-           'p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}'
-           'nav a{margin-right:1em}.sub{opacity:.75;margin:0 0 1.2em}a{color:#a33}')
+           'h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}'
+           'p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}'
+           'nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}'
+           'nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}'
+           # leesweergave (Marco 19 dec.: knop om de versimpelde opmaak aan of uit te zetten), alleen CSS
+           'html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}'
+           'html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}'
+           'html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;'
+           'font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}'
+           'html.lees section+section h2::before{content:"\\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}'
+           'html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}'
+           'html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}'
+           'html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;'
+           'color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}'
+           'html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}'
+           'html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}'
+           '@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}')
+    # standaard de kale weergave (voor ElevenReader e.d.); de keuze wordt onthouden in bg_plan_lees
+    kop_js = ("var h=document.documentElement;h.classList.add('GR');"
+              "try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}")
+    knop_js = ("(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){"
+               "b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){"
+               "var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()")
     for n, x in enumerate(data['dagen'], 1):
         for grieks in (False, True):
             naam = f'{T["bestand"]}-{n}' + ('-gr' if grieks else '') + '.html'
@@ -721,11 +751,14 @@ def leesplan(out_dir, site, data, boeken, nl, root):
             body = '\n'.join(hoofdstuk(sl, c, grieks) for sl, c in x['n'] + x['o'])
             doc = (f'<!DOCTYPE html>\n<html lang="{site}">\n<head>\n<meta charset="utf-8">\n'
                    f'<meta name="viewport" content="width=device-width,initial-scale=1">\n'
-                   f'<title>{T["titel"]}, {T["dag"].lower()} {n}</title>\n<style>{css}</style>\n</head>\n<body>\n'
+                   f'<title>{T["titel"]}, {T["dag"].lower()} {n}</title>\n<style>{css}</style>\n'
+                   f'<script>{kop_js.replace("GR", "met-gr" if grieks else "zonder-gr")}</script>\n</head>\n<body>\n'
                    f'<nav><a href="../index.html">{T["terug"]}</a><a href="{vorige}">‹ {T["vorige"]}</a>'
-                   f'<a href="{volgende}">{T["volgende"]} ›</a><a href="{ander}">{T["zonder"] if grieks else T["grieks"]}</a></nav>\n'
+                   f'<a href="{volgende}">{T["volgende"]} ›</a><a href="{ander}">{T["zonder"] if grieks else T["grieks"]}</a>'
+                   f'<button type="button" id="wv" data-a="{T["lees"]}" data-b="{T["simpel"]}">{T["lees"]}</button></nav>\n'
                    f'<main>\n<h1>{T["titel"]}, {T["dag"].lower()} {n}</h1>\n{body}\n'
-                   f'<h2>{T["zingen"]}</h2>\n<ul>\n' + '\n'.join(zang) + '\n</ul>\n</main>\n</body>\n</html>\n')
+                   f'<h2>{T["zingen"]}</h2>\n<ul>\n' + '\n'.join(zang) + '\n</ul>\n</main>\n'
+                   f'<script>{knop_js}</script>\n</body>\n</html>\n')
             path = os.path.join(d_out, naam)
             if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
                 open(path, 'w', encoding='utf-8').write(doc)

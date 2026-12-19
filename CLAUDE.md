@@ -340,7 +340,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   de twee gezangen en een link naar de dagpagina. **Dagpagina** (Marco 19 dec., `leesplan` in lezer.py): docs/lezer/plan/dag-<n>.html en
   docs/en/bible/plan/day-<n>.html = één kale pagina met alle teksten van die dag (ochtend + avond, zonder versnummers; NL: eigen
   vertaling, anders Engels), daarna "Daarna zingen" met de twee gezangen; `-gr.html` = met het Grieks onder elk vers. Bedoeld om voor te
-  laten lezen met een app zoals ElevenReader. Zonder Nederlandse zangpagina linkt NL naar en/psalms/ (label "Engels").
+  laten lezen met een app zoals ElevenReader. Knop "Leesweergave" (Marco 19 dec.; `bg_plan_lees`, `html.lees`): alleen CSS (versnummers via `data-v`/::before, doorlopende alinea's `.al` naar de Griekse alinea-indeling, koppen naar het hoofdstuk in de lezer); de tekst blijft gelijk, standaard kaal. Zonder Nederlandse zangpagina linkt NL naar en/psalms/ (label "Engels").
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament
   canticles". Verhalende woorden ("And they sung a new song, saying,", "It is a faithful saying:") zijn rubrieken, niet gezongen (Marco 16 dec.; `VERTELLING` in tools/cantica.py). NT-cyclus = keuze Marco 16 dec. (15 liederen; Openbaring in drie delen). Tonen: `TONEN` in tools/cantica.py = keuze Marco 19 dec. (voorstel versie 2: sfeer van de modus, katholiek gebruik waar bekend, veel variatie, geen nieuw VIII.1); tonen nooit zelf wijzigen, eerst voorstellen.
