@@ -425,6 +425,22 @@ def bron_van(pad):
     return ""
 
 
+def canon_sleutel():
+    """slug -> sleutel voor de canonieke volgorde (Marco 19 dec.): boek (LXX-volgorde van de lezer, dan het NT), hoofdstuk, vers."""
+    import cantica
+    import lezer
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import brenton_psalmen
+    boeken = [b for _, b in lezer.LXX] + [b for _, b in lezer.NT]
+    eerste = {c[0]: c[3][0][1:4] for c in cantica.NT + cantica.OT}
+    eerste.update({o[0]: (o[3], o[4], o[5]) for o in brenton_psalmen.ODEN})
+    eerste.setdefault("ode-mouses", ("exodus", 15, 1))
+    def sleutel(slug):
+        b, h, v = eerste.get(slug, ("openbaring", 99, 0))
+        return (boeken.index(b) if b in boeken else 999, h, v)
+    return sleutel
+
+
 def write_index(available, brenton_nums=(), brenton_oden=None):
     """De beginpagina = Zingen (Marco 15 dec.: twee onderdelen, Zingen en Voorleesbijbel), Nederlands en Engels.
     Nederlands: alleen Nederlandse inhoud (Marco 16 dec.); Engels (Brenton, alle canticles) alleen op docs/en/."""
@@ -447,27 +463,32 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
     EN = ' <span class="en">Engels</span>'
     bron_span = lambda b: f'<span class="bron">{_html.escape(b)}</span>' if b else ""
     bron_nl = {c[0]: bron_kort(cantica.plaats(c[3], cantica.NAMEN_NL)) for c in cantica.NT + cantica.OT}
-    odes = []
-    k = 0
+    sleutel = canon_sleutel()
+    rijen = []                                    # (slug, li-klasse, href of None, naam, bron, engels)
+    # Ode van Moüsés (Exodus 15) heeft nog geen Nederlandse pagina; het Engelse 'Song of Moüsés at the sea' staat bij het OT
     for n, title, slug in ODES:
-        k += 1
-        b = bron_van(os.path.join(ROOT, "bronnen", slug + ".txt")) or bron_nl.get(slug, "")
-        inner = f'<span class="n">{k}</span><span class="t">{_html.escape(title)}{bron_span(b)}</span>'
-        if slug in available:
-            odes.append(f'<li><a href="{available[slug]}">{inner}</a></li>')
-        elif slug in brenton_oden:
-            odes.append(f'<li><a href="en/psalms/{slug}.html">{inner}{EN}</a></li>')
-        else:
-            odes.append(f'<li class="off">{inner}</li>')
-    gezien = {slug for _, _, slug in ODES}
-    for c in cantica.NT:                          # NT-canticles die alleen in het Engels bestaan
-        if c[0] in gezien or c[0] not in brenton_oden:
+        if slug == "ode-mouses" and slug not in available:
             continue
-        k += 1
-        odes.append(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{k}</span><span class="t">{_html.escape(c[1])}{bron_span(bron_nl[c[0]])}</span>{EN}</a></li>')
-    odes_html = "\n".join(odes)
-    ot_nl = "\n".join(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{i}</span><span class="t">{_html.escape(c[1])}{bron_span(bron_nl[c[0]])}</span>{EN}</a></li>'
-                       for i, c in enumerate([c for c in cantica.OT if c[0] in brenton_oden], 1))
+        b = bron_van(os.path.join(ROOT, "bronnen", slug + ".txt")) or bron_nl.get(slug, "")
+        if slug in available:
+            rijen.append((slug, available[slug], title, b, False))
+        elif slug in brenton_oden:
+            rijen.append((slug, f"en/psalms/{slug}.html", title, b, True))
+        else:
+            rijen.append((slug, None, title, b, False))
+    gezien = {slug for _, _, slug in ODES}
+    for c in cantica.NT + cantica.OT:             # canticles die alleen in het Engels bestaan
+        if c[0] not in gezien and c[0] in brenton_oden:
+            rijen.append((c[0], f"en/psalms/{c[0]}.html", c[1], bron_nl[c[0]], True))
+
+    def lijst(rs):
+        out = []
+        for k, (slug, href, naam, b, en) in enumerate(sorted(rs, key=lambda r: sleutel(r[0])), 1):
+            inner = f'<span class="n">{k}</span><span class="t">{_html.escape(naam)}{bron_span(b)}</span>'
+            out.append(f'<li><a href="{href}">{inner}{EN if en else ""}</a></li>' if href else f'<li class="off">{inner}</li>')
+        return "\n".join(out)
+    odes_html = lijst([r for r in rijen if r[0] not in ot_c])
+    ot_nl = lijst([r for r in rijen if r[0] in ot_c])
     doc = f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -506,16 +527,16 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 
   <p class="legenda"><span class="cell off">1</span> grijs: alleen in het Engels (Brenton)</p>
 
-  <h2>Hymnes en oden</h2>
-  <ul class="odes">
-{odes_html}
-  </ul>
-
   <details class="ot"><summary><h2>Canticles uit het Oude Testament</h2></summary>
   <ul class="odes">
 {ot_nl}
   </ul>
   </details>
+
+  <h2>Canticles uit het Nieuwe Testament</h2>
+  <ul class="odes">
+{odes_html}
+  </ul>
   {pp.site_footer()}
 </div>
 </body>
@@ -530,8 +551,9 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
     li = lambda lijst: "\n".join(f'<li><a href="psalms/{slug}.html"><span class="n">{k}</span><span class="t">{_html.escape(naam)}'
                                   f'{bron_span(bron_van(os.path.join(ROOT, "bronnen", "en", slug + ".txt")))}</span></a></li>'
                                   for k, (slug, naam) in enumerate(lijst, 1))
-    odes_en = li([x for x in brenton_oden.items() if x[0] not in ot_c])
-    ot_en = li([x for x in brenton_oden.items() if x[0] in ot_c])
+    sleutel = canon_sleutel()
+    odes_en = li(sorted([x for x in brenton_oden.items() if x[0] not in ot_c], key=lambda x: sleutel(x[0])))
+    ot_en = li(sorted([x for x in brenton_oden.items() if x[0] in ot_c], key=lambda x: sleutel(x[0])))
     cells = "\n".join(f'<a class="cell" href="psalms/psalm{n}.html">{n}</a>' if n in brenton_nums
                       else f'<span class="cell off">{n}</span>' for n in range(1, 152))
     doc = f"""<!DOCTYPE html>
@@ -571,14 +593,14 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 {cells}
   </div>
 
-  <h2>Hymns and odes</h2>
-  <ul class="odes">
-{odes_en}
-  </ul>
-
   <h2>Old Testament canticles</h2>
   <ul class="odes">
 {ot_en}
+  </ul>
+
+  <h2>New Testament canticles</h2>
+  <ul class="odes">
+{odes_en}
   </ul>
   {pp.site_footer(taal="en")}
 </div>
