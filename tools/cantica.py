@@ -35,8 +35,8 @@ NT = [
     ("cant-bruiloft", "Great and marvellous are thy works", "Great and marvellous are thy works",
      [("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
-     [("lxx", "jesaja", 6, 3, 3), ("nt", "openbaring", 4, 8, 8), ("nt", "lucas", 2, 14, 14),
-      ("nt", "matteus", 21, 9, 9)]),
+     [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
+      ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
     ("cant-doxologieen", "Now to him that is of power to stablish you", "Now to him that is of power to stablish you",
      [("nt", "romeinen", 16, 25, 27), ("nt", "hebreeen", 13, 20, 21), ("nt", "judas", 1, 24, 25)]),
 ]

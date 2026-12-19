@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of the angels (Sanctus and Gloria)
 chapter:       
-heading:       Esaḯas 6:3; Revelation 4:8; Luke 2:14; Matthew 21:9
+heading:       Esaḯas 6:3; Luke 2:14; Matthew 21:9; Revelation 4:8
 toon:          VII.3
 pointering:    palmer
 transpose:     G
@@ -11,11 +11,6 @@ transpose:     G
 ~ 3 And one cried to the other, and they said,
 3. Ho/ly, holy, holy, is |the |Lord |of |hosts:
    the whole earth is |full |of |his |glo=ry.
-
-§ Revelation 4
-~ 8 And the four beasts had each of them six wings about him; and they were full of eyes within: and they rest not day and night, saying,
-8. Holy, holy, holy, LORD |God |Al|migh|ty,
-   which was, and is, |and |is |to |come.
 
 § Luke 2
 14. Glory to |God |in |the |hi=ghest,
@@ -26,6 +21,11 @@ transpose:     G
 9. Hosanna to the |son |of |Da|vid:
    Blessed is he that cometh in the name of the Lord; †
    Hosanna |in |the |hi|ghest.
+
+§ Revelation 4
+~ 8 And the four beasts had each of them six wings about him; and they were full of eyes within: and they rest not day and night, saying,
+8. Holy, holy, holy, LORD |God |Al|migh|ty,
+   which was, and is, |and |is |to |come.
 
 Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
    be unto him that sitteth |u|pon |the |throne,
