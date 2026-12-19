@@ -71,6 +71,7 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .odes li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5em;
  border:1px solid var(--line);border-radius:8px;padding:.6em .9em;background:#fff}
 .odes .n{font-weight:700;color:var(--accent);min-width:1.4em}
+.odes .bron{display:block;font-size:.78em;color:var(--mute,#6b645a);line-height:1.3}
 .odes .ref{color:#6b645a;font-size:.85em;margin-left:auto}
 .odes a{color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:.5em;flex:1}
 .odes a:hover{color:var(--accent)}
@@ -392,6 +393,38 @@ def brenton(a, available):
     return nums, oden
 
 
+def bron_kort(heading):
+    """'1 Corinthians 5:7–8; Romans 6:9–11' -> '1 Corinthians, Romans'; 'Revelation 4:8; 19:1' -> 'Revelation 4–19';
+    'Lóukas 1:46–55' -> 'Lóukas 1' (Marco 19 dec.: de hoofdstukken van de bron onder elk canticle)."""
+    boeken, boek = [], None                       # [(boek, [hoofdstukken])]
+    for deel in heading.split(";"):
+        m = re.match(r"^\s*(.*?)\s*(\d+):", deel)
+        if not m:
+            continue
+        if m.group(1):
+            boek = m.group(1)
+        if not boeken or boeken[-1][0] != boek:
+            boeken.append((boek, []))
+        boeken[-1][1].append(int(m.group(2)))
+    namen = list(dict.fromkeys(b for b, _ in boeken))
+    if len(namen) > 1:
+        return ", ".join(namen)
+    if not boeken:
+        return ""
+    hs = [h for _, l in boeken for h in l]
+    return f"{namen[0]} {min(hs)}" + (f"–{max(hs)}" if max(hs) != min(hs) else "")
+
+
+def bron_van(pad):
+    try:
+        for r in open(pad, encoding="utf-8"):
+            if r.startswith("heading:"):
+                return bron_kort(r.split(":", 1)[1])
+    except OSError:
+        pass
+    return ""
+
+
 def write_index(available, brenton_nums=(), brenton_oden=None):
     """De beginpagina = Zingen (Marco 15 dec.: twee onderdelen, Zingen en Voorleesbijbel), Nederlands en Engels.
     Nederlands: alleen Nederlandse inhoud (Marco 16 dec.); Engels (Brenton, alle canticles) alleen op docs/en/."""
@@ -412,11 +445,14 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
             cells.append(f'<span class="cell off">{n}</span>')
     grid = "\n".join(cells)
     EN = ' <span class="en">Engels</span>'
+    bron_span = lambda b: f'<span class="bron">{_html.escape(b)}</span>' if b else ""
+    bron_nl = {c[0]: bron_kort(cantica.plaats(c[3], cantica.NAMEN_NL)) for c in cantica.NT + cantica.OT}
     odes = []
     k = 0
     for n, title, slug in ODES:
         k += 1
-        inner = f'<span class="n">{k}</span><span class="t">{_html.escape(title)}</span>'
+        b = bron_van(os.path.join(ROOT, "bronnen", slug + ".txt")) or bron_nl.get(slug, "")
+        inner = f'<span class="n">{k}</span><span class="t">{_html.escape(title)}{bron_span(b)}</span>'
         if slug in available:
             odes.append(f'<li><a href="{available[slug]}">{inner}</a></li>')
         elif slug in brenton_oden:
@@ -428,9 +464,9 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
         if c[0] in gezien or c[0] not in brenton_oden:
             continue
         k += 1
-        odes.append(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{k}</span><span class="t">{_html.escape(c[1])}</span>{EN}</a></li>')
+        odes.append(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{k}</span><span class="t">{_html.escape(c[1])}{bron_span(bron_nl[c[0]])}</span>{EN}</a></li>')
     odes_html = "\n".join(odes)
-    ot_nl = "\n".join(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{i}</span><span class="t">{_html.escape(c[1])}</span>{EN}</a></li>'
+    ot_nl = "\n".join(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{i}</span><span class="t">{_html.escape(c[1])}{bron_span(bron_nl[c[0]])}</span>{EN}</a></li>'
                        for i, c in enumerate([c for c in cantica.OT if c[0] in brenton_oden], 1))
     doc = f"""<!DOCTYPE html>
 <html lang="nl">
@@ -490,7 +526,9 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
     # de Engelse beginpagina
     import cantica
     ot_c = {c[0] for c in cantica.OT}
-    li = lambda lijst: "\n".join(f'<li><a href="psalms/{slug}.html"><span class="n">{k}</span><span class="t">{_html.escape(naam)}</span></a></li>'
+    bron_span = lambda b: f'<span class="bron">{_html.escape(b)}</span>' if b else ""
+    li = lambda lijst: "\n".join(f'<li><a href="psalms/{slug}.html"><span class="n">{k}</span><span class="t">{_html.escape(naam)}'
+                                  f'{bron_span(bron_van(os.path.join(ROOT, "bronnen", "en", slug + ".txt")))}</span></a></li>'
                                   for k, (slug, naam) in enumerate(lijst, 1))
     odes_en = li([x for x in brenton_oden.items() if x[0] not in ot_c])
     ot_en = li([x for x in brenton_oden.items() if x[0] in ot_c])
