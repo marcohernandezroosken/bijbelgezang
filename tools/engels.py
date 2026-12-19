@@ -123,6 +123,9 @@ def _knip(word, low, g):
             cuts.append(b + 1)
         elif len(cons) == 1 or cons in SAMEN or cons in VAST or cons in ("dl", "tl"):
             cuts.append(b)                              # ... bri-dles
+        elif len(cons) >= 3 and re.search(r"s(?:t|p|c|k)r?$", cons) and not cons.endswith(("ts", "ss")) \
+                and cons[:-len(re.search(r"s(?:t|p|c|k)r?$", cons).group())] not in ("", "s"):
+            cuts.append(c - len(re.search(r"s(?:t|p|c|k)r?$", cons).group()))   # un-der-stood, in-stead, mon-strous
         elif cons[:2] == "ng" and len(cons) > 2:
             cuts.append(b + 2)
         elif cons[-2:] in SAMEN:
