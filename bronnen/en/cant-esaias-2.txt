@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         The mountain of the Lord
+label:         In the last days the mountain of the Lord shall be glorious
 chapter:       
 heading:       Esaḯas 2:2–5
 toon:          VII.6

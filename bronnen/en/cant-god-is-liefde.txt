@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         God is love
+label:         Beloved, let us love one another
 chapter:       
 heading:       1 Ioánnes 4:7–16
 toon:          VI

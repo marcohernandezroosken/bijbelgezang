@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Confessions from Timótheos
+label:         Christ Jesus came into the world
 chapter:       
 heading:       1 Timótheos 1:15–17; 2:5–6; 3:16; 6:15–16; 2 Timótheos 2:11–13
 toon:          III.5

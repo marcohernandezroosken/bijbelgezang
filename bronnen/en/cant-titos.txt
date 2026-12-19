@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Grace has appeared
+label:         The grace of God that bringeth salvation hath appeared
 chapter:       
 heading:       Títos 2:11–14; 3:4–7
 toon:          I.5

@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Lament of the people
+label:         Let your eyes shed tears day and night
 chapter:       
 heading:       Ieremías 14:17–21
 toon:          II.2

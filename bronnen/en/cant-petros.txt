@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Christ suffered for us
+label:         Christ also suffered for us
 chapter:       
 heading:       1 Pétros 2:21–25
 toon:          II.2

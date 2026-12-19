@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of victory
+label:         The kingdoms of this world are become the kingdoms of our Lord
 chapter:       
 heading:       Revelation 11:15, 17–18; 12:10–12
 toon:          I.2

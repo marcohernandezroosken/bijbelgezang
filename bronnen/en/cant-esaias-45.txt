@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Every knee shall bow
+label:         Thou art God, yet we knew it not
 chapter:       
 heading:       Esaḯas 45:15–25
 toon:          VII.2

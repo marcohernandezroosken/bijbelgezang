@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Prayer for wisdom
+label:         O God of my fathers, and Lord of mercy
 chapter:       
 heading:       Wisdom 9:1–12
 toon:          VIII.5
