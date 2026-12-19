@@ -99,9 +99,11 @@ OPMAAK_EN = {'enoch'}    # Engels met opmaak zoals tekst/ (*cursief*, [^voetnoot
 AI_BRON = 'Nederlands: AI-vertaling (voorlopig), nog niet de vertaling van Marco Hernandez Roosken.'
 AI_BRON_EN = 'Dutch: AI translation (provisional), not yet the translation by Marco Hernandez Roosken.'
 AI_LET = ('De Nederlandse en Engelse tekst van Enóch zijn voorlopige vertalingen, gemaakt met AI uit het Grieks. '
-          'Zodra de psalmen klaar zijn, vertaalt Marco Hernandez Roosken Enóch als eerste boek zelf.')
+          'Aangezien er geen Nederlandse of Engelse vertaling van Enóch uit het Grieks bestaat, ben ik (Marco) van plan '
+          'dit boek als eerste te vertalen wanneer ik klaar ben met de Psalmen.')
 AI_LET_EN = ('The Dutch and English texts of Enóch are provisional translations, made with AI from the Greek. '
-             'Once the psalms are finished, Marco Hernandez Roosken will translate Enóch himself, as the first book.')
+             'Since no Dutch or English translation of Enóch from the Greek exists, I (Marco) plan to translate '
+             'this book first when I have finished the Psalms.')
 
 CSS = """
 :root{--accent-rgb:140,43,31;--note:#49494b}
