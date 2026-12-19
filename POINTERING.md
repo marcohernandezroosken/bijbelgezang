@@ -362,6 +362,12 @@ woord te vroeg begint: `it shall |va|nish |a|way`, `they shall |trem|ble |in |it
 be done a=way`. Oude werkwoordsvormen op -eth/-est krijgen lettergrepen en klemtoon van de stam (`re|joi|ceth`,
 `en|vi|eth`, tools/engels.py `_archaisch`); `perfect`, `desert`, `present` met de klemtoon vooraan.
 
+**Engels, bijgesteld 19 dec. (middag, Marco, Ps 138):** te veel inkortingen. Bij formules van meer dan twee noten
+gaat een noot weg nu pas als niets anders bij een klemtoon past (4,0; een slotmelisme weg 5,0); één of twee noten erbij
+gaan voor, ook met een zwak woord onder de eerste noot (weer 1,5): `and |mine |up-|ris=ing`, `it |shall |va|nish
+|a|way`, `Rejoiceth not |in |i|ni|qui=ty`. Inkortingen bij lange formules in het Engels: 547 -> 2. Korte formules
+(1-2 noten) ongewijzigd.
+
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
 `<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |

@@ -7,7 +7,7 @@ toon:          VII.7
 pointering:    palmer
 transpose:     G
 
-1. Ma/ny a |time |have |they |warred =a=gainst
+1. Ma/ny a time have |they |warred |a|gainst
    me from my youth, let |Is|ra|el |now =say:
 
 2. Many a time have they warred a|gainst |me |from |my =youth:
@@ -31,6 +31,6 @@ transpose:     G
    we have blessed you in the |name |of |the |Lord.
 
 Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
-   be unto him that |sit|teth |u|pon =the =throne,
+   be unto him that sitteth |u|pon |the |throne,
    and |un|to |the |Lamb
    for ever and |e|ver. |A|men.

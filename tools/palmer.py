@@ -65,7 +65,12 @@ HEEL_ZWAK_EN = set("the a an and or nor of to in on at by with from into unto up
 # woord te vroeg ('it |shall vanish away', 'they |shall tremble in it'). Een zwak woord (lidwoord, voorzetsel,
 # voornaamwoord, hulpwerkwoord) onder de eerste noot kost daar 2,8: een klemtoon met een noot erbij (1,2) of
 # weg (2,6) gaat voor. Het Nederlands houdt 1,5 (Marco 18 dec. avond).
-KOST_ZWAK_EN = 2.8
+KOST_ZWAK_EN = 1.5
+# Marco 19 dec. (middag, Ps 138): te veel inkortingen; noten weglaten (zeker twee, een slotmelisme) alleen als niets
+# anders bij een klemtoon past: liever één of twee noten erbij, ook met een zwak woord onder de eerste noot.
+# Daarom een zwak woord weer 1,5 (zoals het Nederlands) en een noot weg bij formules > 2 noten 4,0, melisme weg 5,0.
+KOST_WEG_EN = 4.0
+KOST_MELISME_WEG_EN = 5.0
 
 
 def zet_taal(t):
@@ -297,6 +302,8 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
         if f < 0 or f >= L:
             continue
         c = KOST_MELISME_WEG if d == 1 and melisme else KOST_VERSIMPELD[d]
+        if TAAL == "en" and d == 1 and n > 2:
+            c = KOST_MELISME_WEG_EN if melisme else KOST_WEG_EN
         if n <= 2 and d in (1, -1):              # korte formule (Marco 18.38): liever één weg dan één
             c = min(c, KOST_KORT[d])             # erbij: 'verstandig |maakt', niet 'ver|standig maakt'
             if d == 1 and soort[f] != "klem":    # 18 dec.: alleen goedkoop als de laatste klemtoon zo

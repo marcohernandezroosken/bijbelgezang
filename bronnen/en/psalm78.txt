@@ -7,7 +7,7 @@ toon:          IV.6
 pointering:    palmer
 transpose:     G
 
-1. O God, the heathen are come into thine in|he|ri|tance;
+1. O God, the heathen are come into |thine |in|he|ri=tance;
    they have polluted thy holy temple; †
    they have made Jerusalem a storehouse of |fruits.
 
@@ -35,7 +35,7 @@ transpose:     G
    for we are greatly im|pove=rished.
 
 9. Help us, O God our Saviour; †
-   for the glory of thy name, O Lord, de|li|ver |us;
+   for the glory of thy name, O |Lord, |de|li|ver =us;
    and be merciful to our sins, for thy name's |sake.
 
 10. Lest haply they should say among the heathen, |Where |is |their |God?
