@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Easter anthem (Christ our passover)
+label:         Christ our Passover
 chapter:       
 heading:       1 Corinthians 5:7–8; Romans 6:9–11; 1 Corinthians 15:20–22
 toon:          V.1
