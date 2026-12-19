@@ -61,6 +61,11 @@ def kern(tok):
 # Taal van de bron (15 dec.): "nl" (de eigen vertaling) of "en" (Brentons psalmen, tools/engels.py)
 TAAL = "nl"
 HEEL_ZWAK_EN = set("the a an and or nor of to in on at by with from into unto upon for as".split())
+# Engels (Marco 19 dec., Song of Love): bij formules van meer dan twee noten begint het slot te vaak een heel
+# woord te vroeg ('it |shall vanish away', 'they |shall tremble in it'). Een zwak woord (lidwoord, voorzetsel,
+# voornaamwoord, hulpwerkwoord) onder de eerste noot kost daar 2,8: een klemtoon met een noot erbij (1,2) of
+# weg (2,6) gaat voor. Het Nederlands houdt 1,5 (Marco 18 dec. avond).
+KOST_ZWAK_EN = 2.8
 
 
 def zet_taal(t):
@@ -296,7 +301,9 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
             c = min(c, KOST_KORT[d])             # erbij: 'verstandig |maakt', niet 'ver|standig maakt'
             if d == 1 and soort[f] != "klem":    # 18 dec.: alleen goedkoop als de laatste klemtoon zo
                 c = max(c, KOST_KORT_ZWAK)       # de eerste noot krijgt ('aan Zijn |volk')
-        if soort[f] == "zwak" and woord and woord[f] in (HEEL_ZWAK_EN if TAAL == "en" else HEEL_ZWAK):
+        if soort[f] == "zwak" and TAAL == "en" and n > 2:
+            c += KOST_ZWAK_EN
+        elif soort[f] == "zwak" and woord and woord[f] in (HEEL_ZWAK_EN if TAAL == "en" else HEEL_ZWAK):
             c += KOST_HEEL_ZWAK if n > 2 else KOST_HEEL_ZWAK_KORT
         else:
             c += KOST_EERSTE_NOOT[soort[f]]

@@ -356,6 +356,12 @@ vallen als dat een weglating of twee extra noten voorkomt: een lidwoord, voorzet
 eerste noot kost nu 1,5 (was 2,8): `zij de zegen |en de eer`, `om Zijn genade |te gedenken`. Eén noot erbij
 (1,2) om een belangrijk woord te benadrukken blijft: `Neig Uw |oor tot Mijn gebed`. Korte formules ongewijzigd.
 
+**Engels (Marco 19 dec., Song of Love):** bij formules van meer dan twee noten kost een zwak woord (lidwoord,
+voorzetsel, voornaamwoord, hulpwerkwoord) onder de eerste noot 2,8 (`KOST_ZWAK_EN`), zodat het slot niet een heel
+woord te vroeg begint: `it shall |va|nish |a|way`, `they shall |trem|ble |in |it`, `then that which is in |part shall
+be done a=way`. Oude werkwoordsvormen op -eth/-est krijgen lettergrepen en klemtoon van de stam (`re|joi|ceth`,
+`en|vi|eth`, tools/engels.py `_archaisch`); `perfect`, `desert`, `present` met de klemtoon vooraan.
+
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
 `<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |

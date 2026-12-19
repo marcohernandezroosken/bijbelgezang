@@ -30,7 +30,9 @@ EIGEN = {"blessed": ("bless-ed", 0), "cursed": ("curs-ed", 0), "beloved": ("be-l
          "o": ("O", 0), "lord": ("Lord", 0), "lord's": ("Lord's", 0), "sion": ("Si-on", 0),
          "israel": ("Is-ra-el", 0), "jacob": ("Ja-cob", 0), "jerusalem": ("Je-ru-sa-lem", 1),
          "alleluia": ("Al-le-lu-ia", 2), "amen": ("A-men", 0), "heaven": ("heav-en", 0),
-         "heavens": ("heav-ens", 0), "fire": ("fire", 0), "power": ("pow-er", 0), "hour": ("hour", 0)}
+         "heavens": ("heav-ens", 0), "fire": ("fire", 0), "power": ("pow-er", 0), "hour": ("hour", 0),
+         # CMU noemt eerst het werkwoord; in de Schrift meestal bijvoeglijk/zelfstandig (Marco 19 dec.: 'which is perfect')
+         "perfect": ("per-fect", 0), "desert": ("de-sert", 0), "deserts": ("de-serts", 0), "present": ("pre-sent", 0)}
 SAMEN = ("th", "ch", "sh", "ph", "wh", "gh", "ck", "qu", "dg")
 VAST = ("bl", "br", "cl", "cr", "dr", "fl", "fr", "gl", "gr", "pl", "pr", "tr", "thr", "chr", "shr", "tw", "dw", "wr", "kn")
 
@@ -48,6 +50,28 @@ def _cmu(w):
     if k is None:
         k = next((i for i, x in enumerate(v) if x.endswith("2")), 0)
     return len(v), k
+
+
+def _archaisch(base):
+    """Oude werkwoordsvorm (-eth, -est, KJV/Brenton) die CMU niet kent: (stam, stamvorm in CMU) of None.
+    rejoiceth -> rejoic / rejoice, envieth -> envi / envy, believest -> believ / believe (Marco 19 dec.:
+    're|joi|ceth' kreeg de klemtoon op 're')."""
+    if _CMU.get(base):
+        return None
+    for suf in ("eth", "est"):
+        if base.endswith(suf) and len(base) >= len(suf) + 2:
+            stem = base[:-len(suf)]
+            kand = [stem, stem + "e"]
+            if len(stem) > 2 and stem[-1] not in KLINKERS and stem[-2] in KLINKERS and stem[-3] not in KLINKERS:
+                kand.reverse()                          # abid -> abide, hop -> hope
+            if stem.endswith("i"):
+                kand.append(stem[:-1] + "y")
+            if len(stem) > 2 and stem[-1] == stem[-2] and stem[-1] not in KLINKERS:
+                kand.append(stem[:-1])                  # sinneth -> sin
+            for k in kand:
+                if _cmu(k):
+                    return stem, k
+    return None
 
 
 def _groepen(low):
@@ -76,13 +100,13 @@ def _groepen(low):
         elif tail in ("ed",) and len(low) > 3 and low[-3] not in "td" and \
                 not (low[-3] == "l" and len(low) > 4 and low[-4] not in KLINKERS + "l"):
             g.pop()                                     # walked, turned
-        elif tail in ("es",) and len(low) > 3 and not re.search(r"(s|x|z|ch|sh|ge|ce)es$", low) and \
-                low[-3] not in KLINKERS:
+        elif tail in ("es",) and len(low) > 3 and not re.search(r"(s|x|z|ch|sh|g|c)es$", low) and \
+                low[-3] not in KLINKERS and not (low[-3] == "l" and low[-4] not in KLINKERS + "l"):
             g.pop()                                     # makes, comes
         elif tail == "e" and low.endswith("le") and len(low) > 2:
             pass                                        # ta-ble: le blijft
     if len(g) > 1 and low.endswith("es") and re.search(r"[^aeiou]es$", low) and g[-1][0] == len(low) - 2 \
-            and re.search(r"[aeiouy][^aeiouy]es$", low) and not re.search(r"(s|x|z|ch|sh|ge|ce)es$", low):
+            and re.search(r"[aeiouy][^aeiouy]es$", low) and not re.search(r"(s|x|z|ch|sh|g|c)es$", low):
         g.pop()
     return [tuple(x) for x in g]
 
@@ -95,8 +119,10 @@ def _knip(word, low, g):
         cons = low[b:c]
         if len(cons) == 0:
             cuts.append(b)
-        elif len(cons) == 1 or cons in SAMEN or cons in VAST:
-            cuts.append(b)
+        elif cons == "dg":                              # jud-ges, ed-ges
+            cuts.append(b + 1)
+        elif len(cons) == 1 or cons in SAMEN or cons in VAST or cons in ("dl", "tl"):
+            cuts.append(b)                              # ... bri-dles
         elif cons[:2] == "ng" and len(cons) > 2:
             cuts.append(b + 2)
         elif cons[-2:] in SAMEN:
@@ -144,6 +170,19 @@ def lettergrepen(core):
             out += s
         return out
     base = low.split("'")[0] if "'" in low else low
+    arch = _archaisch(base) if "'" not in low else None
+    if arch:                                            # -eth/-est: stam + eigen lettergreep (re-joi-ceth, en-vi-eth)
+        k = len(arch[0])
+        st = lettergrepen(core[:k]) or [core[:k]]
+        n_st = _cmu(arch[1])[0]
+        while len(st) > max(1, n_st):
+            st[-2:] = [st[-2] + st[-1]]
+        tail = core[k:]
+        last = st[-1]
+        m = 2 if last[-2:].lower() in ("th", "ch", "sh", "ph", "wh", "gh") else 1
+        if len(last) > m and last[-1].lower() not in KLINKERS and any(c in KLINKERS for c in last[:-m].lower()):
+            st[-1], tail = last[:-m], last[-m:] + tail  # joic|eth -> joi|ceth, think|eth -> thin|keth, teach -> tea|cheth
+        return st + [tail]
     for suf in ("ness", "less", "ment", "ments", "ful", "ings", "ing", "ly"):   # achtervoegsel: eigen lettergreep
         stem = base[:-len(suf)]
         if base.endswith(suf) and len(stem) >= 2 and any(c in KLINKERS for c in stem[1:] + stem[:1]) \
@@ -180,6 +219,9 @@ def klemtoon(core, sy):
         first = core.split("-")[0]
         fs = lettergrepen(first)
         return min(len(sy) - 1, klemtoon(first, fs) or 0)
+    arch = _archaisch(low)
+    if arch:
+        return min(len(sy) - 2, _cmu(arch[1])[1]) if len(sy) > 1 else 0
     c = _cmu(low.split("'")[0])
     if c:
         n, k = c

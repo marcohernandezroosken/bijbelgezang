@@ -7,7 +7,8 @@ toon:          VIII.1
 pointering:    palmer
 transpose:     G
 
-1. Praise the Lord, O Jerusalem; praise thy God, O |Si|on.
+1. Praise the Lord, O Jerusalem; †
+   praise thy God, O |Si|on.
 
 2. For he has strengthened the |bars |of |thy |gates;
    he has blessed thy children wi|thin |thee.

@@ -133,10 +133,20 @@ def splits(words, min_l=3, leesteken=False):
     return best[1] if best else None
 
 
-def halfregel(words, flex=22):
+FLEX = 16           # langere halfregel: buiging bij een leesteken (Marco 19 dec.: was 22, te lange regels)
+FLEX_STERK = 12     # ... of al vanaf 12 lettergrepen als er een ; : ? ! in staat
+FLEX_VOEGW = 20     # zonder leesteken: vóór and/but/for/... vanaf 20 lettergrepen
+LANG = 30           # een vers vanaf 30 lettergrepen met drie sterke leestekens: vier halfregels (twee paren)
+
+
+def halfregel(words, flex=FLEX):
     """-> [regels]; een lange halfregel krijgt een buiging: de eerste regel eindigt op ' †'."""
-    if sum(lgr(w) for w in words) > flex:
-        i = splits(words, 6, True)
+    tot = sum(lgr(w) for w in words)
+    sterk = any(kracht(w) >= 3 for w in words[:-1])
+    if tot > flex or (sterk and tot > FLEX_STERK):
+        i = splits(words, 5, True)
+        if i is None and tot > FLEX_VOEGW:
+            i = splits(words, 6)
         if i is not None:
             return [" ".join(words[:i]) + " †"] + halfregel(words[i:], flex)
     # '|' vóór het laatste woord: gemarkeerd, palmer.py zet de echte pointering
@@ -153,6 +163,16 @@ def vers(t, eerste=False):
         return halfregel(words), None               # kort vers zonder leesteken: één halfregel (Magnificat 46/47)
     if i is None:
         i = max(1, len(words) // 2)
+    tot = sum(lgr(w) for w in words)
+    if tot >= LANG and not eerste:                  # 1 Kor. 13:8 en 12: twee paren mediatie + slot
+        delen = []
+        for d in (words[:i], words[i:]):
+            j = splits(d, 5, True)
+            if j is None or kracht(d[j - 1]) < 1.4:
+                break
+            delen.append((d[:j], d[j:]))
+        if len(delen) == 2 and kracht(words[i - 1]) >= 3:
+            return sum((halfregel(a) + halfregel(b) for a, b in delen), []), None
     return halfregel(words[:i]), halfregel(words[i:])
 
 
