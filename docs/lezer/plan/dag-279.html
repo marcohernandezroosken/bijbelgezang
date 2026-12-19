@@ -1,158 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 279</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-278.html">‹ Vorige dag</a><a href="dag-280.html">Volgende dag ›</a><a href="dag-279-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 279</h1>
-<section>
-<h2><a href="../lucas-24.html">Lóukas 24</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them.</p>
-<p lang="en" data-v="2">And they found the stone rolled away from the sepulchre.</p>
-<p lang="en" data-v="3">And they entered in, and found not the body of the Lord Jesus.</p>
-<p lang="en" data-v="4">And it came to pass, as they were much perplexed thereabout, behold, two men stood by them in shining garments:</p>
-<p lang="en" data-v="5">And as they were afraid, and bowed down their faces to the earth, they said unto them, Why seek ye the living among the dead?</p>
-<p lang="en" data-v="6">He is not here, but is risen: remember how he spake unto you when he was yet in Galilee,</p>
-<p lang="en" data-v="7">Saying, The Son of man must be delivered into the hands of sinful men, and be crucified, and the third day rise again.</p>
-<p lang="en" data-v="8">And they remembered his words,</p>
-<p lang="en" data-v="9">And returned from the sepulchre, and told all these things unto the eleven, and to all the rest.</p>
-<p lang="en" data-v="10">It was Mary Magdalene, and Joanna, and Mary the mother of James, and other women that were with them, which told these things unto the apostles.</p>
-<p lang="en" data-v="11">And their words seemed to them as idle tales, and they believed them not.</p>
-<p lang="en" data-v="12">Then arose Peter, and ran unto the sepulchre; and stooping down, he beheld the linen clothes laid by themselves, and departed, wondering in himself at that which was come to pass.</p>
-<p lang="en" data-v="13">And, behold, two of them went that same day to a village called Emmaus, which was from Jerusalem about threescore furlongs.</p>
-<p lang="en" data-v="14">And they talked together of all these things which had happened.</p>
-<p lang="en" data-v="15">And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them.</p>
-<p lang="en" data-v="16">But their eyes were holden that they should not know him.</p>
-<p lang="en" data-v="17">And he said unto them, What manner of communications are these that ye have one to another, as ye walk, and are sad?</p>
-<p lang="en" data-v="18">And the one of them, whose name was Cleopas, answering said unto him, Art thou only a stranger in Jerusalem, and hast not known the things which are come to pass there in these days?</p>
-<p lang="en" data-v="19">And he said unto them, What things? And they said unto him, Concerning Jesus of Nazareth, which was a prophet mighty in deed and word before God and all the people:</p>
-<p lang="en" data-v="20">And how the chief priests and our rulers delivered him to be condemned to death, and have crucified him.</p>
-<p lang="en" data-v="21">But we trusted that it had been he which should have redeemed Israel: and beside all this, to day is the third day since these things were done.</p>
-<p lang="en" data-v="22">Yea, and certain women also of our company made us astonished, which were early at the sepulchre;</p>
-<p lang="en" data-v="23">And when they found not his body, they came, saying, that they had also seen a vision of angels, which said that he was alive.</p>
-<p lang="en" data-v="24">And certain of them which were with us went to the sepulchre, and found it even so as the women had said: but him they saw not.</p>
-<p lang="en" data-v="25">Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken:</p>
-<p lang="en" data-v="26">Ought not Christ to have suffered these things, and to enter into his glory?</p>
-<p lang="en" data-v="27">And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.</p>
-<p lang="en" data-v="28">And they drew nigh unto the village, whither they went: and he made as though he would have gone further.</p>
-<p lang="en" data-v="29">But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them.</p>
-<p lang="en" data-v="30">And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them.</p>
-<p lang="en" data-v="31">And their eyes were opened, and they knew him; and he vanished out of their sight.</p>
-<p lang="en" data-v="32">And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?</p>
-<p lang="en" data-v="33">And they rose up the same hour, and returned to Jerusalem, and found the eleven gathered together, and them that were with them,</p>
-<p lang="en" data-v="34">Saying, The Lord is risen indeed, and hath appeared to Simon.</p>
-<p lang="en" data-v="35">And they told what things were done in the way, and how he was known of them in breaking of bread.</p>
-<p lang="en" data-v="36">And as they thus spake, Jesus himself stood in the midst of them, and saith unto them, Peace be unto you.</p>
-<p lang="en" data-v="37">But they were terrified and affrighted, and supposed that they had seen a spirit.</p>
-<p lang="en" data-v="38">And he said unto them, Why are ye troubled? and why do thoughts arise in your hearts?</p>
-<p lang="en" data-v="39">Behold my hands and my feet, that it is I myself: handle me, and see; for a spirit hath not flesh and bones, as ye see me have.</p>
-<p lang="en" data-v="40">And when he had thus spoken, he shewed them his hands and his feet.</p>
-<p lang="en" data-v="41">And while they yet believed not for joy, and wondered, he said unto them, Have ye here any meat?</p>
-<p lang="en" data-v="42">And they gave him a piece of a broiled fish, and of an honeycomb.</p>
-<p lang="en" data-v="43">And he took it, and did eat before them.</p>
-<p lang="en" data-v="44">And he said unto them, These are the words which I spake unto you, while I was yet with you, that all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.</p>
-<p lang="en" data-v="45">Then opened he their understanding, that they might understand the scriptures,</p>
-<p lang="en" data-v="46">And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day:</p>
-<p lang="en" data-v="47">And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem.</p>
-<p lang="en" data-v="48">And ye are witnesses of these things.</p>
-<p lang="en" data-v="49">And, behold, I send the promise of my Father upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.</p>
-<p lang="en" data-v="50">And he led them out as far as to Bethany, and he lifted up his hands, and blessed them.</p>
-<p lang="en" data-v="51">And it came to pass, while he blessed them, he was parted from them, and carried up into heaven.</p>
-<p lang="en" data-v="52">And they worshipped him, and returned to Jerusalem with great joy:</p>
-<p lang="en" data-v="53">And were continually in the temple, praising and blessing God. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../daniel-2.html">Daniél 2</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">In the second year of his reign Nabuchodonosor dreamed a dream, and his spirit was amazed, and his sleep departed from him.</p>
-<p lang="en" data-v="2">And the king gave orders to call the enchanters, and the magicians, and the sorcerers, and the Chaldeans, to declare to the king his dreams. And they came and stood before the king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And the king said to them, I have dreamed, and my spirit was troubled to know the dream.</p>
-<p lang="en" data-v="4">And the Chaldeans spoke to the king in the Syrian language, saying, O king, live for ever: do thou tell the dream to thy servants, and we will declare the interpretation.</p>
-<p lang="en" data-v="5">The king answered the Chaldeans, The thing has departed from me: if ye do not make known to me the dream and the interpretation, ye shall be destroyed, and your houses shall be spoiled.</p>
-<p lang="en" data-v="6">But if ye make known to me the dream, and the interpretation thereof, ye shall receive of me gifts and presents and much honour: only tell me the dream, and the interpretation thereof.</p>
-<p lang="en" data-v="7">They answered the second time, and said, Let the king tell the dream to his servants, and we will declare the interpretation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And the king answered and said, I verily know that ye are trying to gain time, because ye see that the thing has gone from me.</p>
-<p lang="en" data-v="9">If then ye do not tell me the dream, I know that ye have concerted to utter before me a false and corrupt tale, until the time shall have past: tell me my dream, and I shall know that ye will also declare to me the interpretation thereof.</p>
-<p lang="en" data-v="10">The Chaldeans answered before the king, and said, There is no man upon the earth, who shall be able to make known the king&#x27;s matter: forasmuch as no great king or ruler asks such a question of an enchanter, magician, or Chaldean.</p>
-<p lang="en" data-v="11">For the question which the king asks is difficult, and there is no one else who shall answer it before the king, but the gods, whose dwelling is not with any flesh.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">Then the king in rage and anger commanded to destroy all the wise men of Babylon.</p>
-<p lang="en" data-v="13">So the decree went forth, and they began to slay the wise men; and they sought Daniel and his fellows to slay them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Then Daniel answered with counsel and prudence to Arioch the captain of the royal guard, who was gone forth to kill the wise men of Babylon; saying,</p>
-<p lang="en" data-v="15">Chief magistrate of the king, wherefore has the peremptory command proceeded from the king? So Arioch made known the matter to Daniel.</p>
-<p lang="en" data-v="16">And Daniel intreated the king to give him time, and that he might thus declare to the king the interpretation of it.</p>
-<p lang="en" data-v="17">So Daniel went into his house, and made known the matter to Ananias, and Misael, and Azarias, his friends.</p>
-<p lang="en" data-v="18">And they sought mercies from the God of heaven concerning this mystery; that Daniel and his friends might not perish with the rest of the wise men of Babylon.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">Then the mystery was revealed to Daniel in a vision of the night: and Daniel blessed the God of heaven, and said,</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">May the name of God be blessed from everlasting and to everlasting: for wisdom and understanding are his.</p>
-<p lang="en" data-v="21">And he changes times and seasons: he appoints kings, and removes them, giving wisdom to the wise, and prudence to them that have understanding:</p>
-<p lang="en" data-v="22">he reveals deep and secret matters; knowing what is in darkness, and the light is with him.</p>
-<p lang="en" data-v="23">I give thanks to thee, and praise thee, O God of my fathers, for thou hast given me wisdom and power, and hast made known to me the things which we asked of thee; and thou hast made known to me the king&#x27;s vision.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">And Daniel came to Arioch, whom the king had appointed to destroy the wise men of Babylon, and said to him; Destroy not the wise men of Babylon, but bring me in before the king, and I will declare the interpretation to the king.</p>
-<p lang="en" data-v="25">Then Arioch in haste brought in Daniel before the king, and said to him, I have found a man of the children of the captivity of Judea, who will declare the interpretation to the king.</p>
-<p lang="en" data-v="26">And the king answered and said to Daniel, whose name was Baltasar, Canst thou declare to me the dream which I saw, and the interpretation thereof?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">And Daniel answered before the king, and said, The mystery which the king asks the explanation of is not in the power of the wise men, magicians, enchanters, or soothsayers to declare to the king.</p>
-<p lang="en" data-v="28">But there is a God in heaven revealing mysteries, and he has made known to king Nabuchodonosor what things must come to pass in the last days. Thy dream, and the visions of thy head upon thy bed, are as follows,</p>
-<p lang="en" data-v="29">O king: thy thoughts upon thy bed arose as to what must come to pass hereafter: and he that reveals mysteries has made known to thee what must come to pass.</p>
-<p lang="en" data-v="30">Moreover, this mystery has not been revealed to me by reason of wisdom which is in me beyond all others living, but for the sake of making known the interpretation to the king, that thou mightest know the thoughts of thine heart.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">Thou, O king, sawest, and behold an image: that image was great, and the appearance of it excellent, standing before thy face; and the form of it was terrible.</p>
-<p lang="en" data-v="32">It was an image, the head of which was of fine gold, its hands and breast and arms of silver, its belly and thighs of brass,</p>
-<p lang="en" data-v="33">its legs of iron, its feet, part of iron and part of earthenware.</p>
-<p lang="en" data-v="34">Thou sawest until a stone was cut out of a mountain without hands, and it smote the image upon its feet of iron and earthenware, and utterly reduced them to powder.</p>
-<p lang="en" data-v="35">Then once for all the earthenware, the iron, the brass, the silver, the gold, were ground to powder, and became as chaff from the summer threshingfloor; and the violence of the wind carried them away, and no place was found for them: and the stone which had smitten the image became a great mountain, and filled all the earth.</p>
-<p lang="en" data-v="36">This is the dream; and we will tell the interpretation thereof before the king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="37">Thou, O king, art a king of kings, to whom the God of heaven has given a powerful and strong and honourable kingdom,</p>
-<p lang="en" data-v="38">in every place where the children of men dwell: and he has given into thine hand the wild beasts of the field, and the birds of the sky and the fish of the sea, and he has made thee lord of all.</p>
-<p lang="en" data-v="39">Thou art the head of gold. And after thee shall arise another kingdom inferior to thee, and a third kingdom which is the brass, which shall have dominion over all the earth;</p>
-<p lang="en" data-v="40">and a fourth kingdom, which shall be strong as iron: as iron beats to powder and subdues all things, so shall it beat to powder and subdue.</p>
-<p lang="en" data-v="41">And whereas thou sawest the feet and the toes, part of earthenware and part of iron, the kingdom shall be divided; yet there shall be in it of the strength of iron, as thou sawest the iron mixed with earthenware.</p>
-<p lang="en" data-v="42">And whereas the toes of the feet were part of iron and part of earthenware, part of the kingdom shall be strong, and part of it shall be broken.</p>
-<p lang="en" data-v="43">Whereas thou sawest the iron mixed with earthenware, they shall be mingled with the seed of men: but they shall not cleave together, as the iron does not mix itself with earthenware.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="44">And in the days of those kings the God of heaven shall set up a kingdom which shall never be destroyed: and his kingdom shall not be left to another people, but it shall beat to pieces and grind to powder all other kingdoms, and it shall stand for ever.</p>
-<p lang="en" data-v="45">Whereas thou sawest that a stone was cut out of a mountain without hands, and it beat to pieces the earthenware, the iron, the brass, the silver, the gold; the great God has made known to the king what must happen hereafter: and the dream is true, and the interpretation thereof sure.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46">Then king Nabuchodonosor fell upon his face, and worshipped Daniel, and gave orders to offer to him gifts and incense.</p>
-<p lang="en" data-v="47">And the king answered and said to Daniel, Of a truth your God is a God of gods, and Lord of kings, who reveals mysteries; for thou hast been able to reveal this mystery.</p>
-<p lang="en" data-v="48">And the king promoted Daniel, and gave him great and abundant gifts, and set him over the whole province of Babylon, and made him chief satrap over all the wise men of Babylon.</p>
-<p lang="en" data-v="49">And Daniel asked of the king, and he appointed Sedrach, Misach, and Abdenago, over the affairs of the province of Babylon: but Daniel was in the king&#x27;s palace. Daniel (</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-279.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-279.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-278.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-280.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 279</h1><p class="pl-eenv"><a class="lzbtn" href="dag-279-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;lucas-24&quot;, &quot;Lóukas 24&quot;], [&quot;daniel-2&quot;, &quot;Daniél 2&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-filippenzen.html">Belijdenis uit Filippenzen (Philippians 2:6–11)</a></li>
 <li><a href="../../en/psalms/psalm74.html">Psalm 74</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-278.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-280.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

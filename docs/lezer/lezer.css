@@ -143,7 +143,17 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
  user-select:none}
 .par .c[lang=grc]{font-size:1.03em}
 .par .c.leeg::before{content:"—";color:var(--line)}
-.par .pb{display:block}
+.par .pb,.par .lb{display:none}
+.par[data-t=g] .pb.pg,.par[data-t=e] .pb.pg,.par[data-t=n] .pb.pn,.par.one[data-t=n] .lb.pn{display:block}
+.par .c .pb.pn{display:none}.par.one .c.n .pb.pn{display:block;height:.9em}
+.par .ins{display:inline-block;width:1.6em}
+.pl-eenv{text-align:center;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;color:var(--mute);margin:.2em 0 1em}
+.pl-eenv .lzbtn{display:inline-block;text-decoration:none;margin:0 .4em .3em 0}
+.pldeel h2{font-size:1.3em;margin:1.8em 0 .6em;color:var(--accent);text-align:center}
+.pldeel h2 a{color:inherit;text-decoration:none}.pldeel h2 small{font-size:.6em;color:var(--mute);font-weight:400}
+.plzangblok{margin-top:2em}.plzangblok h2{font-size:1.2em;text-align:center;color:var(--accent)}
+.plzang{list-style:none;padding:0;text-align:center;line-height:1.9}.plzang a{color:var(--accent)}
+.par.one[data-t=n] .vr.ni::before{content:"";display:inline-block;width:1.6em}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
 .par.one .vr,.par.one .c{display:inline}
 .par.one .pb{height:.9em}

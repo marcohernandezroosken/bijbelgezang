@@ -1,216 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 151</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-150.html">‹ Vorige dag</a><a href="dag-152.html">Volgende dag ›</a><a href="dag-151-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 151</h1>
-<section>
-<h2><a href="../johannes-6.html">Ioánnes 6</a></h2>
-<div class="al">
-<p lang="nl" data-v="52">Dus ruzieden de Judeeërs met elkaar, zeggende: “Hoe kan deze man ons Zijn vlees te eten geven?”</p>
-<p lang="nl" data-v="53">Dus Iesóus zei tot hen: “Amen, amen, ik zeg u allen: als u allen het vlees van de Zoon van de mens niet eten en Zijn bloed niet drinken, hebben u allen geen leven in uzelf.</p>
-<p lang="nl" data-v="54">Wie Mijn vlees eet en Mijn bloed drinkt heeft eeuwig leven, en Ik zal hem doen opstaan op de laatste dag.</p>
-<p lang="nl" data-v="55">Mijn vlees is waar eten en Mijn bloed waar drinken.</p>
-<p lang="nl" data-v="56">Wie Mijn vlees eet en Mijn bloed drinkt blijft in Mij en Ik in hem.</p>
-<p lang="nl" data-v="57">Zoals de levende Vader Mij uitgestuurd heeft en Ik leef vanwege de Vader, zo zal wie Mij eet leven, vanwege Mij.</p>
-<p lang="nl" data-v="58">Dit is het brood dat uit de hemel neerdaalt, niet zoals de vaders aten en gestorven zijn. Wie dit brood eet zal leven tot in eeuwigheid.”</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-87.html">Psalmen 87</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">A song of a Psalm for the sons of Core for the end, upon Maeleth for responsive strains, of instruction for Æman the Israelite.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">O Lord God of my salvation, I have cried by day and in the night before thee.</p>
-<p lang="en" data-v="3">Let my prayer come in before thee; incline thine ear to my supplication, O Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">For my soul is filled with troubles, and my life has drawn nigh to Hades.</p>
-<p lang="en" data-v="5">I have been reckoned with them that go down to the pit; I became as a man without help;</p>
-<p lang="en" data-v="6">free among the dead, as the slain ones cast out, who sleep in the tomb; whom thou rememberest no more; and they are rejected from thy hand.</p>
-<p lang="en" data-v="7">They laid me in the lowest pit, in dark places, and in the shadow of death.</p>
-<p lang="en" data-v="8">Thy wrath has pressed heavily upon me, and thou hast brought upon me all thy billows. Pause.</p>
-<p lang="en" data-v="9">Thou hast removed my acquaintance far from me; they have made me an abomination to themselves; I have been delivered up, and have not gone forth.</p>
-<p lang="en" data-v="10">Mine eyes are dimmed from poverty; but I cried to thee, O Lord, all the day; I spread forth my hands to thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">Wilt thou work wonders for the dead? or shall physicians raise them up, that they shall praise thee?</p>
-<p lang="en" data-v="12">Shall any one declare thy mercy in the tomb? and thy truth in destruction?</p>
-<p lang="en" data-v="13">Shall thy wonders be known in darkness? and thy righteousness in a forgotten land?</p>
-<p lang="en" data-v="14">But I cried to thee, O Lord; and in the morning shall my prayer prevent thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Wherefore, O Lord, dost thou reject my prayer, and turn thy face away from me?</p>
-<p lang="en" data-v="16">I am poor and in troubles from my youth; and having been exalted, I was brought low and into despair.</p>
-<p lang="en" data-v="17">Thy wrath has passed over me; and thy terrors have greatly disquieted me.</p>
-<p lang="en" data-v="18">They compassed me like water; all the day they beset me together.</p>
-<p lang="en" data-v="19">Thou hast put far from me every friend, and mine acquaintances because of my wretchedness.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-88.html">Psalmen 88</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm of instruction for Ætham the Israelite.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">I will sing of thy mercies, O Lord, for ever: I will declare thy truth with my mouth to all generations.</p>
-<p lang="en" data-v="3">For thou hast said, Mercy shall be built up for ever: thy truth shall be established in the heavens.</p>
-<p lang="en" data-v="4">I made a covenant with my chosen ones, I sware unto David my servant.</p>
-<p lang="en" data-v="5">I will establish thy seed for ever, and build up thy throne to all generations. Pause.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">The heavens shall declare thy wonders, O Lord; and thy truth in the assembly of the saints.</p>
-<p lang="en" data-v="7">For who in the heavens shall be compared to the Lord? and who shall be likened to the Lord among the sons of God?</p>
-<p lang="en" data-v="8">God is glorified in the council of the saints; great and terrible toward all that are round about him.</p>
-<p lang="en" data-v="9">O Lord God of hosts, who is like to thee? thou art mighty, O Lord, and thy truth is round about thee.</p>
-<p lang="en" data-v="10">Thou rulest the power of the sea; and thou calmest the tumult of its waves.</p>
-<p lang="en" data-v="11">Thou hast brought down the proud as one that is slain; and with the arm of thy power thou hast scattered thine enemies.</p>
-<p lang="en" data-v="12">The heavens are thine, and the earth is thine: thou hast founded the world, and the fulness of it.</p>
-<p lang="en" data-v="13">Thou hast created the north and the west: Thabor and Hermon shall rejoice in thy name.</p>
-<p lang="en" data-v="14">Thine is the mighty arm: let thy hand be strengthened, let thy right hand be exalted.</p>
-<p lang="en" data-v="15">Justice and judgment are the establishment of thy throne: mercy and truth shall go before thy face.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Blessed is the people that knows the joyful sound: they shall walk, O Lord, in the light of thy countenance.</p>
-<p lang="en" data-v="17">And in thy name shall they rejoice all the day: and in thy righteousness shall they be exalted.</p>
-<p lang="en" data-v="18">For thou art the boast of their strength; and in thy good pleasure shall our horn be exalted,</p>
-<p lang="en" data-v="19">for our help is of the Lord; and of the Holy One of Israel, our king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Then thou spokest in vision to thy children, and saidst, I have laid help on a mighty one; I have exalted one chosen out of my people.</p>
-<p lang="en" data-v="21">I have found David my servant; I have anointed him by my holy mercy.</p>
-<p lang="en" data-v="22">For my hand shall support him; and mine arm shall strengthen him.</p>
-<p lang="en" data-v="23">The enemy shall have no advantage against him; and the son of transgression shall not hurt him again.</p>
-<p lang="en" data-v="24">And I will hew down his foes before him, and put to flight those that hate him.</p>
-<p lang="en" data-v="25">But my truth and my mercy shall be with him; and in my name shall his horn be exalted.</p>
-<p lang="en" data-v="26">And I will set his hand in the sea, and his right hand in the rivers.</p>
-<p lang="en" data-v="27">He shall call upon me, saying, Thou art my Father, my God, and the helper of my salvation.</p>
-<p lang="en" data-v="28">And I will make him my first-born, higher than the kings of the earth.</p>
-<p lang="en" data-v="29">I will keep my mercy for him for ever, and my covenant shall be firm with him.</p>
-<p lang="en" data-v="30">And I will establish his seed for ever and ever, and his throne as the days of heaven.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">If his children should forsake my law, and walk not in my judgments;</p>
-<p lang="en" data-v="32">if they should profane my ordinances, and not keep my commandments;</p>
-<p lang="en" data-v="33">I will visit their transgressions with a rod, and their sins with scourges.</p>
-<p lang="en" data-v="34">But my mercy I will not utterly remove from him, nor wrong my truth.</p>
-<p lang="en" data-v="35">Neither will I by any means profane my covenant; and I will not make void the things that proceed out of my lips.</p>
-<p lang="en" data-v="36">Once have I sworn by my holiness, that I will not lie to David.</p>
-<p lang="en" data-v="37">His seed shall endure for ever, and his throne as the sun before me;</p>
-<p lang="en" data-v="38">and as the moon that is established for ever, and as the faithful witness in heaven. Pause.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">But thou hast cast off and set at nought, thou hast rejected thine anointed.</p>
-<p lang="en" data-v="40">Thou hast overthrown the covenant of thy servant; thou hast profaned his sanctuary, casting it to the ground.</p>
-<p lang="en" data-v="41">Thou hast broken down all his hedges; thou hast made his strong holds a terror.</p>
-<p lang="en" data-v="42">All that go by the way have spoiled him: he is become a reproach to his neighbours.</p>
-<p lang="en" data-v="43">Thou hast exalted the right hand of his enemies; thou hast made all his enemies to rejoice.</p>
-<p lang="en" data-v="44">Thou hast turned back the help of his sword, and hast not helped him in the battle.</p>
-<p lang="en" data-v="45">Thou hast deprived him of glory: thou hast broken down his throne to the ground.</p>
-<p lang="en" data-v="46">Thou hast shortened the days of his throne: thou hast poured shame upon him. Pause.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="47">How long, O Lord, wilt thou turn away, for ever? shall thine anger flame out as fire?</p>
-<p lang="en" data-v="48">Remember what my being is: for hast thou created all the sons of men in vain?</p>
-<p lang="en" data-v="49">What man is there who shall live, and not see death? shall any one deliver his soul from the hand of Hades? Pause.</p>
-<p lang="en" data-v="50">Where are thine ancient mercies, O Lord, which thou swarest to David in thy truth?</p>
-<p lang="en" data-v="51">Remember, O Lord, the reproach of thy servants, which I have borne in my bosom, even the reproach of many nations;</p>
-<p lang="en" data-v="52">wherewith thine enemies have reviled, O Lord: wherewith they have reviled the recompence of thine anointed.</p>
-<p lang="en" data-v="53">Blessed be the Lord for ever. So be it, so be it.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-89.html">Psalmen 89</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">A Prayer of Moses the man of God. Lord, thou hast been our refuge in all generations.</p>
-<p lang="en" data-v="2">Before the mountains existed, and before the earth and the world were formed, even from age to age, Thou art.</p>
-<p lang="en" data-v="3">Turn not man back to his low place, whereas thou saidst, Return, ye sons of men?</p>
-<p lang="en" data-v="4">For a thousand years in thy sight are as the yesterday which is past, and as a watch in the night.</p>
-<p lang="en" data-v="5">Years shall be vanity to them: let the morning pass away as grass.</p>
-<p lang="en" data-v="6">In the morning let it flower, and pass away: in the evening let it droop, let it be withered and dried up.</p>
-<p lang="en" data-v="7">For we have perished in thine anger, and in thy wrath we have been troubled.</p>
-<p lang="en" data-v="8">Thou hast set our transgressions before thee: our age is in the light of thy countenance.</p>
-<p lang="en" data-v="9">For all our days are gone, and we have passed away in thy wrath: our years have spun out their tale as a spider.</p>
-<p lang="en" data-v="10">As for the days of our years, in them are seventy years; and if men should be in strength, eighty years: and the greater part of them would be labour and trouble; for weakness overtakes us, and we shall be chastened.</p>
-<p lang="en" data-v="11">Who knows the power of thy wrath?</p>
-<p lang="en" data-v="12">and who knows how to number his days because of the fear of thy wrath? So manifest thy right hand, and those that are instructed in wisdom in the heart.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Return, O Lord, how long? and be intreated concerning thy servants.</p>
-<p lang="en" data-v="14">We have been satisfied in the morning with thy mercy; and we did exult and rejoice:</p>
-<p lang="en" data-v="15">let us rejoice in all our days, in return for the days wherein thou didst afflict us, the years wherein we saw evil.</p>
-<p lang="en" data-v="16">And look upon thy servants, and upon thy works; and guide their children.</p>
-<p lang="en" data-v="17">And let the brightness of the Lord our God be upon us: and do thou direct for us the works of our hands.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-90.html">Psalmen 90</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Praise of a Song, by David. He that dwells in the help of the Highest, shall sojourn under the shelter of the God of heaven.</p>
-<p lang="en" data-v="2">He shall say to the Lord, Thou art my helper and my refuge: my God; I will hope in him.</p>
-<p lang="en" data-v="3">For he shall deliver thee from the snare of the hunters, from every troublesome matter.</p>
-<p lang="en" data-v="4">He shall overshadow thee with his shoulders, and thou shalt trust under his wings: his truth shall cover thee with a shield.</p>
-<p lang="en" data-v="5">Thou shalt not be afraid of terror by night; nor of the arrow flying by day;</p>
-<p lang="en" data-v="6">nor of the evil thing that walks in darkness; nor of calamity, and the evil spirit at noon-day.</p>
-<p lang="en" data-v="7">A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee.</p>
-<p lang="en" data-v="8">Only with thine eyes shalt thou observe and see the reward of sinners.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">For thou, O Lord, art my hope: thou, my soul, hast made the Most High thy refuge.</p>
-<p lang="en" data-v="10">No evils shall come upon thee, and no scourge shall draw nigh to thy dwelling.</p>
-<p lang="en" data-v="11">For he shall give his angels charge concerning thee, to keep thee in all thy ways.</p>
-<p lang="en" data-v="12">They shall bear thee up on their hands, lest at any time thou dash thy foot against a stone.</p>
-<p lang="en" data-v="13">Thou shalt tread on the asp and basilisk: and thou shalt trample on the lion and dragon.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">For he has hoped in me, and I will deliver him: I will protect him, because he has known my name.</p>
-<p lang="en" data-v="15">He shall call upon me, and I will hearken to him: I am with him in affliction; and I will deliver him, and glorify him.</p>
-<p lang="en" data-v="16">I will satisfy him with length of days, and shew him my salvation.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-91.html">Psalmen 91</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm of a Song for the Sabbath-day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">It is a good thing to give thanks to the Lord, and to sing praises to thy name, O thou Most High;</p>
-<p lang="en" data-v="3">to proclaim thy mercy in the morning, and thy truth by night,</p>
-<p lang="en" data-v="4">on a psaltery of ten strings, with a song on the harp.</p>
-<p lang="en" data-v="5">For thou, O Lord, hast made me glad with thy work: and in the operations of thy hands will I exult.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">How have thy works been magnified, O Lord! thy thoughts are very deep.</p>
-<p lang="en" data-v="7">A foolish man will not know, and a senseless man will not understand this.</p>
-<p lang="en" data-v="8">When the sinners spring up as the grass, and all the workers of iniquity have watched; it is that they may be utterly destroyed for ever.</p>
-<p lang="en" data-v="9">But thou, O Lord, art most high for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">For, behold, thine enemies shall perish; and all the workers of iniquity shall be scattered.</p>
-<p lang="en" data-v="11">But my horn shall be exalted as the horn of a unicorn; and mine old age with rich mercy.</p>
-<p lang="en" data-v="12">And mine eye has seen mine enemies, and mine ear shall hear the wicked that rise up against me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">The righteous shall flourish as a palm-tree: he shall be increased as the cedar in Libanus.</p>
-<p lang="en" data-v="14">They that are planted in the house of the Lord shall flourish in the courts of our God.</p>
-<p lang="en" data-v="15">Then shall they be increased in a fine old age; and they shall be prosperous; that they may declare</p>
-<p lang="en" data-v="16">that the Lord my God is righteous, and there is no iniquity in him.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-151.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-151.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-150.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-152.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 151</h1><p class="pl-eenv"><a class="lzbtn" href="dag-151-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-6&quot;, &quot;Ioánnes 6&quot;], [&quot;psalmen-87&quot;, &quot;Psalmen 87&quot;], [&quot;psalmen-88&quot;, &quot;Psalmen 88&quot;], [&quot;psalmen-89&quot;, &quot;Psalmen 89&quot;], [&quot;psalmen-90&quot;, &quot;Psalmen 90&quot;], [&quot;psalmen-91&quot;, &quot;Psalmen 91&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-mariam.html">Ode van Mariám (Lóukas 1:46–55)</a></li>
 <li><a href="../../en/psalms/psalm118.html">Psalm 118:97–112 (Mem–Nun)</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-150.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-152.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

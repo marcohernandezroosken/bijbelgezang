@@ -1,310 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 156</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-155.html">‹ Previous day</a><a href="day-157.html">Next day ›</a><a href="day-156-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 156</h1>
-<section>
-<h2><a href="../johannes-11.html">Ioánnes 11</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.</p>
-<p lang="en" data-v="2">(It was that Mary which anointed the Lord with ointment, and wiped his feet with her hair, whose brother Lazarus was sick.)</p>
-<p lang="en" data-v="3">Therefore his sisters sent unto him, saying, Lord, behold, he whom thou lovest is sick.</p>
-<p lang="en" data-v="4">When Jesus heard that, he said, This sickness is not unto death, but for the glory of God, that the Son of God might be glorified thereby.</p>
-<p lang="en" data-v="5">Now Jesus loved Martha, and her sister, and Lazarus.</p>
-<p lang="en" data-v="6">When he had heard therefore that he was sick, he abode two days still in the same place where he was.</p>
-<p lang="en" data-v="7">Then after that saith he to his disciples, Let us go into Judaea again.</p>
-<p lang="en" data-v="8">His disciples say unto him, Master, the Jews of late sought to stone thee; and goest thou thither again?</p>
-<p lang="en" data-v="9">Jesus answered, Are there not twelve hours in the day? If any man walk in the day, he stumbleth not, because he seeth the light of this world.</p>
-<p lang="en" data-v="10">But if a man walk in the night, he stumbleth, because there is no light in him.</p>
-<p lang="en" data-v="11">These things said he: and after that he saith unto them, Our friend Lazarus sleepeth; but I go, that I may awake him out of sleep.</p>
-<p lang="en" data-v="12">Then said his disciples, Lord, if he sleep, he shall do well.</p>
-<p lang="en" data-v="13">Howbeit Jesus spake of his death: but they thought that he had spoken of taking of rest in sleep.</p>
-<p lang="en" data-v="14">Then said Jesus unto them plainly, Lazarus is dead.</p>
-<p lang="en" data-v="15">And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless let us go unto him.</p>
-<p lang="en" data-v="16">Then said Thomas, which is called Didymus, unto his fellowdisciples, Let us also go, that we may die with him.</p>
-<p lang="en" data-v="17">Then when Jesus came, he found that he had lain in the grave four days already.</p>
-<p lang="en" data-v="18">Now Bethany was nigh unto Jerusalem, about fifteen furlongs off:</p>
-<p lang="en" data-v="19">And many of the Jews came to Martha and Mary, to comfort them concerning their brother.</p>
-<p lang="en" data-v="20">Then Martha, as soon as she heard that Jesus was coming, went and met him: but Mary sat still in the house.</p>
-<p lang="en" data-v="21">Then said Martha unto Jesus, Lord, if thou hadst been here, my brother had not died.</p>
-<p lang="en" data-v="22">But I know, that even now, whatsoever thou wilt ask of God, God will give it thee.</p>
-<p lang="en" data-v="23">Jesus saith unto her, Thy brother shall rise again.</p>
-<p lang="en" data-v="24">Martha saith unto him, I know that he shall rise again in the resurrection at the last day.</p>
-<p lang="en" data-v="25">Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:</p>
-<p lang="en" data-v="26">And whosoever liveth and believeth in me shall never die. Believest thou this?</p>
-<p lang="en" data-v="27">She saith unto him, Yea, Lord: I believe that thou art the Christ, the Son of God, which should come into the world.</p>
-<p lang="en" data-v="28">And when she had so said, she went her way, and called Mary her sister secretly, saying, The Master is come, and calleth for thee.</p>
-<p lang="en" data-v="29">As soon as she heard that, she arose quickly, and came unto him.</p>
-<p lang="en" data-v="30">Now Jesus was not yet come into the town, but was in that place where Martha met him.</p>
-<p lang="en" data-v="31">The Jews then which were with her in the house, and comforted her, when they saw Mary, that she rose up hastily and went out, followed her, saying, She goeth unto the grave to weep there.</p>
-<p lang="en" data-v="32">Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying unto him, Lord, if thou hadst been here, my brother had not died.</p>
-<p lang="en" data-v="33">When Jesus therefore saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled,</p>
-<p lang="en" data-v="34">And said, Where have ye laid him? They said unto him, Lord, come and see.</p>
-<p lang="en" data-v="35">Jesus wept.</p>
-<p lang="en" data-v="36">Then said the Jews, Behold how he loved him!</p>
-<p lang="en" data-v="37">And some of them said, Could not this man, which opened the eyes of the blind, have caused that even this man should not have died?</p>
-<p lang="en" data-v="38">Jesus therefore again groaning in himself cometh to the grave. It was a cave, and a stone lay upon it.</p>
-<p lang="en" data-v="39">Jesus said, Take ye away the stone. Martha, the sister of him that was dead, saith unto him, Lord, by this time he stinketh: for he hath been dead four days.</p>
-<p lang="en" data-v="40">Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?</p>
-<p lang="en" data-v="41">Then they took away the stone from the place where the dead was laid. And Jesus lifted up his eyes, and said, Father, I thank thee that thou hast heard me.</p>
-<p lang="en" data-v="42">And I knew that thou hearest me always: but because of the people which stand by I said it, that they may believe that thou hast sent me.</p>
-<p lang="en" data-v="43">And when he thus had spoken, he cried with a loud voice, Lazarus, come forth.</p>
-<p lang="en" data-v="44">And he that was dead came forth, bound hand and foot with graveclothes: and his face was bound about with a napkin. Jesus saith unto them, Loose him, and let him go.</p>
-<p lang="en" data-v="45">Then many of the Jews which came to Mary, and had seen the things which Jesus did, believed on him.</p>
-<p lang="en" data-v="46">But some of them went their ways to the Pharisees, and told them what things Jesus had done.</p>
-<p lang="en" data-v="47">Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.</p>
-<p lang="en" data-v="48">If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.</p>
-<p lang="en" data-v="49">And one of them, named Caiaphas, being the high priest that same year, said unto them, Ye know nothing at all,</p>
-<p lang="en" data-v="50">Nor consider that it is expedient for us, that one man should die for the people, and that the whole nation perish not.</p>
-<p lang="en" data-v="51">And this spake he not of himself: but being high priest that year, he prophesied that Jesus should die for that nation;</p>
-<p lang="en" data-v="52">And not for that nation only, but that also he should gather together in one the children of God that were scattered abroad.</p>
-<p lang="en" data-v="53">Then from that day forth they took counsel together for to put him to death.</p>
-<p lang="en" data-v="54">Jesus therefore walked no more openly among the Jews; but went thence unto a country near to the wilderness, into a city called Ephraim, and there continued with his disciples.</p>
-<p lang="en" data-v="55">And the Jews’ passover was nigh at hand: and many went out of the country up to Jerusalem before the passover, to purify themselves.</p>
-<p lang="en" data-v="56">Then sought they for Jesus, and spake among themselves, as they stood in the temple, What think ye, that he will not come to the feast?</p>
-<p lang="en" data-v="57">Now both the chief priests and the Pharisees had given a commandment, that, if any man knew where he were, he should shew it, that they might take him.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-118.html">Psalms 118</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Alleluia. Blessed are the blameless in the way, who walk in the law of the Lord.</p>
-<p lang="en" data-v="2">Blessed are they that search out his testimonies: they will diligently seek him with the whole heart.</p>
-<p lang="en" data-v="3">For they that work iniquity have not walked in his ways.</p>
-<p lang="en" data-v="4">Thou hast commanded us diligently to keep thy precepts.</p>
-<p lang="en" data-v="5">O that my ways were directed to keep thine ordinances.</p>
-<p lang="en" data-v="6">Then shall I not be ashamed, when I have respect to all thy commandments.</p>
-<p lang="en" data-v="7">I will give thee thanks with uprightness of heart, when I have learnt the judgments of thy righteousness.</p>
-<p lang="en" data-v="8">I will keep thine ordinances: O forsake me not greatly.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Wherewith shall a young man direct his way? by keeping thy words.</p>
-<p lang="en" data-v="10">With my whole heart have I diligently sought thee: cast me not away from thy commandments.</p>
-<p lang="en" data-v="11">I have hidden thine oracles in my heart, that I might not sin against thee.</p>
-<p lang="en" data-v="12">Blessed art thou, O Lord: teach me thine ordinances.</p>
-<p lang="en" data-v="13">With my lips have I declared all the judgments of thy mouth.</p>
-<p lang="en" data-v="14">I have delighted in the way of thy testimonies, as much as in all riches.</p>
-<p lang="en" data-v="15">I will meditate on thy commandments, and consider thy ways.</p>
-<p lang="en" data-v="16">I will meditate on thine ordinances: I will not forget thy words.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Render a recompence to thy servant: so shall I live, and keep thy words.</p>
-<p lang="en" data-v="18">Unveil thou mine eyes, and I shall perceive wondrous things out of thy law.</p>
-<p lang="en" data-v="19">I am a stranger in the earth: hide not thy commandments from me.</p>
-<p lang="en" data-v="20">My soul has longed exceedingly for thy judgments at all times.</p>
-<p lang="en" data-v="21">Thou hast rebuked the proud: cursed are they that turn aside from thy commandments.</p>
-<p lang="en" data-v="22">Remove from me reproach and contempt; for I have sought out thy testimonies.</p>
-<p lang="en" data-v="23">For princes sat and spoke against me: but thy servant was meditating on thine ordinances.</p>
-<p lang="en" data-v="24">For thy testimonies are my meditation, and thine ordinances are my counsellors.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">My soul has cleaved to the ground; quicken thou me according to thy word.</p>
-<p lang="en" data-v="26">I declared my ways, and thou didst hear me; teach me thine ordinances.</p>
-<p lang="en" data-v="27">Instruct me in the way of thine ordinances; and I will meditate on thy wondrous works.</p>
-<p lang="en" data-v="28">My soul has slumbered for sorrow; strengthen thou me with thy words.</p>
-<p lang="en" data-v="29">Remove from me the way of iniquity; and be merciful to me by thy law.</p>
-<p lang="en" data-v="30">I have chosen the way of truth; and have not forgotten thy judgments.</p>
-<p lang="en" data-v="31">I have cleaved to thy testimonies, O Lord; put me not to shame.</p>
-<p lang="en" data-v="32">I ran the way of thy commandments, when thou didst enlarge my heart.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">Teach me, O Lord, the way of thine ordinances, and I will seek it out continually.</p>
-<p lang="en" data-v="34">Instruct me, and I will search out thy law, and will keep it with my whole heart.</p>
-<p lang="en" data-v="35">Guide me in the path of thy commandments; for I have delighted in it.</p>
-<p lang="en" data-v="36">Incline mine heart to thy testimonies, and not to covetousness.</p>
-<p lang="en" data-v="37">Turn away mine eyes that I may not behold vanity: quicken thou me in thy way.</p>
-<p lang="en" data-v="38">Confirm thine oracle to thy servant, that he may fear thee.</p>
-<p lang="en" data-v="39">Take away my reproach which I have feared: for thy judgments are good.</p>
-<p lang="en" data-v="40">Behold, I have desired thy commandments: quicken me in thy righteousness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="41">And let thy mercy come upon me, O Lord; even thy salvation, according to thy word.</p>
-<p lang="en" data-v="42">And so I shall render an answer to them that reproach me: for I have trusted in thy words.</p>
-<p lang="en" data-v="43">And take not the word of truth utterly out of my mouth; for I have hoped in thy judgments.</p>
-<p lang="en" data-v="44">So shall I keep thy law continually, for ever and ever.</p>
-<p lang="en" data-v="45">I walked also at large: for I sought out thy commandments.</p>
-<p lang="en" data-v="46">And I spoke of thy testimonies before kings, and was not ashamed.</p>
-<p lang="en" data-v="47">And I meditated on thy commandments, which I loved exceedingly.</p>
-<p lang="en" data-v="48">And I lifted up my hands to thy commandments which I loved; and I meditated in thine ordinances.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="49">Remember thy words to thy servant, wherein thou hast made me hope.</p>
-<p lang="en" data-v="50">This has comforted me in mine affliction: for thine oracle has quickened me.</p>
-<p lang="en" data-v="51">The proud have transgressed exceedingly; but I swerved not from thy law.</p>
-<p lang="en" data-v="52">I remembered thy judgments of old, O Lord; and was comforted.</p>
-<p lang="en" data-v="53">Despair took hold upon me, because of the sinners who forsake thy law.</p>
-<p lang="en" data-v="54">Thine ordinances were my songs in the place of my sojourning.</p>
-<p lang="en" data-v="55">I remembered thy name, O Lord, in the night, and kept thy law.</p>
-<p lang="en" data-v="56">This I had, because I diligently sought thine ordinances.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="57">Thou art my portion, O Lord: I said that I would keep thy law.</p>
-<p lang="en" data-v="58">I besought thy favour with my whole heart: have mercy upon me according to thy word.</p>
-<p lang="en" data-v="59">I thought on thy ways, and turned my feet to thy testimonies.</p>
-<p lang="en" data-v="60">I prepared myself, (and was not terrified,) to keep thy commandments.</p>
-<p lang="en" data-v="61">The snares of sinners entangled me: but I forgot not thy law.</p>
-<p lang="en" data-v="62">At midnight I arose, to give thanks to thee for the judgments of thy righteousness.</p>
-<p lang="en" data-v="63">I am a companion of all them that fear thee, and of them that keep thy commandments.</p>
-<p lang="en" data-v="64">O Lord, the earth is full of thy mercy: teach me thine ordinances.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="65">Thou hast wrought kindly with thy servant, O Lord, according to thy word.</p>
-<p lang="en" data-v="66">Teach me kindness, and instruction, and knowledge: for I have believed thy commandments.</p>
-<p lang="en" data-v="67">Before I was afflicted, I transgressed; therefore have I kept thy word.</p>
-<p lang="en" data-v="68">Good art thou, O Lord; therefore in thy goodness teach me thine ordinances.</p>
-<p lang="en" data-v="69">The injustice of the proud has been multiplied against me: but I will search out thy commandments with all my heart.</p>
-<p lang="en" data-v="70">Their heart has been curdled like milk; but I have meditated on thy law.</p>
-<p lang="en" data-v="71">It is good for me that thou hast afflicted me; that I might learn thine ordinances.</p>
-<p lang="en" data-v="72">The law of thy mouth is better to me than thousands of gold and silver.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="73">Thy hands have made me, and fashioned me: instruct me, that I may learn thy commandments.</p>
-<p lang="en" data-v="74">They that fear thee will see me and rejoice: for I have hoped in thy words.</p>
-<p lang="en" data-v="75">I know, O Lord, that thy judgments are righteousness, and that thou in truthfulness hast afflicted me.</p>
-<p lang="en" data-v="76">Let, I pray thee, thy mercy be to comfort me, according to thy word to thy servant.</p>
-<p lang="en" data-v="77">Let thy compassions come to me, that I may live: for thy law is my meditation.</p>
-<p lang="en" data-v="78">Let the proud be ashamed; for they transgressed against me unjustly: but I will meditate in thy commandments.</p>
-<p lang="en" data-v="79">Let those that fear thee, and those that know thy testimonies, turn to me.</p>
-<p lang="en" data-v="80">Let mine heart be blameless in thine ordinances, that I may not be ashamed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="81">My soul faints for thy salvation: I have hoped in thy words.</p>
-<p lang="en" data-v="82">Mine eyes failed in waiting for thy word, saying, When wilt thou comfort me?</p>
-<p lang="en" data-v="83">For I am become as a bottle in the frost: yet I have not forgotten thine ordinances.</p>
-<p lang="en" data-v="84">How many are the days of thy servant? when wilt thou execute judgment for me on them that persecute me?</p>
-<p lang="en" data-v="85">Transgressors told me idle tales; but not according to thy law, O Lord.</p>
-<p lang="en" data-v="86">All thy commandments are truth; they persecuted me unjustly; help thou me.</p>
-<p lang="en" data-v="87">They nearly made an end of me in the earth; but I forsook not thy commandments.</p>
-<p lang="en" data-v="88">Quicken me according to thy mercy; so shall I keep the testimonies of thy mouth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="89">Thy word, O Lord, abides in heaven for ever.</p>
-<p lang="en" data-v="90">Thy truth endures to all generations; thou hast founded the earth, and it abides.</p>
-<p lang="en" data-v="91">The day continues by thy arrangement; for all things are thy servants.</p>
-<p lang="en" data-v="92">Were it not that thy law is my meditation, then I should have perished in mine affliction.</p>
-<p lang="en" data-v="93">I will never forget thine ordinances; for with them thou hast quickened me.</p>
-<p lang="en" data-v="94">I am thine, save me; for I have sought out thine ordinances.</p>
-<p lang="en" data-v="95">Sinners laid wait for me to destroy me; but I understood thy testimonies.</p>
-<p lang="en" data-v="96">I have seen an end of all perfection; but thy commandment is very broad.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="97">How I have loved thy law, O Lord! it is my meditation all the day.</p>
-<p lang="en" data-v="98">Thou hast made me wiser than mine enemies in thy commandment; for it is mine for ever.</p>
-<p lang="en" data-v="99">I have more understanding than all my teachers; for thy testimonies are my meditation.</p>
-<p lang="en" data-v="100">I understand more than the aged; because I have sought out thy commandments.</p>
-<p lang="en" data-v="101">I have kept back my feet from every evil way, that I might keep thy words.</p>
-<p lang="en" data-v="102">I have not declined from thy judgments; for thou hast instructed me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="103">How sweet are thine oracles to my throat! more so than honey to my mouth!</p>
-<p lang="en" data-v="104">I gain understanding by thy commandments: therefore I have hated every way of unrighteousness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="105">Thy law is a lamp to my feet, and a light to my paths.</p>
-<p lang="en" data-v="106">I have sworn and determined to keep the judgments of thy righteousness.</p>
-<p lang="en" data-v="107">I have been very greatly afflicted, O Lord: quicken me, according to thy word.</p>
-<p lang="en" data-v="108">Accept, I pray thee, O Lord, the freewill-offerings of my mouth, and teach me thy judgments.</p>
-<p lang="en" data-v="109">My soul is continually in thine hands; and I have not forgotten thy law.</p>
-<p lang="en" data-v="110">Sinners spread a snare for me; but I erred not from thy commandments.</p>
-<p lang="en" data-v="111">I have inherited thy testimonies for ever; for they are the joy of my heart.</p>
-<p lang="en" data-v="112">I have inclined my heart to perform thine ordinances for ever, in return for thy mercies.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="113">I have hated transgressors; but I have loved thy law.</p>
-<p lang="en" data-v="114">Thou art my helper and my supporter; I have hoped in thy words.</p>
-<p lang="en" data-v="115">Depart from me, ye evil-doers; for I will search out the commandments of my God.</p>
-<p lang="en" data-v="116">Uphold me according to thy word, and quicken me; and make me not ashamed of my expectation.</p>
-<p lang="en" data-v="117">Help me, and I shall be saved; and I will meditate in thine ordinances continually.</p>
-<p lang="en" data-v="118">Thou hast brought to nought all that depart from thine ordinances; for their inward thought is unrighteous.</p>
-<p lang="en" data-v="119">I have reckoned all the sinners of the earth as transgressors; therefore have I loved thy testimonies.</p>
-<p lang="en" data-v="120">Penetrate my flesh with thy fear; for I am afraid of thy judgments.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="121">I have done judgment and justice; deliver me not up to them that injure me.</p>
-<p lang="en" data-v="122">Receive thy servant for good: let not the proud accuse me falsely.</p>
-<p lang="en" data-v="123">Mine eyes have failed for thy salvation, and for the word of thy righteousness.</p>
-<p lang="en" data-v="124">Deal with thy servant according to thy mercy, and teach me thine ordinances.</p>
-<p lang="en" data-v="125">I am thy servant; instruct me, and I shall know thy testimonies.</p>
-<p lang="en" data-v="126">It is time for the Lord to work: they have utterly broken thy law.</p>
-<p lang="en" data-v="127">Therefore have I loved thy commandments more than gold, or the topaz.</p>
-<p lang="en" data-v="128">Therefore I directed myself according to all thy commandments: I have hated every unjust way.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="129">Thy testimonies are wonderful: therefore my soul has sought them out.</p>
-<p lang="en" data-v="130">The manifestation of thy words will enlighten, and instruct the simple.</p>
-<p lang="en" data-v="131">I opened my mouth, and drew breath: for I earnestly longed after thy commandments.</p>
-<p lang="en" data-v="132">Look upon me and have mercy upon me, after the manner of them that love thy name.</p>
-<p lang="en" data-v="133">Order my steps according to thy word: and let not any iniquity have dominion over me.</p>
-<p lang="en" data-v="134">Deliver me from the false accusation of men: so will I keep thy commandments.</p>
-<p lang="en" data-v="135">Cause thy face to shine upon thy servant: and teach me thine ordinances.</p>
-<p lang="en" data-v="136">Mine eyes have been bathed in streams of water, because I kept not thy law.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="137">Righteous art thou, O Lord, and upright are thy judgments.</p>
-<p lang="en" data-v="138">Thou hast commanded righteousness and perfect truth, as thy testimonies.</p>
-<p lang="en" data-v="139">Thy zeal has quite wasted me: because mine enemies have forgotten thy words.</p>
-<p lang="en" data-v="140">Thy word has been very fully tried; and thy servant loves it.</p>
-<p lang="en" data-v="141">I am young and despised: yet I have not forgotten thine ordinances.</p>
-<p lang="en" data-v="142">Thy righteousness is an everlasting righteousness, and thy law is truth.</p>
-<p lang="en" data-v="143">Afflictions and distresses found me: but thy commandments were my meditation.</p>
-<p lang="en" data-v="144">Thy testimonies are an everlasting righteousness: instruct me, and I shall live.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="145">I cried with my whole heart; hear me, O Lord: I will search out thine ordinances.</p>
-<p lang="en" data-v="146">I cried to thee; save me, and I will keep thy testimonies.</p>
-<p lang="en" data-v="147">I arose before the dawn, and cried: I hoped in thy words.</p>
-<p lang="en" data-v="148">Mine eyes prevented the dawn, that I might meditate on thine oracles.</p>
-<p lang="en" data-v="149">Hear my voice, O Lord, according to thy mercy; quicken me according to thy judgment.</p>
-<p lang="en" data-v="150">They have drawn nigh who persecuted me unlawfully; and they are far removed from thy law.</p>
-<p lang="en" data-v="151">Thou art near, O Lord; and all thy ways are truth.</p>
-<p lang="en" data-v="152">I have known of old concerning thy testimonies, that thou hast founded them for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="153">Look upon mine affliction, and rescue me; for I have not forgotten thy law.</p>
-<p lang="en" data-v="154">Plead my cause, and ransom me: quicken me because of thy word.</p>
-<p lang="en" data-v="155">Salvation is far from sinners: for they have not searched out thine ordinances.</p>
-<p lang="en" data-v="156">Thy mercies, O Lord, are many: quicken me according to thy judgment.</p>
-<p lang="en" data-v="157">Many are they that persecute me and oppress me: but I have not declined from thy testimonies.</p>
-<p lang="en" data-v="158">I beheld men acting foolishly, and I pined away; for they kept not thine oracles.</p>
-<p lang="en" data-v="159">Behold, I have loved thy commandments, O Lord: quicken me in thy mercy.</p>
-<p lang="en" data-v="160">The beginning of thy words is truth; and all the judgments of thy righteousness endure for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="161">Princes persecuted me without a cause, but my heart feared because of thy words.</p>
-<p lang="en" data-v="162">I will exult because of thine oracles, as one that finds much spoil.</p>
-<p lang="en" data-v="163">I hate and abhor unrighteousness; but I love thy law.</p>
-<p lang="en" data-v="164">Seven times in a day have I praised thee because of the judgments of thy righteousness.</p>
-<p lang="en" data-v="165">Great peace have they that love thy law: and there is no stumbling-block to them.</p>
-<p lang="en" data-v="166">I waited for thy salvation, O Lord, and have loved thy commandments.</p>
-<p lang="en" data-v="167">My soul has kept thy testimonies, and loved them exceedingly.</p>
-<p lang="en" data-v="168">I have kept thy commandments and thy testimonies; for all my ways are before thee, O Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="169">Let my supplication come near before thee, O Lord; instruct me according to thine oracle.</p>
-<p lang="en" data-v="170">Let my petition come in before thee, O Lord; deliver me according to thine oracle.</p>
-<p lang="en" data-v="171">Let my lips utter a hymn, when thou shalt have taught me thine ordinances.</p>
-<p lang="en" data-v="172">Let my tongue utter thine oracles; for all thy commandments are righteous.</p>
-<p lang="en" data-v="173">Let thine hand be prompt to save me; for I have chosen thy commandments.</p>
-<p lang="en" data-v="174">I have longed after thy salvation, O Lord; and thy law is my meditation.</p>
-<p lang="en" data-v="175">My soul shall live, and shall praise thee; and thy judgments shall help me.</p>
-<p lang="en" data-v="176">I have gone astray like a lost sheep; seek thy servant; for I have not forgotten thy commandments.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-156.html" hreflang="nl" lang="nl">NL</a><a href="day-156.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-155.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-157.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 156</h1><p class="pl-eenv"><a class="lzbtn" href="day-156-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-11&quot;, &quot;Ioánnes 11&quot;], [&quot;psalmen-118&quot;, &quot;Psalms 118&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/psalm119.html">Psalm 119</a></li>
 <li><a href="../../../en/psalms/psalm120.html">Psalm 120</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-155.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-157.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

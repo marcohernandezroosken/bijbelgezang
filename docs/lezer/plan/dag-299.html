@@ -1,151 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 299</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-298.html">‹ Vorige dag</a><a href="dag-300.html">Volgende dag ›</a><a href="dag-299-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 299</h1>
-<section>
-<h2><a href="../handelingen-12.html">Handelingen 12</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Now about that time Herod the king stretched forth his hands to vex certain of the church.</p>
-<p lang="en" data-v="2">And he killed James the brother of John with the sword.</p>
-<p lang="en" data-v="3">And because he saw it pleased the Jews, he proceeded further to take Peter also. (Then were the days of unleavened bread.)</p>
-<p lang="en" data-v="4">And when he had apprehended him, he put him in prison, and delivered him to four quaternions of soldiers to keep him; intending after Easter to bring him forth to the people.</p>
-<p lang="en" data-v="5">Peter therefore was kept in prison: but prayer was made without ceasing of the church unto God for him.</p>
-<p lang="en" data-v="6">And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison.</p>
-<p lang="en" data-v="7">And, behold, the angel of the Lord came upon him, and a light shined in the prison: and he smote Peter on the side, and raised him up, saying, Arise up quickly. And his chains fell off from his hands.</p>
-<p lang="en" data-v="8">And the angel said unto him, Gird thyself, and bind on thy sandals. And so he did. And he saith unto him, Cast thy garment about thee, and follow me.</p>
-<p lang="en" data-v="9">And he went out, and followed him; and wist not that it was true which was done by the angel; but thought he saw a vision.</p>
-<p lang="en" data-v="10">When they were past the first and the second ward, they came unto the iron gate that leadeth unto the city; which opened to them of his own accord: and they went out, and passed on through one street; and forthwith the angel departed from him.</p>
-<p lang="en" data-v="11">And when Peter was come to himself, he said, Now I know of a surety, that the LORD hath sent his angel, and hath delivered me out of the hand of Herod, and from all the expectation of the people of the Jews.</p>
-<p lang="en" data-v="12">And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying.</p>
-<p lang="en" data-v="13">And as Peter knocked at the door of the gate, a damsel came to hearken, named Rhoda.</p>
-<p lang="en" data-v="14">And when she knew Peter’s voice, she opened not the gate for gladness, but ran in, and told how Peter stood before the gate.</p>
-<p lang="en" data-v="15">And they said unto her, Thou art mad. But she constantly affirmed that it was even so. Then said they, It is his angel.</p>
-<p lang="en" data-v="16">But Peter continued knocking: and when they had opened the door, and saw him, they were astonished.</p>
-<p lang="en" data-v="17">But he, beckoning unto them with the hand to hold their peace, declared unto them how the Lord had brought him out of the prison. And he said, Go shew these things unto James, and to the brethren. And he departed, and went into another place.</p>
-<p lang="en" data-v="18">Now as soon as it was day, there was no small stir among the soldiers, what was become of Peter.</p>
-<p lang="en" data-v="19">And when Herod had sought for him, and found him not, he examined the keepers, and commanded that they should be put to death. And he went down from Judaea to Caesarea, and there abode.</p>
-<p lang="en" data-v="20">And Herod was highly displeased with them of Tyre and Sidon: but they came with one accord to him, and, having made Blastus the king’s chamberlain their friend, desired peace; because their country was nourished by the king’s country.</p>
-<p lang="en" data-v="21">And upon a set day Herod, arrayed in royal apparel, sat upon his throne, and made an oration unto them.</p>
-<p lang="en" data-v="22">And the people gave a shout, saying, It is the voice of a god, and not of a man.</p>
-<p lang="en" data-v="23">And immediately the angel of the Lord smote him, because he gave not God the glory: and he was eaten of worms, and gave up the ghost.</p>
-<p lang="en" data-v="24">But the word of God grew and multiplied.</p>
-<p lang="en" data-v="25">And Barnabas and Saul returned from Jerusalem, when they had fulfilled their ministry, and took with them John, whose surname was Mark.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-kronieken-10.html">2 Kronieken 10</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And Roboam came to Sychem: for all Israel came to Sychem to make him king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">And it came to pass when Jeroboam the son of Nabat heard it, (now he was in Egypt, forasmuch as he had fled thither from the face of king Solomon, and Jeroboam dwelt in Egypt,) that Jeroboam returned out of Egypt.</p>
-<p lang="en" data-v="3">And they sent and called him: and Jeroboam and all the congregation came to Roboam, saying,</p>
-<p lang="en" data-v="4">Thy father made our yoke grievous: now then abate somewhat of thy father&#x27;s grievous rule, and of his heavy yoke which he put upon us, and we will serve thee.</p>
-<p lang="en" data-v="5">And he said to them, Go away for three days, and then come to me. So the people departed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And king Roboam assembled the elders that stood before his father Solomon in his life-time, saying, How do ye counsel me to return an answer to this people?</p>
-<p lang="en" data-v="7">And they spoke to him, saying, If thou wouldest this day befriend this people, and be kind to them, and speak to them good words, then will they be thy servants for ever.</p>
-<p lang="en" data-v="8">But he forsook the advice of the old men, who took counsel with him, and he took counsel with the young men who had been brought up with him, who stood before him.</p>
-<p lang="en" data-v="9">And he said to them, What do ye advise that I should answer this people, who spoke to me, saying, Ease somewhat of the yoke which thy father laid upon us?</p>
-<p lang="en" data-v="10">And the young men that had been brought up with him spoke to him, saying, Thus shalt thou speak to the people that spoke to thee, saying, Thy father made our yoke heavy, and do thou lighten somewhat of it from us; thus shalt thou say, My little finger shall be thicker than my father&#x27;s loins.</p>
-<p lang="en" data-v="11">And whereas my father chastised you with a heavy yoke, I will also add to your yoke: my father chastised you with whips, and I will chastise you with scorpions.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And Jeroboam and all the people came to Roboam on the third day, as the king had spoken, saying, Return to me on the third day.</p>
-<p lang="en" data-v="13">And the king answered harshly; and king Roboam forsook the counsel of the old men,</p>
-<p lang="en" data-v="14">and spoke to them according to the counsel of the young men, saying, My father made your yoke heavy, but I will add to it: my father chastised you with whips, but I will chastise you with scorpions.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And the king hearkened not to the people, for there was a change of their minds from God, saying, The Lord has confirmed his word, which he spoke by the hand of Achia the Selonite concerning Jeroboam the son of Nabat, and concerning all Israel;</p>
-<p lang="en" data-v="16">for the king did not hearken to them. And the people answered the king, saying, What portion have we in David, or inheritance in the son of Jessæ? to thy tents, O Israel: now see to thine own house, David. So all Israel went to their tents.</p>
-<p lang="en" data-v="17">But the men of Israel, even those who dwelt in the cities of Juda, remained and made Roboam king over them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And king Roboam sent to them Adoniram that was over the tribute; and the children of Israel stoned him with stones, and he died. And king Roboam hasted to mount his chariot, to flee to Jerusalem.</p>
-<p lang="en" data-v="19">So Israel rebelled against the house of David until this day.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-kronieken-11.html">2 Kronieken 11</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And Roboam came to Jerusalem; and he assembled Juda and Benjamin, a hundred and eighty thousand young men fit for war, and he waged war with Israel to recover the kingdom to Roboam.</p>
-<p lang="en" data-v="2">And the word of the Lord came to Samaias the man of God, saying,</p>
-<p lang="en" data-v="3">Speak to Roboam the son of Solomon, and to all Juda and Benjamin, saying,</p>
-<p lang="en" data-v="4">Thus saith the Lord, Ye shall not go up, and ye shall not war against your brethren: return every one to his home; for this thing is of me. And they hearkened to the word of the Lord, and returned from going against Jeroboam.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And Roboam dwelt in Jerusalem, and he built walled cities in Judæa.</p>
-<p lang="en" data-v="6">And he built Bethleem, and Ætan and Thecoe,</p>
-<p lang="en" data-v="7">and Bæthsura, and Sochoth, and Odollam,</p>
-<p lang="en" data-v="8">and Geth, and Marisa, and Ziph,</p>
-<p lang="en" data-v="9">and Adorai, and Lachis, and Azeca,</p>
-<p lang="en" data-v="10">and Saraa, and Ælom, and Chebron, which belongs to Juda and Benjamin, walled cities.</p>
-<p lang="en" data-v="11">And he fortified them with walls, and placed in them captains, and stores of provisions, oil and wine,</p>
-<p lang="en" data-v="12">shields and spears in every several city, and he fortified them very strongly, and he had on his side Juda and Benjamin.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And the priests and the Levites who were in all Israel were gathered to him out of all the coasts.</p>
-<p lang="en" data-v="14">For the Levites left the tents of their possession, and went to Juda to Jerusalem, because Jeroboam and his sons had ejected them so that they should not minister to the Lord.</p>
-<p lang="en" data-v="15">And he made for himself priests of the high places, and for the idols, and for the vanities, and for the calves which Jeroboam made.</p>
-<p lang="en" data-v="16">And he cast out from the tribes of Israel those who set their heart to seek the Lord God of Israel: and they came to Jerusalem, to sacrifice to the Lord God of their fathers.</p>
-<p lang="en" data-v="17">And they strengthened the kingdom of Juda; and Juda strengthened Roboam the son of Solomon for three years, for he walked three years in the ways of David and Solomon.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And Roboam took to himself for a wife Moolath daughter of Jerimuth the son of David, and Abigaia daughter of Heliab the son of Jessæ.</p>
-<p lang="en" data-v="19">And she bore him sons; Jeus, and Samoria, and Zaam.</p>
-<p lang="en" data-v="20">And afterwards he took to himself Maacha the daughter of Abessalom; and she bore him Abia, and Jetthi, and Zeza, and Salemoth.</p>
-<p lang="en" data-v="21">And Roboam loved Maacha the daughter of Abessalom more than all his wives and all his concubines: for he had eighteen wives and sixty concubines; and he begot twenty-eight sons, and sixty daughters.</p>
-<p lang="en" data-v="22">And he made Abia the son of Maacha chief, even a leader among his brethren, for he intended to make him king.</p>
-<p lang="en" data-v="23">And he was exalted beyond all his other sons in all the coasts of Juda and Benjamin, and in the strong cities; and he gave them provisions in great abundance: and he desired many wives.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-kronieken-12.html">2 Kronieken 12</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass when the kingdom of Roboam was established, and when he had grown strong, that he forsook the commandments of the Lord, and all Israel with him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">And it came to pass in the fifth year of the reign of Roboam, Susakim king of Egypt came up against Jerusalem, because they had sinned against the Lord,</p>
-<p lang="en" data-v="3">with twelve hundred chariots, and sixty thousand horse: and there was no number of the multitude that came with him from Egypt; Libyans, Trogodytes, and Ethiopians.</p>
-<p lang="en" data-v="4">And they obtained possession of the strong cities, which were in Juda, and came to Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And Samaias the prophet came to Roboam, and to the princes of Juda that were gathered to Jerusalem for fear of Susakim, and said to them, Thus said the Lord, Ye have left me, and I will leave you in the hand of Susakim.</p>
-<p lang="en" data-v="6">And the elders of Israel and the king were ashamed, and said, The Lord is righteous.</p>
-<p lang="en" data-v="7">And when the Lord saw that they repented, then came the word of the Lord to Samaias, saying, They have repented; I will not destroy them, but I will set them in safety for a little while, and my wrath shall not be poured out on Jerusalem.</p>
-<p lang="en" data-v="8">Nevertheless they shall be servants, and know my service, and the service of the kings of the earth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">So Susakim king of Egypt went up against Jerusalem, and took the treasures that were in the house of the Lord, and the treasures that were in the king&#x27;s house: he took all; and he took the golden shields which Solomon had made.</p>
-<p lang="en" data-v="10">And king Roboam made brazen shields instead of them. And Susakim set over him captains of footmen, as keepers of the gate of the king.</p>
-<p lang="en" data-v="11">And it came to pass, when the king went into the house of the Lord, the guards and the footmen went in, and they that returned to meet the footmen.</p>
-<p lang="en" data-v="12">And when he repented, the anger of the Lord turned from him, and did not destroy him utterly; for there were good things in Juda.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">So king Roboam strengthened himself in Jerusalem, and reigned: and Roboam was forty and one years old when he began to reign, and he reigned seventeen years in Jerusalem, in the city which the Lord chose out of all the tribes of the children of Israel to call his name there: and his mother&#x27;s name was Noomma the Ammanitess.</p>
-<p lang="en" data-v="14">And he did evil, for he directed not his heart to seek the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And the acts of Roboam, the first and the last, behold, are they not written in the book of Samaia the prophet, and Addo the seer, with his achievements.</p>
-<p lang="en" data-v="16">And Roboam made war with Jeroboam all his days. And Roboam died with his fathers, and was buried in the city of David: and Abia his son reigned in his stead.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-299.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-299.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-298.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-300.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 299</h1><p class="pl-eenv"><a class="lzbtn" href="dag-299-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-12&quot;, &quot;Handelingen 12&quot;], [&quot;2-kronieken-10&quot;, &quot;2 Kronieken 10&quot;], [&quot;2-kronieken-11&quot;, &quot;2 Kronieken 11&quot;], [&quot;2-kronieken-12&quot;, &quot;2 Kronieken 12&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-overwinning.html">Lied van de overwinning (Openbaring 11:15, 17–18; 12:10–12)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm88.html">Psalm 88:1–19</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-298.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-300.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

@@ -1,358 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 256</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-255.html">‹ Previous day</a><a href="day-257.html">Next day ›</a><a href="day-256-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 256</h1>
-<section>
-<h2><a href="../lucas-1.html">Lóukas 1</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us,</p>
-<p lang="en" data-v="2">Even as they delivered them unto us, which from the beginning were eyewitnesses, and ministers of the word;</p>
-<p lang="en" data-v="3">It seemed good to me also, having had perfect understanding of all things from the very first, to write unto thee in order, most excellent Theophilus,</p>
-<p lang="en" data-v="4">That thou mightest know the certainty of those things, wherein thou hast been instructed.</p>
-<p lang="en" data-v="5">There was in the days of Herod, the king of Judaea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.</p>
-<p lang="en" data-v="6">And they were both righteous before God, walking in all the commandments and ordinances of the Lord blameless.</p>
-<p lang="en" data-v="7">And they had no child, because that Elisabeth was barren, and they both were now well stricken in years.</p>
-<p lang="en" data-v="8">And it came to pass, that while he executed the priest’s office before God in the order of his course,</p>
-<p lang="en" data-v="9">According to the custom of the priest’s office, his lot was to burn incense when he went into the temple of the Lord.</p>
-<p lang="en" data-v="10">And the whole multitude of the people were praying without at the time of incense.</p>
-<p lang="en" data-v="11">And there appeared unto him an angel of the Lord standing on the right side of the altar of incense.</p>
-<p lang="en" data-v="12">And when Zacharias saw him, he was troubled, and fear fell upon him.</p>
-<p lang="en" data-v="13">But the angel said unto him, Fear not, Zacharias: for thy prayer is heard; and thy wife Elisabeth shall bear thee a son, and thou shalt call his name John.</p>
-<p lang="en" data-v="14">And thou shalt have joy and gladness; and many shall rejoice at his birth.</p>
-<p lang="en" data-v="15">For he shall be great in the sight of the Lord, and shall drink neither wine nor strong drink; and he shall be filled with the Holy Ghost, even from his mother’s womb.</p>
-<p lang="en" data-v="16">And many of the children of Israel shall he turn to the Lord their God.</p>
-<p lang="en" data-v="17">And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord.</p>
-<p lang="en" data-v="18">And Zacharias said unto the angel, Whereby shall I know this? for I am an old man, and my wife well stricken in years.</p>
-<p lang="en" data-v="19">And the angel answering said unto him, I am Gabriel, that stand in the presence of God; and am sent to speak unto thee, and to shew thee these glad tidings.</p>
-<p lang="en" data-v="20">And, behold, thou shalt be dumb, and not able to speak, until the day that these things shall be performed, because thou believest not my words, which shall be fulfilled in their season.</p>
-<p lang="en" data-v="21">And the people waited for Zacharias, and marvelled that he tarried so long in the temple.</p>
-<p lang="en" data-v="22">And when he came out, he could not speak unto them: and they perceived that he had seen a vision in the temple: for he beckoned unto them, and remained speechless.</p>
-<p lang="en" data-v="23">And it came to pass, that, as soon as the days of his ministration were accomplished, he departed to his own house.</p>
-<p lang="en" data-v="24">And after those days his wife Elisabeth conceived, and hid herself five months, saying,</p>
-<p lang="en" data-v="25">Thus hath the Lord dealt with me in the days wherein he looked on me, to take away my reproach among men.</p>
-<p lang="en" data-v="26">And in the sixth month the angel Gabriel was sent from God unto a city of Galilee, named Nazareth,</p>
-<p lang="en" data-v="27">To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin’s name was Mary.</p>
-<p lang="en" data-v="28">And the angel came in unto her, and said, Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women.</p>
-<p lang="en" data-v="29">And when she saw him, she was troubled at his saying, and cast in her mind what manner of salutation this should be.</p>
-<p lang="en" data-v="30">And the angel said unto her, Fear not, Mary: for thou hast found favour with God.</p>
-<p lang="en" data-v="31">And, behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS.</p>
-<p lang="en" data-v="32">He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David:</p>
-<p lang="en" data-v="33">And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.</p>
-<p lang="en" data-v="34">Then said Mary unto the angel, How shall this be, seeing I know not a man?</p>
-<p lang="en" data-v="35">And the angel answered and said unto her, The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God.</p>
-<p lang="en" data-v="36">And, behold, thy cousin Elisabeth, she hath also conceived a son in her old age: and this is the sixth month with her, who was called barren.</p>
-<p lang="en" data-v="37">For with God nothing shall be impossible.</p>
-<p lang="en" data-v="38">And Mary said, Behold the handmaid of the Lord; be it unto me according to thy word. And the angel departed from her.</p>
-<p lang="en" data-v="39">And Mary arose in those days, and went into the hill country with haste, into a city of Juda;</p>
-<p lang="en" data-v="40">And entered into the house of Zacharias, and saluted Elisabeth.</p>
-<p lang="en" data-v="41">And it came to pass, that, when Elisabeth heard the salutation of Mary, the babe leaped in her womb; and Elisabeth was filled with the Holy Ghost:</p>
-<p lang="en" data-v="42">And she spake out with a loud voice, and said, Blessed art thou among women, and blessed is the fruit of thy womb.</p>
-<p lang="en" data-v="43">And whence is this to me, that the mother of my Lord should come to me?</p>
-<p lang="en" data-v="44">For, lo, as soon as the voice of thy salutation sounded in mine ears, the babe leaped in my womb for joy.</p>
-<p lang="en" data-v="45">And blessed is she that believed: for there shall be a performance of those things which were told her from the Lord.</p>
-<p lang="en" data-v="46">And Mary said, My soul doth magnify the Lord,</p>
-<p lang="en" data-v="47">And my spirit hath rejoiced in God my Saviour.</p>
-<p lang="en" data-v="48">For he hath regarded the low estate of his handmaiden: for, behold, from henceforth all generations shall call me blessed.</p>
-<p lang="en" data-v="49">For he that is mighty hath done to me great things; and holy is his name.</p>
-<p lang="en" data-v="50">And his mercy is on them that fear him from generation to generation.</p>
-<p lang="en" data-v="51">He hath shewed strength with his arm; he hath scattered the proud in the imagination of their hearts.</p>
-<p lang="en" data-v="52">He hath put down the mighty from their seats, and exalted them of low degree.</p>
-<p lang="en" data-v="53">He hath filled the hungry with good things; and the rich he hath sent empty away.</p>
-<p lang="en" data-v="54">He hath holpen his servant Israel, in remembrance of his mercy;</p>
-<p lang="en" data-v="55">As he spake to our fathers, to Abraham, and to his seed for ever.</p>
-<p lang="en" data-v="56">And Mary abode with her about three months, and returned to her own house.</p>
-<p lang="en" data-v="57">Now Elisabeth’s full time came that she should be delivered; and she brought forth a son.</p>
-<p lang="en" data-v="58">And her neighbours and her cousins heard how the Lord had shewed great mercy upon her; and they rejoiced with her.</p>
-<p lang="en" data-v="59">And it came to pass, that on the eighth day they came to circumcise the child; and they called him Zacharias, after the name of his father.</p>
-<p lang="en" data-v="60">And his mother answered and said, Not so; but he shall be called John.</p>
-<p lang="en" data-v="61">And they said unto her, There is none of thy kindred that is called by this name.</p>
-<p lang="en" data-v="62">And they made signs to his father, how he would have him called.</p>
-<p lang="en" data-v="63">And he asked for a writing table, and wrote, saying, His name is John. And they marvelled all.</p>
-<p lang="en" data-v="64">And his mouth was opened immediately, and his tongue loosed, and he spake, and praised God.</p>
-<p lang="en" data-v="65">And fear came on all that dwelt round about them: and all these sayings were noised abroad throughout all the hill country of Judaea.</p>
-<p lang="en" data-v="66">And all they that heard them laid them up in their hearts, saying, What manner of child shall this be! And the hand of the Lord was with him.</p>
-<p lang="en" data-v="67">And his father Zacharias was filled with the Holy Ghost, and prophesied, saying,</p>
-<p lang="en" data-v="68">Blessed be the Lord God of Israel; for he hath visited and redeemed his people,</p>
-<p lang="en" data-v="69">And hath raised up an horn of salvation for us in the house of his servant David;</p>
-<p lang="en" data-v="70">As he spake by the mouth of his holy prophets, which have been since the world began:</p>
-<p lang="en" data-v="71">That we should be saved from our enemies, and from the hand of all that hate us;</p>
-<p lang="en" data-v="72">To perform the mercy promised to our fathers, and to remember his holy covenant;</p>
-<p lang="en" data-v="73">The oath which he sware to our father Abraham,</p>
-<p lang="en" data-v="74">That he would grant unto us, that we being delivered out of the hand of our enemies might serve him without fear,</p>
-<p lang="en" data-v="75">In holiness and righteousness before him, all the days of our life.</p>
-<p lang="en" data-v="76">And thou, child, shalt be called the prophet of the Highest: for thou shalt go before the face of the Lord to prepare his ways;</p>
-<p lang="en" data-v="77">To give knowledge of salvation unto his people by the remission of their sins,</p>
-<p lang="en" data-v="78">Through the tender mercy of our God; whereby the dayspring from on high hath visited us,</p>
-<p lang="en" data-v="79">To give light to them that sit in darkness and in the shadow of death, to guide our feet into the way of peace.</p>
-<p lang="en" data-v="80">And the child grew, and waxed strong in spirit, and was in the deserts till the day of his shewing unto Israel.</p>
-</div>
-</section>
-<section>
-<h2><a href="../klaagliederen-3.html">Lamentations 3</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Aleph. I am the man that sees poverty, through the rod of his wrath upon me.</p>
-<p lang="en" data-v="2">He has taken me, and led me away into darkness, and not into light.</p>
-<p lang="en" data-v="3">Nay, against me has he turned his hand all the day.</p>
-<p lang="en" data-v="4">He has made old my flesh and my skin; he has broken my bones.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Beth. He has built against me, and compassed my head, and brought travail upon me.</p>
-<p lang="en" data-v="6">He has set me in dark places, as them that have long been dead.</p>
-<p lang="en" data-v="7">He has builded against me, and I cannot come forth: he has made my brazen chain heavy.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Gimel. Yea, though I cry and shout, he shuts out my prayer.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Daleth. He has built up my ways, he has hedged my paths;</p>
-<p lang="en" data-v="10">he has troubled me, as a she-bear lying in wait: he is to me as a lion in secret places.</p>
-<p lang="en" data-v="11">He pursued me after I departed, and brought me to a stand: he has utterly ruined me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">He. He has bent his bow, and set me as a mark for the arrow.</p>
-<p lang="en" data-v="13">He has caused the arrows of his quiver to enter into my reins.</p>
-<p lang="en" data-v="14">I became a laughing-stock to all my people; and their song all the day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Vau. He has filled me with bitterness, he has drenched me with gall.</p>
-<p lang="en" data-v="16">And he has dashed out my teeth with gravel, he has fed me with ashes.</p>
-<p lang="en" data-v="17">He has also removed my soul from peace: I forgot prosperity.</p>
-<p lang="en" data-v="18">Therefore my success has perished, and my hope from the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">Zain. I remembered by reason of my poverty, and because of persecution my bitterness and gall shall be remembered;</p>
-<p lang="en" data-v="20">and my soul shall meditate with me.</p>
-<p lang="en" data-v="21">This will I lay up in my heart, therefore will I endure.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21a">Heth. It is the mercies of the Lord, that he has not failed me, because his compassions are not exhausted. Pity us, O Lord, early every month: for we are not brought to an end, because his compassions are not exhausted.</p>
-<p lang="en" data-v="21b">They are new every morning: great is thy faithfulness.</p>
-<p lang="en" data-v="21c">The Lord is my portion, says my soul; therefore will I wait for him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">Teth. The Lord is good to them that wait for him: the soul which shall seek him</p>
-<p lang="en" data-v="26">is good, and shall wait for, and quietly expect salvation of the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">Teth. It is good for a man when he bears a yoke in his youth.</p>
-<p lang="en" data-v="28">He will sit alone, and be silent, because he has borne it upon him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">Jod. He will give his cheek to him that smites him: he will be filled full with reproaches.</p>
-<p lang="en" data-v="31">For the Lord will not reject for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">Chaph. For he that has brought down will pity, and that according to the abundance of his mercy.</p>
-<p lang="en" data-v="33">He has not answered in anger from his heart, though he has brought low the children of a man.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">Lamed. To bring down under his feet all the prisoners of the earth,</p>
-<p lang="en" data-v="35">to turn aside the judgment of a man before the face of the Most High,</p>
-<p lang="en" data-v="36">to condemn a man unjustly in his judgment, the Lord has not given commandment.</p>
-<p lang="en" data-v="37">Who has thus spoken, and it has come to pass? the Lord has not commanded it.</p>
-<p lang="en" data-v="38">Out of the mouth of the Most High there shall not come forth evil and good.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">Mem. Why should a living man complain, a man concerning his sin?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">Nun. Our way has been searched out and examined, and we will turn to the Lord.</p>
-<p lang="en" data-v="41">Let us lift up our hearts with our hands to the lofty One in heaven.</p>
-<p lang="en" data-v="42">We have sinned, we have transgressed; and thou hast not pardoned.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">Samech. Thou hast visited us in wrath, and driven us away: thou hast slain, thou hast not pitied.</p>
-<p lang="en" data-v="44">Thou hast veiled thyself with a cloud because of prayer, that I might be blind,</p>
-<p lang="en" data-v="45">and be cast off. Ain. Thou hast set us alone in the midst of the nations.</p>
-<p lang="en" data-v="46">All our enemies have opened their mouth against us.</p>
-<p lang="en" data-v="47">Fear and wrath are come upon us, suspense and destruction.</p>
-<p lang="en" data-v="48">Mine eye shall pour down torrents of water, for the destruction of the daughter of my people.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="49">Phe. Mine eye is drowned with tears, and I will not be silent, so that there shall be no rest,</p>
-<p lang="en" data-v="50">until the Lord look down, and behold from heaven.</p>
-<p lang="en" data-v="51">Mine eye shall prey upon my soul, because of all the daughters of the city.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="52">Tsade. The fowlers chased me as a sparrow, all mine enemies destroyed my life in a pit without cause,</p>
-<p lang="en" data-v="53">and laid a stone upon me.</p>
-<p lang="en" data-v="54">Water flowed over my head: I said, I am cut off.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="55">Koph. I called upon thy name, O Lord, out of the lowest dungeon.</p>
-<p lang="en" data-v="56">Thou heardest my voice: close not thine ears to my supplication.</p>
-<p lang="en" data-v="57">Thou drewest nigh to my help: in the day wherein I called upon thee thou saidst to me, Fear not.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="58">Rechs. O Lord, thou hast pleaded the causes of my soul; thou hast redeemed my life.</p>
-<p lang="en" data-v="59">Thou hast seen, O Lord, my troubles: thou hast judged my cause.</p>
-<p lang="en" data-v="60">Thou hast seen all their vengeance, thou hast looked on all their devices against me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="61">Chsen. Thou hast heard their reproach and all their devices against me;</p>
-<p lang="en" data-v="62">the lips of them that rose up against me, and their plots against me all the day;</p>
-<p lang="en" data-v="63">their sitting down and their rising up: look thou upon their eyes.</p>
-<p lang="en" data-v="64">Thou wilt render them a recompence, O Lord, according to the works of their hands.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="65">Thau. Thou wilt give them as a covering, the grief of my heart.</p>
-<p lang="en" data-v="66">Thou wilt persecute them in anger, and wilt consume them from under the heaven, O Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../klaagliederen-4.html">Lamentations 4</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Aleph. How will the gold be tarnished, and the fine silver changed! the sacred stones have been poured forth at the top of all the streets.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Beth. The precious sons of Zion, who were equalled in value with gold, how are they counted as earthen vessels, the works of the hands of the potter!</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">Gimel. Nay, serpents have drawn out the breasts, they give suck to their young, the daughters of my people are incurably cruel, as an ostrich in a desert.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">Daleth. The tongue of the sucking child cleaves to the roof of its mouth for thirst: the little children ask for bread, and there is none to break it to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">He. They that feed on dainties are desolate in the streets: they that used to be nursed in scarlet have clothed themselves with dung.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Vau. And the iniquity of the daughter of my people has been increased beyond the iniquities of Sodoma, the city that was overthrown very suddenly, and none laboured against her with their hands.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Zain. Her Nazarites were made purer than snow, they were whiter than milk, they were purified as with fire, their polishing was superior to sapphire stone.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Heth. Their countenance is become blacker than smoke; they are not known in the streets: their skin has cleaved to their bones; they are withered, they are become as a stick.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Teth. The slain with the sword were better than they that were slain with hunger: they have departed, pierced through from want of the fruits of the field.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Jod. The hands of tender-hearted women have sodden their own children: they became meat for them in the destruction of the daughter of my people.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">Chaph. The Lord has accomplished his wrath; he has poured out his fierce anger, and has kindled a fire in Sion, and it has devoured her foundations.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">Lamed. The kings of the earth, even all that dwell in the world, believed not that an enemy and oppressor would enter through the gates of Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Mem. For the sins of her prophets, and iniquities of her priests, who shed righteous blood in the midst of her,</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Nun. her watchmen staggered in the streets, they were defiled with blood in their weakness, they touched their raiment with it.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Samech. Depart ye from the unclean ones: call ye them: depart, depart, touch them not: for they are on fire, yea, they stagger: say ye among the nations, They shall no more sojourn there.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Ain. The presence of the Lord was their portion; but he will not again look upon them: they regarded not the person of the priests, they pitied not the prophets.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Phe. While we yet lived our eyes failed, while we looked in vain for our help. Tsade. We looked to a nation that could not save.</p>
-<p lang="en" data-v="18">We have hunted for our little ones, that they should not walk in our streets. Koph. Our time has drawn nigh, our days are fulfilled, our time is come.</p>
-<p lang="en" data-v="19">Our pursuers were swifter than the eagles of the sky, they flew on the mountains, in the wilderness they laid wait for us.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Rechs. The breath of our nostrils, our anointed Lord, was taken in their destructive snares, of whom we said, In his shadow we shall live among the Gentiles.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">Chsen. Rejoice and be glad, O daughter of Idumea, that dwellest in the land: yet the cup of the Lord shall pass through to thee: thou shalt be drunken, and pour forth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">Thau. O daughter of Sion, thine iniquity has come to an end; he shall no more carry thee captive: he has visited thine iniquities, O daughter of Edom; he has discovered thy sins.</p>
-</div>
-</section>
-<section>
-<h2><a href="../klaagliederen-5.html">Lamentations 5</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Remember, O Lord, what has happened to us: behold, and look on our reproach.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Our inheritance has been turned away to aliens, our houses to strangers:</p>
-<p lang="en" data-v="3">we are become orphans, we have no father, our mothers are as widows.</p>
-<p lang="en" data-v="4">We have drunk our water for money; our wood is sold to us for a burden on our neck:</p>
-<p lang="en" data-v="5">we have been persecuted, we have laboured, we have had no rest.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Egypt gave the hand to us, Assur to their own satisfaction.</p>
-<p lang="en" data-v="7">Our fathers sinned, and are not: we have borne their iniquities.</p>
-<p lang="en" data-v="8">Servants have ruled over us: there is none to ransom us out of their hand.</p>
-<p lang="en" data-v="9">We shall bring in our bread with danger of our lives, because of the sword of the wilderness.</p>
-<p lang="en" data-v="10">Our skin is blackened like an oven; they are convulsed, because of the storms of famine.</p>
-<p lang="en" data-v="11">They humbled the women in Sion, the virgins in the cities of Juda.</p>
-<p lang="en" data-v="12">Princes were hanged up by their hands: the elders were not honoured.</p>
-<p lang="en" data-v="13">The chosen men lifted up the voice in weeping, and the youths fainted under the wood.</p>
-<p lang="en" data-v="14">And the elders ceased from the gate, the chosen men ceased from their music.</p>
-<p lang="en" data-v="15">The joy of our heart has ceased; our dance is turned into mourning.</p>
-<p lang="en" data-v="16">The crown has fallen from our head: yea, woe to us! for we have sinned.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">For this has grief come; our heart is sorrowful: for this our eyes are darkened.</p>
-<p lang="en" data-v="18">Over the mountain of Sion, because it is made desolate, foxes have walked therein.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">But thou, O Lord, shalt dwell for ever; thy throne shall endure to generation and generation.</p>
-<p lang="en" data-v="20">Wherefore wilt thou utterly forget us, and abandon us a long time?</p>
-<p lang="en" data-v="21">Turn us, O Lord, to thee, and we shall be turned; and renew our days as before.</p>
-<p lang="en" data-v="22">For thou hast indeed rejected us; thou hast been very wroth against us.</p>
-</div>
-</section>
-<section>
-<h2><a href="../baruch-1.html">Baróuch 1</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And these are the words of the book, which Baruch the son of Nerias, the son of Maasias, the son of Sedecias, the son of Asadias, the son of Chelcias, wrote in Babylon,</p>
-<p lang="en" data-v="2">in the fifth year, and in the seventh day of the month, what time as the Chaldeans took Jerusalem, and burnt it with fire.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And Baruch did read the words of this book in the hearing of Jechonias the son of Joachim king of Juda, and in the ears of all the people that came to hear the book,</p>
-<p lang="en" data-v="4">and in the hearing of the nobles, and of the king&#x27;s sons, and in the hearing of the elders, and of all the people, from the lowest unto the highest, even of all them that dwelt at Babylon by the river Sud.</p>
-<p lang="en" data-v="5">Whereupon they wept, fasted, and prayed before the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">They made also a collection of money according to every man&#x27;s power:</p>
-<p lang="en" data-v="7">and they sent it to Jerusalem unto Joachim the high priest, the son of Chelcias, son of Salom, and to the priests, and to all the people which were found with him at Jerusalem,</p>
-<p lang="en" data-v="8">at the same time when he received the vessels of the house of the Lord, that were carried out of the temple, to return them into the land of Juda, the tenth day of the month Sivan, namely, silver vessels, which Sedecias the son of Josias king of Juda had made,</p>
-<p lang="en" data-v="9">after that Nabuchodonosor king of Babylon had carried away Jechonias, and the princes, and the captives, and the mighty men, and the people of the land, from Jerusalem, and brought them unto Babylon.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And they said, Behold, we have sent you money to buy you burnt offerings, and sin offerings, and incense, and prepare ye manna, and offer upon the altar of the Lord our God;</p>
-<p lang="en" data-v="11">and pray for the life of Nabuchodonosor king of Babylon, and for the life of Balthasar his son, that their days may be upon earth as the days of heaven:</p>
-<p lang="en" data-v="12">and the Lord will give us strength, and lighten our eyes, and we shall live under the shadow of Nabuchodonosor king of Babylon, and under the shadow of Balthasar his son, and we shall serve them many days, and find favour in their sight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Pray for us also unto the Lord our God, for we have sinned against the Lord our God; and unto this day the fury of the Lord and his wrath is not turned from us.</p>
-<p lang="en" data-v="14">And ye shall read this book which we have sent unto you, to make confession in the house of the Lord, upon the feasts and solemn days.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And ye shall say, To the Lord our God belongeth righteousness, but unto us the confusion of faces, as it is come to pass this day, unto them of Juda, and to the inhabitants of Jerusalem,</p>
-<p lang="en" data-v="16">and to our kings, and to our princes, and to our priests, and to our prophets, and to our fathers:</p>
-<p lang="en" data-v="17">for we have sinned before the Lord,</p>
-<p lang="en" data-v="18">and disobeyed him, and have not hearkened unto the voice of the Lord our God, to walk in the commandments that he gave us openly:</p>
-<p lang="en" data-v="19">since the day that the Lord brought our forefathers out of the land of Egypt, unto this present day, we have been disobedient unto the Lord our God, and we have been negligent in not hearing his voice.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Wherefore the evils cleaved unto us, and the curse, which the Lord appointed by Moses his servant at the time that he brought our fathers out of the land of Egypt, to give us a land that floweth with milk and honey, like as it is to see this day.</p>
-<p lang="en" data-v="21">Nevertheless we have not hearkened unto the voice of the Lord our God, according unto all the words of the prophets, whom he sent unto us:</p>
-<p lang="en" data-v="22">but every man followed the imagination of his own wicked heart, to serve strange gods, and to do evil in the sight of the Lord our God.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-256.html" hreflang="nl" lang="nl">NL</a><a href="day-256.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-255.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-257.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 256</h1><p class="pl-eenv"><a class="lzbtn" href="day-256-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;lucas-1&quot;, &quot;Lóukas 1&quot;], [&quot;klaagliederen-3&quot;, &quot;Lamentations 3&quot;], [&quot;klaagliederen-4&quot;, &quot;Lamentations 4&quot;], [&quot;klaagliederen-5&quot;, &quot;Lamentations 5&quot;], [&quot;baruch-1&quot;, &quot;Baróuch 1&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-mariam.html">Ode of Mariám (Lóukas 1:46–55)</a></li>
 <li><a href="../../../en/psalms/psalm55.html">Psalm 55</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-255.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-257.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

@@ -1,261 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 92</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-91.html">‹ Vorige dag</a><a href="dag-93.html">Volgende dag ›</a><a href="dag-92-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 92</h1>
-<section>
-<h2><a href="../lucas-20.html">Lóukas 20</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass, that on one of those days, as he taught the people in the temple, and preached the gospel, the chief priests and the scribes came upon him with the elders,</p>
-<p lang="en" data-v="2">And spake unto him, saying, Tell us, by what authority doest thou these things? or who is he that gave thee this authority?</p>
-<p lang="en" data-v="3">And he answered and said unto them, I will also ask you one thing; and answer me:</p>
-<p lang="en" data-v="4">The baptism of John, was it from heaven, or of men?</p>
-<p lang="en" data-v="5">And they reasoned with themselves, saying, If we shall say, From heaven; he will say, Why then believed ye him not?</p>
-<p lang="en" data-v="6">But and if we say, Of men; all the people will stone us: for they be persuaded that John was a prophet.</p>
-<p lang="en" data-v="7">And they answered, that they could not tell whence it was.</p>
-<p lang="en" data-v="8">And Jesus said unto them, Neither tell I you by what authority I do these things.</p>
-<p lang="en" data-v="9">Then began he to speak to the people this parable; A certain man planted a vineyard, and let it forth to husbandmen, and went into a far country for a long time.</p>
-<p lang="en" data-v="10">And at the season he sent a servant to the husbandmen, that they should give him of the fruit of the vineyard: but the husbandmen beat him, and sent him away empty.</p>
-<p lang="en" data-v="11">And again he sent another servant: and they beat him also, and entreated him shamefully, and sent him away empty.</p>
-<p lang="en" data-v="12">And again he sent a third: and they wounded him also, and cast him out.</p>
-<p lang="en" data-v="13">Then said the lord of the vineyard, What shall I do? I will send my beloved son: it may be they will reverence him when they see him.</p>
-<p lang="en" data-v="14">But when the husbandmen saw him, they reasoned among themselves, saying, This is the heir: come, let us kill him, that the inheritance may be ours.</p>
-<p lang="en" data-v="15">So they cast him out of the vineyard, and killed him. What therefore shall the lord of the vineyard do unto them?</p>
-<p lang="en" data-v="16">He shall come and destroy these husbandmen, and shall give the vineyard to others. And when they heard it, they said, God forbid.</p>
-<p lang="en" data-v="17">And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?</p>
-<p lang="en" data-v="18">Whosoever shall fall upon that stone shall be broken; but on whomsoever it shall fall, it will grind him to powder.</p>
-<p lang="en" data-v="19">And the chief priests and the scribes the same hour sought to lay hands on him; and they feared the people: for they perceived that he had spoken this parable against them.</p>
-<p lang="en" data-v="20">And they watched him, and sent forth spies, which should feign themselves just men, that they might take hold of his words, that so they might deliver him unto the power and authority of the governor.</p>
-<p lang="en" data-v="21">And they asked him, saying, Master, we know that thou sayest and teachest rightly, neither acceptest thou the person of any, but teachest the way of God truly:</p>
-<p lang="en" data-v="22">Is it lawful for us to give tribute unto Caesar, or no?</p>
-<p lang="en" data-v="23">But he perceived their craftiness, and said unto them, Why tempt ye me?</p>
-<p lang="en" data-v="24">Shew me a penny. Whose image and superscription hath it? They answered and said, Caesar’s.</p>
-<p lang="en" data-v="25">And he said unto them, Render therefore unto Caesar the things which be Caesar’s, and unto God the things which be God’s.</p>
-<p lang="en" data-v="26">And they could not take hold of his words before the people: and they marvelled at his answer, and held their peace.</p>
-<p lang="en" data-v="27">Then came to him certain of the Sadducees, which deny that there is any resurrection; and they asked him,</p>
-<p lang="en" data-v="28">Saying, Master, Moses wrote unto us, If any man’s brother die, having a wife, and he die without children, that his brother should take his wife, and raise up seed unto his brother.</p>
-<p lang="en" data-v="29">There were therefore seven brethren: and the first took a wife, and died without children.</p>
-<p lang="en" data-v="30">And the second took her to wife, and he died childless.</p>
-<p lang="en" data-v="31">And the third took her; and in like manner the seven also: and they left no children, and died.</p>
-<p lang="en" data-v="32">Last of all the woman died also.</p>
-<p lang="en" data-v="33">Therefore in the resurrection whose wife of them is she? for seven had her to wife.</p>
-<p lang="en" data-v="34">And Jesus answering said unto them, The children of this world marry, and are given in marriage:</p>
-<p lang="en" data-v="35">But they which shall be accounted worthy to obtain that world, and the resurrection from the dead, neither marry, nor are given in marriage:</p>
-<p lang="en" data-v="36">Neither can they die any more: for they are equal unto the angels; and are the children of God, being the children of the resurrection.</p>
-<p lang="en" data-v="37">Now that the dead are raised, even Moses shewed at the bush, when he calleth the Lord the God of Abraham, and the God of Isaac, and the God of Jacob.</p>
-<p lang="en" data-v="38">For he is not a God of the dead, but of the living: for all live unto him.</p>
-<p lang="en" data-v="39">Then certain of the scribes answering said, Master, thou hast well said.</p>
-<p lang="en" data-v="40">And after that they durst not ask him any question at all.</p>
-<p lang="en" data-v="41">And he said unto them, How say they that Christ is David’s son?</p>
-<p lang="en" data-v="42">And David himself saith in the book of Psalms, The LORD said unto my Lord, Sit thou on my right hand,</p>
-<p lang="en" data-v="43">Till I make thine enemies thy footstool.</p>
-<p lang="en" data-v="44">David therefore calleth him Lord, how is he then his son?</p>
-<p lang="en" data-v="45">Then in the audience of all the people he said unto his disciples,</p>
-<p lang="en" data-v="46">Beware of the scribes, which desire to walk in long robes, and love greetings in the markets, and the highest seats in the synagogues, and the chief rooms at feasts;</p>
-<p lang="en" data-v="47">Which devour widows’ houses, and for a shew make long prayers: the same shall receive greater damnation.</p>
-</div>
-</section>
-<section>
-<h2><a href="../job-37.html">Iób 37</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">At this also my heart is troubled, and moved out of its place.</p>
-<p lang="en" data-v="2">Hear thou a report by the anger of the Lord&#x27;s wrath, and a discourse shall come out of his mouth.</p>
-<p lang="en" data-v="3">His dominion is under the whole heaven, and his light is at the extremities of the earth.</p>
-<p lang="en" data-v="4">After him shall be a cry with a loud voice; he shall thunder with the voice of his excellency, yet he shall not cause men to pass away, for one shall hear his voice.</p>
-<p lang="en" data-v="5">The Mighty One shall thunder wonderfully with his voice: for he has done great things which we knew not;</p>
-<p lang="en" data-v="6">commanding the snow, Be thou upon the earth, and the stormy rain, and the storm of the showers of his might.</p>
-<p lang="en" data-v="7">He seals up the hand of every man, that every man may know his own weakness.</p>
-<p lang="en" data-v="8">And the wild beasts come in under the covert, and rest in their lair.</p>
-<p lang="en" data-v="9">Troubles come on out of the secret chambers, and cold from the mountain-tops.</p>
-<p lang="en" data-v="10">And from the breath of the Mighty One he will send frost; and he guides the water in whatever way he pleases.</p>
-<p lang="en" data-v="11">And if a cloud obscures what is precious to him, his light will disperse the cloud.</p>
-<p lang="en" data-v="12">And he will carry round the encircling clouds by his governance, to perform their works: whatsoever he shall command them,</p>
-<p lang="en" data-v="13">this has been appointed by him on the earth, whether for correction, or for his land, or if he shall find him an object for mercy.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Hearken to this, O Job: stand still, and be admonished of the power of the Lord.</p>
-<p lang="en" data-v="15">We know that God has disposed his works, having made light out of darkness.</p>
-<p lang="en" data-v="16">And he knows the divisions of the clouds, and the signal overthrows of the ungodly.</p>
-<p lang="en" data-v="17">But thy robe is warm, and there is quiet upon the land.</p>
-<p lang="en" data-v="18">Wilt thou establish with him foundations for the ancient heavens? they are strong as a molten mirror.</p>
-<p lang="en" data-v="19">Wherefore teach me, what shall we say to him? and let us cease from saying much.</p>
-<p lang="en" data-v="20">Have I a book or a scribe by me, that I may stand and put man to silence?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">But the light is not visible to all: it shines afar off in the heavens, as that which is from him in the clouds.</p>
-<p lang="en" data-v="22">From the north come the clouds shining like gold: in these great are the glory and honour of the Almighty;</p>
-<p lang="en" data-v="23">and we do not find another his equal in strength: as for him that judges justly, dost thou not think that he listens?</p>
-<p lang="en" data-v="24">Wherefore men shall fear him; and the wise also in heart shall fear him.</p>
-</div>
-</section>
-<section>
-<h2><a href="../job-38.html">Iób 38</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And after Elius had ceased from speaking, the Lord spoke to Job through the whirlwind and clouds, saying,</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Who is this that hides counsel from me, and confines words in his heart, and thinks to conceal them from me?</p>
-<p lang="en" data-v="3">Gird thy loins like a man; and I will ask thee, and do thou answer me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">Where wast thou when I founded the earth? tell me now, if thou hast knowledge,</p>
-<p lang="en" data-v="5">who set the measures of it, if thou knowest? or who stretched a line upon it?</p>
-<p lang="en" data-v="6">On what are its rings fastened? and who is he that laid the corner-stone upon it?</p>
-<p lang="en" data-v="7">When the stars were made, all my angels praised me with a loud voice.</p>
-<p lang="en" data-v="8">And I shut up the sea with gates, when it rushed out, coming forth out of its mother&#x27;s womb.</p>
-<p lang="en" data-v="9">And I made a cloud its clothing, and swathed it in mist.</p>
-<p lang="en" data-v="10">And I set bounds to it, surrounding it with bars and gates.</p>
-<p lang="en" data-v="11">And I said to it, Hitherto shalt thou come, but thou shalt not go beyond, but thy waves shall be confined within thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">Or did I order the morning light in thy time; and did the morning star then first see his appointed place;</p>
-<p lang="en" data-v="13">to lay hold of the extremities of the earth, to cast out the ungodly out of it?</p>
-<p lang="en" data-v="14">Or didst thou take clay of the ground, and form a living creature, and set it with the power of speech upon the earth?</p>
-<p lang="en" data-v="15">And hast thou removed light from the ungodly, and crushed the arm of the proud?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Or hast thou gone to the source of the sea, and walked in the tracks of the deep?</p>
-<p lang="en" data-v="17">And do the gates of death open to thee for fear; and did the porters of hell quake when they saw thee?</p>
-<p lang="en" data-v="18">And hast thou been instructed in the breadth of the whole earth under heaven? tell me now, what is the extent of it?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And in what kind of a land does the light dwell? and of what kind is the place of darkness?</p>
-<p lang="en" data-v="20">If thou couldest bring me to their utmost boundaries, and if also thou knowest their paths;</p>
-<p lang="en" data-v="21">I know then that thou wert born at that time, and the number of thy years is great.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">But hast thou gone to the treasures of snow? and hast thou seen the treasures of hail?</p>
-<p lang="en" data-v="23">And is there a store of them, for thee against the time of thine enemies, for the day of wars and battle?</p>
-<p lang="en" data-v="24">And whence proceeds the frost? or whence is the south wind dispersed over the whole world under heaven?</p>
-<p lang="en" data-v="25">And who prepared a course for the violent rain, and a way for the thunders;</p>
-<p lang="en" data-v="26">to rain upon the land where there is no man, the wilderness, where there is not a man in it; so as to feed the untrodden and uninhabited land,</p>
-<p lang="en" data-v="27">and cause it to send forth a crop of green herbs?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">Who is the rain&#x27;s father? and who has generated the drops of dew?</p>
-<p lang="en" data-v="29">And out of whose womb comes the ice? and who has produced the frost in the sky,</p>
-<p lang="en" data-v="30">which descends like flowing water? who has terrified the face of the ungodly?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">And dost thou understand the band of Pleias, and hast thou opened the barrier of Orion?</p>
-<p lang="en" data-v="32">Or wilt thou reveal Mazuroth in his season, and the evening star with his rays? Wilt thou guide them?</p>
-<p lang="en" data-v="33">And knowest thou the changes of heaven, or the events which take place together under heaven?</p>
-<p lang="en" data-v="34">And wilt thou call a cloud with thy voice, and will it obey thee with a violent shower of much rain?</p>
-<p lang="en" data-v="35">And wilt thou send lightnings, and they shall go? and shall they say to thee, What is thy pleasure?</p>
-<p lang="en" data-v="36">And who has given to women skill in weaving, or knowledge of embroidery?</p>
-<p lang="en" data-v="37">And who is he that numbers the clouds in wisdom, and has bowed the heaven down to the earth?</p>
-<p lang="en" data-v="38">For it is spread out as dusty earth, and I have cemented it as one hewn stone to another.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">And wilt thou hunt a prey for the lions? and satisfy the desires of the serpents?</p>
-<p lang="en" data-v="40">For they fear in their lairs, and lying in wait couch in the woods.</p>
-<p lang="en" data-v="41">And who has prepared food for the raven? for its young ones wander and cry to the Lord, in search of food.</p>
-</div>
-</section>
-<section>
-<h2><a href="../job-39.html">Iób 39</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Say if thou knowest the time of the bringing forth of the wild goats of the rock, and if thou hast marked the calving of the hinds:</p>
-<p lang="en" data-v="2">and if thou hast numbered the full months of their being with young, and if thou hast relieved their pangs:</p>
-<p lang="en" data-v="3">and hast reared their young without fear; and wilt thou loosen their pangs?</p>
-<p lang="en" data-v="4">Their young will break forth; they will be multiplied with offspring: their young will go forth, and will not return to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And who is he that sent forth the wild ass free? and who loosed his bands?</p>
-<p lang="en" data-v="6">whereas I made his habitation the wilderness, and the salt land his coverts.</p>
-<p lang="en" data-v="7">He laughs to scorn the multitude of the city, and hears not the chiding of the tax-gatherer.</p>
-<p lang="en" data-v="8">He will survey the mountains as his pasture, and he seeks after every green thing.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And will the unicorn be willing to serve thee, or to lie down at thy manger?</p>
-<p lang="en" data-v="10">And wilt thou bind his yoke with thongs, or will he plough furrows for thee in the plain?</p>
-<p lang="en" data-v="11">And dost thou trust him, because his strength is great? and wilt thou commit thy works to him?</p>
-<p lang="en" data-v="12">And wilt thou believe that he will return to thee thy seed, and bring it in to thy threshing-floor?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">The peacock has a beautiful wing: if the stork and the ostrich conceive, it is worthy of notice,</p>
-<p lang="en" data-v="14">for the ostrich will leave her eggs in the ground, and warm them on the dust,</p>
-<p lang="en" data-v="15">and has forgotten that the foot will scatter them, and the wild beasts of the field trample them.</p>
-<p lang="en" data-v="16">She has hardened herself against her young ones, as though she bereaved not herself: she labours in vain without fear.</p>
-<p lang="en" data-v="17">For God has withholden wisdom from her, and not given her a portion in understanding.</p>
-<p lang="en" data-v="18">In her season she will lift herself on high; she will scorn the horse and his rider.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">Hast thou invested the horse with strength, and clothed his neck with terror?</p>
-<p lang="en" data-v="20">And hast thou clad him in perfect armour, and made his breast glorious with courage?</p>
-<p lang="en" data-v="21">He paws exulting in the plain, and goes forth in strength into the plain.</p>
-<p lang="en" data-v="22">He laughs to scorn a king as he meets him, and will by no means turn back from the sword.</p>
-<p lang="en" data-v="23">The bow and sword resound against him; and his rage will swallow up the ground:</p>
-<p lang="en" data-v="24">and he will not believe until the trumpet sounds.</p>
-<p lang="en" data-v="25">And when the trumpet sounds, he says, Aha! and afar off he smells the war with prancing and neighing.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And does the hawk remain steady by thy wisdom, having spread out her wings unmoved, looking toward the region of the south?</p>
-<p lang="en" data-v="27">And does the eagle rise at thy command, and the vulture remain sitting over his nest,</p>
-<p lang="en" data-v="28">on a crag of a rock, and in a secret place?</p>
-<p lang="en" data-v="29">Thence he seeks food, his eyes observe from far.</p>
-<p lang="en" data-v="30">And his young ones roll themselves in blood, and wherever the carcases may be, immediately they are found.</p>
-</div>
-</section>
-<section>
-<h2><a href="../job-40.html">Iób 40</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord God answered Job, and said,</p>
-<p lang="en" data-v="2">Will any one pervert judgment with the Mighty One? and he that reproves God, let him return it for answer.</p>
-<p lang="en" data-v="3">And Job answered and said to the Lord,</p>
-<p lang="en" data-v="4">Why do I yet plead? being rebuked even while reproving the Lord: hearing such things, whereas I am nothing: and what shall I answer to these arguments? I will lay my hand upon my mouth.</p>
-<p lang="en" data-v="5">I have spoken once; but I will not do so a second time.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And the Lord yet again answered and spoke to Job out of the cloud, saying,</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Nay, gird up now thy loins like a man; and I will ask thee, and do thou answer me.</p>
-<p lang="en" data-v="8">Do not set aside my judgment: and dost thou think that I have dealt with thee in any other way, than that thou mightest appear to be righteous?</p>
-<p lang="en" data-v="9">Hast thou an arm like the Lord&#x27;s? or dost thou thunder with a voice like his?</p>
-<p lang="en" data-v="10">Assume now a lofty bearing and power; and clothe thyself with glory and honour.</p>
-<p lang="en" data-v="11">And send forth messengers with wrath; and lay low every haughty one.</p>
-<p lang="en" data-v="12">Bring down also the proud man; and consume at once the ungodly.</p>
-<p lang="en" data-v="13">And hide them together in the earth; and fill their faces with shame.</p>
-<p lang="en" data-v="14">Then will I confess that thy right hand can save thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">But now look at the wild beasts with thee; they eat grass like oxen.</p>
-<p lang="en" data-v="16">Behold now, his strength is in his loins, and his force is in the navel of his belly.</p>
-<p lang="en" data-v="17">He sets up his tail like a cypress; and his nerves are wrapped together.</p>
-<p lang="en" data-v="18">His sides are sides of brass; and his backbone is as cast iron.</p>
-<p lang="en" data-v="19">This is the chief of the creation of the Lord; made to be played with by his angels.</p>
-<p lang="en" data-v="20">And when he has gone up to a steep mountain, he causes joy to the quadrupeds in the deep.</p>
-<p lang="en" data-v="21">He lies under trees of every kind, by the papyrus, and reed, and bulrush.</p>
-<p lang="en" data-v="22">And the great trees make a shadow over him with their branches, and so do the bushes of the field.</p>
-<p lang="en" data-v="23">If there should be a flood, he will not perceive it; he trusts that Jordan will rush up into his mouth.</p>
-<p lang="en" data-v="24">Yet one shall take him in his sight; one shall catch him with a cord, and pierce his nose.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">But wilt thou catch the serpent with a hook, and put a halter about his nose?</p>
-<p lang="en" data-v="26">Or wilt thou fasten a ring in his nostril, and bore his lip with a clasp?</p>
-<p lang="en" data-v="27">Will he address thee with a petition? softly, with the voice of a suppliant?</p>
-<p lang="en" data-v="28">And will he make a covenant with thee? and wilt thou take him for a perpetual servant?</p>
-<p lang="en" data-v="29">And wilt thou play with him as with a bird? or bind him as a sparrow for a child?</p>
-<p lang="en" data-v="30">And do the nations feed upon him, and the nations of the Phœnicians share him?</p>
-<p lang="en" data-v="31">And all the ships come together would not be able to bear the mere skin of his tail; neither shall they carry his head in fishing-vessels.</p>
-<p lang="en" data-v="32">But thou shalt lay thy hand upon him once, remembering the war that is waged by his mouth; and let it not be done any more.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-92.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-92.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-91.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-93.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 92</h1><p class="pl-eenv"><a class="lzbtn" href="dag-92-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;lucas-20&quot;, &quot;Lóukas 20&quot;], [&quot;job-37&quot;, &quot;Iób 37&quot;], [&quot;job-38&quot;, &quot;Iób 38&quot;], [&quot;job-39&quot;, &quot;Iób 39&quot;], [&quot;job-40&quot;, &quot;Iób 40&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-zacharias.html">Ode van Zacharías (Lóukas 1:68–79)</a></li>
 <li><a href="../../en/psalms/psalm70.html">Psalm 70</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-91.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-93.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

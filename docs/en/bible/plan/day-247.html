@@ -1,238 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 247</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-246.html">‹ Previous day</a><a href="day-248.html">Next day ›</a><a href="day-247-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 247</h1>
-<section>
-<h2><a href="../romeinen-2.html">Romans 2</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Therefore thou art inexcusable, O man, whosoever thou art that judgest: for wherein thou judgest another, thou condemnest thyself; for thou that judgest doest the same things.</p>
-<p lang="en" data-v="2">But we are sure that the judgment of God is according to truth against them which commit such things.</p>
-<p lang="en" data-v="3">And thinkest thou this, O man, that judgest them which do such things, and doest the same, that thou shalt escape the judgment of God?</p>
-<p lang="en" data-v="4">Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance?</p>
-<p lang="en" data-v="5">But after thy hardness and impenitent heart treasurest up unto thyself wrath against the day of wrath and revelation of the righteous judgment of God;</p>
-<p lang="en" data-v="6">Who will render to every man according to his deeds:</p>
-<p lang="en" data-v="7">To them who by patient continuance in well doing seek for glory and honour and immortality, eternal life:</p>
-<p lang="en" data-v="8">But unto them that are contentious, and do not obey the truth, but obey unrighteousness, indignation and wrath,</p>
-<p lang="en" data-v="9">Tribulation and anguish, upon every soul of man that doeth evil, of the Jew first, and also of the Gentile;</p>
-<p lang="en" data-v="10">But glory, honour, and peace, to every man that worketh good, to the Jew first, and also to the Gentile:</p>
-<p lang="en" data-v="11">For there is no respect of persons with God.</p>
-<p lang="en" data-v="12">For as many as have sinned without law shall also perish without law: and as many as have sinned in the law shall be judged by the law;</p>
-<p lang="en" data-v="13">(For not the hearers of the law are just before God, but the doers of the law shall be justified.</p>
-<p lang="en" data-v="14">For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves:</p>
-<p lang="en" data-v="15">Which shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another;)</p>
-<p lang="en" data-v="16">In the day when God shall judge the secrets of men by Jesus Christ according to my gospel.</p>
-<p lang="en" data-v="17">Behold, thou art called a Jew, and restest in the law, and makest thy boast of God,</p>
-<p lang="en" data-v="18">And knowest his will, and approvest the things that are more excellent, being instructed out of the law;</p>
-<p lang="en" data-v="19">And art confident that thou thyself art a guide of the blind, a light of them which are in darkness,</p>
-<p lang="en" data-v="20">An instructor of the foolish, a teacher of babes, which hast the form of knowledge and of the truth in the law.</p>
-<p lang="en" data-v="21">Thou therefore which teachest another, teachest thou not thyself? thou that preachest a man should not steal, dost thou steal?</p>
-<p lang="en" data-v="22">Thou that sayest a man should not commit adultery, dost thou commit adultery? thou that abhorrest idols, dost thou commit sacrilege?</p>
-<p lang="en" data-v="23">Thou that makest thy boast of the law, through breaking the law dishonourest thou God?</p>
-<p lang="en" data-v="24">For the name of God is blasphemed among the Gentiles through you, as it is written.</p>
-<p lang="en" data-v="25">For circumcision verily profiteth, if thou keep the law: but if thou be a breaker of the law, thy circumcision is made uncircumcision.</p>
-<p lang="en" data-v="26">Therefore if the uncircumcision keep the righteousness of the law, shall not his uncircumcision be counted for circumcision?</p>
-<p lang="en" data-v="27">And shall not uncircumcision which is by nature, if it fulfil the law, judge thee, who by the letter and circumcision dost transgress the law?</p>
-<p lang="en" data-v="28">For he is not a Jew, which is one outwardly; neither is that circumcision, which is outward in the flesh:</p>
-<p lang="en" data-v="29">But he is a Jew, which is one inwardly; and circumcision is that of the heart, in the spirit, and not in the letter; whose praise is not of men, but of God.</p>
-</div>
-</section>
-<section>
-<h2><a href="../romeinen-3.html">Romans 3</a></h2>
-<div class="al">
-<p lang="en" data-v="1">What advantage then hath the Jew? or what profit is there of circumcision?</p>
-<p lang="en" data-v="2">Much every way: chiefly, because that unto them were committed the oracles of God.</p>
-<p lang="en" data-v="3">For what if some did not believe? shall their unbelief make the faith of God without effect?</p>
-<p lang="en" data-v="4">God forbid: yea, let God be true, but every man a liar; as it is written, That thou mightest be justified in thy sayings, and mightest overcome when thou art judged.</p>
-<p lang="en" data-v="5">But if our unrighteousness commend the righteousness of God, what shall we say? Is God unrighteous who taketh vengeance? (I speak as a man)</p>
-<p lang="en" data-v="6">God forbid: for then how shall God judge the world?</p>
-<p lang="en" data-v="7">For if the truth of God hath more abounded through my lie unto his glory; why yet am I also judged as a sinner?</p>
-<p lang="en" data-v="8">And not rather, (as we be slanderously reported, and as some affirm that we say,) Let us do evil, that good may come? whose damnation is just.</p>
-<p lang="en" data-v="9">What then? are we better than they? No, in no wise: for we have before proved both Jews and Gentiles, that they are all under sin;</p>
-<p lang="en" data-v="10">As it is written, There is none righteous, no, not one:</p>
-<p lang="en" data-v="11">There is none that understandeth, there is none that seeketh after God.</p>
-<p lang="en" data-v="12">They are all gone out of the way, they are together become unprofitable; there is none that doeth good, no, not one.</p>
-<p lang="en" data-v="13">Their throat is an open sepulchre; with their tongues they have used deceit; the poison of asps is under their lips:</p>
-<p lang="en" data-v="14">Whose mouth is full of cursing and bitterness:</p>
-<p lang="en" data-v="15">Their feet are swift to shed blood:</p>
-<p lang="en" data-v="16">Destruction and misery are in their ways:</p>
-<p lang="en" data-v="17">And the way of peace have they not known:</p>
-<p lang="en" data-v="18">There is no fear of God before their eyes.</p>
-<p lang="en" data-v="19">Now we know that what things soever the law saith, it saith to them who are under the law: that every mouth may be stopped, and all the world may become guilty before God.</p>
-<p lang="en" data-v="20">Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin.</p>
-<p lang="en" data-v="21">But now the righteousness of God without the law is manifested, being witnessed by the law and the prophets;</p>
-<p lang="en" data-v="22">Even the righteousness of God which is by faith of Jesus Christ unto all and upon all them that believe: for there is no difference:</p>
-<p lang="en" data-v="23">For all have sinned, and come short of the glory of God;</p>
-<p lang="en" data-v="24">Being justified freely by his grace through the redemption that is in Christ Jesus:</p>
-<p lang="en" data-v="25">Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God;</p>
-<p lang="en" data-v="26">To declare, I say, at this time his righteousness: that he might be just, and the justifier of him which believeth in Jesus.</p>
-<p lang="en" data-v="27">Where is boasting then? It is excluded. By what law? of works? Nay: but by the law of faith.</p>
-<p lang="en" data-v="28">Therefore we conclude that a man is justified by faith without the deeds of the law.</p>
-<p lang="en" data-v="29">Is he the God of the Jews only? is he not also of the Gentiles? Yes, of the Gentiles also:</p>
-<p lang="en" data-v="30">Seeing it is one God, which shall justify the circumcision by faith, and uncircumcision through faith.</p>
-<p lang="en" data-v="31">Do we then make void the law through faith? God forbid: yea, we establish the law.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jeremia-29.html">Ieremías 29</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Thus saith the Lord against the Philistines;</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Behold, waters come up from the north, and shall become a sweeping torrent, and it shall sweep away the land, and its fulness; the city, and them that dwell in it: and men shall cry and all that dwell in the land shall howl,</p>
-<p lang="en" data-v="3">at the sound of his rushing, at the sound of his hoofs, and at the rattling of his chariots, at the noise of his wheels: the fathers turned not to their children because of the weakness of their hands,</p>
-<p lang="en" data-v="4">in the day that is coming to destroy all the Philistines: and I will utterly destroy Tyre and Sidon, and all the rest of their allies: for the Lord will destroy the remaining inhabitants of the islands.</p>
-<p lang="en" data-v="5">Baldness is come upon Gaza; Ascalon is cast away, and the remnant of the Enakim.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">How long wilt thou smite, O sword of the Lord? how long will it be ere thou art quiet? return into thy sheath, rest, and be removed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">How shall it be quiet, whereas the Lord has given it a commission against Ascalon, and against the regions on the sea-coast, to awake against the remaining countries!</p>
-</div>
-</section>
-<section>
-<h2><a href="../jeremia-30.html">Ieremías 30</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Concerning Idumea, thus saith the Lord; There is no longer wisdom in Thæman, counsel has perished from the wise ones, their wisdom is gone,</p>
-<p lang="en" data-v="2">their place has been deceived. Dig deep for a dwelling, ye that inhabit Dædam, for he has wrought grievously: I brought trouble upon him in the time at which I visited him.</p>
-<p lang="en" data-v="3">For grape-gatherers are come, who shall not leave thee a remnant; as thieves by night, they shall lay their hand upon thy possessions.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">For I have stripped Esau, I have uncovered their secret places; they shall have no power to hide themselves, they have perished each by the hand of his brother, my neighbour, and it is impossible</p>
-<p lang="en" data-v="5">for thy fatherless one to be left to live, but I shall live, and the widows trust in me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">For thus saith the Lord; They who were not appointed to drink the cup have drunk it; and thou shalt by no means be cleared:</p>
-<p lang="en" data-v="7">for by myself I have sworn, saith the Lord, that thou shalt be in the midst of her an impassable land, and a reproach, and a curse; and all her cities shall be desert for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">I have heard a report from the Lord, and he has sent messengers to the nations, saying, Assemble yourselves, and come against her; rise ye up to war.</p>
-<p lang="en" data-v="9">I have made thee small among the nations, utterly contemptible among men.</p>
-<p lang="en" data-v="10">Thine insolence has risen up against thee, the fierceness of thine heart has burst the holes of the rocks, it has seized upon the strength of a lofty hill; for as an eagle he set his nest on high: thence will I bring thee down.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">And Idumea shall be a desert: every one that passes by shall hiss at it.</p>
-<p lang="en" data-v="12">As Sodom was overthrown and Gomorrha and they that sojourned in her, saith the Lord Almighty, no man shall dwell there, nor shall any son of man inhabit there.</p>
-<p lang="en" data-v="13">Behold, he shall come up as a lion out of the midst of Jordan to the place of Ætham: for I will speedily drive them from it, and do ye set the young men against her: for who is like me? and who will withstand me? and who is this shepherd, who shall confront me?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Therefore hear ye the counsel of the Lord, which he has framed against Idumea; and his device, which he has devised against the inhabitants of Thæman: surely the least of the sheep shall be swept off; surely their dwelling shall be made desolate for them.</p>
-<p lang="en" data-v="15">For at the sound of their fall the earth was scared, and the cry of the sea was not heard.</p>
-<p lang="en" data-v="16">Behold, he shall look upon her as an eagle, and spread forth his wings over her strongholds; and the heart of the mighty men of Idumea shall be in that day as the heart of a woman in her pangs.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Concerning the sons of Ammon thus saith the Lord, Are there no sons in Israel? or have they no one to succeed them? wherefore has Melchol inherited Galaad, and why shall their people dwell in their cities?</p>
-<p lang="en" data-v="18">Therefore, behold, the days come, saith the Lord, when I will cause to be heard in Rabbath a tumult of wars; and they shall become a waste and ruined place, and her altars shall be burned with fire; then shall Israel succeed to his dominion.</p>
-<p lang="en" data-v="19">Howl, O Esebon, for Gai has perished; cry, ye daughters of Rabbath, gird yourselves with sackclothes, and lament; for Melchol shall go into banishment, his priests and his princes together.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Why do ye exult in the plains of the Enakim, thou haughty daughter, that trustest in thy treasures, that sayest, Who shall come in to me?</p>
-<p lang="en" data-v="21">Behold, I will bring terror upon thee, saith the Lord, from all the country round about thee; and ye shall be scattered every one right before him, and there is none to gather you.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Concerning Kedar the Queen of the Palace, whom Nabuchodonosor King of Babylon smote, thus saith the Lord; Arise ye, and go up to Kedar, and fill the sons of Kedem.</p>
-<p lang="en" data-v="24">They shall take their tents and their sheep, they shall take for themselves their garments, and all their baggage and their camels; and summon ye destruction against them from every side.</p>
-<p lang="en" data-v="25">Flee ye, dig very deep for a dwelling-place, ye that dwell in the palace; for the king of Babylon has framed a counsel, and devised a device against you.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">Rise up, and go up against a nation settled and dwelling at ease, who have no doors, nor bolts, nor bars, who dwell alone.</p>
-<p lang="en" data-v="27">And their camels shall be a spoil, and the multitude of their cattle shall be destroyed: and I will scatter them as chaff with every wind, having their hair cut about their foreheads, I will bring on their overthrow from all sides, saith the Lord.</p>
-<p lang="en" data-v="28">And the palace shall be a resting-place for ostriches, and desolate for ever: no man shall abide there, and no son of man shall dwell there.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">Concerning Damascus. Emath is brought to shame, and Arphath: for they have heard an evil report: they are amazed, they are angry, they shall be utterly unable to rest.</p>
-<p lang="en" data-v="30">Damascus is utterly weakened, she is put to flight; trembling has seized upon her.</p>
-<p lang="en" data-v="31">How has she not left my city, they have loved the village?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">Therefore shall the young men fall in thy streets, and all thy warriors shall fall, saith the Lord.</p>
-<p lang="en" data-v="33">And I will kindle a fire in the wall of Damascus, and it shall devour the streets of the son of Ader.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jeremia-31.html">Ieremías 31</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Thus has the Lord said concerning Moab, Woe to Nabau! for it has perished: Cariathaim is taken: Amath and Agath are put to shame.</p>
-<p lang="en" data-v="2">There is no longer any healing for Moab, nor glorying in Esebon: he has devised evils against her: we have cut her off from being a nation, and she shall be completely still: after thee shall go a sword;</p>
-<p lang="en" data-v="3">for there is a voice of men crying out of Oronaim, destruction and great ruin.</p>
-<p lang="en" data-v="4">Moab is ruined, proclaim it to Zogora:</p>
-<p lang="en" data-v="5">for Aloth is filled with weeping: one shall go up weeping by the way of Oronaim; ye have heard a cry of destruction.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Flee ye, and save your lives, and ye shall be as a wild ass in the desert.</p>
-<p lang="en" data-v="7">Since thou hast trusted in thy strong-hold, therefore thou shalt be taken: and Chamos shall go forth into captivity, and his priests, and his princes together.</p>
-<p lang="en" data-v="8">And destruction shall come upon every city, it shall by no means escape; the valley also shall perish, and the plain country shall be completely destroyed, as the Lord has said.</p>
-<p lang="en" data-v="9">Set marks upon Moab, for she shall be touched with a plague-spot, and all her cities shall become desolate; whence shall there be an inhabitant for her?</p>
-<p lang="en" data-v="10">Cursed is the man that does the works of the Lord carelessly, keeping back his sword from blood.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">Moab has been at ease from a child, and trusted in his glory; he has not poured out his liquor from vessel to vessel, and has not gone into banishment, therefore his taste remained in him, and his smell departed not.</p>
-<p lang="en" data-v="12">Therefore, behold, his days come, saith the Lord, when I shall send upon him bad leaders, and they shall lead him astray, and they shall utterly break in pieces his possessions, and shall cut his horns asunder.</p>
-<p lang="en" data-v="13">And Moab shall be ashamed of Chamos, as the house of Israel was ashamed of Bæthel their hope, having trusted in them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">How will ye say, We are strong, and men strong for war?</p>
-<p lang="en" data-v="15">Moab is ruined, even his city, and his choice young men have gone down to slaughter.</p>
-<p lang="en" data-v="16">The day of Moab is near at hand, and his iniquity moves swiftly to vengeance.</p>
-<p lang="en" data-v="17">Shake the head at him, all ye that are round about him; all of you utter his name; say ye, How is the glorious staff broken to pieces, the rod of magnificence!</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">Come down from thy glory, and sit down in a damp place: Dæbon shall be broken, because Moab is destroyed: there has gone up against thee one to ravage thy strong-hold.</p>
-<p lang="en" data-v="19">Stand by the way, and look, thou that dwellest in Arer; and ask him that is fleeing, and him that escapes, and say, What has happened?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Moab is put to shame, because he is broken: howl and cry; proclaim in Arnon, that Moab has perished.</p>
-<p lang="en" data-v="21">And judgment is coming against the land of Misor, upon Chelon, and Rephas, and Mophas,</p>
-<p lang="en" data-v="22">and upon Dæbon, and upon Nabau, and upon the house of Dæthlathaim,</p>
-<p lang="en" data-v="23">and upon Cariathaim, and upon the house of Gæmol, and upon the house of Maon,</p>
-<p lang="en" data-v="24">and upon Carioth, and upon Bosor, and upon all the cities of Moab, far and near.</p>
-<p lang="en" data-v="25">The horn of Moab is broken, and his arm is crushed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">Make ye him drunk; for he has magnified himself against the Lord: and Moab shall clap with his hand, and shall be also himself a laughing-stock.</p>
-<p lang="en" data-v="27">For surely Israel was to thee a laughing-stock, and was found among thy thefts, because thou didst fight against him.</p>
-<p lang="en" data-v="28">The inhabitants of Moab have left the cities, and dwelt in rocks; they have become as doves nestling in rocks, at the mouth of a cave.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">And I have heard of the pride of Moab, he has greatly heightened his pride and his haughtiness, and his heart has been lifted up.</p>
-<p lang="en" data-v="30">But I know his works: is it not enough for him? has he not done thus?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">Therefore howl ye for Moab on all sides; cry out against the shorn men in a gloomy place. I will weep for thee,</p>
-<p lang="en" data-v="32">O vine of Aserema, as with the weeping of Jazer: thy branches are gone over the sea, they reached the cities of Jazer: destruction has come upon thy fruits, and upon thy grape-gatherers.</p>
-<p lang="en" data-v="33">Joy and gladness have been utterly swept off the land of Moab: and though there was wine in thy presses, in the morning they trod it not, neither in the evening did they raise the cry of joy.</p>
-<p lang="en" data-v="34">From the cry of Esebon even to Ætam their cities uttered their voice, from Zogor to Oronaim, and their tidings as a heifer of three years old, for the water also of Nebrin shall be dried up.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35">And I will destroy Moab, saith the Lord, as he comes up to the altar, and burns incense to his gods.</p>
-<p lang="en" data-v="36">Therefore the heart of Moab shall sound as pipes, my heart shall sound as a pipe for the shorn men; forasmuch as what every man has gained has perished from him.</p>
-<p lang="en" data-v="37">They shall all have their heads shaved in every place, and every beard shall be shaved; and all hands shall beat the breasts, and on all loins shall be sackcloth.</p>
-<p lang="en" data-v="38">And on all the housetops of Moab, and in his streets shall be mourning: for I have broken him, saith the Lord, as a vessel, which is useless.</p>
-<p lang="en" data-v="39">How has he changed! how has Moab turned his back! Moab is put to shame, and become a laughing-stock, and an object of anger to all that are round about him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">For thus said the Lord;</p>
-<p lang="en" data-v="41">Carioth is taken, and the strong-holds have been taken together.</p>
-<p lang="en" data-v="42">And Moab shall perish from being a multitude, because he has magnified himself against the Lord.</p>
-<p lang="en" data-v="43">A snare, and fear, and the pit, are upon thee, O inhabitant of Moab.</p>
-<p lang="en" data-v="44">He that flees from the terror shall fall into the pit, and he that comes up out of the pit shall even be taken in the snare: for I will bring these things upon Moab in the year of their visitation.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-247.html" hreflang="nl" lang="nl">NL</a><a href="day-247.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-246.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-248.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 247</h1><p class="pl-eenv"><a class="lzbtn" href="day-247-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;romeinen-2&quot;, &quot;Romans 2&quot;], [&quot;romeinen-3&quot;, &quot;Romans 3&quot;], [&quot;jeremia-29&quot;, &quot;Ieremías 29&quot;], [&quot;jeremia-30&quot;, &quot;Ieremías 30&quot;], [&quot;jeremia-31&quot;, &quot;Ieremías 31&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-pascha.html">Easter anthem (Christ our passover) (1 Corinthians 5:7–8; Romans 6:9–11; 1 Corinthians 15:20–22)</a></li>
 <li><a href="../../../en/psalms/psalm46.html">Psalm 46</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-246.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-248.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

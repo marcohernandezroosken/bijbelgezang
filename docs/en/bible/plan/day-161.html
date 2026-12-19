@@ -1,169 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 161</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-160.html">‹ Previous day</a><a href="day-162.html">Next day ›</a><a href="day-161-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 161</h1>
-<section>
-<h2><a href="../johannes-16.html">Ioánnes 16</a></h2>
-<div class="al">
-<p lang="en" data-v="1">These things have I spoken unto you, that ye should not be offended.</p>
-<p lang="en" data-v="2">They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.</p>
-<p lang="en" data-v="3">And these things will they do unto you, because they have not known the Father, nor me.</p>
-<p lang="en" data-v="4">But these things have I told you, that when the time shall come, ye may remember that I told you of them. And these things I said not unto you at the beginning, because I was with you.</p>
-<p lang="en" data-v="5">But now I go my way to him that sent me; and none of you asketh me, Whither goest thou?</p>
-<p lang="en" data-v="6">But because I have said these things unto you, sorrow hath filled your heart.</p>
-<p lang="en" data-v="7">Nevertheless I tell you the truth; It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart, I will send him unto you.</p>
-<p lang="en" data-v="8">And when he is come, he will reprove the world of sin, and of righteousness, and of judgment:</p>
-<p lang="en" data-v="9">Of sin, because they believe not on me;</p>
-<p lang="en" data-v="10">Of righteousness, because I go to my Father, and ye see me no more;</p>
-<p lang="en" data-v="11">Of judgment, because the prince of this world is judged.</p>
-<p lang="en" data-v="12">I have yet many things to say unto you, but ye cannot bear them now.</p>
-<p lang="en" data-v="13">Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.</p>
-<p lang="en" data-v="14">He shall glorify me: for he shall receive of mine, and shall shew it unto you.</p>
-<p lang="en" data-v="15">All things that the Father hath are mine: therefore said I, that he shall take of mine, and shall shew it unto you.</p>
-<p lang="en" data-v="16">A little while, and ye shall not see me: and again, a little while, and ye shall see me, because I go to the Father.</p>
-<p lang="en" data-v="17">Then said some of his disciples among themselves, What is this that he saith unto us, A little while, and ye shall not see me: and again, a little while, and ye shall see me: and, Because I go to the Father?</p>
-<p lang="en" data-v="18">They said therefore, What is this that he saith, A little while? we cannot tell what he saith.</p>
-<p lang="en" data-v="19">Now Jesus knew that they were desirous to ask him, and said unto them, Do ye enquire among yourselves of that I said, A little while, and ye shall not see me: and again, a little while, and ye shall see me?</p>
-<p lang="en" data-v="20">Verily, verily, I say unto you, That ye shall weep and lament, but the world shall rejoice: and ye shall be sorrowful, but your sorrow shall be turned into joy.</p>
-<p lang="en" data-v="21">A woman when she is in travail hath sorrow, because her hour is come: but as soon as she is delivered of the child, she remembereth no more the anguish, for joy that a man is born into the world.</p>
-<p lang="en" data-v="22">And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you.</p>
-<p lang="en" data-v="23">And in that day ye shall ask me nothing. Verily, verily, I say unto you, Whatsoever ye shall ask the Father in my name, he will give it you.</p>
-<p lang="en" data-v="24">Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.</p>
-<p lang="en" data-v="25">These things have I spoken unto you in proverbs: but the time cometh, when I shall no more speak unto you in proverbs, but I shall shew you plainly of the Father.</p>
-<p lang="en" data-v="26">At that day ye shall ask in my name: and I say not unto you, that I will pray the Father for you:</p>
-<p lang="en" data-v="27">For the Father himself loveth you, because ye have loved me, and have believed that I came out from God.</p>
-<p lang="en" data-v="28">I came forth from the Father, and am come into the world: again, I leave the world, and go to the Father.</p>
-<p lang="en" data-v="29">His disciples said unto him, Lo, now speakest thou plainly, and speakest no proverb.</p>
-<p lang="en" data-v="30">Now are we sure that thou knowest all things, and needest not that any man should ask thee: by this we believe that thou camest forth from God.</p>
-<p lang="en" data-v="31">Jesus answered them, Do ye now believe?</p>
-<p lang="en" data-v="32">Behold, the hour cometh, yea, is now come, that ye shall be scattered, every man to his own, and shall leave me alone: and yet I am not alone, because the Father is with me.</p>
-<p lang="en" data-v="33">These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-koningen-2.html">1 Kings (3 Kingdoms) 2</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And the days of David drew near that he should die: and he addressed his son Solomon, saying, I go the way of all the earth:</p>
-<p lang="en" data-v="2">but be thou strong, and shew thyself a man;</p>
-<p lang="en" data-v="3">and keep the charge of the Lord thy God, to walk in his ways, to keep the commandments and the ordinances and the judgments which are written in the law of Moses; that thou mayest understand what thou shalt do in all things that I command thee:</p>
-<p lang="en" data-v="4">that the Lord may confirm his word which he spoke, saying, If thy children shall take heed to their way to walk before me in truth with all their heart, I promise thee, saying, there shall not fail thee a man on the throne of Israel.</p>
-<p lang="en" data-v="5">Moreover thou knowest all that Joab the son of Saruia did to me, what he did to the two captains of the forces of Israel, to Abenner the son of Ner, and to Amessai the son of Jether, that he slew them, and shed the blood of war in peace, and put innocent blood on his girdle that was about his loins, and on his sandal that was on his foot.</p>
-<p lang="en" data-v="6">Therefore thou shalt deal with him according to thy wisdom, and thou shalt not bring down his grey hairs in peace to the grave.</p>
-<p lang="en" data-v="7">But thou shalt deal kindly with the sons of Berzelli the Galaadite, and they shall be among those that eat at thy table; for thus they drew nigh to me when I fled from the face of thy brother Abessalom.</p>
-<p lang="en" data-v="8">And, behold, there is with thee Semei the son of Gera, a Benjamite of Baurim: and he cursed me with a grievous curse in the day when I went into the camp; and he came down to Jordan to meet me, and I swore to him by the Lord, saying, I will not put thee to death with the sword.</p>
-<p lang="en" data-v="9">But thou shalt by no means hold him guiltless, for thou art a wise man, and wilt know what thou shalt do to him, and shalt bring down his grey hairs with blood to the grave.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And David slept with his fathers, and was buried in the city of David.</p>
-<p lang="en" data-v="11">And the days which David reigned over Israel were forty years; he reigned seven years in Chebron, and thirty-three years in Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And Solomon sat on the throne of his father David, and his kingdom was established greatly.</p>
-<p lang="en" data-v="13">And Adonias the son of Aggith came in to Bersabee the mother of Solomon, and did obeisance to her: and she said, Dost thou enter peaceably? and he said, Peaceably:</p>
-<p lang="en" data-v="14">I have business with thee. And she said to him, Say on.</p>
-<p lang="en" data-v="15">And he said to her, Thou knowest that the kingdom was mine, and all Israel turned their face toward me for a king; but the kingdom was turned from me and became my brother&#x27;s: for it was appointed to him from the Lord.</p>
-<p lang="en" data-v="16">And now I make one request of thee, do not turn away thy face. And Bersabee said to him, Speak on.</p>
-<p lang="en" data-v="17">And he said to her, Speak, I pray thee, to king Solomon, for he will not turn away his face from thee, and let him give me Abisag the Somanite for a wife.</p>
-<p lang="en" data-v="18">And Bersabee said, Well; I will speak for thee to the king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And Bersabee went in to king Solomon to speak to him concerning Adonias; and the king rose up to meet her, and kissed her, and sat on the throne, and a throne was set for the mother of the king, and she sat on his right hand.</p>
-<p lang="en" data-v="20">And she said to him, I ask of thee one little request; turn not away my face from thee. And the king said to her, Ask, my mother, and I will not reject thee.</p>
-<p lang="en" data-v="21">And she said, Let, I pray thee, Abisag the Somanite be given to Adonias thy brother to wife.</p>
-<p lang="en" data-v="22">And king Solomon answered and said to his mother, And why hast thou asked Abisag for Adonias? ask for him the kingdom also; for he is my elder brother, and he has for his companion Abiathar the priest, and Joab the son of Saruia the commander-in-chief.</p>
-<p lang="en" data-v="23">And king Solomon swore by the Lord, saying, God do so to me, and more also, if it be not that Adonias has spoken this word against his own life.</p>
-<p lang="en" data-v="24">And now as the Lord lives who has established me, and set me on the throne of my father David, and he has made me a house, as the Lord spoke, this day shall Adonias be put to death.</p>
-<p lang="en" data-v="25">So king Solomon sent by the hand of Banæas the son of Jodae, and he slew him, and Adonias died in that day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And the king said to Abiathar the priest, Depart thou quickly to Anathoth to thy farm, for thou art worthy of death this day; but I will not slay thee, because thou hast borne the ark of the covenant of the Lord before my father, and because thou wast afflicted in all things wherein my father was afflicted.</p>
-<p lang="en" data-v="27">And Solomon removed Abiathar from being a priest of the Lord, that the word of the Lord might be fulfilled, which he spoke concerning the house of Heli in Selom.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">And the report came to Joab son of Saruia; for Joab had turned after Adonias, and he went not after Solomon: and Joab fled to the tabernacle of the Lord, and caught hold of the horns of the altar.</p>
-<p lang="en" data-v="29">And it was told Solomon, saying, Joab has fled to the tabernacle of the Lord, and lo! he has hold of the horns of the altar. And king Solomon sent to Joab, saying, What ails thee, that thou hast fled to the altar? and Joab said, Because I was afraid of thee, and fled for refuge to the Lord. And Solomon sent Banæas son of Jodae, saying, Go and slay him, and bury him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">And Banæas son of Jodae came to Joab to the tabernacle of the Lord, and said to him, Thus says the king, Come forth. And Joab said, I will not come forth, for I will die here. And Banæas son of Jodae returned and spoke to the king, saying, Thus has Joab spoken, and thus has he answered me.</p>
-<p lang="en" data-v="31">And the king said to him, Go, and do to him as he has spoken, and kill him: and thou shalt bury him, and thou shalt remove this day the blood which he shed without cause, from me and from the house of my father.</p>
-<p lang="en" data-v="32">And the Lord has returned upon his own head the blood of his unrighteousness, inasmuch as he attacked two men more righteous and better than himself, and slew them with the sword, and my father David knew not of their blood, even Abenner the son of Ner the commander-in-chief of Israel, and Amessa the son of Jether the commander-in-chief of Juda.</p>
-<p lang="en" data-v="33">And their blood is returned upon his head, and upon the head of his seed for ever: but to David, and his seed, and his house, and his throne, may there be peace for ever from the Lord.</p>
-<p lang="en" data-v="34">So Banæas son of Jodae went up, and attacked him, and slew him, and buried him in his house in the wilderness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35">And the king appointed Banæas son of Jodae in his place over the host; and the kingdom was established in Jerusalem; and as for Sadoc the priest, the king appointed him to be high priest in the room of Abiathar. And Solomon son of David reigned over Israel and Juda in Jerusalem:</p>
-<p lang="en" data-v="35a">and the Lord gave understanding to Solomon, and very much wisdom, and largeness of heart, as the sand by the sea-shore.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35b">And the wisdom of Solomon abounded exceedingly beyond the wisdom of all the ancients, and beyond all the wise men of Egypt;</p>
-<p lang="en" data-v="35c">and he took the daughter of Pharao, and brought her into the city of David, until he had finished building his own house, and the house of the Lord first, and the wall of Jerusalem round about. In seven years he made and finished them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35d">And Solomon had seventy thousand bearers of burdens, and eighty thousand hewers of stone in the mountain:</p>
-<p lang="en" data-v="35e">and Solomon made the sea, and the bases, and the great lavers, and the pillars, and the fountain of the court, and the brazen sea— and he built the citadel as a defence above it, he made a breach in the wall of the city of David;</p>
-<p lang="en" data-v="35f">thus the daughter of Pharao went up out of the city of David to her house which he built for her. Then he built the citadel;</p>
-<p lang="en" data-v="35g">and Solomon offered up three whole-burnt-offerings in the year, and peace-offerings on the altar which he built to the Lord, and he burnt incense before the Lord, and finished the house.</p>
-<p lang="en" data-v="35h">And these are the chief persons who presided over the works of Solomon; three thousand and six hundred masters of the people that wrought the works.</p>
-<p lang="en" data-v="35i">And he built Assur, and Magdo, and Gazer, and upper Bæthoron, and Ballath:</p>
-<p lang="en" data-v="35k">only after he had built the house of the Lord, and the wall of Jerusalem round about, afterwards he built these cities.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35l">And when David was yet living, he charged Solomon, saying, Behold, there is with thee Semei the son of Gera, of the seed of Benjamin out of Chebron:</p>
-<p lang="en" data-v="35m">he cursed me with a grievous curse in the day when I went into the camp;</p>
-<p lang="en" data-v="35n">and he came down to meet me at Jordan, and I swore to him by the Lord, saying, He shall not be slain with the sword.</p>
-<p lang="en" data-v="35o">But now do not thou hold him guiltless, for thou art a man of understanding, and thou wilt know what thou shalt do to him, and thou shalt bring down his grey hairs with blood to the grave.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="36">And the king called Semei, and said to him, Build thee a house in Jerusalem, and dwell there, and thou shalt not go out thence any whither.</p>
-<p lang="en" data-v="37">And it shall come to pass in the day that thou shalt go forth and cross over the brook Kedron, know assuredly that thou shalt certainly die: thy blood shall be upon thine head. And the king caused him to swear in that day.</p>
-<p lang="en" data-v="38">And Semei said to the king, Good is the word that thou hast spoken, my lord O king: thus will thy servant do. And Semei dwelt in Jerusalem three years.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">And it came to pass after the three years, that two servants of Semei ran away to Anchus son of Maacha king of Geth: and it was told Semei, saying, Behold, thy servants are in Geth.</p>
-<p lang="en" data-v="40">And Semei rose up, and saddled his ass, and went to Geth to Anchus to seek out his servants: and Semei went, and brought his servants out of Geth.</p>
-<p lang="en" data-v="41">And it was told Solomon, saying, Semei is gone out of Jerusalem to Geth, and has brought back his servants.</p>
-<p lang="en" data-v="42">And the king sent and called Semei, and said to him, Did I not adjure thee by the Lord, and testify to thee, saying, In whatsoever day thou shalt go out of Jerusalem, and go to the right or left, know certainly that thou shalt assuredly die?</p>
-<p lang="en" data-v="43">And why hast thou not kept the oath of the Lord, and the commandment which I commanded thee?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="44">And the king said to Semei, Thou knowest all thy mischief which thy heart knows, which thou didst to David my father: and the Lord has recompensed thy mischief on thine own head.</p>
-<p lang="en" data-v="45">And king Solomon is blessed, and the throne of David shall be established before the Lord for ever.</p>
-<p lang="en" data-v="46">And Solomon commanded Banæas the son of Jodae, and he went forth and slew him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46a">And king Solomon was very prudent and wise: and Juda and Israel were very many, as the sand which is by the sea for multitude, eating, and drinking, and rejoicing:</p>
-<p lang="en" data-v="46b">and Solomon was chief in all the kingdoms, and they brought gifts, and served Solomon all the days of his life.</p>
-<p lang="en" data-v="46c">And Solomon began to open the domains of Libanus,</p>
-<p lang="en" data-v="46d">and he built Thermæ in the wilderness.</p>
-<p lang="en" data-v="46e">And this was the daily provision of Solomon, thirty measures of fine flour, and sixty measures of ground meal, ten choice calves, and twenty oxen from the pastures, and a hundred sheep, besides stags, and does, and choice fed birds.</p>
-<p lang="en" data-v="46f">For he ruled in all the country on this side the river, from Raphi unto Gaza, over all the kings on this side the river:</p>
-<p lang="en" data-v="46g">and he was at peace on all sides round about; and Juda and Israel dwelt safely, every one under his vine and under his fig tree, eating and drinking, and feasting, from Dan even to Bersabee, all the days of Solomon.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46h">And these were the princes of Solomon; Azariu son of Sadoc the priest, and Orniu son of Nathan chief of the officers, and he went to his house; and Suba the scribe, and Basa son of Achithalam recorder, and Abi son of Joab commander-in-chief, and Achire son of Edrai was over the levies, and Banæas son of Jodae over the household and over the brickwork, and Cachur the son of Nathan was counsellor.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46i">And Solomon had forty thousand brood mares for his chariots, and twelve thousand horses.</p>
-<p lang="en" data-v="46k">And he reigned over all the kings from the river and to the land of the Philistines, and to the borders of Egypt:</p>
-<p lang="en" data-v="46l">so Solomon the son of David reigned over Israel and Juda in Jerusalem.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-161.html" hreflang="nl" lang="nl">NL</a><a href="day-161.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-160.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-162.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 161</h1><p class="pl-eenv"><a class="lzbtn" href="day-161-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-16&quot;, &quot;Ioánnes 16&quot;], [&quot;1-koningen-2&quot;, &quot;1 Kings (3 Kingdoms) 2&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-timotheos.html">Confessions from Timótheos (1 Timótheos 1:15–17; 2:5–6; 3:16; 6:15–16; 2 Timótheos 2:11–13)</a></li>
 <li><a href="../../../en/psalms/psalm125.html">Psalm 125</a></li>
 <li><a href="../../../en/psalms/psalm126.html">Psalm 126</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-160.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-162.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

@@ -1,237 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 365</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-364.html">‹ Previous day</a><a href="day-1.html">Next day ›</a><a href="day-365-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 365</h1>
-<section>
-<h2><a href="../openbaring-21.html">Revelation 21</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.</p>
-<p lang="en" data-v="2">And I John saw the holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband.</p>
-<p lang="en" data-v="3">And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God.</p>
-<p lang="en" data-v="4">And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.</p>
-<p lang="en" data-v="5">And he that sat upon the throne said, Behold, I make all things new. And he said unto me, Write: for these words are true and faithful.</p>
-<p lang="en" data-v="6">And he said unto me, It is done. I am Alpha and Omega, the beginning and the end. I will give unto him that is athirst of the fountain of the water of life freely.</p>
-<p lang="en" data-v="7">He that overcometh shall inherit all things; and I will be his God, and he shall be my son.</p>
-<p lang="en" data-v="8">But the fearful, and unbelieving, and the abominable, and murderers, and whoremongers, and sorcerers, and idolaters, and all liars, shall have their part in the lake which burneth with fire and brimstone: which is the second death.</p>
-<p lang="en" data-v="9">And there came unto me one of the seven angels which had the seven vials full of the seven last plagues, and talked with me, saying, Come hither, I will shew thee the bride, the Lamb’s wife.</p>
-<p lang="en" data-v="10">And he carried me away in the spirit to a great and high mountain, and shewed me that great city, the holy Jerusalem, descending out of heaven from God,</p>
-<p lang="en" data-v="11">Having the glory of God: and her light was like unto a stone most precious, even like a jasper stone, clear as crystal;</p>
-<p lang="en" data-v="12">And had a wall great and high, and had twelve gates, and at the gates twelve angels, and names written thereon, which are the names of the twelve tribes of the children of Israel:</p>
-<p lang="en" data-v="13">On the east three gates; on the north three gates; on the south three gates; and on the west three gates.</p>
-<p lang="en" data-v="14">And the wall of the city had twelve foundations, and in them the names of the twelve apostles of the Lamb.</p>
-<p lang="en" data-v="15">And he that talked with me had a golden reed to measure the city, and the gates thereof, and the wall thereof.</p>
-<p lang="en" data-v="16">And the city lieth foursquare, and the length is as large as the breadth: and he measured the city with the reed, twelve thousand furlongs. The length and the breadth and the height of it are equal.</p>
-<p lang="en" data-v="17">And he measured the wall thereof, an hundred and forty and four cubits, according to the measure of a man, that is, of the angel.</p>
-<p lang="en" data-v="18">And the building of the wall of it was of jasper: and the city was pure gold, like unto clear glass.</p>
-<p lang="en" data-v="19">And the foundations of the wall of the city were garnished with all manner of precious stones. The first foundation was jasper; the second, sapphire; the third, a chalcedony; the fourth, an emerald;</p>
-<p lang="en" data-v="20">The fifth, sardonyx; the sixth, sardius; the seventh, chrysolyte; the eighth, beryl; the ninth, a topaz; the tenth, a chrysoprasus; the eleventh, a jacinth; the twelfth, an amethyst.</p>
-<p lang="en" data-v="21">And the twelve gates were twelve pearls: every several gate was of one pearl: and the street of the city was pure gold, as it were transparent glass.</p>
-<p lang="en" data-v="22">And I saw no temple therein: for the Lord God Almighty and the Lamb are the temple of it.</p>
-<p lang="en" data-v="23">And the city had no need of the sun, neither of the moon, to shine in it: for the glory of God did lighten it, and the Lamb is the light thereof.</p>
-<p lang="en" data-v="24">And the nations of them which are saved shall walk in the light of it: and the kings of the earth do bring their glory and honour into it.</p>
-<p lang="en" data-v="25">And the gates of it shall not be shut at all by day: for there shall be no night there.</p>
-<p lang="en" data-v="26">And they shall bring the glory and honour of the nations into it.</p>
-<p lang="en" data-v="27">And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life.</p>
-</div>
-</section>
-<section>
-<h2><a href="../openbaring-22.html">Revelation 22</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.</p>
-<p lang="en" data-v="2">In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations.</p>
-<p lang="en" data-v="3">And there shall be no more curse: but the throne of God and of the Lamb shall be in it; and his servants shall serve him:</p>
-<p lang="en" data-v="4">And they shall see his face; and his name shall be in their foreheads.</p>
-<p lang="en" data-v="5">And there shall be no night there; and they need no candle, neither light of the sun; for the Lord God giveth them light: and they shall reign for ever and ever.</p>
-<p lang="en" data-v="6">And he said unto me, These sayings are faithful and true: and the Lord God of the holy prophets sent his angel to shew unto his servants the things which must shortly be done.</p>
-<p lang="en" data-v="7">Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book.</p>
-<p lang="en" data-v="8">And I John saw these things, and heard them. And when I had heard and seen, I fell down to worship before the feet of the angel which shewed me these things.</p>
-<p lang="en" data-v="9">Then saith he unto me, See thou do it not: for I am thy fellowservant, and of thy brethren the prophets, and of them which keep the sayings of this book: worship God.</p>
-<p lang="en" data-v="10">And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand.</p>
-<p lang="en" data-v="11">He that is unjust, let him be unjust still: and he which is filthy, let him be filthy still: and he that is righteous, let him be righteous still: and he that is holy, let him be holy still.</p>
-<p lang="en" data-v="12">And, behold, I come quickly; and my reward is with me, to give every man according as his work shall be.</p>
-<p lang="en" data-v="13">I am Alpha and Omega, the beginning and the end, the first and the last.</p>
-<p lang="en" data-v="14">Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.</p>
-<p lang="en" data-v="15">For without are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whosoever loveth and maketh a lie.</p>
-<p lang="en" data-v="16">I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star.</p>
-<p lang="en" data-v="17">And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely.</p>
-<p lang="en" data-v="18">For I testify unto every man that heareth the words of the prophecy of this book, If any man shall add unto these things, God shall add unto him the plagues that are written in this book:</p>
-<p lang="en" data-v="19">And if any man shall take away from the words of the book of this prophecy, God shall take away his part out of the book of life, and out of the holy city, and from the things which are written in this book.</p>
-<p lang="en" data-v="20">He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.</p>
-<p lang="en" data-v="21">The grace of our Lord Jesus Christ be with you all. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-makkabeeen-14.html">2 Maccabees 14</a></h2>
-<div class="al">
-<p lang="en" data-v="1">After three years was Judas informed, that Demetrius the son of Seleucus, having entered by the haven of Tripolis with a great power and navy,</p>
-<p lang="en" data-v="2">had taken the country, and killed Antiochus, and Lysias his protector.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">Now one Alcimus, who had been high priest, and had defiled himself wilfully in the times of their mingling with the Gentiles, seeing that by no means he could save himself, nor have any more access to the holy altar,</p>
-<p lang="en" data-v="4">came to king Demetrius in the hundred and one and fiftieth year, presenting unto him a crown of gold, and a palm, and also of the boughs which were used solemnly in the temple: and so that day he held his peace.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Howbeit, having gotten opportunity to further his foolish enterprise, and being called into council by Demetrius, and asked how the Jews stood affected, and what they intended, he answered thereunto:</p>
-<p lang="en" data-v="6">Those of the Jews that be called Assideans, whose captain is Judas Maccabeus, nourish war, and are seditious, and will not let the realm be in peace.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Therefore I, being deprived of mine ancestors&#x27; honour, I mean the high priesthood, am now come hither:</p>
-<p lang="en" data-v="8">first, verily for the unfeigned care I have of things pertaining to the king; and secondly, even for that I intend the good of mine own citizens: for all our nation is in no small misery through the unadvised dealing of them aforesaid.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Wherefore, O king, seeing thou knowest all these things, be careful for the country, and our nation, which is pressed on every side, according to the clemency that thou readily shewest unto all.</p>
-<p lang="en" data-v="10">For as long as Judas liveth, it is not possible that the state should be quiet.</p>
-<p lang="en" data-v="11">This was no sooner spoken of him, but others of the king&#x27;s friends, being maliciously set against Judas, did more incense Demetrius.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And forthwith calling Nicanor, who had been master of the elephants, and making him governor over Judea, he sent him forth,</p>
-<p lang="en" data-v="13">commanding him to slay Judas, and to scatter them that were with him, and to make Alcimus high priest of the great temple.</p>
-<p lang="en" data-v="14">Then the heathen, that had fled out of Judea from Judas, came to Nicanor by flocks, thinking the harm and calamities of the Jews to be their welfare.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Now when the Jews heard of Nicanor&#x27;s coming, and that the heathen were up against them, they cast earth upon their heads, and made supplication to him that had established his people for ever, and who always helpeth his portion with manifestation of his presence.</p>
-<p lang="en" data-v="16">So at the commandment of the captain they removed straightways from thence, and came near unto them at the town of Dessau.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Now Simon, Judas&#x27; brother, had joined battle with Nicanor, but was somewhat discomfited through the sudden silence of his enemies.</p>
-<p lang="en" data-v="18">Nevertheless Nicanor, hearing of the manliness of them that were with Judas, and the courageousness that they had to fight for their country, durst not try the matter by the sword.</p>
-<p lang="en" data-v="19">Wherefore he sent Posidonius, and Theodotus, and Mattathias, to make peace.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">So when they had taken long advisement thereupon, and the captain had made the multitude acquainted therewith, and it appeared that they were all of one mind, they consented to the covenants,</p>
-<p lang="en" data-v="21">and appointed a day to meet in together by themselves: and when the day came, and stools were set for either of them,</p>
-<p lang="en" data-v="22">Judas placed armed men ready in convenient places, lest some treachery should be suddenly practised by the enemies: so they made a peaceable conference.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Now Nicanor abode in Jerusalem, and did no hurt, but sent away the people that came flocking unto him.</p>
-<p lang="en" data-v="24">And he would not willingly have Judas out of his sight: for he loved the man from his heart.</p>
-<p lang="en" data-v="25">He prayed him also to take a wife, and to beget children: so he married, was quiet, and took part of this life.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">But Alcimus, perceiving the love that was betwixt them, and considering the covenants that were made, came to Demetrius, and told him that Nicanor was not well affected toward the state: for that he had ordained Judas, a traitor to his realm, to be the king&#x27;s successor.</p>
-<p lang="en" data-v="27">Then the king being in a rage, and provoked with the accusations of the most wicked man, wrote to Nicanor, signifying that he was much displeased with the covenants, and commanding him that he should send Maccabeus prisoner in all haste unto Antioch.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">When this came to Nicanor&#x27;s hearing, he was much confounded in himself, and took it grievously that he should make void the articles which were agreed upon, the man being in no fault.</p>
-<p lang="en" data-v="29">But because there was no dealing against the king, he watched his time to accomplish this thing by policy.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">Notwithstanding, when Maccabeus saw that Nicanor began to be churlish unto him, and that he entreated him more roughly than he was wont, perceiving that such sour behaviour came not of good, he gathered together not a few of his men, and withdrew himself from Nicanor.</p>
-<p lang="en" data-v="31">But the other, knowing that he was notably prevented by Judas&#x27; policy, came into the great and holy temple, and commanded the priests, that were offering their usual sacrifices, to deliver him the man.</p>
-<p lang="en" data-v="32">And when they sware that they could not tell where the man was whom he sought,</p>
-<p lang="en" data-v="33">he stretched out his right hand toward the temple, and made an oath in this manner: If ye will not deliver me Judas as a prisoner, I will lay this temple of God even with the ground, and I will break down the altar, and erect a notable temple unto Bacchus.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">After these words, he departed. Then the priests lifted up their hands toward heaven, and besought him that was ever a defender of their nation, saying in this manner;</p>
-<p lang="en" data-v="35">Thou, O Lord of all things, who hast need of nothing, wast pleased that the temple of thine habitation should be among us:</p>
-<p lang="en" data-v="36">therefore now, O holy Lord of all holiness, keep this house ever undefiled, which lately was cleansed, and stop every unrighteous mouth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="37">Now was there accused unto Nicanor one Razis, one of the elders of Jerusalem, a lover of his countrymen, and a man of very good report, who for his kindness was called a father of the Jews.</p>
-<p lang="en" data-v="38">For in the former times, when they mingled not themselves with the Gentiles, he had been accused of Judaism, and did boldly jeopard his body and life with all vehemency for the religion of the Jews.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">So Nicanor, willing to declare the hate that he bare unto the Jews, sent above five hundred men of war to take him:</p>
-<p lang="en" data-v="40">for he thought by taking him to do the Jews much hurt.</p>
-<p lang="en" data-v="41">Now when the multitude would have taken the tower, and violently broken into the outer door, and bade that fire should be brought to burn it, he being ready to be taken on every side fell upon his sword;</p>
-<p lang="en" data-v="42">choosing rather to die manfully, than to come into the hands of the wicked, to be abused otherwise than beseemed his noble birth:</p>
-<p lang="en" data-v="43">but missing his stroke through haste, the multitude also rushing within the doors, he ran boldly up to the wall, and cast himself down manfully among the thickest of them.</p>
-<p lang="en" data-v="44">But they quickly giving back, and a space being made, he fell down into the midst of the void place.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="45">Nevertheless, while there was yet breath within him, being inflamed with anger, he rose up; and though his blood gushed out like spouts of water, and his wounds were grievous, yet he ran through the midst of the throng; and standing upon a steep rock,</p>
-<p lang="en" data-v="46">when as his blood was now quite gone, he plucked out his bowels, and taking them in both his hands, he cast them upon the throng, and calling upon the Lord of life and spirit to restore him those again, he thus died.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-makkabeeen-15.html">2 Maccabees 15</a></h2>
-<div class="al">
-<p lang="en" data-v="1">But Nicanor, hearing that Judas and his company were in the strong places about Samaria, resolved without any danger to set upon them on the sabbath day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Nevertheless the Jews that were compelled to go with him said, O destroy not so cruelly and barbarously, but give honour to that day, which he, that seeth all things, hath honoured with holiness above other days.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">Then the most ungracious wretch demanded, if there were a Mighty one in heaven, that had commanded the sabbath day to be kept.</p>
-<p lang="en" data-v="4">And when they said, There is in heaven a living Lord, and mighty, who commanded the seventh day to be kept:</p>
-<p lang="en" data-v="5">then said the other, And I also am mighty upon earth, and I command to take arms, and to do the king&#x27;s business. Yet he obtained not to have his wicked will done.</p>
-<p lang="en" data-v="6">So Nicanor in exceeding pride and haughtiness determined to set up a public monument of his victory over Judas and them that were with him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">But Maccabeus had ever sure confidence that the Lord would help him:</p>
-<p lang="en" data-v="8">wherefore he exhorted his people not to fear the coming of the heathen against them, but to remember the help which in former times they had received from heaven, and now to expect the victory and aid, which should come unto them from the Almighty.</p>
-<p lang="en" data-v="9">And so comforting them out of the law and the prophets, and withal putting them in mind of the battles that they won afore, he made them more cheerful.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And when he had stirred up their minds, he gave them their charge, shewing them therewithal the falsehood of the heathen, and the breach of oaths.</p>
-<p lang="en" data-v="11">Thus he armed every one of them, not so much with defence of shields and spears, as with comfortable and good words: and beside that, he told them a dream worthy to be believed, as if it had been so indeed, which did not a little rejoice them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And this was his vision: That Onias, who had been high priest, a virtuous and a good man, reverend in conversation, gentle in condition, well spoken also, and exercised from a child in all points of virtue, holding up his hands prayed for the whole body of the Jews.</p>
-<p lang="en" data-v="13">This done, in like manner there appeared a man with gray hairs, and exceeding glorious, who was of a wonderful and excellent majesty.</p>
-<p lang="en" data-v="14">Then Onias answered, saying, This is a lover of the brethren, who prayeth much for the people, and for the holy city, to wit, Jeremias the prophet of God.</p>
-<p lang="en" data-v="15">Whereupon Jeremias holding forth his right hand gave to Judas a sword of gold, and in giving it spake thus,</p>
-<p lang="en" data-v="16">Take this holy sword, a gift from God, with the which thou shalt wound the adversaries.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Thus being well comforted by the words of Judas, which were very good, and able to stir them up to valour, and to encourage the hearts of the young men, they determined not to pitch camp, but courageously to set upon them, and manfully to try the matter by conflict, because the city and the sanctuary and the temple were in danger.</p>
-<p lang="en" data-v="18">For the care that they took for their wives, and their children, their brethren, and kinsfolks, was in least account with them: but the greatest and principal fear was for the holy temple.</p>
-<p lang="en" data-v="19">Also they that were in the city took not the least care, being troubled for the conflict abroad.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And now, when as all looked what should be the trial, and the enemies were already come near, and the army was set in array, and the beasts conveniently placed, and the horsemen set in wings,</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">Maccabeus seeing the coming of the multitude, and the divers preparations of armour, and the fierceness of the beasts, stretched out his hands toward heaven, and called upon the Lord that worketh wonders, knowing that victory cometh not by arms, but even as it seemeth good to him, he giveth it to such as are worthy:</p>
-<p lang="en" data-v="22">therefore in his prayer he said after this manner: O Lord, thou didst send thine angel in the time of Ezekias king of Judea, and didst slay in the host of Sennacherib an hundred fourscore and five thousand:</p>
-<p lang="en" data-v="23">wherefore now also, O Lord of heaven, send a good angel before us for a fear and dread unto them;</p>
-<p lang="en" data-v="24">and through the might of thine arm let those be stricken with terror, that come against thy holy people to blaspheme. And he ended thus.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">Then Nicanor and they that were with him came forward with trumpets and songs.</p>
-<p lang="en" data-v="26">But Judas and his company encountered the enemies with invocation and prayer.</p>
-<p lang="en" data-v="27">So that fighting with their hands, and praying unto God with their hearts, they slew no less than thirty and five thousand men: for through the appearance of God they were greatly cheered.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">Now when the battle was done, returning again with joy, they knew that Nicanor lay dead in his harness.</p>
-<p lang="en" data-v="29">Then they made a great shout and a noise, praising the Almighty in their own language.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">And Judas, who was ever the chief defender of the citizens both in body and mind, and who continued his love toward his countrymen all his life, commanded to strike off Nicanor&#x27;s head, and his hand with his shoulder, and bring them to Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">So when he was there, and had called them of his nation together, and set the priests before the altar, he sent for them that were of the tower,</p>
-<p lang="en" data-v="32">and shewed them vile Nicanor&#x27;s head, and the hand of that blasphemer, which with proud brags he had stretched out against the holy temple of the Almighty.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">And when he had cut out the tongue of that ungodly Nicanor, he commanded that they should give it by pieces unto the fowls, and hang up the reward of his madness before the temple.</p>
-<p lang="en" data-v="34">So every man praised toward the heaven the glorious Lord, saying, Blessed be he that hath kept his own place undefiled.</p>
-<p lang="en" data-v="35">He hanged also Nicanor&#x27;s head upon the tower, an evident and manifest sign unto all of the help of the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="36">And they ordained all with a common decree in no case to let that day pass without solemnity, but to celebrate the thirteenth day of the twelfth month, which in the Syrian tongue is called Adar, the day before Mardocheus&#x27; day.</p>
-<p lang="en" data-v="37">Thus went it with Nicanor: and from that time forth the Hebrews had the city in their power. And here will I make an end.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="38">And if I have done well, and as is fitting the story, it is that which I desired: but if slenderly and meanly, it is that which I could attain unto.</p>
-<p lang="en" data-v="39">For as it is hurtful to drink wine or water alone; and as wine mingled with water is pleasant, and delighteth the taste: even so speech finely framed delighteth the ears of them that read the story. And here shall be an end.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-365.html" hreflang="nl" lang="nl">NL</a><a href="day-365.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-364.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-1.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 365</h1><p class="pl-eenv"><a class="lzbtn" href="day-365-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;openbaring-21&quot;, &quot;Revelation 21&quot;], [&quot;openbaring-22&quot;, &quot;Revelation 22&quot;], [&quot;2-makkabeeen-14&quot;, &quot;2 Maccabees 14&quot;], [&quot;2-makkabeeen-15&quot;, &quot;2 Maccabees 15&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/zaligsprekingen.html">The Beatitudes (Matthaíos 5:3–12)</a></li>
 <li><a href="../../../en/psalms/psalm151.html">Psalm 151</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-364.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-1.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

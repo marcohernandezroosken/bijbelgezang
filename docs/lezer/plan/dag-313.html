@@ -1,256 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 313</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-312.html">‹ Vorige dag</a><a href="dag-314.html">Volgende dag ›</a><a href="dag-313-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 313</h1>
-<section>
-<h2><a href="../handelingen-28.html">Handelingen 28</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And when they were escaped, then they knew that the island was called Melita.</p>
-<p lang="en" data-v="2">And the barbarous people shewed us no little kindness: for they kindled a fire, and received us every one, because of the present rain, and because of the cold.</p>
-<p lang="en" data-v="3">And when Paul had gathered a bundle of sticks, and laid them on the fire, there came a viper out of the heat, and fastened on his hand.</p>
-<p lang="en" data-v="4">And when the barbarians saw the venomous beast hang on his hand, they said among themselves, No doubt this man is a murderer, whom, though he hath escaped the sea, yet vengeance suffereth not to live.</p>
-<p lang="en" data-v="5">And he shook off the beast into the fire, and felt no harm.</p>
-<p lang="en" data-v="6">Howbeit they looked when he should have swollen, or fallen down dead suddenly: but after they had looked a great while, and saw no harm come to him, they changed their minds, and said that he was a god.</p>
-<p lang="en" data-v="7">In the same quarters were possessions of the chief man of the island, whose name was Publius; who received us, and lodged us three days courteously.</p>
-<p lang="en" data-v="8">And it came to pass, that the father of Publius lay sick of a fever and of a bloody flux: to whom Paul entered in, and prayed, and laid his hands on him, and healed him.</p>
-<p lang="en" data-v="9">So when this was done, others also, which had diseases in the island, came, and were healed:</p>
-<p lang="en" data-v="10">Who also honoured us with many honours; and when we departed, they laded us with such things as were necessary.</p>
-<p lang="en" data-v="11">And after three months we departed in a ship of Alexandria, which had wintered in the isle, whose sign was Castor and Pollux.</p>
-<p lang="en" data-v="12">And landing at Syracuse, we tarried there three days.</p>
-<p lang="en" data-v="13">And from thence we fetched a compass, and came to Rhegium: and after one day the south wind blew, and we came the next day to Puteoli:</p>
-<p lang="en" data-v="14">Where we found brethren, and were desired to tarry with them seven days: and so we went toward Rome.</p>
-<p lang="en" data-v="15">And from thence, when the brethren heard of us, they came to meet us as far as Appii forum, and The three taverns: whom when Paul saw, he thanked God, and took courage.</p>
-<p lang="en" data-v="16">And when we came to Rome, the centurion delivered the prisoners to the captain of the guard: but Paul was suffered to dwell by himself with a soldier that kept him.</p>
-<p lang="en" data-v="17">And it came to pass, that after three days Paul called the chief of the Jews together: and when they were come together, he said unto them, Men and brethren, though I have committed nothing against the people, or customs of our fathers, yet was I delivered prisoner from Jerusalem into the hands of the Romans.</p>
-<p lang="en" data-v="18">Who, when they had examined me, would have let me go, because there was no cause of death in me.</p>
-<p lang="en" data-v="19">But when the Jews spake against it, I was constrained to appeal unto Caesar; not that I had ought to accuse my nation of.</p>
-<p lang="en" data-v="20">For this cause therefore have I called for you, to see you, and to speak with you: because that for the hope of Israel I am bound with this chain.</p>
-<p lang="en" data-v="21">And they said unto him, We neither received letters out of Judaea concerning thee, neither any of the brethren that came shewed or spake any harm of thee.</p>
-<p lang="en" data-v="22">But we desire to hear of thee what thou thinkest: for as concerning this sect, we know that every where it is spoken against.</p>
-<p lang="en" data-v="23">And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.</p>
-<p lang="en" data-v="24">And some believed the things which were spoken, and some believed not.</p>
-<p lang="en" data-v="25">And when they agreed not among themselves, they departed, after that Paul had spoken one word, Well spake the Holy Ghost by Esaias the prophet unto our fathers,</p>
-<p lang="en" data-v="26">Saying, Go unto this people, and say, Hearing ye shall hear, and shall not understand; and seeing ye shall see, and not perceive:</p>
-<p lang="en" data-v="27">For the heart of this people is waxed gross, and their ears are dull of hearing, and their eyes have they closed; lest they should see with their eyes, and hear with their ears, and understand with their heart, and should be converted, and I should heal them.</p>
-<p lang="en" data-v="28">Be it known therefore unto you, that the salvation of God is sent unto the Gentiles, and that they will hear it.</p>
-<p lang="en" data-v="29">And when he had said these words, the Jews departed, and had great reasoning among themselves.</p>
-<p lang="en" data-v="30">And Paul dwelt two whole years in his own hired house, and received all that came in unto him,</p>
-<p lang="en" data-v="31">Preaching the kingdom of God, and teaching those things which concern the Lord Jesus Christ, with all confidence, no man forbidding him.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-timoteus-1.html">1 Timótheos 1</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope;</p>
-<p lang="en" data-v="2">Unto Timothy, my own son in the faith: Grace, mercy, and peace, from God our Father and Jesus Christ our Lord.</p>
-<p lang="en" data-v="3">As I besought thee to abide still at Ephesus, when I went into Macedonia, that thou mightest charge some that they teach no other doctrine,</p>
-<p lang="en" data-v="4">Neither give heed to fables and endless genealogies, which minister questions, rather than godly edifying which is in faith: so do.</p>
-<p lang="en" data-v="5">Now the end of the commandment is charity out of a pure heart, and of a good conscience, and of faith unfeigned:</p>
-<p lang="en" data-v="6">From which some having swerved have turned aside unto vain jangling;</p>
-<p lang="en" data-v="7">Desiring to be teachers of the law; understanding neither what they say, nor whereof they affirm.</p>
-<p lang="en" data-v="8">But we know that the law is good, if a man use it lawfully;</p>
-<p lang="en" data-v="9">Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,</p>
-<p lang="en" data-v="10">For whoremongers, for them that defile themselves with mankind, for menstealers, for liars, for perjured persons, and if there be any other thing that is contrary to sound doctrine;</p>
-<p lang="en" data-v="11">According to the glorious gospel of the blessed God, which was committed to my trust.</p>
-<p lang="en" data-v="12">And I thank Christ Jesus our Lord, who hath enabled me, for that he counted me faithful, putting me into the ministry;</p>
-<p lang="en" data-v="13">Who was before a blasphemer, and a persecutor, and injurious: but I obtained mercy, because I did it ignorantly in unbelief.</p>
-<p lang="en" data-v="14">And the grace of our Lord was exceeding abundant with faith and love which is in Christ Jesus.</p>
-<p lang="en" data-v="15">This is a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief.</p>
-<p lang="en" data-v="16">Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting.</p>
-<p lang="en" data-v="17">Now unto the King eternal, immortal, invisible, the only wise God, be honour and glory for ever and ever. Amen.</p>
-<p lang="en" data-v="18">This charge I commit unto thee, son Timothy, according to the prophecies which went before on thee, that thou by them mightest war a good warfare;</p>
-<p lang="en" data-v="19">Holding faith, and a good conscience; which some having put away concerning faith have made shipwreck:</p>
-<p lang="en" data-v="20">Of whom is Hymenaeus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-esdras-7.html">1 Ésdras 7</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Then Sisinnes the governor of Celosyria and Phenice, and Sathrabuzanes, with their companions, following the commandments of king Darius,</p>
-<p lang="en" data-v="2">did very carefully oversee the holy works, assisting the ancients of the Jews and governors of the temple.</p>
-<p lang="en" data-v="3">And so the holy works prospered, when Aggeus and Zacharias the prophets prophesied.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And they finished these things by the commandment of the Lord God of Israel; and with the consent of Cyrus, Darius, and Artaxerxes, kings of Persia,</p>
-<p lang="en" data-v="5">the holy house was finished in the three and twentieth day of the month Adar, in the sixth year of king Darius.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And the children of Israel, the priests, and the Levites, and others that were of the captivity, that were added unto them, did according to the things written in the book of Moses.</p>
-<p lang="en" data-v="7">And to the dedication of the temple of the Lord they offered an hundred bullocks, two hundred rams, four hundred lambs;</p>
-<p lang="en" data-v="8">and twelve goats for the sin of all Israel, according to the number of the chief of the tribes of Israel.</p>
-<p lang="en" data-v="9">The priests also and the Levites stood arrayed in their vestments, according to their kindreds, in the service of the Lord God of Israel, according to the book of Moses: and the porters at every gate.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And the children of Israel that were of the captivity held the passover the fourteenth day of the first month, after that the priests and the Levites were sanctified,</p>
-<p lang="en" data-v="11">together with all the children of the captivity; for they were sanctified, because the Levites were all sanctified together.</p>
-<p lang="en" data-v="12">And so they offered the passover for all them of the captivity, and for their brethren the priests, and for themselves.</p>
-<p lang="en" data-v="13">And the children of Israel that came out of the captivity did eat, even all they that had separated themselves from the abominations of the people of the land, and sought the Lord.</p>
-<p lang="en" data-v="14">And they kept the feast of unleavened bread seven days, making merry before the Lord,</p>
-<p lang="en" data-v="15">for that he had turned the counsel of the king of Assyria toward them, to strengthen their hands in the works of the Lord God of Israel.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-esdras-8.html">1 Ésdras 8</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And after these things, when Artaxerxes the king of the Persians reigned, came Esdras the son of Azaraias, the son of Zechrias, the son of Helchias, the son of Salum,</p>
-<p lang="en" data-v="2">the son of Sadduc, the son of Achitob, the son of Amarias, the son of Ozias, the son of Boccas, the son of Abisai, the son of Phinees, the son of Eleazar, the son of Aaron the chief priest.</p>
-<p lang="en" data-v="3">This Esdras went up from Babylon, as a scribe, being very ready in the law of Moses, that was given by the God of Israel.</p>
-<p lang="en" data-v="4">And the king did him honour: for he found grace in his sight in all his requests.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">There went up with him also certain of the children of Israel, of the priests, of the Levites, of the holy singers, porters, and ministers of the temple, unto Jerusalem,</p>
-<p lang="en" data-v="6">in the seventh year of the reign of Artaxerxes, in the fifth month, this was the king&#x27;s seventh year; for they went from Babylon in the first day of the first month, and came to Jerusalem, according to the prosperous journey which the Lord gave to him.</p>
-<p lang="en" data-v="7">For Esdras had very great skill, so that he omitted nothing of the law and commandments of the Lord, but taught all Israel the ordinances and judgments.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Now the copy of the commission, which was written from Artaxerxes the king, and came to Esdras the priest and reader of the law of the Lord, is this that followeth;</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">King Artaxerxes unto Esdras the priest and reader of the law of the Lord sendeth greeting:</p>
-<p lang="en" data-v="10">Having determined to deal graciously, I have given order, that such of the nation of the Jews, and of the priests and Levites, being within our realm, as are willing and desirous, should go with thee unto Jerusalem.</p>
-<p lang="en" data-v="11">As many therefore as have a mind thereunto, let them depart with thee, as it hath seemed good both to me and my seven friends the counsellors;</p>
-<p lang="en" data-v="12">that they may look unto the affairs of Judea and Jerusalem, agreeably to that which is in the law of the Lord;</p>
-<p lang="en" data-v="13">and carry the gifts unto the Lord of Israel to Jerusalem, which I and my friends have vowed, and all the gold and silver that in the country of Babylon can be found, to the Lord in Jerusalem,</p>
-<p lang="en" data-v="14">with that also which is given of the people for the temple of the Lord their God at Jerusalem: and that silver and gold may be collected for bullocks, rams, and lambs, and things thereunto appertaining;</p>
-<p lang="en" data-v="15">to the end that they may offer sacrifices unto the Lord upon the altar of the Lord their God, which is in Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And whatsoever thou and thy brethren will do with the silver and gold, that do, according to the will of thy God.</p>
-<p lang="en" data-v="17">And the holy vessels of the Lord, which are given thee for the use of the temple of thy God, which is in Jerusalem, thou shalt set before thy God in Jerusalem.</p>
-<p lang="en" data-v="18">And whatsoever thing else thou shalt remember for the use of the temple of thy God, thou shalt give it out of the king&#x27;s treasury.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And I king Artaxerxes have also commanded the keepers of the treasures in Syria and Phenice, that whatsoever Esdras the priest and the reader of the law of the most high God shall send for, they should give it him with speed,</p>
-<p lang="en" data-v="20">to the sum of an hundred talents of silver, likewise also of wheat even to an hundred cors, and an hundred pieces of wine, and other things in abundance.</p>
-<p lang="en" data-v="21">Let all things be performed after the law of God diligently unto the most high God, that wrath come not upon the kingdom of the king and his sons.</p>
-<p lang="en" data-v="22">I command you also, that ye require no tax, nor any other imposition, of any of the priests, or Levites, or holy singers, or porters, or ministers of the temple, or of any that have doings in this temple, and that no man have authority to impose any thing upon them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">And thou, Esdras, according to the wisdom of God ordain judges and justices, that they may judge in all Syria and Phenice all those that know the law of thy God; and those that know it not thou shalt teach.</p>
-<p lang="en" data-v="24">And whosoever shall transgress the law of thy God, and of the king, shall be punished diligently, whether it be by death, or other punishment, by penalty of money, or by imprisonment.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">Then said Esdras the scribe, Blessed be the only Lord God of my fathers, who hath put these things into the heart of the king, to glorify his house that is in Jerusalem:</p>
-<p lang="en" data-v="26">and hath honoured me in the sight of the king, and his counsellors, and all his friends and nobles.</p>
-<p lang="en" data-v="27">Therefore was I encouraged by the help of the Lord my God, and gathered together men of Israel to go up with me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">And these are the chief according to their families and several dignities, that went up with me from Babylon in the reign of king Artaxerxes:</p>
-<p lang="en" data-v="29">of the sons of Phinees, Gerson: of the sons of Ithamar, Gamaliel: of the sons of David, Lettus the son of Sechenias:</p>
-<p lang="en" data-v="30">of the sons of Pharez, Zacharias; and with him were counted an hundred and fifty men:</p>
-<p lang="en" data-v="31">of the sons of Pahath Moab, Eliaonias, the son of Zaraias, and with him two hundred men:</p>
-<p lang="en" data-v="32">of the sons of Zathoe, Sechenias the son of Jezelus, and with him three hundred men: of the sons of Adin, Obeth the son of Jonathan, and with him two hundred and fifty men:</p>
-<p lang="en" data-v="33">of the sons of Elam, Josias son of Gotholias, and with him seventy men:</p>
-<p lang="en" data-v="34">of the sons of Saphatias, Zaraias son of Michael, and with him threescore and ten men:</p>
-<p lang="en" data-v="35">of the sons of Joab, Abadias son of Jezelus, and with him two hundred and twelve men:</p>
-<p lang="en" data-v="36">of the sons of Bania, Salimoth son of Josaphias, and with him an hundred and threescore men:</p>
-<p lang="en" data-v="37">of the sons of Babi, Zacharias son of Bebai, and with him twenty and eight men:</p>
-<p lang="en" data-v="38">of the sons of Astath, Johannes son of Acatan, and with him an hundred and ten men:</p>
-<p lang="en" data-v="39">of the sons of Adonikam the last, and these are the names of them, Eliphalet, son of Geuel, and Samaias, and with them seventy men:</p>
-<p lang="en" data-v="40">of the sons of Bago, Uthi the son of Istalcurus, and with him seventy men.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="41">And these I gathered together to the river called Theras, where we pitched our tents three days: and then I surveyed them.</p>
-<p lang="en" data-v="42">But when I had found there none of the priests and Levites,</p>
-<p lang="en" data-v="43">then sent I unto Eleazar, and Iduel, and Mæa, and Masman,</p>
-<p lang="en" data-v="44">and Alnathan, and Samaias, and Joribas, and Nathan, Ennatan, Zacharias, and Mosollamus, principal men and learned.</p>
-<p lang="en" data-v="45">And I bade them that they should go unto Loddeus the captain, who was in the place of the treasury:</p>
-<p lang="en" data-v="46">and commanded them that they should speak unto Loddeus, and to his brethren, and to the treasurers in that place, to send us such men as might execute the priests&#x27; office in the house of the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="47">And by the mighty hand of our Lord they brought unto us skilful men of the sons of Mooli the son of Levi, the son of Israel, Asebebia, and his sons, and his brethren, who were eighteen.</p>
-<p lang="en" data-v="48">And Asebia, and Annuus, and Osaias his brother, of the sons of Chanuneus, and their sons, were twenty men.</p>
-<p lang="en" data-v="49">And of the servants of the temple whom David had ordained, and the principal men for the service of the Levites to wit, the servants of the temple, two hundred and twenty, the catalogue of whose names were shewed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="50">And there I vowed a fast unto the young men before our Lord, to desire of him a prosperous journey both for us and them that were with us, for our children, and for the cattle:</p>
-<p lang="en" data-v="51">for I was ashamed to ask the king footmen, and horsemen, and conduct for safeguard against our adversaries.</p>
-<p lang="en" data-v="52">For we had said unto the king, that the power of the Lord our God should be with them that seek him, to support them in all ways.</p>
-<p lang="en" data-v="53">And again we besought our Lord as touching these things, and found him favourable unto us.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="54">Then I separated twelve of the chief of the priests, Esebrias, and Samias, and ten men of their brethren with them:</p>
-<p lang="en" data-v="55">and I weighed them the gold, and the silver, and the holy vessels of the house of our Lord, which the king, and his council, and the princes, and all Israel, had given.</p>
-<p lang="en" data-v="56">And when I had weighed it, I delivered unto them six hundred and sixty talents of silver, and silver vessels of an hundred talents, and an hundred talents of gold,</p>
-<p lang="en" data-v="57">and twenty golden vessels, and twelve vessels of brass, even of fine brass, glittering like gold.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="58">And I said unto them, Both ye are holy unto the Lord, and the vessels are holy, and the gold and the silver is a vow unto the Lord, the Lord of our fathers.</p>
-<p lang="en" data-v="59">Watch ye, and keep them till ye deliver them to the chief of the priests and Levites, and to the principal men of the families of Israel, in Jerusalem, into the chambers of the house of our God.</p>
-<p lang="en" data-v="60">So the priests and the Levites, who had received the silver and the gold and the vessels that were in Jerusalem, brought them into the temple of the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="61">And from the river Theras we departed the twelfth day of the first month, and came to Jerusalem by the mighty hand of our Lord, which was with us: and from the beginning of our journey the Lord delivered us from every enemy, and so we came to Jerusalem.</p>
-<p lang="en" data-v="62">And when we had been there three days, the gold and silver that was weighed was delivered in the house of our Lord on the fourth day unto Marmothi the priest the son of Uria.</p>
-<p lang="en" data-v="63">And with him was Eleazar the son of Phinees, and with them were Josabad the son of Jesu and Moeth the son of Sabban, Levites: all was delivered them by number and weight.</p>
-<p lang="en" data-v="64">And all the weight of them was written up the same hour.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="65">Moreover they that were come out of the captivity offered sacrifice unto the Lord God of Israel, even twelve bullocks for all Israel, fourscore and sixteen rams,</p>
-<p lang="en" data-v="66">threescore and twelve lambs, goats for a peace-offering, twelve; all of them a sacrifice to the Lord.</p>
-<p lang="en" data-v="67">And they delivered the king&#x27;s commandments unto the king&#x27;s stewards, and to the governors of Celosyria and Phenice; and they honoured the people and the temple of God.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="68">Now when these things were done, the rulers came unto me, and said,</p>
-<p lang="en" data-v="69">The nation of Israel, the princes, the priests and the Levites, have not put away from them the strange people of the land, nor their pollutions from the Gentiles, to wit, the Canaanites, Hittites, Pheresites, Jebusites, and the Moabites, Egyptians, and Edomites.</p>
-<p lang="en" data-v="70">For both they and their sons have married with their daughters, and the holy seed is mixed with the strange people of the land; and from the beginning of this matter the rulers and the great men have been partakers of this iniquity.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="71">And as soon as I had heard these things, I rent my clothes, and the holy garment, and pulled off the hair from off my head and beard, and sat me down sad and very heavy.</p>
-<p lang="en" data-v="72">So all they that were then moved at the word of the Lord God of Israel assembled unto me, whilst I mourned for the iniquity: but I sat still full of heaviness until the evening sacrifice.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="73">Then rising up from the fast with my clothes and the holy garment rent, and bowing my knees, and stretching forth my hands unto the Lord,</p>
-<p lang="en" data-v="74">I said, O Lord, I am confounded and ashamed before thy face;</p>
-<p lang="en" data-v="75">for our sins are multiplied above our heads, and our ignorances have reached up unto heaven.</p>
-<p lang="en" data-v="76">For ever since the time of our fathers we have been and are in great sin, even unto this day.</p>
-<p lang="en" data-v="77">And for our sins and our fathers&#x27; we with our brethren and our kings and our priests were given up unto the kings of the earth, to the sword, and to captivity, and for a prey with shame, unto this day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="78">And now in some measure hath mercy been shewed unto us from thee, O Lord, that there should be left us a root and a name in the place of thy sanctuary;</p>
-<p lang="en" data-v="79">and to discover unto us a light in the house of the Lord our God, and to give us food in the time of our servitude.</p>
-<p lang="en" data-v="80">Yea, when we were in bondage, we were not forsaken of our Lord; but he made us favoured before the kings of Persia, so that they gave us food;</p>
-<p lang="en" data-v="81">yea, and honoured the temple of our Lord, and raised up the desolate Sion, so that they have given us a sure abiding in Jewry and Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="82">And now, O Lord, what shall we say, having these things? for we have transgressed thy commandments, which thou gavest by the hand of thy servants the prophets, saying,</p>
-<p lang="en" data-v="83">That the land, which ye enter into to possess as an heritage, is a land polluted with the pollutions of the strangers of the land, and they have filled it with their uncleanness.</p>
-<p lang="en" data-v="84">Therefore now shall ye not join your daughters unto their sons, neither shall ye take their daughters unto your sons.</p>
-<p lang="en" data-v="85">Moreover ye shall never seek to have peace with them, that ye may be strong, and eat the good things of the land, and that ye may leave the inheritance of the land unto your children for evermore.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="86">And all that is befallen is done unto us for our wicked works and great sins: for thou, O Lord, didst make our sins light,</p>
-<p lang="en" data-v="87">and didst give unto us such a root: but we have turned back again to transgress thy law, and to mingle ourselves with the uncleanness of the nations of the land.</p>
-<p lang="en" data-v="88">Mightest not thou be angry with us to destroy us, till thou hadst left us neither root, seed, nor name?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="89">O Lord of Israel, thou art true: for we are left a root this day.</p>
-<p lang="en" data-v="90">Behold, now are we before thee in our iniquities, for we cannot stand any longer by reason of these things before thee.</p>
-<p lang="en" data-v="91">And as Esdras in his prayer made his confession, weeping, and lying flat upon the ground before the temple, there gathered unto him from Jerusalem a very great multitude of men and women and children: for there was great weeping among the multitude.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="92">Then Jechonias the son of Jeelus, one of the children of Israel, called out and said, O Esdras, we have sinned against the Lord; we have married strange women of the nations of the land, and now is all Israel aloft.</p>
-<p lang="en" data-v="93">Let us make an oath to the Lord, that we will put away all our wives, which we have taken of the heathen, with their children,</p>
-<p lang="en" data-v="94">like as thou hast decreed, and as many as do obey the law of the Lord.</p>
-<p lang="en" data-v="95">Arise, and put into execution: for to thee doth this matter appertain, and we will be with thee: do valiantly.</p>
-<p lang="en" data-v="96">So Esdras arose, and took an oath of the chief of the priests and Levites of all Israel to do after these things; and so they sware.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-313.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-313.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-312.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-314.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 313</h1><p class="pl-eenv"><a class="lzbtn" href="dag-313-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-28&quot;, &quot;Handelingen 28&quot;], [&quot;1-timoteus-1&quot;, &quot;1 Timótheos 1&quot;], [&quot;1-esdras-7&quot;, &quot;1 Ésdras 7&quot;], [&quot;1-esdras-8&quot;, &quot;1 Ésdras 8&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-troon.html">Lied voor de troon en het Lam (Openbaring 4:8, 11; 5:9–14; 7:9–12)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm101.html">Psalm 101</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-312.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-314.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

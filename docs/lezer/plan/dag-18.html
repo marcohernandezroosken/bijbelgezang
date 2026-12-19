@@ -1,160 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 18</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-17.html">‹ Vorige dag</a><a href="dag-19.html">Volgende dag ›</a><a href="dag-18-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 18</h1>
-<section>
-<h2><a href="../matteus-16.html">Matthaíos 16</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">The Pharisees also with the Sadducees came, and tempting desired him that he would shew them a sign from heaven.</p>
-<p lang="en" data-v="2">He answered and said unto them, When it is evening, ye say, It will be fair weather: for the sky is red.</p>
-<p lang="en" data-v="3">And in the morning, It will be foul weather to day: for the sky is red and lowring. O ye hypocrites, ye can discern the face of the sky; but can ye not discern the signs of the times?</p>
-<p lang="en" data-v="4">A wicked and adulterous generation seeketh after a sign; and there shall no sign be given unto it, but the sign of the prophet Jonas. And he left them, and departed.</p>
-<p lang="en" data-v="5">And when his disciples were come to the other side, they had forgotten to take bread.</p>
-<p lang="en" data-v="6">Then Jesus said unto them, Take heed and beware of the leaven of the Pharisees and of the Sadducees.</p>
-<p lang="en" data-v="7">And they reasoned among themselves, saying, It is because we have taken no bread.</p>
-<p lang="en" data-v="8">Which when Jesus perceived, he said unto them, O ye of little faith, why reason ye among yourselves, because ye have brought no bread?</p>
-<p lang="en" data-v="9">Do ye not yet understand, neither remember the five loaves of the five thousand, and how many baskets ye took up?</p>
-<p lang="en" data-v="10">Neither the seven loaves of the four thousand, and how many baskets ye took up?</p>
-<p lang="en" data-v="11">How is it that ye do not understand that I spake it not to you concerning bread, that ye should beware of the leaven of the Pharisees and of the Sadducees?</p>
-<p lang="en" data-v="12">Then understood they how that he bade them not beware of the leaven of bread, but of the doctrine of the Pharisees and of the Sadducees.</p>
-<p lang="en" data-v="13">When Jesus came into the coasts of Caesarea Philippi, he asked his disciples, saying, Whom do men say that I the Son of man am?</p>
-<p lang="en" data-v="14">And they said, Some say that thou art John the Baptist: some, Elias; and others, Jeremias, or one of the prophets.</p>
-<p lang="en" data-v="15">He saith unto them, But whom say ye that I am?</p>
-<p lang="en" data-v="16">And Simon Peter answered and said, Thou art the Christ, the Son of the living God.</p>
-<p lang="en" data-v="17">And Jesus answered and said unto him, Blessed art thou, Simon Barjona: for flesh and blood hath not revealed it unto thee, but my Father which is in heaven.</p>
-<p lang="en" data-v="18">And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.</p>
-<p lang="en" data-v="19">And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven.</p>
-<p lang="en" data-v="20">Then charged he his disciples that they should tell no man that he was Jesus the Christ.</p>
-<p lang="en" data-v="21">From that time forth began Jesus to shew unto his disciples, how that he must go unto Jerusalem, and suffer many things of the elders and chief priests and scribes, and be killed, and be raised again the third day.</p>
-<p lang="en" data-v="22">Then Peter took him, and began to rebuke him, saying, Be it far from thee, Lord: this shall not be unto thee.</p>
-<p lang="en" data-v="23">But he turned, and said unto Peter, Get thee behind me, Satan: thou art an offence unto me: for thou savourest not the things that be of God, but those that be of men.</p>
-<p lang="en" data-v="24">Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.</p>
-<p lang="en" data-v="25">For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it.</p>
-<p lang="en" data-v="26">For what is a man profited, if he shall gain the whole world, and lose his own soul? or what shall a man give in exchange for his soul?</p>
-<p lang="en" data-v="27">For the Son of man shall come in the glory of his Father with his angels; and then he shall reward every man according to his works.</p>
-<p lang="en" data-v="28">Verily I say unto you, There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom.</p>
-</div>
-</section>
-<section>
-<h2><a href="../genesis-31.html">Genesis 31</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And Jacob heard the words of the sons of Laban, saying, Jacob has taken all that was our father&#x27;s, and of our father&#x27;s property has he gotten all this glory.</p>
-<p lang="en" data-v="2">And Jacob saw the countenance of Laban, and behold it was not toward him as before.</p>
-<p lang="en" data-v="3">And the Lord said to Jacob, Return to the land of thy father, and to thy family, and I will be with thee.</p>
-<p lang="en" data-v="4">And Jacob sent and called Lea and Rachel to the plain where the flocks were.</p>
-<p lang="en" data-v="5">And he said to them, I see the face of your father, that it is not toward me as before, but the God of my father was with me.</p>
-<p lang="en" data-v="6">And ye too know that with all my might I have served your father.</p>
-<p lang="en" data-v="7">But your father deceived me, and changed my wages for the ten lambs, yet God gave him not power to hurt me.</p>
-<p lang="en" data-v="8">If he should say thus, The speckled shall be thy reward, then all the cattle would bear speckled; and if he should say, The white shall be thy reward, then would all the cattle bear white.</p>
-<p lang="en" data-v="9">So God has taken away all the cattle of your father, and given them to me.</p>
-<p lang="en" data-v="10">And it came to pass when the cattle conceived and were with young, that I beheld with mine eyes in sleep, and behold the he-goats and the rams leaping on the sheep and the she-goats, speckled and variegated and spotted with ash-coloured spots.</p>
-<p lang="en" data-v="11">And the angel of God said to me in a dream, Jacob; and I said, What is it?</p>
-<p lang="en" data-v="12">And he said, Look up with thine eyes, and behold the he-goats and the rams leaping on the sheep and the she-goats, speckled and variegated and spotted with ash-coloured spots; for I have seen all things that Laban does to thee.</p>
-<p lang="en" data-v="13">I am God that appeared to thee in the place of God, where thou anointedst a pillar to me, and vowedst to me there a vow; now then arise and depart out of this land, depart into the land of thy nativity, and I will be with thee.</p>
-<p lang="en" data-v="14">And Rachel and Lea answered and said to him, Have we yet a part or inheritance in the house of our father?</p>
-<p lang="en" data-v="15">Are we not considered strangers by him? for he has sold us, and quite devoured our money.</p>
-<p lang="en" data-v="16">All the wealth and the glory which God has taken from our father, it shall be our&#x27;s and our children&#x27;s; now then do whatsoever God has said to thee.</p>
-<p lang="en" data-v="17">And Jacob arose and took his wives and his children up on the camels;</p>
-<p lang="en" data-v="18">and he took away all his possessions and all his store, which he had gotten in Mesopotamia, and all that belonged to him, to depart to Isaac his father in the land of Chanaan.</p>
-<p lang="en" data-v="19">And Laban went to shear his sheep; and Rachel stole her father&#x27;s images.</p>
-<p lang="en" data-v="20">And Jacob hid the matter from Laban the Syrian, so as not to tell him that he ran away.</p>
-<p lang="en" data-v="21">And he departed himself and all that belonged to him, and passed over the river, and went into the mountain Galaad.</p>
-<p lang="en" data-v="22">But it was told Laban the Syrian on the third day, that Jacob was fled.</p>
-<p lang="en" data-v="23">And having taken his brethren with him, he pursued after him seven days&#x27; journey, and overtook him on Mount Galaad.</p>
-<p lang="en" data-v="24">And God came to Laban the Syrian in sleep by night, and said to him, Take heed to thyself that thou speak not at any time to Jacob evil things.</p>
-<p lang="en" data-v="25">And Laban overtook Jacob; and Jacob pitched his tent in the mountain; and Laban stationed his brothers in the mount Galaad.</p>
-<p lang="en" data-v="26">And Laban said to Jacob, What hast thou done? wherefore didst thou run away secretly, and pillage me, and lead away my daughters as captives taken with the sword?</p>
-<p lang="en" data-v="27">Whereas if thou hadst told me, I would have sent thee away with mirth, and with songs, and timbrels, and harp.</p>
-<p lang="en" data-v="28">And I was not counted worthy to embrace my children and my daughters; now then thou hast wrought foolishly.</p>
-<p lang="en" data-v="29">And now my hand has power to hurt thee; but the God of thy father spoke to me yesterday, saying, Take heed to thyself that thou speak not evil words to Jacob.</p>
-<p lang="en" data-v="30">Now then go on thy way, for thou hast earnestly desired to depart to the house of thy father; wherefore hast thou stolen my gods?</p>
-<p lang="en" data-v="31">And Jacob answered and said to Laban, Because I was afraid; for I said, Lest at any time thou shouldest take away thy daughters from me, and all my possessions.</p>
-<p lang="en" data-v="32">And Jacob said, With whomsoever thou shalt find thy gods, he shall not live in the presence of our brethren; take notice of what I have of thy property, and take it; and he observed nothing with him, but Jacob knew not that his wife Rachel had stolen them.</p>
-<p lang="en" data-v="33">And Laban went in and searched in the house of Lea, and found them not; and he went out of the house of Lea, and searched in the house of Jacob, and in the house of the two maid-servants, and found them not; and he went also into the house of Rachel.</p>
-<p lang="en" data-v="34">And Rachel took the idols, and cast them among the camels&#x27; packs, and sat upon them.</p>
-<p lang="en" data-v="35">And she said to her father, Be not indignant, Sir; I cannot rise up before thee, for it is with me according to the manner of women. Laban searched in all the house, and found not the images.</p>
-<p lang="en" data-v="36">And Jacob was angry, and strove with Laban; and Jacob answered and said to Laban, What is my injustice, and what my sin, that thou hast pursued after me,</p>
-<p lang="en" data-v="37">and that thou hast searched all the furniture of my house? what hast thou found of all the furniture of thine house? set it here between thy relations and my relations, and let them decide between us two.</p>
-<p lang="en" data-v="38">These twenty years have I been with thee; thy sheep, and thy she-goats have not failed in bearing; I devoured not the rams of thy cattle.</p>
-<p lang="en" data-v="39">That which was taken of beasts I brought not to thee; I made good of myself the thefts of the day, and the thefts of the night.</p>
-<p lang="en" data-v="40">I was parched with heat by day, and chilled with frost by night, and my sleep departed from my eyes.</p>
-<p lang="en" data-v="41">These twenty years have I been in thy house; I served thee fourteen years for thy two daughters, and six years among thy sheep, and thou didst falsely rate my wages for ten lambs.</p>
-<p lang="en" data-v="42">Unless I had the God of my father Abraam, and the fear of Isaac, now thou wouldest have sent me away empty; God saw my humiliation, and the labour of my hands, and rebuked thee yesterday.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">And Laban answered and said to Jacob, The daughters are my daughters, and the sons my sons, and the cattle are my cattle, and all things which thou seest are mine, and the property of my daughters; what shall I do to them to-day, or their children which they bore?</p>
-<p lang="en" data-v="44">Now then come, let me make a covenant, both I and thou, and it shall be for a witness between me and thee; and he said to him, Behold, there is no one with us; behold, God is witness between me and thee.</p>
-<p lang="en" data-v="45">And Jacob having taken a stone, set it up for a pillar.</p>
-<p lang="en" data-v="46">And Jacob said to his brethren, Gather stones; and they gathered stones and made a heap, and ate there upon the heap; and Laban said to him, This heap witnesses between me and thee to-day.</p>
-<p lang="en" data-v="47">And Laban called it, the Heap of Testimony; and Jacob called it, the Witness Heap.</p>
-<p lang="en" data-v="48">And Laban said to Jacob, Behold this heap, and the pillar, which I have set between me and thee; this heap witnesses, and this pillar witnesses; therefore its name was called, the Heap witnesses.</p>
-<p lang="en" data-v="49">And the vision of which he said—Let God look to it between me and thee, because we are about to depart from each other,—</p>
-<p lang="en" data-v="50">If thou shalt humble my daughters, if thou shouldest take wives in addition to my daughters, see, there is no one with us looking on. God is witness between me and thee.</p>
-<p lang="en" data-v="50a">And Laban said to Jacob, Behold, this heap, and this pillar are a witness.</p>
-<p lang="en" data-v="52">For if I should not cross over unto thee, neither shouldest thou cross over to me, for mischief beyond this heap and this pillar.</p>
-<p lang="en" data-v="53">The God of Abraam and the God of Nachor judge between us; and Jacob swore by the Fear of his father Isaac.</p>
-<p lang="en" data-v="54">And he offered a sacrifice in the mountain, and called his brethren, and they ate and drank, and slept in the mountain.</p>
-</div>
-</section>
-<section>
-<h2><a href="../genesis-32.html">Genesis 32</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And Laban rose up in the morning, and kissed his sons and his daughters, and blessed them; and Laban having turned back, departed to his place.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">And Jacob departed for his journey; and having looked up, he saw the host of God encamped; and the angels of God met him.</p>
-<p lang="en" data-v="3">And Jacob said, when he saw them, This is the Camp of God; and he called the name of that place, Encampments.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And Jacob sent messengers before him to Esau his brother to the land of Seir, to the country of Edom.</p>
-<p lang="en" data-v="5">And he charged them, saying, Thus shall ye say to my lord Esau: Thus saith thy servant Jacob; I have sojourned with Laban and tarried until now.</p>
-<p lang="en" data-v="6">And there were born to me oxen, and asses, and sheep, and men-servants and women-servants; and I sent to tell my lord Esau, that thy servant might find grace in thy sight.</p>
-<p lang="en" data-v="7">And the messengers returned to Jacob, saying, We came to thy brother Esau, and lo! he comes to meet thee, and four hundred men with him.</p>
-<p lang="en" data-v="8">And Jacob was greatly terrified, and was perplexed; and he divided the people that was with him, and the cows, and the camels, and the sheep, into two camps.</p>
-<p lang="en" data-v="9">And Jacob said, If Esau should come to one camp, and smite it, the other camp shall be in safety.</p>
-<p lang="en" data-v="10">And Jacob said, God of my father Abraam, and God of my father Isaac, O Lord, thou art he that said to me, Depart quickly to the land of thy birth, and I will do thee good.</p>
-<p lang="en" data-v="11">Let there be to me a sufficiency of all the justice and all the truth which thou hast wrought with thy servant; for with this my staff I passed over this Jordan, and now I am become two camps.</p>
-<p lang="en" data-v="12">Deliver me from the hand of my brother, from the hand of Esau, for I am afraid of him, lest haply he should come and smite me, and the mother upon the children.</p>
-<p lang="en" data-v="13">But thou saidst, I will do thee good, and will make thy seed as the sand of the sea, which shall not be numbered for multitude.</p>
-<p lang="en" data-v="14">And he slept there that night, and took of the gifts which he carried with him, and sent out to Esau his brother,</p>
-<p lang="en" data-v="15">two hundred she-goats, twenty he-goats, two hundred sheep, twenty rams,</p>
-<p lang="en" data-v="16">milch camels, and their foals, thirty, forty kine, ten bulls, twenty asses, and ten colts.</p>
-<p lang="en" data-v="17">And he gave them to his servants each drove apart; and he said to his servants, Go on before me, and put a space between drove and drove.</p>
-<p lang="en" data-v="18">And he charged the first, saying, If Esau my brother meet thee, and he ask thee, saying, Whose art thou? and whither wouldest thou go, and whose are these possessions advancing before thee?</p>
-<p lang="en" data-v="19">Thou shalt say, Thy servant Jacob&#x27;s; he hath sent gifts to my lord Esau, and lo! he is behind us.</p>
-<p lang="en" data-v="20">And he charged the first and the second and the third, and all that went before him after these flocks, saying, Thus shall ye speak to Esau when ye find him;</p>
-<p lang="en" data-v="21">and ye shall say, Behold thy servant Jacob comes after us. For he said, I will propitiate his countenance with the gifts going before his presence, and afterwards I will behold his face, for peradventure he will accept me.</p>
-<p lang="en" data-v="22">So the presents went on before him, but he himself lodged that night in the camp.</p>
-<p lang="en" data-v="23">And he rose up in that night, and took his two wives and his two servant-maids, and his eleven children, and crossed over the ford of Jaboch.</p>
-<p lang="en" data-v="24">And he took them, and passed over the torrent, and brought over all his possessions.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">And Jacob was left alone; and a man wrestled with him till the morning.</p>
-<p lang="en" data-v="26">And he saw that he prevailed not against him; and he touched the broad part of his thigh, and the broad part of Jacob&#x27;s thigh was benumbed in his wrestling with him.</p>
-<p lang="en" data-v="27">And he said to him, Let me go, for the day has dawned; but he said, I will not let thee go, except thou bless me.</p>
-<p lang="en" data-v="28">And he said to him, What is thy name? and he answered, Jacob.</p>
-<p lang="en" data-v="29">And he said to him, Thy name shall no longer be called Jacob, but Israel shall be thy name; for thou hast prevailed with God, and shalt be mighty with men.</p>
-<p lang="en" data-v="30">And Jacob asked and said, Tell me thy name; and he said, Wherefore dost thou ask after my name? and he blessed him there.</p>
-<p lang="en" data-v="31">And Jacob called the name of that place, the Face of God; for, said he, I have seen God face to face, and my life was preserved.</p>
-<p lang="en" data-v="32">And the sun rose upon him, when he passed the Face of God; and he halted upon his thigh.</p>
-<p lang="en" data-v="33">Therefore the children of Israel will by no means eat of the sinew which was benumbed, which is on the broad part of the thigh, until this day, because the angel touched the broad part of the thigh of Jacob—even the sinew which was benumbed.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-18.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-18.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-17.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-19.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 18</h1><p class="pl-eenv"><a class="lzbtn" href="dag-18-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;matteus-16&quot;, &quot;Matthaíos 16&quot;], [&quot;genesis-31&quot;, &quot;Genesis 31&quot;], [&quot;genesis-32&quot;, &quot;Genesis 32&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-sumeon.html">Ode van Sumeón (Lóukas 2:29–32)</a></li>
 <li><a href="../../en/psalms/psalm19.html">Psalm 19</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-17.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-19.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

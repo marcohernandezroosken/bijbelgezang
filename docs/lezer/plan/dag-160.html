@@ -1,142 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 160</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-159.html">‹ Vorige dag</a><a href="dag-161.html">Volgende dag ›</a><a href="dag-160-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 160</h1>
-<section>
-<h2><a href="../johannes-15.html">Ioánnes 15</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">I am the true vine, and my Father is the husbandman.</p>
-<p lang="en" data-v="2">Every branch in me that beareth not fruit he taketh away: and every branch that beareth fruit, he purgeth it, that it may bring forth more fruit.</p>
-<p lang="en" data-v="3">Now ye are clean through the word which I have spoken unto you.</p>
-<p lang="en" data-v="4">Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me.</p>
-<p lang="en" data-v="5">I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.</p>
-<p lang="en" data-v="6">If a man abide not in me, he is cast forth as a branch, and is withered; and men gather them, and cast them into the fire, and they are burned.</p>
-<p lang="en" data-v="7">If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.</p>
-<p lang="en" data-v="8">Herein is my Father glorified, that ye bear much fruit; so shall ye be my disciples.</p>
-<p lang="en" data-v="9">As the Father hath loved me, so have I loved you: continue ye in my love.</p>
-<p lang="en" data-v="10">If ye keep my commandments, ye shall abide in my love; even as I have kept my Father’s commandments, and abide in his love.</p>
-<p lang="en" data-v="11">These things have I spoken unto you, that my joy might remain in you, and that your joy might be full.</p>
-<p lang="en" data-v="12">This is my commandment, That ye love one another, as I have loved you.</p>
-<p lang="en" data-v="13">Greater love hath no man than this, that a man lay down his life for his friends.</p>
-<p lang="en" data-v="14">Ye are my friends, if ye do whatsoever I command you.</p>
-<p lang="en" data-v="15">Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you.</p>
-<p lang="en" data-v="16">Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain: that whatsoever ye shall ask of the Father in my name, he may give it you.</p>
-<p lang="en" data-v="17">These things I command you, that ye love one another.</p>
-<p lang="en" data-v="18">If the world hate you, ye know that it hated me before it hated you.</p>
-<p lang="en" data-v="19">If ye were of the world, the world would love his own: but because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you.</p>
-<p lang="en" data-v="20">Remember the word that I said unto you, The servant is not greater than his lord. If they have persecuted me, they will also persecute you; if they have kept my saying, they will keep yours also.</p>
-<p lang="en" data-v="21">But all these things will they do unto you for my name’s sake, because they know not him that sent me.</p>
-<p lang="en" data-v="22">If I had not come and spoken unto them, they had not had sin: but now they have no cloak for their sin.</p>
-<p lang="en" data-v="23">He that hateth me hateth my Father also.</p>
-<p lang="en" data-v="24">If I had not done among them the works which none other man did, they had not had sin: but now have they both seen and hated both me and my Father.</p>
-<p lang="en" data-v="25">But this cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause.</p>
-<p lang="en" data-v="26">But when the Comforter is come, whom I will send unto you from the Father, even the Spirit of truth, which proceedeth from the Father, he shall testify of me:</p>
-<p lang="en" data-v="27">And ye also shall bear witness, because ye have been with me from the beginning.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-151.html">Psalmen 151</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">This Psalm is a genuine one of David, though supernumerary, composed when he fought in single combat with Goliad. I was small among my brethren, and youngest in my father&#x27;s house: I tended my father&#x27;s sheep.</p>
-<p lang="en" data-v="2">My hands formed a musical instrument, and my fingers tuned a psaltery.</p>
-<p lang="en" data-v="3">And who shall tell my Lord? the Lord himself, he himself hears.</p>
-<p lang="en" data-v="4">He sent forth his angel, and took me from my father&#x27;s sheep, and he anointed me with the oil of his anointing.</p>
-<p lang="en" data-v="5">My brothers were handsome and tall; but the Lord did not take pleasure in them.</p>
-<p lang="en" data-v="6">I went forth to meet the Philistine; and he cursed me by his idols.</p>
-<p lang="en" data-v="7">But I drew his own sword, and beheaded him, and removed reproach from the children of Israel.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-koningen-1.html">1 Koningen (3 Koninkrijken) 1</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And king David was old and advanced in days, and they covered him with clothes, and he was not warmed.</p>
-<p lang="en" data-v="2">And his servants said, Let them seek for the king a young virgin, and she shall wait on the king, and cherish him, and lie with him, and my lord the king shall be warmed.</p>
-<p lang="en" data-v="3">So they sought for a fair damsel out of all the coasts of Israel; and they found Abisag the Somanite, and they brought her to the king.</p>
-<p lang="en" data-v="4">And the damsel was extremely beautiful, and she cherished the king, and ministered to him, but the king knew her not.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And Adonias the son of Aggith exalted himself, saying, I will be king; and he prepared for himself chariots and horses, and fifty men to run before him.</p>
-<p lang="en" data-v="6">And his father never at any time checked him, saying, Why hast thou done thus? and he was also very handsome in appearance, and his mother bore him after Abessalom.</p>
-<p lang="en" data-v="7">And he conferred with Joab the son of Saruia, and with Abiathar the priest, and they followed after Adonias.</p>
-<p lang="en" data-v="8">But Sadoc the priest, and Banæas the son of Jodae, and Nathan the prophet, and Semei, and Resi, and the mighty men of David, did not follow Adonias.</p>
-<p lang="en" data-v="9">And Adonias sacrificed sheep and calves and lambs by the stone of Zoelethi, which was near Rogel: and he called all his brethren, and all the adult men of Juda, servants of the king.</p>
-<p lang="en" data-v="10">But Nathan the prophet, and Banæas, and the mighty men, and Solomon his brother, he did not call.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">And Nathan spoke to Bersabee the mother of Solomon, saying, Hast thou not heard that Adonias the son of Aggith reigns, and our lord David knows it not?</p>
-<p lang="en" data-v="12">And now come, let me, I pray, give thee counsel, and thou shalt rescue thy life, and the life of thy son Solomon.</p>
-<p lang="en" data-v="13">Haste, and go in to king David, and thou shalt speak to him, saying, Hast not thou, my lord, O king, sworn to thine handmaid, saying, Thy son Solomon shall reign after me, and he shall sit upon my throne? why then does Adonias reign?</p>
-<p lang="en" data-v="14">And behold, while thou art still speaking there with the king, I also will come in after thee, and will confirm thy words.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">So Bersabee went in to the king into the chamber: and the king was very old, and Abisag the Somanite was ministering to the king.</p>
-<p lang="en" data-v="16">And Bersabee bowed, and did obeisance to the king; and the king said, What is thy request?</p>
-<p lang="en" data-v="17">And she said, My lord, thou didst swear by the Lord thy God to thine handmaid, saying, Thy son Solomon shall reign after me, and shall sit upon my throne.</p>
-<p lang="en" data-v="18">And now, behold, Adonias reigns, and thou, my lord, O king, knowest it not.</p>
-<p lang="en" data-v="19">And he has sacrificed calves and lambs and sheep in abundance, and has called all the king&#x27;s sons, and Abiathar the priest and Joab the commander-in-chief of the host; but Solomon thy servant he has not called.</p>
-<p lang="en" data-v="20">And thou, my lord, O king,—the eyes of all Israel are upon thee, to tell them who shall sit upon the throne of my lord the king after him.</p>
-<p lang="en" data-v="21">And it shall come to pass, when my lord the king shall sleep with his fathers, that I and Solomon my son shall be offenders.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And behold, while she was yet talking with the king, Nathan the prophet came. And it was reported to the king,</p>
-<p lang="en" data-v="23">Behold, Nathan the prophet is here: and he came in to the king&#x27;s presence, and did obeisance to the king with his face to the ground.</p>
-<p lang="en" data-v="24">And Nathan said, My lord, O king, didst thou say, Adonias shall reign after me, and he shall sit upon my throne?</p>
-<p lang="en" data-v="25">For he has gone down to-day, and has sacrificed calves and lambs and sheep in abundance, and has called all the king&#x27;s sons, and the chiefs of the army, and Abiathar the priest; and, behold, they are eating and drinking before him, and they said, Long live king Adonias.</p>
-<p lang="en" data-v="26">But he has not invited me thy servant, and Sadoc the priest, and Banæas the son of Jodae, and Solomon thy servant.</p>
-<p lang="en" data-v="27">Has this matter happened by the authority of my lord the king, and hast thou not made known to thy servant who shall sit upon the throne of my lord the king after him?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">And king David answered and said, Call me Bersabee: and she came in before the king, and stood before him.</p>
-<p lang="en" data-v="29">And the king swore, and said, As the Lord lives who redeemed my soul out of all affliction,</p>
-<p lang="en" data-v="30">as I swore to thee by the Lord God of Israel, saying, Solomon thy son shall reign after me, and he shall sit upon my throne in my stead, so will I do this day.</p>
-<p lang="en" data-v="31">And Bersabee bowed with her face to the ground, and did obeisance to the king, and said, Let my lord king David live for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">And king David said, Call me Sadoc the priest, and Nathan the prophet, and Banæas the son of Jodae: and they came in before the king.</p>
-<p lang="en" data-v="33">And the king said to them, Take the servants of your lord with you, and mount my son Solomon upon my own mule, and bring him down to Gion.</p>
-<p lang="en" data-v="34">And there let Sadoc the priest and Nathan the prophet anoint him to be king over Israel, and do ye sound the trumpet, and ye shall say, Let king Solomon live.</p>
-<p lang="en" data-v="35">And he shall sit upon my throne, and reign in my stead: and I have given charge that he should be for a prince over Israel and Juda.</p>
-<p lang="en" data-v="36">And Banæas the son of Jodae answered the king and said, So let it be: may the Lord God of my lord the king confirm it.</p>
-<p lang="en" data-v="37">As the Lord was with my lord the king, so let him be with Solomon, and let him exalt his throne beyond the throne of my lord king David.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="38">And Sadoc the priest went down, and Nathan the prophet, and Banæas son of Jodae, and the Cherethite, and the Phelethite, and they mounted Solomon upon the mule of king David, and led him away to Gion.</p>
-<p lang="en" data-v="39">And Sadoc the priest took the horn of oil out of the tabernacle, and anointed Solomon, and blew the trumpet; and all the people said, Let king Solomon live.</p>
-<p lang="en" data-v="40">And all the people went up after him, and they danced in choirs, and rejoiced with great joy, and the earth quaked with their voice.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="41">And Adonias and all his guests heard, and they had just left off eating: and Joab heard the sound of the trumpet, and said, What means the voice of the city in tumult?</p>
-<p lang="en" data-v="42">While he was yet speaking, behold, Jonathan the son of Abiathar the priest came in: and Adonias said, Come in, for thou art a mighty man, and thou comest to bring glad tidings.</p>
-<p lang="en" data-v="43">And Jonathan answered and said, Verily our lord king David has made Solomon king:</p>
-<p lang="en" data-v="44">and the king has sent with him Sadoc the priest, and Nathan the prophet, and Banæas the son of Jodae, and the Cherethite, and the Phelethite, and they have mounted him on the king&#x27;s mule;</p>
-<p lang="en" data-v="45">and Sadoc the priest and Nathan the prophet have anointed him in Gion, and have gone up thence rejoicing, and the city resounded: this is the sound which ye have heard.</p>
-<p lang="en" data-v="46">And Solomon is seated upon the throne of the kingdom.</p>
-<p lang="en" data-v="47">And the servants of the king have gone in to bless our lord king David, saying, God make the name of Solomon better than thy name, and make his throne greater than thy throne; and the king worshipped upon his bed.</p>
-<p lang="en" data-v="48">Moreover thus said the king, Blessed be the Lord God of Israel, who has this day appointed one of my seed sitting on my throne, and my eyes see it.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="49">And all the guests of Adonias were dismayed, and every man went his way.</p>
-<p lang="en" data-v="50">And Adonias feared because of Solomon, and arose, and departed, and laid hold on the horns of the altar.</p>
-<p lang="en" data-v="51">And it was reported to Solomon, saying, Behold, Adonias fears king Solomon, and holds the horns of the altar, saying, Let Solomon swear to me this day, that he will not slay his servant with the sword.</p>
-<p lang="en" data-v="52">And Solomon said, If he should be a valiant man, there shall not a hair of his fall to the ground; but if evil be found in him, he shall die.</p>
-<p lang="en" data-v="53">And king Solomon sent, and they brought him away from the altar; and he went in and did obeisance to king Solomon: and Solomon said to him, Go to thy house.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-160.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-160.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-159.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-161.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 160</h1><p class="pl-eenv"><a class="lzbtn" href="dag-160-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-15&quot;, &quot;Ioánnes 15&quot;], [&quot;psalmen-151&quot;, &quot;Psalmen 151&quot;], [&quot;1-koningen-1&quot;, &quot;1 Koningen (3 Koninkrijken) 1&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-kolossenzen.html">Belijdenis uit Kolossenzen (Colossians 1:15–20)</a></li>
 <li><a href="../../en/psalms/psalm124.html">Psalm 124</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-159.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-161.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

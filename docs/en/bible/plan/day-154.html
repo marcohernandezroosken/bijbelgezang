@@ -1,272 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 154</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-153.html">‹ Previous day</a><a href="day-155.html">Next day ›</a><a href="day-154-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 154</h1>
-<section>
-<h2><a href="../johannes-9.html">Ioánnes 9</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And as Jesus passed by, he saw a man which was blind from his birth.</p>
-<p lang="en" data-v="2">And his disciples asked him, saying, Master, who did sin, this man, or his parents, that he was born blind?</p>
-<p lang="en" data-v="3">Jesus answered, Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him.</p>
-<p lang="en" data-v="4">I must work the works of him that sent me, while it is day: the night cometh, when no man can work.</p>
-<p lang="en" data-v="5">As long as I am in the world, I am the light of the world.</p>
-<p lang="en" data-v="6">When he had thus spoken, he spat on the ground, and made clay of the spittle, and he anointed the eyes of the blind man with the clay,</p>
-<p lang="en" data-v="7">And said unto him, Go, wash in the pool of Siloam, (which is by interpretation, Sent.) He went his way therefore, and washed, and came seeing.</p>
-<p lang="en" data-v="8">The neighbours therefore, and they which before had seen him that he was blind, said, Is not this he that sat and begged?</p>
-<p lang="en" data-v="9">Some said, This is he: others said, He is like him: but he said, I am he.</p>
-<p lang="en" data-v="10">Therefore said they unto him, How were thine eyes opened?</p>
-<p lang="en" data-v="11">He answered and said, A man that is called Jesus made clay, and anointed mine eyes, and said unto me, Go to the pool of Siloam, and wash: and I went and washed, and I received sight.</p>
-<p lang="en" data-v="12">Then said they unto him, Where is he? He said, I know not.</p>
-<p lang="en" data-v="13">They brought to the Pharisees him that aforetime was blind.</p>
-<p lang="en" data-v="14">And it was the sabbath day when Jesus made the clay, and opened his eyes.</p>
-<p lang="en" data-v="15">Then again the Pharisees also asked him how he had received his sight. He said unto them, He put clay upon mine eyes, and I washed, and do see.</p>
-<p lang="en" data-v="16">Therefore said some of the Pharisees, This man is not of God, because he keepeth not the sabbath day. Others said, How can a man that is a sinner do such miracles? And there was a division among them.</p>
-<p lang="en" data-v="17">They say unto the blind man again, What sayest thou of him, that he hath opened thine eyes? He said, He is a prophet.</p>
-<p lang="en" data-v="18">But the Jews did not believe concerning him, that he had been blind, and received his sight, until they called the parents of him that had received his sight.</p>
-<p lang="en" data-v="19">And they asked them, saying, Is this your son, who ye say was born blind? how then doth he now see?</p>
-<p lang="en" data-v="20">His parents answered them and said, We know that this is our son, and that he was born blind:</p>
-<p lang="en" data-v="21">But by what means he now seeth, we know not; or who hath opened his eyes, we know not: he is of age; ask him: he shall speak for himself.</p>
-<p lang="en" data-v="22">These words spake his parents, because they feared the Jews: for the Jews had agreed already, that if any man did confess that he was Christ, he should be put out of the synagogue.</p>
-<p lang="en" data-v="23">Therefore said his parents, He is of age; ask him.</p>
-<p lang="en" data-v="24">Then again called they the man that was blind, and said unto him, Give God the praise: we know that this man is a sinner.</p>
-<p lang="en" data-v="25">He answered and said, Whether he be a sinner or no, I know not: one thing I know, that, whereas I was blind, now I see.</p>
-<p lang="en" data-v="26">Then said they to him again, What did he to thee? how opened he thine eyes?</p>
-<p lang="en" data-v="27">He answered them, I have told you already, and ye did not hear: wherefore would ye hear it again? will ye also be his disciples?</p>
-<p lang="en" data-v="28">Then they reviled him, and said, Thou art his disciple; but we are Moses’ disciples.</p>
-<p lang="en" data-v="29">We know that God spake unto Moses: as for this fellow, we know not from whence he is.</p>
-<p lang="en" data-v="30">The man answered and said unto them, Why herein is a marvellous thing, that ye know not from whence he is, and yet he hath opened mine eyes.</p>
-<p lang="en" data-v="31">Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth.</p>
-<p lang="en" data-v="32">Since the world began was it not heard that any man opened the eyes of one that was born blind.</p>
-<p lang="en" data-v="33">If this man were not of God, he could do nothing.</p>
-<p lang="en" data-v="34">They answered and said unto him, Thou wast altogether born in sins, and dost thou teach us? And they cast him out.</p>
-<p lang="en" data-v="35">Jesus heard that they had cast him out; and when he had found him, he said unto him, Dost thou believe on the Son of God?</p>
-<p lang="en" data-v="36">He answered and said, Who is he, Lord, that I might believe on him?</p>
-<p lang="en" data-v="37">And Jesus said unto him, Thou hast both seen him, and it is he that talketh with thee.</p>
-<p lang="en" data-v="38">And he said, Lord, I believe. And he worshipped him.</p>
-<p lang="en" data-v="39">And Jesus said, For judgment I am come into this world, that they which see not might see; and that they which see might be made blind.</p>
-<p lang="en" data-v="40">And some of the Pharisees which were with him heard these words, and said unto him, Are we blind also?</p>
-<p lang="en" data-v="41">Jesus said unto them, If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-105.html">Psalms 105</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Alleluia. Give thanks to the Lord; for he is good: for his mercy endures for ever.</p>
-<p lang="en" data-v="2">Who shall tell the mighty acts of the Lord? who shall cause all his praises to be heard?</p>
-<p lang="en" data-v="3">Blessed are they that keep judgment, and do righteousness at all times.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">Remember us, O Lord, with the favour thou hast to thy people: visit us with thy salvation;</p>
-<p lang="en" data-v="5">that we may behold the good of thine elect, that we may rejoice in the gladness of thy nation, that we may glory with thine inheritance.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">We have sinned with our fathers, we have transgressed, we have done unrighteously.</p>
-<p lang="en" data-v="7">Our fathers in Egypt understood not thy wonders, and remembered not the multitude of thy mercy; but provoked him as they went up by the Red Sea.</p>
-<p lang="en" data-v="8">Yet he saved them for his name&#x27;s sake, that he might cause his mighty power to be known.</p>
-<p lang="en" data-v="9">And he rebuked the Red Sea, and it was dried up: so he led them through the deep as through the wilderness.</p>
-<p lang="en" data-v="10">And he saved them out of the hand of them that hated them, and redeemed them out of the hand of the enemy.</p>
-<p lang="en" data-v="11">The water covered those that oppressed them: there was not one of them left.</p>
-<p lang="en" data-v="12">Then they believed his words, and celebrated his praise.</p>
-<p lang="en" data-v="13">They made haste, they forgot his works; they waited not for his counsel.</p>
-<p lang="en" data-v="14">And they lusted exceedingly in the wilderness, and tempted God in the dry land.</p>
-<p lang="en" data-v="15">And he gave them their request, and sent fulness into their souls.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">They provoked Moses also in the camp, and Aaron the holy one of the Lord.</p>
-<p lang="en" data-v="17">The earth opened and swallowed up Dathan, and closed upon the congregation of Abiron.</p>
-<p lang="en" data-v="18">And a fire was kindled in their congregation, and a flame burnt up the sinners.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And they made a calf in Choreb, and worshipped the graven image,</p>
-<p lang="en" data-v="20">and they changed their glory into the similitude of a calf that feeds on grass.</p>
-<p lang="en" data-v="21">They forgot God that saved them, who had wrought great deeds in Egypt;</p>
-<p lang="en" data-v="22">wondrous works in the land of Cham, and terrible things at the Red Sea.</p>
-<p lang="en" data-v="23">So he said that he would have destroyed them, had not Moses his chosen stood before him in the breach, to turn him away from the fierceness of his anger, so that he should not destroy them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">Moreover they set at nought the desirable land, and believed not his word.</p>
-<p lang="en" data-v="25">And they murmured in their tents: they hearkened not to the voice of the Lord.</p>
-<p lang="en" data-v="26">So he lifted up his hand against them, to cast them down in the wilderness;</p>
-<p lang="en" data-v="27">and to cast down their seed among the nations, and to scatter them in the countries.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">They were joined also to Beelphegor, and ate the sacrifices of the dead. And they provoked him with their devices;</p>
-<p lang="en" data-v="29">and destruction was multiplied among them.</p>
-<p lang="en" data-v="30">Then Phinees stood up, and made atonement: and the plague ceased.</p>
-<p lang="en" data-v="31">And it was counted to him for righteousness, to all generations for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">They provoked him also at the water of Strife, and Moses was hurt for their sakes;</p>
-<p lang="en" data-v="33">for they provoked his spirit, and he spoke unadvisedly with his lips.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">They destroyed not the nations which the Lord told them to destroy;</p>
-<p lang="en" data-v="35">but were mingled with the heathen, and learned their works.</p>
-<p lang="en" data-v="36">And they served their graven images; and it became an offence to them.</p>
-<p lang="en" data-v="37">And they sacrificed their sons and their daughters to devils,</p>
-<p lang="en" data-v="38">and shed innocent blood, the blood of their sons and daughters, whom they sacrificed to the idols of Chanaan; and the land was defiled with blood,</p>
-<p lang="en" data-v="39">and was polluted with their works; and they went a whoring with their own devices.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">So the Lord was very angry with his people, and he abhorred his inheritance.</p>
-<p lang="en" data-v="41">And he delivered them into the hands of their enemies; and they that hated them ruled over them.</p>
-<p lang="en" data-v="42">And their enemies oppressed them, and they were brought down under their hands.</p>
-<p lang="en" data-v="43">Many a time he delivered them; but they provoked him by their counsel, and they were brought low by their iniquities.</p>
-<p lang="en" data-v="44">Yet the Lord looked upon their affliction, when he heard their petition.</p>
-<p lang="en" data-v="45">And he remembered his covenant, and repented according to the multitude of his mercy.</p>
-<p lang="en" data-v="46">And he caused them to be pitied in the sight of all who carried them captive.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="47">Save us, O Lord our God, and gather us from among the heathen, that we may give thanks to thy holy name, that we may glory in thy praise.</p>
-<p lang="en" data-v="48">Blessed be the Lord God of Israel from everlasting and to everlasting; and all the people shall say, Amen, Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-106.html">Psalms 106</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Alleluia. Give thanks to the Lord, for he is good; for his mercy endures for ever.</p>
-<p lang="en" data-v="2">Let them say so who have been redeemed by the Lord, whom he has redeemed from the hand of the enemy;</p>
-<p lang="en" data-v="3">and gathered them out of the countries, from the east, and west, and north, and south.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">They wandered in the wilderness in a dry land; they found no way to a city of habitation.</p>
-<p lang="en" data-v="5">Hungry and thirsty, their soul fainted in them.</p>
-<p lang="en" data-v="6">Then they cried to the Lord in their affliction, and he delivered them out of their distresses.</p>
-<p lang="en" data-v="7">And he guided them into a straight path, that they might go to a city of habitation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Let them acknowledge to the Lord his mercies, and his wonderful works to the children of men.</p>
-<p lang="en" data-v="9">For he satisfies the empty soul, and fills the hungry soul with good things,</p>
-<p lang="en" data-v="10">even them that sit in darkness and the shadow of death, fettered in poverty and iron;</p>
-<p lang="en" data-v="11">because they rebelled against the words of God, and provoked the counsel of the Most High.</p>
-<p lang="en" data-v="12">So their heart was brought low with troubles; they were weak, and there was no helper.</p>
-<p lang="en" data-v="13">Then they cried to the Lord in their affliction, and he saved them out of their distresses.</p>
-<p lang="en" data-v="14">And he brought them out of darkness and the shadow of death, and broke their bonds asunder.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Let them acknowledge to the Lord his mercies, and his wonders to the children of men.</p>
-<p lang="en" data-v="16">For he broke to pieces the brazen gates, and crushed the iron bars.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">He helped them out of the way of their iniquity; for they were brought low because of their iniquities.</p>
-<p lang="en" data-v="18">Their soul abhorred all meat; and they drew near to the gates of death.</p>
-<p lang="en" data-v="19">Then they cried to the Lord in their affliction, and he saved them out of their distresses.</p>
-<p lang="en" data-v="20">He sent his word, and healed them, and delivered them out of their destructions.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">Let them acknowledge to the Lord his mercies, and his wonderful works to the children of men.</p>
-<p lang="en" data-v="22">And let them offer to him the sacrifice of praise, and proclaim his works with exultation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">They that go down to the sea in ships, doing business in many waters;</p>
-<p lang="en" data-v="24">these men have seen the works of the Lord, and his wonders in the deep.</p>
-<p lang="en" data-v="25">He speaks, and the stormy wind arises, and its waves are lifted up.</p>
-<p lang="en" data-v="26">They go up to the heavens, and go down to the depths; their soul melts because of troubles.</p>
-<p lang="en" data-v="27">They are troubled, they stagger as a drunkard, and all their wisdom is swallowed up.</p>
-<p lang="en" data-v="28">Then they cry to the Lord in their affliction, and he brings them out of their distresses.</p>
-<p lang="en" data-v="29">And he commands the storm, and it is calmed into a gentle breeze, and its waves are still.</p>
-<p lang="en" data-v="30">And they are glad, because they are quiet; and he guides them to their desired haven.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">Let them acknowledge to the Lord his mercies, and his wonderful works to the children of men.</p>
-<p lang="en" data-v="32">Let them exalt him in the congregation of the people, and praise him in the seat of the elders.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">He turns rivers into a desert, and streams of water into a dry land;</p>
-<p lang="en" data-v="34">a fruitful land into saltness, for the wickedness of them that dwell in it.</p>
-<p lang="en" data-v="35">He turns a wilderness into pools of water, and a dry land into streams of water.</p>
-<p lang="en" data-v="36">And there he causes the hungry to dwell, and they establish for themselves cities of habitation.</p>
-<p lang="en" data-v="37">And they sow fields, and plant vineyards, and they yield fruit of increase.</p>
-<p lang="en" data-v="38">And he blesses them, and they multiply exceedingly, and he diminishes not the number of their cattle.</p>
-<p lang="en" data-v="39">Again they become few, and are brought low, by the pressure of evils and pain.</p>
-<p lang="en" data-v="40">Contempt is poured upon their princes, and he causes them to wander in a desert and trackless land.</p>
-<p lang="en" data-v="41">But he helps the poor out of poverty, and makes him families as a flock.</p>
-<p lang="en" data-v="42">The upright shall see and rejoice; and all iniquity shall stop her mouth.</p>
-<p lang="en" data-v="43">Who is wise, and will observe these things, and understand the mercies of the Lord?</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-107.html">Psalms 107</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Song of a Psalm by David.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">O God, my heart is ready, my heart is ready; I will sing and sing psalms with my glory.</p>
-<p lang="en" data-v="3">Awake, psaltery and harp; I will awake early.</p>
-<p lang="en" data-v="4">I will give thanks to thee, O Lord, among the people; I will sing praise to thee among the Gentiles.</p>
-<p lang="en" data-v="5">For thy mercy is great above the heavens, and thy truth reaches to the clouds.</p>
-<p lang="en" data-v="6">Be thou exalted, O God, above the heavens; and thy glory above all the earth.</p>
-<p lang="en" data-v="7">That thy beloved ones may be delivered, save with thy right hand, and hear me. God has spoken in his sanctuary;</p>
-<p lang="en" data-v="8">I will be exalted, and will divide Sicima, and will measure out the valley of tents.</p>
-<p lang="en" data-v="9">Galaad is mine; and Manasses is mine; and Ephraim is the help of mine head; Judas is my king;</p>
-<p lang="en" data-v="10">Moab is the caldron of my hope; over Idumea will I cast my sandal; the Philistines are made subject to me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">Who will bring me into the fortified city? or who will guide me to Idumea?</p>
-<p lang="en" data-v="12">Wilt not thou, O God, who hast rejected us? and wilt not thou, O God, go forth with our hosts?</p>
-<p lang="en" data-v="13">Give us help from tribulation: for vain is the help of man.</p>
-<p lang="en" data-v="14">Through God we shall do valiantly; and he will bring to nought our enemies.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-108.html">Psalms 108</a></h2>
-<div class="al">
-<p lang="en" data-v="1">For the end, a Psalm of David. O God, pass not over my praise in silence;</p>
-<p lang="en" data-v="2">for the mouth of the sinner and the mouth of the crafty man have been opened against me: they have spoken against me with a crafty tongue.</p>
-<p lang="en" data-v="3">And they have compassed me with words of hatred; and fought against me without a cause.</p>
-<p lang="en" data-v="4">Instead of loving me, they falsely accused me: but I continued to pray.</p>
-<p lang="en" data-v="5">And they rewarded me evil for good, and hatred for my love.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Set thou a sinner against him; and let the devil stand at his right hand.</p>
-<p lang="en" data-v="7">When he is judged, let him go forth condemned: and let his prayer become sin.</p>
-<p lang="en" data-v="8">Let his days be few: and let another take his office of overseer.</p>
-<p lang="en" data-v="9">Let his children be orphans, and his wife a widow.</p>
-<p lang="en" data-v="10">Let his children wander without a dwelling-place, and beg: let them be cast out of their habitations.</p>
-<p lang="en" data-v="11">Let his creditor exact all that belongs to him: and let strangers spoil his labours.</p>
-<p lang="en" data-v="12">Let him have no helper; neither let there be any one to have compassion on his fatherless children.</p>
-<p lang="en" data-v="13">Let his children be given up to utter destruction: in one generation let his name be blotted out.</p>
-<p lang="en" data-v="14">Let the iniquity of his fathers be remembered before the Lord; and let not the sin of his mother be blotted out.</p>
-<p lang="en" data-v="15">Let them be before the Lord continually; and let their memorial be blotted out from the earth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Because he remembered not to shew mercy, but persecuted the needy and poor man, and that to slay him that was pricked in the heart.</p>
-<p lang="en" data-v="17">He loved cursing also, and it shall come upon him; and he took not pleasure in blessing, so it shall be removed far from him.</p>
-<p lang="en" data-v="18">Yea, he put on cursing as a garment, and it is come as water into his bowels, and as oil into his bones.</p>
-<p lang="en" data-v="19">Let it be to him as a garment which he puts on, and as a girdle with which he girds himself continually.</p>
-<p lang="en" data-v="20">This is the dealing of the Lord with those who falsely accuse me, and of them that speak evil against my soul.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">But thou, O Lord, Lord, deal mercifully with me, for thy name&#x27;s sake: for thy mercy is good.</p>
-<p lang="en" data-v="22">Deliver me, for I am poor and needy; and my heart is troubled within me.</p>
-<p lang="en" data-v="23">I am removed as a shadow in its going down: I am tossed up and down like locusts.</p>
-<p lang="en" data-v="24">My knees are weakened through fasting, and my flesh is changed by reason of the want of oil.</p>
-<p lang="en" data-v="25">I became also a reproach to them: when they saw me they shook their heads.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">Help me, O Lord my God; and save me according to thy mercy.</p>
-<p lang="en" data-v="27">And let them know that this is thy hand; and that thou, Lord, hast wrought it.</p>
-<p lang="en" data-v="28">Let them curse, but thou shalt bless: let them that rise up against me be ashamed, but let thy servant rejoice.</p>
-<p lang="en" data-v="29">Let those that falsely accuse me be clothed with shame, and let them cover themselves with their shame as with a mantle.</p>
-<p lang="en" data-v="30">I will give thanks to the Lord abundantly with my mouth; and in the midst of many I will praise him.</p>
-<p lang="en" data-v="31">For he stood on the right hand of the poor, to save me from them that persecute my soul.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-154.html" hreflang="nl" lang="nl">NL</a><a href="day-154.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-153.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-155.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 154</h1><p class="pl-eenv"><a class="lzbtn" href="day-154-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-9&quot;, &quot;Ioánnes 9&quot;], [&quot;psalmen-105&quot;, &quot;Psalms 105&quot;], [&quot;psalmen-106&quot;, &quot;Psalms 106&quot;], [&quot;psalmen-107&quot;, &quot;Psalms 107&quot;], [&quot;psalmen-108&quot;, &quot;Psalms 108&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-engelen.html">Song of the angels (Sanctus and Gloria) (Esaḯas 6:3; Revelation 4:8; Luke 2:14; Matthew 21:9)</a></li>
 <li><a href="../../../en/psalms/psalm118.html">Psalm 118:145–160</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-153.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-155.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

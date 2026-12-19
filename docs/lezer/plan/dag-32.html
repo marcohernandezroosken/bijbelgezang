@@ -1,146 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 32</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-31.html">‹ Vorige dag</a><a href="dag-33.html">Volgende dag ›</a><a href="dag-32-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 32</h1>
-<section>
-<h2><a href="../1-tessalonicenzen-5.html">1 Tessalonicenzen 5</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">But of the times and the seasons, brethren, ye have no need that I write unto you.</p>
-<p lang="en" data-v="2">For yourselves know perfectly that the day of the Lord so cometh as a thief in the night.</p>
-<p lang="en" data-v="3">For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.</p>
-<p lang="en" data-v="4">But ye, brethren, are not in darkness, that that day should overtake you as a thief.</p>
-<p lang="en" data-v="5">Ye are all the children of light, and the children of the day: we are not of the night, nor of darkness.</p>
-<p lang="en" data-v="6">Therefore let us not sleep, as do others; but let us watch and be sober.</p>
-<p lang="en" data-v="7">For they that sleep sleep in the night; and they that be drunken are drunken in the night.</p>
-<p lang="en" data-v="8">But let us, who are of the day, be sober, putting on the breastplate of faith and love; and for an helmet, the hope of salvation.</p>
-<p lang="en" data-v="9">For God hath not appointed us to wrath, but to obtain salvation by our Lord Jesus Christ,</p>
-<p lang="en" data-v="10">Who died for us, that, whether we wake or sleep, we should live together with him.</p>
-<p lang="en" data-v="11">Wherefore comfort yourselves together, and edify one another, even as also ye do.</p>
-<p lang="en" data-v="12">And we beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you;</p>
-<p lang="en" data-v="13">And to esteem them very highly in love for their work’s sake. And be at peace among yourselves.</p>
-<p lang="en" data-v="14">Now we exhort you, brethren, warn them that are unruly, comfort the feebleminded, support the weak, be patient toward all men.</p>
-<p lang="en" data-v="15">See that none render evil for evil unto any man; but ever follow that which is good, both among yourselves, and to all men.</p>
-<p lang="en" data-v="16">Rejoice evermore.</p>
-<p lang="en" data-v="17">Pray without ceasing.</p>
-<p lang="en" data-v="18">In every thing give thanks: for this is the will of God in Christ Jesus concerning you.</p>
-<p lang="en" data-v="19">Quench not the Spirit.</p>
-<p lang="en" data-v="20">Despise not prophesyings.</p>
-<p lang="en" data-v="21">Prove all things; hold fast that which is good.</p>
-<p lang="en" data-v="22">Abstain from all appearance of evil.</p>
-<p lang="en" data-v="23">And the very God of peace sanctify you wholly; and I pray God your whole spirit and soul and body be preserved blameless unto the coming of our Lord Jesus Christ.</p>
-<p lang="en" data-v="24">Faithful is he that calleth you, who also will do it.</p>
-<p lang="en" data-v="25">Brethren, pray for us.</p>
-<p lang="en" data-v="26">Greet all the brethren with an holy kiss.</p>
-<p lang="en" data-v="27">I charge you by the Lord that this epistle be read unto all the holy brethren.</p>
-<p lang="en" data-v="28">The grace of our Lord Jesus Christ be with you. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-tessalonicenzen-1.html">2 Tessalonicenzen 1</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ:</p>
-<p lang="en" data-v="2">Grace unto you, and peace, from God our Father and the Lord Jesus Christ.</p>
-<p lang="en" data-v="3">We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth;</p>
-<p lang="en" data-v="4">So that we ourselves glory in you in the churches of God for your patience and faith in all your persecutions and tribulations that ye endure:</p>
-<p lang="en" data-v="5">Which is a manifest token of the righteous judgment of God, that ye may be counted worthy of the kingdom of God, for which ye also suffer:</p>
-<p lang="en" data-v="6">Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;</p>
-<p lang="en" data-v="7">And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,</p>
-<p lang="en" data-v="8">In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:</p>
-<p lang="en" data-v="9">Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;</p>
-<p lang="en" data-v="10">When he shall come to be glorified in his saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.</p>
-<p lang="en" data-v="11">Wherefore also we pray always for you, that our God would count you worthy of this calling, and fulfil all the good pleasure of his goodness, and the work of faith with power:</p>
-<p lang="en" data-v="12">That the name of our Lord Jesus Christ may be glorified in you, and ye in him, according to the grace of our God and the Lord Jesus Christ.</p>
-</div>
-</section>
-<section>
-<h2><a href="../exodus-14.html">Exodus 14</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord spoke to Moses, saying,</p>
-<p lang="en" data-v="2">Speak to the children of Israel, and let them turn and encamp before the village, between Magdol and the sea, opposite Beel-sepphon: before them shalt thou encamp by the sea.</p>
-<p lang="en" data-v="3">And Pharao will say to his people, As for these children of Israel, they are wandering in the land, for the wilderness has shut them in.</p>
-<p lang="en" data-v="4">And I will harden the heart of Pharao, and he shall pursue after them; and I will be glorified in Pharao, and in all his host, and all the Egyptians shall know that I am the Lord. And they did so.</p>
-<p lang="en" data-v="5">And it was reported to the king of the Egyptians that the people had fled: and the heart of Pharao was turned, and that of his servants against the people; and they said, What is this that we have done, to let the children of Israel go, so that they should not serve us?</p>
-<p lang="en" data-v="6">So Pharao yoked his chariots, and led off all his people with himself:</p>
-<p lang="en" data-v="7">having also taken six hundred chosen chariots, and all the cavalry of the Egyptians, and rulers over all.</p>
-<p lang="en" data-v="8">And the Lord hardened the heart of Pharao king of Egypt, and of his servants, and he pursued after the children of Israel; and the children of Israel went forth with a high hand.</p>
-<p lang="en" data-v="9">And the Egyptians pursued after them, and found them encamped by the sea; and all the cavalry and the chariots of Pharao, and the horsemen, and his host were before the village, over against Beel-sepphon.</p>
-<p lang="en" data-v="10">And Pharao approached, and the children of Israel having looked up, beheld, and the Egyptians encamped behind them: and they were very greatly terrified, and the children of Israel cried to the Lord;</p>
-<p lang="en" data-v="11">and said to Moses, Because there were no graves in the land of Egypt, hast thou brought us forth to slay us in the wilderness? What is this that thou hast done to us, having brought us out of Egypt?</p>
-<p lang="en" data-v="12">Is not this the word which we spoke to thee in Egypt, saying, Let us alone that we may serve the Egyptians? for it is better for us to serve the Egyptians than to die in this wilderness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And Moses said to the people, Be of good courage: stand and see the salvation which is from the Lord, which he will work for us this day; for as ye have seen the Egyptians to-day, ye shall see them again no more for ever.</p>
-<p lang="en" data-v="14">The Lord shall fight for you, and ye shall hold your peace.</p>
-<p lang="en" data-v="15">And the Lord said to Moses, Why criest thou to me? speak to the children of Israel, and let them proceed.</p>
-<p lang="en" data-v="16">And do thou lift up thy rod, and stretch forth thy hand over the sea, and divide it, and let the children of Israel enter into the midst of the sea on the dry land.</p>
-<p lang="en" data-v="17">And lo! I will harden the heart of Pharao and of all the Egyptians, and they shall go in after them; and I will be glorified upon Pharao, and on all his host, and on his chariots and his horses.</p>
-<p lang="en" data-v="18">And all the Egyptians shall know that I am the Lord, when I am glorified upon Pharao and upon his chariots and his horses.</p>
-<p lang="en" data-v="19">And the angel of God that went before the camp of the children of Israel removed and went behind, and the pillar of the cloud also removed from before them and stood behind them.</p>
-<p lang="en" data-v="20">And it went between the camp of the Egyptians and the camp of Israel, and stood; and there was darkness and blackness; and the night passed, and they came not near to one another during the whole night.</p>
-<p lang="en" data-v="21">And Moses stretched forth his hand over the sea, and the Lord carried back the sea with a strong south wind all the night, and made the sea dry, and the water was divided.</p>
-<p lang="en" data-v="22">And the children of Israel went into the midst of the sea on the dry land, and the water of it was a wall on the right hand and a wall on the left.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">And the Egyptians pursued them and went in after them, and every horse of Pharao, and his chariots, and his horsemen, into the midst of the sea.</p>
-<p lang="en" data-v="24">And it came to pass in the morning watch that the Lord looked forth on the camp of the Egyptians through the pillar of fire and cloud, and troubled the camp of the Egyptians,</p>
-<p lang="en" data-v="25">and bound the axle-trees of their chariots, and caused them to go with difficulty; and the Egyptians said, Let us flee from the face of Israel, for the Lord fights for them against the Egyptians.</p>
-<p lang="en" data-v="26">And the Lord said to Moses, Stretch forth thine hand over the sea, and let the water be turned back to its place, and let it cover the Egyptians coming both upon the chariots and the riders.</p>
-<p lang="en" data-v="27">And Moses stretched forth his hand over the sea, and the water returned to its place toward day; and the Egyptians fled from the water, and the Lord shook off the Egyptians in the midst of the sea.</p>
-<p lang="en" data-v="28">And the water returned and covered the chariots and the riders, and all the forces of Pharao, who entered after them into the sea: and there was not left of them even one.</p>
-<p lang="en" data-v="29">But the children of Israel went along dry land in the midst of the sea, and the water was to them a wall on the right hand, and a wall on the left.</p>
-<p lang="en" data-v="30">So the Lord delivered Israel in that day from the hand of the Egyptians, and Israel saw the Egyptians dead by the shore of the sea.</p>
-<p lang="en" data-v="31">And Israel saw the mighty hand, the things which the Lord did to the Egyptians; and the people feared the Lord, and they believed God and Moses his servant.</p>
-</div>
-</section>
-<section>
-<h2><a href="../exodus-15.html">Exodus 15</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Then sang Moses and the children of Israel this song to God, and spoke, saying, Let us sing to the Lord, for he is very greatly glorified: horse and rider he has thrown into the sea.</p>
-<p lang="en" data-v="2">He was to me a helper and protector for salvation: this is my God, and I will glorify him; my father&#x27;s God, and I will exalt him.</p>
-<p lang="en" data-v="3">The Lord bringing wars to nought, the Lord is his name.</p>
-<p lang="en" data-v="4">He has cast the chariots of Pharao and his host into the sea, the chosen mounted captains: they were swallowed up in the Red Sea.</p>
-<p lang="en" data-v="5">He covered them with the sea: they sank to the depth like a stone.</p>
-<p lang="en" data-v="6">Thy right hand, O God, has been glorified in strength; thy right hand, O God, has broken the enemies.</p>
-<p lang="en" data-v="7">And in the abundance of thy glory thou hast broken the adversaries to pieces: thou sentest forth thy wrath, it devoured them as stubble.</p>
-<p lang="en" data-v="8">And by the breath of thine anger the water parted asunder; the waters were congealed as a wall, the waves were congealed in the midst of the sea.</p>
-<p lang="en" data-v="9">The enemy said, I will pursue, I will overtake, I will divide the spoils; I will satisfy my soul, I will destroy with my sword, my hand shall have dominion.</p>
-<p lang="en" data-v="10">Thou sentest forth thy wind, the sea covered them; they sank like lead in the mighty water.</p>
-<p lang="en" data-v="11">Who is like to thee among the gods, O Lord? who is like to thee? glorified in holiness, marvellous in glories, doing wonders.</p>
-<p lang="en" data-v="12">Thou stretchedst forth thy right hand, the earth swallowed them up.</p>
-<p lang="en" data-v="13">Thou hast guided in thy righteousness this thy people whom thou hast redeemed, by thy strength thou hast called them into thy holy resting-place.</p>
-<p lang="en" data-v="14">The nations heard and were angry, pangs have seized on the dwellers among the Phylistines.</p>
-<p lang="en" data-v="15">Then the princes of Edom, and the chiefs of the Moabites hasted; trembling took hold upon them, all the inhabitants of Chanaan melted away.</p>
-<p lang="en" data-v="16">Let trembling and fear fall upon them; by the greatness of thine arm, let them become as stone; till thy people pass over, O Lord, till this thy people pass over, whom thou hast purchased.</p>
-<p lang="en" data-v="17">Bring them in and plant them in the mountain of their inheritance, in thy prepared habitation, which thou, O Lord, hast prepared; the sanctuary, O Lord, which thine hands have made ready.</p>
-<p lang="en" data-v="18">The Lord reigns for ever and ever and ever.</p>
-<p lang="en" data-v="19">For the horse of Pharao went in with the chariots and horsemen into the sea, and the Lord brought upon them the water of the sea, but the children of Israel walked through dry land in the midst of the sea.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And Mariam the prophetess, the sister of Aaron, having taken a timbrel in her hand—then there went forth all the women after her with timbrels and dances.</p>
-<p lang="en" data-v="21">And Mariam led them, saying, Let us sing to the Lord, for he has been very greatly glorified: the horse and rider has he cast into the sea.</p>
-<p lang="en" data-v="22">So Moses brought up the children of Israel from the Red Sea, and brought them into the wilderness of Sur; and they went three days in the wilderness, and found no water to drink.</p>
-<p lang="en" data-v="23">And they came to Merrha, and could not drink of Merrha, for it was bitter; therefore he named the name of that place, Bitterness.</p>
-<p lang="en" data-v="24">And the people murmured against Moses, saying, What shall we drink?</p>
-<p lang="en" data-v="25">And Moses cried to the Lord, and the Lord shewed him a tree, and he cast it into the water, and the water was sweetened: there he established to him ordinances and judgments, and there he proved him,</p>
-<p lang="en" data-v="26">and said, If thou wilt indeed hear the voice of the Lord thy God, and do things pleasing before him, and wilt hearken to his commands, and keep all his ordinances, no disease which I have brought upon the Egyptians will I bring upon thee, for I am the Lord thy God that heals thee.</p>
-<p lang="en" data-v="27">And they came to Ælim, and there were there twelve fountains of water, and seventy stems of palm-trees; and they encamped there by the waters.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-32.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-32.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-31.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-33.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 32</h1><p class="pl-eenv"><a class="lzbtn" href="dag-32-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;1-tessalonicenzen-5&quot;, &quot;1 Tessalonicenzen 5&quot;], [&quot;2-tessalonicenzen-1&quot;, &quot;2 Tessalonicenzen 1&quot;], [&quot;exodus-14&quot;, &quot;Exodus 14&quot;], [&quot;exodus-15&quot;, &quot;Exodus 15&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-zacharias.html">Ode van Zacharías (Lóukas 1:68–79)</a></li>
 <li><a href="../../en/psalms/cant-mouses-zee.html">Lied van Moüsés bij de zee (Exodus 15:1–19)</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-31.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-33.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

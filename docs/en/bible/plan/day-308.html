@@ -1,105 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 308</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-307.html">‹ Previous day</a><a href="day-309.html">Next day ›</a><a href="day-308-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 308</h1>
-<section>
-<h2><a href="../handelingen-22.html">Acts 22</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Men, brethren, and fathers, hear ye my defence which I make now unto you.</p>
-<p lang="en" data-v="2">(And when they heard that he spake in the Hebrew tongue to them, they kept the more silence: and he saith,)</p>
-<p lang="en" data-v="3">I am verily a man which am a Jew, born in Tarsus, a city in Cilicia, yet brought up in this city at the feet of Gamaliel, and taught according to the perfect manner of the law of the fathers, and was zealous toward God, as ye all are this day.</p>
-<p lang="en" data-v="4">And I persecuted this way unto the death, binding and delivering into prisons both men and women.</p>
-<p lang="en" data-v="5">As also the high priest doth bear me witness, and all the estate of the elders: from whom also I received letters unto the brethren, and went to Damascus, to bring them which were there bound unto Jerusalem, for to be punished.</p>
-<p lang="en" data-v="6">And it came to pass, that, as I made my journey, and was come nigh unto Damascus about noon, suddenly there shone from heaven a great light round about me.</p>
-<p lang="en" data-v="7">And I fell unto the ground, and heard a voice saying unto me, Saul, Saul, why persecutest thou me?</p>
-<p lang="en" data-v="8">And I answered, Who art thou, Lord? And he said unto me, I am Jesus of Nazareth, whom thou persecutest.</p>
-<p lang="en" data-v="9">And they that were with me saw indeed the light, and were afraid; but they heard not the voice of him that spake to me.</p>
-<p lang="en" data-v="10">And I said, What shall I do, LORD? And the Lord said unto me, Arise, and go into Damascus; and there it shall be told thee of all things which are appointed for thee to do.</p>
-<p lang="en" data-v="11">And when I could not see for the glory of that light, being led by the hand of them that were with me, I came into Damascus.</p>
-<p lang="en" data-v="12">And one Ananias, a devout man according to the law, having a good report of all the Jews which dwelt there,</p>
-<p lang="en" data-v="13">Came unto me, and stood, and said unto me, Brother Saul, receive thy sight. And the same hour I looked up upon him.</p>
-<p lang="en" data-v="14">And he said, The God of our fathers hath chosen thee, that thou shouldest know his will, and see that Just One, and shouldest hear the voice of his mouth.</p>
-<p lang="en" data-v="15">For thou shalt be his witness unto all men of what thou hast seen and heard.</p>
-<p lang="en" data-v="16">And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord.</p>
-<p lang="en" data-v="17">And it came to pass, that, when I was come again to Jerusalem, even while I prayed in the temple, I was in a trance;</p>
-<p lang="en" data-v="18">And saw him saying unto me, Make haste, and get thee quickly out of Jerusalem: for they will not receive thy testimony concerning me.</p>
-<p lang="en" data-v="19">And I said, Lord, they know that I imprisoned and beat in every synagogue them that believed on thee:</p>
-<p lang="en" data-v="20">And when the blood of thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him.</p>
-<p lang="en" data-v="21">And he said unto me, Depart: for I will send thee far hence unto the Gentiles.</p>
-<p lang="en" data-v="22">And they gave him audience unto this word, and then lifted up their voices, and said, Away with such a fellow from the earth: for it is not fit that he should live.</p>
-<p lang="en" data-v="23">And as they cried out, and cast off their clothes, and threw dust into the air,</p>
-<p lang="en" data-v="24">The chief captain commanded him to be brought into the castle, and bade that he should be examined by scourging; that he might know wherefore they cried so against him.</p>
-<p lang="en" data-v="25">And as they bound him with thongs, Paul said unto the centurion that stood by, Is it lawful for you to scourge a man that is a Roman, and uncondemned?</p>
-<p lang="en" data-v="26">When the centurion heard that, he went and told the chief captain, saying, Take heed what thou doest: for this man is a Roman.</p>
-<p lang="en" data-v="27">Then the chief captain came, and said unto him, Tell me, art thou a Roman? He said, Yea.</p>
-<p lang="en" data-v="28">And the chief captain answered, With a great sum obtained I this freedom. And Paul said, But I was free born.</p>
-<p lang="en" data-v="29">Then straightway they departed from him which should have examined him: and the chief captain also was afraid, after he knew that he was a Roman, and because he had bound him.</p>
-<p lang="en" data-v="30">On the morrow, because he would have known the certainty wherefore he was accused of the Jews, he loosed him from his bands, and commanded the chief priests and all their council to appear, and brought Paul down, and set him before them.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-kronieken-35.html">2 Chronicles 35</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Josias kept a passover to the Lord his God; and sacrificed the passover on the fourteenth day of the first month.</p>
-<p lang="en" data-v="2">And he appointed the priests at their charges, and encouraged them for the services of the house of the Lord.</p>
-<p lang="en" data-v="3">And he told the Levites that were able to act in all Israel, that they should consecrate themselves to the Lord: and they put the holy ark in the house which Solomon the son of David king of Israel built: and the king said, Ye must not carry anything on your shoulders: now then minister to the Lord your God, and to his people Israel.</p>
-<p lang="en" data-v="4">And prepare yourselves according to the houses of your families, and according to your daily courses, according to the writing of David king of Israel, and the order by the hand of his son Solomon.</p>
-<p lang="en" data-v="5">And stand ye in the house according to the divisions of the houses of your families for your brethren the sons of the people; so also let there be for the Levites a division of the house of their family.</p>
-<p lang="en" data-v="6">And kill ye the passover, and prepare it for your brethren, to do according to the word of the Lord, by the hand of Moses.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And Josias gave as an offering to the children of the people, sheep, and lambs, and kids of the young of the goats, all for the passover, even for all that were found, in number amounting to thirty thousand, and three thousand calves, these were of the substance of the king.</p>
-<p lang="en" data-v="8">And his princes gave an offering to the people, and to the priests, and to the Levites: and Chelcias and Zacharias and Jeiel the chief men gave to the priests of the house of God, they even gave for the passover sheep, and lambs, and kids, two thousand six hundred, and three hundred calves.</p>
-<p lang="en" data-v="9">And Chonenias, and Banæas, and Samæas, and Nathanael his brother, and Asabias, and Jeiel, and Jozabad, heads of the Levites, gave an offering to the Levites for the passover, of five thousand sheep and five hundred calves.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And the service was duly ordered, and the priests stood in their place, and the Levites in their divisions, according to the command of the king.</p>
-<p lang="en" data-v="11">And they slew the passover, and the priests sprinkled the blood from their hand, and the Levites flayed the victims.</p>
-<p lang="en" data-v="12">And they prepared the whole-burnt-offering to give to them, according to the division by the houses of families, even to the sons of the people, to offer to the Lord, as it is written in the book of Moses.</p>
-<p lang="en" data-v="13">And thus they did till the morning. And they roasted the passover with fire according to the ordinance; and boiled the holy pieces in copper vessels and caldrons, and the feast went on well, and they quickly served all the children of the people.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And after they had prepared for themselves and for the priests, for the priests were engaged in offering the whole-burnt-offerings and the fat until night, then the Levites prepared for themselves, and for their brethren the sons of Aaron.</p>
-<p lang="en" data-v="15">And the sons of Asaph the psalm-singers were at their post according to the commands of David, and Asaph, and Æman, and Idithom, the prophets of the king: also the chiefs and the porters of the several gates;—it was not for them to stir from the service of the holy things, for their brethren the Levites prepared for them.</p>
-<p lang="en" data-v="16">So all the service of the Lord was duly ordered and prepared in that day, for keeping the passover, and offering the whole-burnt-sacrifices on the altar of the Lord, according to the command of king Josias.</p>
-<p lang="en" data-v="17">And the children of Israel that were present kept the passover at that time, and the feast of unleavened bread seven days.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And there was no passover like it in Israel from the days of Samuel the prophet, or any king of Israel: they kept not such a passover as Josias, and the priests, and the Levites, and all Juda and Israel that were present, and the dwellers in Jerusalem, kept to the Lord.</p>
-<p lang="en" data-v="19">In the eighteenth year of the reign of Josias this passover was kept, after all these things that Josias did in the house.</p>
-<p lang="en" data-v="19a">And king Josias burnt those who had in them a divining spirit, and the wizards, and the images, and the idols, and the sodomites which were in the land of Juda and in Jerusalem, that he might confirm the words of the law that were written in the book which Chelcias the priest found in the house of the Lord.</p>
-<p lang="en" data-v="19b">There was no king like him before him, who turned to the Lord with all his heart, and all his soul, and all his strength, according to all the law of Moses, and after him there rose up none like him.</p>
-<p lang="en" data-v="19c">Nevertheless the Lord turned not from the anger of his fierce wrath, wherewith the Lord was greatly angry against Juda, for all the provocations wherewith Manasses provoked him:</p>
-<p lang="en" data-v="19d">and the Lord said, I will even remove Juda also from my presence, as I have removed Israel, and I have rejected the city which I chose, even Jerusalem, and the house of which I said, My name shall be there.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And Pharao Nechao king of Egypt went up against the king of the Assyrians to the river Euphrates, and king Josias went to meet him.</p>
-<p lang="en" data-v="21">And he sent messengers to him, saying, What have I to do with thee, O king of Juda? I am not come to-day to war against thee; and God has told me to hasten: beware of the God that is with me, lest he destroy thee.</p>
-<p lang="en" data-v="22">However Josias turned not his face from him, but strengthened himself to fight against him, and hearkened not to the words of Nechao by the mouth of God, and he came to fight in the plain of Mageddo.</p>
-<p lang="en" data-v="23">And the archers shot at king Josias; and the king said to his servants, Take me away, for I am severely wounded.</p>
-<p lang="en" data-v="24">And his servants lifted him out of the chariot, and put him in the second chariot which he had, and brought him to Jerusalem; and he died, and was buried with his fathers: and all Juda and Jerusalem lamented over Josias.</p>
-<p lang="en" data-v="25">And Jeremias mourned over Josias, and all the chief men and chief women uttered a lamentation over Josias until this day: and they made it an ordinance for Israel, and, behold, it is written in the lamentations.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And the rest of the acts of Josias, and his hope, are written in the law of the Lord.</p>
-<p lang="en" data-v="27">And his acts, the first and the last, behold, they are written in the book of the kings of Israel and Juda.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-308.html" hreflang="nl" lang="nl">NL</a><a href="day-308.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-307.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-309.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 308</h1><p class="pl-eenv"><a class="lzbtn" href="day-308-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-22&quot;, &quot;Acts 22&quot;], [&quot;2-kronieken-35&quot;, &quot;2 Chronicles 35&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-liefde.html">Song of love (1 Corinthians 13:4–13)</a></li>
 <li><a href="../../../en/psalms/psalm96.html">Psalm 96</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-307.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-309.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

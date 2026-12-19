@@ -1,218 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 66</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-65.html">‹ Previous day</a><a href="day-67.html">Next day ›</a><a href="day-66-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 66</h1>
-<section>
-<h2><a href="../romeinen-5.html">Romans 5</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Therefore being justified by faith, we have peace with God through our Lord Jesus Christ:</p>
-<p lang="en" data-v="2">By whom also we have access by faith into this grace wherein we stand, and rejoice in hope of the glory of God.</p>
-<p lang="en" data-v="3">And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;</p>
-<p lang="en" data-v="4">And patience, experience; and experience, hope:</p>
-<p lang="en" data-v="5">And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.</p>
-<p lang="en" data-v="6">For when we were yet without strength, in due time Christ died for the ungodly.</p>
-<p lang="en" data-v="7">For scarcely for a righteous man will one die: yet peradventure for a good man some would even dare to die.</p>
-<p lang="en" data-v="8">But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.</p>
-<p lang="en" data-v="9">Much more then, being now justified by his blood, we shall be saved from wrath through him.</p>
-<p lang="en" data-v="10">For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life.</p>
-<p lang="en" data-v="11">And not only so, but we also joy in God through our Lord Jesus Christ, by whom we have now received the atonement.</p>
-<p lang="en" data-v="12">Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned:</p>
-<p lang="en" data-v="13">(For until the law sin was in the world: but sin is not imputed when there is no law.</p>
-<p lang="en" data-v="14">Nevertheless death reigned from Adam to Moses, even over them that had not sinned after the similitude of Adam’s transgression, who is the figure of him that was to come.</p>
-<p lang="en" data-v="15">But not as the offence, so also is the free gift. For if through the offence of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many.</p>
-<p lang="en" data-v="16">And not as it was by one that sinned, so is the gift: for the judgment was by one to condemnation, but the free gift is of many offences unto justification.</p>
-<p lang="en" data-v="17">For if by one man’s offence death reigned by one; much more they which receive abundance of grace and of the gift of righteousness shall reign in life by one, Jesus Christ.)</p>
-<p lang="en" data-v="18">Therefore as by the offence of one judgment came upon all men to condemnation; even so by the righteousness of one the free gift came upon all men unto justification of life.</p>
-<p lang="en" data-v="19">For as by one man’s disobedience many were made sinners, so by the obedience of one shall many be made righteous.</p>
-<p lang="en" data-v="20">Moreover the law entered, that the offence might abound. But where sin abounded, grace did much more abound:</p>
-<p lang="en" data-v="21">That as sin hath reigned unto death, even so might grace reign through righteousness unto eternal life by Jesus Christ our Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../romeinen-6.html">Romans 6</a></h2>
-<div class="al">
-<p lang="en" data-v="1">What shall we say then? Shall we continue in sin, that grace may abound?</p>
-<p lang="en" data-v="2">God forbid. How shall we, that are dead to sin, live any longer therein?</p>
-<p lang="en" data-v="3">Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death?</p>
-<p lang="en" data-v="4">Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.</p>
-<p lang="en" data-v="5">For if we have been planted together in the likeness of his death, we shall be also in the likeness of his resurrection:</p>
-<p lang="en" data-v="6">Knowing this, that our old man is crucified with him, that the body of sin might be destroyed, that henceforth we should not serve sin.</p>
-<p lang="en" data-v="7">For he that is dead is freed from sin.</p>
-<p lang="en" data-v="8">Now if we be dead with Christ, we believe that we shall also live with him:</p>
-<p lang="en" data-v="9">Knowing that Christ being raised from the dead dieth no more; death hath no more dominion over him.</p>
-<p lang="en" data-v="10">For in that he died, he died unto sin once: but in that he liveth, he liveth unto God.</p>
-<p lang="en" data-v="11">Likewise reckon ye also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord.</p>
-<p lang="en" data-v="12">Let not sin therefore reign in your mortal body, that ye should obey it in the lusts thereof.</p>
-<p lang="en" data-v="13">Neither yield ye your members as instruments of unrighteousness unto sin: but yield yourselves unto God, as those that are alive from the dead, and your members as instruments of righteousness unto God.</p>
-<p lang="en" data-v="14">For sin shall not have dominion over you: for ye are not under the law, but under grace.</p>
-<p lang="en" data-v="15">What then? shall we sin, because we are not under the law, but under grace? God forbid.</p>
-<p lang="en" data-v="16">Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?</p>
-<p lang="en" data-v="17">But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you.</p>
-<p lang="en" data-v="18">Being then made free from sin, ye became the servants of righteousness.</p>
-<p lang="en" data-v="19">I speak after the manner of men because of the infirmity of your flesh: for as ye have yielded your members servants to uncleanness and to iniquity unto iniquity; even so now yield your members servants to righteousness unto holiness.</p>
-<p lang="en" data-v="20">For when ye were the servants of sin, ye were free from righteousness.</p>
-<p lang="en" data-v="21">What fruit had ye then in those things whereof ye are now ashamed? for the end of those things is death.</p>
-<p lang="en" data-v="22">But now being made free from sin, and become servants to God, ye have your fruit unto holiness, and the end everlasting life.</p>
-<p lang="en" data-v="23">For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../numeri-26.html">Numbers 26</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass after the plague, that the Lord spoke to Moses and Eleazar the priest, saying,</p>
-<p lang="en" data-v="2">Take the sum of all the congregation of the children of Israel, from twenty years old and upward, according to the houses of their lineage, every one that goes forth to battle in Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And Moses and Eleazar the priest spoke in Araboth of Moab at the Jordan by Jericho, saying,</p>
-<p lang="en" data-v="4">This is the numbering from twenty years old and upward as the Lord commanded Moses. And the sons of Israel that came out of Egypt are as follows:</p>
-<p lang="en" data-v="5">Ruben was the first-born of Israel: and the sons of Ruben, Enoch, and the family of Enoch; to Phallu belongs the family of the Phalluites.</p>
-<p lang="en" data-v="6">To Asron, the family of Asroni: to Charmi, the family of Charmi.</p>
-<p lang="en" data-v="7">These are the families of Ruben; and their numbering was forty-three thousand and seven hundred and thirty.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And the sons of Phallu were Eliab,—</p>
-<p lang="en" data-v="9">and the sons of Eliab, Namuel, and Dathan, and Abiron: these are renowned men of the congregation; these are they that rose up against Moses and Aaron in the gathering of Core, in the rebellion against the Lord.</p>
-<p lang="en" data-v="10">And the earth opened her mouth, and swallowed up them and Core, when their assembly perished, when the fire devoured the two hundred and fifty, and they were made a sign.</p>
-<p lang="en" data-v="11">But the sons of Core died not.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And the sons of Symeon:—the family of the sons of Symeon: to Namuel, belonged the family of the Namuelites; to Jamin the family of the Jaminites; to Jachin the family of the Jachinites.</p>
-<p lang="en" data-v="13">To Zara the family of the Zaraites; to Saul the family of the Saulites.</p>
-<p lang="en" data-v="14">These are the families of Symeon according to their numbering, two and twenty thousand and two hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And the sons of Juda, Er and Aunan; and Er and Aunan died in the land of Chanaan.</p>
-<p lang="en" data-v="16">And these were the sons of Juda, according to their families: to Selom belonged the family of the Selonites; to Phares, the family of the Pharesites; to Zara, the family of the Zaraites.</p>
-<p lang="en" data-v="17">And the sons of Phares were, to Asron, the family of the Asronites; to Jamun, the family of the Jamunites.</p>
-<p lang="en" data-v="18">These are the families of Juda according to their numbering, seventy-six thousand and five hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And the sons of Issachar according to their families: to Thola, the family of the Tholaites; to Phua, the family of the Phuaites.</p>
-<p lang="en" data-v="20">To Jasub, the family of the Jasubites; to Samram, the family of the Samramites.</p>
-<p lang="en" data-v="21">These are the families of Issachar according to their numbering, sixty-four thousand and four hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">The sons of Zabulon according to their families: to Sared, the family of the Saredites; to Allon, the family of the Allonites; to Allel, the family of the Allelites.</p>
-<p lang="en" data-v="23">These are the families of Zabulon according to their numbering, sixty thousand and five hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">The sons of Gad according to their families: to Saphon, the family of the Saphonites; to Angi, the family of the Angites; to Suni, the family of the Sunites;</p>
-<p lang="en" data-v="25">to Azeni, the family of the Azenites; to Addi, the family of the Addites:</p>
-<p lang="en" data-v="26">to Aroadi, the family of the Aroadites; to Ariel, the family of the Arielites.</p>
-<p lang="en" data-v="27">These are the families of the children of Gad according to their numbering, forty-four thousand and five hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">The sons of Aser according to their families; to Jamin, the family of the Jaminites; to Jesu, the family of the Jesusites; to Baria, the family of the Bariaites.</p>
-<p lang="en" data-v="29">To Chober, the family of the Choberites; to Melchiel, the family of the Melchielites.</p>
-<p lang="en" data-v="30">And the name of the daughter of Aser, Sara.</p>
-<p lang="en" data-v="31">These are the families of Aser according to their numbering, forty-three thousand and four hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">The sons of Joseph according to their families, Manasse and Ephraim.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">The sons of Manasse. To Machir the family of the Machirites; and Machir begot Galaad: to Galaad, the family of the Galaadites.</p>
-<p lang="en" data-v="34">And these are the sons of Galaad; to Achiezer, the family of the Achiezerites; to Cheleg, the family of the Chelegites.</p>
-<p lang="en" data-v="35">To Esriel, the family of the Esrielites; to Sychem, the family of the Sychemites.</p>
-<p lang="en" data-v="36">To Symaer, the family of the Symaerites; and to Opher, the family of the Opherites.</p>
-<p lang="en" data-v="37">And to Salpaad the son of Opher there were no sons, but daughters: and these were the names of the daughters of Salpaad; Mala, and Nua, and Egla, and Melcha, and Thersa.</p>
-<p lang="en" data-v="38">These are the families of Manasse according to their numbering, fifty-two thousand and seven hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">And these are the children of Ephraim; to Suthala, the family of the Suthalanites; to Tanach, the family of the Tanachites.</p>
-<p lang="en" data-v="40">These are the sons of Suthala; to Eden, the family of the Edenites.</p>
-<p lang="en" data-v="41">These are the families of Ephraim according to their numbering, thirty-two thousand and five hundred: these are the families of the children of Joseph according to their families.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="42">The sons of Benjamin according to their families; to Bale, the family of the Balites; to Asyber, the family of the Asyberites; to Jachiran, the family of the Jachiranites.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">To Sophan, the family of the Sophanites.</p>
-<p lang="en" data-v="44">And the sons of Bale were Adar and Noeman; to Adar, the family of the Adarites; and to Noeman, the family of the Noemanites.</p>
-<p lang="en" data-v="45">These are the sons of Benjamin by their families according to their numbering, thirty-five thousand and five hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46">And the sons of Dan according to their families; to Same, the family of the Sameites; these are the families of Dan according to their families.</p>
-<p lang="en" data-v="47">All the families of Samei according to their numbering, sixty-four thousand and four hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="48">The sons of Nephthali according to their families; to Asiel, the family of the Asielites; to Gauni, the family of the Gaunites.</p>
-<p lang="en" data-v="49">To Jeser, the family of the Jeserites; to Sellem, the family of the Sellemites.</p>
-<p lang="en" data-v="50">These are the families of Nephthali, according to their numbering, forty thousand and three hundred.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="51">This is the numbering of the children of Israel, six hundred and one thousand and seven hundred and thirty.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="52">And the Lord spoke to Moses, saying,</p>
-<p lang="en" data-v="53">To these the land shall be divided, so that they may inherit according to the number of the names.</p>
-<p lang="en" data-v="54">To the greater number thou shalt give the greater inheritance, and to the less number thou shalt give the less inheritance: to each one, as they have been numbered, shall their inheritance be given.</p>
-<p lang="en" data-v="55">The land shall be divided to the names by lot, they shall inherit according to the tribes of their families.</p>
-<p lang="en" data-v="56">Thou shalt divide their inheritance by lot between the many and the few.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="57">And the sons of Levi according to their families; to Gedson, the family of the Gedsonites; to Caath, the family of the Caathites; to Merari, the family of the Merarites.</p>
-<p lang="en" data-v="58">These are the families of the sons of Levi; the family of the Lobenites, the family of the Chebronites, the family of the Coreites, and the family of the Musites; and Caath begot Amram.</p>
-<p lang="en" data-v="59">And the name of his wife was Jochabed, daughter of Levi, who bore these to Levi in Egypt, and she bore to Amram, Aaron and Moses, and Mariam their sister.</p>
-<p lang="en" data-v="60">And to Aaron were born both Nadab and Abiud, and Eleazar, and Ithamar.</p>
-<p lang="en" data-v="61">And Nadab and Abiud died when they offered strange fire before the Lord in the wilderness of Sina.</p>
-<p lang="en" data-v="62">And there were according to their numbering, twenty-three thousand, every male from a month old and upward; for they were not numbered among the children of Israel, because they have no inheritance in the midst of the children of Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="63">And this is the numbering of Moses and Eleazar the priest, who numbered the children of Israel in Araboth of Moab, at Jordan by Jericho.</p>
-<p lang="en" data-v="64">And among these there was not a man numbered by Moses and Aaron, whom, even the children of Israel, they numbered in the wilderness of Sinai.</p>
-<p lang="en" data-v="65">For the Lord said to them, They shall surely die in the wilderness; and there was not left even one of them, except Chaleb the son of Jephonne, and Joshua the son of Naue.</p>
-</div>
-</section>
-<section>
-<h2><a href="../numeri-27.html">Numbers 27</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And the daughters of Salpaad the son of Opher, the son of Galaad, the son of Machir, of the tribe of Manasse, of the sons of Joseph, came near; and these were their names, Maala, and Nua, and Egla, and Melcha, and Thersa;</p>
-<p lang="en" data-v="2">and they stood before Moses, and before Eleazar the priest, and before the princes, and before all the congregation at the door of the tabernacle of witness, saying,</p>
-<p lang="en" data-v="3">Our father died in the wilderness, and he was not in the midst of the congregation that rebelled against the Lord in the gathering of Core; for he died for his own sin, and he had no sons. Let not the name of our father be blotted out of the midst of his people, because he has no son: give us an inheritance in the midst of our father&#x27;s brethren.</p>
-<p lang="en" data-v="4">And Moses brought their case before the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And the Lord spoke to Moses, saying,</p>
-<p lang="en" data-v="6">The daughters of Salpaad have spoken rightly: thou shalt surely give them a possession of inheritance in the midst of their father&#x27;s brethren, and thou shalt assign their father&#x27;s inheritance to them.</p>
-<p lang="en" data-v="7">And thou shalt speak to the children of Israel, saying,</p>
-<p lang="en" data-v="8">If a man die, and have no son, ye shall assign his inheritance to his daughter.</p>
-<p lang="en" data-v="9">And if he have no daughter, ye shall give his inheritance to his brother.</p>
-<p lang="en" data-v="10">And if he have no brethren, ye shall give his inheritance to his father&#x27;s brother.</p>
-<p lang="en" data-v="11">And if there be no brethren of his father, ye shall give the inheritance to his nearest relation of his tribe, to inherit his possessions; and this shall be to the children of Israel an ordinance of judgment, as the Lord commanded Moses.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And the Lord said to Moses, Go up to the mountain that is in the country beyond Jordan, this mount Nabau, and behold the land Chanaan, which I give to the sons of Israel for a possession.</p>
-<p lang="en" data-v="13">And thou shalt see it, and thou also shalt be added to thy people, as Aaron thy brother was added to them in mount Or:</p>
-<p lang="en" data-v="14">because ye transgressed my commandment in the wilderness of Sin, when the congregation resisted and refused to sanctify me; ye sanctified me not at the water before them. This is the water of Strife in Cades in the wilderness of Sin.</p>
-<p lang="en" data-v="15">And Moses said to the Lord,</p>
-<p lang="en" data-v="16">Let the Lord God of spirits and of all flesh look out for a man over this congregation,</p>
-<p lang="en" data-v="17">who shall go out before them, and who shall come in before them, and who shall lead them out, and who shall bring them in; so the congregation of the Lord shall not be as sheep without a shepherd.</p>
-<p lang="en" data-v="18">And the Lord spoke to Moses, saying, Take to thyself Joshua the son of Naue, a man who has the Spirit in him, and thou shalt lay thy hands upon him.</p>
-<p lang="en" data-v="19">And thou shalt set him before Eleazar the priest, and thou shalt give him a charge before all the congregation, and thou shalt give a charge concerning him before them.</p>
-<p lang="en" data-v="20">And thou shalt put of thy glory upon him, that the children of Israel may hearken to him.</p>
-<p lang="en" data-v="21">And he shall stand before Eleazar the priest, and they shall ask of him before the Lord the judgment of the Urim: they shall go forth at his word, and at his word they shall come in, he and the children of Israel with one accord, and all the congregation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And Moses did as the Lord commanded him; and he took Joshua, and set him before Eleazar the priest, and before all the congregation.</p>
-<p lang="en" data-v="23">And he laid his hands on him, and appointed him as the Lord ordered Moses.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-66.html" hreflang="nl" lang="nl">NL</a><a href="day-66.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-65.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-67.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 66</h1><p class="pl-eenv"><a class="lzbtn" href="day-66-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;romeinen-5&quot;, &quot;Romans 5&quot;], [&quot;romeinen-6&quot;, &quot;Romans 6&quot;], [&quot;numeri-26&quot;, &quot;Numbers 26&quot;], [&quot;numeri-27&quot;, &quot;Numbers 27&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/cant-herder.html">The Shepherd gathers Israel (Ieremías 38:10–14)</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-65.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-67.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

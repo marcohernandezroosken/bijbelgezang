@@ -1,266 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 336</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-335.html">‹ Vorige dag</a><a href="dag-337.html">Volgende dag ›</a><a href="dag-336-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 336</h1>
-<section>
-<h2><a href="../johannes-8.html">Ioánnes 8</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Jesus went unto the mount of Olives.</p>
-<p lang="en" data-v="2">And early in the morning he came again into the temple, and all the people came unto him; and he sat down, and taught them.</p>
-<p lang="en" data-v="3">And the scribes and Pharisees brought unto him a woman taken in adultery; and when they had set her in the midst,</p>
-<p lang="en" data-v="4">They say unto him, Master, this woman was taken in adultery, in the very act.</p>
-<p lang="en" data-v="5">Now Moses in the law commanded us, that such should be stoned: but what sayest thou?</p>
-<p lang="en" data-v="6">This they said, tempting him, that they might have to accuse him. But Jesus stooped down, and with his finger wrote on the ground, as though he heard them not.</p>
-<p lang="en" data-v="7">So when they continued asking him, he lifted up himself, and said unto them, He that is without sin among you, let him first cast a stone at her.</p>
-<p lang="en" data-v="8">And again he stooped down, and wrote on the ground.</p>
-<p lang="en" data-v="9">And they which heard it, being convicted by their own conscience, went out one by one, beginning at the eldest, even unto the last: and Jesus was left alone, and the woman standing in the midst.</p>
-<p lang="en" data-v="10">When Jesus had lifted up himself, and saw none but the woman, he said unto her, Woman, where are those thine accusers? hath no man condemned thee?</p>
-<p lang="en" data-v="11">She said, No man, Lord. And Jesus said unto her, Neither do I condemn thee: go, and sin no more.</p>
-<p lang="en" data-v="12">Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.</p>
-<p lang="en" data-v="13">The Pharisees therefore said unto him, Thou bearest record of thyself; thy record is not true.</p>
-<p lang="en" data-v="14">Jesus answered and said unto them, Though I bear record of myself, yet my record is true: for I know whence I came, and whither I go; but ye cannot tell whence I come, and whither I go.</p>
-<p lang="en" data-v="15">Ye judge after the flesh; I judge no man.</p>
-<p lang="en" data-v="16">And yet if I judge, my judgment is true: for I am not alone, but I and the Father that sent me.</p>
-<p lang="en" data-v="17">It is also written in your law, that the testimony of two men is true.</p>
-<p lang="en" data-v="18">I am one that bear witness of myself, and the Father that sent me beareth witness of me.</p>
-<p lang="en" data-v="19">Then said they unto him, Where is thy Father? Jesus answered, Ye neither know me, nor my Father: if ye had known me, ye should have known my Father also.</p>
-<p lang="en" data-v="20">These words spake Jesus in the treasury, as he taught in the temple: and no man laid hands on him; for his hour was not yet come.</p>
-<p lang="en" data-v="21">Then said Jesus again unto them, I go my way, and ye shall seek me, and shall die in your sins: whither I go, ye cannot come.</p>
-<p lang="en" data-v="22">Then said the Jews, Will he kill himself? because he saith, Whither I go, ye cannot come.</p>
-<p lang="en" data-v="23">And he said unto them, Ye are from beneath; I am from above: ye are of this world; I am not of this world.</p>
-<p lang="en" data-v="24">I said therefore unto you, that ye shall die in your sins: for if ye believe not that I am he, ye shall die in your sins.</p>
-<p lang="en" data-v="25">Then said they unto him, Who art thou? And Jesus saith unto them, Even the same that I said unto you from the beginning.</p>
-<p lang="en" data-v="26">I have many things to say and to judge of you: but he that sent me is true; and I speak to the world those things which I have heard of him.</p>
-<p lang="en" data-v="27">They understood not that he spake to them of the Father.</p>
-<p lang="en" data-v="28">Then said Jesus unto them, When ye have lifted up the Son of man, then shall ye know that I am he, and that I do nothing of myself; but as my Father hath taught me, I speak these things.</p>
-<p lang="en" data-v="29">And he that sent me is with me: the Father hath not left me alone; for I do always those things that please him.</p>
-<p lang="en" data-v="30">As he spake these words, many believed on him.</p>
-<p lang="en" data-v="31">Then said Jesus to those Jews which believed on him, If ye continue in my word, then are ye my disciples indeed;</p>
-<p lang="en" data-v="32">And ye shall know the truth, and the truth shall make you free.</p>
-<p lang="en" data-v="33">They answered him, We be Abraham’s seed, and were never in bondage to any man: how sayest thou, Ye shall be made free?</p>
-<p lang="en" data-v="34">Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin.</p>
-<p lang="en" data-v="35">And the servant abideth not in the house for ever: but the Son abideth ever.</p>
-<p lang="en" data-v="36">If the Son therefore shall make you free, ye shall be free indeed.</p>
-<p lang="en" data-v="37">I know that ye are Abraham’s seed; but ye seek to kill me, because my word hath no place in you.</p>
-<p lang="en" data-v="38">I speak that which I have seen with my Father: and ye do that which ye have seen with your father.</p>
-<p lang="en" data-v="39">They answered and said unto him, Abraham is our father. Jesus saith unto them, If ye were Abraham’s children, ye would do the works of Abraham.</p>
-<p lang="en" data-v="40">But now ye seek to kill me, a man that hath told you the truth, which I have heard of God: this did not Abraham.</p>
-<p lang="en" data-v="41">Ye do the deeds of your father. Then said they to him, We be not born of fornication; we have one Father, even God.</p>
-<p lang="en" data-v="42">Jesus said unto them, If God were your Father, ye would love me: for I proceeded forth and came from God; neither came I of myself, but he sent me.</p>
-<p lang="en" data-v="43">Why do ye not understand my speech? even because ye cannot hear my word.</p>
-<p lang="en" data-v="44">Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.</p>
-<p lang="en" data-v="45">And because I tell you the truth, ye believe me not.</p>
-<p lang="en" data-v="46">Which of you convinceth me of sin? And if I say the truth, why do ye not believe me?</p>
-<p lang="en" data-v="47">He that is of God heareth God’s words: ye therefore hear them not, because ye are not of God.</p>
-<p lang="en" data-v="48">Then answered the Jews, and said unto him, Say we not well that thou art a Samaritan, and hast a devil?</p>
-<p lang="en" data-v="49">Jesus answered, I have not a devil; but I honour my Father, and ye do dishonour me.</p>
-<p lang="en" data-v="50">And I seek not mine own glory: there is one that seeketh and judgeth.</p>
-<p lang="en" data-v="51">Verily, verily, I say unto you, If a man keep my saying, he shall never see death.</p>
-<p lang="en" data-v="52">Then said the Jews unto him, Now we know that thou hast a devil. Abraham is dead, and the prophets; and thou sayest, If a man keep my saying, he shall never taste of death.</p>
-<p lang="en" data-v="53">Art thou greater than our father Abraham, which is dead? and the prophets are dead: whom makest thou thyself?</p>
-<p lang="en" data-v="54">Jesus answered, If I honour myself, my honour is nothing: it is my Father that honoureth me; of whom ye say, that he is your God:</p>
-<p lang="en" data-v="55">Yet ye have not known him; but I know him: and if I should say, I know him not, I shall be a liar like unto you: but I know him, and keep his saying.</p>
-<p lang="en" data-v="56">Your father Abraham rejoiced to see my day: and he saw it, and was glad.</p>
-<p lang="en" data-v="57">Then said the Jews unto him, Thou art not yet fifty years old, and hast thou seen Abraham?</p>
-<p lang="en" data-v="58">Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am.</p>
-<p lang="en" data-v="59">Then took they up stones to cast at him: but Jesus hid himself, and went out of the temple, going through the midst of them, and so passed by.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-5.html">Sirách 5</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Set not thy heart upon thy goods; and say not, I have enough for my life.</p>
-<p lang="en" data-v="2">Follow not thine own mind and thy strength, to walk in the ways of thy heart:</p>
-<p lang="en" data-v="3">and say not, Who shall control me for my works? for the Lord will surely revenge thy pride.</p>
-<p lang="en" data-v="4">Say not, I have sinned, and what harm hath happened unto me? for the Lord is longsuffering, he will in no wise let thee go.</p>
-<p lang="en" data-v="5">Concerning propitiation, be not without fear to add sin unto sin:</p>
-<p lang="en" data-v="6">and say not, His mercy is great; he will be pacified for the multitude of my sins: for mercy and wrath come from him, and his indignation resteth upon sinners.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Make no tarrying to turn to the Lord, and put not off from day to day: for suddenly shall the wrath of the Lord come forth, and in thy security thou shalt be destroyed, and perish in the day of vengeance.</p>
-<p lang="en" data-v="8">Set not thine heart upon goods unjustly gotten; for they shall not profit thee in the day of calamity.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Winnow not with every wind, and go not into every way: for so doth the sinner that hath a double tongue.</p>
-<p lang="en" data-v="10">Be stedfast in thy understanding; and let thy word be the same.</p>
-<p lang="en" data-v="11">Be swift to hear; and let thy life be sincere; and with patience give answer.</p>
-<p lang="en" data-v="12">If thou hast understanding, answer thy neighbour; if not, lay thy hand upon thy mouth.</p>
-<p lang="en" data-v="13">Honour and shame is in talk: and the tongue of man is his fall.</p>
-<p lang="en" data-v="14">Be not called a whisperer, and lie not in wait with thy tongue: for a foul shame is upon the thief, and an evil condemnation upon the double tongue.</p>
-<p lang="en" data-v="15">Be not ignorant of any thing in a great matter or a small.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-6.html">Sirách 6</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="3">Thou shalt eat up thy leaves, and lose thy fruit, and leave thyself as a dry tree.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">A wicked soul shall destroy him that hath it, and shall make him to be laughed to scorn of his enemies.</p>
-<p lang="en" data-v="5">Sweet language will multiply friends: and a fairspeaking tongue will increase kind greetings.</p>
-<p lang="en" data-v="6">Be in peace with many: nevertheless have but one counsellor of a thousand.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">If thou wouldest get a friend, prove him first, and be not hasty to credit him.</p>
-<p lang="en" data-v="8">For some man is a friend for his own occasion, and will not abide in the day of thy trouble.</p>
-<p lang="en" data-v="9">And there is a friend, who being turned to enmity and strife will discover thy reproach.</p>
-<p lang="en" data-v="10">Again, some friend is a companion at the table, and will not continue in the day of thy affliction.</p>
-<p lang="en" data-v="11">But in thy prosperity he will be as thyself, and will be bold over thy servants.</p>
-<p lang="en" data-v="12">If thou be brought low, he will be against thee, and will hide himself from thy face.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Separate thyself from thine enemies, and take heed of thy friends.</p>
-<p lang="en" data-v="14">A faithful friend is a strong defence: and he that hath found such an one hath found a treasure.</p>
-<p lang="en" data-v="15">Nothing doth countervail a faithful friend, and his excellency is invaluable.</p>
-<p lang="en" data-v="16">A faithful friend is the medicine of life; and they that fear the Lord shall find him.</p>
-<p lang="en" data-v="17">Whoso feareth the Lord shall direct his friendship aright: for as he is, so shall his neighbour be also.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">My son, gather instruction from thy youth up: so shalt thou find wisdom till thine old age.</p>
-<p lang="en" data-v="19">Come unto her as one that ploweth and soweth, and wait for her good fruits: for thou shalt not toil much in labouring about her, but thou shalt eat of her fruits right soon.</p>
-<p lang="en" data-v="20">She is very unpleasant to the unlearned: he that is without understanding will not remain with her.</p>
-<p lang="en" data-v="21">She will lie upon him as a mighty stone of trial; and he will cast her from him ere it be long.</p>
-<p lang="en" data-v="22">For wisdom is according to her name, and she is not manifest unto many.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Give ear, my son, receive my advice, and refuse not my counsel,</p>
-<p lang="en" data-v="24">and put thy feet into her fetters, and thy neck into her chain.</p>
-<p lang="en" data-v="25">Bow down thy shoulder, and bear her, and be not grieved with her bonds.</p>
-<p lang="en" data-v="26">Come unto her with thy whole heart, and keep her ways with all thy power.</p>
-<p lang="en" data-v="27">Search, and seek, and she shall be made known unto thee: and when thou hast got hold of her, let her not go.</p>
-<p lang="en" data-v="28">For at the last thou shalt find her rest, and that shall be turned to thy joy.</p>
-<p lang="en" data-v="29">Then shall her fetters be a strong defence for thee, and her chains a robe of glory.</p>
-<p lang="en" data-v="30">For there is a golden ornament upon her, and her bands are purple lace.</p>
-<p lang="en" data-v="31">Thou shalt put her on as a robe of honour, and shalt put her about thee as a crown of joy.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">My son, if thou wilt, thou shalt be taught: and if thou wilt apply thy mind, thou shalt be prudent.</p>
-<p lang="en" data-v="33">If thou love to hear, thou shalt receive understanding: and if thou bow thine ear, thou shalt be wise.</p>
-<p lang="en" data-v="34">Stand in the multitude of the elders; and cleave unto him that is wise.</p>
-<p lang="en" data-v="35">Be willing to hear every godly discourse: and let not the parables of understanding escape thee.</p>
-<p lang="en" data-v="36">And if thou seest a man of understanding, get thee betimes unto him, and let thy foot wear the steps of his door.</p>
-<p lang="en" data-v="37">Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-7.html">Sirách 7</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Do no evil, so shall no harm come unto thee.</p>
-<p lang="en" data-v="2">Depart from the unjust, and iniquity shall turn away from thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">My son, sow not upon the furrows of unrighteousness, and thou shalt not reap them sevenfold.</p>
-<p lang="en" data-v="4">Seek not of the Lord preeminence, neither of the king the seat of honour.</p>
-<p lang="en" data-v="5">Justify not thyself before the Lord; and boast not of thy wisdom before the king.</p>
-<p lang="en" data-v="6">Seek not to be judge, being not able to take away iniquity; lest at any time thou fear the person of the mighty, and lay a stumblingblock in the way of thy uprightness.</p>
-<p lang="en" data-v="7">Offend not against the multitude of a city, and then thou shalt not cast thyself down among the people.</p>
-<p lang="en" data-v="8">Bind not one sin upon another; for in one thou shalt not be unpunished.</p>
-<p lang="en" data-v="9">Say not, God will look upon the multitude of my oblations, and when I offer to the most high God, he will accept it.</p>
-<p lang="en" data-v="10">Be not fainthearted when thou makest thy prayer, and neglect not to give alms.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">Laugh no man to scorn in the bitterness of his soul: for there is one which humbleth and exalteth.</p>
-<p lang="en" data-v="12">Devise not a lie against thy brother; neither do the like to thy friend.</p>
-<p lang="en" data-v="13">Use not to make any manner of lie: for the custom thereof is not good.</p>
-<p lang="en" data-v="14">Use not many words in a multitude of elders, and make not much babbling when thou prayest.</p>
-<p lang="en" data-v="15">Hate not laborious work, neither husbandry, which the most High hath ordained.</p>
-<p lang="en" data-v="16">Number not thyself among the multitude of sinners, but remember that wrath will not tarry long.</p>
-<p lang="en" data-v="17">Humble thy soul greatly: for the vengeance of the ungodly is fire and worms.</p>
-<p lang="en" data-v="18">Change not a friend for any good by no means; neither a faithful brother for the gold of Suphir.</p>
-<p lang="en" data-v="19">Forego not a wise and good woman: for her grace is above gold.</p>
-<p lang="en" data-v="20">Whereas thy servant worketh truly, entreat him not evil, nor the hireling that bestoweth himself wholly for thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">Let thy soul love a good servant, and defraud him not of liberty.</p>
-<p lang="en" data-v="22">Hast thou cattle? have an eye to them: and if they be for thy profit, keep them with thee.</p>
-<p lang="en" data-v="23">Hast thou children? instruct them, and bow down their neck from their youth.</p>
-<p lang="en" data-v="24">Hast thou daughters? have a care of their body, and shew not thyself cheerful toward them.</p>
-<p lang="en" data-v="25">Marry thy daughter, and so shalt thou have performed a weighty matter: but give her to a man of understanding.</p>
-<p lang="en" data-v="26">Hast thou a wife after thy mind? forsake her not.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">Honour thy father with thy whole heart, and forget not the sorrows of thy mother.</p>
-<p lang="en" data-v="28">Remember that thou wast begotten of them; and how canst thou recompense them the things that they have done for thee?</p>
-<p lang="en" data-v="29">Fear the Lord with all thy soul, and reverence his priests.</p>
-<p lang="en" data-v="30">Love him that made thee with all thy strength, and forsake not his ministers.</p>
-<p lang="en" data-v="31">Fear the Lord, and honour the priest: and give him his portion, as it is commanded thee: the firstfruits, and the trespass offering, and the gift of the shoulders, and the sacrifice of sanctification, and the firstfruits of the holy things.</p>
-<p lang="en" data-v="32">And stretch thine hand unto the poor, that thy blessing may be perfected.</p>
-<p lang="en" data-v="33">A gift hath grace in the sight of every man living; and for the dead detain it not.</p>
-<p lang="en" data-v="34">Fail not to be with them that weep, and mourn with them that mourn.</p>
-<p lang="en" data-v="35">Be not slow to visit the sick: for that shall make thee to be beloved.</p>
-<p lang="en" data-v="36">Whatsoever thou takest in hand, remember the end, and thou shalt never do amiss.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-8.html">Sirách 8</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Strive not with a mighty man, lest thou fall into his hands.</p>
-<p lang="en" data-v="2">Be not at variance with a rich man, lest he overweigh thee: for gold hath destroyed many, and perverted the hearts of kings.</p>
-<p lang="en" data-v="3">Strive not with a man that is full of tongue, and heap not wood upon his fire.</p>
-<p lang="en" data-v="4">Jest not with a rude man, lest thy ancestors be disgraced.</p>
-<p lang="en" data-v="5">Reproach not a man that turneth from sin, but remember that we are all worthy of punishment.</p>
-<p lang="en" data-v="6">Dishonour not a man in his old age: for even some of us wax old.</p>
-<p lang="en" data-v="7">Rejoice not over thy greatest enemy being dead, but remember that we die all.</p>
-<p lang="en" data-v="8">Despise not the discourse of the wise, but acquaint thyself with their proverbs: for of them thou shalt learn instruction, and how to serve great men with ease.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Miss not the discourse of the elders: for they also learned of their fathers, and of them thou shalt learn understanding, and to give answer as need requireth.</p>
-<p lang="en" data-v="10">Kindle not the coals of a sinner, lest thou be burnt with the flame of his fire.</p>
-<p lang="en" data-v="11">Rise not up [in anger] at the presence of an injurious person, lest he lie in wait to entrap thee in thy words.</p>
-<p lang="en" data-v="12">Lend not unto him that is mightier than thyself; for if thou lendest him, count it but lost.</p>
-<p lang="en" data-v="13">Be not surety above thy power: for if thou be surety, take care to pay it.</p>
-<p lang="en" data-v="14">Go not to law with a judge; for they will judge for him according to his honour.</p>
-<p lang="en" data-v="15">Travel not by the way with a bold fellow, lest he become grievous unto thee: for he will do according to his own will, and thou shalt perish with him through his folly.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Strive not with an angry man, and go not with him into a solitary place: for blood is as nothing in his sight; and where there is no help, he will overthrow thee.</p>
-<p lang="en" data-v="17">Consult not with a fool; for he cannot keep counsel.</p>
-<p lang="en" data-v="18">Do no secret thing before a stranger: for thou knowest not what he will bring forth.</p>
-<p lang="en" data-v="19">Open not thine heart to every man, lest he requite thee with a shrewd turn.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-9.html">Sirách 9</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Be not jealous over the wife of thy bosom, and teach her not an evil lesson against thyself.</p>
-<p lang="en" data-v="2">Give not thy soul unto a woman to set her foot upon thy substance.</p>
-<p lang="en" data-v="3">Meet not with an harlot, lest thou fall into her snares.</p>
-<p lang="en" data-v="4">Use not much the company of a woman that is a singer, lest thou be taken with her attempts.</p>
-<p lang="en" data-v="5">Gaze not on a maid, that thou fall not by those things that are precious in her.</p>
-<p lang="en" data-v="6">Give not thy soul unto harlots, that thou lose not thine inheritance.</p>
-<p lang="en" data-v="7">Look not round about thee in the streets of the city, neither wander thou in the solitary places thereof.</p>
-<p lang="en" data-v="8">Turn away thine eye from a beautiful woman, and look not upon another&#x27;s beauty; for many have been deceived by the beauty of a woman; for herewith love is kindled as a fire.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Sit not at all with another man&#x27;s wife, nor sit down with her in thine arms, and spend not thy money with her at the wine; lest thine heart incline unto her, and so through thy desire thou fall into destruction.</p>
-<p lang="en" data-v="10">Forsake not an old friend; for the new is not comparable to him: a new friend is as new wine; when it is old, thou shalt drink it with pleasure.</p>
-<p lang="en" data-v="11">Envy not the glory of a sinner: for thou knowest not what shall be his end.</p>
-<p lang="en" data-v="12">Delight not in the thing that the ungodly have pleasure in; but remember they shall not go unpunished unto their grave.</p>
-<p lang="en" data-v="13">Keep thee far from the man that hath power to kill: so shalt thou not doubt the fear of death: and if thou come unto him, make no fault, lest he take away thy life presently: remember that thou goest in the midst of snares, and that thou walkest upon the battlements of the city.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">As near as thou canst, guess at thy neighbour, and consult with the wise.</p>
-<p lang="en" data-v="15">Let thy talk be with the wise, and all thy communication in the law of the most High.</p>
-<p lang="en" data-v="16">And let just men eat and drink with thee; and let thy glorying be in the fear of the Lord.</p>
-<p lang="en" data-v="17">For the hand of the artificer the work shall be commended; and the wise ruler of the people for his speech.</p>
-<p lang="en" data-v="18">A man of an ill tongue is dangerous in his city; and he that is rash in his talk shall be hated.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-336.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-336.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-335.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-337.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 336</h1><p class="pl-eenv"><a class="lzbtn" href="dag-336-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-8&quot;, &quot;Ioánnes 8&quot;], [&quot;sirach-5&quot;, &quot;Sirách 5&quot;], [&quot;sirach-6&quot;, &quot;Sirách 6&quot;], [&quot;sirach-7&quot;, &quot;Sirách 7&quot;], [&quot;sirach-8&quot;, &quot;Sirách 8&quot;], [&quot;sirach-9&quot;, &quot;Sirách 9&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/cant-onzevader.html">Het gebed van de Heer (Matthaíos 6:9–13)</a></li>
 <li><a href="../../en/psalms/psalm118.html">Psalm 118:129–144 (Pe–Tsade)</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-335.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-337.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

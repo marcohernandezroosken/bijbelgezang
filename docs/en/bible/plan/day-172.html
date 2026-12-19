@@ -1,221 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 172</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-171.html">‹ Previous day</a><a href="day-173.html">Next day ›</a><a href="day-172-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 172</h1>
-<section>
-<h2><a href="../openbaring-3.html">Revelation 3</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead.</p>
-<p lang="en" data-v="2">Be watchful, and strengthen the things which remain, that are ready to die: for I have not found thy works perfect before God.</p>
-<p lang="en" data-v="3">Remember therefore how thou hast received and heard, and hold fast, and repent. If therefore thou shalt not watch, I will come on thee as a thief, and thou shalt not know what hour I will come upon thee.</p>
-<p lang="en" data-v="4">Thou hast a few names even in Sardis which have not defiled their garments; and they shall walk with me in white: for they are worthy.</p>
-<p lang="en" data-v="5">He that overcometh, the same shall be clothed in white raiment; and I will not blot out his name out of the book of life, but I will confess his name before my Father, and before his angels.</p>
-<p lang="en" data-v="6">He that hath an ear, let him hear what the Spirit saith unto the churches.</p>
-<p lang="en" data-v="7">And to the angel of the church in Philadelphia write; These things saith he that is holy, he that is true, he that hath the key of David, he that openeth, and no man shutteth; and shutteth, and no man openeth;</p>
-<p lang="en" data-v="8">I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.</p>
-<p lang="en" data-v="9">Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.</p>
-<p lang="en" data-v="10">Because thou hast kept the word of my patience, I also will keep thee from the hour of temptation, which shall come upon all the world, to try them that dwell upon the earth.</p>
-<p lang="en" data-v="11">Behold, I come quickly: hold that fast which thou hast, that no man take thy crown.</p>
-<p lang="en" data-v="12">Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.</p>
-<p lang="en" data-v="13">He that hath an ear, let him hear what the Spirit saith unto the churches.</p>
-<p lang="en" data-v="14">And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;</p>
-<p lang="en" data-v="15">I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.</p>
-<p lang="en" data-v="16">So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of my mouth.</p>
-<p lang="en" data-v="17">Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked:</p>
-<p lang="en" data-v="18">I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see.</p>
-<p lang="en" data-v="19">As many as I love, I rebuke and chasten: be zealous therefore, and repent.</p>
-<p lang="en" data-v="20">Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.</p>
-<p lang="en" data-v="21">To him that overcometh will I grant to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne.</p>
-<p lang="en" data-v="22">He that hath an ear, let him hear what the Spirit saith unto the churches.</p>
-</div>
-</section>
-<section>
-<h2><a href="../spreuken-19.html">Proverbs 19</a></h2>
-<div class="al">
-<p lang="en" data-v="3">The folly of a man spoils his ways: and he blames God in his heart.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">Wealth acquires many friends; but the poor is deserted even of the friend he has.</p>
-<p lang="en" data-v="5">A false witness shall not be unpunished, and he that accuses unjustly shall not escape.</p>
-<p lang="en" data-v="6">Many court the favour of kings; but every bad man becomes a reproach to another man.</p>
-<p lang="en" data-v="7">Every one who hates his poor brother shall also be far from friendship. Good understanding will draw near to them that know it, and a sensible man will find it. He that does much harm perfects mischief; and he that uses provoking words shall not escape.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">He that procures wisdom loves himself; and he that keeps wisdom shall find good.</p>
-<p lang="en" data-v="9">A false witness shall not be unpunished; and whosoever shall kindle mischief shall perish by it.</p>
-<p lang="en" data-v="10">Delight does not suit a fool, nor is it seemly if a servant should begin to rule with haughtiness.</p>
-<p lang="en" data-v="11">A merciful man is long-suffering; and his triumph overtakes transgressors.</p>
-<p lang="en" data-v="12">The threatening of a king is like the roaring of a lion; but as dew on the grass, so is his favour.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">A foolish son is a disgrace to his father: vows paid out of the hire of a harlot are not pure.</p>
-<p lang="en" data-v="14">Fathers divide house and substance to their children: but a wife is suited to a man by the Lord.</p>
-<p lang="en" data-v="15">Cowardice possesses the effeminate man; and the soul of the sluggard shall hunger.</p>
-<p lang="en" data-v="16">He that keeps the commandment keeps his own soul; but he that despises his ways shall perish.</p>
-<p lang="en" data-v="17">He that has pity on the poor lends to the Lord; and he will recompense to him according to his gift.</p>
-<p lang="en" data-v="18">Chasten thy son, for so he shall be hopeful; and be not exalted in thy soul to haughtiness.</p>
-<p lang="en" data-v="19">A malicious man shall be severely punished, and if he commit injury, he shall also lose his life.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Hear, son, the instruction of thy father, that thou mayest be wise at thy latter end.</p>
-<p lang="en" data-v="21">There are many thoughts in a man&#x27;s heart; but the counsel of the Lord abides for ever.</p>
-<p lang="en" data-v="22">Mercy is a fruit to a man: and a poor man is better than a rich liar.</p>
-<p lang="en" data-v="23">The fear of the Lord is life to a man: and he shall lodge without fear in places where knowledge is not seen.</p>
-<p lang="en" data-v="24">He that unjustly hides his hands in his bosom, will not even bring them up to his mouth.</p>
-<p lang="en" data-v="25">When a pestilent character is scourged, a simple man is made wiser: and if thou reprove a wise man, he will understand discretion.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">He that dishonours his father, and drives away his mother, shall be disgraced and shall be exposed to reproach.</p>
-<p lang="en" data-v="27">A son who ceases to attend to the instruction of a father will cherish evil designs.</p>
-<p lang="en" data-v="28">He that becomes surety for a foolish child will despise the ordinance: and the mouth of ungodly men shall drink down judgments.</p>
-<p lang="en" data-v="29">Scourges are preparing for the intemperate, and punishments likewise for fools.</p>
-</div>
-</section>
-<section>
-<h2><a href="../spreuken-20.html">Proverbs 20</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Wine is an intemperate thing, and strong drink full of violence: but every fool is entangled with them.</p>
-<p lang="en" data-v="2">The threat of a king differs not from the rage of a lion; and he that provokes him sins against his own soul.</p>
-<p lang="en" data-v="3">It is a glory to a man to turn aside from railing; but every fool is entangled with such matters.</p>
-<p lang="en" data-v="4">A sluggard when reproached is not ashamed: so also he who borrows corn in harvest.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Counsel in a man&#x27;s heart is deep water; but a prudent man will draw it out.</p>
-<p lang="en" data-v="6">A man is valuable, and a merciful man precious: but it is hard to find a faithful man.</p>
-<p lang="en" data-v="7">He that walks blameless in justice, shall leave his children blessed.</p>
-<p lang="en" data-v="8">Whenever a righteous king sits on the throne, no evil thing can stand before his presence.</p>
-<p lang="en" data-v="9">Who will boast that he has a pure heart? or who will boldly say that he is pure from sins?</p>
-<p lang="en" data-v="9a">The lamp of him that reviles father or mother shall be put out, and his eyeballs shall see darkness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9b">A portion hastily gotten at first shall not be blessed in the end.</p>
-<p lang="en" data-v="9c">Say not, I will avenge myself on my enemy; but wait on the Lord, that he may help thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">A large and small weight, and divers measures, are even both of them unclean before the Lord; and so is he that makes them.</p>
-<p lang="en" data-v="11">A youth when in company with a godly man, will be restrained in his devices, and then his way will be straight.</p>
-<p lang="en" data-v="12">The ear hears, and the eye sees: even both of them are the Lord&#x27;s work.</p>
-<p lang="en" data-v="13">Love not to speak ill, lest thou be cut off: open thine eyes, and be filled with bread.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">A double weight is an abomination to the Lord; and a deceitful balance is not good in his sight.</p>
-<p lang="en" data-v="24">A man&#x27;s goings are directed of the Lord: how then can a mortal understand his ways?</p>
-<p lang="en" data-v="25">It is a snare to a man hastily to consecrate some of his own property: for in that case repentance comes after vowing.</p>
-<p lang="en" data-v="26">A wise king utterly crushes the ungodly, and will bring a wheel upon them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">The spirit of man is a light of the Lord, who searches the inmost parts of the belly.</p>
-<p lang="en" data-v="28">Mercy and truth are a guard to a king, and will surround his throne with righteousness.</p>
-<p lang="en" data-v="29">Wisdom is an ornament to young men; and grey hairs are the glory of old men.</p>
-<p lang="en" data-v="30">Bruises and contusions befall bad men; and plagues shall come into the inward parts of their belly.</p>
-</div>
-</section>
-<section>
-<h2><a href="../spreuken-21.html">Proverbs 21</a></h2>
-<div class="al">
-<p lang="en" data-v="1">As a rush of water, so is the king&#x27;s heart in God&#x27;s hand: he turns it whithersoever he may desire to point out.</p>
-<p lang="en" data-v="2">Every man seems to himself righteous; but the Lord directs the hearts.</p>
-<p lang="en" data-v="3">To do justly and to speak truth, are more pleasing to God than the blood of sacrifices.</p>
-<p lang="en" data-v="4">A high-minded man is stout-hearted in his pride; and the lamp of the wicked is sin.</p>
-<p lang="en" data-v="6">He that gathers treasures with a lying tongue pursues vanity on to the snares of death.</p>
-<p lang="en" data-v="7">Destruction shall lodge with the ungodly; for they refuse to do justly.</p>
-<p lang="en" data-v="8">To the froward God sends froward ways; for his works are pure and right.</p>
-<p lang="en" data-v="9">It is better to dwell in a corner on the house-top, than in plastered rooms with unrighteousness, and in an open house.</p>
-<p lang="en" data-v="10">The soul of the ungodly shall not be pitied by any man.</p>
-<p lang="en" data-v="11">When an intemperate man is punished the simple becomes wiser: and a wise man understanding will receive knowledge.</p>
-<p lang="en" data-v="12">A righteous man understands the hearts of the ungodly: and despises the ungodly for their wickedness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">He that stops his ears from hearing the poor, himself also shall cry, and there shall be none to hear him.</p>
-<p lang="en" data-v="14">A secret gift calms anger: but he that forbears to give stirs up strong wrath.</p>
-<p lang="en" data-v="15">It is the joy of the righteous to do judgment: but a holy man is abominable with evil-doers.</p>
-<p lang="en" data-v="16">A man that wanders out of the way of righteousness, shall rest in the congregation of giants.</p>
-<p lang="en" data-v="17">A poor man loves mirth, loving wine and oil in abundance;</p>
-<p lang="en" data-v="18">and a transgressor is the abomination of a righteous man.</p>
-<p lang="en" data-v="19">It is better to dwell in a wilderness than with a quarrelsome and talkative and passionate woman.</p>
-<p lang="en" data-v="20">A desirable treasure will rest on the mouth of the wise; but foolish men will swallow it up.</p>
-<p lang="en" data-v="21">The way of righteousness and mercy will find life and glory.</p>
-<p lang="en" data-v="22">A wise man assaults strong cities, and demolishes the fortress in which the ungodly trusted.</p>
-<p lang="en" data-v="23">He that keeps his mouth and his tongue keeps his soul from trouble.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">A bold and self-willed and insolent man is called a pest: and he that remembers injuries is a transgressor.</p>
-<p lang="en" data-v="25">Desires kill the sluggard; for his hands do not choose to do anything.</p>
-<p lang="en" data-v="26">An ungodly man entertains evil desires all the day: but the righteous is unsparingly merciful and compassionate.</p>
-<p lang="en" data-v="27">The sacrifices of the ungodly are abomination to the Lord, for they offer them wickedly.</p>
-<p lang="en" data-v="28">A false witness shall perish; but an obedient man will speak cautiously.</p>
-<p lang="en" data-v="29">An ungodly man impudently withstands with his face; but the upright man himself understands his ways.</p>
-<p lang="en" data-v="30">There is no wisdom, there is no courage, there is no counsel against the ungodly.</p>
-<p lang="en" data-v="31">A horse is prepared for the day of battle; but help is of the Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../spreuken-22.html">Proverbs 22</a></h2>
-<div class="al">
-<p lang="en" data-v="1">A fair name is better than much wealth, and good favour is above silver and gold.</p>
-<p lang="en" data-v="2">The rich and the poor meet together; but the Lord made them both.</p>
-<p lang="en" data-v="3">An intelligent man seeing a bad man severely punished is himself instructed, but fools pass by and are punished.</p>
-<p lang="en" data-v="4">The fear of the Lord is the offspring of wisdom, and wealth, and glory, and life.</p>
-<p lang="en" data-v="5">Thistles and snares are in perverse ways; but he that keeps his soul will refrain from them.</p>
-<p lang="en" data-v="7">The rich will rule over the poor, and servants will lend to their own masters.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">He that sows wickedness shall reap troubles; and shall fully receive the punishment of his deeds.</p>
-<p lang="en" data-v="8a">God loves a cheerful and liberal man; but a man shall fully prove the folly of his works.</p>
-<p lang="en" data-v="9">He that has pity on the poor shall himself be maintained; for he has given of his own bread to the poor.</p>
-<p lang="en" data-v="9a">He that gives liberally secures victory and honour; but he takes away the life of them that possess them.</p>
-<p lang="en" data-v="10">Cast out a pestilent person from the council, and strife shall go out with him; for when he sits in the council he dishonours all.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">The Lord loves holy hearts, and all blameless persons are acceptable with him: a king rules with his lips.</p>
-<p lang="en" data-v="12">But the eyes of the Lord preserve discretion; but the transgressor despises wise words.</p>
-<p lang="en" data-v="13">The sluggard makes excuses, and says, There is a lion in the ways, and murderers in the streets.</p>
-<p lang="en" data-v="14">The mouth of a transgressor is a deep pit; and he that is hated of the Lord shall fall into it.</p>
-<p lang="en" data-v="14a">Evil ways are before a man, and he does not like to turn away from them; but it is needful to turn aside from a perverse and bad way.</p>
-<p lang="en" data-v="15">Folly is attached to the heart of a child, but the rod and instruction are then far from him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">He that oppresses the poor, increases his own substance, yet gives to the rich so as to make it less.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Incline thine ear to the words of wise men: hear also my word, and apply thine heart,</p>
-<p lang="en" data-v="18">that thou mayest know that they are good: and if thou lay them to heart, they shall also gladden thee on thy lips.</p>
-<p lang="en" data-v="19">That thy hope may be in the Lord, and he may make thy way known to thee.</p>
-<p lang="en" data-v="20">And do thou too repeatedly record them for thyself on the table of thine heart, for counsel and knowledge.</p>
-<p lang="en" data-v="21">I therefore teach thee truth, and knowledge good to hear; that thou mayest answer words of truth to them that question thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">Do no violence to the poor, for he is needy: neither dishonour the helpless man in the gates.</p>
-<p lang="en" data-v="23">For the Lord will plead his cause, and thou shalt deliver thy soul in safety.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">Be not companion to a furious man; neither lodge with a passionate man:</p>
-<p lang="en" data-v="25">lest thou learn of his ways, and get snares to thy soul.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">Become not surety from respect of a man&#x27;s person.</p>
-<p lang="en" data-v="27">For if those have not whence to give compensation, they will take the bed that is under thee.</p>
-<p lang="en" data-v="28">Remove not the old landmarks, which thy fathers placed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">It is fit that an observant man and one diligent in his business should attend on kings, and not attend on slothful men.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-172.html" hreflang="nl" lang="nl">NL</a><a href="day-172.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-171.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-173.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 172</h1><p class="pl-eenv"><a class="lzbtn" href="day-172-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;openbaring-3&quot;, &quot;Revelation 3&quot;], [&quot;spreuken-19&quot;, &quot;Proverbs 19&quot;], [&quot;spreuken-20&quot;, &quot;Proverbs 20&quot;], [&quot;spreuken-21&quot;, &quot;Proverbs 21&quot;], [&quot;spreuken-22&quot;, &quot;Proverbs 22&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-pascha.html">Easter anthem (Christ our passover) (1 Corinthians 5:7–8; Romans 6:9–11; 1 Corinthians 15:20–22)</a></li>
 <li><a href="../../../en/psalms/psalm140.html">Psalm 140</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-171.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-173.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

@@ -1,238 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 141</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-140.html">‹ Previous day</a><a href="day-142.html">Next day ›</a><a href="day-141-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 141</h1>
-<section>
-<h2><a href="../hebreeen-3.html">Hebrews 3</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;</p>
-<p lang="en" data-v="2">Who was faithful to him that appointed him, as also Moses was faithful in all his house.</p>
-<p lang="en" data-v="3">For this man was counted worthy of more glory than Moses, inasmuch as he who hath builded the house hath more honour than the house.</p>
-<p lang="en" data-v="4">For every house is builded by some man; but he that built all things is God.</p>
-<p lang="en" data-v="5">And Moses verily was faithful in all his house, as a servant, for a testimony of those things which were to be spoken after;</p>
-<p lang="en" data-v="6">But Christ as a son over his own house; whose house are we, if we hold fast the confidence and the rejoicing of the hope firm unto the end.</p>
-<p lang="en" data-v="7">Wherefore (as the Holy Ghost saith, To day if ye will hear his voice,</p>
-<p lang="en" data-v="8">Harden not your hearts, as in the provocation, in the day of temptation in the wilderness:</p>
-<p lang="en" data-v="9">When your fathers tempted me, proved me, and saw my works forty years.</p>
-<p lang="en" data-v="10">Wherefore I was grieved with that generation, and said, They do alway err in their heart; and they have not known my ways.</p>
-<p lang="en" data-v="11">So I sware in my wrath, They shall not enter into my rest.)</p>
-<p lang="en" data-v="12">Take heed, brethren, lest there be in any of you an evil heart of unbelief, in departing from the living God.</p>
-<p lang="en" data-v="13">But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.</p>
-<p lang="en" data-v="14">For we are made partakers of Christ, if we hold the beginning of our confidence stedfast unto the end;</p>
-<p lang="en" data-v="15">While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation.</p>
-<p lang="en" data-v="16">For some, when they had heard, did provoke: howbeit not all that came out of Egypt by Moses.</p>
-<p lang="en" data-v="17">But with whom was he grieved forty years? was it not with them that had sinned, whose carcases fell in the wilderness?</p>
-<p lang="en" data-v="18">And to whom sware he that they should not enter into his rest, but to them that believed not?</p>
-<p lang="en" data-v="19">So we see that they could not enter in because of unbelief.</p>
-</div>
-</section>
-<section>
-<h2><a href="../hebreeen-4.html">Hebrews 4</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Let us therefore fear, lest, a promise being left us of entering into his rest, any of you should seem to come short of it.</p>
-<p lang="en" data-v="2">For unto us was the gospel preached, as well as unto them: but the word preached did not profit them, not being mixed with faith in them that heard it.</p>
-<p lang="en" data-v="3">For we which have believed do enter into rest, as he said, As I have sworn in my wrath, if they shall enter into my rest: although the works were finished from the foundation of the world.</p>
-<p lang="en" data-v="4">For he spake in a certain place of the seventh day on this wise, And God did rest the seventh day from all his works.</p>
-<p lang="en" data-v="5">And in this place again, If they shall enter into my rest.</p>
-<p lang="en" data-v="6">Seeing therefore it remaineth that some must enter therein, and they to whom it was first preached entered not in because of unbelief:</p>
-<p lang="en" data-v="7">Again, he limiteth a certain day, saying in David, To day, after so long a time; as it is said, To day if ye will hear his voice, harden not your hearts.</p>
-<p lang="en" data-v="8">For if Jesus had given them rest, then would he not afterward have spoken of another day.</p>
-<p lang="en" data-v="9">There remaineth therefore a rest to the people of God.</p>
-<p lang="en" data-v="10">For he that is entered into his rest, he also hath ceased from his own works, as God did from his.</p>
-<p lang="en" data-v="11">Let us labour therefore to enter into that rest, lest any man fall after the same example of unbelief.</p>
-<p lang="en" data-v="12">For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.</p>
-<p lang="en" data-v="13">Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom we have to do.</p>
-<p lang="en" data-v="14">Seeing then that we have a great high priest, that is passed into the heavens, Jesus the Son of God, let us hold fast our profession.</p>
-<p lang="en" data-v="15">For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.</p>
-<p lang="en" data-v="16">Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need.</p>
-</div>
-</section>
-<section>
-<h2><a href="../hebreeen-5.html">Hebrews 5</a></h2>
-<div class="al">
-<p lang="en" data-v="1">For every high priest taken from among men is ordained for men in things pertaining to God, that he may offer both gifts and sacrifices for sins:</p>
-<p lang="en" data-v="2">Who can have compassion on the ignorant, and on them that are out of the way; for that he himself also is compassed with infirmity.</p>
-<p lang="en" data-v="3">And by reason hereof he ought, as for the people, so also for himself, to offer for sins.</p>
-<p lang="en" data-v="4">And no man taketh this honour unto himself, but he that is called of God, as was Aaron.</p>
-<p lang="en" data-v="5">So also Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee.</p>
-<p lang="en" data-v="6">As he saith also in another place, Thou art a priest for ever after the order of Melchisedec.</p>
-<p lang="en" data-v="7">Who in the days of his flesh, when he had offered up prayers and supplications with strong crying and tears unto him that was able to save him from death, and was heard in that he feared;</p>
-<p lang="en" data-v="8">Though he were a Son, yet learned he obedience by the things which he suffered;</p>
-<p lang="en" data-v="9">And being made perfect, he became the author of eternal salvation unto all them that obey him;</p>
-<p lang="en" data-v="10">Called of God an high priest after the order of Melchisedec.</p>
-<p lang="en" data-v="11">Of whom we have many things to say, and hard to be uttered, seeing ye are dull of hearing.</p>
-<p lang="en" data-v="12">For when for the time ye ought to be teachers, ye have need that one teach you again which be the first principles of the oracles of God; and are become such as have need of milk, and not of strong meat.</p>
-<p lang="en" data-v="13">For every one that useth milk is unskilful in the word of righteousness: for he is a babe.</p>
-<p lang="en" data-v="14">But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-23.html">Psalms 23</a></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm for David on the first day of the week. The earth is the Lord&#x27;s and the fulness thereof; the world, and all that dwell in it.</p>
-<p lang="en" data-v="2">He has founded it upon the seas, and prepared it upon the rivers.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">Who shall go up to the mountain of the Lord, and who shall stand in his holy place?</p>
-<p lang="en" data-v="4">He that is innocent in his hands and pure in his heart; who has not lifted up his soul to vanity, nor sworn deceitfully to his neighbour.</p>
-<p lang="en" data-v="5">He shall receive a blessing from the Lord, and mercy from God his Saviour.</p>
-<p lang="en" data-v="6">This is the generation of them that seek him, that seek the face of the God of Jacob. Pause.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Lift up your gates, ye princes, and be ye lifted up, ye everlasting doors; and the king of glory shall come in.</p>
-<p lang="en" data-v="8">Who is this king of glory? the Lord strong and mighty, the Lord mighty in battle.</p>
-<p lang="en" data-v="9">Lift up your gates, ye princes; and be ye lift up, ye everlasting doors; and the king of glory shall come in.</p>
-<p lang="en" data-v="10">Who is this king of glory? The Lord of hosts, he is this king of glory.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-24.html">Psalms 24</a></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm of David. To thee, O Lord, have I lifted up my soul.</p>
-<p lang="en" data-v="2">O my God, I have trusted in thee: let me not be confounded, neither let mine enemies laugh me to scorn.</p>
-<p lang="en" data-v="3">For none of them that wait on thee shall in any wise be ashamed: let them be ashamed that transgress without cause.</p>
-<p lang="en" data-v="4">Shew me thy ways, O Lord; and teach me thy paths.</p>
-<p lang="en" data-v="5">Lead me in thy truth, and teach me: for thou art God my Saviour: and I have waited on thee all the day.</p>
-<p lang="en" data-v="6">Remember thy compassions, O Lord, and thy mercies, for they are from everlasting.</p>
-<p lang="en" data-v="7">Remember not the sins of my youth, nor my sins of ignorance: remember me according to thy mercy, for thy goodness&#x27; sake, O Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Good and upright is the Lord: therefore will he instruct sinners in the way.</p>
-<p lang="en" data-v="9">The meek will he guide in judgment: the meek will he teach his ways.</p>
-<p lang="en" data-v="10">All the ways of the Lord are mercy and truth to them that seek his covenant and his testimonies.</p>
-<p lang="en" data-v="11">For thy name&#x27;s sake, O Lord, do thou also be merciful to my sin; for it is great.</p>
-<p lang="en" data-v="12">Who is the man that fears the Lord? he shall instruct him in the way which he has chosen.</p>
-<p lang="en" data-v="13">His soul shall dwell in prosperity; and his seed shall inherit the earth.</p>
-<p lang="en" data-v="14">The Lord is the strength of them that fear him; and his covenant is to manifest truth to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Mine eyes are continually to the Lord; for he shall draw my feet out of the snare.</p>
-<p lang="en" data-v="16">Look upon me, and have mercy upon me; for I am an only child and poor.</p>
-<p lang="en" data-v="17">The afflictions of my heart have been multiplied; deliver me from my distresses.</p>
-<p lang="en" data-v="18">Look upon mine affliction and my trouble; and forgive all my sins.</p>
-<p lang="en" data-v="19">Look upon mine enemies; for they have been multiplied; and they have hated me with unjust hatred.</p>
-<p lang="en" data-v="20">Keep my soul, and deliver me: let me not be ashamed; for I have hoped in thee.</p>
-<p lang="en" data-v="21">The harmless and upright joined themselves to me: for I waited for thee, O Lord.</p>
-<p lang="en" data-v="22">Deliver Israel, O God, out of all his afflictions.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-25.html">Psalms 25</a></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm of David. Judge me, O Lord; for I have walked in my innocence: and hoping in the Lord I shall not be moved.</p>
-<p lang="en" data-v="2">Prove me, O Lord, and try me; purify as with fire my reins and my heart.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">For thy mercy is before mine eyes: and I am well pleased with thy truth.</p>
-<p lang="en" data-v="4">I have not sat with the council of vanity, and will in nowise enter in with transgressors.</p>
-<p lang="en" data-v="5">I have hated the assembly of wicked doers; and will not sit with ungodly men.</p>
-<p lang="en" data-v="6">I will wash my hands in innocency, and compass thine altar, O Lord:</p>
-<p lang="en" data-v="7">to hear the voice of praise, and to declare all thy wonderful works.</p>
-<p lang="en" data-v="8">O Lord, I have loved the beauty of thy house, and the place of the tabernacle of thy glory.</p>
-<p lang="en" data-v="9">Destroy not my soul together with the ungodly, nor my life with bloody men:</p>
-<p lang="en" data-v="10">in whose hands are iniquities, and their right hand is filled with bribes.</p>
-<p lang="en" data-v="11">But I have walked in my innocence: redeem me, and have mercy upon me.</p>
-<p lang="en" data-v="12">My foot stands in an even place: in the congregations will I bless thee, O Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-26.html">Psalms 26</a></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm of David, before he was anointed. The Lord is my light and my Saviour; whom shall I fear? the Lord is the defender of my life; of whom shall I be afraid?</p>
-<p lang="en" data-v="2">When evil-doers drew nigh against me to eat up my flesh, my persecutors and mine enemies, they fainted and fell.</p>
-<p lang="en" data-v="3">Though an army should set itself in array against me, my heart shall not be afraid: though war should rise up against me, in this am I confident.</p>
-<p lang="en" data-v="4">One thing have I asked of the Lord, this will I earnestly seek: that I should dwell in the house of the Lord all the days of my life, that I should behold the fair beauty of the Lord, and survey his temple.</p>
-<p lang="en" data-v="5">For in the day of mine afflictions he hid me in his tabernacle: he sheltered me in the secret of his tabernacle; he set me up on a rock.</p>
-<p lang="en" data-v="6">And now, behold, he has lifted up mine head over mine enemies: I went round and offered in his tabernacle the sacrifice of joy; I will sing, even sing psalms to the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Hear, O Lord, my voice which I have uttered aloud: pity me, and hearken to me.</p>
-<p lang="en" data-v="8">My heart said to thee, I have diligently sought thy face: thy face, O Lord, I will seek.</p>
-<p lang="en" data-v="9">Turn not thy face away from me, turn not thou away from thy servant in anger: be thou my helper, forsake me not; and, O God my Saviour, overlook me not.</p>
-<p lang="en" data-v="10">For my father and my mother have forsaken me, but the Lord has taken me to himself.</p>
-<p lang="en" data-v="11">Teach me, O Lord, in thy way, and guide me in a right path, because of mine enemies.</p>
-<p lang="en" data-v="12">Deliver me not over to the desire of them that afflict me; for unjust witnesses have risen up against me, and injustice has lied within herself.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">I believe that I shall see the goodness of the Lord in the land of the living.</p>
-<p lang="en" data-v="14">Wait on the Lord: be of good courage, and let thy heart be strengthened: yea, wait on the Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-27.html">Psalms 27</a></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm of David. To thee, O Lord, have I cried; my God, be not silent toward me: lest thou be silent toward me, and so I should be likened to them that go down to the pit.</p>
-<p lang="en" data-v="2">Hearken to the voice of my supplication, when I pray to thee, when I lift up my hands toward thy holy temple.</p>
-<p lang="en" data-v="3">Draw not away my soul with sinners, and destroy me not with the workers of iniquity, who speak peace with their neighbours, but evils are in their hearts.</p>
-<p lang="en" data-v="4">Give them according to their works, and according to the wickedness of their devices: give them according to the works of their hands; render their recompence unto them.</p>
-<p lang="en" data-v="5">Because they have not attended to the works of the Lord, even to the works of his hands, thou shalt pull them down, and shalt not build them up.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Blessed be the Lord, for he has hearkened to the voice of my petition.</p>
-<p lang="en" data-v="7">The Lord is my helper and my defender; my heart has hoped in him, and I am helped: my flesh has revived, and willingly will I give praise to him.</p>
-<p lang="en" data-v="8">The Lord is the strength of his people, and the saving defender of his anointed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Save thy people, and bless thine inheritance: and take care of them, and lift them up for ever.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-28.html">Psalms 28</a></h2>
-<div class="al">
-<p lang="en" data-v="1">A Psalm of David on the occasion of the solemn assembly of the Tabernacle. Bring to the Lord, ye sons of God, bring to the Lord young rams; bring to the Lord glory and honour.</p>
-<p lang="en" data-v="2">Bring to the Lord glory, due to his name; worship the Lord in his holy court.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">The voice of the Lord is upon the waters: the God of glory has thundered: the Lord is upon many waters.</p>
-<p lang="en" data-v="4">The voice of the Lord is mighty; the voice of the Lord is full of majesty.</p>
-<p lang="en" data-v="5">There is the voice of the Lord who breaks the cedars; the Lord will break the cedars of Libanus.</p>
-<p lang="en" data-v="6">And he will beat them small, even Libanus itself, like a calf; and the beloved one is as a young unicorn.</p>
-<p lang="en" data-v="7">There is a voice of the Lord who divides a flame of fire.</p>
-<p lang="en" data-v="8">A voice of the Lord who shakes the wilderness; the Lord will shake the wilderness of Cades.</p>
-<p lang="en" data-v="9">The voice of the Lord strengthens the hinds, and will uncover the thickets: and in his temple every one speaks of his glory.</p>
-<p lang="en" data-v="10">The Lord will dwell on the waterflood: and the Lord will sit a king for ever.</p>
-<p lang="en" data-v="11">The Lord will give strength to his people; the Lord will bless his people with peace.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-29.html">Psalms 29</a></h2>
-<div class="al">
-<p lang="en" data-v="1">For the end, a Psalm and Song at the dedication of the house of David.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">I will exalt thee, O Lord; for thou hast lifted me up, and not caused mine enemies to rejoice over me.</p>
-<p lang="en" data-v="3">O Lord my God, I cried to thee, and thou didst heal me.</p>
-<p lang="en" data-v="4">O Lord, thou hast brought up my soul from Hades, thou hast delivered me from among them that go down to the pit.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Sing to the Lord, ye his saints, and give thanks for the remembrance of his holiness.</p>
-<p lang="en" data-v="6">For anger is in his wrath, but life in his favour: weeping shall tarry for the evening, but joy shall be in the morning.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And I said in my prosperity, I shall never be moved.</p>
-<p lang="en" data-v="8">O Lord, in thy good pleasure thou didst add strength to my beauty: but thou didst turn away thy face, and I was troubled.</p>
-<p lang="en" data-v="9">To thee, O Lord, will I cry; and to my God will I make supplication.</p>
-<p lang="en" data-v="10">What profit is there in my blood, when I go down to destruction? Shall the dust give praise to thee? or shall it declare thy truth?</p>
-<p lang="en" data-v="11">The Lord heard, and had compassion upon me; the Lord is become my helper.</p>
-<p lang="en" data-v="12">Thou hast turned my mourning into joy for me: thou hast rent off my sackcloth, and girded me with gladness;</p>
-<p lang="en" data-v="13">that my glory may sing praise to thee, and I may not be pierced with sorrow. O Lord my God, I will give thanks to thee for ever.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-141.html" hreflang="nl" lang="nl">NL</a><a href="day-141.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-140.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-142.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 141</h1><p class="pl-eenv"><a class="lzbtn" href="day-141-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;hebreeen-3&quot;, &quot;Hebrews 3&quot;], [&quot;hebreeen-4&quot;, &quot;Hebrews 4&quot;], [&quot;hebreeen-5&quot;, &quot;Hebrews 5&quot;], [&quot;psalmen-23&quot;, &quot;Psalms 23&quot;], [&quot;psalmen-24&quot;, &quot;Psalms 24&quot;], [&quot;psalmen-25&quot;, &quot;Psalms 25&quot;], [&quot;psalmen-26&quot;, &quot;Psalms 26&quot;], [&quot;psalmen-27&quot;, &quot;Psalms 27&quot;], [&quot;psalmen-28&quot;, &quot;Psalms 28&quot;], [&quot;psalmen-29&quot;, &quot;Psalms 29&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/psalm113.html">Psalm 113</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-140.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-142.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

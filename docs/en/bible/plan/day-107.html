@@ -1,174 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 107</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-106.html">‹ Previous day</a><a href="day-108.html">Next day ›</a><a href="day-107-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 107</h1>
-<section>
-<h2><a href="../handelingen-1.html">Acts 1</a></h2>
-<div class="al">
-<p lang="en" data-v="1">The former treatise have I made, O Theophilus, of all that Jesus began both to do and teach,</p>
-<p lang="en" data-v="2">Until the day in which he was taken up, after that he through the Holy Ghost had given commandments unto the apostles whom he had chosen:</p>
-<p lang="en" data-v="3">To whom also he shewed himself alive after his passion by many infallible proofs, being seen of them forty days, and speaking of the things pertaining to the kingdom of God:</p>
-<p lang="en" data-v="4">And, being assembled together with them, commanded them that they should not depart from Jerusalem, but wait for the promise of the Father, which, saith he, ye have heard of me.</p>
-<p lang="en" data-v="5">For John truly baptized with water; but ye shall be baptized with the Holy Ghost not many days hence.</p>
-<p lang="en" data-v="6">When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?</p>
-<p lang="en" data-v="7">And he said unto them, It is not for you to know the times or the seasons, which the Father hath put in his own power.</p>
-<p lang="en" data-v="8">But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.</p>
-<p lang="en" data-v="9">And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.</p>
-<p lang="en" data-v="10">And while they looked stedfastly toward heaven as he went up, behold, two men stood by them in white apparel;</p>
-<p lang="en" data-v="11">Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.</p>
-<p lang="en" data-v="12">Then returned they unto Jerusalem from the mount called Olivet, which is from Jerusalem a sabbath day’s journey.</p>
-<p lang="en" data-v="13">And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alphaeus, and Simon Zelotes, and Judas the brother of James.</p>
-<p lang="en" data-v="14">These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren.</p>
-<p lang="en" data-v="15">And in those days Peter stood up in the midst of the disciples, and said, (the number of names together were about an hundred and twenty,)</p>
-<p lang="en" data-v="16">Men and brethren, this scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before concerning Judas, which was guide to them that took Jesus.</p>
-<p lang="en" data-v="17">For he was numbered with us, and had obtained part of this ministry.</p>
-<p lang="en" data-v="18">Now this man purchased a field with the reward of iniquity; and falling headlong, he burst asunder in the midst, and all his bowels gushed out.</p>
-<p lang="en" data-v="19">And it was known unto all the dwellers at Jerusalem; insomuch as that field is called in their proper tongue, Aceldama, that is to say, The field of blood.</p>
-<p lang="en" data-v="20">For it is written in the book of Psalms, Let his habitation be desolate, and let no man dwell therein: and his bishoprick let another take.</p>
-<p lang="en" data-v="21">Wherefore of these men which have companied with us all the time that the Lord Jesus went in and out among us,</p>
-<p lang="en" data-v="22">Beginning from the baptism of John, unto that same day that he was taken up from us, must one be ordained to be a witness with us of his resurrection.</p>
-<p lang="en" data-v="23">And they appointed two, Joseph called Barsabas, who was surnamed Justus, and Matthias.</p>
-<p lang="en" data-v="24">And they prayed, and said, Thou, Lord, which knowest the hearts of all men, shew whether of these two thou hast chosen,</p>
-<p lang="en" data-v="25">That he may take part of this ministry and apostleship, from which Judas by transgression fell, that he might go to his own place.</p>
-<p lang="en" data-v="26">And they gave forth their lots; and the lot fell upon Matthias; and he was numbered with the eleven apostles.</p>
-</div>
-</section>
-<section>
-<h2><a href="../richteren-9.html">Judges 9</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Abimelech son of Jerobaal went to Sychem to his mother&#x27;s brethren; and he spoke to them and to all the kindred of the house of his mother&#x27;s father, saying,</p>
-<p lang="en" data-v="2">Speak, I pray you, in the ears of all the men of Sychem, saying, Which is better for you, that seventy men, even all the sons of Jerobaal, should reign over you, or that one man should reign over you? and remember that I am your bone and your flesh.</p>
-<p lang="en" data-v="3">And his mother&#x27;s brethren spoke concerning him in the ears of all the men of Sychem all these words; and their heart turned after Abimelech, for they said, He is our brother.</p>
-<p lang="en" data-v="4">And they gave him seventy pieces of silver out of the house of Baalberith; and Abimelech hired for himself vain and cowardly men, and they went after him.</p>
-<p lang="en" data-v="5">And he went to the house of his father to Ephratha, and slew his brethren the sons of Jerobaal, seventy men upon one stone; but Joatham the youngest son of Jerobaal was left, for he hid himself.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And all the men of Sicima, and all the house of Bethmaalo, were gathered together, and they went and made Abimelech king by the oak of Sedition, which was at Sicima.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And it was reported to Joatham, and he went and stood on the top of mount Garizin, and lifted up his voice, and wept, and said to them, Hear me, ye men of Sicima, and God shall hear you.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">The trees went forth on a time to anoint a king over them; and they said to the olive, Reign over us.</p>
-<p lang="en" data-v="9">But the olive said to them, Shall I leave my fatness, with which men shall glorify God, and go to be promoted over the trees?</p>
-<p lang="en" data-v="10">And the trees said to the fig-tree, Come, reign over us.</p>
-<p lang="en" data-v="11">But the fig-tree said to them, Shall I leave my sweetness and my good fruits, and go to be promoted over the trees?</p>
-<p lang="en" data-v="12">And the trees said to the vine, Come, reign over us.</p>
-<p lang="en" data-v="13">And the vine said to them, Shall I leave my wine that cheers God and men, and go to be promoted over the trees?</p>
-<p lang="en" data-v="14">Then all the trees said to the bramble, Come thou and reign over us.</p>
-<p lang="en" data-v="15">And the bramble said to the trees, If ye in truth anoint me to reign over you, come, stand under my shadow; and if not, let fire come out from me and devour the cedars of Libanus.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And now, if ye have done it in truth and integrity, and have made Abimelech king, and if ye have wrought well with Jerobaal, and with his house, and if ye have done to him according to the reward of his hand,</p>
-<p lang="en" data-v="17">as my father fought for you, and put his life in jeopardy, and delivered you out of the hand of Madiam;</p>
-<p lang="en" data-v="18">and ye are risen up this day against the house of my father, and have slain his sons, being seventy men, upon one stone, and have made Abimelech the son of his bondwoman king over the men of Sicima, because he is your brother:</p>
-<p lang="en" data-v="19">if then ye have done truly and faithfully with Jerobaal, and with his house this day, rejoice ye in Abimelech, and let him also rejoice over you:</p>
-<p lang="en" data-v="20">but if not, let fire come out from Abimelech, and devour the men of Sicima, and the house of Beth-maalo; and let fire come out from the men of Sicima and from the house of Beth-maalo, and devour Abimelech.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">And Joatham fled, and ran away, and went as far as Bæer, and dwelt there out of the way of his brother Abimelech.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And Abimelech reigned over Israel three years.</p>
-<p lang="en" data-v="23">And God sent an evil spirit between Abimelech and the men of Sicima; and the men of Sicima dealt treacherously with the house of Abimelech:</p>
-<p lang="en" data-v="24">to bring the injury done to the seventy sons of Jerobaal, and to lay their blood upon their brother Abimelech, who slew them, and upon the men of Sicima, because they strengthened his hands to slay his brethren.</p>
-<p lang="en" data-v="25">And the men of Sicima set liers in wait against him on the top of the mountains, and robbed every one who passed by them on the way; and it was reported to the king Abimelech.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And Gaal son of Jobel came, and his brethren, and passed by Sicima, and the men of Sicima trusted in him.</p>
-<p lang="en" data-v="27">And they went out into the field, and gathered their grapes, and trod them, and made merry; and they brought the grapes into the house of their god, and ate and drank, and cursed Abimelech.</p>
-<p lang="en" data-v="28">And Gaal the son of Jobel said, Who is Abimelech, and who is the son of Sychem, that we should serve him? Is he not the son of Jerobaal, and is not Zebul his steward, his servant with the son of Emmor the father of Sychem? and why should we serve him?</p>
-<p lang="en" data-v="29">And would that this people were under my hand! then would I remove Abimelech, and I would say to him, Multiply thy host, and come out.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">And Zebul the ruler of the city heard the words of Gaal the son of Jobel, and he was very angry.</p>
-<p lang="en" data-v="31">And he sent messengers to Abimelech secretly, saying, Behold, Gaal the son of Jobel and his brethren are come to Sychem; and behold, they have besieged the city against thee.</p>
-<p lang="en" data-v="32">And now rise up by night, thou and the people with thee, and lay wait in the field.</p>
-<p lang="en" data-v="33">And it shall come to pass in the morning at sunrising, thou shalt rise up early and draw toward the city; and behold, he and the people with him will come forth against thee, and thou shalt do to him according to thy power.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">And Abimelech and all the people with him rose up by night, and formed an ambuscade against Sychem in four companies.</p>
-<p lang="en" data-v="35">And Gaal the son of Jobel went forth, and stood by the door of the gate of the city: and Abimelech and the people with him rose up from the ambuscade.</p>
-<p lang="en" data-v="36">And Gaal the son of Jobel saw the people, and said to Zebul, Behold, a people comes down from the top of the mountains: and Zebul said to him, Thou seest the shadow of the mountains as men.</p>
-<p lang="en" data-v="37">And Gaal continued to speak and said, Behold, a people comes down westward from the part bordering on the middle of the land, and another company comes by the way of Helon Maonenim.</p>
-<p lang="en" data-v="38">And Zebul said to him, And where is thy mouth as thou spokest, Who is Abimelech that we should serve him? Is not this the people whom thou despisedst? go forth now, and set the battle in array against him.</p>
-<p lang="en" data-v="39">And Gaal went forth before the men of Sychem, and set the battle in array against Abimelech.</p>
-<p lang="en" data-v="40">And Abimelech pursued him, and he fled from before him; and many fell down slain as far as the door of the gate.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="41">And Abimelech entered into Arema, and Zebul cast out Gaal and his brethren, so that they should not dwell in Sychem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="42">And it came to pass on the second day that the people went out into the field, and one brought word to Abimelech.</p>
-<p lang="en" data-v="43">And he took the people, and divided them into three companies, and formed an ambush in the field; and he looked, and, behold, the people went forth out of the city, and he rose up against them, and smote them.</p>
-<p lang="en" data-v="44">And Abimelech and the chiefs of companies that were with him rushed forward, and stood by the door of the gate of the city; and the two other companies rushed forward upon all that were in the field, and smote them.</p>
-<p lang="en" data-v="45">And Abimelech fought against the city all that day, and took the city, and slew the people that were in it, and destroyed the city, and sowed it with salt.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46">And all the men of the tower of Sychem heard, and came to the gathering of Bæthel-berith.</p>
-<p lang="en" data-v="47">And it was reported to Abimelech, that all the men of the tower of Sychem were gathered together.</p>
-<p lang="en" data-v="48">And Abimelech went up to the mount of Selmon, and all the people that were with him; and Abimelech took an axe in his hand, and cut down a branch of a tree, and took it, and laid it on his shoulders; and said to the people that were with him, What ye see me doing, do quickly as I.</p>
-<p lang="en" data-v="49">And they cut down likewise even every man a branch, and went after Abimelech, and laid them against the place of gathering, and burnt the place of gathering over them with fire; and they died, even all the men of the tower of Sicima, about a thousand men and women.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="50">And Abimelech went out of Bæthel-berith, and encamped against Thebes, and took it.</p>
-<p lang="en" data-v="51">And there was a strong tower in the midst of the city; and thither all the men and the women of the city fled, and shut the door without them, and went up on the roof of the tower.</p>
-<p lang="en" data-v="52">And Abimelech drew near to the tower, and they besieged it; and Abimelech drew near to the door of the tower to burn it with fire.</p>
-<p lang="en" data-v="53">And a woman cast a piece of a millstone upon the head of Abimelech, and broke his skull.</p>
-<p lang="en" data-v="54">And he cried out quickly to the young man his armour-bearer, and said to him, Draw thy sword, and slay me, lest at any time they should say, A woman slew him: and his young man thrust him through and he died.</p>
-<p lang="en" data-v="55">And the men of Israel saw that Abimelech was dead; and they went each to his place.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="56">So God requited the wickedness of Abimelech, which he wrought against his father, in slaying his seventy brethren.</p>
-<p lang="en" data-v="57">And all the wickedness of the men of Sychem God requited upon their head; and the curse of Joatham the son of Jerobaal came upon them.</p>
-</div>
-</section>
-<section>
-<h2><a href="../richteren-10.html">Judges 10</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And after Abimelech Thola the son of Phua rose up to save Israel, being the son of his father&#x27;s brother, a man of Issachar; and he dwelt in Samir in mount Ephraim.</p>
-<p lang="en" data-v="2">And he judged Israel twenty-three years, and died, and was buried in Samir.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And after him arose Jair of Galaad, and he judged Israel twenty-two years.</p>
-<p lang="en" data-v="4">And he had thirty-two sons riding on thirty-two colts, and they had thirty-two cities; and they called them Jair&#x27;s towns until this day in the land of Galaad.</p>
-<p lang="en" data-v="5">And Jair died, and was buried in Rhamnon.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And the children of Israel did evil again in the sight of the Lord, and served Baalim, and Astaroth, and the gods of Aram, and the gods of Sidon, and the gods of Moab, and the gods of the children of Ammon, and the gods of the Phylistines; and they forsook the Lord, and did not serve him.</p>
-<p lang="en" data-v="7">And the Lord was very angry with Israel, and sold them into the hand of the Phylistines, and into the hand of the children of Ammon.</p>
-<p lang="en" data-v="8">And they afflicted and bruised the children of Israel at that time eighteen years, all the children of Israel beyond Jordan in the land of the Amorite in Galaad.</p>
-<p lang="en" data-v="9">And the children of Ammon went over Jordan to fight with Juda, and Benjamin, and with Ephraim; and the children of Israel were greatly afflicted.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And the children of Israel cried to the Lord, saying, We have sinned against thee, because we have forsaken God, and served Baalim.</p>
-<p lang="en" data-v="11">And the Lord said to the children of Israel, Did I not save you from Egypt and from the Amorite, and from the children of Ammon, and from the Phylistines,</p>
-<p lang="en" data-v="12">and from the Sidonians, and Amalec, and Madiam, who afflicted you? and ye cried to me, and I saved you out of their hand?</p>
-<p lang="en" data-v="13">Yet ye forsook me and served other gods; therefore I will not save you any more.</p>
-<p lang="en" data-v="14">Go, and cry to the gods whom ye have chosen to yourselves, and let them save you in the time of your affliction.</p>
-<p lang="en" data-v="15">And the children of Israel said to the Lord, We have sinned: do thou to us according to all that is good in thine eyes; only deliver us this day.</p>
-<p lang="en" data-v="16">And they put away the strange gods from the midst of them, and served the Lord only, and his soul was pained for the trouble of Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">And the children of Ammon went up, and encamped in Galaad; and the children of Israel were gathered together and encamped on the hill.</p>
-<p lang="en" data-v="18">And the people the princes of Galaad said every man to his neighbour, Who is he that shall begin to fight against the children of Ammon? he shall even be head over all that dwell in Galaad.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-107.html" hreflang="nl" lang="nl">NL</a><a href="day-107.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-106.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-108.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 107</h1><p class="pl-eenv"><a class="lzbtn" href="day-107-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-1&quot;, &quot;Acts 1&quot;], [&quot;richteren-9&quot;, &quot;Judges 9&quot;], [&quot;richteren-10&quot;, &quot;Judges 10&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-zacharias.html">Ode of Zacharías (Lóukas 1:68–79)</a></li>
 <li><a href="../../../en/psalms/psalm81.html">Psalm 81</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-106.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-108.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

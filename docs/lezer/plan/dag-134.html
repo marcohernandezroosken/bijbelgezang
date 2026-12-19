@@ -1,207 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 134</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-133.html">‹ Vorige dag</a><a href="dag-135.html">Volgende dag ›</a><a href="dag-134-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 134</h1>
-<section>
-<h2><a href="../titus-3.html">Títos 3</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,</p>
-<p lang="en" data-v="2">To speak evil of no man, to be no brawlers, but gentle, shewing all meekness unto all men.</p>
-<p lang="en" data-v="3">For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.</p>
-<p lang="en" data-v="4">But after that the kindness and love of God our Saviour toward man appeared,</p>
-<p lang="en" data-v="5">Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;</p>
-<p lang="en" data-v="6">Which he shed on us abundantly through Jesus Christ our Saviour;</p>
-<p lang="en" data-v="7">That being justified by his grace, we should be made heirs according to the hope of eternal life.</p>
-<p lang="en" data-v="8">This is a faithful saying, and these things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.</p>
-<p lang="en" data-v="9">But avoid foolish questions, and genealogies, and contentions, and strivings about the law; for they are unprofitable and vain.</p>
-<p lang="en" data-v="10">A man that is an heretick after the first and second admonition reject;</p>
-<p lang="en" data-v="11">Knowing that he that is such is subverted, and sinneth, being condemned of himself.</p>
-<p lang="en" data-v="12">When I shall send Artemas unto thee, or Tychicus, be diligent to come unto me to Nicopolis: for I have determined there to winter.</p>
-<p lang="en" data-v="13">Bring Zenas the lawyer and Apollos on their journey diligently, that nothing be wanting unto them.</p>
-<p lang="en" data-v="14">And let ours also learn to maintain good works for necessary uses, that they be not unfruitful.</p>
-<p lang="en" data-v="15">All that are with me salute thee. Greet them that love us in the faith. Grace be with you all. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-petrus-1.html">1 Pétros 1</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,</p>
-<p lang="en" data-v="2">Elect according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: Grace unto you, and peace, be multiplied.</p>
-<p lang="en" data-v="3">Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead,</p>
-<p lang="en" data-v="4">To an inheritance incorruptible, and undefiled, and that fadeth not away, reserved in heaven for you,</p>
-<p lang="en" data-v="5">Who are kept by the power of God through faith unto salvation ready to be revealed in the last time.</p>
-<p lang="en" data-v="6">Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations:</p>
-<p lang="en" data-v="7">That the trial of your faith, being much more precious than of gold that perisheth, though it be tried with fire, might be found unto praise and honour and glory at the appearing of Jesus Christ:</p>
-<p lang="en" data-v="8">Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory:</p>
-<p lang="en" data-v="9">Receiving the end of your faith, even the salvation of your souls.</p>
-<p lang="en" data-v="10">Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you:</p>
-<p lang="en" data-v="11">Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow.</p>
-<p lang="en" data-v="12">Unto whom it was revealed, that not unto themselves, but unto us they did minister the things, which are now reported unto you by them that have preached the gospel unto you with the Holy Ghost sent down from heaven; which things the angels desire to look into.</p>
-<p lang="en" data-v="13">Wherefore gird up the loins of your mind, be sober, and hope to the end for the grace that is to be brought unto you at the revelation of Jesus Christ;</p>
-<p lang="en" data-v="14">As obedient children, not fashioning yourselves according to the former lusts in your ignorance:</p>
-<p lang="en" data-v="15">But as he which hath called you is holy, so be ye holy in all manner of conversation;</p>
-<p lang="en" data-v="16">Because it is written, Be ye holy; for I am holy.</p>
-<p lang="en" data-v="17">And if ye call on the Father, who without respect of persons judgeth according to every man’s work, pass the time of your sojourning here in fear:</p>
-<p lang="en" data-v="18">Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold, from your vain conversation received by tradition from your fathers;</p>
-<p lang="en" data-v="19">But with the precious blood of Christ, as of a lamb without blemish and without spot:</p>
-<p lang="en" data-v="20">Who verily was foreordained before the foundation of the world, but was manifest in these last times for you,</p>
-<p lang="en" data-v="21">Who by him do believe in God, that raised him up from the dead, and gave him glory; that your faith and hope might be in God.</p>
-<p lang="en" data-v="22">Seeing ye have purified your souls in obeying the truth through the Spirit unto unfeigned love of the brethren, see that ye love one another with a pure heart fervently:</p>
-<p lang="en" data-v="23">Being born again, not of corruptible seed, but of incorruptible, by the word of God, which liveth and abideth for ever.</p>
-<p lang="en" data-v="24">For all flesh is as grass, and all the glory of man as the flower of grass. The grass withereth, and the flower thereof falleth away:</p>
-<p lang="en" data-v="25">But the word of the Lord endureth for ever. And this is the word which by the gospel is preached unto you.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-petrus-2.html">1 Pétros 2</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,</p>
-<p lang="en" data-v="2">As newborn babes, desire the sincere milk of the word, that ye may grow thereby:</p>
-<p lang="en" data-v="3">If so be ye have tasted that the Lord is gracious.</p>
-<p lang="en" data-v="4">To whom coming, as unto a living stone, disallowed indeed of men, but chosen of God, and precious,</p>
-<p lang="en" data-v="5">Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.</p>
-<p lang="en" data-v="6">Wherefore also it is contained in the scripture, Behold, I lay in Sion a chief corner stone, elect, precious: and he that believeth on him shall not be confounded.</p>
-<p lang="en" data-v="7">Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,</p>
-<p lang="en" data-v="8">And a stone of stumbling, and a rock of offence, even to them which stumble at the word, being disobedient: whereunto also they were appointed.</p>
-<p lang="en" data-v="9">But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:</p>
-<p lang="en" data-v="10">Which in time past were not a people, but are now the people of God: which had not obtained mercy, but now have obtained mercy.</p>
-<p lang="en" data-v="11">Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;</p>
-<p lang="en" data-v="12">Having your conversation honest among the Gentiles: that, whereas they speak against you as evildoers, they may by your good works, which they shall behold, glorify God in the day of visitation.</p>
-<p lang="en" data-v="13">Submit yourselves to every ordinance of man for the Lord’s sake: whether it be to the king, as supreme;</p>
-<p lang="en" data-v="14">Or unto governors, as unto them that are sent by him for the punishment of evildoers, and for the praise of them that do well.</p>
-<p lang="en" data-v="15">For so is the will of God, that with well doing ye may put to silence the ignorance of foolish men:</p>
-<p lang="en" data-v="16">As free, and not using your liberty for a cloke of maliciousness, but as the servants of God.</p>
-<p lang="en" data-v="17">Honour all men. Love the brotherhood. Fear God. Honour the king.</p>
-<p lang="en" data-v="18">Servants, be subject to your masters with all fear; not only to the good and gentle, but also to the froward.</p>
-<p lang="en" data-v="19">For this is thankworthy, if a man for conscience toward God endure grief, suffering wrongfully.</p>
-<p lang="en" data-v="20">For what glory is it, if, when ye be buffeted for your faults, ye shall take it patiently? but if, when ye do well, and suffer for it, ye take it patiently, this is acceptable with God.</p>
-<p lang="en" data-v="21">For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his steps:</p>
-<p lang="en" data-v="22">Who did no sin, neither was guile found in his mouth:</p>
-<p lang="en" data-v="23">Who, when he was reviled, reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously:</p>
-<p lang="en" data-v="24">Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed.</p>
-<p lang="en" data-v="25">For ye were as sheep going astray; but are now returned unto the Shepherd and Bishop of your souls.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-samuel-17.html">2 Samouél (2 Koninkrijken) 17</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And Achitophel said to Abessalom, Let me now choose out for myself twelve thousand men, and I will arise and follow after David this night:</p>
-<p lang="en" data-v="2">and I will come upon him when he is weary and weak-handed, and I will strike him with terror; and all the people with him shall flee, and I will smite the king only of all.</p>
-<p lang="en" data-v="3">And I will bring back all the people to thee, as a bride returns to her husband: only thou seekest the life of one man, and all the people shall have peace.</p>
-<p lang="en" data-v="4">And the saying was right in the eyes of Abessalom, and in the eyes of all the elders of Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And Abessalom said, Call now also Chusi the Arachite, and let us hear what is in his mouth, even in his also.</p>
-<p lang="en" data-v="6">And Chusi went in to Abessalom, and Abessalom spoke to him, saying, After this manner spoke Achitophel: shall we do according to his word? but if not, do thou speak.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And Chusi said to Abessalom, This counsel which Achitophel has counselled this one time is not good.</p>
-<p lang="en" data-v="8">And Chusi said, Thou knowest thy father and his men, that they are very mighty, and bitter in their spirit, as a bereaved bear in the field, [and as a wild boar in the plain]: and thy father is a man of war, and will not give the people rest.</p>
-<p lang="en" data-v="9">For, behold, he is now hidden in one of the hills or in some other place: and it shall come to pass when he falls upon them at the beginning, that some one will certainly hear, and say, There has been a slaughter among the people that follow after Abessalom.</p>
-<p lang="en" data-v="10">Then even he that is strong, whose heart is as the heart of a lion,—it shall utterly melt: for all Israel knows that thy father is mighty, and they that are with him are mighty men.</p>
-<p lang="en" data-v="11">For thus I have surely given counsel, that all Israel be generally gathered to thee from Dan even to Bersabee, as the sand that is upon the sea-shore for multitude: and that thy presence go in the midst of them.</p>
-<p lang="en" data-v="12">And we will come upon him in one of the places where we shall find him, and we will encamp against him, as the dew falls upon the earth; and we will not leave of him and of his men so much as one.</p>
-<p lang="en" data-v="13">And if he shall have taken refuge with his army in a city, then shall all Israel take ropes to that city, and we will draw it even into the river, that there may not be left there even a stone.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And Abessalom, and all the men of Israel said, The counsel of Chusi the Arachite is better than the counsel of Achitophel. For the Lord ordained to disconcert the good counsel of Achitophel, that the Lord might bring all evil upon Abessalom.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And Chusi the Arachite said to Sadoc and Abiathar the priests, Thus and thus Achitophel counselled Abessalom and the elders of Israel; and thus and thus have I counselled.</p>
-<p lang="en" data-v="16">And now send quickly and report to David, saying, Lodge not this night in Araboth of the wilderness: even go and make haste, lest one swallow up the king, and all the people with him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">And Jonathan and Achimaas stood by the well of Rogel, and a maid-servant went and reported to them, and they go and tell king David; for they might not be seen to enter into the city.</p>
-<p lang="en" data-v="18">But a young man saw them and told Abessalom: and the two went quickly, and entered into the house of a man in Baurim; and he had a well in his court, and they went down into it.</p>
-<p lang="en" data-v="19">And a woman took a covering, and spread it over the mouth of the well, and spread out ground corn upon it to dry, and the thing was not known.</p>
-<p lang="en" data-v="20">And the servants of Abessalom came to the woman into the house, and said, Where are Achimaas and Jonathan? and the woman said to them, They are gone a little way beyond the water. And they sought and found them not, and returned to Jerusalem.</p>
-<p lang="en" data-v="21">And it came to pass after they were gone, that they came up out of the pit, and went on their way; and reported to king David, and said to David, Arise ye and go quickly over the water, for thus has Achitophel counselled concerning you.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And David rose up and all the people with him, and they passed over Jordan till the morning light; there was not one missing who did not pass over Jordan.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">And Achitophel saw that his counsel was not followed, and he saddled his ass, and rose and departed to his house into his city; and he gave orders to his household, and hanged himself, and died, and was buried in the sepulchre of his father.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">And David passed over to Manaim: and Abessalom crossed over Jordan, he and all the men of Israel with him.</p>
-<p lang="en" data-v="25">And Abessalom appointed Amessai in the room of Joab over the host. And Amessai was the son of a man whose name was Jether of Jezrael: he went in to Abigaia the daughter of Naas, the sister of Saruia the mother of Joab.</p>
-<p lang="en" data-v="26">And all Israel and Abessalom encamped in the land of Galaad.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">And it came to pass when David came to Manaim, that Uesbi the son of Naas of Rabbath of the sons of Ammon, and Machir son of Amiel of Lodabar, and Berzelli the Galaadite of Rogellim,</p>
-<p lang="en" data-v="28">brought ten embroidered beds, (with double coverings,) and ten caldrons, and earthenware, and wheat, and barley, and flour, and meal, and beans, and pulse,</p>
-<p lang="en" data-v="29">and honey, and butter, and sheep, and cheeses of kine: and they brought them to David and to his people with him to eat; for one said, The people is faint and hungry and thirsty in the wilderness.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-samuel-18.html">2 Samouél (2 Koninkrijken) 18</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And David numbered the people with him, and set over them captains of thousands and captains of hundreds.</p>
-<p lang="en" data-v="2">And David sent away the people, the third part under the hand of Joab, and the third part under the hand of Abessa the son of Saruia, the brother of Joab, and the third part under the hand of Ethi the Gittite. And David said to the people, I also will surely go out with you.</p>
-<p lang="en" data-v="3">And they said, Thou shalt not go out: for if we should indeed flee, they will not care for us; and if half of us should die, they will not mind us; for thou art as ten thousand of us: and now it is well that thou shalt be to us an aid to help us in the city.</p>
-<p lang="en" data-v="4">And the king said to them, Whatsoever shall seem good in your eyes I will do. And the king stood by the side of the gate, and all the people went out by hundreds and by thousands.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And the king commanded Joab and Abessa and Ethi, saying, Spare for my sake the young man Abessalom. And all the people heard the king charging all the commanders concerning Abessalom.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And all the people went out into the wood against Israel; and the battle was in the wood of Ephraim.</p>
-<p lang="en" data-v="7">And the people of Israel fell down there before the servants of David, and there was a great slaughter in that day, even twenty thousand men.</p>
-<p lang="en" data-v="8">And the battle there was scattered over the face of all the land: and the wood consumed more of the people than the sword consumed among the people in that day.</p>
-<p lang="en" data-v="9">And Abessalom went to meet the servants of David: and Abessalom was mounted on his mule, and the mule came under the thick boughs of a great oak; and his head was entangled in the oak, and he was suspended between heaven and earth; and the mule passed on from under him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And a man saw it, and reported to Joab, and said, Behold, I saw Abessalom hanging in an oak.</p>
-<p lang="en" data-v="11">And Joab said to the man who reported it to him, And, behold, thou didst see him: why didst thou not smite him there to the ground? and I would have given thee ten pieces of silver, and a girdle.</p>
-<p lang="en" data-v="12">And the man said to Joab, Were I even to receive a thousand shekels of silver, I would not lift my hand against the king&#x27;s son; for in our ears the king charged thee and Abessa and Ethi, saying, Take care of the young man Abessalom for me,</p>
-<p lang="en" data-v="13">so as to do no harm to his life: and nothing of the matter will be concealed from the king, and thou wilt set thyself against me.</p>
-<p lang="en" data-v="14">And Joab said, I will begin this; I will not thus remain with thee. And Joab took three darts in his hand, and thrust them into the heart of Abessalom, while he was yet alive in the heart of the oak.</p>
-<p lang="en" data-v="15">And ten young men that bore Joab&#x27;s armour compassed Abessalom, and smote him and slew him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And Joab blew the trumpet, and the people returned from pursuing Israel, for Joab spared the people.</p>
-<p lang="en" data-v="17">And he took Abessalom, and cast him into a great cavern in the wood, into a deep pit, and set up over him a very great heap of stones: and all Israel fled every man to his tent.</p>
-<p lang="en" data-v="18">Now Abessalom while yet alive had taken and set up for himself the pillar near which he was taken, and set it up so as to have the pillar in the king&#x27;s dale; for he said he had no son to keep his name in remembrance: and he called the pillar, Abessalom&#x27;s hand, until this day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And Achimaas the son of Sadoc said, Let me run now and carry glad tidings to the king, for the Lord has delivered him from the hand of his enemies.</p>
-<p lang="en" data-v="20">And Joab said to him, Thou shalt not be a messenger of glad tidings this day; thou shalt bear them another day; but on this day thou shalt bear no tidings, because the king&#x27;s son is dead.</p>
-<p lang="en" data-v="21">And Joab said to Chusi, Go, report to the king all that thou hast seen. And Chusi did obeisance to Joab, and went out.</p>
-<p lang="en" data-v="22">And Achimaas the son of Sadoc said again to Joab, Nay, let me also run after Chusi. And Joab said, Why wouldest thou thus run, my son? attend, thou hast no tidings for profit if thou go.</p>
-<p lang="en" data-v="23">And he said, Why should I not run? and Joab said to him, Run. And Achimaas ran along the way of Kechar, and outran Chusi.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">And David was sitting between the two gates: and the watchman went up on the top of the gate of the wall, and lifted up his eyes, and looked, and behold a man running alone before him.</p>
-<p lang="en" data-v="25">And the watchman cried out, and reported to the king. And the king said, If he be alone, there are good tidings in his mouth. And the man came and drew near.</p>
-<p lang="en" data-v="26">And the watchman saw another man running: and the watchman cried at the gate, and said, And look, another man running alone. And the king said, He also brings glad tidings.</p>
-<p lang="en" data-v="27">And the watchman said, I see the running of the first as the running of Achimaas the son of Sadoc. And the king said, He is a good man, and will come to report glad tidings.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">And Achimaas cried out and said to the king, Peace. And he did obeisance to the king with his face to the ground, and said, Blessed be the Lord thy God, who has delivered up the men that lifted up their hands against my lord the king.</p>
-<p lang="en" data-v="29">And the king said, Is the young man Abessalom safe? and Achimaas said, I saw a great multitude at the time of Joab&#x27;s sending the king&#x27;s servant and thy servant, and I knew not what was there.</p>
-<p lang="en" data-v="30">And the king said, Turn aside, stand still here. And he turned aside, and stood.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">And, behold, Chusi came up, and said to the king, Let my lord the king hear glad tidings, for the Lord has avenged thee this day upon all them that rose up against thee.</p>
-<p lang="en" data-v="32">And the king said to Chusi, Is it well with the young man Abessalom? and Chusi said, Let the enemies of my lord the king, and all whosoever have risen up against him for evil, be as that young man.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-134.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-134.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-133.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-135.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 134</h1><p class="pl-eenv"><a class="lzbtn" href="dag-134-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;titus-3&quot;, &quot;Títos 3&quot;], [&quot;1-petrus-1&quot;, &quot;1 Pétros 1&quot;], [&quot;1-petrus-2&quot;, &quot;1 Pétros 2&quot;], [&quot;2-samuel-17&quot;, &quot;2 Samouél (2 Koninkrijken) 17&quot;], [&quot;2-samuel-18&quot;, &quot;2 Samouél (2 Koninkrijken) 18&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-overwinning.html">Lied van de overwinning (Openbaring 11:15, 17–18; 12:10–12)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm105.html">Psalm 105:1–23</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-133.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-135.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

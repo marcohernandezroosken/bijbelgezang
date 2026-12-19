@@ -1,223 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 118</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-117.html">‹ Previous day</a><a href="day-119.html">Next day ›</a><a href="day-118-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 118</h1>
-<section>
-<h2><a href="../handelingen-13.html">Acts 13</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.</p>
-<p lang="en" data-v="2">As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them.</p>
-<p lang="en" data-v="3">And when they had fasted and prayed, and laid their hands on them, they sent them away.</p>
-<p lang="en" data-v="4">So they, being sent forth by the Holy Ghost, departed unto Seleucia; and from thence they sailed to Cyprus.</p>
-<p lang="en" data-v="5">And when they were at Salamis, they preached the word of God in the synagogues of the Jews: and they had also John to their minister.</p>
-<p lang="en" data-v="6">And when they had gone through the isle unto Paphos, they found a certain sorcerer, a false prophet, a Jew, whose name was Barjesus:</p>
-<p lang="en" data-v="7">Which was with the deputy of the country, Sergius Paulus, a prudent man; who called for Barnabas and Saul, and desired to hear the word of God.</p>
-<p lang="en" data-v="8">But Elymas the sorcerer (for so is his name by interpretation) withstood them, seeking to turn away the deputy from the faith.</p>
-<p lang="en" data-v="9">Then Saul, (who also is called Paul,) filled with the Holy Ghost, set his eyes on him,</p>
-<p lang="en" data-v="10">And said, O full of all subtilty and all mischief, thou child of the devil, thou enemy of all righteousness, wilt thou not cease to pervert the right ways of the Lord?</p>
-<p lang="en" data-v="11">And now, behold, the hand of the Lord is upon thee, and thou shalt be blind, not seeing the sun for a season. And immediately there fell on him a mist and a darkness; and he went about seeking some to lead him by the hand.</p>
-<p lang="en" data-v="12">Then the deputy, when he saw what was done, believed, being astonished at the doctrine of the Lord.</p>
-<p lang="en" data-v="13">Now when Paul and his company loosed from Paphos, they came to Perga in Pamphylia: and John departing from them returned to Jerusalem.</p>
-<p lang="en" data-v="14">But when they departed from Perga, they came to Antioch in Pisidia, and went into the synagogue on the sabbath day, and sat down.</p>
-<p lang="en" data-v="15">And after the reading of the law and the prophets the rulers of the synagogue sent unto them, saying, Ye men and brethren, if ye have any word of exhortation for the people, say on.</p>
-<p lang="en" data-v="16">Then Paul stood up, and beckoning with his hand said, Men of Israel, and ye that fear God, give audience.</p>
-<p lang="en" data-v="17">The God of this people of Israel chose our fathers, and exalted the people when they dwelt as strangers in the land of Egypt, and with an high arm brought he them out of it.</p>
-<p lang="en" data-v="18">And about the time of forty years suffered he their manners in the wilderness.</p>
-<p lang="en" data-v="19">And when he had destroyed seven nations in the land of Chanaan, he divided their land to them by lot.</p>
-<p lang="en" data-v="20">And after that he gave unto them judges about the space of four hundred and fifty years, until Samuel the prophet.</p>
-<p lang="en" data-v="21">And afterward they desired a king: and God gave unto them Saul the son of Cis, a man of the tribe of Benjamin, by the space of forty years.</p>
-<p lang="en" data-v="22">And when he had removed him, he raised up unto them David to be their king; to whom also he gave testimony, and said, I have found David the son of Jesse, a man after mine own heart, which shall fulfil all my will.</p>
-<p lang="en" data-v="23">Of this man’s seed hath God according to his promise raised unto Israel a Saviour, Jesus:</p>
-<p lang="en" data-v="24">When John had first preached before his coming the baptism of repentance to all the people of Israel.</p>
-<p lang="en" data-v="25">And as John fulfilled his course, he said, Whom think ye that I am? I am not he. But, behold, there cometh one after me, whose shoes of his feet I am not worthy to loose.</p>
-<p lang="en" data-v="26">Men and brethren, children of the stock of Abraham, and whosoever among you feareth God, to you is the word of this salvation sent.</p>
-<p lang="en" data-v="27">For they that dwell at Jerusalem, and their rulers, because they knew him not, nor yet the voices of the prophets which are read every sabbath day, they have fulfilled them in condemning him.</p>
-<p lang="en" data-v="28">And though they found no cause of death in him, yet desired they Pilate that he should be slain.</p>
-<p lang="en" data-v="29">And when they had fulfilled all that was written of him, they took him down from the tree, and laid him in a sepulchre.</p>
-<p lang="en" data-v="30">But God raised him from the dead:</p>
-<p lang="en" data-v="31">And he was seen many days of them which came up with him from Galilee to Jerusalem, who are his witnesses unto the people.</p>
-<p lang="en" data-v="32">And we declare unto you glad tidings, how that the promise which was made unto the fathers,</p>
-<p lang="en" data-v="33">God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee.</p>
-<p lang="en" data-v="34">And as concerning that he raised him up from the dead, now no more to return to corruption, he said on this wise, I will give you the sure mercies of David.</p>
-<p lang="en" data-v="35">Wherefore he saith also in another psalm, Thou shalt not suffer thine Holy One to see corruption.</p>
-<p lang="en" data-v="36">For David, after he had served his own generation by the will of God, fell on sleep, and was laid unto his fathers, and saw corruption:</p>
-<p lang="en" data-v="37">But he, whom God raised again, saw no corruption.</p>
-<p lang="en" data-v="38">Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:</p>
-<p lang="en" data-v="39">And by him all that believe are justified from all things, from which ye could not be justified by the law of Moses.</p>
-<p lang="en" data-v="40">Beware therefore, lest that come upon you, which is spoken of in the prophets;</p>
-<p lang="en" data-v="41">Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which ye shall in no wise believe, though a man declare it unto you.</p>
-<p lang="en" data-v="42">And when the Jews were gone out of the synagogue, the Gentiles besought that these words might be preached to them the next sabbath.</p>
-<p lang="en" data-v="43">Now when the congregation was broken up, many of the Jews and religious proselytes followed Paul and Barnabas: who, speaking to them, persuaded them to continue in the grace of God.</p>
-<p lang="en" data-v="44">And the next sabbath day came almost the whole city together to hear the word of God.</p>
-<p lang="en" data-v="45">But when the Jews saw the multitudes, they were filled with envy, and spake against those things which were spoken by Paul, contradicting and blaspheming.</p>
-<p lang="en" data-v="46">Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.</p>
-<p lang="en" data-v="47">For so hath the Lord commanded us, saying, I have set thee to be a light of the Gentiles, that thou shouldest be for salvation unto the ends of the earth.</p>
-<p lang="en" data-v="48">And when the Gentiles heard this, they were glad, and glorified the word of the Lord: and as many as were ordained to eternal life believed.</p>
-<p lang="en" data-v="49">And the word of the Lord was published throughout all the region.</p>
-<p lang="en" data-v="50">But the Jews stirred up the devout and honourable women, and the chief men of the city, and raised persecution against Paul and Barnabas, and expelled them out of their coasts.</p>
-<p lang="en" data-v="51">But they shook off the dust of their feet against them, and came unto Iconium.</p>
-<p lang="en" data-v="52">And the disciples were filled with joy, and with the Holy Ghost.</p>
-</div>
-</section>
-<section>
-<h2><a href="../handelingen-14.html">Acts 14</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass in Iconium, that they went both together into the synagogue of the Jews, and so spake, that a great multitude both of the Jews and also of the Greeks believed.</p>
-<p lang="en" data-v="2">But the unbelieving Jews stirred up the Gentiles, and made their minds evil affected against the brethren.</p>
-<p lang="en" data-v="3">Long time therefore abode they speaking boldly in the Lord, which gave testimony unto the word of his grace, and granted signs and wonders to be done by their hands.</p>
-<p lang="en" data-v="4">But the multitude of the city was divided: and part held with the Jews, and part with the apostles.</p>
-<p lang="en" data-v="5">And when there was an assault made both of the Gentiles, and also of the Jews with their rulers, to use them despitefully, and to stone them,</p>
-<p lang="en" data-v="6">They were ware of it, and fled unto Lystra and Derbe, cities of Lycaonia, and unto the region that lieth round about:</p>
-<p lang="en" data-v="7">And there they preached the gospel.</p>
-<p lang="en" data-v="8">And there sat a certain man at Lystra, impotent in his feet, being a cripple from his mother’s womb, who never had walked:</p>
-<p lang="en" data-v="9">The same heard Paul speak: who stedfastly beholding him, and perceiving that he had faith to be healed,</p>
-<p lang="en" data-v="10">Said with a loud voice, Stand upright on thy feet. And he leaped and walked.</p>
-<p lang="en" data-v="11">And when the people saw what Paul had done, they lifted up their voices, saying in the speech of Lycaonia, The gods are come down to us in the likeness of men.</p>
-<p lang="en" data-v="12">And they called Barnabas, Jupiter; and Paul, Mercurius, because he was the chief speaker.</p>
-<p lang="en" data-v="13">Then the priest of Jupiter, which was before their city, brought oxen and garlands unto the gates, and would have done sacrifice with the people.</p>
-<p lang="en" data-v="14">Which when the apostles, Barnabas and Paul, heard of, they rent their clothes, and ran in among the people, crying out,</p>
-<p lang="en" data-v="15">And saying, Sirs, why do ye these things? We also are men of like passions with you, and preach unto you that ye should turn from these vanities unto the living God, which made heaven, and earth, and the sea, and all things that are therein:</p>
-<p lang="en" data-v="16">Who in times past suffered all nations to walk in their own ways.</p>
-<p lang="en" data-v="17">Nevertheless he left not himself without witness, in that he did good, and gave us rain from heaven, and fruitful seasons, filling our hearts with food and gladness.</p>
-<p lang="en" data-v="18">And with these sayings scarce restrained they the people, that they had not done sacrifice unto them.</p>
-<p lang="en" data-v="19">And there came thither certain Jews from Antioch and Iconium, who persuaded the people, and, having stoned Paul, drew him out of the city, supposing he had been dead.</p>
-<p lang="en" data-v="20">Howbeit, as the disciples stood round about him, he rose up, and came into the city: and the next day he departed with Barnabas to Derbe.</p>
-<p lang="en" data-v="21">And when they had preached the gospel to that city, and had taught many, they returned again to Lystra, and to Iconium, and Antioch,</p>
-<p lang="en" data-v="22">Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.</p>
-<p lang="en" data-v="23">And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.</p>
-<p lang="en" data-v="24">And after they had passed throughout Pisidia, they came to Pamphylia.</p>
-<p lang="en" data-v="25">And when they had preached the word in Perga, they went down into Attalia:</p>
-<p lang="en" data-v="26">And thence sailed to Antioch, from whence they had been recommended to the grace of God for the work which they fulfilled.</p>
-<p lang="en" data-v="27">And when they were come, and had gathered the church together, they rehearsed all that God had done with them, and how he had opened the door of faith unto the Gentiles.</p>
-<p lang="en" data-v="28">And there they abode long time with the disciples.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-samuel-11.html">1 Samouél (1 Kingdoms) 11</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass about a month after this, that Naas the Ammanite went up, and encamped against Jabis Galaad: and all the men of Jabis said to Naas the Ammanite, Make a covenant with us, and we will serve thee.</p>
-<p lang="en" data-v="2">And Naas the Ammanite said to them, On these terms will I make a covenant with you, that I should put out all your right eyes, and I will lay a reproach upon Israel.</p>
-<p lang="en" data-v="3">And the men of Jabis say to him, Allow us seven days, and we will send messengers into all the coasts of Israel: if there should be no one to deliver us, we will come out to you.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And the messengers came to Gabaa to Saul, and they speak the words into the ears of the people; and all the people lifted up their voice, and wept.</p>
-<p lang="en" data-v="5">And, behold, Saul came after the early morning out of the field: and Saul said, Why does the people weep? and they tell him the words of the men of Jabis.</p>
-<p lang="en" data-v="6">And the Spirit of the Lord came upon Saul when he heard these words, and his anger was greatly kindled against them.</p>
-<p lang="en" data-v="7">And he took two cows, and cut them in pieces, and sent them into all the coasts of Israel by the hand of messengers, saying, Whoso comes not forth after Saul and after Samuel, so shall they do to his oxen: and a transport from the Lord came upon the people of Israel, and they came out to battle as one man.</p>
-<p lang="en" data-v="8">And he reviews them at Bezec in Bama, every man of Israel six hundred thousand, and the men of Juda seventy thousand.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And he said to the messengers that came, Thus shall ye say to the men of Jabis, To-morrow ye shall have deliverance when the sun is hot; and the messengers came to the city, and told the men of Jabis, and they rejoiced.</p>
-<p lang="en" data-v="10">And the men of Jabis said to Naas the Ammanite, To-morrow we will come forth to you, and ye shall do to us what seems good in your sight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">And it came to pass on the morrow, that Saul divided the people into three companies, and they go into the midst of the camp in the morning watch, and they smote the children of Ammon until the day was hot; and it came to pass that those who were left were scattered, and there were not left among them two together.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And the people said to Samuel, Who has said that Saul shall not reign over us? Give up the men, and we will put them to death.</p>
-<p lang="en" data-v="13">And Saul said, No man shall die this day, for to-day the Lord has wrought deliverance in Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And Samuel spoke to the people, saying, Let us go to Galgala, and there renew the kingdom.</p>
-<p lang="en" data-v="15">And all the people went to Galgala, and Samuel anointed Saul there to be king before the Lord in Galgala, and there he offered meat-offerings and peace-offerings before the Lord: and Samuel and all Israel rejoiced exceedingly.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-samuel-12.html">1 Samouél (1 Kingdoms) 12</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Samuel said to all Israel, Behold, I have hearkened to your voice in all things that ye have said to me, and I have set a king over you.</p>
-<p lang="en" data-v="2">And now, behold, the king goes before you; and I am grown old and shall rest; and, behold, my sons are among you; and, behold, I have gone about before you from my youth to this day.</p>
-<p lang="en" data-v="3">Behold, here am I, answer against me before the Lord and before his anointed: whose calf have I taken? or whose ass have I taken? or whom of you have I oppressed? or whom have I been violent with? or from whose hand have I taken a bribe, even to a sandal? bear witness against me, and I will make restitution to you.</p>
-<p lang="en" data-v="4">And they said to Samuel, Thou hast not injured us, and thou hast not oppressed us; and thou hast not afflicted us, and thou hast not taken anything from any one&#x27;s hand.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And Samuel said to the people, The Lord is witness among you, and his anointed is witness this day, that ye have not found anything in my hand: and they said, He is witness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And Samuel spoke to the people, saying, The Lord who appointed Moses and Aaron is witness, who brought our fathers up out of Egypt.</p>
-<p lang="en" data-v="7">And now stand still, and I will judge you before the Lord; and I will relate to you all the righteousness of the Lord, the things which he has wrought among you and your fathers.</p>
-<p lang="en" data-v="8">When Jacob and his sons went into Egypt, and Egypt humbled them, then our fathers cried to the Lord, and the Lord sent Moses and Aaron; and they brought our fathers out of Egypt, and he made them to dwell in this place.</p>
-<p lang="en" data-v="9">And they forgot the Lord their God, and he sold them into the hands of Sisara captain of the host of Jabis king of Asor, and into the hands of the Philistines, and into the hands of the king of Moab; and he fought with them.</p>
-<p lang="en" data-v="10">And they cried to the Lord, and said, We have sinned, for we have forsaken the Lord, and have served Baalim and the groves: and now deliver us out of the hand of our enemies, and we will serve thee.</p>
-<p lang="en" data-v="11">And he sent Jerobaal, and Barac, and Jephthae, and Samuel, and rescued us out of the hand of our enemies round about, and ye dwelt in security.</p>
-<p lang="en" data-v="12">And ye saw that Naas king of the children of Ammon came against you, and ye said, Nay, none but a king shall reign over us; whereas the Lord our God is our king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And now behold the king whom ye have chosen; and behold, the Lord has set a king over you.</p>
-<p lang="en" data-v="14">If ye should fear the Lord, and serve him, and hearken to his voice, and not resist the mouth of the Lord, and ye and your king that reigns over you should follow the Lord, well.</p>
-<p lang="en" data-v="15">But if ye should not hearken to the voice of the Lord, and ye should resist the mouth of the Lord, then shall the hand of the Lord be upon you and upon your king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And now stand still, and see this great thing, which the Lord will do before your eyes.</p>
-<p lang="en" data-v="17">Is it not wheat-harvest to-day? I will call upon the Lord, and he shall send thunder and rain; and know ye and see, that your wickedness is great which ye have wrought before the Lord, having asked for yourselves a king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And Samuel called upon the Lord, and the Lord sent thunders and rain in that day; and all the people feared greatly the Lord and Samuel.</p>
-<p lang="en" data-v="19">And all the people said to Samuel, Pray for thy servants to the Lord thy God, and let us not die; for we have added to all our sins this iniquity, in asking for us a king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And Samuel said to the people, Fear not: ye have indeed wrought all this iniquity; only turn not from following the Lord, and serve the Lord with all your heart.</p>
-<p lang="en" data-v="21">And turn not aside after the gods that are nothing, who will do nothing, and will not deliver you, because they are nothing.</p>
-<p lang="en" data-v="22">For the Lord will not cast off his people for his great name&#x27;s sake, because the Lord graciously took you to himself for a people.</p>
-<p lang="en" data-v="23">And far be it from me to sin against the Lord in ceasing to pray for you: but I will serve the Lord, and shew you the good and the right way.</p>
-<p lang="en" data-v="24">Only fear the Lord, and serve him in truth and with all your heart, for ye see what great things he has wrought with you.</p>
-<p lang="en" data-v="25">But if ye continue to do evil, then shall ye and your king be consumed.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-samuel-13.html">1 Samouél (1 Kingdoms) 13</a></h2>
-<div class="al">
-<p lang="en" data-v="2">And Saul chooses for himself three thousand men of the men of Israel: and there were with Saul two thousand who were in Machmas, and in mount Bæthel, and a thousand were with Jonathan in Gabaa of Benjamin: and he sent the rest of the people every man to his tent.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And Jonathan smote Nasib the Philistine that dwelt in the hill; and the Philistines hear of it, and Saul sounds the trumpet through all the land, saying, The servants have despised us.</p>
-<p lang="en" data-v="4">And all Israel heard say, Saul has smitten Nasib the Philistine; now Israel had been put to shame before the Philistines; and the children of Israel went up after Saul in Galgala.</p>
-<p lang="en" data-v="5">And the Philistines gather together to war with Israel; and then come up against Israel thirty thousand chariots, and six thousand horsemen, and people as the sand by the seashore for multitude: and they come up, and encamp in Machmas, opposite Bæthoron southward.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And the men of Israel saw that they were in a strait so that they could not draw nigh, and the people hid themselves in caves, and sheepfolds, and rocks, and ditches, and pits.</p>
-<p lang="en" data-v="7">And they that went over went over Jordan to the land of Gad and Galaad: and Saul was yet in Galgala, and all the people followed after him in amazement.</p>
-<p lang="en" data-v="8">And he continued seven days for the appointed testimony, as Samuel told him, and Samuel came not to Galgala, and his people were dispersed from him.</p>
-<p lang="en" data-v="9">And Saul said, Bring hither victims, that I may offer whole-burnt-offerings and peace-offerings: and he offered the whole-burnt-offering.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And it came to pass when he had finished offering the whole-burnt-offering, that Samuel arrived, and Saul went out to meet him, and to bless him.</p>
-<p lang="en" data-v="11">And Samuel said, What hast thou done? and Saul said, Because I saw how the people were scattered from me, and thou wast not present as thou purposedst according to the set time of the days, and the Philistines were gathered to Machmas.</p>
-<p lang="en" data-v="12">Then I said, Now will the Philistines come down to me to Galgala, and I have not sought the face of the Lord: so I forced myself and offered the whole-burnt-offering.</p>
-<p lang="en" data-v="13">And Samuel said to Saul, Thou hast done foolishly; for thou hast not kept my command, which the Lord commanded thee, as now the Lord would have confirmed thy kingdom over Israel for ever.</p>
-<p lang="en" data-v="14">But now thy kingdom shall not stand to thee, and the Lord shall seek for himself a man after his own heart; and the Lord shall appoint him to be a ruler over his people, because thou hast not kept all that the Lord commanded thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And Samuel arose, and departed from Galgala, and the remnant of the people went after Saul to meet him after the men of war, when they had come out of Galgala to Gabaa of Benjamin. And Saul numbered the people that were found with him, about six hundred men.</p>
-<p lang="en" data-v="16">And Saul and Jonathan his son, and the people that were found with them, halted in Gabaa of Benjamin; and they wept: and the Philistines had encamped in Machmas.</p>
-<p lang="en" data-v="17">And men came forth to destroy out of the land of the Philistines in three companies; one company turning by the way of Gophera toward the land of Sogal,</p>
-<p lang="en" data-v="18">and another company turning the way of Bæthoron, and another company turning by the way of Gabae that turns aside to Gai of Sabim.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And there was not found a smith in all the land of Israel, for the Philistines said, Lest the Hebrews make themselves sword or spear.</p>
-<p lang="en" data-v="20">And all Israel went down to the land of the Philistines to forge every one his reaping-hook and his tool, and every one his axe and his sickle.</p>
-<p lang="en" data-v="21">And it was near the time of vintage: and their tools were valued at three shekels for a ploughshare, and there was the same rate for the axe and the sickle.</p>
-<p lang="en" data-v="22">And it came to pass in the days of the war of Machmas, that there was not a sword or spear found in the hand of all the people, that were with Saul and Jonathan; but with Saul and Jonathan his son was there found.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">And there went out some from the camp of the Philistines to the place beyond Machmas.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-118.html" hreflang="nl" lang="nl">NL</a><a href="day-118.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-117.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-119.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 118</h1><p class="pl-eenv"><a class="lzbtn" href="day-118-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-13&quot;, &quot;Acts 13&quot;], [&quot;handelingen-14&quot;, &quot;Acts 14&quot;], [&quot;1-samuel-11&quot;, &quot;1 Samouél (1 Kingdoms) 11&quot;], [&quot;1-samuel-12&quot;, &quot;1 Samouél (1 Kingdoms) 12&quot;], [&quot;1-samuel-13&quot;, &quot;1 Samouél (1 Kingdoms) 13&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-troon.html">Song before the throne and the Lamb (Revelation 4:8, 11; 5:9–14; 7:9–12)</a></li>
 <li><a href="../../../en/psalms/psalm89.html">Psalm 89</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-117.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-119.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

@@ -1,160 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 17</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-16.html">‹ Previous day</a><a href="day-18.html">Next day ›</a><a href="day-17-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 17</h1>
-<section>
-<h2><a href="../matteus-15.html">Matthaíos 15</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying,</p>
-<p lang="en" data-v="2">Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.</p>
-<p lang="en" data-v="3">But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition?</p>
-<p lang="en" data-v="4">For God commanded, saying, Honour thy father and mother: and, He that curseth father or mother, let him die the death.</p>
-<p lang="en" data-v="5">But ye say, Whosoever shall say to his father or his mother, It is a gift, by whatsoever thou mightest be profited by me;</p>
-<p lang="en" data-v="6">And honour not his father or his mother, he shall be free. Thus have ye made the commandment of God of none effect by your tradition.</p>
-<p lang="en" data-v="7">Ye hypocrites, well did Esaias prophesy of you, saying,</p>
-<p lang="en" data-v="8">This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me.</p>
-<p lang="en" data-v="9">But in vain they do worship me, teaching for doctrines the commandments of men.</p>
-<p lang="en" data-v="10">And he called the multitude, and said unto them, Hear, and understand:</p>
-<p lang="en" data-v="11">Not that which goeth into the mouth defileth a man; but that which cometh out of the mouth, this defileth a man.</p>
-<p lang="en" data-v="12">Then came his disciples, and said unto him, Knowest thou that the Pharisees were offended, after they heard this saying?</p>
-<p lang="en" data-v="13">But he answered and said, Every plant, which my heavenly Father hath not planted, shall be rooted up.</p>
-<p lang="en" data-v="14">Let them alone: they be blind leaders of the blind. And if the blind lead the blind, both shall fall into the ditch.</p>
-<p lang="en" data-v="15">Then answered Peter and said unto him, Declare unto us this parable.</p>
-<p lang="en" data-v="16">And Jesus said, Are ye also yet without understanding?</p>
-<p lang="en" data-v="17">Do not ye yet understand, that whatsoever entereth in at the mouth goeth into the belly, and is cast out into the draught?</p>
-<p lang="en" data-v="18">But those things which proceed out of the mouth come forth from the heart; and they defile the man.</p>
-<p lang="en" data-v="19">For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies:</p>
-<p lang="en" data-v="20">These are the things which defile a man: but to eat with unwashen hands defileth not a man.</p>
-<p lang="en" data-v="21">Then Jesus went thence, and departed into the coasts of Tyre and Sidon.</p>
-<p lang="en" data-v="22">And, behold, a woman of Canaan came out of the same coasts, and cried unto him, saying, Have mercy on me, O Lord, thou son of David; my daughter is grievously vexed with a devil.</p>
-<p lang="en" data-v="23">But he answered her not a word. And his disciples came and besought him, saying, Send her away; for she crieth after us.</p>
-<p lang="en" data-v="24">But he answered and said, I am not sent but unto the lost sheep of the house of Israel.</p>
-<p lang="en" data-v="25">Then came she and worshipped him, saying, Lord, help me.</p>
-<p lang="en" data-v="26">But he answered and said, It is not meet to take the children’s bread, and to cast it to dogs.</p>
-<p lang="en" data-v="27">And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table.</p>
-<p lang="en" data-v="28">Then Jesus answered and said unto her, O woman, great is thy faith: be it unto thee even as thou wilt. And her daughter was made whole from that very hour.</p>
-<p lang="en" data-v="29">And Jesus departed from thence, and came nigh unto the sea of Galilee; and went up into a mountain, and sat down there.</p>
-<p lang="en" data-v="30">And great multitudes came unto him, having with them those that were lame, blind, dumb, maimed, and many others, and cast them down at Jesus’ feet; and he healed them:</p>
-<p lang="en" data-v="31">Insomuch that the multitude wondered, when they saw the dumb to speak, the maimed to be whole, the lame to walk, and the blind to see: and they glorified the God of Israel.</p>
-<p lang="en" data-v="32">Then Jesus called his disciples unto him, and said, I have compassion on the multitude, because they continue with me now three days, and have nothing to eat: and I will not send them away fasting, lest they faint in the way.</p>
-<p lang="en" data-v="33">And his disciples say unto him, Whence should we have so much bread in the wilderness, as to fill so great a multitude?</p>
-<p lang="en" data-v="34">And Jesus saith unto them, How many loaves have ye? And they said, Seven, and a few little fishes.</p>
-<p lang="en" data-v="35">And he commanded the multitude to sit down on the ground.</p>
-<p lang="en" data-v="36">And he took the seven loaves and the fishes, and gave thanks, and brake them, and gave to his disciples, and the disciples to the multitude.</p>
-<p lang="en" data-v="37">And they did all eat, and were filled: and they took up of the broken meat that was left seven baskets full.</p>
-<p lang="en" data-v="38">And they that did eat were four thousand men, beside women and children.</p>
-<p lang="en" data-v="39">And he sent away the multitude, and took ship, and came into the coasts of Magdala.</p>
-</div>
-</section>
-<section>
-<h2><a href="../genesis-29.html">Genesis 29</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Jacob started and went to the land of the east to Laban, the son of Bathuel the Syrian, and the brother of Rebecca, mother of Jacob and Esau.</p>
-<p lang="en" data-v="2">And he looks, and behold! a well in the plain; and there were there three flocks of sheep resting at it, for out of that well they watered the flocks, but there was a great stone at the mouth of the well.</p>
-<p lang="en" data-v="3">And there were all the flocks gathered, and they used to roll away the stone from the mouth of the well, and water the flocks, and set the stone again in its place on the mouth of the well.</p>
-<p lang="en" data-v="4">And Jacob said to them, Brethren, whence are ye? and they said, We are of Charrhan.</p>
-<p lang="en" data-v="5">And he said to them, Know ye Laban, the son of Nachor? and they said, We do know him.</p>
-<p lang="en" data-v="6">And he said to them, Is he well? And they said, He is well. And behold Rachel his daughter came with the sheep.</p>
-<p lang="en" data-v="7">And Jacob said, It is yet high day, it is not yet time that the flocks be gathered together; water ye the flocks, and depart and feed them.</p>
-<p lang="en" data-v="8">And they said, We shall not be able, until all the shepherds be gathered together, and they shall roll away the stone from the mouth of the well, then we will water the flocks.</p>
-<p lang="en" data-v="9">While he was yet speaking to them, behold, Rachel the daughter of Laban came with her father&#x27;s sheep, for she fed the sheep of her father.</p>
-<p lang="en" data-v="10">And it came to pass when Jacob saw Rachel the daughter of Laban, his mother&#x27;s brother, and the sheep of Laban, his mother&#x27;s brother, that Jacob came and rolled away the stone from the mouth of the well, and watered the sheep of Laban, his mother&#x27;s brother.</p>
-<p lang="en" data-v="11">And Jacob kissed Rachel, and cried with a loud voice and wept.</p>
-<p lang="en" data-v="12">And he told Rachel that he was the near relative of her father, and the son of Rebecca; and she ran and reported to her father according to these words.</p>
-<p lang="en" data-v="13">And it came to pass when Laban heard the name of Jacob, his sister&#x27;s son, he ran to meet him, and embraced and kissed him, and brought him into his house; and he told Laban all these sayings.</p>
-<p lang="en" data-v="14">And Laban said to him, Thou art of my bones and of my flesh; and he was with him a full month.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And Laban said to Jacob, Surely thou shalt not serve me for nothing, because thou art my brother; tell me what thy reward is to be.</p>
-<p lang="en" data-v="16">Now Laban had two daughters, the name of the elder was Lea, and the name of the younger, Rachel.</p>
-<p lang="en" data-v="17">And the eyes of Lea were weak. But Rachel was beautiful in appearance, and exceedingly fair in countenance.</p>
-<p lang="en" data-v="18">And Jacob loved Rachel, and said, I will serve thee seven years for thy younger daughter Rachel.</p>
-<p lang="en" data-v="19">And Laban said to him, It is better that I should give her to thee, than that I should give her to another man; dwell with me.</p>
-<p lang="en" data-v="20">And Jacob served for Rachel seven years, and they were before him as a few days, by reason of his loving her.</p>
-<p lang="en" data-v="21">And Jacob said to Laban, Give me my wife, for my days are fulfilled, that I may go in to her.</p>
-<p lang="en" data-v="22">And Laban gathered together all the men of the place, and made a marriage-feast.</p>
-<p lang="en" data-v="23">And it was even, and he took his daughter Lea, and brought her in to Jacob, and Jacob went in to her.</p>
-<p lang="en" data-v="24">And Laban gave to his daughter Lea, Zelpha his handmaid, as a handmaid for her.</p>
-<p lang="en" data-v="25">And it was morning, and behold it was Lea; and Jacob said to Laban, What is this that thou hast done to me? did I not serve thee for Rachel? and wherefore hast thou deceived me?</p>
-<p lang="en" data-v="26">And Laban answered, It is not done thus in our country, to give the younger before the elder.</p>
-<p lang="en" data-v="27">Fulfil then her sevens, and I will give to thee her also in return for thy labour, which thou labourest with me, yet seven other years.</p>
-<p lang="en" data-v="28">And Jacob did so, and fulfilled her sevens; and Laban gave him his daughter Rachel to wife.</p>
-<p lang="en" data-v="29">And Laban gave to his daughter his handmaid Balla, for a handmaid to her.</p>
-<p lang="en" data-v="30">And he went in to Rachel; and he loved Rachel more than Lea; and he served him seven other years.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">And when the Lord God saw that Lea was hated, he opened her womb; but Rachel was barren.</p>
-<p lang="en" data-v="32">And Lea conceived and bore a son to Jacob; and she called his name, Ruben; saying, Because the Lord has looked on my humiliation, and has given me a son, now then my husband will love me.</p>
-<p lang="en" data-v="33">And she conceived again, and bore a second son to Jacob; and she said, Because the Lord has heard that I am hated, he has given to me this one also; and she called his name, Simeon.</p>
-<p lang="en" data-v="34">And she conceived yet again, and bore a son, and said, In the present time my husband will be with me, for I have born him three sons; therefore she called his name, Levi.</p>
-<p lang="en" data-v="35">And having conceived yet again, she bore a son, and said, Now yet again this time will I give thanks to the Lord; therefore she called his name, Juda; and ceased bearing.</p>
-</div>
-</section>
-<section>
-<h2><a href="../genesis-30.html">Genesis 30</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Rachel having perceived that she bore Jacob no children, was jealous of her sister; and said to Jacob, Give me children; and if not, I shall die.</p>
-<p lang="en" data-v="2">And Jacob was angry with Rachel, and said to her, Am I in the place of God, who has deprived thee of the fruit of the womb?</p>
-<p lang="en" data-v="3">And Rachel said to Jacob, Behold my handmaid Balla, go in to her, and she shall bear upon my knees, and I also shall have children by her.</p>
-<p lang="en" data-v="4">And she gave him Balla her maid, for a wife to him; and Jacob went in to her.</p>
-<p lang="en" data-v="5">And Balla, Rachel&#x27;s maid, conceived, and bore Jacob a son.</p>
-<p lang="en" data-v="6">And Rachel said, God has given judgment for me, and hearkened to my voice, and has given me a son; therefore she called his name, Dan.</p>
-<p lang="en" data-v="7">And Balla, Rachel&#x27;s maid, conceived yet again, and bore a second son to Jacob.</p>
-<p lang="en" data-v="8">And Rachel said, God has helped me, and I contended with my sister and prevailed; and she called his name, Nephthalim.</p>
-<p lang="en" data-v="9">And Lea saw that she ceased from bearing, and she took Zelpha her maid, and gave her to Jacob for a wife; and he went in to her.</p>
-<p lang="en" data-v="10">And Zelpha the maid of Lea conceived, and bore Jacob a son.</p>
-<p lang="en" data-v="11">And Lea said, It is happily: and she called his name, Gad.</p>
-<p lang="en" data-v="12">And Zelpha the maid of Lea conceived yet again, and bore Jacob a second son.</p>
-<p lang="en" data-v="13">And Lea said, I am blessed, for the women will pronounce me blessed; and she called his name, Aser.</p>
-<p lang="en" data-v="14">And Ruben went in the day of barley-harvest, and found apples of mandrakes in the field, and brought them to his mother Lea; and Rachel said to Lea her sister, Give me of thy son&#x27;s mandrakes.</p>
-<p lang="en" data-v="15">And Lea said, Is it not enough for thee that thou hast taken my husband, wilt thou also take my son&#x27;s mandrakes? And Rachel said, Not so: let him lie with thee to-night for thy son&#x27;s mandrakes.</p>
-<p lang="en" data-v="16">And Jacob came in out of the field at even; and Lea went forth to meet him, and said, Thou shalt come in to me this day, for I have hired thee for my son&#x27;s mandrakes; and he lay with her that night.</p>
-<p lang="en" data-v="17">And God hearkened to Lea, and she conceived, and bore Jacob a fifth son.</p>
-<p lang="en" data-v="18">And Lea said, God has given me my reward, because I gave my maid to my husband; and she called his name Issachar, which is, Reward.</p>
-<p lang="en" data-v="19">And Lea conceived again, and bore Jacob a sixth son.</p>
-<p lang="en" data-v="20">And Lea said, God has given me a good gift in this time; my husband will choose me, for I have born him six sons: and she called his name, Zabulon.</p>
-<p lang="en" data-v="21">And after this she bore a daughter; and she called her name, Dina.</p>
-<p lang="en" data-v="22">And God remembered Rachel, and God hearkened to her, and he opened her womb.</p>
-<p lang="en" data-v="23">And she conceived, and bore Jacob a son; and Rachel said, God has taken away my reproach.</p>
-<p lang="en" data-v="24">And she called his name Joseph, saying, Let God add to me another son.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">And it came to pass when Rachel had born Joseph, Jacob said to Laban, Send me away, that I may go to my place and to my land.</p>
-<p lang="en" data-v="26">Restore my wives and my children, for whom I have served thee, that I may depart, for thou knowest the service wherewith I have served thee.</p>
-<p lang="en" data-v="27">And Laban said to him, If I have found grace in thy sight, I would augur well, for the Lord has blessed me at thy coming in.</p>
-<p lang="en" data-v="28">Appoint me thy wages, and I will give them.</p>
-<p lang="en" data-v="29">And Jacob said, Thou knowest in what things I have served thee, and how many cattle of thine are with me.</p>
-<p lang="en" data-v="30">For it was little thou hadst before my time, and it is increased to a multitude, and the Lord God has blessed thee since my coming; now then, when shall I set up also my own house?</p>
-<p lang="en" data-v="31">And Laban said to him, What shall I give thee? and Jacob said to him, Thou shalt not give me anything; if thou wilt do this thing for me, I will again tend thy flocks and keep them.</p>
-<p lang="en" data-v="32">Let all thy sheep pass by to-day, and separate thence every grey sheep among the rams, and every one that is speckled and spotted among the goats—this shall be my reward.</p>
-<p lang="en" data-v="33">And my righteousness shall answer for me on the morrow, for it is my reward before thee: whatever shall not be spotted and speckled among the goats, and grey among the rams, shall be stolen with me.</p>
-<p lang="en" data-v="34">And Laban said to him, Let it be according to thy word.</p>
-<p lang="en" data-v="35">And he separated in that day the spotted and speckled he-goats, and all the spotted and speckled she-goats, and all that was grey among the rams, and every one that was white among them, and he gave them into the hand of his sons.</p>
-<p lang="en" data-v="36">And he set a distance of a three days&#x27; journey between them and Jacob. And Jacob tended the cattle of Laban that were left behind.</p>
-<p lang="en" data-v="37">And Jacob took to himself green rods of storax tree and walnut and plane-tree; and Jacob peeled in them white stripes; and as he drew off the green, the white stripe which he had made appeared alternate on the rods.</p>
-<p lang="en" data-v="38">And he laid the rods which he had peeled, in the hollows of the watering-troughs, that whensoever the cattle should come to drink, as they should have come to drink before the rods, the cattle might conceive at the rods.</p>
-<p lang="en" data-v="39">So the cattle conceived at the rods, and the cattle brought forth young speckled, and streaked and spotted with ash-coloured spots.</p>
-<p lang="en" data-v="40">And Jacob separated the lambs, and set before the sheep a speckled ram, and every variegated one among the lambs, and he separated flocks for himself alone, and did not mingle them with the sheep of Laban.</p>
-<p lang="en" data-v="41">And it came to pass in the time wherein the cattle became pregnant, conceiving in the belly, Jacob put the rods before the cattle in the troughs, that they might conceive by the rods.</p>
-<p lang="en" data-v="42">But he did not put them in indiscriminately whenever the cattle happened to bring forth, but the unmarked ones were Laban&#x27;s, and the marked ones Jacob&#x27;s.</p>
-<p lang="en" data-v="43">And the man became very rich, and he had many cattle, and oxen, and servants, and maid-servants, and camels, and asses.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-17.html" hreflang="nl" lang="nl">NL</a><a href="day-17.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-16.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-18.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 17</h1><p class="pl-eenv"><a class="lzbtn" href="day-17-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;matteus-15&quot;, &quot;Matthaíos 15&quot;], [&quot;genesis-29&quot;, &quot;Genesis 29&quot;], [&quot;genesis-30&quot;, &quot;Genesis 30&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-zacharias.html">Ode of Zacharías (Lóukas 1:68–79)</a></li>
 <li><a href="../../../en/psalms/psalm18.html">Psalm 18</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-16.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-18.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

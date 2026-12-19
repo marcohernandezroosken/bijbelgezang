@@ -1,120 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 29</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-28.html">‹ Vorige dag</a><a href="dag-30.html">Volgende dag ›</a><a href="dag-29-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 29</h1>
-<section>
-<h2><a href="../matteus-28.html">Matthaíos 28</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">In the end of the sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the sepulchre.</p>
-<p lang="en" data-v="2">And, behold, there was a great earthquake: for the angel of the Lord descended from heaven, and came and rolled back the stone from the door, and sat upon it.</p>
-<p lang="en" data-v="3">His countenance was like lightning, and his raiment white as snow:</p>
-<p lang="en" data-v="4">And for fear of him the keepers did shake, and became as dead men.</p>
-<p lang="en" data-v="5">And the angel answered and said unto the women, Fear not ye: for I know that ye seek Jesus, which was crucified.</p>
-<p lang="en" data-v="6">He is not here: for he is risen, as he said. Come, see the place where the Lord lay.</p>
-<p lang="en" data-v="7">And go quickly, and tell his disciples that he is risen from the dead; and, behold, he goeth before you into Galilee; there shall ye see him: lo, I have told you.</p>
-<p lang="en" data-v="8">And they departed quickly from the sepulchre with fear and great joy; and did run to bring his disciples word.</p>
-<p lang="en" data-v="9">And as they went to tell his disciples, behold, Jesus met them, saying, All hail. And they came and held him by the feet, and worshipped him.</p>
-<p lang="en" data-v="10">Then said Jesus unto them, Be not afraid: go tell my brethren that they go into Galilee, and there shall they see me.</p>
-<p lang="en" data-v="11">Now when they were going, behold, some of the watch came into the city, and shewed unto the chief priests all the things that were done.</p>
-<p lang="en" data-v="12">And when they were assembled with the elders, and had taken counsel, they gave large money unto the soldiers,</p>
-<p lang="en" data-v="13">Saying, Say ye, His disciples came by night, and stole him away while we slept.</p>
-<p lang="en" data-v="14">And if this come to the governor’s ears, we will persuade him, and secure you.</p>
-<p lang="en" data-v="15">So they took the money, and did as they were taught: and this saying is commonly reported among the Jews until this day.</p>
-<p lang="en" data-v="16">Then the eleven disciples went away into Galilee, into a mountain where Jesus had appointed them.</p>
-<p lang="en" data-v="17">And when they saw him, they worshipped him: but some doubted.</p>
-<p lang="en" data-v="18">And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth.</p>
-<p lang="en" data-v="19">Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:</p>
-<p lang="en" data-v="20">Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../exodus-7.html">Exodus 7</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord spoke to Moses, saying, Behold, I have made thee a god to Pharao, and Aaron thy brother shall be thy prophet.</p>
-<p lang="en" data-v="2">And thou shalt say to him all things that I charge thee, and Aaron thy brother shall speak to Pharao, that he should send forth the children of Israel out of his land.</p>
-<p lang="en" data-v="3">And I will harden the heart of Pharao, and I will multiply my signs and wonders in the land of Egypt.</p>
-<p lang="en" data-v="4">And Pharao will not hearken to you, and I will lay my hand upon Egypt; and will bring out my people the children of Israel with my power out of the land of Egypt with great vengeance.</p>
-<p lang="en" data-v="5">And all the Egyptians shall know that I am the Lord, stretching out my hand upon Egypt, and I will bring out the children of Israel out of the midst of them.</p>
-<p lang="en" data-v="6">And Moses and Aaron did as the Lord commanded them, so did they.</p>
-<p lang="en" data-v="7">And Moses was eighty years old, and Aaron his brother was eighty-three years old, when he spoke to Pharao.</p>
-<p lang="en" data-v="8">And the Lord spoke to Moses and Aaron, saying,</p>
-<p lang="en" data-v="9">Now if Pharao should speak to you, saying, Give us a sign or a wonder, then shalt thou say to thy brother Aaron, Take thy rod and cast it upon the ground before Pharao, and before his servants, and it shall become a serpent.</p>
-<p lang="en" data-v="10">And Moses and Aaron went in before Pharao, and before his servants, and they did so, as the Lord commanded them; and Aaron cast down his rod before Pharao, and before his servants, and it became a serpent.</p>
-<p lang="en" data-v="11">But Pharao called together the wise men of Egypt, and the sorcerers, and the charmers also of the Egyptians did likewise with their sorceries.</p>
-<p lang="en" data-v="12">And they cast down each his rod, and they became serpents, but the rod of Aaron swallowed up their rods.</p>
-<p lang="en" data-v="13">And the heart of Pharao was hardened, and he hearkened not to them, as the Lord charged them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And the Lord said to Moses, The heart of Pharao is made hard, so that he should not let the people go.</p>
-<p lang="en" data-v="15">Go to Pharao early in the morning: behold, he goes forth to the water; and thou shalt meet him on the bank of the river, and thou shalt take in thine hand the rod that was turned into a serpent.</p>
-<p lang="en" data-v="16">And thou shalt say to him, The Lord God of the Hebrews has sent me to thee, saying, Send my people away, that they may serve me in the wilderness, and, behold, hitherto thou hast not hearkened.</p>
-<p lang="en" data-v="17">These things saith the Lord: Hereby shalt thou know that I am the Lord: behold, I strike with the rod that is in my hand on the water which is in the river, and it shall change it into blood.</p>
-<p lang="en" data-v="18">And the fish that are in the river shall die, and the river shall stink thereupon, and the Egyptians shall not be able to drink water from the river.</p>
-<p lang="en" data-v="19">And the Lord said to Moses, Say to thy brother Aaron, Take thy rod in thy hand, and stretch forth thy hand over the waters of Egypt, and over their rivers, and over their canals, and over their ponds, and over all their standing water, and it shall become blood: and there was blood in all the land of Egypt, both in vessels of wood and of stone.</p>
-<p lang="en" data-v="20">And Moses and Aaron did so, as the Lord commanded them; and Aaron having lifted up his hand with his rod, smote the water in the river before Pharao, and before his servants, and changed all the water in the river into blood.</p>
-<p lang="en" data-v="21">And the fish in the river died, and the river stank thereupon; and the Egyptians could not drink water from the river, and the blood was in all the land of Egypt.</p>
-<p lang="en" data-v="22">And the charmers also of the Egyptians did so with their sorceries; and the heart of Pharao was hardened, and he did not hearken to them, even as the Lord said.</p>
-<p lang="en" data-v="23">And Pharao turned and entered into his house, nor did he fix his attention even on this thing.</p>
-<p lang="en" data-v="24">And all the Egyptians dug round about the river, so as to drink water, for they could not drink water from the river.</p>
-<p lang="en" data-v="25">And seven days were fulfilled after the Lord had smitten the river.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And the Lord said to Moses, Go in to Pharao, and thou shalt say to him, These things says the Lord: send forth my people, that they may serve me.</p>
-<p lang="en" data-v="27">And if thou wilt not send them forth, behold, I afflict all thy borders with frogs:</p>
-<p lang="en" data-v="28">and the river shall teem with frogs, and they shall go up and enter into thy houses, and into thy bed-chambers, and upon thy beds, and upon the houses of thy servants, and of thy people, and on thy dough, and on thine ovens.</p>
-<p lang="en" data-v="29">And upon thee, and upon thy servants, and upon thy people, shall the frogs come up.</p>
-</div>
-</section>
-<section>
-<h2><a href="../exodus-8.html">Exodus 8</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord said to Moses, Say to Aaron thy brother, Stretch forth with the hand thy rod over the rivers, and over the canals, and over the pools, and bring up the frogs.</p>
-<p lang="en" data-v="2">And Aaron stretched forth his hand over the waters of Egypt, and brought up the frogs: and the frog was brought up, and covered the land of Egypt.</p>
-<p lang="en" data-v="3">And the charmers of the Egyptians also did likewise with their sorceries, and brought up the frogs on the land of Egypt.</p>
-<p lang="en" data-v="4">And Pharao called Moses and Aaron, and said, Pray for me to the Lord, and let him take away the frogs from me and from my people; and I will send them away, and they shall sacrifice to the Lord.</p>
-<p lang="en" data-v="5">And Moses said to Pharao, Appoint me a time when I shall pray for thee, and for thy servants, and for thy people, to cause the frogs to disappear from thee, and from thy people, and from your houses, only in the river shall they be left behind.</p>
-<p lang="en" data-v="6">And he said, On the morrow: he said therefore, As thou hast said; that thou mayest know, that there is no other God but the Lord.</p>
-<p lang="en" data-v="7">And the frogs shall be removed away from thee, and from your houses and from the villages, and from thy servants, and from thy people, only in the river they shall be left.</p>
-<p lang="en" data-v="8">And Moses and Aaron went forth from Pharao, and Moses cried to the Lord concerning the restriction of the frogs, as Pharao appointed him.</p>
-<p lang="en" data-v="9">And the Lord did as Moses said, and the frogs died out of the houses, and out of the villages, and out of the fields.</p>
-<p lang="en" data-v="10">And they gathered them together in heaps, and the land stank.</p>
-<p lang="en" data-v="11">And when Pharao saw that there was relief, his heart was hardened, and he did not hearken to them, as the Lord spoke.</p>
-<p lang="en" data-v="12">And the Lord said to Moses, Say to Aaron, Stretch forth thy rod with thy hand and smite the dust of the earth; and there shall be lice both upon man, and upon quadrupeds, and in all the land of Egypt.</p>
-<p lang="en" data-v="13">So Aaron stretched out his rod with his hand, and smote the dust of the earth; and the lice were on men and on quadrupeds, and in all the dust of the earth there were lice.</p>
-<p lang="en" data-v="14">And the charmers also did so with their sorceries, to bring forth the louse, and they could not. And the lice were both on the men and on the quadrupeds.</p>
-<p lang="en" data-v="15">So the charmers said to Pharao, This is the finger of God. But the heart of Pharao was hardened, and he hearkened not to them, as the Lord said.</p>
-<p lang="en" data-v="16">And the Lord said to Moses, Rise up early in the morning, and stand before Pharao: and, behold, he will go forth to the water, and thou shalt say to him, These things says the Lord: Send away my people, that they may serve me in the wilderness.</p>
-<p lang="en" data-v="17">And if thou wilt not let my people go, behold, I send upon thee, and upon thy servants, and upon thy people, and upon your houses, the dog-fly; and the houses of the Egyptians shall be filled with the dog-fly, even throughout the land upon which they are.</p>
-<p lang="en" data-v="18">And I will distinguish marvellously in that day the land of Gesem, on which my people dwell, in which the dog-fly shall not be: that thou mayest know that I am the Lord the God of all the earth.</p>
-<p lang="en" data-v="19">And I will put a difference between my people and thy people, and on the morrow shall this be on the land. And the Lord did thus.</p>
-<p lang="en" data-v="20">And the dog-fly came in abundance into the houses of Pharao, and into the houses of his servants, and into all the land of Egypt; and the land was destroyed by the dog-fly.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">And Pharao called Moses and Aaron, saying, Go and sacrifice to the Lord your God in the land.</p>
-<p lang="en" data-v="22">And Moses said, It cannot be so, for we shall sacrifice to the Lord our God the abominations of the Egyptians; for if we sacrifice the abominations of the Egyptians before them, we shall be stoned.</p>
-<p lang="en" data-v="23">We will go a journey of three days into the wilderness, and we will sacrifice to the Lord our God, as the Lord said to us.</p>
-<p lang="en" data-v="24">And Pharao said, I will let you go, and do ye sacrifice to your God in the wilderness, but do not go very far away: pray then for me to the Lord.</p>
-<p lang="en" data-v="25">And Moses said, I then will go forth from thee and pray to God, and the dog-fly shall depart both from thy servants, and from thy people to-morrow. Do not thou, Pharao, deceive again, so as not to send the people away to do sacrifice to the Lord.</p>
-<p lang="en" data-v="26">And Moses went out from Pharao, and prayed to God.</p>
-<p lang="en" data-v="27">And the Lord did as Moses said, and removed the dog-fly from Pharao, and from his servants, and from his people, and there was not one left.</p>
-<p lang="en" data-v="28">And Pharao hardened his heart, even on this occasion, and he would not send the people away.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-29.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-29.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-28.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-30.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 29</h1><p class="pl-eenv"><a class="lzbtn" href="dag-29-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;matteus-28&quot;, &quot;Matthaíos 28&quot;], [&quot;exodus-7&quot;, &quot;Exodus 7&quot;], [&quot;exodus-8&quot;, &quot;Exodus 8&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-overwinning.html">Lied van de overwinning (Openbaring 11:15, 17–18; 12:10–12)</a> (Engels)</li>
 <li><a href="../../en/psalms/cant-tobit-2.html">Lofzang van Tobít II (Tobít 13:9–18)</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-28.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-30.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

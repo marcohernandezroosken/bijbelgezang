@@ -1,140 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 310</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-309.html">‹ Vorige dag</a><a href="dag-311.html">Volgende dag ›</a><a href="dag-310-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 310</h1>
-<section>
-<h2><a href="../handelingen-25.html">Handelingen 25</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Now when Festus was come into the province, after three days he ascended from Caesarea to Jerusalem.</p>
-<p lang="en" data-v="2">Then the high priest and the chief of the Jews informed him against Paul, and besought him,</p>
-<p lang="en" data-v="3">And desired favour against him, that he would send for him to Jerusalem, laying wait in the way to kill him.</p>
-<p lang="en" data-v="4">But Festus answered, that Paul should be kept at Caesarea, and that he himself would depart shortly thither.</p>
-<p lang="en" data-v="5">Let them therefore, said he, which among you are able, go down with me, and accuse this man, if there be any wickedness in him.</p>
-<p lang="en" data-v="6">And when he had tarried among them more than ten days, he went down unto Caesarea; and the next day sitting on the judgment seat commanded Paul to be brought.</p>
-<p lang="en" data-v="7">And when he was come, the Jews which came down from Jerusalem stood round about, and laid many and grievous complaints against Paul, which they could not prove.</p>
-<p lang="en" data-v="8">While he answered for himself, Neither against the law of the Jews, neither against the temple, nor yet against Caesar, have I offended any thing at all.</p>
-<p lang="en" data-v="9">But Festus, willing to do the Jews a pleasure, answered Paul, and said, Wilt thou go up to Jerusalem, and there be judged of these things before me?</p>
-<p lang="en" data-v="10">Then said Paul, I stand at Caesar’s judgment seat, where I ought to be judged: to the Jews have I done no wrong, as thou very well knowest.</p>
-<p lang="en" data-v="11">For if I be an offender, or have committed any thing worthy of death, I refuse not to die: but if there be none of these things whereof these accuse me, no man may deliver me unto them. I appeal unto Caesar.</p>
-<p lang="en" data-v="12">Then Festus, when he had conferred with the council, answered, Hast thou appealed unto Caesar? unto Caesar shalt thou go.</p>
-<p lang="en" data-v="13">And after certain days king Agrippa and Bernice came unto Caesarea to salute Festus.</p>
-<p lang="en" data-v="14">And when they had been there many days, Festus declared Paul’s cause unto the king, saying, There is a certain man left in bonds by Felix:</p>
-<p lang="en" data-v="15">About whom, when I was at Jerusalem, the chief priests and the elders of the Jews informed me, desiring to have judgment against him.</p>
-<p lang="en" data-v="16">To whom I answered, It is not the manner of the Romans to deliver any man to die, before that he which is accused have the accusers face to face, and have licence to answer for himself concerning the crime laid against him.</p>
-<p lang="en" data-v="17">Therefore, when they were come hither, without any delay on the morrow I sat on the judgment seat, and commanded the man to be brought forth.</p>
-<p lang="en" data-v="18">Against whom when the accusers stood up, they brought none accusation of such things as I supposed:</p>
-<p lang="en" data-v="19">But had certain questions against him of their own superstition, and of one Jesus, which was dead, whom Paul affirmed to be alive.</p>
-<p lang="en" data-v="20">And because I doubted of such manner of questions, I asked him whether he would go to Jerusalem, and there be judged of these matters.</p>
-<p lang="en" data-v="21">But when Paul had appealed to be reserved unto the hearing of Augustus, I commanded him to be kept till I might send him to Caesar.</p>
-<p lang="en" data-v="22">Then Agrippa said unto Festus, I would also hear the man myself. To morrow, said he, thou shalt hear him.</p>
-<p lang="en" data-v="23">And on the morrow, when Agrippa was come, and Bernice, with great pomp, and was entered into the place of hearing, with the chief captains, and principal men of the city, at Festus’ commandment Paul was brought forth.</p>
-<p lang="en" data-v="24">And Festus said, King Agrippa, and all men which are here present with us, ye see this man, about whom all the multitude of the Jews have dealt with me, both at Jerusalem, and also here, crying that he ought not to live any longer.</p>
-<p lang="en" data-v="25">But when I found that he had committed nothing worthy of death, and that he himself hath appealed to Augustus, I have determined to send him.</p>
-<p lang="en" data-v="26">Of whom I have no certain thing to write unto my lord. Wherefore I have brought him forth before you, and specially before thee, O king Agrippa, that, after examination had, I might have somewhat to write.</p>
-<p lang="en" data-v="27">For it seemeth to me unreasonable to send a prisoner, and not withal to signify the crimes laid against him.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-esdras-2.html">1 Ésdras 2</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">In the first year of Cyrus king of the Persians, that the word of the Lord might be accomplished, that he had promised by the mouth of Jeremy;</p>
-<p lang="en" data-v="2">the Lord raised up the spirit of Cyrus the king of the Persians, and he made proclamation through all his kingdom, and also by writing,</p>
-<p lang="en" data-v="3">saying, Thus saith Cyrus king of the Persians; The Lord of Israel, the most high Lord, hath made me king of the whole world,</p>
-<p lang="en" data-v="4">and commanded me to build him an house at Jerusalem in Jewry.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">If therefore there be any of you that are of his people, let his Lord be with him, and let him go up to Jerusalem that is in Judea, and build the house of the Lord of Israel: for he is the Lord that dwelleth in Jerusalem.</p>
-<p lang="en" data-v="6">Whosoever then dwell in the places about, let them help him, those, I say, that are his neighbours, with gold, and with silver,</p>
-<p lang="en" data-v="7">with gifts, with horses, and with cattle, and other things, which have been set forth by vow, for the temple of the Lord at Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Then the chief of the families of Judea and of the tribe of Benjamin stood up; the priests also, and the Levites, and all they whose mind the Lord had moved to go up, and to build an house for the Lord at Jerusalem,</p>
-<p lang="en" data-v="9">and they that dwelt round about them, and helped them in all things with silver and gold, with horses and cattle, and with very many free gifts of a great number whose minds were stirred up thereto.</p>
-<p lang="en" data-v="10">King Cyrus also brought forth the holy vessels which Nabuchodonosor had carried away from Jerusalem, and had set up in his temple of idols.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">Now when Cyrus king of the Persians had brought them forth, he delivered them to Mithridates his treasurer:</p>
-<p lang="en" data-v="12">and by him they were delivered to Sanabassar the governor of Judea.</p>
-<p lang="en" data-v="13">And this was the number of them; A thousand golden cups, and a thousand of silver, censers of silver twenty-nine, vials of gold thirty, and of silver two thousand four hundred and ten, and a thousand other vessels.</p>
-<p lang="en" data-v="14">So all the vessels of gold and of silver, which were carried away, were five thousand four hundred threescore and nine.</p>
-<p lang="en" data-v="15">These were brought back by Sanabassar, together with them of the captivity, from Babylon to Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">But in the time of Artaxerxes king of the Persians Belemus, and Mithridates, and Tabellius, and Rathumus, and Beeltethmus, and Samellius the secretary, with the rest that were in commission with them, dwelling in Samaria and other places, wrote unto him against them that dwelt in Judea and Jerusalem this letter following;</p>
-<p lang="en" data-v="17">To king Artaxerxes our lord, Thy servants, Rathumus the storywriter, and Samellius the scribe, and the rest of their council, and the judges that are in Celosyria and Phenice.</p>
-<p lang="en" data-v="18">Be it now known to the lord the king, that the Jews that are come up from you to us, being come into Jerusalem, that rebellious and wicked city, do build the marketplaces, and repair the walls of it, and do lay the foundation of the temple.</p>
-<p lang="en" data-v="19">Now if this city and the walls thereof be made up again, they will not only refuse to give tribute, but also rebel against kings.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And forasmuch as the things pertaining to the temple are now in hand, we think it meet not to neglect such a matter,</p>
-<p lang="en" data-v="21">but to speak unto our lord the king, to the intent that, if it be thy pleasure, it may be sought out in the books of thy fathers:</p>
-<p lang="en" data-v="22">and thou shalt find in the chronicles what is written concerning these things, and shalt understand that that city was rebellious, troubling both kings and cities:</p>
-<p lang="en" data-v="23">and that the Jews were rebellious, and raised always wars therein; for the which cause even this city was made desolate.</p>
-<p lang="en" data-v="24">Wherefore now we do declare unto thee, O lord the king, that if this city be built again, and the walls thereof set up anew, thou shalt from henceforth have no passage into Celosyria and Phenice.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">Then the king wrote back again to Rathumus the storywriter, to Beeltethmus, to Semellius the scribe, and to the rest that were in commission, and dwellers in Samaria and Syria and Phenice, after this manner;</p>
-<p lang="en" data-v="26">I have read the epistle which ye have sent unto me: therefore I commanded to make diligent search, and it hath been found that that city was from the beginning practising against kings;</p>
-<p lang="en" data-v="27">and the men therein were given to rebellion and war: and that mighty kings and fierce were in Jerusalem, who reigned and exacted tributes in Celosyria and Phenice.</p>
-<p lang="en" data-v="28">Now therefore I have commanded to hinder those men from building the city, and heed to be taken that there be no more done in it;</p>
-<p lang="en" data-v="29">and that those wicked workers proceed no further to the annoyance of kings.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">Then king Artaxerxes his letters being read, Rathumus, and Semellius the scribe, and the rest that were in commission with them, removing in haste toward Jerusalem with a troop of horsemen and a multitude of people in battle array, began to hinder the builders; and the building of the temple in Jerusalem ceased until the second year of the reign of Darius king of the Persians.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-esdras-3.html">1 Ésdras 3</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Now when Darius reigned, he made a great feast unto all his subjects, and unto all his household, and unto all the princes of Media and Persia,</p>
-<p lang="en" data-v="2">and to all the governors and captains and lieutenants that were under him, from India unto Ethiopia, in the hundred twenty and seven provinces.</p>
-<p lang="en" data-v="3">And when they had eaten and drunken, and being satisfied were gone home, then Darius the king went into his bedchamber, and slept, and soon after awaked.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">Then three young men, that were of the guard that kept the king&#x27;s body, spake one to another;</p>
-<p lang="en" data-v="5">Let every one of us speak a sentence: he that shall overcome, and whose sentence shall seem wiser than the others, unto him shall the king Darius give great gifts, and great things in token of victory:</p>
-<p lang="en" data-v="6">as to be clothed in purple, to drink in gold, and to sleep upon gold, and a chariot with bridles of gold, and an headtire of fine linen, and a chain about his neck:</p>
-<p lang="en" data-v="7">and he shall sit next to Darius because of his wisdom, and shall be called Darius&#x27;s cousin.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And then every one wrote his sentence, sealed it, and laid it under the pillow of king Darius;</p>
-<p lang="en" data-v="9">and said that, when the king is risen, some will give him the writing; and of whose side the king and the three princes of Persia shall judge that his sentence is the wisest, to him shall the victory be given, as was appointed.</p>
-<p lang="en" data-v="10">The first wrote, Wine is the strongest.</p>
-<p lang="en" data-v="11">The second wrote, The king is strongest.</p>
-<p lang="en" data-v="12">The third wrote, Women are strongest: but above all things Truth beareth away the victory.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Now when the king was risen up, they took their writings, and delivered them unto him, and so he read them:</p>
-<p lang="en" data-v="14">and sending forth he called all the princes of Persia and Media, and the governors, and the captains, and the lieutenants, and the chief officers;</p>
-<p lang="en" data-v="15">and sat him down in the royal seat of judgment; and the writing was read before them.</p>
-<p lang="en" data-v="16">And he said, Call the young men, and they shall declare their own sentences. So they were called, and came in.</p>
-<p lang="en" data-v="17">And he said unto them, Declare unto us your mind concerning the writings. Then began the first, who had spoken of the strength of wine;</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">and he said thus, O ye men, how exceeding strong is wine! it causeth all men to err that drink it:</p>
-<p lang="en" data-v="19">it maketh the mind of the king and of the fatherless child to be all one; of the bondman and of the freeman, of the poor man and of the rich:</p>
-<p lang="en" data-v="20">it turneth also every thought into jollity and mirth, so that a man remembereth neither sorrow nor debt:</p>
-<p lang="en" data-v="21">and it maketh every heart rich, so that a man remembereth neither king nor governor; and it maketh to speak all things by talents:</p>
-<p lang="en" data-v="22">and when they are in their cups, they forget their love both to friends and brethren, and a little after draw out swords:</p>
-<p lang="en" data-v="23">but when they are from the wine, they remember not what they have done.</p>
-<p lang="en" data-v="24">O ye men, is not wine the strongest, that enforceth to do thus? And when he had so spoken, he held his peace.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-310.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-310.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-309.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-311.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 310</h1><p class="pl-eenv"><a class="lzbtn" href="dag-310-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-25&quot;, &quot;Handelingen 25&quot;], [&quot;1-esdras-2&quot;, &quot;1 Ésdras 2&quot;], [&quot;1-esdras-3&quot;, &quot;1 Ésdras 3&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-kolossenzen.html">Belijdenis uit Kolossenzen (Colossians 1:15–20)</a></li>
 <li><a href="../../psalmen/psalm97.html">Psalm 97</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-309.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-311.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

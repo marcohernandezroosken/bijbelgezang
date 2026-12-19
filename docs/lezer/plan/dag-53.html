@@ -1,193 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 53</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-52.html">‹ Vorige dag</a><a href="dag-54.html">Volgende dag ›</a><a href="dag-53-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 53</h1>
-<section>
-<h2><a href="../1-korintiers-10.html">1 Korintiërs 10</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;</p>
-<p lang="en" data-v="2">And were all baptized unto Moses in the cloud and in the sea;</p>
-<p lang="en" data-v="3">And did all eat the same spiritual meat;</p>
-<p lang="en" data-v="4">And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and that Rock was Christ.</p>
-<p lang="en" data-v="5">But with many of them God was not well pleased: for they were overthrown in the wilderness.</p>
-<p lang="en" data-v="6">Now these things were our examples, to the intent we should not lust after evil things, as they also lusted.</p>
-<p lang="en" data-v="7">Neither be ye idolaters, as were some of them; as it is written, The people sat down to eat and drink, and rose up to play.</p>
-<p lang="en" data-v="8">Neither let us commit fornication, as some of them committed, and fell in one day three and twenty thousand.</p>
-<p lang="en" data-v="9">Neither let us tempt Christ, as some of them also tempted, and were destroyed of serpents.</p>
-<p lang="en" data-v="10">Neither murmur ye, as some of them also murmured, and were destroyed of the destroyer.</p>
-<p lang="en" data-v="11">Now all these things happened unto them for ensamples: and they are written for our admonition, upon whom the ends of the world are come.</p>
-<p lang="en" data-v="12">Wherefore let him that thinketh he standeth take heed lest he fall.</p>
-<p lang="en" data-v="13">There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.</p>
-<p lang="en" data-v="14">Wherefore, my dearly beloved, flee from idolatry.</p>
-<p lang="en" data-v="15">I speak as to wise men; judge ye what I say.</p>
-<p lang="en" data-v="16">The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?</p>
-<p lang="en" data-v="17">For we being many are one bread, and one body: for we are all partakers of that one bread.</p>
-<p lang="en" data-v="18">Behold Israel after the flesh: are not they which eat of the sacrifices partakers of the altar?</p>
-<p lang="en" data-v="19">What say I then? that the idol is any thing, or that which is offered in sacrifice to idols is any thing?</p>
-<p lang="en" data-v="20">But I say, that the things which the Gentiles sacrifice, they sacrifice to devils, and not to God: and I would not that ye should have fellowship with devils.</p>
-<p lang="en" data-v="21">Ye cannot drink the cup of the Lord, and the cup of devils: ye cannot be partakers of the Lord’s table, and of the table of devils.</p>
-<p lang="en" data-v="22">Do we provoke the Lord to jealousy? are we stronger than he?</p>
-<p lang="en" data-v="23">All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.</p>
-<p lang="en" data-v="24">Let no man seek his own, but every man another’s wealth.</p>
-<p lang="en" data-v="25">Whatsoever is sold in the shambles, that eat, asking no question for conscience sake:</p>
-<p lang="en" data-v="26">For the earth is the Lord’s, and the fulness thereof.</p>
-<p lang="en" data-v="27">If any of them that believe not bid you to a feast, and ye be disposed to go; whatsoever is set before you, eat, asking no question for conscience sake.</p>
-<p lang="en" data-v="28">But if any man say unto you, This is offered in sacrifice unto idols, eat not for his sake that shewed it, and for conscience sake: for the earth is the Lord’s, and the fulness thereof:</p>
-<p lang="en" data-v="29">Conscience, I say, not thine own, but of the other: for why is my liberty judged of another man’s conscience?</p>
-<p lang="en" data-v="30">For if I by grace be a partaker, why am I evil spoken of for that for which I give thanks?</p>
-<p lang="en" data-v="31">Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God.</p>
-<p lang="en" data-v="32">Give none offence, neither to the Jews, nor to the Gentiles, nor to the church of God:</p>
-<p lang="en" data-v="33">Even as I please all men in all things, not seeking mine own profit, but the profit of many, that they may be saved.</p>
-</div>
-</section>
-<section>
-<h2><a href="../leviticus-25.html">Leviticus 25</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord spoke to Moses in the mount Sina, saying,</p>
-<p lang="en" data-v="2">Speak to the children of Israel, and thou shalt say to them, Whensoever ye shall have entered into the land, which I give to you, then the land shall rest which I give to you, for its sabbaths to the Lord.</p>
-<p lang="en" data-v="3">Six years thou shalt sow thy field, and six years thou shalt prune thy vine, and gather in its fruit.</p>
-<p lang="en" data-v="4">But in the seventh year shall be a sabbath, it shall be a rest to the land, a sabbath to the Lord: thou shalt not sow thy field, and thou shalt not prune thy vine.</p>
-<p lang="en" data-v="5">And thou shalt not gather the spontaneous produce of thy field, and thou shalt not gather fully the grapes of thy dedication: it shall be a year of rest to the land.</p>
-<p lang="en" data-v="6">And the sabbaths of the land shall be food for thee, and for thy man-servant, and for thy maid-servant, and thy hireling, and the stranger that abides with thee.</p>
-<p lang="en" data-v="7">And for thy cattle, and for the wild beasts that are in thy land, shall every fruit of it be for food.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And thou shalt reckon to thyself seven sabbaths of years, seven times seven years; and they shall be to thee seven weeks of years, nine and forty years.</p>
-<p lang="en" data-v="9">In the seventh month, on the tenth day of the month, ye shall make a proclamation with the sound of a trumpet in all your land; on the day of atonement ye shall make a proclamation with a trumpet in all your land.</p>
-<p lang="en" data-v="10">And ye shall sanctify the year, the fiftieth year, and ye shall proclaim a release upon the land to all that inhabit it; it shall be given a year of release, a jubilee for you; and each one shall depart to his possession, and ye shall go each to his family.</p>
-<p lang="en" data-v="11">This is a jubilee of release, the year shall be to you the fiftieth year: ye shall not sow, nor reap the produce that comes of itself from the land, neither shall ye gather its dedicated fruits.</p>
-<p lang="en" data-v="12">For it is a jubilee of release; it shall be holy to you, ye shall eat its fruits off the fields.</p>
-<p lang="en" data-v="13">In the year of the release even the jubilee of it, shall each one return to his possession.</p>
-<p lang="en" data-v="14">And if thou shouldest sell a possession to thy neighbour, or if thou shouldest buy of thy neighbour, let not a man oppress his neighbour.</p>
-<p lang="en" data-v="15">According to the number of years after the jubilee shalt thou buy of thy neighbour, according to the number of years of the fruits shall he sell to thee.</p>
-<p lang="en" data-v="16">According as there may be a greater number of years he shall increase the value of his possession, and according as there may be a less number of years he shall lessen the value of his possession; for according to the number of his crops, so shall he sell to thee.</p>
-<p lang="en" data-v="17">Let not a man oppress his neighbour, and thou shalt fear the Lord thy God: I am the Lord thy God.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And ye shall keep all my ordinances, and all my judgments; and do ye observe them, and ye shall keep them, and dwell securely in the land.</p>
-<p lang="en" data-v="19">And the land shall yield her increase, and ye shall eat to fulness, and shall dwell securely in it.</p>
-<p lang="en" data-v="20">And if ye should say, What shall we eat in this seventh year, if we do not sow nor gather in our fruits?</p>
-<p lang="en" data-v="21">Then will I send my blessing upon you in the sixth year, and the land shall produce its fruits for three years.</p>
-<p lang="en" data-v="22">And ye shall sow in the eighth year, and eat old fruits till the ninth year: until its fruit come, ye shall eat old fruits of the old.</p>
-<p lang="en" data-v="23">And the land shall not be sold for a permanence; for the land is mine, because ye are strangers and sojourners before me.</p>
-<p lang="en" data-v="24">And in every land of your possession, ye shall allow ransoms for the land.</p>
-<p lang="en" data-v="25">And if thy brother who is with thee be poor, and should have sold part of his possession, and his kinsman who is nigh to him come, then he shall redeem the possession which his brother has sold.</p>
-<p lang="en" data-v="26">And if one have no near kinsman, and he prosper with his hand, and he find sufficient money, even his ransom;</p>
-<p lang="en" data-v="27">then shall he calculate the years of his sale, and he shall give what is due to the man to whom he sold it, and he shall return to his possession.</p>
-<p lang="en" data-v="28">But if his hand have not prospered sufficiently, so as that he should restore the money to him, then he that bought the possessions shall have them till the sixth year of the release; and it shall go out in the release, and the owner shall return to his possession.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">And if any one should sell an inhabited house in a walled city, then there shall be the ransom of it, until the time is fulfilled: its time of ransom shall be a full year.</p>
-<p lang="en" data-v="30">And if it be not ransomed until there be completed of its time a full year, the house which is in the walled city shall be surely confirmed to him that bought it, throughout his generations; and it shall not go out in the release.</p>
-<p lang="en" data-v="31">But the houses in the villages which have not a wall round about them, shall be reckoned as the fields of the country: they shall always be redeemable, and they shall go out in the release.</p>
-<p lang="en" data-v="32">And the cities of the Levites, the houses of the cities in their possession, shall be always redeemable to the Levites.</p>
-<p lang="en" data-v="33">And if any one shall redeem a house of the Levites, then shall their sale of the houses of their possession go out in the release; because the houses of the cities of the Levites are their possession in the midst of the children of Israel.</p>
-<p lang="en" data-v="34">And the lands set apart for their cities shall not be sold, because this is their perpetual possession.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35">And if thy brother who is with thee become poor, and he fail in resources with thee, thou shalt help him as a stranger and a sojourner, and thy brother shall live with thee.</p>
-<p lang="en" data-v="36">Thou shalt not receive from him interest, nor increase: and thou shalt fear thy God: I am the Lord: and thy brother shall live with thee.</p>
-<p lang="en" data-v="37">Thou shalt not lend thy money to him at interest, and thou shalt not lend thy meat to him to be returned with increase.</p>
-<p lang="en" data-v="38">I am the Lord your God, who brought you out of the land of Egypt, to give you the land of Chanaan, so as to be your God.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">And if thy brother by thee be lowered, and be sold to thee, he shall not serve thee with the servitude of a slave.</p>
-<p lang="en" data-v="40">He shall be with thee as a hireling or a sojourner, he shall work for thee till the year of release:</p>
-<p lang="en" data-v="41">and he shall go out in the release, and his children with him; and he shall go to his family, he shall hasten back to his patrimony.</p>
-<p lang="en" data-v="42">Because these are my servants, whom I brought out of the land of Egypt; such an one shall not be sold as a common servant.</p>
-<p lang="en" data-v="43">Thou shalt not oppress him with labour, and shalt fear the Lord thy God.</p>
-<p lang="en" data-v="44">And whatever number of men-servants and maid-servants thou shalt have, thou shalt purchase male and female servants from the nations that are round about thee.</p>
-<p lang="en" data-v="45">And of the sons of the sojourners that are among you, of these ye shall buy and of their relations, all that shall be in your lands; let them be to you for a possession.</p>
-<p lang="en" data-v="46">And ye shall distribute them to your children after you, and they shall be to you permanent possessions for ever: but of your brethren the children of Israel, one shall not oppress his brother in labours.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="47">And if a stranger or sojourner with thee wax rich, and thy brother in distress be sold to the stranger or the sojourner that is with thee, or to a proselyte by extraction;</p>
-<p lang="en" data-v="48">after he is sold to him there shall be redemption for him, one of his brethren shall redeem him.</p>
-<p lang="en" data-v="49">A brother of his father, or son of his father&#x27;s brother shall redeem him; or let one of his near kin of his tribe redeem him, and if he should be rich and redeem himself,</p>
-<p lang="en" data-v="50">then shall he calculate with his purchaser from the year that he sold himself to him until the year of release: and the money of his purchase shall be as that of a hireling, he shall be with him from year to year.</p>
-<p lang="en" data-v="51">And if any have a greater number of years than enough, according to these he shall pay his ransom out of his purchase-money.</p>
-<p lang="en" data-v="52">And if but a little time be left of the years to the year of release, then shall he reckon to him according to his years, and shall pay his ransom</p>
-<p lang="en" data-v="53">as a hireling; he shall be with him from year to year; thou shalt not oppress him with labour before thee.</p>
-<p lang="en" data-v="54">And if he do not pay his ransom accordingly, he shall go out in the year of his release, he and his children with him.</p>
-<p lang="en" data-v="55">For the children of Israel are my servants: they are my attendants, whom I brought out of the land of Egypt.</p>
-</div>
-</section>
-<section>
-<h2><a href="../leviticus-26.html">Leviticus 26</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">I am the Lord your God: ye shall not make to yourselves gods made with hands, or graven; neither shall ye rear up a pillar for yourselves, neither shall ye set up a stone for an object in your land to worship it: I am the Lord your God.</p>
-<p lang="en" data-v="2">Ye shall keep my sabbaths, and reverence my sanctuaries: I am the Lord.</p>
-<p lang="en" data-v="3">If ye will walk in my ordinances, and keep my commandments, and do them,</p>
-<p lang="en" data-v="4">then will I give you the rain in its season, and the land shall produce its fruits, and the trees of the field shall yield their fruit.</p>
-<p lang="en" data-v="5">And your threshing time shall overtake the vintage, and your vintage shall overtake your seed time; and ye shall eat your bread to the full; and ye shall dwell safely upon your land, and war shall not go through your land.</p>
-<p lang="en" data-v="6">And I will give peace in your land, and ye shall sleep, and none shall make you afraid; and I will destroy the evil beasts out of your land,</p>
-<p lang="en" data-v="7">and ye shall pursue your enemies, and they shall fall before you with slaughter.</p>
-<p lang="en" data-v="8">And five of you shall chase a hundred, and a hundred of you shall chase tens of thousands; and your enemies shall fall before you by the sword.</p>
-<p lang="en" data-v="9">And I will look upon you, and increase you, and multiply you, and establish my covenant with you.</p>
-<p lang="en" data-v="10">And ye shall eat that which is old and very old, and bring forth the old to make way for the new.</p>
-<p lang="en" data-v="11">And I will set my tabernacle among you, and my soul shall not abhor you;</p>
-<p lang="en" data-v="12">and I will walk among you, and be your God, and ye shall be my people.</p>
-<p lang="en" data-v="13">I am the Lord your God, who brought you out of the land of Egypt, where ye were slaves; and I broke the band of your yoke, and brought you forth openly.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">But if ye will not hearken to me, nor obey these my ordinances,</p>
-<p lang="en" data-v="15">but disobey them, and your soul should loathe my judgments, so that ye should not keep all my commands, so as to break my covenant,</p>
-<p lang="en" data-v="16">then will I do thus to you: I will even bring upon you perplexity and the itch, and the fever that causes your eyes to waste away, and disease that consumes your life; and ye shall sow your seeds in vain, and your enemies shall eat them.</p>
-<p lang="en" data-v="17">And I will set my face against you, and ye shall fall before your enemies, and they that hate you shall pursue you; and ye shall flee, no one pursuing you.</p>
-<p lang="en" data-v="18">And if ye still refuse to hearken to me, then will I chasten you yet more even seven times for your sins.</p>
-<p lang="en" data-v="19">And I will break down the haughtiness of your pride; and I will make your heaven iron, and your earth as it were brass.</p>
-<p lang="en" data-v="20">And your strength shall be in vain; and your land shall not yield its seed, and the tree of your field shall not yield its fruit.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">And if after this ye should walk perversely, and not be willing to obey me, I will further bring upon you seven plagues according to your sins.</p>
-<p lang="en" data-v="22">And I will send upon you the wild beasts of the land, and they shall devour you, and shall consume your cattle: and I will make you few in number, and your ways shall be desolate.</p>
-<p lang="en" data-v="23">And if hereupon ye are not corrected, but walk perversely towards me,</p>
-<p lang="en" data-v="24">I also will walk with you with a perverse spirit, and I also will smite you seven times for your sins.</p>
-<p lang="en" data-v="25">And I will bring upon you a sword avenging the cause of my covenant, and ye shall flee for refuge to your cities; and I will send out death against you, and ye shall be delivered into the hands of your enemies.</p>
-<p lang="en" data-v="26">When I afflict you with famine of bread, then ten women shall bake your loaves in one oven, and they shall render your loaves by weight; and ye shall eat, and not be satisfied.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">And if hereupon ye will not obey me, but walk perversely towards me,</p>
-<p lang="en" data-v="28">then will I walk with you with a froward mind, and I will chasten you sevenfold according to your sins.</p>
-<p lang="en" data-v="29">And ye shall eat the flesh of your sons, and the flesh of your daughters shall ye eat.</p>
-<p lang="en" data-v="30">And I will render your pillars desolate, and will utterly destroy your wooden images made with hands; and I will lay your carcases on the carcases of your idols, and my soul shall loathe you.</p>
-<p lang="en" data-v="31">And I will lay your cities waste, and I will make your sanctuaries desolate, and I will not smell the savour of your sacrifices.</p>
-<p lang="en" data-v="32">And I will lay your land desolate, and your enemies who dwell in it shall wonder at it.</p>
-<p lang="en" data-v="33">And I will scatter you among the nations, and the sword shall come upon you and consume you; and your land shall be desolate, and your cities shall be desolate.</p>
-<p lang="en" data-v="34">Then the land shall enjoy its sabbaths all the days of its desolation.</p>
-<p lang="en" data-v="35">And ye shall be in the land of your enemies; then the land shall keep its sabbaths, and the land shall enjoy its sabbaths all the days of its desolation: it shall keep sabbaths which it kept not among your sabbaths, when ye dwelt in it.</p>
-<p lang="en" data-v="36">And to those who are left of you I will bring bondage into their heart in the land of their enemies; and the sound of a shaken leaf shall chase them, and they shall flee as fleeing from war, and shall fall when none pursues them.</p>
-<p lang="en" data-v="37">And brother shall disregard brother as in war, when none pursues; and ye shall not be able to withstand your enemies.</p>
-<p lang="en" data-v="38">And ye shall perish among the Gentiles, and the land of your enemies shall devour you.</p>
-<p lang="en" data-v="39">And those who are left of you shall perish, because of their sins, and because of the sins of their fathers: in the land of their enemies shall they consume away.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">And they shall confess their sins, and the sins of their fathers, that they have transgressed and neglected me, and that they have walked perversely before me,</p>
-<p lang="en" data-v="41">and I walked with them with a perverse mind; and I will destroy them in the land of their enemies: then shall their uncircumcised heart be ashamed, and then shall they acquiesce in the punishment of their sins.</p>
-<p lang="en" data-v="42">And I will remember the covenant of Jacob, and the covenant of Isaac, and the covenant of Abraam will I remember.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">And I will remember the land, and the land shall be left of them; then the land shall enjoy her sabbaths, when it is deserted through them: and they shall accept the punishment of their iniquities, because they neglected my judgments, and in their soul loathed my ordinances.</p>
-<p lang="en" data-v="44">And yet not even thus, while they were in the land of their enemies, did I overlook them, nor did I loathe them so as to consume them, to break my covenant made with them; for I am the Lord their God.</p>
-<p lang="en" data-v="45">And I will remember their former covenant, when I brought them out of the land of Egypt, out of the house of bondage before the nations, to be their God; I am the Lord.</p>
-<p lang="en" data-v="46">These are my judgments and my ordinances, and the law which the Lord gave between himself and the children of Israel, in the mount Sina, by the hand of Moses.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-53.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-53.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-52.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-54.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 53</h1><p class="pl-eenv"><a class="lzbtn" href="dag-53-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;1-korintiers-10&quot;, &quot;1 Korintiërs 10&quot;], [&quot;leviticus-25&quot;, &quot;Leviticus 25&quot;], [&quot;leviticus-26&quot;, &quot;Leviticus 26&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-liefde.html">Lied van de liefde (1 Korintiërs 13:4–13)</a> (Engels)</li>
 <li><a href="../../en/psalms/cant-ioudith.html">Lied van Ioudíth (Ioudíth 16:2–17)</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-52.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-54.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

@@ -1,183 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 291</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-290.html">‹ Previous day</a><a href="day-292.html">Next day ›</a><a href="day-291-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 291</h1>
-<section>
-<h2><a href="../handelingen-3.html">Acts 3</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now Peter and John went up together into the temple at the hour of prayer, being the ninth hour.</p>
-<p lang="en" data-v="2">And a certain man lame from his mother’s womb was carried, whom they laid daily at the gate of the temple which is called Beautiful, to ask alms of them that entered into the temple;</p>
-<p lang="en" data-v="3">Who seeing Peter and John about to go into the temple asked an alms.</p>
-<p lang="en" data-v="4">And Peter, fastening his eyes upon him with John, said, Look on us.</p>
-<p lang="en" data-v="5">And he gave heed unto them, expecting to receive something of them.</p>
-<p lang="en" data-v="6">Then Peter said, Silver and gold have I none; but such as I have give I thee: In the name of Jesus Christ of Nazareth rise up and walk.</p>
-<p lang="en" data-v="7">And he took him by the right hand, and lifted him up: and immediately his feet and ankle bones received strength.</p>
-<p lang="en" data-v="8">And he leaping up stood, and walked, and entered with them into the temple, walking, and leaping, and praising God.</p>
-<p lang="en" data-v="9">And all the people saw him walking and praising God:</p>
-<p lang="en" data-v="10">And they knew that it was he which sat for alms at the Beautiful gate of the temple: and they were filled with wonder and amazement at that which had happened unto him.</p>
-<p lang="en" data-v="11">And as the lame man which was healed held Peter and John, all the people ran together unto them in the porch that is called Solomon’s, greatly wondering.</p>
-<p lang="en" data-v="12">And when Peter saw it, he answered unto the people, Ye men of Israel, why marvel ye at this? or why look ye so earnestly on us, as though by our own power or holiness we had made this man to walk?</p>
-<p lang="en" data-v="13">The God of Abraham, and of Isaac, and of Jacob, the God of our fathers, hath glorified his Son Jesus; whom ye delivered up, and denied him in the presence of Pilate, when he was determined to let him go.</p>
-<p lang="en" data-v="14">But ye denied the Holy One and the Just, and desired a murderer to be granted unto you;</p>
-<p lang="en" data-v="15">And killed the Prince of life, whom God hath raised from the dead; whereof we are witnesses.</p>
-<p lang="en" data-v="16">And his name through faith in his name hath made this man strong, whom ye see and know: yea, the faith which is by him hath given him this perfect soundness in the presence of you all.</p>
-<p lang="en" data-v="17">And now, brethren, I wot that through ignorance ye did it, as did also your rulers.</p>
-<p lang="en" data-v="18">But those things, which God before had shewed by the mouth of all his prophets, that Christ should suffer, he hath so fulfilled.</p>
-<p lang="en" data-v="19">Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;</p>
-<p lang="en" data-v="20">And he shall send Jesus Christ, which before was preached unto you:</p>
-<p lang="en" data-v="21">Whom the heaven must receive until the times of restitution of all things, which God hath spoken by the mouth of all his holy prophets since the world began.</p>
-<p lang="en" data-v="22">For Moses truly said unto the fathers, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear in all things whatsoever he shall say unto you.</p>
-<p lang="en" data-v="23">And it shall come to pass, that every soul, which will not hear that prophet, shall be destroyed from among the people.</p>
-<p lang="en" data-v="24">Yea, and all the prophets from Samuel and those that follow after, as many as have spoken, have likewise foretold of these days.</p>
-<p lang="en" data-v="25">Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.</p>
-<p lang="en" data-v="26">Unto you first God, having raised up his Son Jesus, sent him to bless you, in turning away every one of you from his iniquities.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-16.html">1 Chronicles 16</a></h2>
-<div class="al">
-<p lang="en" data-v="1">So they brought in the ark of God, and set it in the midst of the tabernacle which David pitched for it; and they offered whole-burnt-offerings and peace-offerings before God.</p>
-<p lang="en" data-v="2">And David finished offering up whole-burnt-offerings and peace-offerings, and blessed the people in the name of the Lord.</p>
-<p lang="en" data-v="3">And he divided to every man of Israel (both men and women), to every man one baker&#x27;s loaf, and a cake.</p>
-<p lang="en" data-v="4">And he appointed before the ark of the covenant of the Lord, Levites to minister and lift up the voice, and to give thanks and praise the Lord God of Israel:</p>
-<p lang="en" data-v="5">Asaph was the chief, and next to him Zacharias, Jeiel, Semiramoth, and Jeiel, Mattathias, Eliab, and Banæas, and Abdedom: and Jeiel sounding with musical instruments, lutes and harps, and Asaph with cymbals:</p>
-<p lang="en" data-v="6">and Banæas and Oziel the priests sounding continually with trumpets before the ark of the covenant of God in that day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Then David first gave orders to praise the Lord by the hand of Asaph and his brethren.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Song. Give thanks to the Lord, call upon him by his name, make known his designs among the people.</p>
-<p lang="en" data-v="9">Sing songs to him, and sing hymns to him, relate to all people his wonderful deeds, which the Lord has wrought.</p>
-<p lang="en" data-v="10">Praise his holy name, the heart that seeks his pleasure shall rejoice.</p>
-<p lang="en" data-v="11">Seek the Lord and be strong, seek his face continually.</p>
-<p lang="en" data-v="12">Remember his wonderful works which he has wrought, his wonders, and the judgments of his mouth;</p>
-<p lang="en" data-v="13">ye seed of Israel his servants, ye seed of Jacob his chosen ones.</p>
-<p lang="en" data-v="14">He is the Lord our God; his judgments are in all the earth.</p>
-<p lang="en" data-v="15">Let us remember his covenant for ever, his word which he commanded to a thousand generations,</p>
-<p lang="en" data-v="16">which he covenanted with Abraham, and his oath sworn to Isaac.</p>
-<p lang="en" data-v="17">He confirmed it to Jacob for an ordinance, to Israel as an everlasting covenant,</p>
-<p lang="en" data-v="18">saying, To thee will I give the land of Chanaan, the line of your inheritance:</p>
-<p lang="en" data-v="19">when they were few in number, when they were but little, and dwelt as strangers in it;</p>
-<p lang="en" data-v="20">and went from nation to nation, and from one kingdom to another people.</p>
-<p lang="en" data-v="21">He suffered not a man to oppress them, and he reproved kings for their sakes,</p>
-<p lang="en" data-v="22">saying, Touch not my anointed ones, and deal not wrongfully with my prophets.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Sing ye to the Lord, all the earth; proclaim his salvation from day to day.</p>
-<p lang="en" data-v="23a">Declare among the nations his glory, his wondrous deeds among all peoples.</p>
-<p lang="en" data-v="25">For the Lord is great, and greatly to be praised: he is to be feared above all gods.</p>
-<p lang="en" data-v="26">For all the gods of the nations are idols; but our God made the heavens.</p>
-<p lang="en" data-v="27">Glory and praise are in his presence; strength and rejoicing are in his place.</p>
-<p lang="en" data-v="28">Give to the Lord, ye families of the nations, give to the Lord glory and strength.</p>
-<p lang="en" data-v="29">Give to the Lord the glory belonging to his name: take gifts and offer them before him; and worship the Lord in his holy courts.</p>
-<p lang="en" data-v="30">Let the whole earth fear before him; let the earth be established, and not be moved.</p>
-<p lang="en" data-v="31">Let the heavens rejoice, and let the earth exult; and let them say among the nations, The Lord reigns.</p>
-<p lang="en" data-v="32">The sea with its fulness shall resound and the tree of the field, and all things in it.</p>
-<p lang="en" data-v="33">Then shall the trees of the wood rejoice before the Lord, for he is come to judge the earth.</p>
-<p lang="en" data-v="34">Give thanks to the Lord, for it is good, for his mercy is for ever.</p>
-<p lang="en" data-v="35">And say ye, Save us, O God of our salvation, and gather us, and rescue us from among the heathen, that we may praise thy holy name, and glory in thy praises.</p>
-<p lang="en" data-v="36">Blessed be the Lord God of Israel from everlasting and to everlasting: And all the people shall say, Amen. So they praised the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="37">And they left there Asaph and his brethren before the ark of the covenant of the Lord, to minister before the ark continually, according to the service of each day: from day to day.</p>
-<p lang="en" data-v="38">And Abdedom and his brethren were sixty and eight; and Abdedom the son of Idithun, and Osa, were to be door-keepers.</p>
-<p lang="en" data-v="39">And they appointed Sadoc the priest, and his brethren the priests, before the tabernacle of the Lord in the high place in Gabaon,</p>
-<p lang="en" data-v="40">to offer up whole-burnt-offerings to the Lord on the altar of whole-burnt-offerings continually morning and evening, and according to all things written in the law of the Lord, which he commanded the children of Israel by Moses the servant of God.</p>
-<p lang="en" data-v="41">And with him were Æman and Idithun, and the rest chosen out by name to praise the Lord, for his mercy endures for ever.</p>
-<p lang="en" data-v="42">And with them there were trumpets and cymbals to sound aloud, and musical instruments for the songs of God: and the sons of Idithun were at the gate.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">And all the people went every one to his home: and David returned to bless his house.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-17.html">1 Chronicles 17</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass as David dwelt in his house, that David said to Nathan the prophet, Behold, I dwell in a house of cedar, but the ark of the covenant of the Lord is under curtains of skins.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">And Nathan said to David, Do all that is in thy heart; for God is with thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And it came to pass in that night, that the word of the Lord came to Nathan, saying,</p>
-<p lang="en" data-v="4">Go and say to David my servant, Thus said the Lord, Thou shalt not build me a house for me to dwell in it.</p>
-<p lang="en" data-v="5">For I have not dwelt in a house from the day that I brought up Israel until this day, but I have been in a tabernacle and a tent,</p>
-<p lang="en" data-v="6">in all places through which I have gone with all Israel: did I ever speak to any one tribe of Israel whom I commanded to feed my people, saying, Why is it that ye have not built me a house of cedar?</p>
-<p lang="en" data-v="7">And now thus shalt thou say to my servant David, Thus saith the Lord Almighty, I took thee from the sheepfold, from following the flocks, to be a ruler over my people Israel:</p>
-<p lang="en" data-v="8">and I was with thee in all places whither thou wentest, and I destroyed all thine enemies from before thee, and I made for thee a name according to the name of the great ones that are upon the earth.</p>
-<p lang="en" data-v="9">And I will appoint a place for my people Israel, and I will plant him, and he shall dwell by himself, and shall no longer be anxious; and the son of iniquity shall no longer afflict him, as at the beginning,</p>
-<p lang="en" data-v="10">and from the days when I appointed judges over my people Israel. Also I have humbled all thine enemies, and I will increase thee, and the Lord will build thee a house.</p>
-<p lang="en" data-v="11">And it shall come to pass when thy days shall be fulfilled, and thou shalt sleep with thy fathers, that I will raise up thy seed after thee, which shall be of thy bowels, and I will establish his kingdom.</p>
-<p lang="en" data-v="12">He shall build me a house, and I will set up his throne for ever.</p>
-<p lang="en" data-v="13">I will be to him a father, and he shall be to me a son: and my mercy will I not withdraw from him, as I withdrew it from them that were before thee.</p>
-<p lang="en" data-v="14">And I will establish him in my house and in his kingdom for ever; and his throne shall be set up for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">According to all these words, and according to all this vision, so spoke Nathan to David.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And king David came and sat before the Lord, and said, Who am I, O Lord God? and what is my house, that thou hast loved me for ever?</p>
-<p lang="en" data-v="17">And these things were little in thy sight, O God: thou hast also spoken concerning the house of thy servant for a long time to come, and thou hast looked upon me as a man looks upon his fellow, and hast exalted me, O Lord God.</p>
-<p lang="en" data-v="18">What shall David do more toward thee to glorify thee? and thou knowest thy servant.</p>
-<p lang="en" data-v="19">And thou hast wrought all this greatness according to thine heart.</p>
-<p lang="en" data-v="20">O Lord, there is none like thee, and there is no God beside thee, according to all things which we have heard with our ears.</p>
-<p lang="en" data-v="21">Neither is there another nation upon the earth such as thy people Israel, whereas God led him in the way, to redeem a people for himself, to make for himself a great and glorious name, to cast out nations from before thy people, whom thou redeemedst out of Egypt.</p>
-<p lang="en" data-v="22">And thou hast appointed thy people Israel as a people to thyself for ever; and thou, Lord, didst become a God to them.</p>
-<p lang="en" data-v="23">And now, Lord, let the word which thou spokest to thy servant, and concerning his house, be confirmed for ever, and do thou as thou hast spoken.</p>
-<p lang="en" data-v="24">And let thy name be established and magnified for ever, men saying, Lord, Lord, Almighty God of Israel: and let the house of thy servant David be established before thee.</p>
-<p lang="en" data-v="25">For thou, O Lord my God, hast revealed to the ear of thy servant that thou wilt build him a house; therefore thy servant has found a willingness to pray before thee.</p>
-<p lang="en" data-v="26">And now, Lord, thou thyself art God, and thou hast spoken these good things concerning thy servant.</p>
-<p lang="en" data-v="27">And now thou hast begun to bless the house of thy servant, so that it should continue for ever before thee: for thou, Lord, hast blessed it, and do thou bless it for ever.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-18.html">1 Chronicles 18</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass afterwards, that David smote the Philistines, and routed them, and took Geth and its villages out of the hand of the Philistines.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">And he smote Moab; and the Moabites became servants to David, and tributaries.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And David smote Adraazar king of Suba of Emath, as he was going to establish power toward the river Euphrates.</p>
-<p lang="en" data-v="4">And David took of them a thousand chariots, and seven thousand horsemen, and twenty thousand infantry: and David houghed all the chariot horses, but there were reserved of them a hundred chariots.</p>
-<p lang="en" data-v="5">And the Syrian came from Damascus to help Adraazar king of Suba; and David smote of the Syrian army twenty and two thousand men.</p>
-<p lang="en" data-v="6">And David put a garrison in Syria near Damascus; and they became tributary servants to David: and the Lord delivered David wherever he went.</p>
-<p lang="en" data-v="7">And David took the golden collars that were on the servants of Adraazar, and brought them to Jerusalem.</p>
-<p lang="en" data-v="8">And David took out of Matabeth, and out of the chief cities of Adraazar very much brass: of this Solomon made the brazen sea, and the pillars, and the brazen vessels.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And Thoa king of Emath heard that David had smitten the whole force of Adraazar king of Suba.</p>
-<p lang="en" data-v="10">And he sent Aduram his son to king David to ask how he was, and to congratulate him because he had fought against Adraazar, and smitten him; for Thoa was the enemy of Adraazar.</p>
-<p lang="en" data-v="11">And all the golden and silver and brazen vessels, even these king David consecrated to the Lord, with the silver and the gold which he took from all the nations; from Idumæa, and Moab, and from the children of Ammon, and from the Philistines, and from Amalec.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And Abesa son of Saruia smote the Idumeans in the valley of Salt, eighteen thousand.</p>
-<p lang="en" data-v="13">And he put garrisons in the valley; and all the Idumæans became David&#x27;s servants: and the Lord delivered David wherever he went.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">So David reigned over all Israel; and he executed judgment and justice to all his people.</p>
-<p lang="en" data-v="15">And Joab the son of Saruia was over the army, and Josaphat the son of Achilud was recorder.</p>
-<p lang="en" data-v="16">And Sadoc son of Achitob, and Achimelech son of Abiathar, were the priests; and Susa was the scribe;</p>
-<p lang="en" data-v="17">and Banæas the son of Jodae was over the Cherethite and the Phelethite, and the sons of David were the chief deputies of the king.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-291.html" hreflang="nl" lang="nl">NL</a><a href="day-291.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-290.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-292.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 291</h1><p class="pl-eenv"><a class="lzbtn" href="day-291-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-3&quot;, &quot;Acts 3&quot;], [&quot;1-kronieken-16&quot;, &quot;1 Chronicles 16&quot;], [&quot;1-kronieken-17&quot;, &quot;1 Chronicles 17&quot;], [&quot;1-kronieken-18&quot;, &quot;1 Chronicles 18&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/psalm82.html">Psalm 82</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-290.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-292.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

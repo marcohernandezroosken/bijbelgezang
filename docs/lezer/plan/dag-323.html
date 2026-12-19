@@ -1,157 +1,52 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 323</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-322.html">‹ Vorige dag</a><a href="dag-324.html">Volgende dag ›</a><a href="dag-323-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 323</h1>
-<section>
-<h2><a href="../hebreeen-3.html">Hebreeën 3</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;</p>
-<p lang="en" data-v="2">Who was faithful to him that appointed him, as also Moses was faithful in all his house.</p>
-<p lang="en" data-v="3">For this man was counted worthy of more glory than Moses, inasmuch as he who hath builded the house hath more honour than the house.</p>
-<p lang="en" data-v="4">For every house is builded by some man; but he that built all things is God.</p>
-<p lang="en" data-v="5">And Moses verily was faithful in all his house, as a servant, for a testimony of those things which were to be spoken after;</p>
-<p lang="en" data-v="6">But Christ as a son over his own house; whose house are we, if we hold fast the confidence and the rejoicing of the hope firm unto the end.</p>
-<p lang="en" data-v="7">Wherefore (as the Holy Ghost saith, To day if ye will hear his voice,</p>
-<p lang="en" data-v="8">Harden not your hearts, as in the provocation, in the day of temptation in the wilderness:</p>
-<p lang="en" data-v="9">When your fathers tempted me, proved me, and saw my works forty years.</p>
-<p lang="en" data-v="10">Wherefore I was grieved with that generation, and said, They do alway err in their heart; and they have not known my ways.</p>
-<p lang="en" data-v="11">So I sware in my wrath, They shall not enter into my rest.)</p>
-<p lang="en" data-v="12">Take heed, brethren, lest there be in any of you an evil heart of unbelief, in departing from the living God.</p>
-<p lang="en" data-v="13">But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.</p>
-<p lang="en" data-v="14">For we are made partakers of Christ, if we hold the beginning of our confidence stedfast unto the end;</p>
-<p lang="en" data-v="15">While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation.</p>
-<p lang="en" data-v="16">For some, when they had heard, did provoke: howbeit not all that came out of Egypt by Moses.</p>
-<p lang="en" data-v="17">But with whom was he grieved forty years? was it not with them that had sinned, whose carcases fell in the wilderness?</p>
-<p lang="en" data-v="18">And to whom sware he that they should not enter into his rest, but to them that believed not?</p>
-<p lang="en" data-v="19">So we see that they could not enter in because of unbelief.</p>
-</div>
-</section>
-<section>
-<h2><a href="../hebreeen-4.html">Hebreeën 4</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Let us therefore fear, lest, a promise being left us of entering into his rest, any of you should seem to come short of it.</p>
-<p lang="en" data-v="2">For unto us was the gospel preached, as well as unto them: but the word preached did not profit them, not being mixed with faith in them that heard it.</p>
-<p lang="en" data-v="3">For we which have believed do enter into rest, as he said, As I have sworn in my wrath, if they shall enter into my rest: although the works were finished from the foundation of the world.</p>
-<p lang="en" data-v="4">For he spake in a certain place of the seventh day on this wise, And God did rest the seventh day from all his works.</p>
-<p lang="en" data-v="5">And in this place again, If they shall enter into my rest.</p>
-<p lang="en" data-v="6">Seeing therefore it remaineth that some must enter therein, and they to whom it was first preached entered not in because of unbelief:</p>
-<p lang="en" data-v="7">Again, he limiteth a certain day, saying in David, To day, after so long a time; as it is said, To day if ye will hear his voice, harden not your hearts.</p>
-<p lang="en" data-v="8">For if Jesus had given them rest, then would he not afterward have spoken of another day.</p>
-<p lang="en" data-v="9">There remaineth therefore a rest to the people of God.</p>
-<p lang="en" data-v="10">For he that is entered into his rest, he also hath ceased from his own works, as God did from his.</p>
-<p lang="en" data-v="11">Let us labour therefore to enter into that rest, lest any man fall after the same example of unbelief.</p>
-<p lang="en" data-v="12">For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.</p>
-<p lang="en" data-v="13">Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom we have to do.</p>
-<p lang="en" data-v="14">Seeing then that we have a great high priest, that is passed into the heavens, Jesus the Son of God, let us hold fast our profession.</p>
-<p lang="en" data-v="15">For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.</p>
-<p lang="en" data-v="16">Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-esdras-3.html">2 Ésdras (Ésdras en Neemías) 3</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the seventh month came on, and the children of Israel were in their cities, and the people assembled as one man at Jerusalem.</p>
-<p lang="en" data-v="2">Then stood up Jesus the son of Josedec, and his brethren the priests, and Zorobabel the son of Salathiel, and his brethren, and they built the altar of the God of Israel, to offer upon it whole-burnt-offerings, according to the things that were written in the law of Moses the man of God.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And they set up the altar on its place, for there was a terror upon them because of the people of the lands: and the whole-burnt-offering was offered up upon it to the Lord morning and evening.</p>
-<p lang="en" data-v="4">And they kept the feast of tabernacles, according to that which was written, and offered whole-burnt-offerings daily in number according to the ordinance, the exact daily rate.</p>
-<p lang="en" data-v="5">And after this the perpetual whole-burnt-offering, and offering for the season of new moon, and for all the hallowed feasts to the Lord, and for every one that offered a free-will-offering to the Lord.</p>
-<p lang="en" data-v="6">On the first day of the seventh month they began to offer whole-burnt-offerings to the Lord: but the foundation of the house of the Lord was not laid.</p>
-<p lang="en" data-v="7">And they gave money to the stone-hewers and carpenters, and meat and drink, and oil, to the Sidonians, and Tyrians, to bring cedar trees from Libanus to the sea of Joppa, according to the grant of Cyrus king of the Persians to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And in the second year of their coming to the house of God in Jerusalem, in the second month, began Zorobabel the son of Salathiel, and Jesus the son of Josedec, and the rest of their brethren the priests and the Levites, and all who came from the captivity to Jerusalem, and they appointed the Levites, from twenty years old and upward, over the workmen in the house of the Lord.</p>
-<p lang="en" data-v="9">And Jesus and his sons and his brethren stood, Cadmiel and his sons the sons of Juda, over them that wrought the works in the house of God: the sons of Enadad, their sons and their brethren the Levites.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And they laid a foundation for building the house of the Lord: and the priests in their robes stood with trumpets and the Levites the sons of Asaph with cymbals, to praise the Lord, according to the order of David king of Israel.</p>
-<p lang="en" data-v="11">And they answered each other with praise and thanksgiving to the Lord, saying, For it is good, for his mercy to Israel endures for ever. And all the people shouted with a loud voice to praise the Lord at the laying the foundation of the house of the Lord.</p>
-<p lang="en" data-v="12">But many of the priests and the Levites, and the elder men, heads of families, who had seen the former house on its foundation, and who saw this house with their eyes, wept with a loud voice: but the multitude shouted with joy to raise a song.</p>
-<p lang="en" data-v="13">And the people did not distinguish the voice of the glad shout from the voice of the weeping of the people: for the people shouted with a loud voice, and the voice was heard even from afar off.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-esdras-4.html">2 Ésdras (Ésdras en Neemías) 4</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And they that afflicted Juda and Benjamin heard, that the children of the captivity were building a house to the Lord God of Israel.</p>
-<p lang="en" data-v="2">And they drew near to Zorobabel, and to the heads of families, and said to them, We will build with you; for as ye do, we seek to serve our God, and we do sacrifice to him from the days of Asaradan king of Assur, who brought us hither.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">Then Zorobabel, and Jesus and the rest of the heads of the families of Israel said to them, It is not for us and you to build a house to our God, for we ourselves will build together to the Lord our God, as Cyrus the king of the Persians commanded us.</p>
-<p lang="en" data-v="4">And the people of the land weakened the hands of the people of Juda, and hindered them in building,</p>
-<p lang="en" data-v="5">and continued hiring persons against them, plotting to frustrate their counsel, all the days of Cyrus king of the Persians, and until the reign of Darius king of the Persians.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And in the reign of Assuerus, even in the beginning of his reign, they wrote a letter against the inhabitants of Juda and Jerusalem.</p>
-<p lang="en" data-v="7">And in the days of Arthasastha, Tabeel wrote peaceably to Mithradates and to the rest of his fellow-servants: the tribute-gatherer wrote to Arthasastha king of the Persians a writing in the Syrian tongue, and the same interpreted.</p>
-<p lang="en" data-v="8">Reum the chancellor, and Sampsa the scribe wrote an epistle against Jerusalem to king Arthasastha, saying,</p>
-<p lang="en" data-v="9">Thus has judged Reum the chancellor, and Sampsa the scribe, and the rest of our fellow-servants, the Dinæans, the Apharsathachæans, the Tarphalæans, the Apharsæans, the Archyæans, the Babylonians, the Susanachæans, Davæans,</p>
-<p lang="en" data-v="10">and the rest of the nations whom the great and noble Assenaphar removed, and settled them in the cities of Somoron, and the rest of them beyond the river.</p>
-<p lang="en" data-v="11">This is the purport of the letter, which they sent to him: Thy servants the men beyond the river to king Arthasastha.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">Be it known to the king, that the Jews who came up from thee to us have come to Jerusalem the rebellious and wicked city, which they are building, and its walls are set in order, and they have established the foundations of it.</p>
-<p lang="en" data-v="13">Now then be it known to the king, that if that city be built up, and its walls completed, thou shalt have no tribute, neither will they pay anything, and this injures kings.</p>
-<p lang="en" data-v="14">And it is not lawful for us to see the dishonour of the king: therefore have we sent and made known the matter to the king;</p>
-<p lang="en" data-v="15">that examination may be made in thy fathers&#x27; book of record; and thou shalt find, and thou shalt know that that city is rebellious, and does harm to kings and countries, and there are in the midst of it from very old time refuges for runaway slaves: therefore this city has been made desolate.</p>
-<p lang="en" data-v="16">We therefore declare to the king, that, if that city be built, and its walls be set up, thou shalt not have peace.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Then the king sent to Reum the chancellor, and Sampsa the scribe, and the rest of their fellow-servants who dwelt in Samaria, and the rest beyond the river, saying, Peace; and he says,</p>
-<p lang="en" data-v="18">The tribute-gatherer whom ye sent to us, has been called before me.</p>
-<p lang="en" data-v="19">And a decree has been made by me, and we have examined, and found that that city of old time exalts itself against kings, and that rebellions and desertions take place within it.</p>
-<p lang="en" data-v="20">And there were powerful kings in Jerusalem, and they ruled over all the country beyond the river, and abundant revenues and tribute were given to them.</p>
-<p lang="en" data-v="21">Now therefore make a decree to stop the work of those men, and that city shall no more be built.</p>
-<p lang="en" data-v="22">See that ye be careful of the decree, not to be remiss concerning this matter, lest at any time destruction should abound to the harm of kings.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Then the tribute-gatherer of king Arthasastha read the letter before Reum the chancellor, and Sampsa the scribe, and his fellow-servants: and they went in haste to Jerusalem and through Juda, and caused them to cease with horses and an armed force.</p>
-<p lang="en" data-v="24">Then ceased the work of the house of God in Jerusalem, and it was at a stand until the second year of the reign of Darius king of the Persians.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-esdras-5.html">2 Ésdras (Ésdras en Neemías) 5</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And Aggæus the prophet, and Zacharias the son of Addo, prophesied a prophecy to the Jews in Juda and Jerusalem in the name of the God of Israel, even to them.</p>
-<p lang="en" data-v="2">Then rose up Zorobabel the son of Salathiel, and Jesus the son of Josedec, and began to build the house of God that was in Jerusalem: and with them were the prophets of God assisting them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">At the same time came there upon them Thanthanai, the governor on this side the river, and Satharbuzanai, and their fellow-servants, and spoke thus to them, Who has ordained a decree for you to build this house, and to provide this preparation?</p>
-<p lang="en" data-v="4">Then they spoke thus to them, What are the names of the men that build this city?</p>
-<p lang="en" data-v="5">But the eyes of God were upon the captivity of Juda, and they did not cause them to cease till the decree was brought to Darius; and then was sent by the tribute-gatherer concerning this</p>
-<p lang="en" data-v="6">the copy of a letter, which Thanthanai, the governor of the part on this side the river, and Satharbuzanai, and their fellow-servants the Apharsachæans who were on this side of the river, sent to king Darius.</p>
-<p lang="en" data-v="7">They sent an account to him, and thus it was written in it: All peace to king Darius.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Be it known to the king, that we went into the land of Judea, to the house of the great God; and it is building with choice stones, and they are laying timbers in the walls, and that work is prospering, and goes on favourably in their hands.</p>
-<p lang="en" data-v="9">Then we asked those elders, and thus we said to them, Who gave you the order to build this house, and to provide this preparation?</p>
-<p lang="en" data-v="10">And we asked them their names, in order to declare them to thee, so as to write to thee the names of their leading men.</p>
-<p lang="en" data-v="11">And they answered us thus, saying, We are the servants of the God of heaven and earth, and we are building the house which had been built many years before this, and a great king of Israel built it, and established it for them.</p>
-<p lang="en" data-v="12">But after that our fathers provoked the God of heaven, he gave them into the hands of Nabuchodonosor the Chaldean, king of Babylon, and he destroyed this house, and carried the people captive to Babylon.</p>
-<p lang="en" data-v="13">And in the first year of king Cyrus, Cyrus the king made a decree that this house of God should be built.</p>
-<p lang="en" data-v="14">And the gold and silver vessels of the house of God, which Nabuchodonosor brought out from the house that was in Jerusalem, and carried them into the temple of the king, them did king Cyrus bring out from the temple of the king, and gave them to Sabanasar the treasurer, who was over the treasure;</p>
-<p lang="en" data-v="15">and said to him, Take all the vessels, and go, put them in the house that is in Jerusalem in their place.</p>
-<p lang="en" data-v="16">Then that Sabanazar came, and laid the foundations of the house of God in Jerusalem: and from that time even until now it has been building, and has not been finished.</p>
-<p lang="en" data-v="17">And now, if it seem good to the king, let search be made in the treasure-house of the king at Babylon, that thou mayest know if it be that a decree was made by king Cyrus to build that house of God that was in Jerusalem, and let the king send to us when he has learnt concerning this matter.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-323.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-323.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-322.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-324.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 323</h1><p class="pl-eenv"><a class="lzbtn" href="dag-323-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;hebreeen-3&quot;, &quot;Hebreeën 3&quot;], [&quot;hebreeen-4&quot;, &quot;Hebreeën 4&quot;], [&quot;2-esdras-3&quot;, &quot;2 Ésdras (Ésdras en Neemías) 3&quot;], [&quot;2-esdras-4&quot;, &quot;2 Ésdras (Ésdras en Neemías) 4&quot;], [&quot;2-esdras-5&quot;, &quot;2 Ésdras (Ésdras en Neemías) 5&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-liefde.html">Lied van de liefde (1 Korintiërs 13:4–13)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm111.html">Psalm 111</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm112.html">Psalm 112</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-322.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-324.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

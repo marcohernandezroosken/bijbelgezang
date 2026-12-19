@@ -1,203 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 228</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-227.html">‹ Previous day</a><a href="day-229.html">Next day ›</a><a href="day-228-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 228</h1>
-<section>
-<h2><a href="../marcus-13.html">Márkos 13</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And as he went out of the temple, one of his disciples saith unto him, Master, see what manner of stones and what buildings are here!</p>
-<p lang="en" data-v="2">And Jesus answering said unto him, Seest thou these great buildings? there shall not be left one stone upon another, that shall not be thrown down.</p>
-<p lang="en" data-v="3">And as he sat upon the mount of Olives over against the temple, Peter and James and John and Andrew asked him privately,</p>
-<p lang="en" data-v="4">Tell us, when shall these things be? and what shall be the sign when all these things shall be fulfilled?</p>
-<p lang="en" data-v="5">And Jesus answering them began to say, Take heed lest any man deceive you:</p>
-<p lang="en" data-v="6">For many shall come in my name, saying, I am Christ; and shall deceive many.</p>
-<p lang="en" data-v="7">And when ye shall hear of wars and rumours of wars, be ye not troubled: for such things must needs be; but the end shall not be yet.</p>
-<p lang="en" data-v="8">For nation shall rise against nation, and kingdom against kingdom: and there shall be earthquakes in divers places, and there shall be famines and troubles: these are the beginnings of sorrows.</p>
-<p lang="en" data-v="9">But take heed to yourselves: for they shall deliver you up to councils; and in the synagogues ye shall be beaten: and ye shall be brought before rulers and kings for my sake, for a testimony against them.</p>
-<p lang="en" data-v="10">And the gospel must first be published among all nations.</p>
-<p lang="en" data-v="11">But when they shall lead you, and deliver you up, take no thought beforehand what ye shall speak, neither do ye premeditate: but whatsoever shall be given you in that hour, that speak ye: for it is not ye that speak, but the Holy Ghost.</p>
-<p lang="en" data-v="12">Now the brother shall betray the brother to death, and the father the son; and children shall rise up against their parents, and shall cause them to be put to death.</p>
-<p lang="en" data-v="13">And ye shall be hated of all men for my name’s sake: but he that shall endure unto the end, the same shall be saved.</p>
-<p lang="en" data-v="14">But when ye shall see the abomination of desolation, spoken of by Daniel the prophet, standing where it ought not, (let him that readeth understand,) then let them that be in Judaea flee to the mountains:</p>
-<p lang="en" data-v="15">And let him that is on the housetop not go down into the house, neither enter therein, to take any thing out of his house:</p>
-<p lang="en" data-v="16">And let him that is in the field not turn back again for to take up his garment.</p>
-<p lang="en" data-v="17">But woe to them that are with child, and to them that give suck in those days!</p>
-<p lang="en" data-v="18">And pray ye that your flight be not in the winter.</p>
-<p lang="en" data-v="19">For in those days shall be affliction, such as was not from the beginning of the creation which God created unto this time, neither shall be.</p>
-<p lang="en" data-v="20">And except that the Lord had shortened those days, no flesh should be saved: but for the elect’s sake, whom he hath chosen, he hath shortened the days.</p>
-<p lang="en" data-v="21">And then if any man shall say to you, Lo, here is Christ; or, lo, he is there; believe him not:</p>
-<p lang="en" data-v="22">For false Christs and false prophets shall rise, and shall shew signs and wonders, to seduce, if it were possible, even the elect.</p>
-<p lang="en" data-v="23">But take ye heed: behold, I have foretold you all things.</p>
-<p lang="en" data-v="24">But in those days, after that tribulation, the sun shall be darkened, and the moon shall not give her light,</p>
-<p lang="en" data-v="25">And the stars of heaven shall fall, and the powers that are in heaven shall be shaken.</p>
-<p lang="en" data-v="26">And then shall they see the Son of man coming in the clouds with great power and glory.</p>
-<p lang="en" data-v="27">And then shall he send his angels, and shall gather together his elect from the four winds, from the uttermost part of the earth to the uttermost part of heaven.</p>
-<p lang="en" data-v="28">Now learn a parable of the fig tree; When her branch is yet tender, and putteth forth leaves, ye know that summer is near:</p>
-<p lang="en" data-v="29">So ye in like manner, when ye shall see these things come to pass, know that it is nigh, even at the doors.</p>
-<p lang="en" data-v="30">Verily I say unto you, that this generation shall not pass, till all these things be done.</p>
-<p lang="en" data-v="31">Heaven and earth shall pass away: but my words shall not pass away.</p>
-<p lang="en" data-v="32">But of that day and that hour knoweth no man, no, not the angels which are in heaven, neither the Son, but the Father.</p>
-<p lang="en" data-v="33">Take ye heed, watch and pray: for ye know not when the time is.</p>
-<p lang="en" data-v="34">For the Son of man is as a man taking a far journey, who left his house, and gave authority to his servants, and to every man his work, and commanded the porter to watch.</p>
-<p lang="en" data-v="35">Watch ye therefore: for ye know not when the master of the house cometh, at even, or at midnight, or at the cockcrowing, or in the morning:</p>
-<p lang="en" data-v="36">Lest coming suddenly he find you sleeping.</p>
-<p lang="en" data-v="37">And what I say unto you I say unto all, Watch.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-63.html">Esaḯas 63</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Who is this that is come from Edom, with red garments from Bosor? thus fair in his apparel, with mighty strength? I speak of righteousness and saving judgment.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Wherefore are thy garments red, and thy raiment as if fresh from a trodden wine-press?</p>
-<p lang="en" data-v="3">I am full of trodden grape, and of the nations there is not a man with me; and I trampled them in my fury, and dashed them to pieces as earth, and brought down their blood to the earth.</p>
-<p lang="en" data-v="4">For the day of recompence has come upon them, and the year of redemption is at hand.</p>
-<p lang="en" data-v="5">And I looked, and there was no helper; and I observed, and none upheld: therefore my arm delivered them, and mine anger drew nigh.</p>
-<p lang="en" data-v="6">And I trampled them in mine anger, and brought down their blood to the earth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">I remembered the mercy of the Lord, the praises of the Lord in all things wherein he recompenses us. The Lord is a good judge to the house of Israel; he deals with us according to his mercy, and according to the abundance of his righteousness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And he said, Is it not my people? the children surely will not be rebellious: and he became to them deliverance</p>
-<p lang="en" data-v="9">out of all their affliction: not an ambassador, nor a messenger, but himself saved them, because he loved them and spared them: he himself redeemed them, and took them up, and lifted them up all the days of old.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">But they disobeyed, and provoked his Holy Spirit: so he turned to be an enemy, he himself contended against them.</p>
-<p lang="en" data-v="11">Then he remembered the ancient days, saying, Where is he that brought up from the sea the shepherd of the sheep? where is he that put his Holy Spirit in them?</p>
-<p lang="en" data-v="12">who led Moses with his right hand, the arm of his glory? he forced the water to separate from before him, to make himself an everlasting name.</p>
-<p lang="en" data-v="13">He led them through the deep, as a horse through the wilderness, and they fainted not,</p>
-<p lang="en" data-v="14">and as cattle through a plain: the Spirit came down from the Lord, and guided them: thus thou leddest thy people, to make thyself a glorious name.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Turn from heaven, and look from thy holy habitation and from thy glory: where is thy zeal and thy strength? where is the abundance of thy mercy and of thy compassions, that thou hast withholden thyself from us?</p>
-<p lang="en" data-v="16">For thou art our Father; for though Abraham knew us not, and Israel did not acknowledge us, yet do thou, O Lord, our Father, deliver us: thy name has been upon us from the beginning.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Why hast thou caused us to err, O Lord, from thy way? and hast hardened our hearts, that we should not fear thee? Return for thy servants&#x27; sake, for the sake of the tribes of thine inheritance,</p>
-<p lang="en" data-v="18">that we may inherit a small part of thy holy mountain.</p>
-<p lang="en" data-v="19">We are become as at the beginning, when thou didst not rule over us, and thy name was not called upon us. If thou wouldest open the heaven, trembling will take hold upon the mountains from thee, and they shall melt,</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-64.html">Esaḯas 64</a></h2>
-<div class="al">
-<p lang="en" data-v="1">as wax melts before the fire; and fire shall burn up the enemies, and thy name shall be manifest among the adversaries: at thy presence the nations shall be troubled,</p>
-<p lang="en" data-v="2">whenever thou shalt work gloriously; trembling from thee shall take hold upon the mountains.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">From of old we have not heard, neither have our eyes seen a God beside thee, and thy works which thou wilt perform to them that wait for mercy.</p>
-<p lang="en" data-v="4">For these blessings shall happen to them that work righteousness, and they shall remember thy ways: behold, thou wast angry and we have sinned; therefore we have erred,</p>
-<p lang="en" data-v="5">and we are all become as unclean, and all our righteousness as a filthy rag: and we have fallen as leaves because of our iniquities; thus the wind shall carry us away.</p>
-<p lang="en" data-v="6">And there is none that calls upon thy name, or that remembers to take hold on thee: for thou hast turned thy face away from us, and hast delivered us up because of our sins.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And now, O Lord, thou art our Father, and we are clay, all of us the work of thine hands.</p>
-<p lang="en" data-v="8">Be not very wroth with us, and remember not our sins for ever; but now look on us, for we are all thy people.</p>
-<p lang="en" data-v="9">The city of thy holiness has become desolate, Sion has become as a wilderness, Jerusalem a curse.</p>
-<p lang="en" data-v="10">The house, our sanctuary, and the glory which our fathers blessed, has been burnt with fire: and all our glorious things have gone to ruin.</p>
-<p lang="en" data-v="11">And for all these things thou, O Lord, hast withholden thyself, and been silent, and hast brought us very low.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-65.html">Esaḯas 65</a></h2>
-<div class="al">
-<p lang="en" data-v="1">I became manifest to them that asked not for me; I was found of them that sought me not: I said, Behold, I am here, to a nation, who called not on my name.</p>
-<p lang="en" data-v="2">I have stretched forth my hands all day to a disobedient and gainsaying people, to them that walked in a way that was not good, but after their sins.</p>
-<p lang="en" data-v="3">This is the people that provokes me continually in my presence; they offer sacrifices in gardens, and burn incense on bricks to devils, which exist not.</p>
-<p lang="en" data-v="4">They lie down to sleep in the tombs and in the caves for the sake of dreams, even they that eat swine&#x27;s flesh, and the broth of their sacrifices: all their vessels are defiled:</p>
-<p lang="en" data-v="5">who say, Depart from me, draw not nigh to me, for I am pure. This is the smoke of my wrath, a fire burns with it continually.</p>
-<p lang="en" data-v="6">Behold, it is written before me: I will not be silent until I have recompensed into their bosom,</p>
-<p lang="en" data-v="7">their sins and the sins of their fathers, saith the Lord, who have burnt incense on the mountains, and reproached me on the hills: I will recompense their works into their bosom.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Thus saith the Lord, As a grape-stone shall be found in the cluster, and they shall say, Destroy it not; for a blessing is in it: so will I do for the sake of him that serves me, for his sake I will not destroy them all.</p>
-<p lang="en" data-v="9">And I will lead forth the seed that came of Jacob and of Juda, and they shall inherit my holy mountain: and mine elect and my servants shall inherit it, and shall dwell there.</p>
-<p lang="en" data-v="10">And there shall be in the forest folds of flocks, and the valley of Achor shall be for a resting-place of herds for my people, who have sought me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">But ye are they that have left me, and forget my holy mountain, and prepare a table for the devil, and fill up the drink-offering to Fortune.</p>
-<p lang="en" data-v="12">I will deliver you up to the sword, ye shall all fall by slaughter: for I called you, and ye hearkened not; I spoke, and ye refused to hear; and ye did evil in my sight, and chose the things wherein I delighted not.</p>
-<p lang="en" data-v="13">Therefore thus saith the Lord, Behold, my servants shall eat, but ye shall hunger: behold, my servants shall drink, but ye shall thirst: behold, my servants shall rejoice, but ye shall be ashamed:</p>
-<p lang="en" data-v="14">behold, my servants shall exult with joy, but ye shall cry for the sorrow of your heart, and shall howl for the vexation of your spirit.</p>
-<p lang="en" data-v="15">For ye shall leave your name for a loathing to my chosen, and the Lord shall destroy you: but my servants shall be called by a new name,</p>
-<p lang="en" data-v="16">which shall be blessed on the earth; for they shall bless the true God: and they that swear upon the earth shall swear by the true God; for they shall forget the former affliction, and it shall not come into their mind.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">For there shall be a new heaven and a new earth: and they shall not at all remember the former, neither shall they at all come into their mind.</p>
-<p lang="en" data-v="18">But they shall find in her joy and exultation; for, behold, I make Jerusalem a rejoicing, and my people a joy.</p>
-<p lang="en" data-v="19">And I will rejoice in Jerusalem, and will be glad in my people: and there shall no more be heard in her the voice of weeping, or the voice of crying.</p>
-<p lang="en" data-v="20">Neither shall there be there any more a child that dies untimely, or an old man who shall not complete his time: for the youth shall be a hundred years old, and the sinner who dies at a hundred years shall also be accursed:</p>
-<p lang="en" data-v="21">and they shall build houses, and themselves shall dwell in them; and they shall plant vineyards, and themselves shall eat the fruit thereof.</p>
-<p lang="en" data-v="22">They shall by no means build, and others inhabit; and they shall by no means plant, and others eat: for as the days of the tree of life shall be the days of my people, they shall long enjoy the fruits of their labours.</p>
-<p lang="en" data-v="23">My chosen shall not toil in vain, neither shall they beget children to be cursed; for they are a seed blessed of God, and their offspring with them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">And it shall come to pass, that before they call, I will hearken to them; while they are yet speaking, I will say, What is it?</p>
-<p lang="en" data-v="25">Then wolves and lambs shall feed together, and the lion shall eat chaff like the ox, and the serpent earth as bread. They shall not injure nor destroy in my holy mountain, saith the Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-66.html">Esaḯas 66</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Thus saith the Lord, Heaven is my throne, and the earth is my footstool: what kind of a house will ye build me? and of what kind is to be the place of my rest?</p>
-<p lang="en" data-v="2">For all these things are mine, saith the Lord: and to whom will I have respect, but to the humble and meek, and the man that trembles at my words?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">But the transgressor that sacrifices a calf to me, is as he that kills a dog; and he that offers fine flour, as one that offers swine&#x27;s blood; he that gives frankincense for a memorial, is as a blasphemer. Yet they have chosen their own ways, and their soul has delighted in their abominations.</p>
-<p lang="en" data-v="4">I also will choose their mockeries, and will recompense their sins upon them; because I called them, and they did not hearken to me; I spoke, and they heard not: and they did evil before me, and chose the things wherein I delighted not.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Hear the words of the Lord, ye that tremble at his word; speak ye, our brethren, to them that hate you and abominate you, that the name of the Lord may be glorified, and may appear their joy; but they shall be ashamed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">A voice of a cry from the city, a voice from the temple, a voice of the Lord rendering recompence to his adversaries.</p>
-<p lang="en" data-v="7">Before she that travailed brought forth, before the travail-pain came on, she escaped it and brought forth a male.</p>
-<p lang="en" data-v="8">Who has heard such a thing? and who has seen after this manner? Has the earth travailed in one day? or has even a nation been born at once, that Sion has travailed, and brought forth her children?</p>
-<p lang="en" data-v="9">But I have raised this expectation, yet thou hast not remembered me, saith the Lord: behold, have not I made the bearing and barren woman? saith thy God.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Rejoice, O Jerusalem, and all ye that love her hold in her a general assembly: rejoice greatly with her, all that now mourn over her:</p>
-<p lang="en" data-v="11">that ye may suck, and be satisfied with the breast of her consolation; that ye may milk out, and delight yourselves with the influx of her glory.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">For thus saith the Lord, Behold, I turn toward them as a river of peace, and as a torrent bringing upon them in a flood the glory of the Gentiles: their children shall be borne upon the shoulders, and comforted on the knees.</p>
-<p lang="en" data-v="13">As if his mother should comfort one, so will I also comfort you; and ye shall be comforted in Jerusalem.</p>
-<p lang="en" data-v="14">And ye shall see, and your heart shall rejoice, and your bones shall thrive like grass: and the hand of the Lord shall be known to them that fear him, and he shall threaten the disobedient.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">For, behold, the Lord will come as fire, and his chariots as a storm, to render his vengeance with wrath, and his rebuke with a flame of fire.</p>
-<p lang="en" data-v="16">For with the fire of the Lord all the earth shall be judged, and all flesh with his sword: many shall be slain by the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">They that sanctify themselves and purify themselves in the gardens, and eat swine&#x27;s flesh in the porches, and the abominations, and the mouse, shall be consumed together, saith the Lord.</p>
-<p lang="en" data-v="18">And I know their works and their imagination. I am going to gather all nations and tongues; and they shall come, and see my glory.</p>
-<p lang="en" data-v="19">And I will leave a sign upon them, and I will send forth them that have escaped of them to the nations, to Tharsis, and Phud, and Lud, and Mosoch, and to Thobel, and to Greece, and to the isles afar off, to those who have not heard my name, nor seen my glory; and they shall declare my glory among the Gentiles.</p>
-<p lang="en" data-v="20">And they shall bring your brethren out of all nations for a gift to the Lord with horses, and chariots, in litters drawn by mules with awnings, to the holy city Jerusalem, said the Lord, as though the children of Israel should bring their sacrifices to me with psalms into the house of the Lord.</p>
-<p lang="en" data-v="21">And I will take of them priests and Levites, saith the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">For as the new heaven and the new earth, which I make, remain before me, saith the Lord, so shall your seed and your name continue.</p>
-<p lang="en" data-v="23">And it shall come to pass from month to month, and from sabbath to sabbath, that all flesh shall come to worship before me in Jerusalem, saith the Lord.</p>
-<p lang="en" data-v="24">And they shall go forth, and see the carcases of the men that have transgressed against me: for their worm shall not die, and their fire shall not be quenched; and they shall be a spectacle to all flesh.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-228.html" hreflang="nl" lang="nl">NL</a><a href="day-228.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-227.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-229.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 228</h1><p class="pl-eenv"><a class="lzbtn" href="day-228-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;marcus-13&quot;, &quot;Márkos 13&quot;], [&quot;jesaja-63&quot;, &quot;Esaḯas 63&quot;], [&quot;jesaja-64&quot;, &quot;Esaḯas 64&quot;], [&quot;jesaja-65&quot;, &quot;Esaḯas 65&quot;], [&quot;jesaja-66&quot;, &quot;Esaḯas 66&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-sumeon.html">Ode of Sumeón (Lóukas 2:29–32)</a></li>
 <li><a href="../../../en/psalms/cant-jerusalem.html">Comfort of Jerusalem (Esaḯas 66:10–14)</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-227.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-229.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

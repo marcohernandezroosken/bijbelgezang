@@ -1,195 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 3</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-2.html">‹ Previous day</a><a href="day-4.html">Next day ›</a><a href="day-3-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 3</h1>
-<section>
-<h2><a href="../jakobus-5.html">Iákobos 5</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Go to now, ye rich men, weep and howl for your miseries that shall come upon you.</p>
-<p lang="en" data-v="2">Your riches are corrupted, and your garments are motheaten.</p>
-<p lang="en" data-v="3">Your gold and silver is cankered; and the rust of them shall be a witness against you, and shall eat your flesh as it were fire. Ye have heaped treasure together for the last days.</p>
-<p lang="en" data-v="4">Behold, the hire of the labourers who have reaped down your fields, which is of you kept back by fraud, crieth: and the cries of them which have reaped are entered into the ears of the Lord of sabaoth.</p>
-<p lang="en" data-v="5">Ye have lived in pleasure on the earth, and been wanton; ye have nourished your hearts, as in a day of slaughter.</p>
-<p lang="en" data-v="6">Ye have condemned and killed the just; and he doth not resist you.</p>
-<p lang="en" data-v="7">Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain.</p>
-<p lang="en" data-v="8">Be ye also patient; stablish your hearts: for the coming of the Lord draweth nigh.</p>
-<p lang="en" data-v="9">Grudge not one against another, brethren, lest ye be condemned: behold, the judge standeth before the door.</p>
-<p lang="en" data-v="10">Take, my brethren, the prophets, who have spoken in the name of the Lord, for an example of suffering affliction, and of patience.</p>
-<p lang="en" data-v="11">Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy.</p>
-<p lang="en" data-v="12">But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay; lest ye fall into condemnation.</p>
-<p lang="en" data-v="13">Is any among you afflicted? let him pray. Is any merry? let him sing psalms.</p>
-<p lang="en" data-v="14">Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:</p>
-<p lang="en" data-v="15">And the prayer of faith shall save the sick, and the Lord shall raise him up; and if he have committed sins, they shall be forgiven him.</p>
-<p lang="en" data-v="16">Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.</p>
-<p lang="en" data-v="17">Elias was a man subject to like passions as we are, and he prayed earnestly that it might not rain: and it rained not on the earth by the space of three years and six months.</p>
-<p lang="en" data-v="18">And he prayed again, and the heaven gave rain, and the earth brought forth her fruit.</p>
-<p lang="en" data-v="19">Brethren, if any of you do err from the truth, and one convert him;</p>
-<p lang="en" data-v="20">Let him know, that he which converteth the sinner from the error of his way shall save a soul from death, and shall hide a multitude of sins.</p>
-</div>
-</section>
-<section>
-<h2><a href="../galaten-1.html">Galatians 1</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Paul, an apostle, (not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead;)</p>
-<p lang="en" data-v="2">And all the brethren which are with me, unto the churches of Galatia:</p>
-<p lang="en" data-v="3">Grace be to you and peace from God the Father, and from our Lord Jesus Christ,</p>
-<p lang="en" data-v="4">Who gave himself for our sins, that he might deliver us from this present evil world, according to the will of God and our Father:</p>
-<p lang="en" data-v="5">To whom be glory for ever and ever. Amen.</p>
-<p lang="en" data-v="6">I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel:</p>
-<p lang="en" data-v="7">Which is not another; but there be some that trouble you, and would pervert the gospel of Christ.</p>
-<p lang="en" data-v="8">But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed.</p>
-<p lang="en" data-v="9">As we said before, so say I now again, If any man preach any other gospel unto you than that ye have received, let him be accursed.</p>
-<p lang="en" data-v="10">For do I now persuade men, or God? or do I seek to please men? for if I yet pleased men, I should not be the servant of Christ.</p>
-<p lang="en" data-v="11">But I certify you, brethren, that the gospel which was preached of me is not after man.</p>
-<p lang="en" data-v="12">For I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ.</p>
-<p lang="en" data-v="13">For ye have heard of my conversation in time past in the Jews’ religion, how that beyond measure I persecuted the church of God, and wasted it:</p>
-<p lang="en" data-v="14">And profited in the Jews’ religion above many my equals in mine own nation, being more exceedingly zealous of the traditions of my fathers.</p>
-<p lang="en" data-v="15">But when it pleased God, who separated me from my mother’s womb, and called me by his grace,</p>
-<p lang="en" data-v="16">To reveal his Son in me, that I might preach him among the heathen; immediately I conferred not with flesh and blood:</p>
-<p lang="en" data-v="17">Neither went I up to Jerusalem to them which were apostles before me; but I went into Arabia, and returned again unto Damascus.</p>
-<p lang="en" data-v="18">Then after three years I went up to Jerusalem to see Peter, and abode with him fifteen days.</p>
-<p lang="en" data-v="19">But other of the apostles saw I none, save James the Lord’s brother.</p>
-<p lang="en" data-v="20">Now the things which I write unto you, behold, before God, I lie not.</p>
-<p lang="en" data-v="21">Afterwards I came into the regions of Syria and Cilicia;</p>
-<p lang="en" data-v="22">And was unknown by face unto the churches of Judaea which were in Christ:</p>
-<p lang="en" data-v="23">But they had heard only, That he which persecuted us in times past now preacheth the faith which once he destroyed.</p>
-<p lang="en" data-v="24">And they glorified God in me.</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-16.html">Enóch 16</a></h2>
-<div class="al">
-<p lang="en" data-v="1">from the day of slaughter and destruction and death. The spirits coming out of the soul of their flesh will destroy without judgment. In this way they will destroy until the day of completion, of the great judgment, in which the great age will be completed.’</p>
-<p lang="en" data-v="2">And now, say this to the Watchers who sent you to make a request for them, who were in heaven:</p>
-<p lang="en" data-v="3">‘You all were in heaven. No mystery was revealed to you all, and yet you all came to know a mystery that had come from God. You all made it known to the women in the hardness of your hearts, and by this mystery the women and the men multiply evils on the land.’</p>
-<p lang="en" data-v="4">So say to them, ‘There is no peace.’”</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-17.html">Enóch 17</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And they took me with them and brought me to a place where those who are there become like blazing fire and, whenever they wish, appear as people.</p>
-<p lang="en" data-v="2">And they brought me to a dark place and to a mountain whose summit reached into heaven.</p>
-<p lang="en" data-v="3">And I saw a place of the lights and the storehouses of the stars and of thunder. And I came to the heights of the air, where there was a bow of fire, the arrows and their quivers, and all the flashes of lightning.</p>
-<p lang="en" data-v="4">And they brought me as far as waters and as far as the fire of the west, which provides all the places where the sun sets.</p>
-<p lang="en" data-v="5">And we came as far as a river of fire, in which the fire runs down like water and flows into a great sea in the west.</p>
-<p lang="en" data-v="6">I saw the great rivers, and I reached the great river and the great darkness, and I went on to where all flesh walks.</p>
-<p lang="en" data-v="7">I saw the winter winds of the darkness and the outpouring of the abyss of all waters.</p>
-<p lang="en" data-v="8">I saw the mouth of the land for all the rivers and the mouth of the abyss.</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-18.html">Enóch 18</a></h2>
-<div class="al">
-<p lang="en" data-v="1">I saw the storehouses of all the winds. I saw that by them he arranged all created things and the foundation of the land, and I saw the cornerstone of the land.</p>
-<p lang="en" data-v="2">I saw the four winds bearing the land,</p>
-<p lang="en" data-v="3">and the expanse of heaven, and they stand between land and heaven.</p>
-<p lang="en" data-v="4">I saw winds of the heavens turning and steering the wheel of the sun and all the stars.</p>
-<p lang="en" data-v="5">I saw the winds on the land bearing something in a cloud. I saw the ends of the land, the support of heaven above.</p>
-<p lang="en" data-v="6">I went on and saw a place burning night and day, where the seven mountains of precious stones were, ⟦three⟧ pointing east and three pointing south.</p>
-<p lang="en" data-v="7">And those toward the east were made of colored stone, and one was made of pearlstone, and another of tathen stone; and the one toward the south was made of fiery red stone.</p>
-<p lang="en" data-v="8">And the middle one among them reached into heaven, like a throne of God, made of fouka stone. The summit of the throne was made of sapphire stone.</p>
-<p lang="en" data-v="9">And I saw burning fire. And beyond these mountains</p>
-<p lang="en" data-v="10">there is a place at the far end of the great land. There the heavens will come to their end.</p>
-<p lang="en" data-v="11">And I saw a great chasm reaching to the pillars of fire coming down. There was no measure, either in depth or in height.</p>
-<p lang="en" data-v="12">And beyond this chasm I saw a place where there was no expanse of heaven above and no land founded below it, and there was no water beneath it and no bird. But it was a deserted and fearsome place.</p>
-<p lang="en" data-v="13">There I saw seven stars like great mountains burning. When I asked about them,</p>
-<p lang="en" data-v="14">the messenger said to me, “This place is the end of heaven and land. It has become a prison for the stars and the powers of heaven.</p>
-<p lang="en" data-v="15">And the stars rolling in the fire are those that disobeyed the Lord’s order at the beginning of their rising, for the place outside heaven is empty, because they did not come out at their appointed times.</p>
-<p lang="en" data-v="16">And he was angry with them and bound them until the time of the completion of their sin: ten thousand years.”</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-19.html">Enóch 19</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Ouriél said to me, “Here the messengers who mingled with the women will stand. Their spirits, having taken many forms, wreak havoc among people and will lead them astray to sacrifice to the daimons until the great judgment, in which they will be judged to completion.</p>
-<p lang="en" data-v="2">And the wives of those messengers who transgressed, will become sirens.”</p>
-<p lang="en" data-v="3">And I, Enóch, alone saw the sights, the ends of all things. Not one person will see as I have seen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-20.html">Enóch 20</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Messengers of the powers.</p>
-<p lang="en" data-v="2">Ouriél, one of the holy messengers, who is appointed over the world and Tártaros.</p>
-<p lang="en" data-v="3">Rafaél, one of the holy messengers, who is appointed over the spirits of people.</p>
-<p lang="en" data-v="4">Ragouél, one of the holy messengers, who punishes the world of the lights.</p>
-<p lang="en" data-v="5">Michaél, one of the holy messengers, appointed over the good things of the people and over chaos.</p>
-<p lang="en" data-v="6">Sariél, one of the holy messengers, who is appointed over the spirits that sin in the spirit.</p>
-<p lang="en" data-v="7">Gabriél, one of the holy messengers, who is appointed over paradise and the dragons and Cherubin. Seven names of chief messengers.</p>
-<p lang="en" data-v="8">Remiél, one of the holy messengers, whom God appointed over those who rise.</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-21.html">Enóch 21</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And I traveled as far as the unformed place.</p>
-<p lang="en" data-v="2">And there I saw a fearsome sight. I saw neither heaven above nor land laid on a foundation, but an unformed and fearsome place.</p>
-<p lang="en" data-v="3">And there I saw seven of the stars of heaven, bound and thrown into it, like great mountains and burning in fire.</p>
-<p lang="en" data-v="4">Then I said, “For what reason were they bound, and why were they thrown here?”</p>
-<p lang="en" data-v="5">Then Ouriél, one of the holy messengers, who was with me and was himself over them, spoke to me and said, “Enóch, what are you asking about, and what are you so eager to learn the truth about?</p>
-<p lang="en" data-v="6">These are the stars of heaven that disobeyed the Lord’s command. And they were bound here until ten thousand years are completed, the time of their sins.”</p>
-<p lang="en" data-v="7">And from there I traveled to another place, more fearsome than this one. I saw more fearsome sights: a great fire burning and blazing there. The place had a cleft as far as the abyss, and it was full of pillars of great fire coming down. I could neither see nor estimate its measure or width.</p>
-<p lang="en" data-v="8">Then I said, “How fearsome the place is, and how dreadful to see!”</p>
-<p lang="en" data-v="9">Then one of the holy messengers who was with me answered me and said, “Enóch, why were you afraid and so alarmed?” And I answered, “Because of this fearsome sight and its dreadful appearance.”</p>
-<p lang="en" data-v="10">And he said, “This place is a prison for messengers. Here they will be held forever and ever.”</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-22.html">Enóch 22</a></h2>
-<div class="al">
-<p lang="en" data-v="1">From there I traveled to another place, and toward the west he showed me another mountain, great and high, with solid rocks.</p>
-<p lang="en" data-v="2">In it were four hollow places, deep and very smooth. Three of them were dark and one was bright, with a spring of water in its midst. And I said, “How smooth and utterly deep these hollows are, and how dark to look at!”</p>
-<p lang="en" data-v="3">Then Rafaél, one of the holy messengers who was with me, answered and said to me, “These are the hollow places, so that the spirits of the souls of the dead may be gathered into them. They were appointed for this very purpose: for all the souls of human beings to be gathered here.</p>
-<p lang="en" data-v="4">And they made these places to hold them until the day of their judgment, until the appointed limit and the appointed time in which the great judgment will take place among them.”</p>
-<p lang="en" data-v="5">I saw dead people making an appeal, and his voice reached as far as heaven and made an appeal.</p>
-<p lang="en" data-v="6">And I asked Rafaél, the messenger who was with me, and said to him, “Whose is this spirit that is making an appeal, that his voice should reach so far and make an appeal as far as heaven?”</p>
-<p lang="en" data-v="7">He answered me, “This is the spirit that came out of Ábel, whom Káïn, his brother, murdered. And Ábel makes an appeal concerning him until he destroys his offspring from the face of the land; and his offspring disappeared from among the offspring of human beings.”</p>
-<p lang="en" data-v="8">Then I asked about all the hollows around me, “Why have they been separated from one another?”</p>
-<p lang="en" data-v="9">He answered me, “These three were made to separate the spirits of the dead. And thus a place was set apart for the spirits of the righteous, where the spring of water in it is bright.</p>
-<p lang="en" data-v="10">And thus a place was created for the sinners, when they die and are buried in the land, and judgment did not come upon them in their lifetime.</p>
-<p lang="en" data-v="11">Here their spirits are set apart for this great torment, until the great day of judgment, of lashes, and of the torments of the accursed, forever. There was recompense for the spirits. There he will bind them forever.</p>
-<p lang="en" data-v="12">And thus a place was set apart for the spirits of those who make appeals, who report their destruction when they are murdered in the days of the sinners.</p>
-<p lang="en" data-v="13">And thus a place was created for the spirits of those who will not be devout but will be sinners, and will share with the lawless. As for the spirits, those among them who have been afflicted here are punished less. They will not be punished on the day of judgment, nor will they rise from here.”</p>
-<p lang="en" data-v="14">Then I blessed the Lord of Glory and said, “Blessed are you, Lord of righteousness, who rules over the age.”</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-23.html">Enóch 23</a></h2>
-<div class="al">
-<p lang="en" data-v="1">From there I traveled to another place, toward the west, at the ends of the land.</p>
-<p lang="en" data-v="2">And I saw fire running along, neither resting nor breaking off its course, continuing day and night alike.</p>
-<p lang="en" data-v="3">And I asked, “What is this that has no rest?”</p>
-<p lang="en" data-v="4">Then Ragouél, one of the holy messengers who was with me, answered me, “This is the course of the fire. The fire toward the west is what drives all the lights of heaven onward.”</p>
-</div>
-</section>
-<section>
-<h2><a href="../enoch-24.html">Enóch 24</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And he showed me mountains of fire burning at night.</p>
-<p lang="en" data-v="2">I went beyond them, and I saw seven mountains, all glorious and different from one another. Their stones were precious for their beauty, all precious, glorious, and beautiful in form. Three were toward the east, set firmly in one mass, and three toward the south, in one mass. And there were deep and rugged ravines, no one of them coming near another.</p>
-<p lang="en" data-v="3">In the middle of these was a seventh mountain. It rose higher than the others, like the seat of a throne, and trees beautiful in form surrounded it.</p>
-<p lang="en" data-v="4">And among them was a tree that I had never smelled before. No one else had delighted in it, and nothing else was like it. It had a fragrance sweeter than all spices. Its leaves, its blossom, and the tree itself do not decay, forever. As for its fruit, it was like clusters on date palms.</p>
-<p lang="en" data-v="5">Then I said, “How beautiful and fragrant this tree is! How lovely the leaves, and how lovely its blossoms to look at!”</p>
-<p lang="en" data-v="6">Then Michaél answered me, one of the holy messengers who was with me and who was their leader.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-3.html" hreflang="nl" lang="nl">NL</a><a href="day-3.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-2.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-4.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 3</h1><p class="pl-eenv"><a class="lzbtn" href="day-3-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;jakobus-5&quot;, &quot;Iákobos 5&quot;], [&quot;galaten-1&quot;, &quot;Galatians 1&quot;], [&quot;enoch-16&quot;, &quot;Enóch 16&quot;], [&quot;enoch-17&quot;, &quot;Enóch 17&quot;], [&quot;enoch-18&quot;, &quot;Enóch 18&quot;], [&quot;enoch-19&quot;, &quot;Enóch 19&quot;], [&quot;enoch-20&quot;, &quot;Enóch 20&quot;], [&quot;enoch-21&quot;, &quot;Enóch 21&quot;], [&quot;enoch-22&quot;, &quot;Enóch 22&quot;], [&quot;enoch-23&quot;, &quot;Enóch 23&quot;], [&quot;enoch-24&quot;, &quot;Enóch 24&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-sumeon.html">Ode of Sumeón (Lóukas 2:29–32)</a></li>
 <li><a href="../../../en/psalms/psalm3.html">Psalm 3</a></li>
 <li><a href="../../../en/psalms/psalm4.html">Psalm 4</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-2.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-4.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

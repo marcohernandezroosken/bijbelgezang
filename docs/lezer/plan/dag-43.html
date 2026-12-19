@@ -1,153 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 43</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-42.html">‹ Vorige dag</a><a href="dag-44.html">Volgende dag ›</a><a href="dag-43-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 43</h1>
-<section>
-<h2><a href="../marcus-11.html">Márkos 11</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And when they came nigh to Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth forth two of his disciples,</p>
-<p lang="en" data-v="2">And saith unto them, Go your way into the village over against you: and as soon as ye be entered into it, ye shall find a colt tied, whereon never man sat; loose him, and bring him.</p>
-<p lang="en" data-v="3">And if any man say unto you, Why do ye this? say ye that the Lord hath need of him; and straightway he will send him hither.</p>
-<p lang="en" data-v="4">And they went their way, and found the colt tied by the door without in a place where two ways met; and they loose him.</p>
-<p lang="en" data-v="5">And certain of them that stood there said unto them, What do ye, loosing the colt?</p>
-<p lang="en" data-v="6">And they said unto them even as Jesus had commanded: and they let them go.</p>
-<p lang="en" data-v="7">And they brought the colt to Jesus, and cast their garments on him; and he sat upon him.</p>
-<p lang="en" data-v="8">And many spread their garments in the way: and others cut down branches off the trees, and strawed them in the way.</p>
-<p lang="en" data-v="9">And they that went before, and they that followed, cried, saying, Hosanna; Blessed is he that cometh in the name of the Lord:</p>
-<p lang="en" data-v="10">Blessed be the kingdom of our father David, that cometh in the name of the Lord: Hosanna in the highest.</p>
-<p lang="en" data-v="11">And Jesus entered into Jerusalem, and into the temple: and when he had looked round about upon all things, and now the eventide was come, he went out unto Bethany with the twelve.</p>
-<p lang="en" data-v="12">And on the morrow, when they were come from Bethany, he was hungry:</p>
-<p lang="en" data-v="13">And seeing a fig tree afar off having leaves, he came, if haply he might find any thing thereon: and when he came to it, he found nothing but leaves; for the time of figs was not yet.</p>
-<p lang="en" data-v="14">And Jesus answered and said unto it, No man eat fruit of thee hereafter for ever. And his disciples heard it.</p>
-<p lang="en" data-v="15">And they come to Jerusalem: and Jesus went into the temple, and began to cast out them that sold and bought in the temple, and overthrew the tables of the moneychangers, and the seats of them that sold doves;</p>
-<p lang="en" data-v="16">And would not suffer that any man should carry any vessel through the temple.</p>
-<p lang="en" data-v="17">And he taught, saying unto them, Is it not written, My house shall be called of all nations the house of prayer? but ye have made it a den of thieves.</p>
-<p lang="en" data-v="18">And the scribes and chief priests heard it, and sought how they might destroy him: for they feared him, because all the people was astonished at his doctrine.</p>
-<p lang="en" data-v="19">And when even was come, he went out of the city.</p>
-<p lang="en" data-v="20">And in the morning, as they passed by, they saw the fig tree dried up from the roots.</p>
-<p lang="en" data-v="21">And Peter calling to remembrance saith unto him, Master, behold, the fig tree which thou cursedst is withered away.</p>
-<p lang="en" data-v="22">And Jesus answering saith unto them, Have faith in God.</p>
-<p lang="en" data-v="23">For verily I say unto you, That whosoever shall say unto this mountain, Be thou removed, and be thou cast into the sea; and shall not doubt in his heart, but shall believe that those things which he saith shall come to pass; he shall have whatsoever he saith.</p>
-<p lang="en" data-v="24">Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall have them.</p>
-<p lang="en" data-v="25">And when ye stand praying, forgive, if ye have ought against any: that your Father also which is in heaven may forgive you your trespasses.</p>
-<p lang="en" data-v="26">But if ye do not forgive, neither will your Father which is in heaven forgive your trespasses.</p>
-<p lang="en" data-v="27">And they come again to Jerusalem: and as he was walking in the temple, there come to him the chief priests, and the scribes, and the elders,</p>
-<p lang="en" data-v="28">And say unto him, By what authority doest thou these things? and who gave thee this authority to do these things?</p>
-<p lang="en" data-v="29">And Jesus answered and said unto them, I will also ask of you one question, and answer me, and I will tell you by what authority I do these things.</p>
-<p lang="en" data-v="30">The baptism of John, was it from heaven, or of men? answer me.</p>
-<p lang="en" data-v="31">And they reasoned with themselves, saying, If we shall say, From heaven; he will say, Why then did ye not believe him?</p>
-<p lang="en" data-v="32">But if we shall say, Of men; they feared the people: for all men counted John, that he was a prophet indeed.</p>
-<p lang="en" data-v="33">And they answered and said unto Jesus, We cannot tell. And Jesus answering saith unto them, Neither do I tell you by what authority I do these things.</p>
-</div>
-</section>
-<section>
-<h2><a href="../leviticus-2.html">Leviticus 2</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And if a soul bring a gift, a sacrifice to the Lord, his gift shall be fine flour; and he shall pour oil upon it, and shall put frankincense on it: it is a sacrifice.</p>
-<p lang="en" data-v="2">And he shall bring it to the priests the sons of Aaron: and having taken from it a handful of the fine flour with the oil, and all its frankincense, then the priest shall put the memorial of it on the altar: it is a sacrifice, an odour of sweet savour to the Lord.</p>
-<p lang="en" data-v="3">And the remainder of the sacrifice shall be for Aaron and his sons, a most holy portion from the sacrifices of the Lord.</p>
-<p lang="en" data-v="4">And if he bring as a gift a sacrifice baked from the oven, a gift to the Lord of fine flour, he shall bring unleavened bread kneaded with oil, and unleavened cakes anointed with oil.</p>
-<p lang="en" data-v="5">And if thy gift be a sacrifice from a pan, it is fine flour mingled with oil, unleavened offerings.</p>
-<p lang="en" data-v="6">And thou shalt break them into fragments and pour oil upon them: it is a sacrifice to the Lord.</p>
-<p lang="en" data-v="7">And if thy gift be a sacrifice from the hearth, it shall be made of fine flour with oil.</p>
-<p lang="en" data-v="8">And he shall offer the sacrifice which he shall make of these to the Lord, and shall bring it to the priest.</p>
-<p lang="en" data-v="9">And the priest shall approach the altar, and shall take away from the sacrifice a memorial of it, and the priest shall place it on the altar: a burnt offering, a smell of sweet savour to the Lord.</p>
-<p lang="en" data-v="10">And that which is left of the sacrifice shall be for Aaron and his sons, most holy from the burnt-offerings of the Lord.</p>
-<p lang="en" data-v="11">Ye shall not leaven any sacrifice which ye shall bring to the Lord; for as to any leaven, or any honey, ye shall not bring of it to offer a gift to the Lord.</p>
-<p lang="en" data-v="12">Ye shall bring them in the way of fruits to the Lord, but they shall not be offered on the altar for a sweet-smelling savour to the Lord.</p>
-<p lang="en" data-v="13">And every gift of your sacrifice shall be seasoned with salt; omit not the salt of the covenant of the Lord from your sacrifices: on every gift of yours ye shall offer salt to the Lord your God.</p>
-<p lang="en" data-v="14">And if thou wouldest offer a sacrifice of first-fruits to the Lord, it shall be new grains ground and roasted for the Lord; so shalt thou bring the sacrifice of the first-fruits.</p>
-<p lang="en" data-v="15">And thou shalt pour oil upon it, and shalt put frankincense on it: it is a sacrifice.</p>
-<p lang="en" data-v="16">And the priest shall offer the memorial of it taken from the grains with the oil, and all its frankincense: it is a burnt-offering to the Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../leviticus-3.html">Leviticus 3</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And if his gift to the Lord be a peace-offering, if he should bring it of the oxen, whether it be male or whether it be female, he shall bring it unblemished before the Lord.</p>
-<p lang="en" data-v="2">And he shall lay his hands on the head of the gift, and shall slay it before the Lord, by the doors of the tabernacle of witness. And the priests the sons of Aaron shall pour the blood on the altar of burnt-offerings round about.</p>
-<p lang="en" data-v="3">And they shall bring of the peace-offering a burnt-sacrifice to the Lord, the fat covering the belly, and all the fat on the belly.</p>
-<p lang="en" data-v="4">And the two kidneys and the fat that is upon them; he shall take away that which is on the thighs, and the caul above the liver together with the kidneys.</p>
-<p lang="en" data-v="5">And the priests the sons of Aaron shall offer them on the altar on the burnt-offering, on the wood which is on the fire upon the altar: it is a burnt-offering, a smell of sweet savour to the Lord.</p>
-<p lang="en" data-v="6">And if his gift be of the sheep, a peace-offering to the Lord, male or female, he shall bring it unblemished.</p>
-<p lang="en" data-v="7">If he bring a lamb for his gift, he shall bring it before the Lord.</p>
-<p lang="en" data-v="8">And he shall lay his hands on the head of his offering, and shall slay it by the doors of the tabernacle of witness; and the priests the sons of Aaron shall pour out the blood on the altar round about.</p>
-<p lang="en" data-v="9">And he shall bring of the peace-offering a burnt-sacrifice to the Lord: the fat and the hinder part unblemished he shall take away with the loins, and having taken away all the fat that covers the belly, and all the fat that is on the belly,</p>
-<p lang="en" data-v="10">and both the kidneys and the fat that is upon them, and that which is on the thighs, and the caul which is on the liver with the kidneys,</p>
-<p lang="en" data-v="11">the priest shall offer these on the altar: it is a sacrifice of sweet savour, a burnt-offering to the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And if his offering be of the goats, then shall he bring it before the Lord.</p>
-<p lang="en" data-v="13">And he shall lay his hands on its head; and they shall slay it before the Lord by the doors of the tabernacle of witness; and the priests the sons of Aaron shall pour out the blood on the altar round about.</p>
-<p lang="en" data-v="14">And he shall offer of it a burnt-offering to the Lord, even the fat that covers the belly, and all the fat that is on the belly.</p>
-<p lang="en" data-v="15">And both the kidneys, and all the fat that is upon them, that which is upon the thighs, and the caul of the liver with the kidneys, shall he take away.</p>
-<p lang="en" data-v="16">And the priest shall offer it upon the altar: it is a burnt-offering, a smell of sweet savour to the Lord. All the fat belongs to the Lord.</p>
-<p lang="en" data-v="17">It is a perpetual statute throughout your generations, in all your habitations; ye shall eat no fat and no blood.</p>
-</div>
-</section>
-<section>
-<h2><a href="../leviticus-4.html">Leviticus 4</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord spoke to Moses, saying,</p>
-<p lang="en" data-v="2">Speak to the children of Israel, saying, If a soul shall sin unwillingly before the Lord, in any of the commandments of the Lord concerning things which he ought not to do, and shall do some of them;</p>
-<p lang="en" data-v="3">if the anointed priest sin so as to cause the people to sin, then shall he bring for his sin, which he has sinned, an unblemished calf of the herd to the Lord for his sin.</p>
-<p lang="en" data-v="4">And he shall bring the calf to the door of the tabernacle of witness before the Lord, and he shall put his hand on the head of the calf before the Lord, and shall slay the calf in the presence of the Lord.</p>
-<p lang="en" data-v="5">And the anointed priest who has been consecrated having received of the blood of the calf, shall then bring it into the tabernacle of witness.</p>
-<p lang="en" data-v="6">And the priest shall dip his finger into the blood, and sprinkle of the blood seven times before the Lord, over against the holy veil.</p>
-<p lang="en" data-v="7">And the priest shall put of the blood of the calf on the horns of the altar of the compound incense which is before the Lord, which is in the tabernacle of witness; and all the blood of the calf shall he pour out by the foot of the altar of whole-burnt-offerings, which is by the doors of the tabernacle of witness.</p>
-<p lang="en" data-v="8">And all the fat of the calf of the sin-offering shall he take off from it; the fat that covers the inwards, and all the fat that is on the inwards,</p>
-<p lang="en" data-v="9">and the two kidneys, and the fat that is upon them, that which is on the thighs, and the caul that is on the liver with the kidneys, them shall he take away,</p>
-<p lang="en" data-v="10">as he takes it away from the calf of the sacrifice of peace-offering, so shall the priest offer it on the altar of burnt-offering.</p>
-<p lang="en" data-v="11">And they shall take the skin of the calf, and all his flesh with the head and the extremities and the belly and the dung,</p>
-<p lang="en" data-v="12">and they shall carry out the whole calf out of the camp into a clean place, where they pour out the ashes, and they shall consume it there on wood with fire: it shall be burnt on the ashes poured out.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And if the whole congregation of Israel trespass ignorantly, and a thing should escape the notice of the congregation, and they should do one thing forbidden of any of the commands of the Lord, which ought not to be done, and should transgress:</p>
-<p lang="en" data-v="14">and the sin wherein they have sinned should become known to them, then shall the congregation bring an unblemished calf of the herd for a sin-offering, and they shall bring it to the doors of the tabernacle of witness.</p>
-<p lang="en" data-v="15">And the elders of the congregation shall lay their hands on the head of the calf before the Lord, and they shall slay the calf before the Lord.</p>
-<p lang="en" data-v="16">And the anointed priest shall bring in of the blood of the calf into the tabernacle of witness.</p>
-<p lang="en" data-v="17">And the priest shall dip his finger into some of the blood of the calf, and shall sprinkle it seven times before the Lord, in front of the veil of the sanctuary.</p>
-<p lang="en" data-v="18">And the priest shall put some of the blood on the horns of the altar of the incense of composition, which is before the Lord, which is in the tabernacle of witness; and he shall pour out all the blood at the bottom of the altar of whole-burnt-offerings, which is by the door of the tabernacle of witness.</p>
-<p lang="en" data-v="19">And he shall take away all the fat from it, and shall offer it up on the altar.</p>
-<p lang="en" data-v="20">And he shall do to the calf as he did to the calf of the sin-offering, so shall it be done; and the priest shall make atonement for them, and the trespass shall be forgiven them.</p>
-<p lang="en" data-v="21">And they shall carry forth the calf whole without the camp, and they shall burn the calf as they burnt the former calf: it is the sin-offering of the congregation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And if a ruler sin, and break one of all the commands of the Lord his God, doing the thing which ought not to be done, unwillingly, and shall sin and trespass,</p>
-<p lang="en" data-v="23">and his trespass wherein he has sinned, be known to him,—then shall he offer for his gift a kid of the goats, a male without blemish.</p>
-<p lang="en" data-v="24">And he shall lay his hand on the head of the kid, and they shall kill it in the place where they kill the victims for whole-burnt-offerings before the Lord; it is a sin-offering.</p>
-<p lang="en" data-v="25">And the priest shall put some of the blood of the sin-offering with his finger on the horns of the altar of whole-burnt-offering; and he shall pour out all its blood by the bottom of the altar of whole-burnt-offerings.</p>
-<p lang="en" data-v="26">And he shall offer up all his fat on the altar, as the fat of the sacrifice of peace-offering; and the priest shall make atonement for him concerning his sin, and it shall be forgiven him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">And if a soul of the people of the land should sin unwillingly, in doing a thing contrary to any of the commandments of the Lord, which ought not to be done, and shall transgress,</p>
-<p lang="en" data-v="28">and his sin should be known to him, wherein he has sinned, then shall he bring a kid of the goats, a female without blemish shall he bring for his sin, which he has sinned.</p>
-<p lang="en" data-v="29">And he shall lay his hand on the head of his sin-offering, and they shall slay the kid of the sin-offering in the place where they slay the victims for whole-burnt-offerings.</p>
-<p lang="en" data-v="30">And the priest shall take of its blood with his finger, and shall put it on the horns of the altar of whole-burnt-offerings; and all its blood he shall pour forth by the foot of the altar.</p>
-<p lang="en" data-v="31">And he shall take away all the fat, as the fat is taken away from the sacrifice of peace-offering, and the priest shall offer it on the altar for a smell of sweet savour to the Lord; and the priest shall make atonement for him, and his sin shall be forgiven him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">And if he should offer a lamb for his sin-offering, he shall offer it a female without blemish.</p>
-<p lang="en" data-v="33">And he shall lay his hand on the head of the sin-offering, and they shall kill it in the place where they kill the victims for whole-burnt-offerings.</p>
-<p lang="en" data-v="34">And the priest shall take of the blood of the sin-offering with his finger, and shall put it on the horns of the altar of whole-burnt-offerings, and he shall pour out all its blood by the bottom of the altar of whole-burnt-offering.</p>
-<p lang="en" data-v="35">And he shall take away all his fat, as the fat of the lamb of the sacrifice of peace-offering is taken away, and the priest shall put it on the altar for a whole-burnt-offering to the Lord; and the priest shall make atonement for him for the sin which he sinned, and it shall be forgiven him.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-43.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-43.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-42.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-44.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 43</h1><p class="pl-eenv"><a class="lzbtn" href="dag-43-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;marcus-11&quot;, &quot;Márkos 11&quot;], [&quot;leviticus-2&quot;, &quot;Leviticus 2&quot;], [&quot;leviticus-3&quot;, &quot;Leviticus 3&quot;], [&quot;leviticus-4&quot;, &quot;Leviticus 4&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-troon.html">Lied voor de troon en het Lam (Openbaring 4:8, 11; 5:9–14; 7:9–12)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm30.html">Psalm 30</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-42.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-44.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

@@ -1,132 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 271</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-270.html">‹ Vorige dag</a><a href="dag-272.html">Volgende dag ›</a><a href="dag-271-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 271</h1>
-<section>
-<h2><a href="../lucas-16.html">Lóukas 16</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And he said also unto his disciples, There was a certain rich man, which had a steward; and the same was accused unto him that he had wasted his goods.</p>
-<p lang="en" data-v="2">And he called him, and said unto him, How is it that I hear this of thee? give an account of thy stewardship; for thou mayest be no longer steward.</p>
-<p lang="en" data-v="3">Then the steward said within himself, What shall I do? for my lord taketh away from me the stewardship: I cannot dig; to beg I am ashamed.</p>
-<p lang="en" data-v="4">I am resolved what to do, that, when I am put out of the stewardship, they may receive me into their houses.</p>
-<p lang="en" data-v="5">So he called every one of his lord’s debtors unto him, and said unto the first, How much owest thou unto my lord?</p>
-<p lang="en" data-v="6">And he said, An hundred measures of oil. And he said unto him, Take thy bill, and sit down quickly, and write fifty.</p>
-<p lang="en" data-v="7">Then said he to another, And how much owest thou? And he said, An hundred measures of wheat. And he said unto him, Take thy bill, and write fourscore.</p>
-<p lang="en" data-v="8">And the lord commended the unjust steward, because he had done wisely: for the children of this world are in their generation wiser than the children of light.</p>
-<p lang="en" data-v="9">And I say unto you, Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.</p>
-<p lang="en" data-v="10">He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.</p>
-<p lang="en" data-v="11">If therefore ye have not been faithful in the unrighteous mammon, who will commit to your trust the true riches?</p>
-<p lang="en" data-v="12">And if ye have not been faithful in that which is another man’s, who shall give you that which is your own?</p>
-<p lang="en" data-v="13">No servant can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.</p>
-<p lang="en" data-v="14">And the Pharisees also, who were covetous, heard all these things: and they derided him.</p>
-<p lang="en" data-v="15">And he said unto them, Ye are they which justify yourselves before men; but God knoweth your hearts: for that which is highly esteemed among men is abomination in the sight of God.</p>
-<p lang="en" data-v="16">The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it.</p>
-<p lang="en" data-v="17">And it is easier for heaven and earth to pass, than one tittle of the law to fail.</p>
-<p lang="en" data-v="18">Whosoever putteth away his wife, and marrieth another, committeth adultery: and whosoever marrieth her that is put away from her husband committeth adultery.</p>
-<p lang="en" data-v="19">There was a certain rich man, which was clothed in purple and fine linen, and fared sumptuously every day:</p>
-<p lang="en" data-v="20">And there was a certain beggar named Lazarus, which was laid at his gate, full of sores,</p>
-<p lang="en" data-v="21">And desiring to be fed with the crumbs which fell from the rich man’s table: moreover the dogs came and licked his sores.</p>
-<p lang="en" data-v="22">And it came to pass, that the beggar died, and was carried by the angels into Abraham’s bosom: the rich man also died, and was buried;</p>
-<p lang="en" data-v="23">And in hell he lift up his eyes, being in torments, and seeth Abraham afar off, and Lazarus in his bosom.</p>
-<p lang="en" data-v="24">And he cried and said, Father Abraham, have mercy on me, and send Lazarus, that he may dip the tip of his finger in water, and cool my tongue; for I am tormented in this flame.</p>
-<p lang="en" data-v="25">But Abraham said, Son, remember that thou in thy lifetime receivedst thy good things, and likewise Lazarus evil things: but now he is comforted, and thou art tormented.</p>
-<p lang="en" data-v="26">And beside all this, between us and you there is a great gulf fixed: so that they which would pass from hence to you cannot; neither can they pass to us, that would come from thence.</p>
-<p lang="en" data-v="27">Then he said, I pray thee therefore, father, that thou wouldest send him to my father’s house:</p>
-<p lang="en" data-v="28">For I have five brethren; that he may testify unto them, lest they also come into this place of torment.</p>
-<p lang="en" data-v="29">Abraham saith unto him, They have Moses and the prophets; let them hear them.</p>
-<p lang="en" data-v="30">And he said, Nay, father Abraham: but if one went unto them from the dead, they will repent.</p>
-<p lang="en" data-v="31">And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead.</p>
-</div>
-</section>
-<section>
-<h2><a href="../ezechiel-34.html">Iezekiél 34</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the word of the Lord came to me, saying,</p>
-<p lang="en" data-v="2">Son of man, prophesy against the shepherds of Israel, prophesy, and say to the shepherds, Thus saith the Lord God; O shepherds of Israel, do shepherds feed themselves? do not the shepherds feed the sheep?</p>
-<p lang="en" data-v="3">Behold, ye feed on the milk, and clothe yourselves with the wool, and slay the fat: but ye feed not my sheep.</p>
-<p lang="en" data-v="4">The weak one ye have not strengthened, and the sick ye have not cherished, and the bruised ye have not bound up, and the stray one ye have not turned back, and the lost ye have not sought; and the strong ye have wearied with labour.</p>
-<p lang="en" data-v="5">And my sheep were scattered, because there were no shepherds: and they became meat to all the wild beasts of the field.</p>
-<p lang="en" data-v="6">And my sheep were scattered on every mountain, and on every high hill: yea, they were scattered on the face of the earth, and there was none to seek them out, nor to bring them back.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Therefore, ye shepherds, hear the word of the Lord.</p>
-<p lang="en" data-v="8">As I live, saith the Lord God, surely because my sheep became a prey, and my sheep became meat to all the wild beasts of the field, because there were no shepherds, and the shepherds sought not out my sheep, and the shepherds fed themselves, but fed not my sheep.</p>
-<p lang="en" data-v="9">For this cause, O shepherds,</p>
-<p lang="en" data-v="10">thus saith the Lord God, Behold, I am against the shepherds; and I will require my sheep at their hands, and will turn them back that they shall not feed my sheep, and the shepherds shall no longer feed them; and I will deliver my sheep out of their mouth, and they shall no longer be meat for them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">For thus saith the Lord God, Behold, I will seek out my sheep, and will visit them.</p>
-<p lang="en" data-v="12">As the shepherd seeks his flock, in the day when there is darkness and cloud, in the midst of the sheep that are separated: so will I seek out my sheep, and will bring them back from every place where they were scattered in the day of cloud and darkness.</p>
-<p lang="en" data-v="13">And I will bring them out from the Gentiles, and will gather them from the countries, and will bring them into their own land, and will feed them upon the mountains of Israel, and in the valleys, and in every inhabited place of the land.</p>
-<p lang="en" data-v="14">I will feed them in a good pasture, on a high mountain of Israel: and their folds shall be there, and they shall lie down, and there shall they rest in perfect prosperity, and they shall feed in a fat pasture on the mountains of Israel.</p>
-<p lang="en" data-v="15">I will feed my sheep, and I will cause them to rest; and they shall know that I am the Lord: thus saith the Lord God.</p>
-<p lang="en" data-v="16">I will seek that which is lost, and I will recover the stray one, and will bind up that which was broken, and will strengthen the fainting, and will guard the strong, and will feed them with judgment.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">And as for you, ye sheep, thus saith the Lord God, Behold, I will distinguish between sheep and sheep, between rams and he-goats.</p>
-<p lang="en" data-v="18">And is it not enough for you that ye fed on the good pasture, that ye trampled with your feet the remnant of your pasture? and that ye drank the standing water, that ye disturbed the residue with your feet?</p>
-<p lang="en" data-v="19">So my sheep fed on that which ye had trampled with your feet; and they drank the water that had been disturbed by your feet.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Therefore thus saith the Lord God; Behold, I will separate between the strong sheep and the weak sheep.</p>
-<p lang="en" data-v="21">Ye did thrust with your sides and shoulders, and pushed with your horns, and ye cruelly treated all the sick.</p>
-<p lang="en" data-v="22">Therefore I will save my sheep, and they shall not be any more for a prey; and will judge between ram and ram.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">And I will raise up one shepherd over them, and he shall tend them, even my servant David, and he shall be their shepherd;</p>
-<p lang="en" data-v="24">and I the Lord will be to them a God, and David a prince in the midst of them; I the Lord have spoken it.</p>
-<p lang="en" data-v="25">And I will make with David a covenant of peace, and I will utterly destroy evil beasts from off the land; and they shall dwell in the wilderness, and sleep in the forests.</p>
-<p lang="en" data-v="26">And I will settle them round about my mountain; and I will give you the rain, the rain of blessing.</p>
-<p lang="en" data-v="27">And the trees that are in the field shall yield their fruit, and the earth shall yield her strength, and they shall dwell in the confidence of peace on their land, and they shall know that I am the Lord, when I have broken their yoke; and I will deliver them out of the hand of those that enslaved them.</p>
-<p lang="en" data-v="28">And they shall no more be a spoil to the nations, and the wild beasts of the land shall no more at all devour them; and they shall dwell safely, and there shall be none to make them afraid.</p>
-<p lang="en" data-v="29">And I will raise up for them a plant of peace, and they shall no more perish with hunger upon the land, and they shall no more bear the reproach of the nations.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">And they shall know that I am the Lord their God, and they my people. O house of Israel, saith the Lord God,</p>
-<p lang="en" data-v="31">ye are my sheep, even the sheep of my flock, and I am the Lord your God, saith the Lord God.</p>
-</div>
-</section>
-<section>
-<h2><a href="../ezechiel-35.html">Iezekiél 35</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the word of the Lord came to me, saying,</p>
-<p lang="en" data-v="2">Son of man, set thy face against mount Seir, and prophesy against it,</p>
-<p lang="en" data-v="3">and say to it, Thus saith the Lord God; Behold, I am against thee, O mount Seir, and I will stretch out my hand against thee, and will make thee a waste, and thou shalt be made desolate.</p>
-<p lang="en" data-v="4">And I will cause desolation in thy cities, and thou shalt be desolate, and thou shalt know that I am the Lord.</p>
-<p lang="en" data-v="5">Because thou hast been a perpetual enemy, and hast laid wait craftily for the house of Israel, with the hand of enemies with a sword, in the time of injustice, at the last:</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Therefore, as I live, saith the Lord God, verily thou hast sinned even to blood, therefore blood shall pursue thee.</p>
-<p lang="en" data-v="7">And I will make mount Seir a waste, and desolate, and I will destroy from off it men and cattle:</p>
-<p lang="en" data-v="8">and I will fill thy hills and thy valleys with slain men, and in all thy plains there shall fall in thee men slain with the sword.</p>
-<p lang="en" data-v="9">I will make thee a perpetual desolation, and thy cities shall not be inhabited any more: and thou shalt know that I am the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Because thou saidst, The two nations and the two countries shall be mine, and I shall inherit them; whereas the Lord is there:</p>
-<p lang="en" data-v="11">therefore, as I live, saith the Lord, I will even deal with thee according to thine enmity, and I will be made known to thee when I shall judge thee:</p>
-<p lang="en" data-v="12">and thou shalt know that I am the Lord. I have heard the voice of thy blasphemies, whereas thou hast said, The desert mountains of Israel are given to us for food;</p>
-<p lang="en" data-v="13">and thou hast spoken swelling words against me with thy mouth: I have heard them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Thus saith the Lord; When all the earth is rejoicing, I will make thee desert.</p>
-<p lang="en" data-v="15">Thou shalt be desert, O mount Seir, and all Idumea; and it shall be utterly consumed: and thou shalt know that I am the Lord their God.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-271.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-271.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-270.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-272.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 271</h1><p class="pl-eenv"><a class="lzbtn" href="dag-271-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;lucas-16&quot;, &quot;Lóukas 16&quot;], [&quot;ezechiel-34&quot;, &quot;Iezekiél 34&quot;], [&quot;ezechiel-35&quot;, &quot;Iezekiél 35&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-mariam.html">Ode van Mariám (Lóukas 1:46–55)</a></li>
 <li><a href="../../en/psalms/psalm68.html">Psalm 68:1–19</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-270.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-272.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

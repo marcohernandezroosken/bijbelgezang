@@ -1,121 +1,52 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 156</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-155.html">‹ Vorige dag</a><a href="dag-157.html">Volgende dag ›</a><a href="dag-156-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 156</h1>
-<section>
-<h2><a href="../johannes-11.html">Ioánnes 11</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.</p>
-<p lang="en" data-v="2">(It was that Mary which anointed the Lord with ointment, and wiped his feet with her hair, whose brother Lazarus was sick.)</p>
-<p lang="en" data-v="3">Therefore his sisters sent unto him, saying, Lord, behold, he whom thou lovest is sick.</p>
-<p lang="en" data-v="4">When Jesus heard that, he said, This sickness is not unto death, but for the glory of God, that the Son of God might be glorified thereby.</p>
-<p lang="en" data-v="5">Now Jesus loved Martha, and her sister, and Lazarus.</p>
-<p lang="en" data-v="6">When he had heard therefore that he was sick, he abode two days still in the same place where he was.</p>
-<p lang="en" data-v="7">Then after that saith he to his disciples, Let us go into Judaea again.</p>
-<p lang="en" data-v="8">His disciples say unto him, Master, the Jews of late sought to stone thee; and goest thou thither again?</p>
-<p lang="en" data-v="9">Jesus answered, Are there not twelve hours in the day? If any man walk in the day, he stumbleth not, because he seeth the light of this world.</p>
-<p lang="en" data-v="10">But if a man walk in the night, he stumbleth, because there is no light in him.</p>
-<p lang="en" data-v="11">These things said he: and after that he saith unto them, Our friend Lazarus sleepeth; but I go, that I may awake him out of sleep.</p>
-<p lang="en" data-v="12">Then said his disciples, Lord, if he sleep, he shall do well.</p>
-<p lang="en" data-v="13">Howbeit Jesus spake of his death: but they thought that he had spoken of taking of rest in sleep.</p>
-<p lang="en" data-v="14">Then said Jesus unto them plainly, Lazarus is dead.</p>
-<p lang="en" data-v="15">And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless let us go unto him.</p>
-<p lang="en" data-v="16">Then said Thomas, which is called Didymus, unto his fellowdisciples, Let us also go, that we may die with him.</p>
-<p lang="en" data-v="17">Then when Jesus came, he found that he had lain in the grave four days already.</p>
-<p lang="en" data-v="18">Now Bethany was nigh unto Jerusalem, about fifteen furlongs off:</p>
-<p lang="en" data-v="19">And many of the Jews came to Martha and Mary, to comfort them concerning their brother.</p>
-<p lang="en" data-v="20">Then Martha, as soon as she heard that Jesus was coming, went and met him: but Mary sat still in the house.</p>
-<p lang="en" data-v="21">Then said Martha unto Jesus, Lord, if thou hadst been here, my brother had not died.</p>
-<p lang="en" data-v="22">But I know, that even now, whatsoever thou wilt ask of God, God will give it thee.</p>
-<p lang="en" data-v="23">Jesus saith unto her, Thy brother shall rise again.</p>
-<p lang="en" data-v="24">Martha saith unto him, I know that he shall rise again in the resurrection at the last day.</p>
-<p lang="en" data-v="25">Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:</p>
-<p lang="en" data-v="26">And whosoever liveth and believeth in me shall never die. Believest thou this?</p>
-<p lang="en" data-v="27">She saith unto him, Yea, Lord: I believe that thou art the Christ, the Son of God, which should come into the world.</p>
-<p lang="en" data-v="28">And when she had so said, she went her way, and called Mary her sister secretly, saying, The Master is come, and calleth for thee.</p>
-<p lang="en" data-v="29">As soon as she heard that, she arose quickly, and came unto him.</p>
-<p lang="en" data-v="30">Now Jesus was not yet come into the town, but was in that place where Martha met him.</p>
-<p lang="en" data-v="31">The Jews then which were with her in the house, and comforted her, when they saw Mary, that she rose up hastily and went out, followed her, saying, She goeth unto the grave to weep there.</p>
-<p lang="en" data-v="32">Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying unto him, Lord, if thou hadst been here, my brother had not died.</p>
-<p lang="en" data-v="33">When Jesus therefore saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled,</p>
-<p lang="en" data-v="34">And said, Where have ye laid him? They said unto him, Lord, come and see.</p>
-<p lang="en" data-v="35">Jesus wept.</p>
-<p lang="en" data-v="36">Then said the Jews, Behold how he loved him!</p>
-<p lang="en" data-v="37">And some of them said, Could not this man, which opened the eyes of the blind, have caused that even this man should not have died?</p>
-<p lang="en" data-v="38">Jesus therefore again groaning in himself cometh to the grave. It was a cave, and a stone lay upon it.</p>
-<p lang="en" data-v="39">Jesus said, Take ye away the stone. Martha, the sister of him that was dead, saith unto him, Lord, by this time he stinketh: for he hath been dead four days.</p>
-<p lang="en" data-v="40">Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?</p>
-<p lang="en" data-v="41">Then they took away the stone from the place where the dead was laid. And Jesus lifted up his eyes, and said, Father, I thank thee that thou hast heard me.</p>
-<p lang="en" data-v="42">And I knew that thou hearest me always: but because of the people which stand by I said it, that they may believe that thou hast sent me.</p>
-<p lang="en" data-v="43">And when he thus had spoken, he cried with a loud voice, Lazarus, come forth.</p>
-<p lang="en" data-v="44">And he that was dead came forth, bound hand and foot with graveclothes: and his face was bound about with a napkin. Jesus saith unto them, Loose him, and let him go.</p>
-<p lang="en" data-v="45">Then many of the Jews which came to Mary, and had seen the things which Jesus did, believed on him.</p>
-<p lang="en" data-v="46">But some of them went their ways to the Pharisees, and told them what things Jesus had done.</p>
-<p lang="en" data-v="47">Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.</p>
-<p lang="en" data-v="48">If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.</p>
-<p lang="en" data-v="49">And one of them, named Caiaphas, being the high priest that same year, said unto them, Ye know nothing at all,</p>
-<p lang="en" data-v="50">Nor consider that it is expedient for us, that one man should die for the people, and that the whole nation perish not.</p>
-<p lang="en" data-v="51">And this spake he not of himself: but being high priest that year, he prophesied that Jesus should die for that nation;</p>
-<p lang="en" data-v="52">And not for that nation only, but that also he should gather together in one the children of God that were scattered abroad.</p>
-<p lang="en" data-v="53">Then from that day forth they took counsel together for to put him to death.</p>
-<p lang="en" data-v="54">Jesus therefore walked no more openly among the Jews; but went thence unto a country near to the wilderness, into a city called Ephraim, and there continued with his disciples.</p>
-<p lang="en" data-v="55">And the Jews’ passover was nigh at hand: and many went out of the country up to Jerusalem before the passover, to purify themselves.</p>
-<p lang="en" data-v="56">Then sought they for Jesus, and spake among themselves, as they stood in the temple, What think ye, that he will not come to the feast?</p>
-<p lang="en" data-v="57">Now both the chief priests and the Pharisees had given a commandment, that, if any man knew where he were, he should shew it, that they might take him.</p>
-</div>
-</section>
-<section>
-<h2><a href="../psalmen-118.html">Psalmen 118</a></h2>
-<div class="al">
-<p lang="nl">Allelóuia. 1 Alf</p>
-</div>
-<div class="al">
-<p lang="nl" data-v="1">Gelukzalig zijn de onbevlekten van weg, die voortgaan in de wet van de Heer.</p>
-<p lang="nl" data-v="2">Gelukzalig zijn zij, die Zijn getuigenissen naspeuren; met heel hun hart zullen zij Hem zoeken.</p>
-<p lang="nl" data-v="3">Want de werkers van wetteloosheid zijn niet voortgegaan in Zijn wegen.</p>
-<p lang="nl" data-v="4">U heeft ons bevolen om Uw geboden nauwlettend in acht te nemen.</p>
-<p lang="nl" data-v="5">O, waren Mijn wegen toch recht gemaakt, om Uw inzettingen in acht te nemen!</p>
-<p lang="nl" data-v="6">Dan zou Ik nooit beschaamd worden, terwijl Ik al Uw geboden aanschouw.</p>
-<p lang="nl" data-v="7">Ik zal U openlijk belijden met oprechtheid van hart, wanneer Ik de oordelen van Uw rechtvaardigheid geleerd zal hebben.</p>
-<p lang="nl" data-v="8">Uw inzettingen zal Ik in acht nemen; verlaat Mij toch niet ten uiterste! 2 Beth</p>
-</div>
-<div class="al">
-<p lang="nl" data-v="9">Waarmee zal een jongeman zijn pad recht maken? Door Uw woorden in acht te nemen.</p>
-<p lang="nl" data-v="10">Met heel Mijn hart heb Ik U gezocht; verstoot Mij niet van Uw geboden.</p>
-<p lang="nl" data-v="11">In Mijn hart heb Ik Uw orakelen verborgen, zodat Ik niet tegen U zou zondigen.</p>
-<p lang="nl" data-v="12">Gezegend bent U, o Heer; leer Mij Uw inzettingen.</p>
-<p lang="nl" data-v="13">Met Mijn lippen heb Ik al de oordelen van Uw mond verkondigd.</p>
-<p lang="nl" data-v="14">In de weg van Uw getuigenissen heb Ik een genoegen gehad, zoals in vele rijkdommen.</p>
-<p lang="nl" data-v="15">Ik heb over Uw geboden gesproken, en Ik heb Uw wegen waargenomen.</p>
-<p lang="nl" data-v="16">Aan Uw inzettingen heb Ik Mij toegewijd; Ik ben Uw woorden niet vergeten. 3 Gimel</p>
-</div>
-<div class="al">
-<p lang="nl" data-v="17">Vergeld Uw slaaf; Ik zal leven en Uw woorden in acht nemen.</p>
-<p lang="nl" data-v="18">Ontsluier Mijn ogen, en Ik zal Uw wonderen waarnemen in Uw wet.</p>
-<p lang="nl" data-v="19">Een bijwoner ben Ik op het land; verberg Uw geboden niet voor Mij.</p>
-<p lang="nl" data-v="20">Mijn ziel heeft ernaar verlangd om Uw oordelen altijd te begeren.</p>
-<p lang="nl" data-v="21">U heeft de hoogmoedigen bestraft; vervloekt zijn zij die afwijken van Uw geboden.</p>
-<p lang="nl" data-v="22">Neem schande en minachting van Mij weg, omdat Ik Uw getuigenissen gezocht heb.</p>
-<p lang="nl" data-v="23">Ja, want oversten hebben gezeten en kwaad over Mij gesproken, maar Uw slaaf heeft een genoegen in Uw wet.</p>
-<p lang="nl" data-v="24">Ja, want Uw getuigenissen zijn Mijn toewijding, en Uw inzettingen Mijn raad.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-156.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-156.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-155.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-157.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 156</h1><p class="pl-eenv"><a class="lzbtn" href="dag-156-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-11&quot;, &quot;Ioánnes 11&quot;], [&quot;psalmen-118&quot;, &quot;Psalmen 118&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/cant-onzevader.html">Het gebed van de Heer (Matthaíos 6:9–13)</a></li>
 <li><a href="../../en/psalms/psalm119.html">Psalm 119</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm120.html">Psalm 120</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-155.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-157.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

@@ -1,186 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 231</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-230.html">‹ Previous day</a><a href="day-232.html">Next day ›</a><a href="day-231-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 231</h1>
-<section>
-<h2><a href="../marcus-16.html">Márkos 16</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And when the sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome, had bought sweet spices, that they might come and anoint him.</p>
-<p lang="en" data-v="2">And very early in the morning the first day of the week, they came unto the sepulchre at the rising of the sun.</p>
-<p lang="en" data-v="3">And they said among themselves, Who shall roll us away the stone from the door of the sepulchre?</p>
-<p lang="en" data-v="4">And when they looked, they saw that the stone was rolled away: for it was very great.</p>
-<p lang="en" data-v="5">And entering into the sepulchre, they saw a young man sitting on the right side, clothed in a long white garment; and they were affrighted.</p>
-<p lang="en" data-v="6">And he saith unto them, Be not affrighted: Ye seek Jesus of Nazareth, which was crucified: he is risen; he is not here: behold the place where they laid him.</p>
-<p lang="en" data-v="7">But go your way, tell his disciples and Peter that he goeth before you into Galilee: there shall ye see him, as he said unto you.</p>
-<p lang="en" data-v="8">And they went out quickly, and fled from the sepulchre; for they trembled and were amazed: neither said they any thing to any man; for they were afraid.</p>
-<p lang="en" data-v="9">Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils.</p>
-<p lang="en" data-v="10">And she went and told them that had been with him, as they mourned and wept.</p>
-<p lang="en" data-v="11">And they, when they had heard that he was alive, and had been seen of her, believed not.</p>
-<p lang="en" data-v="12">After that he appeared in another form unto two of them, as they walked, and went into the country.</p>
-<p lang="en" data-v="13">And they went and told it unto the residue: neither believed they them.</p>
-<p lang="en" data-v="14">Afterward he appeared unto the eleven as they sat at meat, and upbraided them with their unbelief and hardness of heart, because they believed not them which had seen him after he was risen.</p>
-<p lang="en" data-v="15">And he said unto them, Go ye into all the world, and preach the gospel to every creature.</p>
-<p lang="en" data-v="16">He that believeth and is baptized shall be saved; but he that believeth not shall be damned.</p>
-<p lang="en" data-v="17">And these signs shall follow them that believe; In my name shall they cast out devils; they shall speak with new tongues;</p>
-<p lang="en" data-v="18">They shall take up serpents; and if they drink any deadly thing, it shall not hurt them; they shall lay hands on the sick, and they shall recover.</p>
-<p lang="en" data-v="19">So then after the Lord had spoken unto them, he was received up into heaven, and sat on the right hand of God.</p>
-<p lang="en" data-v="20">And they went forth, and preached every where, the Lord working with them, and confirming the word with signs following. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-korintiers-1.html">1 Corinthians 1</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Paul, called to be an apostle of Jesus Christ through the will of God, and Sosthenes our brother,</p>
-<p lang="en" data-v="2">Unto the church of God which is at Corinth, to them that are sanctified in Christ Jesus, called to be saints, with all that in every place call upon the name of Jesus Christ our Lord, both theirs and ours:</p>
-<p lang="en" data-v="3">Grace be unto you, and peace, from God our Father, and from the Lord Jesus Christ.</p>
-<p lang="en" data-v="4">I thank my God always on your behalf, for the grace of God which is given you by Jesus Christ;</p>
-<p lang="en" data-v="5">That in every thing ye are enriched by him, in all utterance, and in all knowledge;</p>
-<p lang="en" data-v="6">Even as the testimony of Christ was confirmed in you:</p>
-<p lang="en" data-v="7">So that ye come behind in no gift; waiting for the coming of our Lord Jesus Christ:</p>
-<p lang="en" data-v="8">Who shall also confirm you unto the end, that ye may be blameless in the day of our Lord Jesus Christ.</p>
-<p lang="en" data-v="9">God is faithful, by whom ye were called unto the fellowship of his Son Jesus Christ our Lord.</p>
-<p lang="en" data-v="10">Now I beseech you, brethren, by the name of our Lord Jesus Christ, that ye all speak the same thing, and that there be no divisions among you; but that ye be perfectly joined together in the same mind and in the same judgment.</p>
-<p lang="en" data-v="11">For it hath been declared unto me of you, my brethren, by them which are of the house of Chloe, that there are contentions among you.</p>
-<p lang="en" data-v="12">Now this I say, that every one of you saith, I am of Paul; and I of Apollos; and I of Cephas; and I of Christ.</p>
-<p lang="en" data-v="13">Is Christ divided? was Paul crucified for you? or were ye baptized in the name of Paul?</p>
-<p lang="en" data-v="14">I thank God that I baptized none of you, but Crispus and Gaius;</p>
-<p lang="en" data-v="15">Lest any should say that I had baptized in mine own name.</p>
-<p lang="en" data-v="16">And I baptized also the household of Stephanas: besides, I know not whether I baptized any other.</p>
-<p lang="en" data-v="17">For Christ sent me not to baptize, but to preach the gospel: not with wisdom of words, lest the cross of Christ should be made of none effect.</p>
-<p lang="en" data-v="18">For the preaching of the cross is to them that perish foolishness; but unto us which are saved it is the power of God.</p>
-<p lang="en" data-v="19">For it is written, I will destroy the wisdom of the wise, and will bring to nothing the understanding of the prudent.</p>
-<p lang="en" data-v="20">Where is the wise? where is the scribe? where is the disputer of this world? hath not God made foolish the wisdom of this world?</p>
-<p lang="en" data-v="21">For after that in the wisdom of God the world by wisdom knew not God, it pleased God by the foolishness of preaching to save them that believe.</p>
-<p lang="en" data-v="22">For the Jews require a sign, and the Greeks seek after wisdom:</p>
-<p lang="en" data-v="23">But we preach Christ crucified, unto the Jews a stumblingblock, and unto the Greeks foolishness;</p>
-<p lang="en" data-v="24">But unto them which are called, both Jews and Greeks, Christ the power of God, and the wisdom of God.</p>
-<p lang="en" data-v="25">Because the foolishness of God is wiser than men; and the weakness of God is stronger than men.</p>
-<p lang="en" data-v="26">For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:</p>
-<p lang="en" data-v="27">But God hath chosen the foolish things of the world to confound the wise; and God hath chosen the weak things of the world to confound the things which are mighty;</p>
-<p lang="en" data-v="28">And base things of the world, and things which are despised, hath God chosen, yea, and things which are not, to bring to nought things that are:</p>
-<p lang="en" data-v="29">That no flesh should glory in his presence.</p>
-<p lang="en" data-v="30">But of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption:</p>
-<p lang="en" data-v="31">That, according as it is written, He that glorieth, let him glory in the Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../judit-1.html">Ioudíth 1</a></h2>
-<div class="al">
-<p lang="en" data-v="1">In the twelfth year of the reign of Nabuchodonosor, who reigned in Nineve, the great city; in the days of Arphaxad, which reigned over the Medes in Ecbatane,</p>
-<p lang="en" data-v="2">and built in Ecbatane walls round about of stones hewn three cubits broad and six cubits long, and made the height of the wall seventy cubits, and the breadth thereof fifty cubits:</p>
-<p lang="en" data-v="3">and set the towers thereof upon the gates of it, an hundred cubits high, and the breadth thereof in the foundation threescore cubits:</p>
-<p lang="en" data-v="4">and he made the gates thereof, even gates that were raised to the height of seventy cubits, and the breadth of them was forty cubits, for the going forth of his mighty armies, and for the setting in array of his footmen:</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Even in those days king Nabuchodonosor made war with king Arphaxad in the great plain, which is the plain in the borders of Ragau.</p>
-<p lang="en" data-v="6">And there came unto him all they that dwelt in the hill country, and all that dwelt by Euphrates, and Tigris, and Hydaspes, and the plain of Arioch the king of the Elymeans, and very many nations of the sons of Cheleul, assembled themselves to the battle.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">Then Nabuchodonosor king of the Assyrians sent unto all that dwelt in Persia, and to all that dwelt westward, and to those that dwelt in Cilicia, and Damascus, and Libanus, and Antilibanus, and to all that dwelt upon the sea coast,</p>
-<p lang="en" data-v="8">and to those among the nations that were of Carmel, and Galaad, and the higher Galilee, and the great plain of Esdrelom,</p>
-<p lang="en" data-v="9">and to all that were in Samaria and the cities thereof, and beyond Jordan unto Jerusalem, and Betane, and Chellus, and Kades, and the river of Egypt, and Taphnes, and Ramesse, and all the land of Gesem,</p>
-<p lang="en" data-v="10">until ye come beyond Tanis and Memphis, and to all the inhabitants of Egypt, until ye come to the borders of Ethiopia.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">But all the inhabitants of the land made light of the commandment of Nabuchodonosor king of the Assyrians, neither went they with him to the battle; for they were not afraid of him: yea, he was before them as one man, and they sent away his ambassadors from them without effect, and with disgrace.</p>
-<p lang="en" data-v="12">Therefore Nabuchodonosor was very angry with all this country, and sware by his throne and kingdom, that he would surely be avenged upon all those coasts of Cilicia, and Damascus, and Syria, and that he would slay with the sword all the inhabitants of the land of Moab, and the children of Ammon, and all Judea, and all that were in Egypt, till ye come to the borders of the two seas.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Then he marched in battle array with his power against king Arphaxad in the seventeenth year, and he prevailed in his battle: for he overthrew all the power of Arphaxad, and all his horsemen, and all his chariots,</p>
-<p lang="en" data-v="14">and became lord of his cities, and came unto Ecbatane, and took the towers, and spoiled the streets thereof, and turned the beauty thereof into shame.</p>
-<p lang="en" data-v="15">He took also Arphaxad in the mountains of Ragau, and smote him through with his darts, and destroyed him utterly that day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">So he returned afterward to Nineve, both he and all his company of sundry nations, being a very great multitude of men of war, and there he took his ease, and banqueted, both he and his army, an hundred and twenty days.</p>
-</div>
-</section>
-<section>
-<h2><a href="../judit-2.html">Ioudíth 2</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And in the eighteenth year, the two and twentieth day of the first month, there was talk in the house of Nabuchodonosor king of the Assyrians, that he should, as he said, avenge himself on all the earth.</p>
-<p lang="en" data-v="2">So he called unto him all his officers, and all his nobles, and communicated with them his secret counsel, and concluded the afflicting of the whole earth out of his own mouth.</p>
-<p lang="en" data-v="3">Then they decreed to destroy all flesh, that did not obey the commandment of his mouth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And when he had ended his counsel, Nabuchodonosor king of the Assyrians called Holofernes the chief captain of his army, which was next unto him, and said unto him,</p>
-<p lang="en" data-v="5">Thus saith the great king, the lord of the whole earth, Behold, thou shalt go forth from my presence, and take with thee men that trust in their own strength, of footmen an hundred and twenty thousand; and the number of horses with their riders twelve thousand.</p>
-<p lang="en" data-v="6">And thou shalt go against all the west country, because they disobeyed my commandment:</p>
-<p lang="en" data-v="7">and thou shalt declare unto them, that they prepare for me earth and water: for I will go forth in my wrath against them, and will cover the whole face of the earth with the feet of mine army, and I will give them for a spoil unto them:</p>
-<p lang="en" data-v="8">so that their slain shall fill their valleys and brooks, and the river shall be filled with their dead, till it overflow:</p>
-<p lang="en" data-v="9">and I will lead them captives to the utmost parts of all the earth.</p>
-<p lang="en" data-v="10">Thou therefore shalt go forth, and take beforehand for me all their coasts: and if they will yield themselves unto thee, thou shalt reserve them for me till the day of their punishment.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">But concerning them that rebel, let not thine eye spare them; but put them to the slaughter, and spoil them wheresoever thou goest.</p>
-<p lang="en" data-v="12">For as I live, and by the power of my kingdom, whatsoever I have spoken, that will I do by mine hand.</p>
-<p lang="en" data-v="13">And take thou heed that thou transgress none of the commandments of thy lord, but accomplish them fully, as I have commanded thee, and defer not to do them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Then Holofernes went forth from the presence of his lord, and called all the governors and captains, and the officers of the army of Assur;</p>
-<p lang="en" data-v="15">and he mustered the chosen men for the battle, as his lord had commanded him, unto an hundred and twenty thousand, and twelve thousand archers on horseback;</p>
-<p lang="en" data-v="16">and he ranged them, as a great army is ordered for the war.</p>
-<p lang="en" data-v="17">And he took camels and asses for their carriages, a very great number; and sheep and oxen and goats without number for their provision:</p>
-<p lang="en" data-v="18">and plenty of victual for every man of the army, and very much gold and silver out of the king&#x27;s house.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">Then he went forth and all his power to go before king Nabuchodonosor in the voyage, and to cover all the face of the earth westward with their chariots, and horsemen and their chosen footmen.</p>
-<p lang="en" data-v="20">A great number also of sundry countries came with them like locusts, and like the sand of the earth: for the multitude was without number.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">And they went forth of Nineve three days&#x27; journey toward the plain of Bectileth, and pitched from Bectileth near the mountain which is at the left hand of the upper Cilicia.</p>
-<p lang="en" data-v="22">Then he took all his army, his footmen, and horsemen, and chariots, and went from thence into the hill country;</p>
-<p lang="en" data-v="23">and destroyed Phud and Lud, and spoiled all the children of Rasses, and the children of Ismael, which were toward the wilderness at the south of the land of the Chellians.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">Then he went over Euphrates, and went through Mesopotamia, and destroyed all the high cities that were upon the river Arbonai, till ye come to the sea.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">And he took the borders of Cilicia, and killed all that resisted him, and came to the borders of Japheth, which were toward the south, over against Arabia.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">He compassed also all the children of Madian, and burned up their tabernacles, and spoiled their sheepcotes.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">Then he went down into the plain of Damascus in the time of wheat harvest, and burnt up all their fields, and destroyed their flocks and herds, also he spoiled their cities, and utterly wasted their countries, and smote all their young men with the edge of the sword.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">Therefore the fear and dread of him fell upon all the inhabitants of the sea coasts, which were in Sidon and Tyrus, and them that dwelt in Sur and Ocina, and all that dwelt in Jemnaan; and they that dwelt in Azotus and Ascalon feared him greatly.</p>
-</div>
-</section>
-<section>
-<h2><a href="../judit-3.html">Ioudíth 3</a></h2>
-<div class="al">
-<p lang="en" data-v="1">So they sent ambassadors unto him to treat of peace, saying,</p>
-<p lang="en" data-v="2">Behold, we the servants of Nabuchodonosor the great king lie before thee; use us as shall be good in thy sight.</p>
-<p lang="en" data-v="3">Behold, our houses, and all our places, and all our fields of wheat, and flocks, and herds, and all the lodges of our tents, lie before thy face; use them as it pleaseth thee.</p>
-<p lang="en" data-v="4">Behold, even our cities and the inhabitants thereof are thy servants; come and deal with them as seemeth good unto thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">So the men came to Holofernes, and declared unto him after this manner.</p>
-<p lang="en" data-v="6">Then came he down toward the sea coast, both he and his army, and set garrisons in the high cities, and took out of them chosen men for aid.</p>
-<p lang="en" data-v="7">So they and all the country round about received him with garlands, with dances, and with timbrels.</p>
-<p lang="en" data-v="8">Yet he did cast down their frontiers, and cut down their groves: for he had decreed to destroy all the gods of the land, that all nations should worship Nabuchodonosor only, and that all tongues and tribes should call upon him as a god.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Also he came over against Esdraelon near unto Judea, over against the great strait of Judea.</p>
-<p lang="en" data-v="10">And he pitched between Geba and Scythopolis, and there he tarried a whole month, that he might gather together all the carriages of his army.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-231.html" hreflang="nl" lang="nl">NL</a><a href="day-231.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-230.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-232.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 231</h1><p class="pl-eenv"><a class="lzbtn" href="day-231-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;marcus-16&quot;, &quot;Márkos 16&quot;], [&quot;1-korintiers-1&quot;, &quot;1 Corinthians 1&quot;], [&quot;judit-1&quot;, &quot;Ioudíth 1&quot;], [&quot;judit-2&quot;, &quot;Ioudíth 2&quot;], [&quot;judit-3&quot;, &quot;Ioudíth 3&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/psalm32.html">Psalm 32</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-230.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-232.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

@@ -1,182 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 346</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-345.html">‹ Previous day</a><a href="day-347.html">Next day ›</a><a href="day-346-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 346</h1>
-<section>
-<h2><a href="../johannes-18.html">Ioánnes 18</a></h2>
-<div class="al">
-<p lang="en" data-v="1">When Jesus had spoken these words, he went forth with his disciples over the brook Cedron, where was a garden, into the which he entered, and his disciples.</p>
-<p lang="en" data-v="2">And Judas also, which betrayed him, knew the place: for Jesus ofttimes resorted thither with his disciples.</p>
-<p lang="en" data-v="3">Judas then, having received a band of men and officers from the chief priests and Pharisees, cometh thither with lanterns and torches and weapons.</p>
-<p lang="en" data-v="4">Jesus therefore, knowing all things that should come upon him, went forth, and said unto them, Whom seek ye?</p>
-<p lang="en" data-v="5">They answered him, Jesus of Nazareth. Jesus saith unto them, I am he. And Judas also, which betrayed him, stood with them.</p>
-<p lang="en" data-v="6">As soon then as he had said unto them, I am he, they went backward, and fell to the ground.</p>
-<p lang="en" data-v="7">Then asked he them again, Whom seek ye? And they said, Jesus of Nazareth.</p>
-<p lang="en" data-v="8">Jesus answered, I have told you that I am he: if therefore ye seek me, let these go their way:</p>
-<p lang="en" data-v="9">That the saying might be fulfilled, which he spake, Of them which thou gavest me have I lost none.</p>
-<p lang="en" data-v="10">Then Simon Peter having a sword drew it, and smote the high priest’s servant, and cut off his right ear. The servant’s name was Malchus.</p>
-<p lang="en" data-v="11">Then said Jesus unto Peter, Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?</p>
-<p lang="en" data-v="12">Then the band and the captain and officers of the Jews took Jesus, and bound him,</p>
-<p lang="en" data-v="13">And led him away to Annas first; for he was father in law to Caiaphas, which was the high priest that same year.</p>
-<p lang="en" data-v="14">Now Caiaphas was he, which gave counsel to the Jews, that it was expedient that one man should die for the people.</p>
-<p lang="en" data-v="15">And Simon Peter followed Jesus, and so did another disciple: that disciple was known unto the high priest, and went in with Jesus into the palace of the high priest.</p>
-<p lang="en" data-v="16">But Peter stood at the door without. Then went out that other disciple, which was known unto the high priest, and spake unto her that kept the door, and brought in Peter.</p>
-<p lang="en" data-v="17">Then saith the damsel that kept the door unto Peter, Art not thou also one of this man’s disciples? He saith, I am not.</p>
-<p lang="en" data-v="18">And the servants and officers stood there, who had made a fire of coals; for it was cold: and they warmed themselves: and Peter stood with them, and warmed himself.</p>
-<p lang="en" data-v="19">The high priest then asked Jesus of his disciples, and of his doctrine.</p>
-<p lang="en" data-v="20">Jesus answered him, I spake openly to the world; I ever taught in the synagogue, and in the temple, whither the Jews always resort; and in secret have I said nothing.</p>
-<p lang="en" data-v="21">Why askest thou me? ask them which heard me, what I have said unto them: behold, they know what I said.</p>
-<p lang="en" data-v="22">And when he had thus spoken, one of the officers which stood by struck Jesus with the palm of his hand, saying, Answerest thou the high priest so?</p>
-<p lang="en" data-v="23">Jesus answered him, If I have spoken evil, bear witness of the evil: but if well, why smitest thou me?</p>
-<p lang="en" data-v="24">Now Annas had sent him bound unto Caiaphas the high priest.</p>
-<p lang="en" data-v="25">And Simon Peter stood and warmed himself. They said therefore unto him, Art not thou also one of his disciples? He denied it, and said, I am not.</p>
-<p lang="en" data-v="26">One of the servants of the high priest, being his kinsman whose ear Peter cut off, saith, Did not I see thee in the garden with him?</p>
-<p lang="en" data-v="27">Peter then denied again: and immediately the cock crew.</p>
-<p lang="en" data-v="28">Then led they Jesus from Caiaphas unto the hall of judgment: and it was early; and they themselves went not into the judgment hall, lest they should be defiled; but that they might eat the passover.</p>
-<p lang="en" data-v="29">Pilate then went out unto them, and said, What accusation bring ye against this man?</p>
-<p lang="en" data-v="30">They answered and said unto him, If he were not a malefactor, we would not have delivered him up unto thee.</p>
-<p lang="en" data-v="31">Then said Pilate unto them, Take ye him, and judge him according to your law. The Jews therefore said unto him, It is not lawful for us to put any man to death:</p>
-<p lang="en" data-v="32">That the saying of Jesus might be fulfilled, which he spake, signifying what death he should die.</p>
-<p lang="en" data-v="33">Then Pilate entered into the judgment hall again, and called Jesus, and said unto him, Art thou the King of the Jews?</p>
-<p lang="en" data-v="34">Jesus answered him, Sayest thou this thing of thyself, or did others tell it thee of me?</p>
-<p lang="en" data-v="35">Pilate answered, Am I a Jew? Thine own nation and the chief priests have delivered thee unto me: what hast thou done?</p>
-<p lang="en" data-v="36">Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence.</p>
-<p lang="en" data-v="37">Pilate therefore said unto him, Art thou a king then? Jesus answered, Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice.</p>
-<p lang="en" data-v="38">Pilate saith unto him, What is truth? And when he had said this, he went out again unto the Jews, and saith unto them, I find in him no fault at all.</p>
-<p lang="en" data-v="39">But ye have a custom, that I should release unto you one at the passover: will ye therefore that I release unto you the King of the Jews?</p>
-<p lang="en" data-v="40">Then cried they all again, saying, Not this man, but Barabbas. Now Barabbas was a robber.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-49.html">Sirách 49</a></h2>
-<div class="al">
-<p lang="en" data-v="1">The remembrance of Josias is like the composition of the perfume that is made by the art of the apothecary: it is sweet as honey in all mouths, and as music at a banquet of wine.</p>
-<p lang="en" data-v="2">He behaved himself uprightly in the conversion of the people, and took away the abominations of iniquity.</p>
-<p lang="en" data-v="3">He directed his heart unto the Lord, and in the time of the ungodly he established the worship of God.</p>
-<p lang="en" data-v="4">All, except David and Ezekias and Josias, were defective: for they forsook the law of the most High, even the kings of Juda failed;</p>
-<p lang="en" data-v="5">for they gave their power unto others, and their glory to a strange nation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">They burnt the chosen city of the sanctuary, and made the streets desolate, according to the prophecy of Jeremias.</p>
-<p lang="en" data-v="7">For they entreated him evil, who nevertheless was a prophet, sanctified in his mother&#x27;s womb, that he might root out, and afflict, and destroy; and that he might build up also, and plant.</p>
-<p lang="en" data-v="8">It was Ezekiel who saw the glorious vision, which was shewed him upon the chariot of the cherubim.</p>
-<p lang="en" data-v="9">For he made mention of the enemies under the figure of the rain, and directed them that went right.</p>
-<p lang="en" data-v="10">And of the twelve prophets let the memorial be blessed, and let their bones flourish again out of their place: for they comforted Jacob, and delivered them by assured hope.</p>
-<p lang="en" data-v="11">How shall we magnify Zorobabel? he was even as a signet on the right hand:</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">So was Jesus the son of Josedec: who in their time builded the house, and set up an holy temple to the Lord, which was prepared for everlasting glory.</p>
-<p lang="en" data-v="13">And among the elect was Neemias, whose renown is great, who raised up for us the walls that were fallen, and set up the gates and the bars, and raised up our ruins again.</p>
-<p lang="en" data-v="14">But upon the earth was no man created like Enoch; for he was taken from the earth.</p>
-<p lang="en" data-v="15">Neither was there a man born like unto Joseph, a governor of his brethren, a stay of the people, whose bones were regarded of the Lord.</p>
-<p lang="en" data-v="16">Sem and Seth were in great honour among men, and so was Adam above every living thing in the creation.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-50.html">Sirách 50</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Simon the high priest, the son of Onias, who in his life repaired the house again, and in his days fortified the temple:</p>
-<p lang="en" data-v="2">and by him was built from the foundation the double height, the high fortress of the wall about the temple:</p>
-<p lang="en" data-v="3">in his days the cistern to receive water, being in compass as the sea, was covered with plates of brass:</p>
-<p lang="en" data-v="4">he took care of the temple that it should not fall, and fortified the city against besieging:</p>
-<p lang="en" data-v="5">how was he honoured in the midst of the people in his coming out of the sanctuary!</p>
-<p lang="en" data-v="6">He was as the morning star in the midst of a cloud, and as the moon at the full:</p>
-<p lang="en" data-v="7">as the sun shining upon the temple of the most High, and as the rainbow giving light in the bright clouds:</p>
-<p lang="en" data-v="8">and as the flower of roses in the spring of the year, as lilies by the rivers of waters, and as the branches of the frankincense tree in the time of summer:</p>
-<p lang="en" data-v="9">as fire and incense in the censer, and as a vessel of beaten gold set with all manner of precious stones:</p>
-<p lang="en" data-v="10">and as a fair olive tree budding forth fruit, and as a cypress tree which groweth up to the clouds.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">When he put on the robe of honour, and was clothed with the perfection of glory, when he went up to the holy altar, he made the garment of holiness honourable.</p>
-<p lang="en" data-v="12">When he took the portions out of the priests&#x27; hands, he himself stood by the hearth of the altar, compassed with his brethren round about, as a young cedar in Libanus; and as palm trees compassed they him round about.</p>
-<p lang="en" data-v="13">So were all the sons of Aaron in their glory, and the oblations of the Lord in their hands, before all the congregation of Israel.</p>
-<p lang="en" data-v="14">And finishing the service at the altar, that he might adorn the offering of the most high Almighty,</p>
-<p lang="en" data-v="15">he stretched out his hand to the cup, and poured of the blood of the grape, he poured out at the foot of the altar a sweetsmelling savour unto the most high King of all.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Then shouted the sons of Aaron, and sounded the silver trumpets, and made a great noise to be heard, for a remembrance before the most High.</p>
-<p lang="en" data-v="17">Then all the people together hasted, and fell down to the earth upon their faces to worship their Lord God Almighty, the most High.</p>
-<p lang="en" data-v="18">The singers also sang praises with their voices, with great variety of sounds was there made sweet melody.</p>
-<p lang="en" data-v="19">And the people besought the Lord, the most High, by prayer before him that is merciful, till the solemnity of the Lord was ended, and they had finished his service.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Then he went down, and lifted up his hands over the whole congregation of the children of Israel, to give the blessing of the Lord with his lips, and to rejoice in his name.</p>
-<p lang="en" data-v="21">And they bowed themselves down to worship the second time, that they might receive a blessing from the most High.</p>
-<p lang="en" data-v="22">Now therefore bless ye the God of all, which only doeth wondrous things every where, which exalteth our days from the womb, and dealeth with us according to his mercy.</p>
-<p lang="en" data-v="23">He grant us joyfulness of heart, and that peace may be in our days in Israel for ever:</p>
-<p lang="en" data-v="24">that he would confirm his mercy with us, and deliver us at his time!</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">There be two manner of nations which my heart abhorreth, and the third is no nation:</p>
-<p lang="en" data-v="26">they that sit upon the mountain of Samaria, and they that dwell among the Philistines, and that foolish people that dwell in Sichem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">Jesus the son of Sirach of Jerusalem hath written in this book the instruction of understanding and knowledge, who out of his heart poured forth wisdom.</p>
-<p lang="en" data-v="28">Blessed is he that shall be exercised in these things: and he that layeth them up in his heart shall become wise.</p>
-<p lang="en" data-v="29">For if he do them, he shall be strong to all things: for the light of the Lord is his path.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-51.html">Sirách 51</a></h2>
-<div class="al">
-<p lang="en" data-v="1">I will thank thee, O Lord and King, and praise thee, O God my Saviour: I do give praise unto thy name:</p>
-<p lang="en" data-v="2">for thou art my defender and helper, and hast preserved my body from destruction, and from the snare of the slanderous tongue, and from the lips that forge lies, and hast been mine helper against mine adversaries:</p>
-<p lang="en" data-v="3">and hast delivered me, according to the multitude of thy mercies and greatness of thy name, from the teeth of them that were ready to devour me, and out of the hands of such as sought after my life, and from the manifold afflictions which I had;</p>
-<p lang="en" data-v="4">from the choking of fire on every side, and from the midst of the fire which I kindled not;</p>
-<p lang="en" data-v="5">from the depth of the belly of hell, from an unclean tongue, and from lying words.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">By an accusation to the king from an unrighteous tongue my soul drew near even unto death, my life was near to the hell beneath.</p>
-<p lang="en" data-v="7">They compassed me on every side, and there was no man to help me: I looked for the succour of men, but there was none.</p>
-<p lang="en" data-v="8">Then thought I upon thy mercy, O Lord, and upon thy acts of old, how thou deliverest such as wait for thee, and savest them out of the hands of the enemies.</p>
-<p lang="en" data-v="9">Then lifted I up my supplication from the earth, and prayed for deliverance from death.</p>
-<p lang="en" data-v="10">I called upon the Lord, the Father of my Lord, that he would not leave me in the days of my trouble, and in the time of the proud, when there was no help.</p>
-<p lang="en" data-v="11">I will praise thy name continually, and will sing praise with thanksgiving; and so my prayer was heard:</p>
-<p lang="en" data-v="12">for thou savedst me from destruction, and deliveredst me from the evil time: therefore will I give thanks, and praise thee, and bless thy name, O Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">When I was yet young, or ever I went abroad, I desired wisdom openly in my prayer.</p>
-<p lang="en" data-v="14">I prayed for her before the temple, and will seek her out even to the end.</p>
-<p lang="en" data-v="15">Even from the flower till the grape was ripe hath my heart delighted in her: my foot went the right way, from my youth up sought I after her.</p>
-<p lang="en" data-v="16">I bowed down mine ear a little, and received her, and gat much learning.</p>
-<p lang="en" data-v="17">I profited therein, therefore will I ascribe the glory unto him that giveth me wisdom.</p>
-<p lang="en" data-v="18">For I purposed to do after her, and earnestly I followed that which is good; so shall I not be confounded.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">My soul hath wrestled with her, and in my doings I was exact: I stretched forth my hands to the heaven above, and bewailed my ignorances of her.</p>
-<p lang="en" data-v="20">I directed my soul unto her, and I found her in pureness: I have had my heart joined with her from the beginning, therefore shall I not be forsaken.</p>
-<p lang="en" data-v="21">My heart was troubled in seeking her: therefore have I gotten a good possession.</p>
-<p lang="en" data-v="22">The Lord hath given me a tongue for my reward, and I will praise him therewith.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Draw near unto me, ye unlearned, and dwell in the house of learning.</p>
-<p lang="en" data-v="24">Wherefore are ye slow, and what say ye of these things, seeing your souls are very thirsty?</p>
-<p lang="en" data-v="25">I opened my mouth, and said, Buy her for yourselves without money.</p>
-<p lang="en" data-v="26">Put your neck under the yoke, and let your soul receive instruction: she is hard at hand to find.</p>
-<p lang="en" data-v="27">Behold with your eyes, how that I have had but little labour, and have gotten unto me much rest.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">Get learning with a great sum of money, and get much gold by her.</p>
-<p lang="en" data-v="29">Let your soul rejoice in his mercy, and be not ashamed of his praise.</p>
-<p lang="en" data-v="30">Work your work betimes, and in his time he will give you your reward.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-346.html" hreflang="nl" lang="nl">NL</a><a href="day-346.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-345.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-347.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 346</h1><p class="pl-eenv"><a class="lzbtn" href="day-346-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-18&quot;, &quot;Ioánnes 18&quot;], [&quot;sirach-49&quot;, &quot;Sirách 49&quot;], [&quot;sirach-50&quot;, &quot;Sirách 50&quot;], [&quot;sirach-51&quot;, &quot;Sirách 51&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-mariam.html">Ode of Mariám (Lóukas 1:46–55)</a></li>
 <li><a href="../../../en/psalms/psalm129.html">Psalm 129</a></li>
 <li><a href="../../../en/psalms/psalm130.html">Psalm 130</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-345.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-347.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

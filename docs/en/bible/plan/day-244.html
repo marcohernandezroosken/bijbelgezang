@@ -1,202 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 244</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-243.html">‹ Previous day</a><a href="day-245.html">Next day ›</a><a href="day-244-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 244</h1>
-<section>
-<h2><a href="../2-korintiers-9.html">2 Corinthians 9</a></h2>
-<div class="al">
-<p lang="en" data-v="1">For as touching the ministering to the saints, it is superfluous for me to write to you:</p>
-<p lang="en" data-v="2">For I know the forwardness of your mind, for which I boast of you to them of Macedonia, that Achaia was ready a year ago; and your zeal hath provoked very many.</p>
-<p lang="en" data-v="3">Yet have I sent the brethren, lest our boasting of you should be in vain in this behalf; that, as I said, ye may be ready:</p>
-<p lang="en" data-v="4">Lest haply if they of Macedonia come with me, and find you unprepared, we (that we say not, ye) should be ashamed in this same confident boasting.</p>
-<p lang="en" data-v="5">Therefore I thought it necessary to exhort the brethren, that they would go before unto you, and make up beforehand your bounty, whereof ye had notice before, that the same might be ready, as a matter of bounty, and not as of covetousness.</p>
-<p lang="en" data-v="6">But this I say, He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully.</p>
-<p lang="en" data-v="7">Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.</p>
-<p lang="en" data-v="8">And God is able to make all grace abound toward you; that ye, always having all sufficiency in all things, may abound to every good work:</p>
-<p lang="en" data-v="9">(As it is written, He hath dispersed abroad; he hath given to the poor: his righteousness remaineth for ever.</p>
-<p lang="en" data-v="10">Now he that ministereth seed to the sower both minister bread for your food, and multiply your seed sown, and increase the fruits of your righteousness;)</p>
-<p lang="en" data-v="11">Being enriched in every thing to all bountifulness, which causeth through us thanksgiving to God.</p>
-<p lang="en" data-v="12">For the administration of this service not only supplieth the want of the saints, but is abundant also by many thanksgivings unto God;</p>
-<p lang="en" data-v="13">Whiles by the experiment of this ministration they glorify God for your professed subjection unto the gospel of Christ, and for your liberal distribution unto them, and unto all men;</p>
-<p lang="en" data-v="14">And by their prayer for you, which long after you for the exceeding grace of God in you.</p>
-<p lang="en" data-v="15">Thanks be unto God for his unspeakable gift.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-korintiers-10.html">2 Corinthians 10</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now I Paul myself beseech you by the meekness and gentleness of Christ, who in presence am base among you, but being absent am bold toward you:</p>
-<p lang="en" data-v="2">But I beseech you, that I may not be bold when I am present with that confidence, wherewith I think to be bold against some, which think of us as if we walked according to the flesh.</p>
-<p lang="en" data-v="3">For though we walk in the flesh, we do not war after the flesh:</p>
-<p lang="en" data-v="4">(For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)</p>
-<p lang="en" data-v="5">Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;</p>
-<p lang="en" data-v="6">And having in a readiness to revenge all disobedience, when your obedience is fulfilled.</p>
-<p lang="en" data-v="7">Do ye look on things after the outward appearance? If any man trust to himself that he is Christ’s, let him of himself think this again, that, as he is Christ’s, even so are we Christ’s.</p>
-<p lang="en" data-v="8">For though I should boast somewhat more of our authority, which the Lord hath given us for edification, and not for your destruction, I should not be ashamed:</p>
-<p lang="en" data-v="9">That I may not seem as if I would terrify you by letters.</p>
-<p lang="en" data-v="10">For his letters, say they, are weighty and powerful; but his bodily presence is weak, and his speech contemptible.</p>
-<p lang="en" data-v="11">Let such an one think this, that, such as we are in word by letters when we are absent, such will we be also in deed when we are present.</p>
-<p lang="en" data-v="12">For we dare not make ourselves of the number, or compare ourselves with some that commend themselves: but they measuring themselves by themselves, and comparing themselves among themselves, are not wise.</p>
-<p lang="en" data-v="13">But we will not boast of things without our measure, but according to the measure of the rule which God hath distributed to us, a measure to reach even unto you.</p>
-<p lang="en" data-v="14">For we stretch not ourselves beyond our measure, as though we reached not unto you: for we are come as far as to you also in preaching the gospel of Christ:</p>
-<p lang="en" data-v="15">Not boasting of things without our measure, that is, of other men’s labours; but having hope, when your faith is increased, that we shall be enlarged by you according to our rule abundantly,</p>
-<p lang="en" data-v="16">To preach the gospel in the regions beyond you, and not to boast in another man’s line of things made ready to our hand.</p>
-<p lang="en" data-v="17">But he that glorieth, let him glory in the Lord.</p>
-<p lang="en" data-v="18">For not he that commendeth himself is approved, but whom the Lord commendeth.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jeremia-22.html">Ieremías 22</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Thus saith the Lord; Go thou, and go down to the house of the king of Juda, and thou shalt speak there this word,</p>
-<p lang="en" data-v="2">and thou shalt say, Hear the word of the Lord, O king of Juda, that sittest on the throne of David, thou, and thy house, and thy people, and they that go in at these gates:</p>
-<p lang="en" data-v="3">thus saith the Lord; Execute ye judgment and justice, and rescue the spoiled out of the hand of him that wrongs him: and oppress not the stranger, and orphan, and widow, and sin not, and shed no innocent blood in this place.</p>
-<p lang="en" data-v="4">For if ye will indeed perform this word, then shall there enter in by the gates of this house kings sitting upon the throne of David, and riding on chariots and horses, they, and their servants, and their people.</p>
-<p lang="en" data-v="5">But if ye will not perform these words, by myself have I sworn, saith the Lord, that this house shall be brought to desolation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">For thus saith the Lord concerning the house of the king of Juda; Thou art Galaad to me, and the head of Libanus: yet surely I will make thee a desert, even cities that shall not be inhabited:</p>
-<p lang="en" data-v="7">and I will bring upon thee a destroying man, and his axe: and they shall cut down thy choice cedars, and cast them into the fire.</p>
-<p lang="en" data-v="8">And nations shall pass through this city, and each shall say to his neighbour, Why has the Lord done thus to this great city?</p>
-<p lang="en" data-v="9">And they shall say, Because they forsook the covenant of the Lord their God, and worshipped strange gods, and served them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Weep not for the dead, nor lament for him: weep bitterly for him that goes away: for he shall return no more, nor see his native land.</p>
-<p lang="en" data-v="11">For thus saith the Lord concerning Sellem the son of Josias, who reigns in the place of Josias his father, who has gone forth out of this place; He shall not return thither any more:</p>
-<p lang="en" data-v="12">but in that place whither I have carried him captive, there shall he die, and shall see this land no more.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">He that builds his house not with justice, and his upper chambers not with judgment, who works by means of his neighbour for nothing, and will by no means give him his reward.</p>
-<p lang="en" data-v="14">Thou hast built for thyself a well-proportioned house, airy chambers, fitted with windows, and wainscoted with cedar, and painted with vermilion.</p>
-<p lang="en" data-v="15">Shalt thou reign, because thou art provoked with thy father Achaz? they shall not eat, and they shall not drink: it is better for thee to execute judgment and justice.</p>
-<p lang="en" data-v="16">They understood not, they judged not the cause of the afflicted, nor the cause of the poor: is not this thy not knowing me? saith the Lord.</p>
-<p lang="en" data-v="17">Behold, thine eyes are not good, nor thine heart, but they go after thy covetousness, and after the innocent blood to shed it, and after acts of injustice and slaughter, to commit them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">Therefore thus saith the Lord concerning Joakim son of Josias, king of Juda, even concerning this man; they shall not bewail him, saying, Ah brother! neither shall they at all weep for him, saying, Alas Lord.</p>
-<p lang="en" data-v="19">He shall be buried with the burial of an ass; he shall be dragged roughly along and cast outside the gate of Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">Go up to Libanus, and cry; and utter thy voice to Basan, and cry aloud to the extremity of the sea: for all thy lovers are destroyed.</p>
-<p lang="en" data-v="21">I spoke to thee on occasion of thy trespass, but thou saidst, I will not hearken. This has been thy way from thy youth, thou hast not hearkened to my voice.</p>
-<p lang="en" data-v="22">The wind shall tend all thy shepherds, and thy lovers shall go into captivity; for then shalt thou be ashamed and disgraced because of all thy lovers.</p>
-<p lang="en" data-v="23">O thou that dwellest in Libanus, making thy nest in the cedars, thou shalt groan heavily, when pangs as of a travailing woman are come upon thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">As I live, saith the Lord, though Jechonias son of Joakim king of Juda were indeed the seal upon my right hand, thence would I pluck thee;</p>
-<p lang="en" data-v="25">and I will deliver thee into the hands of them that seek thy life, before whom thou art afraid, into the hands of the Chaldeans.</p>
-<p lang="en" data-v="26">And I will cast forth thee, and thy mother that bore thee, into a land where thou wast not born; and there ye shall die.</p>
-<p lang="en" data-v="27">But they shall by no means return to the land which they long for in their souls.</p>
-<p lang="en" data-v="28">Jechonias is dishonoured as a good-for-nothing vessel; for he is thrown out and cast forth into a land which he knew not.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">Land, land, hear the word of the Lord.</p>
-<p lang="en" data-v="30">Write ye this man an outcast: for there shall none of his seed at all grow up to sit on the throne of David, or as a prince yet in Juda.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jeremia-23.html">Ieremías 23</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Woe to the shepherds that destroy and scatter the sheep of their pasture!</p>
-<p lang="en" data-v="2">Therefore thus saith the Lord against them that tend my people; Ye have scattered my sheep, and driven them out, and ye have not visited them: behold, I will take vengeance upon you according to your evil practices.</p>
-<p lang="en" data-v="3">And I will gather in the remnant of my people in every land, whither I have driven them out, and will set them in their pasture; and they shall increase and be multiplied.</p>
-<p lang="en" data-v="4">And I will raise up shepherds to them, who shall feed them: and they shall fear no more, nor be alarmed, saith the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Behold, the days come, saith the Lord, when I will raise up to David a righteous branch, and a king shall reign and understand, and shall execute judgment and righteousness on the earth.</p>
-<p lang="en" data-v="6">In his days both Juda shall be saved, and Israel shall dwell securely: and this is his name, which the Lord shall call him, Josedec among the prophets.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">My heart is broken within me; all my bones are shaken: I am become as a broken-down man, and as a man overcome with wine, because of the Lord, and because of the excellence of his glory.</p>
-<p lang="en" data-v="10">For because of these things the land mourns; the pastures of the wilderness are dried up; and their course is become evil, and so also their strength.</p>
-<p lang="en" data-v="11">For priest and prophet are defiled; and I have seen their iniquities in my house.</p>
-<p lang="en" data-v="12">Therefore let their way be to them slippery and dark: and they shall be tripped up and fall in it: for I will bring evils upon them, in the year of their visitation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And in the prophets of Samaria I have seen lawless deeds; they prophesied by Baal, and led my people Israel astray.</p>
-<p lang="en" data-v="14">Also in the prophets of Jerusalem I have seen horrible things: as they committed adultery, and walked in lies, and strengthened the hands of many, that they should not return each from his evil way: they are all become to me as Sodoma, and the inhabitants thereof as Gomorrha.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Therefore thus saith the Lord; Behold, I will feed them with pain, and give them bitter water to drink: for from the prophets of Jerusalem has defilement gone forth into all the land.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Thus saith the Lord Almighty, Hearken not to the words of the prophets: for they frame a vain vision for themselves; they speak from their own heart, and not from the mouth of the Lord.</p>
-<p lang="en" data-v="17">They say to them that reject the word of the Lord, There shall be peace to you; and to all that walk after their own lusts, and to every one that walks in the error of his heart, they have said, No evil shall come upon thee.</p>
-<p lang="en" data-v="18">For who has stood in the counsel of the Lord, and seen his word? who has hearkened, and heard?</p>
-<p lang="en" data-v="19">Behold, there is an earthquake from the Lord, and anger proceeds to a convulsion, it shall come violently upon the ungodly.</p>
-<p lang="en" data-v="20">And the Lord&#x27;s wrath shall return no more, until he have accomplished it, and until he have established it, according to the purpose of his heart: at the end of the days they shall understand it.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">I sent not the prophets, yet they ran: neither spoke I to them, yet they prophesied.</p>
-<p lang="en" data-v="22">But if they had stood in my counsel, and if they had hearkened to my words, then would they have turned my people from their evil practices.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">I am a God nigh at hand, saith the Lord, and not a God afar off.</p>
-<p lang="en" data-v="24">Shall any one hide himself in secret places, and I not see him? Do I not fill heaven and earth? saith the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">I have heard what the prophets say, what they prophesy in my name, saying falsely, I have seen a night vision.</p>
-<p lang="en" data-v="26">How long shall these things be in the heart of the prophets that prophesy lies, when they prophesy the purposes of their own heart?</p>
-<p lang="en" data-v="27">who devise that men may forget my law by their dreams, which they have told every one to his neighbour, as their fathers forgot my name in the worship of Baal.</p>
-<p lang="en" data-v="28">The prophet who has a dream, let him tell his dream; and he in whom is my word spoken to him, let him tell my word truly: what is the chaff to the corn? so are my words, saith the Lord.</p>
-<p lang="en" data-v="29">Behold, are not my words as fire? saith the Lord; and as an axe cutting the rock?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">Behold, I am therefore against the prophets, saith the Lord God, that steal my words every one from his neighbour.</p>
-<p lang="en" data-v="31">Behold, I am against the prophets that put forth prophecies of mere words, and slumber their sleep.</p>
-<p lang="en" data-v="32">Therefore, behold, I am against the prophets that prophesy false dreams, and have not told them truly, and have caused my people to err by their lies, and by their errors; yet I sent them not, and commanded them not; therefore, they shall not profit this people at all.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">And if this people, or the priest, or the prophet, should ask, What is the burden of the Lord? then thou shalt say to them, Ye are the burden, and I will dash you down, saith the Lord.</p>
-<p lang="en" data-v="34">As for the prophet, and the priests, and the people, who shall say, The burden of the Lord, I will even take vengeance on that man, and on his house.</p>
-<p lang="en" data-v="35">Thus shall ye say every one to his neighbour, and every one to his brother, What has the Lord answered? and, what has the Lord said?</p>
-<p lang="en" data-v="36">And do ye name no more the burden of the Lord; for his own word shall be a man&#x27;s burden.</p>
-<p lang="en" data-v="37">But wherefore, say ye, has the Lord our God spoken?</p>
-<p lang="en" data-v="38">Therefore thus saith the Lord our God; Because ye have spoken this word, The burden of the Lord, and I sent to you, saying, Ye shall not say, The burden of the Lord;</p>
-<p lang="en" data-v="39">therefore, behold, I will seize, and dash down you and the city which I gave to you and your fathers.</p>
-<p lang="en" data-v="40">And I will bring upon you an everlasting reproach, and everlasting disgrace, which shall not be forgotten.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40a">Therefore, behold, the days come, saith the Lord, when they shall no more say, The Lord lives, who brought up the house of Israel out of the land of Egypt;</p>
-<p lang="en" data-v="40b">but The Lord lives, who has gathered the whole seed of Israel from the north land, and from all the countries whither he had driven them out, and has restored them into their own land.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jeremia-24.html">Ieremías 24</a></h2>
-<div class="al">
-<p lang="en" data-v="1">The Lord shewed me two baskets of figs, lying in front of the temple of the Lord, after Nabuchodonosor king of Babylon had carried captive Jechonias son of Joakim king of Juda, and the princes, and the artificers, and the prisoners, and the rich men out of Jerusalem, and had brought them to Babylon.</p>
-<p lang="en" data-v="2">The one basket was full of very good figs, as the early figs; and the other basket was full of very bad figs, which could not be eaten, for their badness.</p>
-<p lang="en" data-v="3">And the Lord said to me, What seest thou, Jeremias? and I said, Figs; the good figs, very good; and the bad, very bad, which cannot be eaten, for their badness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And the word of the Lord came to me, saying,</p>
-<p lang="en" data-v="5">Thus saith the Lord, the God of Israel; As these good figs, so will I acknowledge the Jews that have been carried away captive, whom I have sent forth out of this place into the land of the Chaldeans for good.</p>
-<p lang="en" data-v="6">And I will fix mine eyes upon them for good, and I will restore them into this land for good: and I will build them up, and not pull them down; and I will plant them, and not pluck them up.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And I will give them a heart to know me, that I am the Lord: and they shall be to me a people, and I will be to them a God: for they shall turn to me with all their heart.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And as the bad figs, which cannot be eaten, for their badness; thus saith the Lord, So will I deliver Sedekias king of Juda, and his nobles, and the remnant of Jerusalem, them that are left in this land, and the dwellers in Egypt.</p>
-<p lang="en" data-v="9">And I will cause them to be dispersed into all the kingdoms of the earth, and they shall be for a reproach, and a proverb, and an object of hatred, and a curse, in every place whither I have driven them out.</p>
-<p lang="en" data-v="10">And I will send against them famine, and pestilence, and the sword, until they are consumed from off the land which I gave them.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-244.html" hreflang="nl" lang="nl">NL</a><a href="day-244.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-243.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-245.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 244</h1><p class="pl-eenv"><a class="lzbtn" href="day-244-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;2-korintiers-9&quot;, &quot;2 Corinthians 9&quot;], [&quot;2-korintiers-10&quot;, &quot;2 Corinthians 10&quot;], [&quot;jeremia-22&quot;, &quot;Ieremías 22&quot;], [&quot;jeremia-23&quot;, &quot;Ieremías 23&quot;], [&quot;jeremia-24&quot;, &quot;Ieremías 24&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-engelen.html">Song of the angels (Sanctus and Gloria) (Esaḯas 6:3; Revelation 4:8; Luke 2:14; Matthew 21:9)</a></li>
 <li><a href="../../../en/psalms/psalm43.html">Psalm 43</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-243.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-245.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

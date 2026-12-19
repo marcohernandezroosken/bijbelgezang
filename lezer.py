@@ -170,7 +170,17 @@ CSS = """
  user-select:none}
 .par .c[lang=grc]{font-size:1.03em}
 .par .c.leeg::before{content:"—";color:var(--line)}
-.par .pb{display:block}
+.par .pb,.par .lb{display:none}
+.par[data-t=g] .pb.pg,.par[data-t=e] .pb.pg,.par[data-t=n] .pb.pn,.par.one[data-t=n] .lb.pn{display:block}
+.par .c .pb.pn{display:none}.par.one .c.n .pb.pn{display:block;height:.9em}
+.par .ins{display:inline-block;width:1.6em}
+.pl-eenv{text-align:center;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;color:var(--mute);margin:.2em 0 1em}
+.pl-eenv .lzbtn{display:inline-block;text-decoration:none;margin:0 .4em .3em 0}
+.pldeel h2{font-size:1.3em;margin:1.8em 0 .6em;color:var(--accent);text-align:center}
+.pldeel h2 a{color:inherit;text-decoration:none}.pldeel h2 small{font-size:.6em;color:var(--mute);font-weight:400}
+.plzangblok{margin-top:2em}.plzangblok h2{font-size:1.2em;text-align:center;color:var(--accent)}
+.plzang{list-style:none;padding:0;text-align:center;line-height:1.9}.plzang a{color:var(--accent)}
+.par.one[data-t=n] .vr.ni::before{content:"";display:inline-block;width:1.6em}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
 .par.one .vr,.par.one .c{display:inline}
 .par.one .pb{height:.9em}
@@ -344,6 +354,9 @@ def nederlands(odes=None):
     out = {}
     for ch in bijbel.load_chapters(os.path.join(HERE, 'bronnen', 'bijbel'), odes):
         verzen, zing = {}, []
+        # Marco 19 dec.: de alinea's en regels van zijn vertaling bewaren. Begint een alinea of regel bij een versnummer,
+        # dan staat dat in alinea/regel/inspring (per vers); midden in een vers komt er een <span class="pb pn"> of <br>.
+        alinea, regel, inspring = set(), set(), set()
         for part in ch['parts']:
             if part['sung']:
                 h, lab = part['sung']
@@ -354,14 +367,21 @@ def nederlands(odes=None):
                     stukken = re.split(r'\[(\d+)\]\s*', t)
                     voor = stukken[0].strip()
                     if voor:
-                        if cur is None:
-                            cur = '1' if part['first'] == 2 else '0'
-                        sep = '<br>' if verzen.get(cur) else ''
+                        if cur is None:          # inleiding van een later stuk (Lucas 1:68): achter het vorige vers
+                            cur = list(verzen)[-1] if verzen else ('1' if part['first'] == 2 else '0')
+                        if verzen.get(cur):
+                            sep = '<span class="pb pn"></span>' if k == 0 else '<br>' + ('<span class="ins"></span>' if ind else '')
+                        else:
+                            sep = ''
                         verzen[cur] = verzen.get(cur, '') + sep + inline_nl(voor)
-                    for v, s in zip(stukken[1::2], stukken[2::2]):
+                    for j, (v, tv) in enumerate(zip(stukken[1::2], stukken[2::2])):
+                        if j == 0 and not voor:
+                            (alinea if k == 0 else regel).add(v)
+                            if ind:
+                                inspring.add(v)
                         cur = v
-                        verzen[cur] = verzen.get(cur, '') + (' ' if verzen.get(cur) else '') + inline_nl(s.strip())
-        out[(ch['book'][1], ch['num'])] = {'v': verzen, 'zing': zing}
+                        verzen[cur] = verzen.get(cur, '') + (' ' if verzen.get(cur) else '') + inline_nl(tv.strip())
+        out[(ch['book'][1], ch['num'])] = {'v': verzen, 'zing': zing, 'a': alinea, 'l': regel, 'i': inspring}
     return out
 
 
@@ -422,6 +442,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
         open(os.path.join(out_dir, 'lezer.css'), 'w', encoding='utf-8').write(bijbel.CSS + CSS + pp.THEMA_CSS)
         open(os.path.join(out_dir, 'lezer.js'), 'w', encoding='utf-8').write(
             open(os.path.join(HERE, 'tools', 'lezer.js'), encoding='utf-8').read())
+        open(os.path.join(out_dir, 'vandaag.js'), 'w', encoding='utf-8').write(
+            open(os.path.join(HERE, 'tools', 'vandaag.js'), encoding='utf-8').read())
     lem, vorm = concordantie()
     nl = nederlands(odes)
     # Marco 19 dec.: geen voorleesfunctie meer op de site (hij gebruikt een app zoals ElevenReader)
@@ -482,8 +504,17 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             cel_n = nlv.get(v, '')
             vn = '' if v == '0' else f'<span class="vn">{html.escape(v)}</span>'
             cel = lambda k, t, lang: (f'<div class="c {k}{"" if t else " leeg"}" lang="{lang}">{t}</div>')
-            rijen.append(('<span class="pb"></span>' if para and rijen else '')
-                         + f'<div class="vr" id="v{html.escape(v)}" data-v="{html.escape(v)}">{vn}'
+            # alinea's (Marco 19 dec.): pg = Grieks/Engels (Brenton, Nestle 1904), pn = de eigen vertaling; lezer.js zet
+            # data-t op het artikel, de CSS toont alleen de indeling van de eerste tekst
+            if rijen:
+                if para:
+                    rijen.append('<span class="pb pg"></span>')
+                if nlh and v in nlh['a']:
+                    rijen.append('<span class="pb pn"></span>')
+                elif nlh and v in nlh['l']:
+                    rijen.append('<span class="lb pn"></span>')
+            ins = ' ni' if nlh and v in nlh['i'] else ''
+            rijen.append(f'<div class="vr{ins}" id="v{html.escape(v)}" data-v="{html.escape(v)}">{vn}'
                          + cel('g', cel_g, 'grc') + cel('e', cel_e, 'en') + cel('n', cel_n, 'nl') + '</div>')
         prev = seq[i - 1] if i > 0 else None
         nxt = seq[i + 1] if i + 1 < len(seq) else None
@@ -529,8 +560,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                 + ''.join(rijen) + '</article>'
                 + bron + nav('bottom'))
         written.add(name)
-        doc = (page(f'{label(b, c)} — Voorleesbijbel', body, base=base, knop=knop(name)) if nl_site else
-               page(f'{label_en(b, c)} — Read-aloud Bible', body, lang='en', base=base, knop=knop(name)))
+        doc = (page(f'{label(b, c)} — Bijbel', body, base=base, knop=knop(name)) if nl_site else
+               page(f'{label_en(b, c)} — Bible', body, lang='en', base=base, knop=knop(name)))
         path = os.path.join(out_dir, name)
         if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
             open(path, 'w', encoding='utf-8').write(doc)
@@ -556,21 +587,21 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                          f'<span class="cnt">{html.escape(b[3])}</span></summary>'
                          f'<div class="grid">{cells}</div></details>')
         secties.append(f'<h2 data-en="{kop_en}">{kop}</h2>' + ''.join(items))
-    uitleg_nl = ('Lees de Bijbel in het Nederlands, het Grieks of het Engels, één tekst of twee naast elkaar (Parallel), '
-                 'en laat hem voorlezen, ook afwisselend. In de instellingen kunt u de Griekse woorden aanwijzen die een '
+    uitleg_nl = ('Lees de Bijbel in het Nederlands, het Grieks of het Engels, één tekst of twee onder elkaar (Parallel). '
+                 'In de instellingen kunt u de Griekse woorden aanwijzen die een '
                  'ingang in de concordantie hebben.')
-    uitleg_en = ('Read the Bible in Greek or English, one text or two side by side (Parallel), and have it read aloud, '
-                 'also alternately. In the settings you can mark the Greek words that have an entry in the concordance.')
+    uitleg_en = ('Read the Bible in Greek or English, one text or two together (Parallel). '
+                 'In the settings you can mark the Greek words that have an entry in the concordance.')
     alleen = ('<label class="alleen-knop"><input type="checkbox" id="alleenNl" checked> Alleen hoofdstukken met '
               'Nederlandse vertaling</label>' if nl_site else '')
-    nav_site = (f'<a href="{root}index.html">Psalmboek</a><a href="index.html" class="on" aria-current="page">Voorleesbijbel</a>'
+    nav_site = (f'<a href="{root}index.html">Psalmboek</a><a href="index.html" class="on" aria-current="page">Bijbel</a>'
                 if nl_site else
-                f'<a href="{root}en/index.html">Psalter</a><a href="index.html" class="on" aria-current="page">Read-aloud Bible</a>')
+                f'<a href="{root}en/index.html">Psalter</a><a href="index.html" class="on" aria-current="page">Bible</a>')
     bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} Enóch: {BRON["overig"]} {NL_BRON}'
                  if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enóch: {BRON_EN["overig"]} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
-{'<section class="vandaag" id="vandaag" aria-live="polite"></section>' if JAARPLAN_AAN else ''}
+{f'<div id="vandaag"></div><script src="{base}vandaag.js" data-root="{root}" data-site="{site}"></script>' if JAARPLAN_AAN else ''}
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}<br>{bronregel}</p>
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook">{alleen}</div>
 <div id="boeken">{''.join(secties)}</div>
@@ -591,8 +622,8 @@ if(!al.checked)document.querySelectorAll('.book').forEach(function(b){{b.open=fa
 q.addEventListener('input',filter);filter();}})();
 </script>"""
     open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(
-        page('Septuaginta Bijbel — Voorleesbijbel', body, base=base, knop=knop('index.html')) if nl_site else
-        page('Septuagint Bible — Read-aloud Bible', body, lang='en', base=base, knop=knop('index.html')))
+        page('Septuaginta Bijbel — Bijbel', body, base=base, knop=knop('index.html')) if nl_site else
+        page('Septuagint Bible — Bible', body, lang='en', base=base, knop=knop('index.html')))
     for f in glob.glob(os.path.join(out_dir, '*-*.html')):
         if os.path.basename(f) not in written:
             os.remove(f)
@@ -654,116 +685,132 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
 
 
 PLAN_T = {
-    'nl': dict(titel='Bijbel in een jaar', dag='Dag', ochtend='Ochtend', avond='Avond', zingen='Daarna zingen',
-               vorige='Vorige dag', volgende='Volgende dag', terug='Voorleesbijbel', engels='Engels', grieks='met Grieks eronder',
-               zonder='zonder Grieks', lees='Leesweergave', simpel='Kale weergave', map='plan', bestand='dag', nt='Nieuwe Testament', ot='Oude Testament'),
-    'en': dict(titel='Bible in a year', dag='Day', ochtend='Morning', avond='Evening', zingen='Then sing',
-               vorige='Previous day', volgende='Next day', terug='Read-aloud Bible', engels='English', grieks='with Greek below',
-               zonder='without Greek', lees='Reading view', simpel='Plain view', map='plan', bestand='day', nt='New Testament', ot='Old Testament'),
+    'nl': dict(titel='Bijbel in een jaar', dag='Dag', zingen='Daarna zingen', vorige='Vorige dag', volgende='Volgende dag',
+               terug='Bijbel', engels='Engels', grieks='met Grieks eronder', zonder='zonder Grieks', map='plan', bestand='dag',
+               eenvoudig='Eenvoudige weergave', gewoon='Gewone weergave', e_bestand='eenvoudig',
+               hint='Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.'),
+    'en': dict(titel='Bible in a year', dag='Day', zingen='Then sing', vorige='Previous day', volgende='Next day',
+               terug='Bible', engels='English', grieks='with Greek below', zonder='without Greek', map='plan', bestand='day',
+               eenvoudig='Simple view', gewoon='Normal view', e_bestand='simple',
+               hint='Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.'),
 }
 
 
 def leesplan(out_dir, site, data, boeken, nl, root):
-    """Marco 19 dec.: per dag één eenvoudige pagina met alle teksten van die dag (eerst de lezingen van de ochtend en de
-    avond, daarna de twee gezangen), om voor te laten lezen met een app zoals ElevenReader: kale opmaak, geen
-    versnummers, geen knoppen in de tekst. Nederlands: de eigen vertaling waar die er is, anders Engels; Engels: Brenton/KJV.
-    Daarnaast een versie met het Grieks onder elk vers (parallel onder elkaar, niet naast elkaar)."""
+    """Bijbel in een jaar, per dag (Marco 19 dec.):
+    - plan/dag-<n>.html (Engels day-<n>.html): de gewone weergave, zoals een hoofdstuk in de Bijbel (versnummers, alinea's,
+      taalkeuze en Parallel); lezer.js haalt de hoofdstukken van die dag op uit de hoofdstukpagina's (zo blijft de site klein).
+    - plan/dag-<n>-eenvoudig.html (day-<n>-simple.html) en ...-gr.html: kale tekst zonder versnummers, in alinea's, om voor te
+      laten lezen met een app zoals ElevenReader; -gr met het Grieks onder elk vers.
+    Daarna de twee gezangen. Nederlands: de eigen vertaling waar die er is, anders Engels; Engels: Brenton/KJV."""
     T = PLAN_T[site]
     d_out = os.path.join(out_dir, T['map'])
     os.makedirs(d_out, exist_ok=True)
     info = {b[2]: b for b in boeken}
     nlsite = site == 'nl'
     esc = html.escape
+    proot = '../' + root                                   # docs/, gezien vanuit plan/
+    base = '../' if nlsite else '../' + root + 'lezer/'      # lezer.css/js
+    ander = proot + ('en/bible/plan/' if nlsite else 'lezer/plan/')
+    PT_ANDER = PLAN_T['en' if nlsite else 'nl']
 
     def schoon_en(slug, t):
         if slug in OPMAAK_EN:
             t = re.sub(r'\[\^[^\]]*\]', '', t).replace('*', '')
         return t.strip()
 
-    def hoofdstuk(slug, c, grieks):
+    def naam(slug, c):
+        b = info[slug]
+        return (b[1] if nlsite else b[6]) + ('' if len(b[4]) == 1 else f' {c}')
+
+    def plat_nl(h):            # de eigen vertaling met alinea's (\n\n) en regels (\n)
+        h = h.replace('<span class="pb pn"></span>', '\n\n').replace('<br>', '\n')
+        return '\n'.join(plat(x) for x in h.split('\n'))
+
+    def kaal_hoofdstuk(slug, c, grieks):
         b = info[slug]
         c = str(c)
         nlh = nl.get((slug, int(c))) if nlsite and c.isdigit() else None
+        alinea = {v: x for v, _, _, x in b[5].get(c, [])}
         if nlh:
-            tekst = [(v, plat(t)) for v, t in nlh['v'].items()]
+            tekst = []
+            for v, t in nlh['v'].items():
+                pre = '\n\n' if v in nlh['a'] else '\n' if v in nlh['l'] else ' '
+                tekst.append((v, pre, plat_nl(t)))
             taal = 'nl'
         else:
-            tekst = [(v, schoon_en(slug, t)) for v, t, _, _ in b[7].get(c, [])]
+            tekst = [(v, '\n\n' if alinea.get(v) else ' ', schoon_en(slug, t)) for v, t, _, _ in b[7].get(c, [])]
             taal = 'en'
         gr = {v: t for v, t, _, _ in b[5].get(c, [])}
-        alinea = {v: a for v, _, _, a in b[5].get(c, [])} or {v: a for v, _, _, a in b[7].get(c, [])}
-        naam = (b[1] if nlsite else b[6]) + ('' if len(b[4]) == 1 else f' {c}')
-        kop = (f'<a href="../{esc(slug)}-{esc(c)}.html">{esc(naam)}</a>'
-               + (f' <small>({T["engels"]})</small>' if nlsite and taal == 'en' else ''))
-        out = [f'<section>\n<h2>{kop}</h2>\n<div class="al">']
-        # Marco 19 dec.: dezelfde tekst in beide weergaven; de leesweergave voegt alleen met CSS versnummers
-        # (data-v, ::before) en doorlopende alinea's toe, zodat een voorleesapp nooit extra tekst krijgt
-        leeg = True
-        for v, t in tekst:
-            if not t:
-                continue
-            if alinea.get(v) and not leeg:
-                out.append('</div>\n<div class="al">')
-            leeg = False
-            nr = '' if v == '0' else f' data-v="{esc(v)}"'
-            out.append(f'<p lang="{taal}"{nr}>{esc(t)}</p>')
-            if grieks and v in gr:
-                out.append(f'<p lang="grc" class="gr">{esc(gr[v])}</p>')
+        kop = esc(naam(slug, c)) + (f' <small>({T["engels"]})</small>' if nlsite and taal == 'en' else '')
+        out = [f'<h2>{kop}</h2>']
+        if grieks:                       # per vers, met het Grieks eronder
+            for v, _, t in tekst:
+                if t:
+                    out.append(f'<p lang="{taal}">{esc(t.replace(chr(10), " ")).strip()}</p>')
+                if v in gr:
+                    out.append(f'<p lang="grc" class="gr">{esc(gr[v])}</p>')
+        else:                            # doorlopend, in de alinea's en regels van de tekst
+            doc = ''.join(pre + t for _, pre, t in tekst if t).strip()
+            for al in re.split(r'\n\s*\n', doc):
+                regels = [esc(x.strip()) for x in al.split('\n') if x.strip()]
+                if regels:
+                    out.append(f'<p lang="{taal}">' + '<br>\n'.join(regels) + '</p>')
         if not tekst and gr:            # geen vertaling (bv. 3 Makkabeeën in het Engels): het Grieks
-            out += [f'<p lang="grc" class="gr" data-v="{esc(v)}">{esc(t)}</p>' for v, t in gr.items()]
-        out.append('</div>\n</section>')
+            out += [f'<p lang="grc" class="gr">{esc(t)}</p>' for t in gr.values()]
         return '\n'.join(out)
 
     css = (':root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;'
            'padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}'
-           'h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}'
-           'p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}'
-           'nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}'
-           'nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}'
-           # leesweergave (Marco 19 dec.: knop om de versimpelde opmaak aan of uit te zetten), alleen CSS
-           'html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}'
-           'html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}'
-           'html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;'
-           'font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}'
-           'html.lees section+section h2::before{content:"\\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}'
-           'html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}'
-           'html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}'
-           'html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;'
-           'color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}'
-           'html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}'
-           'html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}'
-           '@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}')
-    # standaard de kale weergave (voor ElevenReader e.d.); de keuze wordt onthouden in bg_plan_lees
-    kop_js = ("var h=document.documentElement;h.classList.add('GR');"
-              "try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}")
-    knop_js = ("(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){"
-               "b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){"
-               "var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()")
+           'h2{font-size:1.15em;margin:1.6em 0 .4em}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .7em}'
+           'p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}'
+           'nav a{margin-right:1em}a{color:#a33}@media(prefers-color-scheme:dark){a{color:#e08a7c}}')
+    geschreven = set()
+
+    def schrijf(naam_, doc):
+        geschreven.add(naam_)
+        path = os.path.join(d_out, naam_)
+        if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
+            open(path, 'w', encoding='utf-8').write(doc)
+
     for n, x in enumerate(data['dagen'], 1):
+        dag = lambda m, suf='': f'{T["bestand"]}-{m}{suf}.html'
+        vor, volg = 365 if n == 1 else n - 1, 1 if n == 365 else n + 1
+        zang = []
+        for k in [x['c']] + x['z']:
+            z = data['zang'][k]['nl' if nlsite else 'en']
+            zang.append(f'<li><a href="{esc(proot + z[1])}">'
+                        f'{esc(z[0])}</a>' + (f' ({T["engels"]})' if nlsite and z[2] else '') + '</li>')
+        zang = f'<h2>{T["zingen"]}</h2>\n<ul class="plzang">\n' + '\n'.join(zang) + '\n</ul>\n'
+        titel = f'{T["titel"]}, {T["dag"].lower()} {n}'
+        e = '-' + T['e_bestand']
+        # de eenvoudige weergave (kaal), met en zonder Grieks
         for grieks in (False, True):
-            naam = f'{T["bestand"]}-{n}' + ('-gr' if grieks else '') + '.html'
-            vorige = f'{T["bestand"]}-{365 if n == 1 else n - 1}' + ('-gr' if grieks else '') + '.html'
-            volgende = f'{T["bestand"]}-{1 if n == 365 else n + 1}' + ('-gr' if grieks else '') + '.html'
-            ander = f'{T["bestand"]}-{n}' + ('' if grieks else '-gr') + '.html'
-            zang = []
-            for k in [x['c']] + x['z']:
-                z = data['zang'][k]['nl' if nlsite else 'en']
-                zang.append(f'<li><a href="{esc("../" + root + z[1])}">'
-                            f'{esc(z[0])}</a>' + (f' ({T["engels"]})' if nlsite and z[2] else '') + '</li>')
-            body = '\n'.join(hoofdstuk(sl, c, grieks) for sl, c in x['n'] + x['o'])
+            g = '-gr' if grieks else ''
+            body = '\n'.join(kaal_hoofdstuk(sl, c, grieks) for sl, c in x['n'] + x['o'])
             doc = (f'<!DOCTYPE html>\n<html lang="{site}">\n<head>\n<meta charset="utf-8">\n'
                    f'<meta name="viewport" content="width=device-width,initial-scale=1">\n'
-                   f'<title>{T["titel"]}, {T["dag"].lower()} {n}</title>\n<style>{css}</style>\n'
-                   f'<script>{kop_js.replace("GR", "met-gr" if grieks else "zonder-gr")}</script>\n</head>\n<body>\n'
-                   f'<nav><a href="../index.html">{T["terug"]}</a><a href="{vorige}">‹ {T["vorige"]}</a>'
-                   f'<a href="{volgende}">{T["volgende"]} ›</a><a href="{ander}">{T["zonder"] if grieks else T["grieks"]}</a>'
-                   f'<button type="button" id="wv" data-a="{T["lees"]}" data-b="{T["simpel"]}">{T["lees"]}</button></nav>\n'
-                   f'<main>\n<h1>{T["titel"]}, {T["dag"].lower()} {n}</h1>\n{body}\n'
-                   f'<h2>{T["zingen"]}</h2>\n<ul>\n' + '\n'.join(zang) + '\n</ul>\n</main>\n'
-                   f'<script>{knop_js}</script>\n</body>\n</html>\n')
-            path = os.path.join(d_out, naam)
-            if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
-                open(path, 'w', encoding='utf-8').write(doc)
+                   f'<title>{titel}</title>\n<style>{css}</style>\n</head>\n<body>\n'
+                   f'<nav><a href="{dag(n)}">{T["gewoon"]}</a><a href="{dag(vor, e + g)}">‹ {T["vorige"]}</a>'
+                   f'<a href="{dag(volg, e + g)}">{T["volgende"]} ›</a><a href="{dag(n, e + ("" if grieks else "-gr"))}">'
+                   f'{T["zonder"] if grieks else T["grieks"]}</a></nav>\n'
+                   f'<main>\n<h1>{titel}</h1>\n{body}\n{zang}</main>\n</body>\n</html>\n')
+            schrijf(dag(n, e + g), doc)
+        # de gewone weergave: de hoofdstukken haalt lezer.js op
+        chs = [[f'{sl}-{c}', naam(sl, c)] for sl, c in x['n'] + x['o']]
+        nav = lambda cls='': (f'<nav class="pnav {cls}"><a class="prev" href="{dag(vor)}" title="{T["vorige"]}" aria-label="{T["vorige"]}">‹</a>'
+                              f'<a class="home" href="../index.html">{T["terug"]}</a>'
+                              f'<a class="next" href="{dag(volg)}" title="{T["volgende"]}" aria-label="{T["volgende"]}">›</a></nav>')
+        body = (nav() + f'<h1 class="ch">{titel}</h1>'
+                + f'<p class="pl-eenv"><a class="lzbtn" href="{dag(n, e)}">{T["eenvoudig"]}</a> <span>{T["hint"]}</span></p>'
+                + BAR + f'<div class="plandag" id="plan" data-chs="{esc(json.dumps(chs, ensure_ascii=False))}"></div>'
+                + f'<div class="plzangblok">{zang}</div>' + nav('bottom'))
+        knop = (pp.taal_knop(dag(n), ander + f'{PT_ANDER["bestand"]}-{n}.html', 'nl') if nlsite else
+                pp.taal_knop(ander + f'{PT_ANDER["bestand"]}-{n}.html', dag(n), 'en'))
+        schrijf(dag(n), page(titel, body, lang=site, base=base, knop=knop))
+    for f in glob.glob(os.path.join(d_out, '*.html')):
+        if os.path.basename(f) not in geschreven:
+            os.remove(f)
 
 
 def verzen(slug, c, taal, odes=None, _cache={}):

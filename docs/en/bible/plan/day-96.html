@@ -1,178 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 96</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-95.html">‹ Previous day</a><a href="day-97.html">Next day ›</a><a href="day-96-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 96</h1>
-<section>
-<h2><a href="../lucas-24.html">Lóukas 24</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them.</p>
-<p lang="en" data-v="2">And they found the stone rolled away from the sepulchre.</p>
-<p lang="en" data-v="3">And they entered in, and found not the body of the Lord Jesus.</p>
-<p lang="en" data-v="4">And it came to pass, as they were much perplexed thereabout, behold, two men stood by them in shining garments:</p>
-<p lang="en" data-v="5">And as they were afraid, and bowed down their faces to the earth, they said unto them, Why seek ye the living among the dead?</p>
-<p lang="en" data-v="6">He is not here, but is risen: remember how he spake unto you when he was yet in Galilee,</p>
-<p lang="en" data-v="7">Saying, The Son of man must be delivered into the hands of sinful men, and be crucified, and the third day rise again.</p>
-<p lang="en" data-v="8">And they remembered his words,</p>
-<p lang="en" data-v="9">And returned from the sepulchre, and told all these things unto the eleven, and to all the rest.</p>
-<p lang="en" data-v="10">It was Mary Magdalene, and Joanna, and Mary the mother of James, and other women that were with them, which told these things unto the apostles.</p>
-<p lang="en" data-v="11">And their words seemed to them as idle tales, and they believed them not.</p>
-<p lang="en" data-v="12">Then arose Peter, and ran unto the sepulchre; and stooping down, he beheld the linen clothes laid by themselves, and departed, wondering in himself at that which was come to pass.</p>
-<p lang="en" data-v="13">And, behold, two of them went that same day to a village called Emmaus, which was from Jerusalem about threescore furlongs.</p>
-<p lang="en" data-v="14">And they talked together of all these things which had happened.</p>
-<p lang="en" data-v="15">And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them.</p>
-<p lang="en" data-v="16">But their eyes were holden that they should not know him.</p>
-<p lang="en" data-v="17">And he said unto them, What manner of communications are these that ye have one to another, as ye walk, and are sad?</p>
-<p lang="en" data-v="18">And the one of them, whose name was Cleopas, answering said unto him, Art thou only a stranger in Jerusalem, and hast not known the things which are come to pass there in these days?</p>
-<p lang="en" data-v="19">And he said unto them, What things? And they said unto him, Concerning Jesus of Nazareth, which was a prophet mighty in deed and word before God and all the people:</p>
-<p lang="en" data-v="20">And how the chief priests and our rulers delivered him to be condemned to death, and have crucified him.</p>
-<p lang="en" data-v="21">But we trusted that it had been he which should have redeemed Israel: and beside all this, to day is the third day since these things were done.</p>
-<p lang="en" data-v="22">Yea, and certain women also of our company made us astonished, which were early at the sepulchre;</p>
-<p lang="en" data-v="23">And when they found not his body, they came, saying, that they had also seen a vision of angels, which said that he was alive.</p>
-<p lang="en" data-v="24">And certain of them which were with us went to the sepulchre, and found it even so as the women had said: but him they saw not.</p>
-<p lang="en" data-v="25">Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken:</p>
-<p lang="en" data-v="26">Ought not Christ to have suffered these things, and to enter into his glory?</p>
-<p lang="en" data-v="27">And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.</p>
-<p lang="en" data-v="28">And they drew nigh unto the village, whither they went: and he made as though he would have gone further.</p>
-<p lang="en" data-v="29">But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them.</p>
-<p lang="en" data-v="30">And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them.</p>
-<p lang="en" data-v="31">And their eyes were opened, and they knew him; and he vanished out of their sight.</p>
-<p lang="en" data-v="32">And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?</p>
-<p lang="en" data-v="33">And they rose up the same hour, and returned to Jerusalem, and found the eleven gathered together, and them that were with them,</p>
-<p lang="en" data-v="34">Saying, The Lord is risen indeed, and hath appeared to Simon.</p>
-<p lang="en" data-v="35">And they told what things were done in the way, and how he was known of them in breaking of bread.</p>
-<p lang="en" data-v="36">And as they thus spake, Jesus himself stood in the midst of them, and saith unto them, Peace be unto you.</p>
-<p lang="en" data-v="37">But they were terrified and affrighted, and supposed that they had seen a spirit.</p>
-<p lang="en" data-v="38">And he said unto them, Why are ye troubled? and why do thoughts arise in your hearts?</p>
-<p lang="en" data-v="39">Behold my hands and my feet, that it is I myself: handle me, and see; for a spirit hath not flesh and bones, as ye see me have.</p>
-<p lang="en" data-v="40">And when he had thus spoken, he shewed them his hands and his feet.</p>
-<p lang="en" data-v="41">And while they yet believed not for joy, and wondered, he said unto them, Have ye here any meat?</p>
-<p lang="en" data-v="42">And they gave him a piece of a broiled fish, and of an honeycomb.</p>
-<p lang="en" data-v="43">And he took it, and did eat before them.</p>
-<p lang="en" data-v="44">And he said unto them, These are the words which I spake unto you, while I was yet with you, that all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.</p>
-<p lang="en" data-v="45">Then opened he their understanding, that they might understand the scriptures,</p>
-<p lang="en" data-v="46">And said unto them, Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day:</p>
-<p lang="en" data-v="47">And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem.</p>
-<p lang="en" data-v="48">And ye are witnesses of these things.</p>
-<p lang="en" data-v="49">And, behold, I send the promise of my Father upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.</p>
-<p lang="en" data-v="50">And he led them out as far as to Bethany, and he lifted up his hands, and blessed them.</p>
-<p lang="en" data-v="51">And it came to pass, while he blessed them, he was parted from them, and carried up into heaven.</p>
-<p lang="en" data-v="52">And they worshipped him, and returned to Jerusalem with great joy:</p>
-<p lang="en" data-v="53">And were continually in the temple, praising and blessing God. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jozua-8.html">Iesóus Naué 8</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord said to Joshua, Fear not, nor be timorous: take with thee all the men of war, and arise, go up to Gai; behold, I have given into thy hands the king of Gai, and his land.</p>
-<p lang="en" data-v="2">And thou shalt do to Gai, as thou didst to Jericho and its king; and thou shalt take to thyself the spoil of its cattle; set now for thyself an ambush for the city behind.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And Joshua and all the men of war rose to go up to Gai; and Joshua chose out thirty thousand mighty men, and he sent them away by night.</p>
-<p lang="en" data-v="4">And he charged them, saying, Do ye lie in ambush behind the city: do not go far from the city, and ye shall all be ready.</p>
-<p lang="en" data-v="5">And I and all with me will draw near to the city: and it shall come to pass when the inhabitants of Gai shall come forth to meet us, as before, that we will flee from before them.</p>
-<p lang="en" data-v="6">And when they shall come out after us, we will draw them away from the city; and they will say, These men flee from before us, as also before.</p>
-<p lang="en" data-v="7">And ye shall rise up out of the ambuscade, and go into the city.</p>
-<p lang="en" data-v="8">Ye shall do according to this word, lo! I have commanded you.</p>
-<p lang="en" data-v="9">And Joshua sent them, and they went to lie in ambush; and they lay between Bæthel and Gai, westward of Gai.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And Joshua rose up early in the morning, and numbered the people; and he went up, he and the elders before the people to Gai.</p>
-<p lang="en" data-v="11">And all the men of war went up with him, and they went forward and came over against the city eastward.</p>
-<p lang="en" data-v="12">And the ambuscade was on the west side of the city.</p>
-<p lang="en" data-v="14">And it came to pass when the king of Gai saw it, he hasted and went out to meet them direct to the battle, he and all the people that were with him: and he knew not that there was an ambuscade formed against him behind the city.</p>
-<p lang="en" data-v="15">And Joshua and Israel saw, and retreated from before them.</p>
-<p lang="en" data-v="16">And they pursued after the children of Israel, and they themselves went to a distance from the city.</p>
-<p lang="en" data-v="17">There was no one left in Gai who did not pursue after Israel; and they left the city open, and pursued after Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And the Lord said to Joshua, Stretch forth thy hand with the spear that is in thy hand toward the city, for I have delivered it into thy hands; and the liers in wait shall rise up quickly out of their place.</p>
-<p lang="en" data-v="19">And Joshua stretched out his hand and his spear toward the city, and the ambuscade rose up quickly out of their place; and they came forth when he stretched out his hand; and they entered into the city, and took it; and they hasted and burnt the city with fire.</p>
-<p lang="en" data-v="20">And when the inhabitants of Gai looked round behind them, then they saw the smoke going up out of the city to heaven, and they were no longer able to flee this way or that way.</p>
-<p lang="en" data-v="21">And Joshua and all Israel saw that the ambuscade had taken the city, and that the smoke of the city went up to heaven; and they turned and smote the men of Gai.</p>
-<p lang="en" data-v="22">And these came forth out of the city to meet them; and they were in the midst of the army, some being on this side, and some on that; and they smote them until there was not left of them one who survived and escaped.</p>
-<p lang="en" data-v="23">And they took the king of Gai alive, and brought him to Joshua.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">And when the children of Israel had ceased slaying all that were in Gai, and in the fields, and in the mountain on the descent, from whence they pursued them even to the end, then Joshua returned to Gai, and smote it with the edge of the sword.</p>
-<p lang="en" data-v="25">And they that fell in that day, men and women, were twelve thousand: they slew all the inhabitants of Gai.</p>
-<p lang="en" data-v="27">Beside the spoils that were in the city, all things which the children of Israel took as spoil for themselves according to the command of the Lord, as the Lord commanded Joshua.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">And Joshua burnt the city with fire: he made it an uninhabited heap for ever, even to this day.</p>
-<p lang="en" data-v="29">And he hanged the king of Gai on a gallows; and he remained on the tree till evening: and when the sun went down, Joshua gave charge, and they took down his body from the tree, and cast it into a pit, and they set over him a heap of stones until this day.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jozua-9.html">Iesóus Naué 9</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And when the kings of the Amorites on the other side of Jordan, who were in the mountain country, and in the plain, and in all the coast of the great sea, and those who were near Antilibanus, and the Chettites, and the Chananites, and the Pherezites, and the Evites, and the Amorites, and the Gergesites, and the Jebusites, heard of it,</p>
-<p lang="en" data-v="2">they came all together at the same time to make war against Joshua and Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2a">Then Joshua built an altar to the Lord God of Israel in mount Gæbal,</p>
-<p lang="en" data-v="2b">as Moses the servant of the Lord commanded the children of Israel, as it is written in the law of Moses, an altar of unhewn stones, on which iron had not been lifted up; and he offered there whole-burnt-offerings to the Lord, and a peace-offering.</p>
-<p lang="en" data-v="2c">And Joshua wrote upon the stones a copy of the law, even the law of Moses, before the children of Israel.</p>
-<p lang="en" data-v="2d">And all Israel, and their elders, and their judges, and their scribes, passed on one side and on the other before the ark; and the priests and the Levites took up the ark of the covenant of the Lord; and the stranger and the native were there, who were half of them near mount Garizin, and half near mount Gæbal, as Moses the servant of the Lord commanded at first, to bless the people.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2e">And afterwards Joshua read accordingly all the words of this law, the blessings and the curses, according to all things written in the law of Moses.</p>
-<p lang="en" data-v="2f">There was not a word of all that Moses charged Joshua, which Joshua read not in the ears of all the assembly of the children of Israel, the men, and the women, and the children, and the strangers that joined themselves to Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And the inhabitants of Gabaon heard of all that the Lord did to Jericho and Gai.</p>
-<p lang="en" data-v="4">And they also wrought craftily, and they went and made provision and prepared themselves; and having taken old sacks on their shoulders, and old and rent and patched bottles of wine,</p>
-<p lang="en" data-v="5">and the upper part of their shoes and their sandals old and clouted on their feet, and their garments old upon them—and the bread of their provision was dry and mouldy and corrupt.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And they came to Joshua into the camp of Israel to Galgala, and said to Joshua and Israel, We are come from a far land: now then make a covenant with us.</p>
-<p lang="en" data-v="7">And the children of Israel said to the Chorrhæan, Peradventure thou dwellest amongst us; and how should I make a covenant with thee?</p>
-<p lang="en" data-v="8">And they said to Joshua, We are thy servants: and Joshua said to them, Whence are ye, and whence have ye come?</p>
-<p lang="en" data-v="9">And they said, Thy servants are come from a very far country in the name of the Lord thy God: for we have heard his name, and all that he did in Egypt,</p>
-<p lang="en" data-v="10">and all that he did to the kings of the Amorites, who were beyond Jordan, to Seon king of the Amorites, and Og king of Basan, who dwelt in Astaroth and in Edrain.</p>
-<p lang="en" data-v="11">And our elders and all that inhabit our land when they heard spoke to us, saying, Take to yourselves provision for the way, and go to meet them; and ye shall say to them, We are thy servants, and now make a covenant with us.</p>
-<p lang="en" data-v="12">These are the loaves—we took them hot for our journey on the day on which we came out to come to you; and now they are dried and become mouldy.</p>
-<p lang="en" data-v="13">And these are the skins of wine which we filled when new, and they are rent; and our garments and our shoes are worn out because of the very long journey.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And the chiefs took of their provision, and asked not counsel of the Lord.</p>
-<p lang="en" data-v="15">And Joshua made peace with them, and they made a covenant with them to preserve them; and the princes of the congregation sware to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And it came to pass three days after they had made a covenant with them, they heard that they were near neighbours, and that they dwelt among them.</p>
-<p lang="en" data-v="17">And the children of Israel departed and came to their cities; and their cities were Gabaon, and Kephira, and Berot, and the cities of Jarin.</p>
-<p lang="en" data-v="18">And the children of Israel fought not with them, because all the princes sware to them by the Lord God of Israel; and all the congregation murmured at the princes.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And the princes said to all the congregation: We have sworn to them by the Lord God of Israel, and now we shall not be able to touch them.</p>
-<p lang="en" data-v="20">This we will do; take them alive, and we will preserve them: so there shall not be wrath against us by reason of the oath which we swore to them.</p>
-<p lang="en" data-v="21">They shall live, and shall be hewers of wood and drawers of water to all the congregation, as the princes said to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And Joshua called them together and said to them, Why have ye deceived me, saying, We live very far from you; whereas ye are fellow-countrymen of those who dwell among us?</p>
-<p lang="en" data-v="23">And now ye are cursed: there shall not fail of you a slave, or a hewer of wood, or a drawer of water to me and my God.</p>
-<p lang="en" data-v="24">And they answered Joshua, saying, It was reported to us what the Lord thy God charged his servant Moses, to give you this land, and to destroy us and all that dwelt on it from before you; and we feared very much for our lives because of you, and therefore we did this thing.</p>
-<p lang="en" data-v="25">And now, behold, we are in your power; do to us as it is pleasing to you, and as it seems good to you.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And they did so to them; and Joshua rescued them in that day out of the hands of the children of Israel, and they did not slay them.</p>
-<p lang="en" data-v="27">And Joshua made them in that day hewers of wood and drawers of water to the whole congregation, and for the altar of God: therefore the inhabitants of Gabaon became hewers of wood and drawers of water for the altar of God until this day, even for the place which the Lord should choose.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-96.html" hreflang="nl" lang="nl">NL</a><a href="day-96.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-95.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-97.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 96</h1><p class="pl-eenv"><a class="lzbtn" href="day-96-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;lucas-24&quot;, &quot;Lóukas 24&quot;], [&quot;jozua-8&quot;, &quot;Iesóus Naué 8&quot;], [&quot;jozua-9&quot;, &quot;Iesóus Naué 9&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/psalm74.html">Psalm 74</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-95.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-97.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

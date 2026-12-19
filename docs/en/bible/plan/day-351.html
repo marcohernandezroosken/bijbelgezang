@@ -1,131 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 351</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-350.html">‹ Previous day</a><a href="day-352.html">Next day ›</a><a href="day-351-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 351</h1>
-<section>
-<h2><a href="../1-johannes-4.html">1 Ioánnes 4</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.</p>
-<p lang="en" data-v="2">Hereby know ye the Spirit of God: Every spirit that confesseth that Jesus Christ is come in the flesh is of God:</p>
-<p lang="en" data-v="3">And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God: and this is that spirit of antichrist, whereof ye have heard that it should come; and even now already is it in the world.</p>
-<p lang="en" data-v="4">Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world.</p>
-<p lang="en" data-v="5">They are of the world: therefore speak they of the world, and the world heareth them.</p>
-<p lang="en" data-v="6">We are of God: he that knoweth God heareth us; he that is not of God heareth not us. Hereby know we the spirit of truth, and the spirit of error.</p>
-<p lang="en" data-v="7">Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.</p>
-<p lang="en" data-v="8">He that loveth not knoweth not God; for God is love.</p>
-<p lang="en" data-v="9">In this was manifested the love of God toward us, because that God sent his only begotten Son into the world, that we might live through him.</p>
-<p lang="en" data-v="10">Herein is love, not that we loved God, but that he loved us, and sent his Son to be the propitiation for our sins.</p>
-<p lang="en" data-v="11">Beloved, if God so loved us, we ought also to love one another.</p>
-<p lang="en" data-v="12">No man hath seen God at any time. If we love one another, God dwelleth in us, and his love is perfected in us.</p>
-<p lang="en" data-v="13">Hereby know we that we dwell in him, and he in us, because he hath given us of his Spirit.</p>
-<p lang="en" data-v="14">And we have seen and do testify that the Father sent the Son to be the Saviour of the world.</p>
-<p lang="en" data-v="15">Whosoever shall confess that Jesus is the Son of God, God dwelleth in him, and he in God.</p>
-<p lang="en" data-v="16">And we have known and believed the love that God hath to us. God is love; and he that dwelleth in love dwelleth in God, and God in him.</p>
-<p lang="en" data-v="17">Herein is our love made perfect, that we may have boldness in the day of judgment: because as he is, so are we in this world.</p>
-<p lang="en" data-v="18">There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love.</p>
-<p lang="en" data-v="19">We love him, because he first loved us.</p>
-<p lang="en" data-v="20">If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?</p>
-<p lang="en" data-v="21">And this commandment have we from him, That he who loveth God love his brother also.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-makkabeeen-7.html">1 Maccabees 7</a></h2>
-<div class="al">
-<p lang="en" data-v="1">In the hundred and one and fiftieth year Demetrius the son of Seleucus departed from Rome, and came up with a few men unto a city of the sea coast, and reigned there.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">And as he entered into the palace of his ancestors, so it was, that his forces had taken Antiochus and Lysias, to bring them unto him.</p>
-<p lang="en" data-v="3">Wherefore, when he knew it, he said, Let me not see their faces.</p>
-<p lang="en" data-v="4">So his host slew them. Now when Demetrius was set upon the throne of his kingdom,</p>
-<p lang="en" data-v="5">there came unto him all the wicked and ungodly men of Israel, having Alcimus, who was desirous to be high priest, for their captain:</p>
-<p lang="en" data-v="6">and they accused the people to the king, saying, Judas and his brethren have slain all thy friends, and driven us out of our own land.</p>
-<p lang="en" data-v="7">Now therefore send some man whom thou trustest, and let him go and see what havock he hath made among us, and in the king&#x27;s land, and let him punish them with all them that aid them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Then the king chose Bacchides, a friend of the king, who ruled beyond the river, and was a great man in the kingdom, and faithful to the king.</p>
-<p lang="en" data-v="9">And him he sent with that wicked Alcimus, whom he made high priest, and commanded that he should take vengeance of the children of Israel.</p>
-<p lang="en" data-v="10">So they departed, and came with a great power into the land of Juda, where they sent messengers to Judas and his brethren with peaceable words deceitfully.</p>
-<p lang="en" data-v="11">But they gave no heed to their words; for they saw that they were come with great power.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">Then did there assemble unto Alcimus and Bacchides a company of scribes, to require justice.</p>
-<p lang="en" data-v="13">Now the Assideans were the first among the children of Israel that sought peace of them:</p>
-<p lang="en" data-v="14">for said they, One that is a priest of the seed of Aaron is come with this army, and he will do us no wrong.</p>
-<p lang="en" data-v="15">So he spake unto them peaceably, and sware unto them, saying, We will procure the harm neither of you nor your friends.</p>
-<p lang="en" data-v="16">Whereupon they believed him: howbeit he took of them threescore men, and slew them in one day, according to the words which he wrote,</p>
-<p lang="en" data-v="17">The flesh of thy saints have they cast out, and their blood have they shed round about Jerusalem, and there was none to bury them.</p>
-<p lang="en" data-v="18">Wherefore the fear and dread of them fell upon all the people, who said, There is neither truth nor righteousness in them; for they have broken the covenant and oath that they made.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">After this removed Bacchides from Jerusalem, and pitched his tents in Bezeth, where he sent and took many of the men that had forsaken him, and certain of the people also, and when he had slain them, he cast them into the great pit.</p>
-<p lang="en" data-v="20">Then committed he the country to Alcimus, and left with him a power to aid him: so Bacchides went to the king.</p>
-<p lang="en" data-v="21">But Alcimus contended for the high priesthood.</p>
-<p lang="en" data-v="22">And unto him resorted all such as troubled the people, who, after they had gotten the land of Juda into their power, did much hurt in Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Now when Judas saw all the mischief that Alcimus and his company had done among the Israelites, even above the heathen,</p>
-<p lang="en" data-v="24">he went out into all the coasts of Judea round about, and took vengeance of them that had revolted from him, so that they durst no more go forth into the country.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">On the other side, when Alcimus saw that Judas and his company had gotten the upper hand, and knew that he was not able to abide their force, he went again to the king, and said evil things against them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">Then the king sent Nicanor, one of his honourable princes, a man that bare deadly hate unto Israel, with commandment to destroy the people.</p>
-<p lang="en" data-v="27">So Nicanor came to Jerusalem with a great force: and sent unto Judas and his brethren deceitfully with friendly words, saying,</p>
-<p lang="en" data-v="28">Let there be no battle between me and you; I will come with a few men, that I may see you in peace.</p>
-<p lang="en" data-v="29">He came therefore to Judas, and they saluted one another peaceably. Howbeit the enemies were prepared to take away Judas by violence.</p>
-<p lang="en" data-v="30">Which thing after it was known to Judas, to wit, that he came unto him with deceit, he was sore afraid of him, and would see his face no more.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">Nicanor also, when he saw that his counsel was discovered, went out to fight against Judas beside Capharsalama:</p>
-<p lang="en" data-v="32">and there were slain of Nicanor&#x27;s side about five thousand men, and the rest fled into the city of David.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">After this went Nicanor up to mount Sion, and there came out of the sanctuary certain of the priests and certain of the elders of the people, to salute him peaceably, and to shew him the burnt sacrifice that was offered for the king.</p>
-<p lang="en" data-v="34">But he mocked them, and laughed at them, and abused them shamefully, and spake proudly,</p>
-<p lang="en" data-v="35">and sware in his wrath, saying, Unless Judas and his host be now delivered into my hands, if ever I come again in safety, I will burn up this house: and with that he went out in a great rage.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="36">Then the priests entered in, and stood before the altar and the temple, weeping, and saying,</p>
-<p lang="en" data-v="37">Thou, O Lord, didst choose this house to be called by thy name, and to be a house of prayer and petition for thy people:</p>
-<p lang="en" data-v="38">be avenged of this man and his host, and let them fall by the sword: remember their blasphemies, and suffer them not to continue any longer.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">So Nicanor went out of Jerusalem, and pitched his tents in Bethhoron, where a host out of Syria met him.</p>
-<p lang="en" data-v="40">But Judas pitched in Adasa with three thousand men, and there he prayed, saying,</p>
-<p lang="en" data-v="41">O Lord, when they that were sent from the king of the Assyrians blasphemed, thine angel went out and smote an hundred fourscore and five thousand of them.</p>
-<p lang="en" data-v="42">Even so destroy thou this host before us this day, that the rest may know that he hath spoken blasphemously against thy sanctuary, and judge thou him according to his wickedness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">So the thirteenth day of the month Adar the hosts joined battle: but Nicanor&#x27;s host was discomfited, and he himself was first slain in the battle.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="44">Now when Nicanor&#x27;s host saw that he was slain, they cast away their weapons, and fled.</p>
-<p lang="en" data-v="45">Then they pursued after them a day&#x27;s journey, from Adasa unto Gazera, sounding an alarm after them with their trumpets.</p>
-<p lang="en" data-v="46">Whereupon they came forth out of all the towns of Judea round about, and closed them in; so that they, turning back upon them that pursued them, were all slain with the sword, and not one of them was left.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="47">Afterwards they took the spoils, and the prey, and smote off Nicanor&#x27;s head, and his right hand, which he stretched out so proudly, and brought them away, and hanged them up toward Jerusalem.</p>
-<p lang="en" data-v="48">For this cause the people rejoiced greatly, and kept that day as a day of great gladness.</p>
-<p lang="en" data-v="49">Moreover they ordained to keep yearly this day, being the thirteenth of Adar.</p>
-<p lang="en" data-v="50">Thus the land of Juda was in rest a little while.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-351.html" hreflang="nl" lang="nl">NL</a><a href="day-351.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-350.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-352.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 351</h1><p class="pl-eenv"><a class="lzbtn" href="day-351-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;1-johannes-4&quot;, &quot;1 Ioánnes 4&quot;], [&quot;1-makkabeeen-7&quot;, &quot;1 Maccabees 7&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/psalm136.html">Psalm 136</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-350.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-352.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

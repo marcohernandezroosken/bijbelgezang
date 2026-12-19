@@ -1,162 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 292</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-291.html">‹ Vorige dag</a><a href="dag-293.html">Volgende dag ›</a><a href="dag-292-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 292</h1>
-<section>
-<h2><a href="../handelingen-4.html">Handelingen 4</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And as they spake unto the people, the priests, and the captain of the temple, and the Sadducees, came upon them,</p>
-<p lang="en" data-v="2">Being grieved that they taught the people, and preached through Jesus the resurrection from the dead.</p>
-<p lang="en" data-v="3">And they laid hands on them, and put them in hold unto the next day: for it was now eventide.</p>
-<p lang="en" data-v="4">Howbeit many of them which heard the word believed; and the number of the men was about five thousand.</p>
-<p lang="en" data-v="5">And it came to pass on the morrow, that their rulers, and elders, and scribes,</p>
-<p lang="en" data-v="6">And Annas the high priest, and Caiaphas, and John, and Alexander, and as many as were of the kindred of the high priest, were gathered together at Jerusalem.</p>
-<p lang="en" data-v="7">And when they had set them in the midst, they asked, By what power, or by what name, have ye done this?</p>
-<p lang="en" data-v="8">Then Peter, filled with the Holy Ghost, said unto them, Ye rulers of the people, and elders of Israel,</p>
-<p lang="en" data-v="9">If we this day be examined of the good deed done to the impotent man, by what means he is made whole;</p>
-<p lang="en" data-v="10">Be it known unto you all, and to all the people of Israel, that by the name of Jesus Christ of Nazareth, whom ye crucified, whom God raised from the dead, even by him doth this man stand here before you whole.</p>
-<p lang="en" data-v="11">This is the stone which was set at nought of you builders, which is become the head of the corner.</p>
-<p lang="en" data-v="12">Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.</p>
-<p lang="en" data-v="13">Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus.</p>
-<p lang="en" data-v="14">And beholding the man which was healed standing with them, they could say nothing against it.</p>
-<p lang="en" data-v="15">But when they had commanded them to go aside out of the council, they conferred among themselves,</p>
-<p lang="en" data-v="16">Saying, What shall we do to these men? for that indeed a notable miracle hath been done by them is manifest to all them that dwell in Jerusalem; and we cannot deny it.</p>
-<p lang="en" data-v="17">But that it spread no further among the people, let us straitly threaten them, that they speak henceforth to no man in this name.</p>
-<p lang="en" data-v="18">And they called them, and commanded them not to speak at all nor teach in the name of Jesus.</p>
-<p lang="en" data-v="19">But Peter and John answered and said unto them, Whether it be right in the sight of God to hearken unto you more than unto God, judge ye.</p>
-<p lang="en" data-v="20">For we cannot but speak the things which we have seen and heard.</p>
-<p lang="en" data-v="21">So when they had further threatened them, they let them go, finding nothing how they might punish them, because of the people: for all men glorified God for that which was done.</p>
-<p lang="en" data-v="22">For the man was above forty years old, on whom this miracle of healing was shewed.</p>
-<p lang="en" data-v="23">And being let go, they went to their own company, and reported all that the chief priests and elders had said unto them.</p>
-<p lang="en" data-v="24">And when they heard that, they lifted up their voice to God with one accord, and said, Lord, thou art God, which hast made heaven, and earth, and the sea, and all that in them is:</p>
-<p lang="en" data-v="25">Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things?</p>
-<p lang="en" data-v="26">The kings of the earth stood up, and the rulers were gathered together against the Lord, and against his Christ.</p>
-<p lang="en" data-v="27">For of a truth against thy holy child Jesus, whom thou hast anointed, both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel, were gathered together,</p>
-<p lang="en" data-v="28">For to do whatsoever thy hand and thy counsel determined before to be done.</p>
-<p lang="en" data-v="29">And now, Lord, behold their threatenings: and grant unto thy servants, that with all boldness they may speak thy word,</p>
-<p lang="en" data-v="30">By stretching forth thine hand to heal; and that signs and wonders may be done by the name of thy holy child Jesus.</p>
-<p lang="en" data-v="31">And when they had prayed, the place was shaken where they were assembled together; and they were all filled with the Holy Ghost, and they spake the word of God with boldness.</p>
-<p lang="en" data-v="32">And the multitude of them that believed were of one heart and of one soul: neither said any of them that ought of the things which he possessed was his own; but they had all things common.</p>
-<p lang="en" data-v="33">And with great power gave the apostles witness of the resurrection of the Lord Jesus: and great grace was upon them all.</p>
-<p lang="en" data-v="34">Neither was there any among them that lacked: for as many as were possessors of lands or houses sold them, and brought the prices of the things that were sold,</p>
-<p lang="en" data-v="35">And laid them down at the apostles’ feet: and distribution was made unto every man according as he had need.</p>
-<p lang="en" data-v="36">And Joses, who by the apostles was surnamed Barnabas, (which is, being interpreted, The son of consolation,) a Levite, and of the country of Cyprus,</p>
-<p lang="en" data-v="37">Having land, sold it, and brought the money, and laid it at the apostles’ feet.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-19.html">1 Kronieken 19</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass after this, that Naas the king of the children of Ammon died, and Anan his son reigned in his stead.</p>
-<p lang="en" data-v="2">And David said, I will act kindly toward Anan the son of Naas, as his father acted kindly towards me. And David sent messengers to condole with him on the death of his father. So the servants of David came into the land of the children of Ammon to Anan, to comfort him.</p>
-<p lang="en" data-v="3">And the chiefs of the children of Ammon said to Anan, Is it to honour thy father before thee, that David has sent comforters to thee? Have not his servants come to thee that they might search the city, and to spy out the land?</p>
-<p lang="en" data-v="4">And Anan took the servants of David, and shaved them, and cut off the half of their garments as far as their tunic, and sent them away.</p>
-<p lang="en" data-v="5">And there came men to report to David concerning the men: and he sent to meet them, for they were greatly disgraced: and the king said, Dwell in Jericho until your beards have grown, and return.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And the children of Ammon saw that the people of David were ashamed, and Anan and the children of Ammon sent a thousand talents of silver to hire for themselves chariots and horsemen out of Syria of Mesopotamia, and out of Syria Maacha, and from Sobal.</p>
-<p lang="en" data-v="7">And they hired for themselves two and thirty thousand chariots, and the king of Maacha and his people; and they came and encamped before Medaba: and the children of Ammon assembled out of their cities, and came to fight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And David heard, and sent Joab and all the host of mighty men.</p>
-<p lang="en" data-v="9">And the children of Ammon came forth, and set themselves in array for battle by the gate of the city: and the kings that were come forth encamped by themselves in the plain.</p>
-<p lang="en" data-v="10">And Joab saw that they were fronting him to fight against him before and behind, and he chose some out of all the young men of Israel, and they set themselves in array against the Syrian.</p>
-<p lang="en" data-v="11">And the rest of the people he gave into the hand of his brother Abesai, and they set themselves in array against the children of Ammon.</p>
-<p lang="en" data-v="12">And he said, If the Syrian should prevail against me, then shalt thou deliver me: and if the children of Ammon should prevail against thee, then will I deliver thee.</p>
-<p lang="en" data-v="13">Be of good courage, and let us be strong, for our people, and for the cities of our God: and the Lord shall do what is good in his eyes.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">So Joab and the people that were with him set themselves in battle array against the Syrians, and they fled from them.</p>
-<p lang="en" data-v="15">And the children of Ammon saw that the Syrians fled, and they also fled from before Abesai, and from before Joab his brother, and they came to the city: and Joab came to Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And the Syrian saw that Israel had defeated him, and he sent messengers, and they brought out the Syrians from beyond the river; and Sophath the commander-in-chief of the forces of Adraazar was before them.</p>
-<p lang="en" data-v="17">And it was told David; and he gathered all Israel, and crossed over Jordan, and came upon them, and set the battle in array against them. So David set his army in array to fight against the Syrians, and they fought against him.</p>
-<p lang="en" data-v="18">And the Syrians fled from before Israel; and David slew of the Syrians seven thousand riders in chariots, and forty thousand infantry, and he slew Sophath the commander-in-chief of the forces.</p>
-<p lang="en" data-v="19">And the servants of Adraazar saw that they were defeated before Israel, and they made peace with David and served him: and the Syrians would not any more help the children of Ammon.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-20.html">1 Kronieken 20</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass at the return of the year, at the time of the going forth of kings to war, that Joab gathered the whole force of the army, and they ravaged the land of the children of Ammon; and he came and besieged Rabba. But David abode in Jerusalem. And Joab smote Rabba and destroyed it.</p>
-<p lang="en" data-v="2">And David took the crown of Molchom their king off his head, and the weight of it was found to be a talent of gold, and on it were precious stones; and it was placed on the head of David: and he brought out the spoils of the city which were very great.</p>
-<p lang="en" data-v="3">And he brought out the people that were in it, and sawed them asunder with saws, and cut them with iron axes, and with harrows: and thus David did to all the children of Ammon. And David and all his people returned to Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And it came to pass afterward that there was again war with the Philistines in Gazer: then Sobochai the Sosathite smote Saphut of the sons of the giants, and laid him low.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And there was war again with the Philistines; and Eleanan the son of Jair smote Lachmi the brother of Goliath the Gittite, and the wood of his spear was as a weavers&#x27; beam.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And there was again war in Geth, and there was a man of extraordinary size, and his fingers and toes were six on each hand and foot, four and twenty; and he was descended from the giants.</p>
-<p lang="en" data-v="7">And he defied Israel, and Jonathan the son of Samaa the brother of David slew him.</p>
-<p lang="en" data-v="8">These were born to Rapha in Geth; all four were giants, and they fell by the hand of David, and by the hand of his servants.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-21.html">1 Kronieken 21</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the devil stood up against Israel, and moved David to number Israel.</p>
-<p lang="en" data-v="2">And king David said to Joab and to the captains of the forces, Go, number Israel from Bersabee even to Dan, and bring me the account, and I shall know their number.</p>
-<p lang="en" data-v="3">And Joab said, May the Lord add to his people, a hundred-fold as many as they are, and let the eyes of my lord the king see it: all are the servants of my lord. Why does my lord seek this thing? do it not, lest it become a sin to Israel.</p>
-<p lang="en" data-v="4">Nevertheless the king&#x27;s word prevailed against Joab; and Joab went out and passed through all Israel, and came to Jerusalem.</p>
-<p lang="en" data-v="5">And Joab gave the number of the mustering of the people to David: and all Israel was a million and a hundred thousand men that drew sword: and the sons of Juda were four hundred and seventy thousand men that drew sword.</p>
-<p lang="en" data-v="6">But he numbered not Levi and Benjamin among them; for the word of the king was painful to Joab.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And there was evil in the sight of the Lord respecting this thing; and he smote Israel.</p>
-<p lang="en" data-v="8">And David said to God, I have sinned exceedingly, in that I have done this thing: and now, I pray thee, remove the sin of thy servant; for I have been exceedingly foolish.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And the Lord spoke to Gad the seer, saying,</p>
-<p lang="en" data-v="10">Go and speak to David, saying, Thus saith the Lord, I bring three things upon thee: choose one of them for thyself, and I will do it to thee.</p>
-<p lang="en" data-v="11">And Gad came to David, and said to him, Thus saith the Lord, Choose for thyself,</p>
-<p lang="en" data-v="12">either three years of famine, or that thou shouldest flee three months from the face of thine enemies, and the sword of thine enemies shall be employed to destroy thee, or that the sword of the Lord and pestilence should be three days in the land, and the angel of the Lord shall be destroying in all the inheritance of Israel. And now consider what I shall answer to him that sent the message.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And David said to Gad, They are very hard for me, even all the three: let me fall now into the hands of the Lord, for his mercies are very abundant, and let me not fall by any means into the hands of man.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">So the Lord brought pestilence upon Israel: and there fell of Israel seventy thousand men.</p>
-<p lang="en" data-v="15">And God sent an angel to Jerusalem to destroy it: and as he was destroying, the Lord saw, and repented for the evil, and said to the angel that was destroying, Let it suffice thee; withhold thine hand. And the angel of the Lord stood by the threshing-floor of Orna the Jebusite.</p>
-<p lang="en" data-v="16">And David lifted up his eyes, and saw the angel of the Lord, standing between the earth and the heaven, and his sword drawn in his hand, stretched out over Jerusalem: and David and the elders clothed in sackcloth, fell upon their faces.</p>
-<p lang="en" data-v="17">And David said to God, Was it not I that gave orders to number the people? and I am the guilty one; I have greatly sinned: but these sheep, what have they done? O Lord God, let thy hand be upon me, and upon my father&#x27;s house, and not on thy people for destruction, O Lord!</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And the angel of the Lord told Gad to tell David, that he should go up to erect an altar to the Lord, in the threshing-floor of Orna the Jebusite.</p>
-<p lang="en" data-v="19">And David went up according to the word of Gad, which he spoke in the name of the Lord.</p>
-<p lang="en" data-v="20">And Orna turned and saw the king; and he hid himself and his four sons with him. Now Orna was threshing wheat.</p>
-<p lang="en" data-v="21">And David came to Orna; and Orna came forth from the threshing-floor, and did obeisance to David with his face to the ground.</p>
-<p lang="en" data-v="22">And David said to Orna, Give me thy place of the threshing-floor, and I will build upon it an altar to the Lord: give it me for its worth in money, and the plague shall cease from among the people.</p>
-<p lang="en" data-v="23">And Orna said to David, Take it to thyself, and let my lord the king do what is right in his eyes: see, I have given the calves for a whole-burnt-offering, and the plough for wood, and the corn for a meat-offering; I have given all.</p>
-<p lang="en" data-v="24">And king David said to Orna, Nay; for I will surely buy it for its worth in money: for I will not take thy property for the Lord, to offer a whole-burnt-offering to the Lord without cost to myself.</p>
-<p lang="en" data-v="25">And David gave to Orna for his place six hundred shekels of gold by weight.</p>
-<p lang="en" data-v="26">And David built there an altar to the Lord, and offered up whole-burnt-offerings and peace-offerings: and he cried to the Lord, and he answered him by fire out of heaven on the altar of whole-burnt-offerings, and it consumed the whole-burnt-offering.</p>
-<p lang="en" data-v="27">And the Lord spoke to the angel; and he put up the sword into its sheath.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">At that time when David saw that the Lord answered him in the threshing-floor of Orna the Jebusite, he also sacrificed there.</p>
-<p lang="en" data-v="29">And the tabernacle of the Lord which Moses made in the wilderness, and the altar of whole-burnt-offerings, were at that time in the high place at Gabaon.</p>
-<p lang="en" data-v="30">And David could not go before it to enquire of God; for he hasted not because of the sword of the angel of the Lord.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-292.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-292.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-291.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-293.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 292</h1><p class="pl-eenv"><a class="lzbtn" href="dag-292-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-4&quot;, &quot;Handelingen 4&quot;], [&quot;1-kronieken-19&quot;, &quot;1 Kronieken 19&quot;], [&quot;1-kronieken-20&quot;, &quot;1 Kronieken 20&quot;], [&quot;1-kronieken-21&quot;, &quot;1 Kronieken 21&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-pascha.html">Paaslied (Christus ons Pascha) (1 Korintiërs 5:7–8; Romeinen 6:9–11; 1 Korintiërs 15:20–22)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm83.html">Psalm 83</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-291.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-293.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

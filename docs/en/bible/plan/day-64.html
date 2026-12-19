@@ -1,164 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 64</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-63.html">‹ Previous day</a><a href="day-65.html">Next day ›</a><a href="day-64-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 64</h1>
-<section>
-<h2><a href="../romeinen-2.html">Romans 2</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Therefore thou art inexcusable, O man, whosoever thou art that judgest: for wherein thou judgest another, thou condemnest thyself; for thou that judgest doest the same things.</p>
-<p lang="en" data-v="2">But we are sure that the judgment of God is according to truth against them which commit such things.</p>
-<p lang="en" data-v="3">And thinkest thou this, O man, that judgest them which do such things, and doest the same, that thou shalt escape the judgment of God?</p>
-<p lang="en" data-v="4">Or despisest thou the riches of his goodness and forbearance and longsuffering; not knowing that the goodness of God leadeth thee to repentance?</p>
-<p lang="en" data-v="5">But after thy hardness and impenitent heart treasurest up unto thyself wrath against the day of wrath and revelation of the righteous judgment of God;</p>
-<p lang="en" data-v="6">Who will render to every man according to his deeds:</p>
-<p lang="en" data-v="7">To them who by patient continuance in well doing seek for glory and honour and immortality, eternal life:</p>
-<p lang="en" data-v="8">But unto them that are contentious, and do not obey the truth, but obey unrighteousness, indignation and wrath,</p>
-<p lang="en" data-v="9">Tribulation and anguish, upon every soul of man that doeth evil, of the Jew first, and also of the Gentile;</p>
-<p lang="en" data-v="10">But glory, honour, and peace, to every man that worketh good, to the Jew first, and also to the Gentile:</p>
-<p lang="en" data-v="11">For there is no respect of persons with God.</p>
-<p lang="en" data-v="12">For as many as have sinned without law shall also perish without law: and as many as have sinned in the law shall be judged by the law;</p>
-<p lang="en" data-v="13">(For not the hearers of the law are just before God, but the doers of the law shall be justified.</p>
-<p lang="en" data-v="14">For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves:</p>
-<p lang="en" data-v="15">Which shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another;)</p>
-<p lang="en" data-v="16">In the day when God shall judge the secrets of men by Jesus Christ according to my gospel.</p>
-<p lang="en" data-v="17">Behold, thou art called a Jew, and restest in the law, and makest thy boast of God,</p>
-<p lang="en" data-v="18">And knowest his will, and approvest the things that are more excellent, being instructed out of the law;</p>
-<p lang="en" data-v="19">And art confident that thou thyself art a guide of the blind, a light of them which are in darkness,</p>
-<p lang="en" data-v="20">An instructor of the foolish, a teacher of babes, which hast the form of knowledge and of the truth in the law.</p>
-<p lang="en" data-v="21">Thou therefore which teachest another, teachest thou not thyself? thou that preachest a man should not steal, dost thou steal?</p>
-<p lang="en" data-v="22">Thou that sayest a man should not commit adultery, dost thou commit adultery? thou that abhorrest idols, dost thou commit sacrilege?</p>
-<p lang="en" data-v="23">Thou that makest thy boast of the law, through breaking the law dishonourest thou God?</p>
-<p lang="en" data-v="24">For the name of God is blasphemed among the Gentiles through you, as it is written.</p>
-<p lang="en" data-v="25">For circumcision verily profiteth, if thou keep the law: but if thou be a breaker of the law, thy circumcision is made uncircumcision.</p>
-<p lang="en" data-v="26">Therefore if the uncircumcision keep the righteousness of the law, shall not his uncircumcision be counted for circumcision?</p>
-<p lang="en" data-v="27">And shall not uncircumcision which is by nature, if it fulfil the law, judge thee, who by the letter and circumcision dost transgress the law?</p>
-<p lang="en" data-v="28">For he is not a Jew, which is one outwardly; neither is that circumcision, which is outward in the flesh:</p>
-<p lang="en" data-v="29">But he is a Jew, which is one inwardly; and circumcision is that of the heart, in the spirit, and not in the letter; whose praise is not of men, but of God.</p>
-</div>
-</section>
-<section>
-<h2><a href="../numeri-21.html">Numbers 21</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Arad the Chananitish king who dwelt by the wilderness, heard that Israel came by the way of Atharin; and he made war on Israel, and carried off some of them captives.</p>
-<p lang="en" data-v="2">And Israel vowed a vow to the Lord, and said, If thou wilt deliver this people into my power, I will devote it and its cities to thee.</p>
-<p lang="en" data-v="3">And the Lord hearkened to the voice of Israel, and delivered the Chananite into his power; and Israel devoted him and his cities, and they called the name of that place Anathema.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And having departed from mount Or by the way leading to the Red Sea, they compassed the land of Edom, and the people lost courage by the way.</p>
-<p lang="en" data-v="5">And the people spoke against God and against Moses, saying, Why is this? Hast thou brought us ought of Egypt to slay us in the wilderness? for there is not bread nor water; and our soul loathes this light bread.</p>
-<p lang="en" data-v="6">And the Lord sent among the people deadly serpents, and they bit the people, and much people of the children of Israel died.</p>
-<p lang="en" data-v="7">And the people came to Moses and said, We have sinned, for we have spoken against the Lord, and against thee: pray therefore to the Lord, and let him take away the serpent from us.</p>
-<p lang="en" data-v="8">And Moses prayed to the Lord for the people; and the Lord said to Moses, Make thee a serpent, and put it on a signal-staff; and it shall come to pass that whenever a serpent shall bite a man, every one so bitten that looks upon it shall live.</p>
-<p lang="en" data-v="9">And Moses made a serpent of brass, and put it upon a signal-staff: and it came to pass that whenever a serpent bit a man, and he looked on the brazen serpent, he lived.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And the children of Israel departed, and encamped in Oboth.</p>
-<p lang="en" data-v="11">And having departed from Oboth, they encamped in Achalgai, on the farther side in the wilderness, which is opposite Moab, toward the east.</p>
-<p lang="en" data-v="12">And thence they departed, and encamped in the valley of Zared.</p>
-<p lang="en" data-v="13">And they departed thence and encamped on the other side of Arnon in the wilderness, the country which extends from the coasts of the Amorites; for Arnon is the borders of Moab, between Moab and the Amorites.</p>
-<p lang="en" data-v="14">Therefore it is said in a book, A war of the Lord has set on fire Zoob, and the brooks of Arnon.</p>
-<p lang="en" data-v="15">And he has appointed brooks to cause Er to dwell there; and it lies near to the coasts of Moab.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And thence they came to the well; this is the well of which the Lord said to Moses, Gather the people, and I will give them water to drink.</p>
-<p lang="en" data-v="17">Then Israel sang this song at the well, Begin to sing of the well;</p>
-<p lang="en" data-v="18">the princes digged it, the kings of the nations in their kingdom, in their lordship sank it in the rock: and they went from the well to Manthanain,</p>
-<p lang="en" data-v="19">and from Manthanain to Naaliel, and from Naaliel to Bamoth, and from Bamoth to Janen, which is in the plain of Moab as seen from the top of the quarried rock that looks toward the wilderness.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And Moses sent ambassadors to Seon king of the Amorites, with peaceable words, saying,</p>
-<p lang="en" data-v="21">We will pass through thy land, we will go by the road; we will not turn aside to the field or to the vineyard.</p>
-<p lang="en" data-v="22">We will not drink water out of thy well; we will go by the king&#x27;s highway, until we have past thy boundaries.</p>
-<p lang="en" data-v="23">And Seon did not allow Israel to pass through his borders, and Seon gathered all his people, and went out to set the battle in array against Israel into the wilderness; and he came to Jassa, and set the battle in array against Israel.</p>
-<p lang="en" data-v="24">And Israel smote him with the slaughter of the sword, and they became possessors of his land, from Arnon to Jaboc, as far as the children of Amman, for Jazer is the borders of the children of Amman.</p>
-<p lang="en" data-v="25">And Israel took all their cities, and Israel dwelt in all the cities of the Amorites, in Esebon, and in all cities belonging to it.</p>
-<p lang="en" data-v="26">For Esebon is the city of Seon king of the Amorites; and he before fought against the king of Moab, and they took all his land, from Aroer to Arnon.</p>
-<p lang="en" data-v="27">Therefore say they who deal in dark speeches, Come to Esebon, that the city of Seon may be built and prepared.</p>
-<p lang="en" data-v="28">For a fire has gone forth from Esebon, a flame from the city of Seon, and has consumed as far as Moab, and devoured the pillars of Arnon.</p>
-<p lang="en" data-v="29">Woe to thee, Moab; thou art lost, thou people of Chamos: their sons are sold for preservation, and their daughters are captives to Seon king of the Amorites.</p>
-<p lang="en" data-v="30">And their seed shall perish from Esebon to Dæbon; and their women have yet farther kindled a fire against Moab.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">And Israel dwelt in all the cities of the Amorites.</p>
-<p lang="en" data-v="32">And Moses sent to spy out Jazer; and they took it, and its villages, and cast out the Amorite that dwelt there.</p>
-<p lang="en" data-v="33">And having returned, they went up the road that leads to Basan; and Og the king of Basan went forth to meet them, and all his people to war to Edrain.</p>
-<p lang="en" data-v="34">And the Lord said to Moses, Fear him not; for I have delivered him and all his people, and all his land, into thy hands; and thou shalt do to him as thou didst to Seon king of the Amorites, who dwelt in Esebon.</p>
-<p lang="en" data-v="35">And he smote him and his sons, and all his people, until he left none of his to be taken alive; and they inherited his land.</p>
-</div>
-</section>
-<section>
-<h2><a href="../numeri-22.html">Numbers 22</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And the children of Israel departed, and encamped on the west of Moab by Jordan toward Jericho.</p>
-<p lang="en" data-v="2">And when Balac son of Sepphor saw all that Israel did to the Amorite,</p>
-<p lang="en" data-v="3">then Moab feared the people exceedingly because they were many; and Moab was grieved before the face of the children of Israel.</p>
-<p lang="en" data-v="4">And Moab said to the elders of Madiam, Now shall this assembly lick up all that are round about us, as a calf would lick up the green herbs of the field:—and Balac son of Sepphor was king of Moab at that time.</p>
-<p lang="en" data-v="5">And he sent ambassadors to Balaam the son of Beor, to Phathura, which is on a river of the land of the sons of his people, to call him, saying, Behold, a people is come out of Egypt, and behold it has covered the face of the earth, and it has encamped close to me.</p>
-<p lang="en" data-v="6">And now come, curse me this people, for it is stronger than we; if we may be able to smite some of them, and I will cast them out of the land: for I know that whomsoever thou dost bless, they are blessed, and whomsoever thou dost curse, they are cursed.</p>
-<p lang="en" data-v="7">And the elders of Moab went, and the elders of Madiam, and their divining instruments were in their hands; and they came to Balaam, and spoke to him the words of Balac.</p>
-<p lang="en" data-v="8">And he said to them, Tarry here the night, and I will answer you the things which the Lord shall say to me; and the princes of Moab stayed with Balaam.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And God came to Balaam, and said to him, Who are these men with thee?</p>
-<p lang="en" data-v="10">And Balaam said to God, Balac son of Sepphor, king of Moab, sent them to me, saying,</p>
-<p lang="en" data-v="11">Behold, a people has come forth out of Egypt, and has covered the face of the land, and it has encamped near to me; and now come, curse it for me, if indeed I shall be able to smite it, and cast it out of the land.</p>
-<p lang="en" data-v="12">And God said to Balaam, Thou shalt not go with them, neither shalt thou curse the people; for they are blessed.</p>
-<p lang="en" data-v="13">And Balaam rose up in the morning, and said to the princes of Balac, Depart quickly to your lord; God does not permit me to go with you.</p>
-<p lang="en" data-v="14">And the princes of Moab rose, and came to Balac, and said, Balaam will not come with us.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And Balac yet again sent more princes and more honourable than they.</p>
-<p lang="en" data-v="16">And they came to Balaam, and they say to him, Thus says Balac the son of Sepphor: I beseech thee, delay not to come to me.</p>
-<p lang="en" data-v="17">For I will greatly honour thee, and will do for thee whatsoever thou shalt say; come then, curse me this people.</p>
-<p lang="en" data-v="18">And Balaam answered and said to the princes of Balac, If Balac would give me his house full of silver and gold, I shall not be able to go beyond the word of the Lord God, to make it little or great in my mind.</p>
-<p lang="en" data-v="19">And now do ye also tarry here this night, and I shall know what the Lord will yet say to me.</p>
-<p lang="en" data-v="20">And God came to Balaam by night, and said to him, If these men are come to call thee, rise and follow them; nevertheless the word which I shall speak to thee, it shalt thou do.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">And Balaam rose up in the morning, and saddled his ass, and went with the princes of Moab.</p>
-<p lang="en" data-v="22">And God was very angry because he went; and the angel of the Lord rose up to withstand him. Now he had mounted his ass, and his two servants were with him.</p>
-<p lang="en" data-v="23">And when the ass saw the angel of God standing opposite in the way, and his sword drawn in his hand, then the ass turned aside out of the way, and went into the field; and Balaam smote the ass with his staff to direct her in the way.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">And the angel of the Lord stood in the avenues of the vines, a fence being on this side and a fence on that.</p>
-<p lang="en" data-v="25">And when the ass saw the angel of God, she thrust herself against the wall, and crushed Balaam&#x27;s foot against the wall, and he smote her again.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And the angel of the Lord went farther, and came and stood in a narrow place where it was impossible to turn to the right or the left.</p>
-<p lang="en" data-v="27">And when the ass saw the angel of God, she lay down under Balaam; and Balaam was angry, and struck the ass with his staff.</p>
-<p lang="en" data-v="28">And God opened the mouth of the ass, and she says to Balaam, What have I done to thee, that thou hast smitten me this third time?</p>
-<p lang="en" data-v="29">And Balaam said to the ass, Because thou hast mocked me; and if I had had a sword in my hand, I would now have killed thee.</p>
-<p lang="en" data-v="30">And the ass says to Balaam, Am not I thine ass on which thou hast ridden since thy youth till this day? did I ever do thus to thee, utterly disregarding thee? and he said, No.</p>
-<p lang="en" data-v="31">And God opened the eyes of Balaam, and he sees the angel of the Lord withstanding him in the way, and his sword drawn in his hand, and he stooped down and worshipped on his face.</p>
-<p lang="en" data-v="32">And the angel of God said to him, Why hast thou smitten thine ass this third time? and, behold, I came out to withstand thee, for thy way was not seemly before me; and when the ass saw me, she turned away from me this third time.</p>
-<p lang="en" data-v="33">And if she had not turned out of the way, surely now, I should have slain thee, and should have saved her alive.</p>
-<p lang="en" data-v="34">And Balaam said to the angel of the Lord, I have sinned, for I did not know that thou wert standing opposite in the way to meet me; and now if it shall not be pleasing to thee for me to go on, I will return.</p>
-<p lang="en" data-v="35">And the angel of the Lord said to Balaam, Go with the men: nevertheless the word which I shall speak to thee, that thou shalt take heed to speak. And Balaam went with the princes of Balac.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="36">And when Balac heard that Balaam was come, he went out to meet him, to a city of Moab, which is on the borders of Arnon, which is on the extreme part of the borders.</p>
-<p lang="en" data-v="37">And Balac said to Balaam, Did I not send to thee to call thee? why hast thou not come to me? shall I not indeed be able to honour thee?</p>
-<p lang="en" data-v="38">And Balaam said to Balac, Behold, I am now come to thee: shall I be able to say anything? the word which God shall put into my mouth, that I shall speak.</p>
-<p lang="en" data-v="39">And Balaam went with Balac, and they came to the cities of streets.</p>
-<p lang="en" data-v="40">And Balac offered sheep and calves, and sent to Balaam and to his princes who were with him.</p>
-<p lang="en" data-v="41">And it was morning; and Balac took Balaam, and brought him up to the pillar of Baal, and shewed him thence a part of the people.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-64.html" hreflang="nl" lang="nl">NL</a><a href="day-64.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-63.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-65.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 64</h1><p class="pl-eenv"><a class="lzbtn" href="day-64-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;romeinen-2&quot;, &quot;Romans 2&quot;], [&quot;numeri-21&quot;, &quot;Numbers 21&quot;], [&quot;numeri-22&quot;, &quot;Numbers 22&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-engelen.html">Song of the angels (Sanctus and Gloria) (Esaḯas 6:3; Revelation 4:8; Luke 2:14; Matthew 21:9)</a></li>
 <li><a href="../../../en/psalms/psalm46.html">Psalm 46</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-63.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-65.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

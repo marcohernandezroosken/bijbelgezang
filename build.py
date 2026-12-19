@@ -159,8 +159,8 @@ def doorverwijzen(d, naar):
         doel = naar + os.path.basename(f)
         doc = ('<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
                f'<meta http-equiv="refresh" content="0; url={doel}"><link rel="canonical" href="{doel}">'
-               f'<title>Voorleesbijbel</title><script>location.replace({doel!r}+location.hash)</script></head>'
-               f'<body><p><a href="{doel}">Voorleesbijbel</a></p></body></html>\n')
+               f'<title>Bijbel</title><script>location.replace({doel!r}+location.hash)</script></head>'
+               f'<body><p><a href="{doel}">Bijbel</a></p></body></html>\n')
         with open(f, "w", encoding="utf-8") as fh:
             fh.write(doc)
         n += 1
@@ -369,13 +369,13 @@ def brenton(a, available):
                        "keuze": None, "pt": None}
                 if ui == "nl":
                     nav["home"] = ("../index.html", "Septuaginta Bijbel")
-                    nav["read"] = (f"../lezer/{lees}", "", "Luister in Voorleesbijbel")
+                    nav["read"] = (f"../lezer/{lees}", "", "Lees in de Bijbel")
                     nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{stem}.html", "nl")
                     nav["tekst"] = ([("nl", "Nederlands", f"../{nl_rel}", False)] if nl_rel else []) + \
                                    [("en", "English (Brenton)" if isinstance(key, int) or key in ot_cant else "English (KJV)", f"{stem}.html", True)]
                 else:
                     nav["home"] = ("../index.html", "Septuagint Bible")
-                    nav["read"] = (f"../bible/{lees}", "", "Listen in the Read-aloud Bible")
+                    nav["read"] = (f"../bible/{lees}", "", "Read in the Bible")
                     nav["taalknop"] = pp.taal_knop(f"../../{nl_rel}" if nl_rel else "../../index.html", "#", "en")
                 pp.render_sing_html(meta, verses, os.path.join(d, f"{stem}.html"),
                                     a.size, a.step, a.style, a.versegap, nav)
@@ -422,8 +422,9 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 <div class="wrap">
   <header class="site">
     <h1>Septuaginta Bijbel</h1>
-    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Psalmboek</a><a href="lezer/index.html">Voorleesbijbel</a></nav>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Psalmboek</a><a href="lezer/index.html">Bijbel</a></nav>
   </header>
+  <div id="vandaag"></div><script src="lezer/vandaag.js" data-root="" data-site="nl"></script>
   <div class="intro">
     <p>Zing psalmen en bijbelse gezangen, vertaald uit de Griekse Septuaginta en gezet naar <i>Cantus Planus</i>.</p>
     <details class="meer"><summary>Lees meer</summary>
@@ -477,8 +478,9 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 <div class="wrap">
   <header class="site">
     <h1>Septuagint Bible</h1>
-    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Psalter</a><a href="bible/index.html">Read-aloud Bible</a></nav>
+    <nav class="sitenav hoofd"><a href="index.html" class="on" aria-current="page">Psalter</a><a href="bible/index.html">Bible</a></nav>
   </header>
+  <div id="vandaag"></div><script src="../lezer/vandaag.js" data-root="../" data-site="en"></script>
   <div class="intro">
     <p>Sing the Psalms from the Greek Septuagint, in Brenton’s English translation (1851), and other biblical songs, set to
     plainchant.</p>

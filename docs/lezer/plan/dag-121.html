@@ -1,131 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 121</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-120.html">‹ Vorige dag</a><a href="dag-122.html">Volgende dag ›</a><a href="dag-121-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 121</h1>
-<section>
-<h2><a href="../handelingen-17.html">Handelingen 17</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews:</p>
-<p lang="en" data-v="2">And Paul, as his manner was, went in unto them, and three sabbath days reasoned with them out of the scriptures,</p>
-<p lang="en" data-v="3">Opening and alleging, that Christ must needs have suffered, and risen again from the dead; and that this Jesus, whom I preach unto you, is Christ.</p>
-<p lang="en" data-v="4">And some of them believed, and consorted with Paul and Silas; and of the devout Greeks a great multitude, and of the chief women not a few.</p>
-<p lang="en" data-v="5">But the Jews which believed not, moved with envy, took unto them certain lewd fellows of the baser sort, and gathered a company, and set all the city on an uproar, and assaulted the house of Jason, and sought to bring them out to the people.</p>
-<p lang="en" data-v="6">And when they found them not, they drew Jason and certain brethren unto the rulers of the city, crying, These that have turned the world upside down are come hither also;</p>
-<p lang="en" data-v="7">Whom Jason hath received: and these all do contrary to the decrees of Caesar, saying that there is another king, one Jesus.</p>
-<p lang="en" data-v="8">And they troubled the people and the rulers of the city, when they heard these things.</p>
-<p lang="en" data-v="9">And when they had taken security of Jason, and of the other, they let them go.</p>
-<p lang="en" data-v="10">And the brethren immediately sent away Paul and Silas by night unto Berea: who coming thither went into the synagogue of the Jews.</p>
-<p lang="en" data-v="11">These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.</p>
-<p lang="en" data-v="12">Therefore many of them believed; also of honourable women which were Greeks, and of men, not a few.</p>
-<p lang="en" data-v="13">But when the Jews of Thessalonica had knowledge that the word of God was preached of Paul at Berea, they came thither also, and stirred up the people.</p>
-<p lang="en" data-v="14">And then immediately the brethren sent away Paul to go as it were to the sea: but Silas and Timotheus abode there still.</p>
-<p lang="en" data-v="15">And they that conducted Paul brought him unto Athens: and receiving a commandment unto Silas and Timotheus for to come to him with all speed, they departed.</p>
-<p lang="en" data-v="16">Now while Paul waited for them at Athens, his spirit was stirred in him, when he saw the city wholly given to idolatry.</p>
-<p lang="en" data-v="17">Therefore disputed he in the synagogue with the Jews, and with the devout persons, and in the market daily with them that met with him.</p>
-<p lang="en" data-v="18">Then certain philosophers of the Epicureans, and of the Stoicks, encountered him. And some said, What will this babbler say? other some, He seemeth to be a setter forth of strange gods: because he preached unto them Jesus, and the resurrection.</p>
-<p lang="en" data-v="19">And they took him, and brought him unto Areopagus, saying, May we know what this new doctrine, whereof thou speakest, is?</p>
-<p lang="en" data-v="20">For thou bringest certain strange things to our ears: we would know therefore what these things mean.</p>
-<p lang="en" data-v="21">(For all the Athenians and strangers which were there spent their time in nothing else, but either to tell, or to hear some new thing.)</p>
-<p lang="en" data-v="22">Then Paul stood in the midst of Mars’ hill, and said, Ye men of Athens, I perceive that in all things ye are too superstitious.</p>
-<p lang="en" data-v="23">For as I passed by, and beheld your devotions, I found an altar with this inscription, TO THE UNKNOWN GOD. Whom therefore ye ignorantly worship, him declare I unto you.</p>
-<p lang="en" data-v="24">God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands;</p>
-<p lang="en" data-v="25">Neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things;</p>
-<p lang="en" data-v="26">And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation;</p>
-<p lang="en" data-v="27">That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us:</p>
-<p lang="en" data-v="28">For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.</p>
-<p lang="en" data-v="29">Forasmuch then as we are the offspring of God, we ought not to think that the Godhead is like unto gold, or silver, or stone, graven by art and man’s device.</p>
-<p lang="en" data-v="30">And the times of this ignorance God winked at; but now commandeth all men every where to repent:</p>
-<p lang="en" data-v="31">Because he hath appointed a day, in the which he will judge the world in righteousness by that man whom he hath ordained; whereof he hath given assurance unto all men, in that he hath raised him from the dead.</p>
-<p lang="en" data-v="32">And when they heard of the resurrection of the dead, some mocked: and others said, We will hear thee again of this matter.</p>
-<p lang="en" data-v="33">So Paul departed from among them.</p>
-<p lang="en" data-v="34">Howbeit certain men clave unto him, and believed: among the which was Dionysius the Areopagite, and a woman named Damaris, and others with them.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-samuel-18.html">1 Samouél (1 Koninkrijken) 18</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="6">And there came out women in dances to meet David out of all the cities of Israel, with timbrels, and with rejoicing, and with cymbals.</p>
-<p lang="en" data-v="7">And the women began the strain, and said, Saul has smitten his thousands, and David his ten thousands.</p>
-<p lang="en" data-v="8">And it seemed evil in the eyes of Saul concerning this matter, and he said, To David they have given ten thousands, and to me they have given thousands.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And Saul was alarmed on account of David.</p>
-<p lang="en" data-v="13">And he removed him from him, and made him a captain of a thousand for himself; and he went out and came in before the people.</p>
-<p lang="en" data-v="14">And David was prudent in all his ways, and the Lord was with him.</p>
-<p lang="en" data-v="15">And Saul saw that he was very wise, and he was afraid of him.</p>
-<p lang="en" data-v="16">And all Israel and Juda loved David, because he came in and went out before the people.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And Melchol the daughter of Saul loved David; and it was told Saul, and the thing was pleasing in his eyes.</p>
-<p lang="en" data-v="21">And Saul said, I will give her to him, and she shall be a stumbling-block to him. Now the hand of the Philistines was against Saul.</p>
-<p lang="en" data-v="22">And Saul charged his servants, saying, Speak ye privately to David, saying, Behold, the king delights in thee, and all his servants love thee, and do thou become the king&#x27;s son-in-law.</p>
-<p lang="en" data-v="23">And the servants of Saul spoke these words in the ears of David; and David said, Is it a light thing in your eyes to become son-in-law to the king? whereas I am an humble man, and not honourable?</p>
-<p lang="en" data-v="24">And the servants of Saul reported to him according to these words, which David spoke.</p>
-<p lang="en" data-v="25">And Saul said, Thus shall ye speak to David, The king wants no gift but a hundred foreskins of the Philistines, to avenge himself on the king&#x27;s enemies. Now Saul thought to cast him into the hands of the Philistines.</p>
-<p lang="en" data-v="26">And the servants of Saul report these words to David, and David was well pleased to become the son-in-law to the king.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">And David arose, and went, he and his men, and smote among the Philistines a hundred men: and he brought their foreskins, and he becomes the king&#x27;s son-in-law, and Saul gives him Melchol his daughter to wife.</p>
-<p lang="en" data-v="28">And Saul saw that the Lord was with David, and that all Israel loved him.</p>
-<p lang="en" data-v="29">And he was yet more afraid of David.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-samuel-19.html">1 Samouél (1 Koninkrijken) 19</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And Saul spoke to Jonathan his son, and to all his servants, to slay David.</p>
-<p lang="en" data-v="2">And Jonathan, Saul&#x27;s son, loved David much: and Jonathan told David, saying, Saul seeks to kill thee: take heed to thyself therefore to-morrow morning, and hide thyself, and dwell in secret.</p>
-<p lang="en" data-v="3">And I will go forth, and stand near my father in the field where thou shalt be, and I will speak concerning thee to my father; and I will see what his answer may be, and I will tell thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And Jonathan spoke favourably concerning David to Saul his father, and said to him, Let not the king sin against thy servant David, for he has not sinned against thee, and his deeds are very good.</p>
-<p lang="en" data-v="5">And he put his life in his hand, and smote the Philistine, and the Lord wrought a great deliverance; and all Israel saw, and rejoiced: why then dost thou sin against innocent blood, to slay David without a cause?</p>
-<p lang="en" data-v="6">And Saul hearkened to the voice of Jonathan; and Saul swore, saying, As the Lord lives, he shall not die.</p>
-<p lang="en" data-v="7">And Jonathan called David, and told him all these words; and Jonathan brought David in to Saul, and he was before him as in former times.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And there was again war against Saul; and David did valiantly, and fought against the Philistines, and smote them with a very great slaughter, and they fled from before him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And an evil spirit from God was upon Saul, and he was resting in his house, and a spear was in his hand, and David was playing on the harp with his hands.</p>
-<p lang="en" data-v="10">And Saul sought to smite David with the spear; and David withdrew suddenly from the presence of Saul; and he drove the spear into the wall; and David retreated and escaped.</p>
-<p lang="en" data-v="11">And it came to pass in that night, that Saul sent messengers to the house of David to watch him, in order to slay him in the morning; and Melchol David&#x27;s wife told him, saying, Unless thou save thy life this night, to-morrow thou shalt be slain.</p>
-<p lang="en" data-v="12">So Melchol lets David down by the window, and he departed, and fled, and escaped.</p>
-<p lang="en" data-v="13">And Melchol took images, and laid them on the bed, and she put the liver of a goat by his head, and covered them with clothes.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And Saul sent messengers to take David; and they say that he is sick.</p>
-<p lang="en" data-v="15">And he sends to David, saying, Bring him to me on the bed, that I may slay him.</p>
-<p lang="en" data-v="16">And the messengers come, and, behold, the images were on the bed, and the goat&#x27;s liver at his head.</p>
-<p lang="en" data-v="17">And Saul said to Melchol, Why hast thou thus deceived me, and suffered my enemy to depart, and he has escaped? and Melchol said to Saul, He said, Let me go, and if not, I will slay thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">So David fled, and escaped, and comes to Samuel to Armathaim, and tells him all that Saul had done to him: and Samuel and David went, and dwelt in Navath in Rama.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And it was told Saul, saying, Behold, David is in Navath in Rama.</p>
-<p lang="en" data-v="20">And Saul sent messengers to take David, and they saw the assembly of the prophets, and Samuel stood as appointed over them; and the Spirit of God came upon the messengers of Saul, and they prophesy.</p>
-<p lang="en" data-v="21">And it was told Saul, and he sent other messengers, and they also prophesied: and Saul sent again a third set of messengers, and they also prophesied.</p>
-<p lang="en" data-v="22">And Saul was very angry, and went himself also to Armathaim, and he comes as far as the well of the threshing-floor that is in Sephi; and he asked and said, Where are Samuel and David? and they said, Behold, in Navath in Rama.</p>
-<p lang="en" data-v="23">And he went thence to Navath in Rama: and there came the Spirit of God upon him also, and he went on prophesying till he came to Navath in Rama.</p>
-<p lang="en" data-v="24">And he took off his clothes, and prophesied before them; and lay down naked all that day and all that night: therefore they said, Is Saul also among the prophets?</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-121.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-121.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-120.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-122.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 121</h1><p class="pl-eenv"><a class="lzbtn" href="dag-121-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;handelingen-17&quot;, &quot;Handelingen 17&quot;], [&quot;1-samuel-18&quot;, &quot;1 Samouél (1 Koninkrijken) 18&quot;], [&quot;1-samuel-19&quot;, &quot;1 Samouél (1 Koninkrijken) 19&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-mariam.html">Ode van Mariám (Lóukas 1:46–55)</a></li>
 <li><a href="../../en/psalms/psalm92.html">Psalm 92</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-120.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-122.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

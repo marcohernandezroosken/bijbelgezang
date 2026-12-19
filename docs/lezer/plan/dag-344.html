@@ -1,267 +1,52 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 344</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-343.html">‹ Vorige dag</a><a href="dag-345.html">Volgende dag ›</a><a href="dag-344-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 344</h1>
-<section>
-<h2><a href="../johannes-16.html">Ioánnes 16</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">These things have I spoken unto you, that ye should not be offended.</p>
-<p lang="en" data-v="2">They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.</p>
-<p lang="en" data-v="3">And these things will they do unto you, because they have not known the Father, nor me.</p>
-<p lang="en" data-v="4">But these things have I told you, that when the time shall come, ye may remember that I told you of them. And these things I said not unto you at the beginning, because I was with you.</p>
-<p lang="en" data-v="5">But now I go my way to him that sent me; and none of you asketh me, Whither goest thou?</p>
-<p lang="en" data-v="6">But because I have said these things unto you, sorrow hath filled your heart.</p>
-<p lang="en" data-v="7">Nevertheless I tell you the truth; It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you; but if I depart, I will send him unto you.</p>
-<p lang="en" data-v="8">And when he is come, he will reprove the world of sin, and of righteousness, and of judgment:</p>
-<p lang="en" data-v="9">Of sin, because they believe not on me;</p>
-<p lang="en" data-v="10">Of righteousness, because I go to my Father, and ye see me no more;</p>
-<p lang="en" data-v="11">Of judgment, because the prince of this world is judged.</p>
-<p lang="en" data-v="12">I have yet many things to say unto you, but ye cannot bear them now.</p>
-<p lang="en" data-v="13">Howbeit when he, the Spirit of truth, is come, he will guide you into all truth: for he shall not speak of himself; but whatsoever he shall hear, that shall he speak: and he will shew you things to come.</p>
-<p lang="en" data-v="14">He shall glorify me: for he shall receive of mine, and shall shew it unto you.</p>
-<p lang="en" data-v="15">All things that the Father hath are mine: therefore said I, that he shall take of mine, and shall shew it unto you.</p>
-<p lang="en" data-v="16">A little while, and ye shall not see me: and again, a little while, and ye shall see me, because I go to the Father.</p>
-<p lang="en" data-v="17">Then said some of his disciples among themselves, What is this that he saith unto us, A little while, and ye shall not see me: and again, a little while, and ye shall see me: and, Because I go to the Father?</p>
-<p lang="en" data-v="18">They said therefore, What is this that he saith, A little while? we cannot tell what he saith.</p>
-<p lang="en" data-v="19">Now Jesus knew that they were desirous to ask him, and said unto them, Do ye enquire among yourselves of that I said, A little while, and ye shall not see me: and again, a little while, and ye shall see me?</p>
-<p lang="en" data-v="20">Verily, verily, I say unto you, That ye shall weep and lament, but the world shall rejoice: and ye shall be sorrowful, but your sorrow shall be turned into joy.</p>
-<p lang="en" data-v="21">A woman when she is in travail hath sorrow, because her hour is come: but as soon as she is delivered of the child, she remembereth no more the anguish, for joy that a man is born into the world.</p>
-<p lang="en" data-v="22">And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you.</p>
-<p lang="en" data-v="23">And in that day ye shall ask me nothing. Verily, verily, I say unto you, Whatsoever ye shall ask the Father in my name, he will give it you.</p>
-<p lang="en" data-v="24">Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.</p>
-<p lang="en" data-v="25">These things have I spoken unto you in proverbs: but the time cometh, when I shall no more speak unto you in proverbs, but I shall shew you plainly of the Father.</p>
-<p lang="en" data-v="26">At that day ye shall ask in my name: and I say not unto you, that I will pray the Father for you:</p>
-<p lang="en" data-v="27">For the Father himself loveth you, because ye have loved me, and have believed that I came out from God.</p>
-<p lang="en" data-v="28">I came forth from the Father, and am come into the world: again, I leave the world, and go to the Father.</p>
-<p lang="en" data-v="29">His disciples said unto him, Lo, now speakest thou plainly, and speakest no proverb.</p>
-<p lang="en" data-v="30">Now are we sure that thou knowest all things, and needest not that any man should ask thee: by this we believe that thou camest forth from God.</p>
-<p lang="en" data-v="31">Jesus answered them, Do ye now believe?</p>
-<p lang="en" data-v="32">Behold, the hour cometh, yea, is now come, that ye shall be scattered, every man to his own, and shall leave me alone: and yet I am not alone, because the Father is with me.</p>
-<p lang="en" data-v="33">These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-40.html">Sirách 40</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother&#x27;s womb, till the day that they return to the mother of all things.</p>
-<p lang="en" data-v="2">Their imagination of things to come, and the day of death, [trouble] their thoughts, and [cause] fear of heart;</p>
-<p lang="en" data-v="3">from him that sitteth on a throne of glory, unto him that is humbled in earth and ashes;</p>
-<p lang="en" data-v="4">from him that weareth purple and a crown, unto him that is clothed with a linen frock.</p>
-<p lang="en" data-v="5">Wrath, and envy, trouble, and unquietness, fear of death, and anger, and strife, and in the time of rest upon his bed his night sleep, do change his knowledge.</p>
-<p lang="en" data-v="6">Little or nothing is his rest, and afterward he is in his sleep as in a day of keeping watch, troubled in the vision of his heart, as if he were escaped out of a battle.</p>
-<p lang="en" data-v="7">When all is safe, he awaketh, and marvelleth that the fear was nothing.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">[Such things happen] unto all flesh, both man and beast, and sevenfold more upon sinners.</p>
-<p lang="en" data-v="9">Death, and bloodshed, strife, and sword, calamities, famine, tribulation, and the scourge;</p>
-<p lang="en" data-v="10">these things are created for the wicked, and through them came the flood.</p>
-<p lang="en" data-v="11">All things that are of the earth do turn to the earth again: and that which is of the waters doth return into the sea.</p>
-<p lang="en" data-v="12">All bribery and injustice shall be blotted out: but true dealing shall endure for ever.</p>
-<p lang="en" data-v="13">The goods of the unjust shall be dried up like a river, and shall vanish with noise, like a great thunder in rain.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">While he openeth his hand he shall rejoice: so shall transgressors come to nought.</p>
-<p lang="en" data-v="15">The children of the ungodly shall not bring forth many branches: but are as unclean roots upon a hard rock.</p>
-<p lang="en" data-v="16">The weed growing upon every water and bank of a river shall be pulled up before all grass.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Bountifulness is as a most fruitful garden, and mercifulness endureth for ever.</p>
-<p lang="en" data-v="18">To labour, and to be content with that a man hath, is a sweet life: but he that findeth a treasure is above them both.</p>
-<p lang="en" data-v="19">Children and the building of a city continue a man&#x27;s name: but a blameless wife is counted above them both.</p>
-<p lang="en" data-v="20">Wine and music rejoice the heart: but the love of wisdom is above them both.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">The pipe and the psaltery make sweet melody: but a pleasant tongue is above them both.</p>
-<p lang="en" data-v="22">Thine eye desireth favour and beauty: but more than both the first sprouting of corn.</p>
-<p lang="en" data-v="23">A friend and companion never meet amiss: but above both is a wife with her husband.</p>
-<p lang="en" data-v="24">Brethren and help are against time of trouble: but alms shall deliver more than them both.</p>
-<p lang="en" data-v="25">Gold and silver make the foot stand sure; but counsel is esteemed above them both.</p>
-<p lang="en" data-v="26">Riches and strength lift up the heart: but the fear of the Lord is above them both: there is no want in the fear of the Lord, and it needeth not to seek help.</p>
-<p lang="en" data-v="27">The fear of the Lord is a fruitful garden, and covereth him above all glory.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">My son, lead not a beggar&#x27;s life; for better it is to die than to beg.</p>
-<p lang="en" data-v="29">The life of him that dependeth on another man&#x27;s table is not to be counted for a life; for he polluteth himself with other men&#x27;s meat: but a wise man well nurtured will beware thereof.</p>
-<p lang="en" data-v="30">Begging is sweet in the mouth of the shameless: but in his belly there shall burn a fire.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-41.html">Sirách 41</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">O death, how bitter is the remembrance of thee to a man that liveth at rest in his possessions, unto the man that hath nothing to vex him, and that hath prosperity in all things: yea, unto him that is yet able to receive meat!</p>
-<p lang="en" data-v="2">O death, acceptable is thy sentence unto the needy, and unto him whose strength faileth, that is now in the last age, and is vexed with all things, and to him that despaireth, and hath lost patience!</p>
-<p lang="en" data-v="3">Fear not the sentence of death, remember them that have been before thee, and that come after; for this is the sentence of the Lord over all flesh.</p>
-<p lang="en" data-v="4">And why art thou against the pleasure of the most High? there is no inquisition in the grave, whether thou have lived ten, or an hundred, or a thousand years.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">The children of sinners are abominable children, and they that are conversant in the dwelling of the ungodly.</p>
-<p lang="en" data-v="6">The inheritance of sinners&#x27; children shall perish, and from their posterity shall be a perpetual reproach.</p>
-<p lang="en" data-v="7">The children will complain of an ungodly father, because they will be reproached for his sake.</p>
-<p lang="en" data-v="8">Who be unto you, ungodly men, which have forsaken the law of the most high God! for if ye increase, it shall be to your destruction:</p>
-<p lang="en" data-v="9">and if ye be born, ye shall be born to a curse: and if ye die, a curse shall be your portion.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">All that are of the earth shall turn to earth again: so the ungodly shall go from a curse to destruction.</p>
-<p lang="en" data-v="11">The mourning of men is about their bodies: but an ill name of sinners shall be blotted out.</p>
-<p lang="en" data-v="12">Have regard to thy name; for that shall continue with thee above a thousand great treasures of gold.</p>
-<p lang="en" data-v="13">A good life hath but few days: but a good name endureth for ever.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">My children, keep discipline in peace: for wisdom that is hid, and a treasure that is not seen, what profit is in them both?</p>
-<p lang="en" data-v="15">A man that hideth his foolishness is better than a man that hideth his wisdom.</p>
-<p lang="en" data-v="16">Therefore be shamefaced according to my word: for it is not good to retain all shamefacedness; neither is it altogether approved in every thing.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">Be ashamed of whoredom before father and mother: and of a lie before a prince and a mighty man;</p>
-<p lang="en" data-v="18">of an offence before a judge and ruler; of iniquity before a congregation and people; of unjust dealing before thy partner and friend;</p>
-<p lang="en" data-v="19">and of theft in regard of the place where thou sojournest, and in regard of the truth of God and his covenant; and to lean with thine elbow upon the meat; and of scorning to give and take;</p>
-<p lang="en" data-v="20">and of silence before them that salute thee; and to look upon an harlot;</p>
-<p lang="en" data-v="21">and to turn away thy face from thy kinsman; or to take away a portion or a gift; or to gaze upon another man&#x27;s wife;</p>
-<p lang="en" data-v="22">or to be overbusy with his maid, and come not near her bed; or of upbraiding speeches before friends; and after thou hast given, upbraid not;</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Or of iterating and speaking again that which thou hast heard; and of revealing of secrets;</p>
-<p lang="en" data-v="24">so shalt thou be truly shamefaced, and find favour before all men.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-42.html">Sirách 42</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Of these things be not thou ashamed, and accept no person to sin thereby:</p>
-<p lang="en" data-v="2">of the law of the most High, and his covenant; and of judgment to justify the ungodly;</p>
-<p lang="en" data-v="3">of reckoning with thy partners and travellers; or of the gift of the heritage of friends;</p>
-<p lang="en" data-v="4">of exactness of balance and weights; or of getting much or little;</p>
-<p lang="en" data-v="5">and of merchants&#x27; indifferent selling; of much correction of children; and to make the side of an evil servant to bleed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Sure keeping is good, where an evil wife is; and locked up, where many hands are.</p>
-<p lang="en" data-v="7">Deliver all things in number and weight; and put all in writing that thou givest out, or receivest in.</p>
-<p lang="en" data-v="8">Be not ashamed to inform the unwise and foolish, and the extreme aged that contendeth with those that are young: thus shalt thou be truly learned, and approved of all men living.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">A daughter is a wakeful care to a father; and the care for her taketh away sleep: when she is young, lest she pass away the flower of her age; and being married, lest she should be hated:</p>
-<p lang="en" data-v="10">in her virginity, lest she should be defiled and gotten with child in her father&#x27;s house; and having an husband, lest she should misbehave herself; and when she is married, lest she should be barren.</p>
-<p lang="en" data-v="11">Keep a sure watch over a shameless daughter, lest she make thee a laughingstock to thine enemies, and a byword in the city, and a reproach among the people, and make thee ashamed before the multitude.</p>
-<p lang="en" data-v="12">Behold not everybody&#x27;s beauty, and sit not in the midst of women.</p>
-<p lang="en" data-v="13">For from garments cometh a moth, and from women wickedness.</p>
-<p lang="en" data-v="14">Better is the churlishness of a man than a courteous woman, a woman, I say, which bringeth shame and reproach.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">I will now remember the works of the Lord, and declare the things that I have seen: In the words of the Lord are his works.</p>
-<p lang="en" data-v="16">The sun that giveth light looketh upon all things, and the work thereof is full of the glory of the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">The Lord hath not given power to the saints to declare all his marvellous works, which the Almighty Lord firmly settled, that whatsoever is might be established for his glory.</p>
-<p lang="en" data-v="18">He seeketh out the deep, and the heart, and considereth their crafty devices: for the Lord knoweth all that can be known, and he beholdeth the signs of the world,</p>
-<p lang="en" data-v="19">declaring the things that are past, and for to come, and revealing the steps of hidden things.</p>
-<p lang="en" data-v="20">No thought escapeth him, neither any word is hidden from him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">He hath garnished the excellent works of his wisdom, and he is from everlasting to everlasting: unto him may nothing be added, neither can he be diminished, and he hath no need of any counsellor.</p>
-<p lang="en" data-v="22">Oh how desirable are all his works! and that a man may see even to a spark.</p>
-<p lang="en" data-v="23">All these things live and remain for ever for all uses, and they are all obedient.</p>
-<p lang="en" data-v="24">All things are double one against another: and he hath made nothing imperfect.</p>
-<p lang="en" data-v="25">One thing establisheth the good of another: and who shall be filled with beholding his glory?</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-43.html">Sirách 43</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">The pride of the height, the clear firmament, the beauty of heaven, with his glorious shew;</p>
-<p lang="en" data-v="2">the sun when it appeareth, declaring at his rising a marvellous instrument, the work of the most High:</p>
-<p lang="en" data-v="3">at noon it parcheth the country, and who can abide the burning heat thereof?</p>
-<p lang="en" data-v="4">A man blowing a furnace is in works of heat, but the sun burneth the mountains three times more; breathing out fiery vapours, and sending forth bright beams, it dimmeth the eyes.</p>
-<p lang="en" data-v="5">Great is the Lord that made it; and at his commandment it runneth hastily.</p>
-<p lang="en" data-v="6">He made the moon also to serve in her season for a declaration of times, and a sign of the world.</p>
-<p lang="en" data-v="7">From the moon is the sign of feasts, a light that decreaseth in her perfection.</p>
-<p lang="en" data-v="8">The month is called after her name, increasing wonderfully in her changing, being an instrument of the armies above, shining in the firmament of heaven;</p>
-<p lang="en" data-v="9">the beauty of heaven, the glory of the stars, an ornament giving light in the highest places of the Lord.</p>
-<p lang="en" data-v="10">At the commandment of the Holy One they will stand in their order, and never faint in their watches.</p>
-<p lang="en" data-v="11">Look upon the rainbow, and praise him that made it; very beautiful it is in the brightness thereof.</p>
-<p lang="en" data-v="12">It compasseth the heaven about with a glorious circle, and the hands of the most High have bended it.</p>
-<p lang="en" data-v="13">By his commandment he maketh the snow to fall apace, and sendeth swiftly the lightnings of his judgment.</p>
-<p lang="en" data-v="14">Through this the treasures are opened: and clouds fly forth as fowls.</p>
-<p lang="en" data-v="15">By his great power he maketh the clouds firm, and the hailstones are broken small.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">At his sight the mountains are shaken, and at his will the south wind bloweth.</p>
-<p lang="en" data-v="17">The noise of the thunder maketh the earth to tremble: so doth the northern storm and the whirlwind: as birds flying he scattereth the snow, and the falling down thereof is as the lighting of grasshoppers:</p>
-<p lang="en" data-v="18">the eye marvelleth at the beauty of the whiteness thereof, and the heart is astonished at the raining of it.</p>
-<p lang="en" data-v="19">The hoarfrost also as salt he poureth on the earth, and being congealed, it becometh sharp peaks.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">When the cold north wind bloweth, and the water is congealed into ice, it abideth upon every gathering together of water, and clotheth the water as with a breastplate.</p>
-<p lang="en" data-v="21">It devoureth the mountains, and burneth the wilderness, and consumeth the grass as fire.</p>
-<p lang="en" data-v="22">A present remedy of all is a mist coming speedily: a dew coming after heat refresheth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">By his counsel he appeaseth the deep, and planteth islands therein.</p>
-<p lang="en" data-v="24">They that sail on the sea tell of the danger thereof; and when we hear it with our ears, we marvel thereat.</p>
-<p lang="en" data-v="25">For therein be strange and wondrous works, variety of all kinds of beasts, the race of whales.</p>
-<p lang="en" data-v="26">By him the end of them hath prosperous success, and by his word all things consist.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">We may speak much, and yet come short; wherefore in sum, he is all.</p>
-<p lang="en" data-v="28">How shall we be able to magnify him? for he is great above all his works.</p>
-<p lang="en" data-v="29">The Lord is terrible and very great, and marvellous is his power.</p>
-<p lang="en" data-v="30">When ye glorify the Lord, exalt him as much as ye can; for even yet will he far exceed: and when ye exalt him, put forth all your strength, and be not weary; for ye can never go far enough.</p>
-<p lang="en" data-v="31">Who hath seen him, that he might tell us? and who can magnify him as he is?</p>
-<p lang="en" data-v="32">There are yet hid greater things than these be, for we have seen but a few of his works.</p>
-<p lang="en" data-v="33">For the Lord hath made all things; and to the godly hath he given wisdom.</p>
-</div>
-</section>
-<section>
-<h2><a href="../sirach-44.html">Sirách 44</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Let us now praise famous men, and our fathers that begat us.</p>
-<p lang="en" data-v="2">The Lord hath wrought great glory by them through his great power from the beginning.</p>
-<p lang="en" data-v="3">Such as did bear rule in their kingdoms, men renowned for their power, giving counsel by their understanding, and declaring prophecies:</p>
-<p lang="en" data-v="4">leaders of the people by their counsels, and by their knowledge of learning meet for the people, wise and eloquent in their instruction:</p>
-<p lang="en" data-v="5">such as found out musical tunes, and recited verses in writing:</p>
-<p lang="en" data-v="6">rich men furnished with ability, living peaceably in their habitations:</p>
-<p lang="en" data-v="7">all these were honoured in their generations, and were the glory of their times.</p>
-<p lang="en" data-v="8">There be of them that have left a name behind them, that their praises might be reported.</p>
-<p lang="en" data-v="9">And some there be, which have no memorial; who are perished, as though they had never been; and are become as though they had never been born; and their children after them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">But these were merciful men, whose righteousness hath not been forgotten.</p>
-<p lang="en" data-v="11">With their seed shall continually remain a good inheritance, and their children are within the covenant.</p>
-<p lang="en" data-v="12">Their seed standeth fast, and their children for their sakes.</p>
-<p lang="en" data-v="13">Their seed shall remain for ever, and their glory shall not be blotted out.</p>
-<p lang="en" data-v="14">Their bodies are buried in peace; but their name liveth for evermore.</p>
-<p lang="en" data-v="15">The people will tell of their wisdom, and the congregation will shew forth their praise.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Enoch pleased the Lord, and was translated, being an example of repentance to all generations.</p>
-<p lang="en" data-v="17">Noah was found perfect and righteous; in the time of wrath he was taken in exchange [for the world;] therefore was he left as a remnant unto the earth, when the flood came.</p>
-<p lang="en" data-v="18">An everlasting covenant was made with him, that all flesh shall perish no more by the flood.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">Abraham was a great father of many people: in glory was there none like unto him;</p>
-<p lang="en" data-v="20">who kept the law of the most High, and was in covenant with him: he established the covenant in his flesh; and when he was proved, he was found faithful.</p>
-<p lang="en" data-v="21">Therefore he assured him by an oath, that he would bless the nations in his seed, and that he would multiply him as the dust of the earth, and exalt his seed as the stars, and cause them to inherit from sea to sea, and from the river unto the utmost part of the land.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">With Isaac did he establish likewise, for Abraham his father&#x27;s sake, the blessing of all men, and the covenant,</p>
-<p lang="en" data-v="23">and made it rest upon the head of Jacob. He acknowledged him in his blessing, and gave him an heritage, and divided his portions; among the twelve tribes did he part them.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-344.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-344.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-343.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-345.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 344</h1><p class="pl-eenv"><a class="lzbtn" href="dag-344-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-16&quot;, &quot;Ioánnes 16&quot;], [&quot;sirach-40&quot;, &quot;Sirách 40&quot;], [&quot;sirach-41&quot;, &quot;Sirách 41&quot;], [&quot;sirach-42&quot;, &quot;Sirách 42&quot;], [&quot;sirach-43&quot;, &quot;Sirách 43&quot;], [&quot;sirach-44&quot;, &quot;Sirách 44&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-overwinning.html">Lied van de overwinning (Openbaring 11:15, 17–18; 12:10–12)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm125.html">Psalm 125</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm126.html">Psalm 126</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-343.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-345.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

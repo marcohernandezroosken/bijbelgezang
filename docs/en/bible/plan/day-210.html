@@ -1,234 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 210</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-209.html">‹ Previous day</a><a href="day-211.html">Next day ›</a><a href="day-210-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 210</h1>
-<section>
-<h2><a href="../matteus-26.html">Matthaíos 26</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass, when Jesus had finished all these sayings, he said unto his disciples,</p>
-<p lang="en" data-v="2">Ye know that after two days is the feast of the passover, and the Son of man is betrayed to be crucified.</p>
-<p lang="en" data-v="3">Then assembled together the chief priests, and the scribes, and the elders of the people, unto the palace of the high priest, who was called Caiaphas,</p>
-<p lang="en" data-v="4">And consulted that they might take Jesus by subtilty, and kill him.</p>
-<p lang="en" data-v="5">But they said, Not on the feast day, lest there be an uproar among the people.</p>
-<p lang="en" data-v="6">Now when Jesus was in Bethany, in the house of Simon the leper,</p>
-<p lang="en" data-v="7">There came unto him a woman having an alabaster box of very precious ointment, and poured it on his head, as he sat at meat.</p>
-<p lang="en" data-v="8">But when his disciples saw it, they had indignation, saying, To what purpose is this waste?</p>
-<p lang="en" data-v="9">For this ointment might have been sold for much, and given to the poor.</p>
-<p lang="en" data-v="10">When Jesus understood it, he said unto them, Why trouble ye the woman? for she hath wrought a good work upon me.</p>
-<p lang="en" data-v="11">For ye have the poor always with you; but me ye have not always.</p>
-<p lang="en" data-v="12">For in that she hath poured this ointment on my body, she did it for my burial.</p>
-<p lang="en" data-v="13">Verily I say unto you, Wheresoever this gospel shall be preached in the whole world, there shall also this, that this woman hath done, be told for a memorial of her.</p>
-<p lang="en" data-v="14">Then one of the twelve, called Judas Iscariot, went unto the chief priests,</p>
-<p lang="en" data-v="15">And said unto them, What will ye give me, and I will deliver him unto you? And they covenanted with him for thirty pieces of silver.</p>
-<p lang="en" data-v="16">And from that time he sought opportunity to betray him.</p>
-<p lang="en" data-v="17">Now the first day of the feast of unleavened bread the disciples came to Jesus, saying unto him, Where wilt thou that we prepare for thee to eat the passover?</p>
-<p lang="en" data-v="18">And he said, Go into the city to such a man, and say unto him, The Master saith, My time is at hand; I will keep the passover at thy house with my disciples.</p>
-<p lang="en" data-v="19">And the disciples did as Jesus had appointed them; and they made ready the passover.</p>
-<p lang="en" data-v="20">Now when the even was come, he sat down with the twelve.</p>
-<p lang="en" data-v="21">And as they did eat, he said, Verily I say unto you, that one of you shall betray me.</p>
-<p lang="en" data-v="22">And they were exceeding sorrowful, and began every one of them to say unto him, Lord, is it I?</p>
-<p lang="en" data-v="23">And he answered and said, He that dippeth his hand with me in the dish, the same shall betray me.</p>
-<p lang="en" data-v="24">The Son of man goeth as it is written of him: but woe unto that man by whom the Son of man is betrayed! it had been good for that man if he had not been born.</p>
-<p lang="en" data-v="25">Then Judas, which betrayed him, answered and said, Master, is it I? He said unto him, Thou hast said.</p>
-<p lang="en" data-v="26">And as they were eating, Jesus took bread, and blessed it, and brake it, and gave it to the disciples, and said, Take, eat; this is my body.</p>
-<p lang="en" data-v="27">And he took the cup, and gave thanks, and gave it to them, saying, Drink ye all of it;</p>
-<p lang="en" data-v="28">For this is my blood of the new testament, which is shed for many for the remission of sins.</p>
-<p lang="en" data-v="29">But I say unto you, I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in my Father’s kingdom.</p>
-<p lang="en" data-v="30">And when they had sung an hymn, they went out into the mount of Olives.</p>
-<p lang="en" data-v="31">Then saith Jesus unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad.</p>
-<p lang="en" data-v="32">But after I am risen again, I will go before you into Galilee.</p>
-<p lang="en" data-v="33">Peter answered and said unto him, Though all men shall be offended because of thee, yet will I never be offended.</p>
-<p lang="en" data-v="34">Jesus said unto him, Verily I say unto thee, That this night, before the cock crow, thou shalt deny me thrice.</p>
-<p lang="en" data-v="35">Peter said unto him, Though I should die with thee, yet will I not deny thee. Likewise also said all the disciples.</p>
-<p lang="en" data-v="36">Then cometh Jesus with them unto a place called Gethsemane, and saith unto the disciples, Sit ye here, while I go and pray yonder.</p>
-<p lang="en" data-v="37">And he took with him Peter and the two sons of Zebedee, and began to be sorrowful and very heavy.</p>
-<p lang="en" data-v="38">Then saith he unto them, My soul is exceeding sorrowful, even unto death: tarry ye here, and watch with me.</p>
-<p lang="en" data-v="39">And he went a little farther, and fell on his face, and prayed, saying, O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt.</p>
-<p lang="en" data-v="40">And he cometh unto the disciples, and findeth them asleep, and saith unto Peter, What, could ye not watch with me one hour?</p>
-<p lang="en" data-v="41">Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.</p>
-<p lang="en" data-v="42">He went away again the second time, and prayed, saying, O my Father, if this cup may not pass away from me, except I drink it, thy will be done.</p>
-<p lang="en" data-v="43">And he came and found them asleep again: for their eyes were heavy.</p>
-<p lang="en" data-v="44">And he left them, and went away again, and prayed the third time, saying the same words.</p>
-<p lang="en" data-v="45">Then cometh he to his disciples, and saith unto them, Sleep on now, and take your rest: behold, the hour is at hand, and the Son of man is betrayed into the hands of sinners.</p>
-<p lang="en" data-v="46">Rise, let us be going: behold, he is at hand that doth betray me.</p>
-<p lang="en" data-v="47">And while he yet spake, lo, Judas, one of the twelve, came, and with him a great multitude with swords and staves, from the chief priests and elders of the people.</p>
-<p lang="en" data-v="48">Now he that betrayed him gave them a sign, saying, Whomsoever I shall kiss, that same is he: hold him fast.</p>
-<p lang="en" data-v="49">And forthwith he came to Jesus, and said, Hail, master; and kissed him.</p>
-<p lang="en" data-v="50">And Jesus said unto him, Friend, wherefore art thou come? Then came they, and laid hands on Jesus, and took him.</p>
-<p lang="en" data-v="51">And, behold, one of them which were with Jesus stretched out his hand, and drew his sword, and struck a servant of the high priest’s, and smote off his ear.</p>
-<p lang="en" data-v="52">Then said Jesus unto him, Put up again thy sword into his place: for all they that take the sword shall perish with the sword.</p>
-<p lang="en" data-v="53">Thinkest thou that I cannot now pray to my Father, and he shall presently give me more than twelve legions of angels?</p>
-<p lang="en" data-v="54">But how then shall the scriptures be fulfilled, that thus it must be?</p>
-<p lang="en" data-v="55">In that same hour said Jesus to the multitudes, Are ye come out as against a thief with swords and staves for to take me? I sat daily with you teaching in the temple, and ye laid no hold on me.</p>
-<p lang="en" data-v="56">But all this was done, that the scriptures of the prophets might be fulfilled. Then all the disciples forsook him, and fled.</p>
-<p lang="en" data-v="57">And they that had laid hold on Jesus led him away to Caiaphas the high priest, where the scribes and the elders were assembled.</p>
-<p lang="en" data-v="58">But Peter followed him afar off unto the high priest’s palace, and went in, and sat with the servants, to see the end.</p>
-<p lang="en" data-v="59">Now the chief priests, and elders, and all the council, sought false witness against Jesus, to put him to death;</p>
-<p lang="en" data-v="60">But found none: yea, though many false witnesses came, yet found they none. At the last came two false witnesses,</p>
-<p lang="en" data-v="61">And said, This fellow said, I am able to destroy the temple of God, and to build it in three days.</p>
-<p lang="en" data-v="62">And the high priest arose, and said unto him, Answerest thou nothing? what is it which these witness against thee?</p>
-<p lang="en" data-v="63">But Jesus held his peace. And the high priest answered and said unto him, I adjure thee by the living God, that thou tell us whether thou be the Christ, the Son of God.</p>
-<p lang="en" data-v="64">Jesus saith unto him, Thou hast said: nevertheless I say unto you, Hereafter shall ye see the Son of man sitting on the right hand of power, and coming in the clouds of heaven.</p>
-<p lang="en" data-v="65">Then the high priest rent his clothes, saying, He hath spoken blasphemy; what further need have we of witnesses? behold, now ye have heard his blasphemy.</p>
-<p lang="en" data-v="66">What think ye? They answered and said, He is guilty of death.</p>
-<p lang="en" data-v="67">Then did they spit in his face, and buffeted him; and others smote him with the palms of their hands,</p>
-<p lang="en" data-v="68">Saying, Prophesy unto us, thou Christ, Who is he that smote thee?</p>
-<p lang="en" data-v="69">Now Peter sat without in the palace: and a damsel came unto him, saying, Thou also wast with Jesus of Galilee.</p>
-<p lang="en" data-v="70">But he denied before them all, saying, I know not what thou sayest.</p>
-<p lang="en" data-v="71">And when he was gone out into the porch, another maid saw him, and said unto them that were there, This fellow was also with Jesus of Nazareth.</p>
-<p lang="en" data-v="72">And again he denied with an oath, I do not know the man.</p>
-<p lang="en" data-v="73">And after a while came unto him they that stood by, and said to Peter, Surely thou also art one of them; for thy speech bewrayeth thee.</p>
-<p lang="en" data-v="74">Then began he to curse and to swear, saying, I know not the man. And immediately the cock crew.</p>
-<p lang="en" data-v="75">And Peter remembered the word of Jesus, which said unto him, Before the cock crow, thou shalt deny me thrice. And he went out, and wept bitterly.</p>
-</div>
-</section>
-<section>
-<h2><a href="../tobit-6.html">Tobít 6</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And as they went on their journey, they came in the evening to the river Tigris, and they lodged there.</p>
-<p lang="en" data-v="2">And when the young man went down to wash himself, a fish leaped out of the river, and would have devoured him.</p>
-<p lang="en" data-v="3">Then the angel said unto him, Take the fish. And the young man laid hold of the fish, and drew it to land.</p>
-<p lang="en" data-v="4">To whom the angel said, Open the fish, and take the heart and the liver and the gall, and put them up safely.</p>
-<p lang="en" data-v="5">So the young man did as the angel commanded him; and when they had roasted the fish, they did eat it: then they both went on their way, till they drew near to Ecbatane.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Then the young man said to the angel, Brother Azarias, to what use is the heart and the liver and the gall of the fish?</p>
-<p lang="en" data-v="7">And he said unto him, Touching the heart and the liver, if a devil or an evil spirit trouble any, we must make a smoke thereof before the man or the woman, and the party shall be no more vexed.</p>
-<p lang="en" data-v="8">As for the gall, it is good to anoint a man that hath whiteness in his eyes, and he shall be healed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And when they were come near to Rages,</p>
-<p lang="en" data-v="10">the angel said to the young man, Brother, to day we shall lodge with Raguel, who is thy cousin; he also hath one only daughter, named Sara; I will speak for her, that she may be given thee for a wife.</p>
-<p lang="en" data-v="11">For to thee doth the right of her appertain, seeing thou only art of her kindred.</p>
-<p lang="en" data-v="12">And the maid is fair and wise: now therefore hear me, and I will speak to her father; and when we return from Rages we will celebrate the marriage: for I know that Raguel cannot marry her to another according to the law of Moses, but he shall be guilty of death, because the right of inheritance doth rather appertain to thee than to any other.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Then the young man answered the angel, I have heard, brother Azarias, that this maid hath been given to seven men, who all died in the marriage chamber.</p>
-<p lang="en" data-v="14">And now I am the only son of my father, and I am afraid, lest, if I go in unto her, I die, as the others before: for a wicked spirit loveth her, which hurteth no one except those which come unto her: wherefore I also fear lest I die, and bring my father&#x27;s and my mother&#x27;s life because of me to the grave with sorrow: for they have no other son to bury them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Then the angel said to him, Dost thou not remember the precepts that thy father gave thee, that thou shouldest marry a wife of thine own kindred? wherefore hear me, O my brother; for she shall be given thee to wife; and make thou no reckoning of the evil spirit; for this same night shall she be given thee in marriage.</p>
-<p lang="en" data-v="16">And when thou shalt come into the marriage chamber, thou shalt take the ashes of perfume, and shalt lay upon them some of the heart and liver of the fish, and shalt make a smoke with it:</p>
-<p lang="en" data-v="17">and the devil shall smell it, and flee away, and never come again any more: but when thou shalt come to her, rise up both of you, and pray to God which is merciful, who will have pity on you, and save you: fear not, for she is appointed unto thee from the beginning; and thou shalt preserve her, and she shall go with thee. Moreover I suppose that she shall bear thee children. Now when Tobias had heard these things, he loved her, and his heart was effectually joined to her. And he came to Ecbatane.</p>
-</div>
-</section>
-<section>
-<h2><a href="../tobit-7.html">Tobít 7</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And he came to the house of Raguel; and Sara met him: and saluted him, and he them; and she brought them into the house.</p>
-<p lang="en" data-v="2">Then said Raguel to Edna his wife, How like is this young man to Tobit my cousin!</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And Raguel asked them, From whence are ye, brethren? To whom they said, We are of the sons of Nephthali, which are captives in Nineve.</p>
-<p lang="en" data-v="4">Then he said to them, Do ye know Tobit our kinsman? And they said, We know him. Then said he, Is he in good health?</p>
-<p lang="en" data-v="5">And they said, He is both alive, and in good health: and Tobias said, He is my father.</p>
-<p lang="en" data-v="6">Then Raguel leaped up, and kissed him, and wept,</p>
-<p lang="en" data-v="7">and blessed him, and said unto him, Thou art the son of an honest and good man. But when he had heard that Tobit was blind, he was sorrowful, and wept.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And likewise Edna his wife and Sara his daughter wept. Moreover they entertained them cheerfully; and after that they had killed a ram of the flock, they set store of meat on the table. Then said Tobias to Raphael, Brother Azarias, speak of those things of which thou didst talk in the way, and let this business be dispatched.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">So he communicated the matter with Raguel: and Raguel said to Tobias, Eat and drink, and make merry:</p>
-<p lang="en" data-v="10">for it is meet that thou shouldest marry my daughter: nevertheless I will declare unto thee the truth.</p>
-<p lang="en" data-v="11">I have given my daughter in marriage to seven men, who died that night they came in unto her: nevertheless for the present be merry. But Tobias said, I will eat nothing here, till we agree and swear one to another.</p>
-<p lang="en" data-v="12">And Raguel said, Then take her from henceforth according to the manner, for thou art her cousin, and she is thine, and the merciful God give you good success in all things.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Then he called his daughter Sara, and she came to her father, and he took her by the hand, and gave her to be wife to Tobias, saying, Behold, take her after the law of Moses, and lead her away to thy father. And he blessed them;</p>
-<p lang="en" data-v="14">and called Edna his wife, and took paper, and did write an instrument of covenants, and sealed it.</p>
-<p lang="en" data-v="15">Then they began to eat.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">After Raguel called his wife Edna, and said unto her, Sister, prepare another chamber, and bring her in thither.</p>
-<p lang="en" data-v="17">Which when she had done as he had bidden her, she brought her thither: and she wept, and she received the tears of her daughter, and said unto her,</p>
-<p lang="en" data-v="18">Be of good comfort, my daughter; the Lord of heaven and earth give thee joy for this thy sorrow: be of good comfort, my daughter.</p>
-</div>
-</section>
-<section>
-<h2><a href="../tobit-8.html">Tobít 8</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And when they had supped, they brought Tobias in unto her.</p>
-<p lang="en" data-v="2">And as he went, he remembered the words of Raphael, and took the ashes of the perfumes, and put the heart and the liver of the fish thereupon, and made a smoke therewith.</p>
-<p lang="en" data-v="3">The which smell when the evil spirit had smelled, he fled into the utmost parts of Egypt, and the angel bound him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">And after that they were both shut in together, Tobias rose out of the bed, and said, Sister, arise, and let us pray that God would have pity on us.</p>
-<p lang="en" data-v="5">Then began Tobias to say, Blessed art thou, O God of our fathers, and blessed is thy holy and glorious name for ever; let the heavens bless thee, and all thy creatures.</p>
-<p lang="en" data-v="6">Thou madest Adam, and gavest him Eve his wife for an helper and stay: of them came mankind: thou hast said, It is not good that man should be alone; let us make unto him an aid like unto himself.</p>
-<p lang="en" data-v="7">And now, O Lord, I take not this my sister for lust, but uprightly: therefore mercifully ordain that we may become aged together.</p>
-<p lang="en" data-v="8">And she said with him, Amen.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">So they slept both that night. And Raguel arose, and went and made a grave,</p>
-<p lang="en" data-v="10">saying, I fear lest he also be dead.</p>
-<p lang="en" data-v="11">But when Raguel was come into his house,</p>
-<p lang="en" data-v="12">he said unto his wife Edna, Send one of the maids, and let her see whether he be alive: if he be not, that we may bury him, and no man know it.</p>
-<p lang="en" data-v="13">So the maid opened the door, and went in, and found them both asleep,</p>
-<p lang="en" data-v="14">and came forth, and told them that he was alive.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Then Raguel praised God, and said, O God, thou art worthy to be praised with all pure and holy praise: therefore let thy saints praise thee with all thy creatures: and let all thine angels and thine elect praise thee for ever.</p>
-<p lang="en" data-v="16">Thou art to be praised, for thou hast made me joyful; and that is not come to me which I suspected; but thou hast dealt with us according to thy great mercy.</p>
-<p lang="en" data-v="17">Thou art to be praised, because thou hast had mercy of two that were the only begotten children of their fathers: grant them mercy, O Lord, and finish their life in health with joy and mercy.</p>
-<p lang="en" data-v="18">Then Raguel bade his servants to fill the grave.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And he kept the wedding feast fourteen days.</p>
-<p lang="en" data-v="20">For before the days of the marriage were finished, Raguel had said unto him by an oath, that he should not depart till the fourteen days of the marriage were expired;</p>
-<p lang="en" data-v="21">and then he should take the half of his goods, and go in safety to his father; and should have the rest when I and my wife be dead.</p>
-</div>
-</section>
-<section>
-<h2><a href="../tobit-9.html">Tobít 9</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Then Tobias called Raphael, and said unto him,</p>
-<p lang="en" data-v="2">Brother Azarias, take with thee a servant, and two camels, and go to Rages of Media to Gabael, and bring me the money, and bring him to the wedding.</p>
-<p lang="en" data-v="3">For Raguel hath sworn that I shall not depart.</p>
-<p lang="en" data-v="4">But my father counteth the days; and if I tarry long, he will be very sorry.</p>
-<p lang="en" data-v="5">So Raphael went out, and lodged with Gabael, and gave him the handwriting: who brought forth bags which were sealed up, and gave them to him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">And early in the morning they went forth both together, and came to the wedding: and Tobias blessed his wife.</p>
-</div>
-</section>
-<section>
-<h2><a href="../tobit-10.html">Tobít 10</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now Tobit his father counted every day: and when the days of the journey were expired, and they came not,</p>
-<p lang="en" data-v="2">then Tobit said, Are they detained? or is Gabael dead, and there is no man to give him the money?</p>
-<p lang="en" data-v="3">Therefore he was very sorry.</p>
-<p lang="en" data-v="4">Then his wife said unto him, My son is dead, seeing he stayeth long; and she began to bewail him, and said,</p>
-<p lang="en" data-v="5">Now I care for nothing, my son, since I have let thee go, the light of mine eyes.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">To whom Tobit said, Hold thy peace, take no care, for he is safe.</p>
-<p lang="en" data-v="7">But she said, Hold thy peace, and deceive me not; my son is dead. And she went out every day into the way which they went, and did eat no meat in the daytime, and ceased not whole nights to bewail her son Tobias, until the fourteen days of the wedding were expired, which Raguel had sworn that he should spend there. Then Tobias said to Raguel,</p>
-<p lang="en" data-v="8">Let me go, for my father and my mother look no more to see me.</p>
-<p lang="en" data-v="9">But his father in law said unto him, Tarry with me, and I will send to thy father, and they shall declare unto him how things go with thee.</p>
-<p lang="en" data-v="10">But Tobias said, No; but let me go to my father.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">Then Raguel arose, and gave him Sara his wife, and half his goods, servants, and cattle, and money:</p>
-<p lang="en" data-v="12">and he blessed them, and sent them away, saying, The God of heaven give you a prosperous journey, my children.</p>
-<p lang="en" data-v="13">And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee, of special trust; wherefore do not entreat her evil.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-210.html" hreflang="nl" lang="nl">NL</a><a href="day-210.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-209.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-211.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 210</h1><p class="pl-eenv"><a class="lzbtn" href="day-210-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;matteus-26&quot;, &quot;Matthaíos 26&quot;], [&quot;tobit-6&quot;, &quot;Tobít 6&quot;], [&quot;tobit-7&quot;, &quot;Tobít 7&quot;], [&quot;tobit-8&quot;, &quot;Tobít 8&quot;], [&quot;tobit-9&quot;, &quot;Tobít 9&quot;], [&quot;tobit-10&quot;, &quot;Tobít 10&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-bruiloft.html">Alleluia, the marriage of the Lamb (Revelation 15:3–4; 19:1–8)</a></li>
 <li><a href="../../../en/psalms/psalm27.html">Psalm 27</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-209.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-211.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

@@ -11,10 +11,10 @@
   'use strict';
   var T = {
     nl: { greek: 'Grieks', english: 'Engels', dutch: 'Nederlands', swap: 'Volgorde omwisselen', settings: 'Instellingen',
-      home: 'Voorleesbijbel', cw: 'Woorden uit de concordantie aanwijzen (Grieks)', findbook: 'Zoek een boek…',
+      home: 'Bijbel', cw: 'Woorden uit de concordantie aanwijzen (Grieks)', findbook: 'Zoek een boek…',
       notyet: 'nog niet vertaald', textlang: 'Taal van de tekst', partlang: 'Taal van de parallelle tekst', parallel: 'Parallel' },
     en: { greek: 'Greek', english: 'English', dutch: 'Dutch', swap: 'Swap order', settings: 'Settings',
-      home: 'Read-aloud Bible', cw: 'Show words from the concordance (Greek)', findbook: 'Find a book…',
+      home: 'Bible', cw: 'Show words from the concordance (Greek)', findbook: 'Find a book…',
       notyet: 'not translated yet', textlang: 'Text language', partlang: 'Parallel text language', parallel: 'Parallel' }
   };
   var NAME = { g: 'greek', e: 'english', n: 'dutch' };
@@ -44,14 +44,48 @@
     if (h) document.title = h.textContent + ' — ' + t('home');
   }
 
-  var S = {}, art, cols, have;
+  var S = {}, arts = [], have;
+
+  // dagpagina van het leesplan (Marco 19 dec.): de hoofdstukken van de dag uit de hoofdstukpagina's halen
+  function laadPlan(box, klaar) {
+    var chs = JSON.parse(box.dataset.chs);
+    Promise.all(chs.map(function (c) {
+      var url = '../' + c[0] + '.html';
+      return fetch(url).then(function (r) { return r.text(); }).then(function (t) { return [c, url, t]; })
+        .catch(function () { return [c, url, '']; });
+    })).then(function (lijst) {
+      lijst.forEach(function (x) {
+        var c = x[0], url = new URL(x[1], location.href);
+        var doc = new DOMParser().parseFromString(x[2], 'text/html'), a = doc.querySelector('article.par');
+        var sec = document.createElement('section');
+        sec.className = 'pldeel';
+        sec.innerHTML = '<h2><a href="' + esc(x[1]) + '">' + esc(c[1]) + '</a> <small class="pl-en" hidden>' + esc(pt('en')) + '</small></h2>';
+        if (a) {
+          a.removeAttribute('data-page');
+          a.querySelectorAll('[id]').forEach(function (e) { e.id = c[0] + '-' + e.id; });
+          a.querySelectorAll('a[href]').forEach(function (e) {
+            var h = e.getAttribute('href');
+            if (!/^(#|[a-z]+:|\/)/.test(h)) e.setAttribute('href', new URL(h, url).href);
+          });
+          sec.appendChild(document.importNode(a, true));
+        }
+        box.appendChild(sec);
+      });
+      klaar();
+    });
+  }
 
   function init() {
-    art = document.querySelector('article.par');
     i18n(document);
-    vandaag(dagnr(new Date()));
-    if (!art) return;
-    have = art.dataset.have.split(' ');
+    var plan = $('plan');
+    if (plan) laadPlan(plan, initTekst); else initTekst();
+  }
+
+  function initTekst() {
+    arts = Array.prototype.slice.call(document.querySelectorAll('article.par'));
+    if (!arts.length) return;
+    have = [];
+    arts.forEach(function (a) { a.dataset.have.split(' ').forEach(function (k) { if (have.indexOf(k) < 0) have.push(k); }); });
     var en = lang() === 'en';
     S.t1 = get(K('t1'), en ? 'e' : 'n'); S.t2 = get(K('t2'), 'g'); S.par = get(K('par'), en ? '1' : '0') !== '0';
     if (S.t2 === S.t1) S.t2 = other(S.t1);
@@ -66,8 +100,8 @@
       document.documentElement.classList.toggle('cw-aan', cw.checked);
       cw.addEventListener('change', function () { put('bg_vb_cw', cw.checked ? '1' : '0'); document.documentElement.classList.toggle('cw-aan', cw.checked); });
     }
-    art.addEventListener('click', function (ev) {
-      var fn = ev.target.closest('.fn');
+    document.addEventListener('click', function (ev) {
+      var fn = ev.target.closest('.par .fn');
       if (fn && fn.nextElementSibling) fn.nextElementSibling.hidden = !fn.nextElementSibling.hidden;
     });
     var det = document.querySelector('.lzbar .instel');
@@ -79,7 +113,7 @@
   }
 
   function saveCols() { put(K('t1'), S.t1); put(K('t2'), S.t2); put(K('par'), S.par ? '1' : '0'); }
-  function other(k) { return ['g', 'e', 'n'].filter(function (x) { return x !== k && have.indexOf(x) >= 0; })[0] || ['g', 'e', 'n'].filter(function (x) { return x !== k; })[0]; }
+  function other(k, hv) { hv = hv || have; return ['g', 'e', 'n'].filter(function (x) { return x !== k && hv.indexOf(x) >= 0; })[0] || ['g', 'e', 'n'].filter(function (x) { return x !== k; })[0]; }
   function fillLang(sel, val) {
     sel.innerHTML = '';
     ['g', 'e', 'n'].forEach(function (k) {
@@ -90,86 +124,35 @@
     sel.value = val;
   }
   function apply() {
-    var pref = VOORKEUR[lang()].filter(function (k) { return have.indexOf(k) >= 0; });
-    var a = have.indexOf(S.t1) >= 0 ? S.t1 : (have.indexOf(S.t2) >= 0 && S.par ? S.t2 : pref[0]);
-    var b = have.indexOf(S.t2) >= 0 && S.t2 !== a ? S.t2 : (have.indexOf(S.t1) >= 0 && S.t1 !== a ? S.t1 : other(a));
-    cols = S.par && have.length > 1 ? [a, b] : [a];
     fillLang($('lzT1'), S.t1); fillLang($('lzT2'), S.t2);
     $('lzPar').checked = S.par; $('lzT2').hidden = !S.par;
-    art.classList.toggle('one', cols.length === 1);
-    art.classList.toggle('two', cols.length === 2);
-    ['g', 'e', 'n'].forEach(function (k) {
-      var i = cols.indexOf(k);
-      art.querySelectorAll('.c.' + k).forEach(function (c) {
-        c.hidden = i < 0; c.style.order = i < 0 ? '' : i + 1; c.classList.toggle('tweede', i === 1);
-      });
-    });
     $('lzSwap').disabled = !S.par;
-    document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = cols.indexOf('n') < 0; });
+    var metN = false;
+    arts.forEach(function (art) {              // per hoofdstuk (op een dagpagina: hoofdstukken met en zonder Nederlands)
+      var hv = art.dataset.have.split(' ');
+      var pref = VOORKEUR[lang()].filter(function (k) { return hv.indexOf(k) >= 0; });
+      var a = hv.indexOf(S.t1) >= 0 ? S.t1 : (hv.indexOf(S.t2) >= 0 && S.par ? S.t2 : pref[0]);
+      var b = hv.indexOf(S.t2) >= 0 && S.t2 !== a ? S.t2 : (hv.indexOf(S.t1) >= 0 && S.t1 !== a ? S.t1 : other(a, hv));
+      var cols = S.par && hv.length > 1 ? [a, b] : [a];
+      art.classList.toggle('one', cols.length === 1);
+      art.classList.toggle('two', cols.length === 2);
+      art.dataset.t = a;                    // de alinea-indeling van de eerste tekst (CSS)
+      if (cols.indexOf('n') >= 0) metN = true;
+      ['g', 'e', 'n'].forEach(function (k) {
+        var i = cols.indexOf(k);
+        art.querySelectorAll('.c.' + k).forEach(function (c) {
+          c.hidden = i < 0; c.style.order = i < 0 ? '' : i + 1; c.classList.toggle('tweede', i === 1);
+        });
+      });
+      var sec = art.closest('.pldeel'), en = sec && sec.querySelector('.pl-en');
+      if (en) en.hidden = !(lang() === 'nl' && S.t1 === 'n' && a === 'e');
+    });
+    document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = !metN; });
   }
 
-  // ---- leesplan (Marco 16 en 19 dec.): per dag één pagina met alle teksten, daarna de twee gezangen ----
-  var PT = {
-    nl: { today: 'Vandaag', day: 'dag', read: 'Lezen', sing: 'Daarna zingen', plan: 'Bijbel in een jaar', en: 'Engels',
-      prev: 'Vorige dag', next: 'Volgende dag', back: 'Terug naar vandaag', open: 'Open de tekst van deze dag',
-      gr: 'met Grieks eronder', file: 'plan/dag-',
-      intro: 'In een jaar het Nieuwe Testament twee keer en de Septuaginta één keer, in de volgorde waarin de boeken geschreven zijn of zich afspelen; alle psalmen en canticles twee keer. De dagpagina is eenvoudig gehouden, zodat een voorlees-app zoals ElevenReader hem kan voorlezen.' },
-    en: { today: 'Today', day: 'day', read: 'Read', sing: 'Then sing', plan: 'Bible in a year', en: 'English',
-      prev: 'Previous day', next: 'Next day', back: 'Back to today', open: 'Open the text of this day',
-      gr: 'with Greek below', file: 'plan/day-',
-      intro: 'In one year the New Testament twice and the Septuagint once, in the order in which the books were written or take place; all psalms and canticles twice. The day page is kept simple, so that a read-aloud app such as ElevenReader can read it.' }
-  };
+  // ---- leesplan: het kaartje "Vandaag" staat nu in tools/vandaag.js ----
+  var PT = { nl: { en: 'Engels' }, en: { en: 'English' } };
   function pt(k) { return (PT[lang()] || PT.nl)[k]; }
-  function JSON_URL() { return lang() === 'en' ? '../../lezer/jaarplan.json' : 'jaarplan.json'; }
-  function ROOT() { return lang() === 'en' ? '../../' : '../'; }
-  function planData(cb) {
-    if (S.pd) return cb(S.pd);
-    fetch(JSON_URL()).then(function (r) { return r.json(); }).then(function (d) { S.pd = d; cb(d); }).catch(function () { });
-  }
-  function dagnr(d) {               // 1 januari = 1; in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag
-    var y = d.getFullYear(), n = Math.round((new Date(y, d.getMonth(), d.getDate()) - new Date(y, 0, 1)) / 864e5) + 1;
-    if (new Date(y, 1, 29).getMonth() === 1 && n > 59) n--;
-    return Math.min(n, 365);
-  }
-  function boekNaam(d, slug) { var b = d.boek[slug]; return b ? b[lang() === 'en' ? 1 : 0] : slug; }
-  function hoofdstukken(d, lijst) {        // [[slug, h], ...] -> 'Genesis 1–3; Exodus 1'
-    var out = [], cur = null;
-    lijst.forEach(function (x) {
-      if (cur && cur.s === x[0]) cur.b = x[1]; else { cur = { s: x[0], a: x[1], b: x[1] }; out.push(cur); }
-    });
-    return out.map(function (g) {
-      var een = d.boek[g.s] && d.boek[g.s][2] === 1;
-      return boekNaam(d, g.s) + (een ? '' : ' ' + g.a + (g.b !== g.a ? '–' + g.b : ''));
-    }).join('; ');
-  }
-  function zangLink(d, k) {
-    var z = d.zang[k][lang() === 'en' ? 'en' : 'nl'];
-    return '<a href="' + esc(ROOT() + z[1]) + '">' + esc(z[0]) + '</a>' +
-      (z[2] ? ' <span class="pl-en">' + esc(pt('en')) + '</span>' : '');
-  }
-  function datum(n) {
-    var y = new Date().getFullYear(), d = new Date(y, 0, n);
-    if (new Date(y, 1, 29).getMonth() === 1 && n >= 60) d = new Date(y, 0, n + 1);
-    try { return d.toLocaleDateString(lang() === 'en' ? 'en-GB' : 'nl-NL', { weekday: 'long', day: 'numeric', month: 'long' }); } catch (e) { return ''; }
-  }
-  function vandaag(n) {
-    var box = $('vandaag'); if (!box) return;
-    planData(function (d) {
-      var x = d.dagen[n - 1], tn = dagnr(new Date()), pag = pt('file') + n;
-      box.innerHTML = '<div class="pl-kop"><button type="button" class="lzbtn" id="plPrev" title="' + esc(pt('prev')) + '" aria-label="' + esc(pt('prev')) + '">‹</button>' +
-        '<h2>' + esc(n === tn ? pt('today') : datum(n)) + ' <small>' + esc(pt('plan')) + ', ' + esc(pt('day')) + ' ' + n + (n === tn ? ' · ' + esc(datum(n)) : '') + '</small></h2>' +
-        '<button type="button" class="lzbtn" id="plNext" title="' + esc(pt('next')) + '" aria-label="' + esc(pt('next')) + '">›</button></div>' +
-        '<p><span class="pl-k">' + esc(pt('read')) + '</span> ' + esc(hoofdstukken(d, x.n)) + '; ' + esc(hoofdstukken(d, x.o)) + '</p>' +
-        '<p><span class="pl-k">' + esc(pt('sing')) + '</span> ' + [x.c].concat(x.z).map(function (z) { return zangLink(d, z); }).join(' · ') + '</p>' +
-        '<p class="pl-voet"><a class="lzbtn play" href="' + esc(pag) + '.html">' + esc(pt('open')) + '</a> ' +
-        '<a href="' + esc(pag) + '-gr.html">' + esc(pt('gr')) + '</a>' +
-        (n !== tn ? ' <button type="button" class="lzbtn" id="plNu">' + esc(pt('back')) + '</button>' : '') + '</p>' +
-        '<p class="pl-intro">' + esc(pt('intro')) + '</p>';
-      $('plPrev').onclick = function () { vandaag(n === 1 ? 365 : n - 1); };
-      $('plNext').onclick = function () { vandaag(n === 365 ? 1 : n + 1); };
-      if ($('plNu')) $('plNu').onclick = function () { vandaag(tn); };
-    });
-  }
 
   init();
 })();

@@ -1,225 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 81</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-80.html">‹ Previous day</a><a href="day-82.html">Next day ›</a><a href="day-81-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 81</h1>
-<section>
-<h2><a href="../lucas-9.html">Lóukas 9</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Then he called his twelve disciples together, and gave them power and authority over all devils, and to cure diseases.</p>
-<p lang="en" data-v="2">And he sent them to preach the kingdom of God, and to heal the sick.</p>
-<p lang="en" data-v="3">And he said unto them, Take nothing for your journey, neither staves, nor scrip, neither bread, neither money; neither have two coats apiece.</p>
-<p lang="en" data-v="4">And whatsoever house ye enter into, there abide, and thence depart.</p>
-<p lang="en" data-v="5">And whosoever will not receive you, when ye go out of that city, shake off the very dust from your feet for a testimony against them.</p>
-<p lang="en" data-v="6">And they departed, and went through the towns, preaching the gospel, and healing every where.</p>
-<p lang="en" data-v="7">Now Herod the tetrarch heard of all that was done by him: and he was perplexed, because that it was said of some, that John was risen from the dead;</p>
-<p lang="en" data-v="8">And of some, that Elias had appeared; and of others, that one of the old prophets was risen again.</p>
-<p lang="en" data-v="9">And Herod said, John have I beheaded: but who is this, of whom I hear such things? And he desired to see him.</p>
-<p lang="en" data-v="10">And the apostles, when they were returned, told him all that they had done. And he took them, and went aside privately into a desert place belonging to the city called Bethsaida.</p>
-<p lang="en" data-v="11">And the people, when they knew it, followed him: and he received them, and spake unto them of the kingdom of God, and healed them that had need of healing.</p>
-<p lang="en" data-v="12">And when the day began to wear away, then came the twelve, and said unto him, Send the multitude away, that they may go into the towns and country round about, and lodge, and get victuals: for we are here in a desert place.</p>
-<p lang="en" data-v="13">But he said unto them, Give ye them to eat. And they said, We have no more but five loaves and two fishes; except we should go and buy meat for all this people.</p>
-<p lang="en" data-v="14">For they were about five thousand men. And he said to his disciples, Make them sit down by fifties in a company.</p>
-<p lang="en" data-v="15">And they did so, and made them all sit down.</p>
-<p lang="en" data-v="16">Then he took the five loaves and the two fishes, and looking up to heaven, he blessed them, and brake, and gave to the disciples to set before the multitude.</p>
-<p lang="en" data-v="17">And they did eat, and were all filled: and there was taken up of fragments that remained to them twelve baskets.</p>
-<p lang="en" data-v="18">And it came to pass, as he was alone praying, his disciples were with him: and he asked them, saying, Whom say the people that I am?</p>
-<p lang="en" data-v="19">They answering said, John the Baptist; but some say, Elias; and others say, that one of the old prophets is risen again.</p>
-<p lang="en" data-v="20">He said unto them, But whom say ye that I am? Peter answering said, The Christ of God.</p>
-<p lang="en" data-v="21">And he straitly charged them, and commanded them to tell no man that thing;</p>
-<p lang="en" data-v="22">Saying, The Son of man must suffer many things, and be rejected of the elders and chief priests and scribes, and be slain, and be raised the third day.</p>
-<p lang="en" data-v="23">And he said to them all, If any man will come after me, let him deny himself, and take up his cross daily, and follow me.</p>
-<p lang="en" data-v="24">For whosoever will save his life shall lose it: but whosoever will lose his life for my sake, the same shall save it.</p>
-<p lang="en" data-v="25">For what is a man advantaged, if he gain the whole world, and lose himself, or be cast away?</p>
-<p lang="en" data-v="26">For whosoever shall be ashamed of me and of my words, of him shall the Son of man be ashamed, when he shall come in his own glory, and in his Father’s, and of the holy angels.</p>
-<p lang="en" data-v="27">But I tell you of a truth, there be some standing here, which shall not taste of death, till they see the kingdom of God.</p>
-<p lang="en" data-v="28">And it came to pass about an eight days after these sayings, he took Peter and John and James, and went up into a mountain to pray.</p>
-<p lang="en" data-v="29">And as he prayed, the fashion of his countenance was altered, and his raiment was white and glistering.</p>
-<p lang="en" data-v="30">And, behold, there talked with him two men, which were Moses and Elias:</p>
-<p lang="en" data-v="31">Who appeared in glory, and spake of his decease which he should accomplish at Jerusalem.</p>
-<p lang="en" data-v="32">But Peter and they that were with him were heavy with sleep: and when they were awake, they saw his glory, and the two men that stood with him.</p>
-<p lang="en" data-v="33">And it came to pass, as they departed from him, Peter said unto Jesus, Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias: not knowing what he said.</p>
-<p lang="en" data-v="34">While he thus spake, there came a cloud, and overshadowed them: and they feared as they entered into the cloud.</p>
-<p lang="en" data-v="35">And there came a voice out of the cloud, saying, This is my beloved Son: hear him.</p>
-<p lang="en" data-v="36">And when the voice was past, Jesus was found alone. And they kept it close, and told no man in those days any of those things which they had seen.</p>
-<p lang="en" data-v="37">And it came to pass, that on the next day, when they were come down from the hill, much people met him.</p>
-<p lang="en" data-v="38">And, behold, a man of the company cried out, saying, Master, I beseech thee, look upon my son: for he is mine only child.</p>
-<p lang="en" data-v="39">And, lo, a spirit taketh him, and he suddenly crieth out; and it teareth him that he foameth again, and bruising him hardly departeth from him.</p>
-<p lang="en" data-v="40">And I besought thy disciples to cast him out; and they could not.</p>
-<p lang="en" data-v="41">And Jesus answering said, O faithless and perverse generation, how long shall I be with you, and suffer you? Bring thy son hither.</p>
-<p lang="en" data-v="42">And as he was yet a coming, the devil threw him down, and tare him. And Jesus rebuked the unclean spirit, and healed the child, and delivered him again to his father.</p>
-<p lang="en" data-v="43">And they were all amazed at the mighty power of God. But while they wondered every one at all things which Jesus did, he said unto his disciples,</p>
-<p lang="en" data-v="44">Let these sayings sink down into your ears: for the Son of man shall be delivered into the hands of men.</p>
-<p lang="en" data-v="45">But they understood not this saying, and it was hid from them, that they perceived it not: and they feared to ask him of that saying.</p>
-<p lang="en" data-v="46">Then there arose a reasoning among them, which of them should be greatest.</p>
-<p lang="en" data-v="47">And Jesus, perceiving the thought of their heart, took a child, and set him by him,</p>
-<p lang="en" data-v="48">And said unto them, Whosoever shall receive this child in my name receiveth me: and whosoever shall receive me receiveth him that sent me: for he that is least among you all, the same shall be great.</p>
-<p lang="en" data-v="49">And John answered and said, Master, we saw one casting out devils in thy name; and we forbad him, because he followeth not with us.</p>
-<p lang="en" data-v="50">And Jesus said unto him, Forbid him not: for he that is not against us is for us.</p>
-<p lang="en" data-v="51">And it came to pass, when the time was come that he should be received up, he stedfastly set his face to go to Jerusalem,</p>
-<p lang="en" data-v="52">And sent messengers before his face: and they went, and entered into a village of the Samaritans, to make ready for him.</p>
-<p lang="en" data-v="53">And they did not receive him, because his face was as though he would go to Jerusalem.</p>
-<p lang="en" data-v="54">And when his disciples James and John saw this, they said, Lord, wilt thou that we command fire to come down from heaven, and consume them, even as Elias did?</p>
-<p lang="en" data-v="55">But he turned, and rebuked them, and said, Ye know not what manner of spirit ye are of.</p>
-<p lang="en" data-v="56">For the Son of man is not come to destroy men’s lives, but to save them. And they went to another village.</p>
-<p lang="en" data-v="57">And it came to pass, that, as they went in the way, a certain man said unto him, Lord, I will follow thee whithersoever thou goest.</p>
-<p lang="en" data-v="58">And Jesus said unto him, Foxes have holes, and birds of the air have nests; but the Son of man hath not where to lay his head.</p>
-<p lang="en" data-v="59">And he said unto another, Follow me. But he said, Lord, suffer me first to go and bury my father.</p>
-<p lang="en" data-v="60">Jesus said unto him, Let the dead bury their dead: but go thou and preach the kingdom of God.</p>
-<p lang="en" data-v="61">And another also said, Lord, I will follow thee; but let me first go bid them farewell, which are at home at my house.</p>
-<p lang="en" data-v="62">And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.</p>
-</div>
-</section>
-<section>
-<h2><a href="../deuteronomium-27.html">Deuteronomy 27</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And Moses and the elders of Israel commanded, saying, Keep all these commands, all that I command you this day.</p>
-<p lang="en" data-v="2">And it shall come to pass in the day when ye shall cross over Jordan into the land which the Lord thy God gives thee, that thou shalt set up for thyself great stones, and shalt plaster them with plaster.</p>
-<p lang="en" data-v="3">And thou shalt write on these stones all the words of this law, as soon as ye have crossed Jordan, when ye are entered into the land, which the Lord God of thy fathers gives thee, a land flowing with milk and honey, according as the Lord God of thy fathers said to thee.</p>
-<p lang="en" data-v="4">And it shall be as soon as ye are gone over Jordan, ye shall set up these stones, which I command thee this day, on mount Gæbal, and thou shalt plaster them with plaster.</p>
-<p lang="en" data-v="5">And thou shalt build there an altar to the Lord thy God, an altar of stones; thou shalt not lift up iron upon it.</p>
-<p lang="en" data-v="6">Of whole stones shalt thou build an altar to the Lord thy God, and thou shalt offer upon it whole-burnt-offerings to the Lord thy God.</p>
-<p lang="en" data-v="7">And thou shalt there offer a peace-offering; and thou shalt eat and be filled, and rejoice before the Lord thy God.</p>
-<p lang="en" data-v="8">And thou shalt write upon the stones all this law very plainly.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And Moses and the priests the Levites spoke to all Israel, saying, Be silent and hear, O Israel; this day thou art become a people to the Lord thy God.</p>
-<p lang="en" data-v="10">And thou shalt hearken to the voice of the Lord thy God, and shalt do all his commands, and his ordinances, as many as I command thee this day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">And Moses charged the people on that day, saying,</p>
-<p lang="en" data-v="12">These shall stand to bless the people on mount Garizin having gone over Jordan; Symeon, Levi, Judas, Issachar, Joseph, and Benjamin.</p>
-<p lang="en" data-v="13">And these shall stand for cursing on mount Gæbal; Ruben, Gad, and Aser, Zabulon, Dan, and Nephthali.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And the Levites shall answer and say to all Israel with a loud voice,</p>
-<p lang="en" data-v="15">Cursed is the man whosoever shall make a graven or molten image, an abomination to the Lord, the work of the hands of craftsmen, and shall put it in a secret place: and all the people shall answer and say, So be it.</p>
-<p lang="en" data-v="16">Cursed is the man that dishonours his father or his mother: and all the people shall say, So be it.</p>
-<p lang="en" data-v="17">Cursed is he that removes his neighbour&#x27;s landmarks: and all the people shall say, So be it.</p>
-<p lang="en" data-v="18">Cursed is he that makes the blind to wander in the way: and all the people shall say, So be it.</p>
-<p lang="en" data-v="19">Cursed is every one that shall pervert the judgment of the stranger, and orphan, and widow: and all the people shall say, So be it.</p>
-<p lang="en" data-v="20">Cursed is he that lies with his father&#x27;s wife, because he has uncovered his father&#x27;s skirt: and all the people shall say, So be it.</p>
-<p lang="en" data-v="21">Cursed is he that lies with any beast: and all the people shall say, So be it.</p>
-<p lang="en" data-v="22">Cursed is he that lies with his sister by his father or his mother: and all the people shall say, So be it.</p>
-<p lang="en" data-v="23">Cursed is he that lies with his daughter-in-law: and all the people shall say, So be it. Cursed is he that lies with his wife&#x27;s sister: and all the people shall say, So be it.</p>
-<p lang="en" data-v="24">Cursed is he that smites his neighbour secretly: and all the people shall say, So be it.</p>
-<p lang="en" data-v="25">Cursed is he whosoever shall have taken a bribe to slay an innocent man: and all the people shall say, So be it.</p>
-<p lang="en" data-v="26">Cursed is every man that continues not in all the words of this law to do them: and all the people shall say, So be it.</p>
-</div>
-</section>
-<section>
-<h2><a href="../deuteronomium-28.html">Deuteronomy 28</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And it shall come to pass, if thou wilt indeed hear the voice of the Lord thy God, to observe and do all these commands, which I charge thee this day, that the Lord thy God shall set thee on high above all the nations of the earth;</p>
-<p lang="en" data-v="2">and all these blessings shall come upon thee, and shall find thee. If thou wilt indeed hear the voice of the Lord thy God,</p>
-<p lang="en" data-v="3">blessed shalt thou be in the city, and blessed shalt thou be in the field.</p>
-<p lang="en" data-v="4">Blessed shall be the offspring of thy body, and the fruits of thy land, and the herds of thy oxen, and the flocks of thy sheep.</p>
-<p lang="en" data-v="5">Blessed shall be thy barns, and thy stores.</p>
-<p lang="en" data-v="6">Blessed shalt thou be in thy coming in, and blessed shalt thou be in thy going out.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">The Lord deliver thine enemies that withstand thee utterly broken before thy face: they shall come out against thee one way, and they shall flee seven ways from before thee.</p>
-<p lang="en" data-v="8">The Lord send upon thee his blessing in thy barns, and on all on which thou shalt put thine hand, in the land which the Lord thy God gives thee.</p>
-<p lang="en" data-v="9">The Lord raise thee up for himself a holy people, as he sware to thy fathers; if thou wilt hear the voice of the Lord thy God, and walk in all his ways.</p>
-<p lang="en" data-v="10">And all the nations of the earth shall see thee, that the name of the Lord is called upon thee, and they shall stand in awe of thee.</p>
-<p lang="en" data-v="11">And the Lord thy God shall multiply thee for good in the offspring of thy body, and in the offspring of thy cattle, and in the fruits of thy land, on thy land which the Lord sware to thy fathers to give to thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">May the Lord open to thee his good treasure, the heaven, to give rain to thy land in season: may he bless all the works of thy hands: so shalt thou lend to many nations, but thou shalt not borrow; and thou shalt rule over many nations, but they shall not rule over thee.</p>
-<p lang="en" data-v="13">The Lord thy God make thee the head, and not the tail; and thou shalt then be above and thou shalt not be below, if thou wilt hearken to the voice of the Lord thy God, in all things that I charge thee this day to observe.</p>
-<p lang="en" data-v="14">Thou shalt not turn aside from any of the commandments, which I charge thee this day, to the right hand or to the left, to go after other gods to serve them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">But it shall come to pass, if thou wilt not hearken to the voice of the Lord thy God, to observe all his commandments, as many as I charge thee this day, then all these curses shall come on thee, and overtake thee.</p>
-<p lang="en" data-v="16">Cursed shalt thou be in the city, and cursed shalt thou be in the field.</p>
-<p lang="en" data-v="17">Cursed shall be thy barns and thy stores.</p>
-<p lang="en" data-v="18">Cursed shall be the offspring of thy body, and the fruits of thy land, the herds of thine oxen, and the flocks of thy sheep.</p>
-<p lang="en" data-v="19">Cursed shalt thou be in thy coming in, and cursed shalt thou be in thy going out.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">The Lord send upon thee want, and famine, and consumption on all things on which thou shalt put thy hand, until he shall have utterly destroyed thee, and until he shall have consumed thee quickly because of thine evil devices, because thou hast forsaken me.</p>
-<p lang="en" data-v="21">The Lord cause the pestilence to cleave to thee, until he shall have consumed thee off the land into which thou goest to inherit it.</p>
-<p lang="en" data-v="22">The Lord smite thee with distress, and fever, and cold, and inflammation, and blighting, and paleness, and they shall pursue thee until they have destroyed thee.</p>
-<p lang="en" data-v="23">And thou shalt have over thine head a sky of brass, and the earth under thee shall be iron.</p>
-<p lang="en" data-v="24">The Lord thy God make the rain of thy land dust; and dust shall come down from heaven, until it shall have destroyed thee, and until it shall have quickly consumed thee.</p>
-<p lang="en" data-v="25">The Lord give thee up for slaughter before thine enemies: thou shalt go out against them one way, and flee from their face seven ways; and thou shalt be a dispersion in all the kingdoms of the earth.</p>
-<p lang="en" data-v="26">And your dead men shall be food to the birds of the sky, and to the beasts of the earth; and there shall be none to scare them away.</p>
-<p lang="en" data-v="27">The Lord smite thee with the botch of Egypt in the seat, and with a malignant scab, and itch, so that thou canst not be healed.</p>
-<p lang="en" data-v="28">The Lord smite thee with insanity, and blindness, and astonishment of mind.</p>
-<p lang="en" data-v="29">And thou shalt grope at mid-day, as a blind man would grope in the darkness, and thou shalt not prosper in thy ways; and then thou shalt be unjustly treated, and plundered continually, and there shall be no helper.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">Thou shalt take a wife, and another man shall have her; thou shalt build a house, and thou shalt not dwell in it; thou shalt plant a vineyard, and shalt not gather the grapes of it.</p>
-<p lang="en" data-v="31">Thy calf shall be slain before thee, and thou shalt not eat of it; thine ass shall be violently taken away from thee, and shall not be restored to thee: thy sheep shall be given to thine enemies, and thou shalt have no helper.</p>
-<p lang="en" data-v="32">Thy sons and thy daughters shall be given to another nation, and thine eyes wasting away shall look for them: thine hand shall have no strength.</p>
-<p lang="en" data-v="33">A nation which thou knowest not shall eat the produce of thy land, and all thy labours; and thou shalt be injured and crushed always.</p>
-<p lang="en" data-v="34">And thou shalt be distracted, because of the sights of thine eyes which thou shalt see.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35">The Lord smite thee with an evil sore, on the knees and the legs, so that thou shalt not be able to be healed from the sole of thy foot to the crown of thy head.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="36">The Lord carry away thee and thy princes, whom thou shalt set over thee, to a nation which neither thou nor thy fathers know; and thou shalt there serve other gods, wood and stone.</p>
-<p lang="en" data-v="37">And thou shalt be there for a wonder, and a parable, and a tale, among all the nations, to which the Lord thy God shall carry thee away.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="38">Thou shalt carry forth much seed into the field, and thou shalt bring in little, because the locust shall devour it.</p>
-<p lang="en" data-v="39">Thou shalt plant a vineyard, and dress it, and shalt not drink the wine, neither shalt thou delight thyself with it, because the worm shall devour it.</p>
-<p lang="en" data-v="40">Thou shalt have olive trees in all thy borders, and thou shalt not anoint thee with oil, because thine olive shall utterly cast its fruit.</p>
-<p lang="en" data-v="41">Thou shalt beget sons and daughters, and they shall not be thine, for they shall depart into captivity.</p>
-<p lang="en" data-v="42">All thy trees and the fruits of thy land shall the blight consume.</p>
-<p lang="en" data-v="43">The stranger that is within thee shall get up very high, and thou shalt come down very low.</p>
-<p lang="en" data-v="44">He shall lend to thee, and thou shalt not lend to him: he shall be the head, and thou shalt be the tail.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="45">And all these curses shall come upon thee, and shall pursue thee, and shall overtake thee, until he shall have consumed thee, and until he shall have destroyed thee; because thou didst not hearken to the voice of the Lord thy God, to keep his commands, and his ordinances which he has commanded thee.</p>
-<p lang="en" data-v="46">And these things shall be signs in thee, and wonders among thy seed for ever;</p>
-<p lang="en" data-v="47">because thou didst not serve the Lord thy God with gladness and a good heart, because of the abundance of all things.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="48">And thou shalt serve thine enemies, which the Lord will send forth against thee, in hunger, and in thirst, and in nakedness, and in the want of all things; and thou shalt wear upon thy neck a yoke of iron until he shall have destroyed thee.</p>
-<p lang="en" data-v="49">The Lord shall bring upon thee a nation from the extremity of the earth, like the swift flying of an eagle, a nation whose voice thou shalt not understand;</p>
-<p lang="en" data-v="50">a nation bold in countenance, which shall not respect the person of the aged and shall not pity the young.</p>
-<p lang="en" data-v="51">And it shall eat up the young of thy cattle, and the fruits of thy land, so as not to leave to thee corn, wine, oil, the herds of thine oxen, and the flocks of thy sheep, until it shall have destroyed thee;</p>
-<p lang="en" data-v="52">and have utterly crushed thee in thy cities, until the high and strong walls be destroyed, in which thou trustest, in all thy land; and it shall afflict thee in thy cities, which he has given to thee.</p>
-<p lang="en" data-v="53">And thou shalt eat the fruit of thy body, the flesh of thy sons and of thy daughters, all that he has given thee, in thy straitness and thy affliction, with which thine enemy shall afflict thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="54">He that is tender and very delicate within thee shall look with an evil eye upon his brother, and the wife in his bosom, and the children that are left, which may have been left to him;</p>
-<p lang="en" data-v="55">so as not to give to one of them of the flesh of his children, whom he shall eat, because of his having nothing left him in thy straitness, and in thy affliction, with which thine enemies shall afflict thee in all thy cities.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="56">And she that is tender and delicate among you, whose foot has not assayed to go upon the earth for delicacy and tenderness, shall look with an evil eye on her husband in her bosom, and her son and her daughter,</p>
-<p lang="en" data-v="57">and her offspring that comes out between her feet, and the child which she shall bear; for she shall eat them because of the want of all things, secretly in thy straitness, and in thy affliction, with which thine enemy shall afflict thee in thy cities.</p>
-<p lang="en" data-v="58">If thou wilt not hearken to do all the words of this law, which have been written in this book, to fear this glorious and wonderful name, the Lord thy God;</p>
-<p lang="en" data-v="59">then the Lord shall magnify thy plagues, and the plagues of thy seed, great and wonderful plagues, and evil and abiding diseases.</p>
-<p lang="en" data-v="60">And he shall bring upon thee all the evil pain of Egypt, of which thou wast afraid, and they shall cleave to thee.</p>
-<p lang="en" data-v="61">And the Lord shall bring upon thee every sickness, and every plague that is not written, and every one that is written in the book of this law, until he shall have destroyed thee.</p>
-<p lang="en" data-v="62">And ye shall be left few in number, whereas ye were as the stars of the sky in multitude; because thou didst not hearken to the voice of the Lord thy God.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="63">And it shall come to pass that as the Lord rejoiced over you to do you good, and to multiply you, so the Lord will rejoice over you to destroy you; and ye shall be quickly removed from the land, into which ye go to inherit it.</p>
-<p lang="en" data-v="64">And the Lord thy God shall scatter thee among all nations, from one end of the earth to the other; and thou shalt there serve other gods, wood and stone, which thou hast not known, nor thy fathers.</p>
-<p lang="en" data-v="65">Moreover among those nations he will not give thee quiet, neither by any means shall the sole of thy foot have rest; and the Lord shall give thee there another and a misgiving heart, and failing eyes, and a wasting soul.</p>
-<p lang="en" data-v="66">And thy life shall be in suspense before thine eyes; and thou shalt be afraid by day and by night, and thou shalt have no assurance of thy life.</p>
-<p lang="en" data-v="67">In the morning thou shalt say, Would it were evening! and in the evening thou shalt say, Would it were morning! for the fear of thine heart with which thou shalt fear, and for the sights of thine eyes which thou shalt see.</p>
-<p lang="en" data-v="68">And the Lord shall bring thee back to Egypt in ships, by the way of which I said, Thou shalt not see it again; and ye shall be sold there to your enemies for bondmen and bondwomen, and none shall buy you.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-81.html" hreflang="nl" lang="nl">NL</a><a href="day-81.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-80.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-82.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 81</h1><p class="pl-eenv"><a class="lzbtn" href="day-81-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;lucas-9&quot;, &quot;Lóukas 9&quot;], [&quot;deuteronomium-27&quot;, &quot;Deuteronomy 27&quot;], [&quot;deuteronomium-28&quot;, &quot;Deuteronomy 28&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-onzevader.html">The Lord&#x27;s Prayer (Matthew 6:9–13)</a></li>
 <li><a href="../../../en/psalms/psalm63.html">Psalm 63</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-80.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-82.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

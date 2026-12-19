@@ -1,204 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 267</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-266.html">‹ Previous day</a><a href="day-268.html">Next day ›</a><a href="day-267-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 267</h1>
-<section>
-<h2><a href="../lucas-12.html">Lóukas 12</a></h2>
-<div class="al">
-<p lang="en" data-v="1">In the mean time, when there were gathered together an innumerable multitude of people, insomuch that they trode one upon another, he began to say unto his disciples first of all, Beware ye of the leaven of the Pharisees, which is hypocrisy.</p>
-<p lang="en" data-v="2">For there is nothing covered, that shall not be revealed; neither hid, that shall not be known.</p>
-<p lang="en" data-v="3">Therefore whatsoever ye have spoken in darkness shall be heard in the light; and that which ye have spoken in the ear in closets shall be proclaimed upon the housetops.</p>
-<p lang="en" data-v="4">And I say unto you my friends, Be not afraid of them that kill the body, and after that have no more that they can do.</p>
-<p lang="en" data-v="5">But I will forewarn you whom ye shall fear: Fear him, which after he hath killed hath power to cast into hell; yea, I say unto you, Fear him.</p>
-<p lang="en" data-v="6">Are not five sparrows sold for two farthings, and not one of them is forgotten before God?</p>
-<p lang="en" data-v="7">But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows.</p>
-<p lang="en" data-v="8">Also I say unto you, Whosoever shall confess me before men, him shall the Son of man also confess before the angels of God:</p>
-<p lang="en" data-v="9">But he that denieth me before men shall be denied before the angels of God.</p>
-<p lang="en" data-v="10">And whosoever shall speak a word against the Son of man, it shall be forgiven him: but unto him that blasphemeth against the Holy Ghost it shall not be forgiven.</p>
-<p lang="en" data-v="11">And when they bring you unto the synagogues, and unto magistrates, and powers, take ye no thought how or what thing ye shall answer, or what ye shall say:</p>
-<p lang="en" data-v="12">For the Holy Ghost shall teach you in the same hour what ye ought to say.</p>
-<p lang="en" data-v="13">And one of the company said unto him, Master, speak to my brother, that he divide the inheritance with me.</p>
-<p lang="en" data-v="14">And he said unto him, Man, who made me a judge or a divider over you?</p>
-<p lang="en" data-v="15">And he said unto them, Take heed, and beware of covetousness: for a man’s life consisteth not in the abundance of the things which he possesseth.</p>
-<p lang="en" data-v="16">And he spake a parable unto them, saying, The ground of a certain rich man brought forth plentifully:</p>
-<p lang="en" data-v="17">And he thought within himself, saying, What shall I do, because I have no room where to bestow my fruits?</p>
-<p lang="en" data-v="18">And he said, This will I do: I will pull down my barns, and build greater; and there will I bestow all my fruits and my goods.</p>
-<p lang="en" data-v="19">And I will say to my soul, Soul, thou hast much goods laid up for many years; take thine ease, eat, drink, and be merry.</p>
-<p lang="en" data-v="20">But God said unto him, Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided?</p>
-<p lang="en" data-v="21">So is he that layeth up treasure for himself, and is not rich toward God.</p>
-<p lang="en" data-v="22">And he said unto his disciples, Therefore I say unto you, Take no thought for your life, what ye shall eat; neither for the body, what ye shall put on.</p>
-<p lang="en" data-v="23">The life is more than meat, and the body is more than raiment.</p>
-<p lang="en" data-v="24">Consider the ravens: for they neither sow nor reap; which neither have storehouse nor barn; and God feedeth them: how much more are ye better than the fowls?</p>
-<p lang="en" data-v="25">And which of you with taking thought can add to his stature one cubit?</p>
-<p lang="en" data-v="26">If ye then be not able to do that thing which is least, why take ye thought for the rest?</p>
-<p lang="en" data-v="27">Consider the lilies how they grow: they toil not, they spin not; and yet I say unto you, that Solomon in all his glory was not arrayed like one of these.</p>
-<p lang="en" data-v="28">If then God so clothe the grass, which is to day in the field, and to morrow is cast into the oven; how much more will he clothe you, O ye of little faith?</p>
-<p lang="en" data-v="29">And seek not ye what ye shall eat, or what ye shall drink, neither be ye of doubtful mind.</p>
-<p lang="en" data-v="30">For all these things do the nations of the world seek after: and your Father knoweth that ye have need of these things.</p>
-<p lang="en" data-v="31">But rather seek ye the kingdom of God; and all these things shall be added unto you.</p>
-<p lang="en" data-v="32">Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.</p>
-<p lang="en" data-v="33">Sell that ye have, and give alms; provide yourselves bags which wax not old, a treasure in the heavens that faileth not, where no thief approacheth, neither moth corrupteth.</p>
-<p lang="en" data-v="34">For where your treasure is, there will your heart be also.</p>
-<p lang="en" data-v="35">Let your loins be girded about, and your lights burning;</p>
-<p lang="en" data-v="36">And ye yourselves like unto men that wait for their lord, when he will return from the wedding; that when he cometh and knocketh, they may open unto him immediately.</p>
-<p lang="en" data-v="37">Blessed are those servants, whom the lord when he cometh shall find watching: verily I say unto you, that he shall gird himself, and make them to sit down to meat, and will come forth and serve them.</p>
-<p lang="en" data-v="38">And if he shall come in the second watch, or come in the third watch, and find them so, blessed are those servants.</p>
-<p lang="en" data-v="39">And this know, that if the goodman of the house had known what hour the thief would come, he would have watched, and not have suffered his house to be broken through.</p>
-<p lang="en" data-v="40">Be ye therefore ready also: for the Son of man cometh at an hour when ye think not.</p>
-<p lang="en" data-v="41">Then Peter said unto him, Lord, speakest thou this parable unto us, or even to all?</p>
-<p lang="en" data-v="42">And the Lord said, Who then is that faithful and wise steward, whom his lord shall make ruler over his household, to give them their portion of meat in due season?</p>
-<p lang="en" data-v="43">Blessed is that servant, whom his lord when he cometh shall find so doing.</p>
-<p lang="en" data-v="44">Of a truth I say unto you, that he will make him ruler over all that he hath.</p>
-<p lang="en" data-v="45">But and if that servant say in his heart, My lord delayeth his coming; and shall begin to beat the menservants and maidens, and to eat and drink, and to be drunken;</p>
-<p lang="en" data-v="46">The lord of that servant will come in a day when he looketh not for him, and at an hour when he is not aware, and will cut him in sunder, and will appoint him his portion with the unbelievers.</p>
-<p lang="en" data-v="47">And that servant, which knew his lord’s will, and prepared not himself, neither did according to his will, shall be beaten with many stripes.</p>
-<p lang="en" data-v="48">But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.</p>
-<p lang="en" data-v="49">I am come to send fire on the earth; and what will I, if it be already kindled?</p>
-<p lang="en" data-v="50">But I have a baptism to be baptized with; and how am I straitened till it be accomplished!</p>
-<p lang="en" data-v="51">Suppose ye that I am come to give peace on earth? I tell you, Nay; but rather division:</p>
-<p lang="en" data-v="52">For from henceforth there shall be five in one house divided, three against two, and two against three.</p>
-<p lang="en" data-v="53">The father shall be divided against the son, and the son against the father; the mother against the daughter, and the daughter against the mother; the mother in law against her daughter in law, and the daughter in law against her mother in law.</p>
-<p lang="en" data-v="54">And he said also to the people, When ye see a cloud rise out of the west, straightway ye say, There cometh a shower; and so it is.</p>
-<p lang="en" data-v="55">And when ye see the south wind blow, ye say, There will be heat; and it cometh to pass.</p>
-<p lang="en" data-v="56">Ye hypocrites, ye can discern the face of the sky and of the earth; but how is it that ye do not discern this time?</p>
-<p lang="en" data-v="57">Yea, and why even of yourselves judge ye not what is right?</p>
-<p lang="en" data-v="58">When thou goest with thine adversary to the magistrate, as thou art in the way, give diligence that thou mayest be delivered from him; lest he hale thee to the judge, and the judge deliver thee to the officer, and the officer cast thee into prison.</p>
-<p lang="en" data-v="59">I tell thee, thou shalt not depart thence, till thou hast paid the very last mite.</p>
-</div>
-</section>
-<section>
-<h2><a href="../ezechiel-23.html">Iezekiél 23</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And the word of the Lord came to me, saying,</p>
-<p lang="en" data-v="2">Son of man, there were two women, daughters of one mother:</p>
-<p lang="en" data-v="3">and they went a-whoring in Egypt in their youth: there their breasts fell, there they lost their virginity.</p>
-<p lang="en" data-v="4">And their names were Oola the elder, and Ooliba her sister: and they were mine, and bore sons and daughters: and as for their names, Samaria was Oola, and Jerusalem was Ooliba.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And Oola went a-whoring from me, and doted on her lovers, on the Assyrians that were her neighbours,</p>
-<p lang="en" data-v="6">clothed with purple, princes and captains; they were young men and choice, all horsemen riding on horses.</p>
-<p lang="en" data-v="7">And she bestowed her fornication upon them; all were choice sons of the Assyrians: and on whomsoever she doted herself, with them she defiled herself in all their devices.</p>
-<p lang="en" data-v="8">And she forsook not her fornication with the Egyptians: for in her youth they committed fornication with her, and they deflowered her, and poured out their fornication upon her.</p>
-<p lang="en" data-v="9">Therefore I delivered her into the hands of her lovers, into the hands of the children of the Assyrians, on whom she doted.</p>
-<p lang="en" data-v="10">They uncovered her shame: they took her sons and daughters, and slew her with the sword: and she became a byword among women; and they wrought vengeance in her for the sake of the daughters.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">And her sister Ooliba saw it, and she indulged in her fondness more corruptly than she, and in her fornication more than the fornication of her sister.</p>
-<p lang="en" data-v="12">She doted upon the sons of the Assyrians, princes and captains, her neighbours, clothed with fine linen, horsemen riding on horses; they were all choice young men.</p>
-<p lang="en" data-v="13">And I saw that they were defiled, that the two had one way.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And she increased her fornication, and she saw men painted on the wall, likenesses of the Chaldeans painted with a pencil,</p>
-<p lang="en" data-v="15">having variegated girdles on their loins, having also richly dyed attire upon their heads; all had a princely appearance, the likeness of the children of the Chaldeans, of their native land.</p>
-<p lang="en" data-v="16">And she doted upon them as soon as she saw them, and sent forth messengers to them into the land of the Chaldeans.</p>
-<p lang="en" data-v="17">And the sons of Babylon came to her, into the bed of rest, and they defiled her in her fornication, and she was defiled by them, and her soul was alienated from them.</p>
-<p lang="en" data-v="18">And she exposed her fornication, and exposed her shame: and my soul was alienated from her, even as my soul was alienated from her sister.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">And thou didst multiply thy fornication, so as to call to remembrance the days of thy youth, wherein thou didst commit whoredom in Egypt,</p>
-<p lang="en" data-v="20">and thou didst dote upon the Chaldeans, whose flesh is as the flesh of asses, and their members as the members of horses.</p>
-<p lang="en" data-v="21">And thou didst look upon the iniquity of thy youth, the things which thou wroughtest in Egypt in thy lodging, where were the breasts of thy youth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">Therefore, Ooliba, thus saith the Lord; Behold, I will stir up thy lovers against thee, from whom thy soul is alienated, and I will bring them upon thee round about,</p>
-<p lang="en" data-v="23">the children of Babylon, and all the Chaldeans, Phacuc, and Sue, and Hychue, and all the sons of the Assyrians with them; choice young men, governors and captains, all princes and renowned, riding on horses.</p>
-<p lang="en" data-v="24">And they all shall come upon thee from the north, chariots and wheels, with a multitude of nations, shields and targets; and the enemy shall set a watch against thee round about: and I will set judgment before them, and they shall take vengeance on thee with their judgments.</p>
-<p lang="en" data-v="25">And I will bring upon thee my jealousy, and they shall deal with thee in great wrath: they shall take away thy nose and thine ears; and shall cast down thy remnant with the sword: they shall take thy sons and thy daughters; and thy remnant fire shall devour.</p>
-<p lang="en" data-v="26">And they shall strip thee of thy raiment, and take away thine ornaments.</p>
-<p lang="en" data-v="27">So I will turn back thine ungodliness from thee, and thy fornication from the land of Egypt: and thou shalt not lift up thine eyes upon them, and shalt no more remember Egypt.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">Wherefore thus saith the Lord God; Behold, I will deliver thee into the hands of those whom thou hatest, from whom thy soul is alienated.</p>
-<p lang="en" data-v="29">And they shall deal with thee in hatred, and shall take all the fruits of thy labours and thy toils, and thou shalt be naked and bare: and the shame of thy fornication shall be exposed: and thy ungodliness and thy fornication</p>
-<p lang="en" data-v="30">brought this upon thee, in that thou wentest a-whoring after the nations, and didst defile thyself with their devices.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">Thou didst walk in the way of thy sister; and I will put her cup into thine hands.</p>
-<p lang="en" data-v="32">Thus saith the Lord; Drink thy sister&#x27;s cup, deep and large, and full, to cause complete drunkenness.</p>
-<p lang="en" data-v="33">And thou shalt be thoroughly weakened; and the cup of destruction, the cup of thy sister Samaria,</p>
-<p lang="en" data-v="34">drink thou it, and I will take away her feasts and her new moons: for I have spoken it, saith the Lord.</p>
-<p lang="en" data-v="35">Therefore thus saith the Lord; Because thou hast forgotten me, and cast me behind thy back, therefore receive thou the reward of thine ungodliness and thy fornication.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="36">And the Lord said to me; Son of man, wilt thou not judge Oola and Ooliba? and declare to them their iniquities?</p>
-<p lang="en" data-v="37">For they have committed adultery, and blood was in their hands, they committed adultery with their devices, and they passed through the fire to them their children which they bore to me.</p>
-<p lang="en" data-v="38">So long too as they did these things to me, they defiled my sanctuary, and profaned my sabbaths.</p>
-<p lang="en" data-v="39">And when they sacrificed their children to their idols, they also went into my sanctuary to profane it: and whereas they did thus in the midst of my house;</p>
-<p lang="en" data-v="40">and whereas they did thus to the men that came from afar, to whom they sent messengers, and as soon as they came, immediately thou didst wash thyself, and didst paint thine eyes and adorn thyself with ornaments,</p>
-<p lang="en" data-v="41">and satest on a prepared bed, and before it there was a table set out, and as for mine incense and mine oil, they rejoiced in them,</p>
-<p lang="en" data-v="42">and they raised a sound of music, and that with men coming from the wilderness out of a multitude of men, and they put bracelets on their hands, and a crown of glory on their heads;</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">Therefore I said, Do they not commit adultery with these? and has she also gone a-whoring after the manner of a harlot?</p>
-<p lang="en" data-v="44">And they went in to her, as men go in to a harlot; so they went in to Oola and to Ooliba to work iniquity.</p>
-<p lang="en" data-v="45">And they are just men, and shall take vengeance on them with the judgment of an adulteress and the judgment of blood: for they are adulteresses, and blood is in their hands.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46">Thus saith the Lord God, Bring up a multitude upon them, and send trouble and plunder into the midst of them.</p>
-<p lang="en" data-v="47">And stone them with the stones of a multitude, and pierce them with their swords: they shall slay their sons and their daughters, and shall burn up their houses.</p>
-<p lang="en" data-v="48">And I will remove ungodliness out of the land, and all the women shall be instructed, and shall not do according to their ungodliness.</p>
-<p lang="en" data-v="49">And your ungodliness shall be recompensed upon you, and ye shall bear the guilt of your devices: and ye shall know that I am the Lord.</p>
-</div>
-</section>
-<section>
-<h2><a href="../ezechiel-24.html">Iezekiél 24</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And the word of the Lord came to me, in the ninth year, in the tenth month, on the tenth day of the month, saying,</p>
-<p lang="en" data-v="2">Son of man, write for thyself daily from this day, on which the king of Babylon set himself against Jerusalem, even from this day.</p>
-<p lang="en" data-v="3">And speak a parable to the provoking house, and thou shalt say to them, Thus saith the Lord; Set on the caldron, and pour water into it:</p>
-<p lang="en" data-v="4">and put the pieces into it, every prime piece, the leg and shoulder taken off from the bones,</p>
-<p lang="en" data-v="5">which are taken from choice cattle, and burn the bones under them: her bones are boiled and cooked in the midst of her.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Therefore thus saith the Lord; O bloody city, the caldron in which there is scum, and the scum has not gone out of, she has brought it forth piece by piece, no lot has fallen upon it.</p>
-<p lang="en" data-v="7">For her blood is in the midst of her; I have set it upon a smooth rock: I have not poured it out upon the earth, so that the earth should cover it;</p>
-<p lang="en" data-v="8">that my wrath should come up for complete vengeance to be taken: I set her blood upon a smooth rock, so as not to cover it.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Therefore thus saith the Lord, I will also make the firebrand great,</p>
-<p lang="en" data-v="10">and I will multiply the wood, and kindle the fire, that the flesh may be consumed, and the liquor boiled away;</p>
-<p lang="en" data-v="11">and that it may stand upon the coals, that her brass may be thoroughly heated, and be melted in the midst of her filthiness, and her scum may be consumed,</p>
-<p lang="en" data-v="12">and her abundant scum may not come forth of her.</p>
-<p lang="en" data-v="13">Her scum shall become shameful, because thou didst defile thyself: and what if thou shalt be purged no more until I have accomplished my wrath?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">I the Lord have spoken; and it shall come, and I will do it; I will not delay, neither will I have any mercy: I will judge thee, saith the Lord, according to thy ways, and according to thy devices: therefore will I judge thee according to thy bloodshed, and according to thy devices will I judge thee, thou unclean, notorious, and abundantly provoking one.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And the word of the Lord came to me, saying,</p>
-<p lang="en" data-v="16">Son of man, behold I take from thee the desire of thine eyes by violence: thou shalt not lament, neither shalt thou weep.</p>
-<p lang="en" data-v="17">Thou shalt groan for blood, and have mourning upon thy loins; thy hair shall not be braided upon thee, and thy sandals shall be on thy feet; thou shalt in no wise be comforted by their lips, and thou shalt not eat the bread of men.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And I spoke to the people in the morning, as he commanded me in the evening, and I did in the morning as it was commanded me.</p>
-<p lang="en" data-v="19">And the people said to me, Wilt thou not tell us what these things are that thou doest?</p>
-<p lang="en" data-v="20">Then I said to them, The word of the Lord came to me, saying,</p>
-<p lang="en" data-v="21">Say to the house of Israel, Thus saith the Lord; Behold, I will profane my sanctuary, the boast of your strength, the desire of your eyes, and for which your souls are concerned; and your sons and your daughters, whom ye have left, shall fall by the sword.</p>
-<p lang="en" data-v="22">And ye shall do as I have done: ye shall not be comforted at their mouth, and ye shall not eat the bread of men.</p>
-<p lang="en" data-v="23">And your hair shall be upon your head, and your shoes on your feet: neither shall ye at all lament or weep; but ye shall pine away in your iniquities, and shall comfort every one his brother.</p>
-<p lang="en" data-v="24">And Jezekiel shall be for a sign to you: according to all that I have done shall ye do, when these things shall come; and ye shall know that I am the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">And thou, son of man, shall it not be in the day when I take their strength from them, the pride of their boasting, the desires of their eyes, and the pride of their soul, their sons and their daughters,</p>
-<p lang="en" data-v="26">that in that day he that escapes shall come to thee, to tell it thee in thine ears?</p>
-<p lang="en" data-v="27">In that day thy mouth shall be opened to him that escapes; thou shalt speak, and shalt be no longer dumb: and thou shalt be for a sign to them, and they shall know that I am the Lord.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-267.html" hreflang="nl" lang="nl">NL</a><a href="day-267.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-266.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-268.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 267</h1><p class="pl-eenv"><a class="lzbtn" href="day-267-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;lucas-12&quot;, &quot;Lóukas 12&quot;], [&quot;ezechiel-23&quot;, &quot;Iezekiél 23&quot;], [&quot;ezechiel-24&quot;, &quot;Iezekiél 24&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-petros.html">Christ suffered for us (1 Pétros 2:21–25)</a></li>
 <li><a href="../../../en/psalms/cant-mouses-2.html">Song of Moüsés II (Deuteronomy 32:22–43)</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-266.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-268.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

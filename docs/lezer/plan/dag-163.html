@@ -1,192 +1,52 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 163</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-162.html">‹ Vorige dag</a><a href="dag-164.html">Volgende dag ›</a><a href="dag-163-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 163</h1>
-<section>
-<h2><a href="../johannes-18.html">Ioánnes 18</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">When Jesus had spoken these words, he went forth with his disciples over the brook Cedron, where was a garden, into the which he entered, and his disciples.</p>
-<p lang="en" data-v="2">And Judas also, which betrayed him, knew the place: for Jesus ofttimes resorted thither with his disciples.</p>
-<p lang="en" data-v="3">Judas then, having received a band of men and officers from the chief priests and Pharisees, cometh thither with lanterns and torches and weapons.</p>
-<p lang="en" data-v="4">Jesus therefore, knowing all things that should come upon him, went forth, and said unto them, Whom seek ye?</p>
-<p lang="en" data-v="5">They answered him, Jesus of Nazareth. Jesus saith unto them, I am he. And Judas also, which betrayed him, stood with them.</p>
-<p lang="en" data-v="6">As soon then as he had said unto them, I am he, they went backward, and fell to the ground.</p>
-<p lang="en" data-v="7">Then asked he them again, Whom seek ye? And they said, Jesus of Nazareth.</p>
-<p lang="en" data-v="8">Jesus answered, I have told you that I am he: if therefore ye seek me, let these go their way:</p>
-<p lang="en" data-v="9">That the saying might be fulfilled, which he spake, Of them which thou gavest me have I lost none.</p>
-<p lang="en" data-v="10">Then Simon Peter having a sword drew it, and smote the high priest’s servant, and cut off his right ear. The servant’s name was Malchus.</p>
-<p lang="en" data-v="11">Then said Jesus unto Peter, Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?</p>
-<p lang="en" data-v="12">Then the band and the captain and officers of the Jews took Jesus, and bound him,</p>
-<p lang="en" data-v="13">And led him away to Annas first; for he was father in law to Caiaphas, which was the high priest that same year.</p>
-<p lang="en" data-v="14">Now Caiaphas was he, which gave counsel to the Jews, that it was expedient that one man should die for the people.</p>
-<p lang="en" data-v="15">And Simon Peter followed Jesus, and so did another disciple: that disciple was known unto the high priest, and went in with Jesus into the palace of the high priest.</p>
-<p lang="en" data-v="16">But Peter stood at the door without. Then went out that other disciple, which was known unto the high priest, and spake unto her that kept the door, and brought in Peter.</p>
-<p lang="en" data-v="17">Then saith the damsel that kept the door unto Peter, Art not thou also one of this man’s disciples? He saith, I am not.</p>
-<p lang="en" data-v="18">And the servants and officers stood there, who had made a fire of coals; for it was cold: and they warmed themselves: and Peter stood with them, and warmed himself.</p>
-<p lang="en" data-v="19">The high priest then asked Jesus of his disciples, and of his doctrine.</p>
-<p lang="en" data-v="20">Jesus answered him, I spake openly to the world; I ever taught in the synagogue, and in the temple, whither the Jews always resort; and in secret have I said nothing.</p>
-<p lang="en" data-v="21">Why askest thou me? ask them which heard me, what I have said unto them: behold, they know what I said.</p>
-<p lang="en" data-v="22">And when he had thus spoken, one of the officers which stood by struck Jesus with the palm of his hand, saying, Answerest thou the high priest so?</p>
-<p lang="en" data-v="23">Jesus answered him, If I have spoken evil, bear witness of the evil: but if well, why smitest thou me?</p>
-<p lang="en" data-v="24">Now Annas had sent him bound unto Caiaphas the high priest.</p>
-<p lang="en" data-v="25">And Simon Peter stood and warmed himself. They said therefore unto him, Art not thou also one of his disciples? He denied it, and said, I am not.</p>
-<p lang="en" data-v="26">One of the servants of the high priest, being his kinsman whose ear Peter cut off, saith, Did not I see thee in the garden with him?</p>
-<p lang="en" data-v="27">Peter then denied again: and immediately the cock crew.</p>
-<p lang="en" data-v="28">Then led they Jesus from Caiaphas unto the hall of judgment: and it was early; and they themselves went not into the judgment hall, lest they should be defiled; but that they might eat the passover.</p>
-<p lang="en" data-v="29">Pilate then went out unto them, and said, What accusation bring ye against this man?</p>
-<p lang="en" data-v="30">They answered and said unto him, If he were not a malefactor, we would not have delivered him up unto thee.</p>
-<p lang="en" data-v="31">Then said Pilate unto them, Take ye him, and judge him according to your law. The Jews therefore said unto him, It is not lawful for us to put any man to death:</p>
-<p lang="en" data-v="32">That the saying of Jesus might be fulfilled, which he spake, signifying what death he should die.</p>
-<p lang="en" data-v="33">Then Pilate entered into the judgment hall again, and called Jesus, and said unto him, Art thou the King of the Jews?</p>
-<p lang="en" data-v="34">Jesus answered him, Sayest thou this thing of thyself, or did others tell it thee of me?</p>
-<p lang="en" data-v="35">Pilate answered, Am I a Jew? Thine own nation and the chief priests have delivered thee unto me: what hast thou done?</p>
-<p lang="en" data-v="36">Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence.</p>
-<p lang="en" data-v="37">Pilate therefore said unto him, Art thou a king then? Jesus answered, Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice.</p>
-<p lang="en" data-v="38">Pilate saith unto him, What is truth? And when he had said this, he went out again unto the Jews, and saith unto them, I find in him no fault at all.</p>
-<p lang="en" data-v="39">But ye have a custom, that I should release unto you one at the passover: will ye therefore that I release unto you the King of the Jews?</p>
-<p lang="en" data-v="40">Then cried they all again, saying, Not this man, but Barabbas. Now Barabbas was a robber.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-koningen-6.html">1 Koningen (3 Koninkrijken) 6</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass in the four hundred and fortieth year after the departure of the children of Israel out of Egypt, in the fourth year and second month of the reign of king Solomon over Israel,</p>
-<p lang="en" data-v="1a">that the king commanded that they should take great and costly stones for the foundation of the house, and hewn stones.</p>
-<p lang="en" data-v="1b">And the men of Solomon, and the men of Chiram hewed the stones, and laid them for a foundation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="1c">In the fourth year he laid the foundation of the house of the Lord, in the month Ziu, even in the second month.</p>
-<p lang="en" data-v="1d">In the eleventh year, in the month Baal, this is the eighth month, the house was completed according to all its plan, and according to all its arrangement.</p>
-<p lang="en" data-v="2">And the house which the king built to the Lord was forty cubits in length, and twenty cubits in breadth, and its height five and twenty cubits.</p>
-<p lang="en" data-v="3">And the porch in front of the temple—twenty cubits was its length according to the breadth of the house in front of the house: and he built the house, and finished it.</p>
-<p lang="en" data-v="4">And he made to the house secret windows inclining inward.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And against the wall of the house he set chambers round about the temple and the ark.</p>
-<p lang="en" data-v="6">The under side was five cubits broad, and the middle part six, and the third was seven cubits broad; for he formed an interval to the house round about without the house, that they might not touch the walls of the house.</p>
-<p lang="en" data-v="7">And the house was built in the construction of it with rough hewn stones: and there was not heard in the house in the building of it hammer or axe, or any iron tool.</p>
-<p lang="en" data-v="8">And the porch of the under side was below the right wing of the house, and there was a winding ascent into the middle chamber, and from the middle to the third story.</p>
-<p lang="en" data-v="9">So he built the house and finished it; and he made the ceiling of the house with cedars.</p>
-<p lang="en" data-v="10">And he made the partitions through all the house, each five cubits high, and enclosed each partition with cedar boards.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">And he framed the walls of the house within with cedar boards, from the floor of the house and on to the inner walls and to the beams: he lined the parts enclosed with boards within, and compassed the inward parts of the house with planks of fir.</p>
-<p lang="en" data-v="16">And he built the twenty cubits from the top of the wall, one side from the floor to the beams, and he made it from the oracle to the most holy place.</p>
-<p lang="en" data-v="17">And the temple was forty cubits in extent,</p>
-<p lang="en" data-v="19">in front of the oracle in the midst of the house within, in order to put there the ark of the covenant of the Lord.</p>
-<p lang="en" data-v="20">The length was twenty cubits, and the breadth was twenty cubits, and the height of it was twenty cubits. And he covered it with perfect gold, and he made an altar</p>
-<p lang="en" data-v="21">in front of the oracle, and covered it with gold.</p>
-<p lang="en" data-v="22">And he covered the whole house with gold, till he had finished gilding the whole house.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">And he made in the oracle two cherubs of ten cubits measured size.</p>
-<p lang="en" data-v="24">And the wing of one cherub was five cubits, and his other wing was five cubits; ten cubits from the tip of one wing to the tip of the other wing.</p>
-<p lang="en" data-v="25">Thus it was with the other cherub, both were alike finished with one measure.</p>
-<p lang="en" data-v="26">And the height of the one cherub was ten cubits, and so was it with the second cherub.</p>
-<p lang="en" data-v="27">And both the cherubs were in the midst of the innermost part of the house; and they spread out their wings, and one wing touched the wall, and the wing of the other cherub touched the other wall; and their wings in the midst of the house touched each other.</p>
-<p lang="en" data-v="28">And he covered the cherubs with gold.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">He graved all the walls of the house round about with the graving of cherubs, and he sculptured palm trees within and without the house.</p>
-<p lang="en" data-v="30">And he covered the floor of the house within and without with gold.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">And for the door-way of the oracle he made doors of juniper wood, there were porches in a four-fold way.</p>
-<p lang="en" data-v="34">In both the doors were planks of fir; the one door had two leaves and their hinges, and the other door had two leaves and turned on hinges,</p>
-<p lang="en" data-v="35">being carved with cherubs, and there were palm-trees and open flower-leaves, and it was overlaid with gold gilt upon the engraving.</p>
-<p lang="en" data-v="36">And he built the inner court, three rows of hewn stones, and a row of wrought cedar round about,</p>
-<p lang="en" data-v="36a">and he made the curtain of the court of the porch of the house that was in front of the temple.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-koningen-7.html">1 Koningen (3 Koninkrijken) 7</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And king Solomon sent, and took Chiram out of Tyre,</p>
-<p lang="en" data-v="2">the son of a widow woman; and he was of the tribe of Nephthalim, and his father was a Tyrian; a worker in brass, and accomplished in art and skill and knowledge to work every work in brass: and he was brought in to king Solomon, and he wrought all the works.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">And he cast the two pillars for the porch of the house: eighteen cubits was the height of each pillar, and a circumference of fourteen cubits encompassed it, even the thickness of the pillar: the flutings were four fingers wide, and thus was the other pillar formed.</p>
-<p lang="en" data-v="4">And he made two molten chapiters to put on the heads of the pillars: five cubits was the height of one chapiter, and five cubits was the height of the other chapiter.</p>
-<p lang="en" data-v="5">And he made two ornaments of net-work to cover the chapiters of the pillars; even a net for one chapiter, and a net for the other chapiter.</p>
-<p lang="en" data-v="6">And hanging work, two rows of brazen pomegranates, formed with net-work, hanging work, row upon row: and thus he framed the ornaments for the second chapiter.</p>
-<p lang="en" data-v="7">And he set up the pillars of the porch of the temple: and he set up the one pillar, and called its name Jachum: and he set up the second pillar, and called its name Boloz.</p>
-<p lang="en" data-v="8">And on the heads of the pillars he made lily-work against the porch, of four cubits,</p>
-<p lang="en" data-v="9">and a chamber over both the pillars, and above the sides an addition equal to the chamber in width.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And he made the sea, ten cubits from one rim to the other, the same was completely circular round about: its height was five cubits, and its circumference thirty-three cubits.</p>
-<p lang="en" data-v="11">And stays underneath its rim round about compassed it ten cubits round;</p>
-<p lang="en" data-v="12">and its rim was as the work of the rim of a cup, a lily-flower, and the thickness of it was a span.</p>
-<p lang="en" data-v="13">And there were twelve oxen under the sea; three looking to the north, and three looking to the west, and three looking to the south, and three looking to the east: and all their hinder parts were inward, and the sea was above upon them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">And he made ten brazen bases: five cubits was the length of one base, and four cubits the breadth of it, and its height was six cubits.</p>
-<p lang="en" data-v="15">And this work of the bases was formed with a border to them, and there was a border between the ledges.</p>
-<p lang="en" data-v="16">And upon their borders between the projections were lions, and oxen, and cherubs: and on the projections, even so above, and also below were the places of lions and oxen, hanging work.</p>
-<p lang="en" data-v="17">And there were four brazen wheels to one base; and there were brazen bases, and their four sides answering to them, side pieces under the bases.</p>
-<p lang="en" data-v="18">And there were axles in the wheels under the base. And the height of one wheel was a cubit and a half.</p>
-<p lang="en" data-v="19">And the work of the wheels was as the work of chariot wheels: their axles, and their felloes, and the rest of their work, were all molten.</p>
-<p lang="en" data-v="20">The four side-pieces were at the four corners of each base; its shoulders were formed of the base.</p>
-<p lang="en" data-v="21">And on the top of the base half a cubit was the size of it, there was a circle on the top of the base, and there was the top of its spaces and its borders: and it was open at the top of its spaces.</p>
-<p lang="en" data-v="22">And its borders were cherubs, and lions, and palm-trees, upright, each was joined in front and within and round about.</p>
-<p lang="en" data-v="23">According to the same form he made all the ten bases, even one order and one measure to all.</p>
-<p lang="en" data-v="24">And he made ten brazen lavers, each laver containing forty baths, and measuring four cubits, each laver placed on a several base throughout the ten bases.</p>
-<p lang="en" data-v="25">And he put five bases on the right side of the house, and five on the left side of the house: and the sea was placed on the right side of the house eastward in the direction of the south.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">And Chiram made the caldrons, and the pans, and the bowls; and Chiram finished making all the works that he wrought for king Solomon in the house of the Lord:</p>
-<p lang="en" data-v="27">two pillars and the wreathen works of the pillars on the heads of the two pillars; and the two net-works to cover both the wreathen works of the flutings that were upon the pillars.</p>
-<p lang="en" data-v="28">The four hundred pomegranates for both the net-works, two rows of pomegranates for one net-work, to cover both the wreathen works of the bases belonging to both pillars.</p>
-<p lang="en" data-v="29">And the ten bases, and the ten lavers upon the bases.</p>
-<p lang="en" data-v="30">And one sea, and the twelve oxen under the sea.</p>
-<p lang="en" data-v="31">And the caldrons, and pans, and bowls, and all the furniture, which Chiram made for king Solomon for the house of the Lord: and there were eight and forty pillars of the house of the king and of the house of the Lord: all the works of the king which Chiram made were entirely of brass.</p>
-<p lang="en" data-v="32">There was no reckoning of the brass of which he made all these works, from the very great abundance, there was no end of the weight of the brass.</p>
-<p lang="en" data-v="33">In the country round about Jordan did he cast them, in the clay land between Socchoth and Sira.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">And king Solomon took the furniture which Chiram made for the house of the Lord, the golden altar, and the golden table of shewbread.</p>
-<p lang="en" data-v="35">And he put the five candlesticks on the left, and five on the right in front of the oracle, being of pure gold, and the lamp-stands, and the lamps, and the snuffers of gold.</p>
-<p lang="en" data-v="36">And there were made the porches, and the nails, and the bowls, and the spoons, and the golden censers, of pure gold: and the panels of the doors of the innermost part of the house, even the holy of holies, and the golden doors of the temple.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="37">So the work of the house of the Lord which Solomon wrought was finished; and Solomon brought in the holy things of David his father, and all the holy things of Solomon; he put the silver, and the gold, and the furniture, into the treasures of the house of the Lord.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="38">And Solomon built a house for himself in thirteen years.</p>
-<p lang="en" data-v="39">And he built the house with the wood of Libanus; its length was a hundred cubits, and its breadth was fifty cubits, and its height was of thirty cubits, and it was made with three rows of cedar pillars, and the pillars had side-pieces of cedar.</p>
-<p lang="en" data-v="40">And he formed the house with chambers above on the sides of the pillars, and the number of the pillars was each row forty and five,</p>
-<p lang="en" data-v="41">and there were three chambers, and space against space in three rows.</p>
-<p lang="en" data-v="42">And all the doors and spaces formed like chambers were square, and from door to door was a correspondence in three rows.</p>
-<p lang="en" data-v="43">And he made the porch of the pillars, they were fifty cubits long and fifty broad, the porch joining them in front; and the other pillars and the thick beam were in front of the house by the porches.</p>
-<p lang="en" data-v="44">And there was the Porch of seats where he would judge, the porch of judgment.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="45">And their house where he would dwell, had one court communicating with these according to this work; and he built the house for the daughter of Pharao whom Solomon had taken, according to this porch.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46">All these were of costly stones, sculptured at intervals within even from the foundation even to the top, and outward to the great court,</p>
-<p lang="en" data-v="47">founded with large costly stones, stones of ten cubits and eight cubits long.</p>
-<p lang="en" data-v="48">And above with costly stones, according to the measure of hewn stones, and with cedars.</p>
-<p lang="en" data-v="49">There were three rows of hewn stones round about the great hall, and a row of sculptured cedar:</p>
-<p lang="en" data-v="50">and Solomon finished all his house.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-163.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-163.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-162.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-164.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 163</h1><p class="pl-eenv"><a class="lzbtn" href="dag-163-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;johannes-18&quot;, &quot;Ioánnes 18&quot;], [&quot;1-koningen-6&quot;, &quot;1 Koningen (3 Koninkrijken) 6&quot;], [&quot;1-koningen-7&quot;, &quot;1 Koningen (3 Koninkrijken) 7&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-troon.html">Lied voor de troon en het Lam (Openbaring 4:8, 11; 5:9–14; 7:9–12)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm129.html">Psalm 129</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm130.html">Psalm 130</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-162.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-164.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

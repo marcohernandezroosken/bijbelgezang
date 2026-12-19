@@ -1,138 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 100</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-99.html">‹ Vorige dag</a><a href="dag-101.html">Volgende dag ›</a><a href="dag-100-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 100</h1>
-<section>
-<h2><a href="../kolossenzen-4.html">Kolossenzen 4</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Masters, give unto your servants that which is just and equal; knowing that ye also have a Master in heaven.</p>
-<p lang="en" data-v="2">Continue in prayer, and watch in the same with thanksgiving;</p>
-<p lang="en" data-v="3">Withal praying also for us, that God would open unto us a door of utterance, to speak the mystery of Christ, for which I am also in bonds:</p>
-<p lang="en" data-v="4">That I may make it manifest, as I ought to speak.</p>
-<p lang="en" data-v="5">Walk in wisdom toward them that are without, redeeming the time.</p>
-<p lang="en" data-v="6">Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.</p>
-<p lang="en" data-v="7">All my state shall Tychicus declare unto you, who is a beloved brother, and a faithful minister and fellowservant in the Lord:</p>
-<p lang="en" data-v="8">Whom I have sent unto you for the same purpose, that he might know your estate, and comfort your hearts;</p>
-<p lang="en" data-v="9">With Onesimus, a faithful and beloved brother, who is one of you. They shall make known unto you all things which are done here.</p>
-<p lang="en" data-v="10">Aristarchus my fellowprisoner saluteth you, and Marcus, sister’s son to Barnabas, (touching whom ye received commandments: if he come unto you, receive him;)</p>
-<p lang="en" data-v="11">And Jesus, which is called Justus, who are of the circumcision. These only are my fellowworkers unto the kingdom of God, which have been a comfort unto me.</p>
-<p lang="en" data-v="12">Epaphras, who is one of you, a servant of Christ, saluteth you, always labouring fervently for you in prayers, that ye may stand perfect and complete in all the will of God.</p>
-<p lang="en" data-v="13">For I bear him record, that he hath a great zeal for you, and them that are in Laodicea, and them in Hierapolis.</p>
-<p lang="en" data-v="14">Luke, the beloved physician, and Demas, greet you.</p>
-<p lang="en" data-v="15">Salute the brethren which are in Laodicea, and Nymphas, and the church which is in his house.</p>
-<p lang="en" data-v="16">And when this epistle is read among you, cause that it be read also in the church of the Laodiceans; and that ye likewise read the epistle from Laodicea.</p>
-<p lang="en" data-v="17">And say to Archippus, Take heed to the ministry which thou hast received in the Lord, that thou fulfil it.</p>
-<p lang="en" data-v="18">The salutation by the hand of me Paul. Remember my bonds. Grace be with you. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jozua-19.html">Iesóus Naué 19</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the second lot came out for the children of Symeon; and their inheritance was in the midst of the lots of the children of Juda.</p>
-<p lang="en" data-v="2">And their lot was Beersabee, and Samaa, and Caladam,</p>
-<p lang="en" data-v="3">and Arsola, and Bola, and Jason,</p>
-<p lang="en" data-v="4">and Erthula, and Bula, and Herma,</p>
-<p lang="en" data-v="5">and Sikelac, and Bæthmachereb, and Sarsusin,</p>
-<p lang="en" data-v="6">and Batharoth, and their fields, thirteen cities, and their villages.</p>
-<p lang="en" data-v="7">Eremmon, and Thalcha, and Jether, and Asan; four cities and their villages,</p>
-<p lang="en" data-v="8">round about their cities as far as Balec as men go to Bameth southward: this is the inheritance of the tribe of the children of Symeon according to their families.</p>
-<p lang="en" data-v="9">The inheritance of the tribe of the children of Symeon was a part of the lot of Juda, for the portion of the children of Juda was greater than theirs; and the children of Symeon inherited in the midst of their lot.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And the third lot came out to Zabulon according to their families: the bounds of their inheritance shall be—Esedekgola shall be their border,</p>
-<p lang="en" data-v="11">the sea and Magelda, and it shall reach to Bætharaba in the valley, which is opposite Jekman.</p>
-<p lang="en" data-v="12">And the border returned from Sedduc in a contrary direction eastward from Bæthsamys, to the borders of Chaselothaith, and shall pass on to Dabiroth, and shall proceed upward to Phangai.</p>
-<p lang="en" data-v="13">And thence it shall come round in the opposite direction eastward to Gebere to the city of Catasem, and shall go on to Remmonaa Matharaoza.</p>
-<p lang="en" data-v="14">And the borders shall come round northward to Amoth, and their going out shall be at Gæphael,</p>
-<p lang="en" data-v="15">and Catanath, and Nabaal, and Symoön, and Jericho, and Bæthman.</p>
-<p lang="en" data-v="16">This is the inheritance of the tribe of the sons of Zabulon according to their families, these cities and their villages.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">And the fourth lot came out to Issachar.</p>
-<p lang="en" data-v="18">And their borders were Jazel, and Chasaloth, and Sunam,</p>
-<p lang="en" data-v="19">and Agin, and Siona, and Reeroth,</p>
-<p lang="en" data-v="20">and Anachereth, and Dabiron, and Kison, and Rebes,</p>
-<p lang="en" data-v="21">and Remmas, and Jeon, and Tomman, and Æmarec, and Bersaphes.</p>
-<p lang="en" data-v="22">And the boundaries shall border upon Gæthbor, and upon Salim westward, and Bæthsamys; and the extremity of his bounds shall be Jordan.</p>
-<p lang="en" data-v="23">This is the inheritance of the tribe of the children of Issachar according to their families, the cities and their villages.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">And the fifth lot came out to Aser according to their families.</p>
-<p lang="en" data-v="25">And their borders were Exeleketh, and Aleph, and Bæthok, and Keaph,</p>
-<p lang="en" data-v="26">and Elimelech, and Amiel, and Maasa, and the lot will border on Carmel westward, and on Sion, and Labanath.</p>
-<p lang="en" data-v="27">And it will return westward from Bæthegeneth, and will join Zabulon and Ekgai, and Phthæel northwards, and the borders will come to Saphthæbæthme, and Inael, and will go on to Chobamasomel,</p>
-<p lang="en" data-v="28">and Elbon, and Raab, and Ememaon, and Canthan to great Sidon.</p>
-<p lang="en" data-v="29">And the borders shall turn back to Rama, and to the fountain of Masphassat, and the Tyrians; and the borders shall return to Jasiph, and their going forth shall be the sea, and Apoleb, and Echozob,</p>
-<p lang="en" data-v="30">and Archob, and Aphec, and Raau.</p>
-<p lang="en" data-v="31">This is the inheritance of the tribe of the sons of Aser according to their families, the cities and their villages.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">And the sixth lot came out to Nephthali.</p>
-<p lang="en" data-v="33">And their borders were Moolam, and Mola, and Besemiin, and Arme, and Naboc, and Jephthamai, as far as Dodam; and their goings out were Jordan.</p>
-<p lang="en" data-v="34">And the coasts will return westward by Athabor, and will go out thence to Jacana, and will border on Zabulon southward, and Aser will join it westward, and Jordan eastward.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35">And the walled cities of the Tyrians, Tyre, and Omathadaketh, and Kenereth,</p>
-<p lang="en" data-v="36">and Armaith, and Arael, and Asor,</p>
-<p lang="en" data-v="37">and Cades, and Assari, and the well of Asor;</p>
-<p lang="en" data-v="38">and Keroe, and Megalaarim, and Bætthame, and Thessamys.</p>
-<p lang="en" data-v="39">This is the inheritance of the tribe of the children of Nephthali.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">And the seventh lot came out to Dan.</p>
-<p lang="en" data-v="41">And their borders were Sarath, and Asa, and the cities of Sammaus,</p>
-<p lang="en" data-v="42">and Salamin, and Ammon, and Silatha,</p>
-<p lang="en" data-v="43">and Elon, and Thamnatha, and Accaron;</p>
-<p lang="en" data-v="44">and Alcatha, and Begethon, and Gebeëlan,</p>
-<p lang="en" data-v="45">and Azor, and Banæbacat, and Gethremmon.</p>
-<p lang="en" data-v="46">And westward of Hieracon the border was near to Joppa.</p>
-<p lang="en" data-v="47">This is the inheritance of the tribe of the children of Dan, according to their families, these are their cities and their villages:</p>
-<p lang="en" data-v="47a">and the children of Dan did not drive out the Amorite who afflicted them in the mountain; and the Amorite would not suffer them to come down into the valley, but they forcibly took from them the border of their portion.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="48">And the sons of Dan went and fought against Lachis, and took it, and smote it with the edge of the sword; and they dwelt in it, and called the name of it Lasendan:</p>
-<p lang="en" data-v="48a">and the Amorite continued to dwell in Edom and in Salamin: and the hand of Ephraim prevailed against them, and they became tributaries to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="49">And they proceeded to take possession of the land according to their borders, and the children of Israel gave an inheritance to Joshua the son of Naue among them,</p>
-<p lang="en" data-v="50">by the command of God, and they gave him the city which he asked for, Thamnasarach, which is in the mount of Ephraim; and he built the city, and dwelt in it.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="51">These are the divisions which Eleazar the priest divided by lot, and Joshua the son of Naue, and the heads of families among the tribes of Israel, according to the lots, in Selo before the Lord by the doors of the tabernacle of testimony, and they went to take possession of the land.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jozua-20.html">Iesóus Naué 20</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord spoke to Joshua, saying,</p>
-<p lang="en" data-v="2">Speak to the children of Israel, saying, Assign the cities of refuge, of which I spoke to you by Moses.</p>
-<p lang="en" data-v="3">Even a refuge to the slayer who has smitten a man unintentionally; and the cities shall be to you a refuge, and the slayer shall not be put to death by the avenger of blood, until he have stood before the congregation for judgment.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And Joshua separated Cades in Galilee in the mount Nephthali, and Sychem in the mount Ephraim, and the city of Arboc; this is Chebron, in the mountain of Juda.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And beyond Jordan he appointed Bosor in the wilderness in the plain out of the tribe of Ruben, and Aremoth in Galaad out of the tribe of Gad, and Gaulon in the country of Basan out of the tribe of Manasse.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">These were the cities selected for the sons of Israel, and for the stranger abiding among them, that every one who smites a soul unintentionally should flee thither, that he should not die by the hand of the avenger of blood, until he should stand before the congregation for judgment.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-100.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-100.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-99.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-101.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 100</h1><p class="pl-eenv"><a class="lzbtn" href="dag-100-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;kolossenzen-4&quot;, &quot;Kolossenzen 4&quot;], [&quot;jozua-19&quot;, &quot;Iesóus Naué 19&quot;], [&quot;jozua-20&quot;, &quot;Iesóus Naué 20&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/ode-kolossenzen.html">Belijdenis uit Kolossenzen (Colossians 1:15–20)</a></li>
 <li><a href="../../en/psalms/psalm75.html">Psalm 75</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-99.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-101.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

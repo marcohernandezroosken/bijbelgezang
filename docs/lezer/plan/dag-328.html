@@ -1,284 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 328</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-327.html">‹ Vorige dag</a><a href="dag-329.html">Volgende dag ›</a><a href="dag-328-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 328</h1>
-<section>
-<h2><a href="../hebreeen-12.html">Hebreeën 12</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,</p>
-<p lang="en" data-v="2">Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.</p>
-<p lang="en" data-v="3">For consider him that endured such contradiction of sinners against himself, lest ye be wearied and faint in your minds.</p>
-<p lang="en" data-v="4">Ye have not yet resisted unto blood, striving against sin.</p>
-<p lang="en" data-v="5">And ye have forgotten the exhortation which speaketh unto you as unto children, My son, despise not thou the chastening of the Lord, nor faint when thou art rebuked of him:</p>
-<p lang="en" data-v="6">For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.</p>
-<p lang="en" data-v="7">If ye endure chastening, God dealeth with you as with sons; for what son is he whom the father chasteneth not?</p>
-<p lang="en" data-v="8">But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons.</p>
-<p lang="en" data-v="9">Furthermore we have had fathers of our flesh which corrected us, and we gave them reverence: shall we not much rather be in subjection unto the Father of spirits, and live?</p>
-<p lang="en" data-v="10">For they verily for a few days chastened us after their own pleasure; but he for our profit, that we might be partakers of his holiness.</p>
-<p lang="en" data-v="11">Now no chastening for the present seemeth to be joyous, but grievous: nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby.</p>
-<p lang="en" data-v="12">Wherefore lift up the hands which hang down, and the feeble knees;</p>
-<p lang="en" data-v="13">And make straight paths for your feet, lest that which is lame be turned out of the way; but let it rather be healed.</p>
-<p lang="en" data-v="14">Follow peace with all men, and holiness, without which no man shall see the Lord:</p>
-<p lang="en" data-v="15">Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled;</p>
-<p lang="en" data-v="16">Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright.</p>
-<p lang="en" data-v="17">For ye know how that afterward, when he would have inherited the blessing, he was rejected: for he found no place of repentance, though he sought it carefully with tears.</p>
-<p lang="en" data-v="18">For ye are not come unto the mount that might be touched, and that burned with fire, nor unto blackness, and darkness, and tempest,</p>
-<p lang="en" data-v="19">And the sound of a trumpet, and the voice of words; which voice they that heard intreated that the word should not be spoken to them any more:</p>
-<p lang="en" data-v="20">(For they could not endure that which was commanded, And if so much as a beast touch the mountain, it shall be stoned, or thrust through with a dart:</p>
-<p lang="en" data-v="21">And so terrible was the sight, that Moses said, I exceedingly fear and quake:)</p>
-<p lang="en" data-v="22">But ye are come unto mount Sion, and unto the city of the living God, the heavenly Jerusalem, and to an innumerable company of angels,</p>
-<p lang="en" data-v="23">To the general assembly and church of the firstborn, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect,</p>
-<p lang="en" data-v="24">And to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel.</p>
-<p lang="en" data-v="25">See that ye refuse not him that speaketh. For if they escaped not who refused him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven:</p>
-<p lang="en" data-v="26">Whose voice then shook the earth: but now he hath promised, saying, Yet once more I shake not the earth only, but also heaven.</p>
-<p lang="en" data-v="27">And this word, Yet once more, signifieth the removing of those things that are shaken, as of things that are made, that those things which cannot be shaken may remain.</p>
-<p lang="en" data-v="28">Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear:</p>
-<p lang="en" data-v="29">For our God is a consuming fire.</p>
-</div>
-</section>
-<section>
-<h2><a href="../hebreeen-13.html">Hebreeën 13</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Let brotherly love continue.</p>
-<p lang="en" data-v="2">Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.</p>
-<p lang="en" data-v="3">Remember them that are in bonds, as bound with them; and them which suffer adversity, as being yourselves also in the body.</p>
-<p lang="en" data-v="4">Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.</p>
-<p lang="en" data-v="5">Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee.</p>
-<p lang="en" data-v="6">So that we may boldly say, The Lord is my helper, and I will not fear what man shall do unto me.</p>
-<p lang="en" data-v="7">Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of their conversation.</p>
-<p lang="en" data-v="8">Jesus Christ the same yesterday, and to day, and for ever.</p>
-<p lang="en" data-v="9">Be not carried about with divers and strange doctrines. For it is a good thing that the heart be established with grace; not with meats, which have not profited them that have been occupied therein.</p>
-<p lang="en" data-v="10">We have an altar, whereof they have no right to eat which serve the tabernacle.</p>
-<p lang="en" data-v="11">For the bodies of those beasts, whose blood is brought into the sanctuary by the high priest for sin, are burned without the camp.</p>
-<p lang="en" data-v="12">Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate.</p>
-<p lang="en" data-v="13">Let us go forth therefore unto him without the camp, bearing his reproach.</p>
-<p lang="en" data-v="14">For here have we no continuing city, but we seek one to come.</p>
-<p lang="en" data-v="15">By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name.</p>
-<p lang="en" data-v="16">But to do good and to communicate forget not: for with such sacrifices God is well pleased.</p>
-<p lang="en" data-v="17">Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.</p>
-<p lang="en" data-v="18">Pray for us: for we trust we have a good conscience, in all things willing to live honestly.</p>
-<p lang="en" data-v="19">But I beseech you the rather to do this, that I may be restored to you the sooner.</p>
-<p lang="en" data-v="20">Now the God of peace, that brought again from the dead our Lord Jesus, that great shepherd of the sheep, through the blood of the everlasting covenant,</p>
-<p lang="en" data-v="21">Make you perfect in every good work to do his will, working in you that which is wellpleasing in his sight, through Jesus Christ; to whom be glory for ever and ever. Amen.</p>
-<p lang="en" data-v="22">And I beseech you, brethren, suffer the word of exhortation: for I have written a letter unto you in few words.</p>
-<p lang="en" data-v="23">Know ye that our brother Timothy is set at liberty; with whom, if he come shortly, I will see you.</p>
-<p lang="en" data-v="24">Salute all them that have the rule over you, and all the saints. They of Italy salute you.</p>
-<p lang="en" data-v="25">Grace be with you all. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-esdras-17.html">2 Ésdras (Ésdras en Neemías) 17</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed,</p>
-<p lang="en" data-v="2">that I gave charge to Ananias my brother, and Ananias the ruler of the palace, over Jerusalem: for he was a true man, and one that feared God beyond many.</p>
-<p lang="en" data-v="3">And I said to them, The gates of Jerusalem shall not be opened till sunrise; and while they are still watching, let the doors be shut, and bolted; and set watches of them that dwell in Jerusalem, every man at his post, and every man over against his house.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">Now the city was wide and large; and the people were few in it, and the houses were not built.</p>
-<p lang="en" data-v="5">And God put it into my heart, and I gathered the nobles, and the rulers, and the people, into companies: and I found a register of the company that came up first, and I found written in it as follows:</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Now these are the children of the country, that came up from captivity, of the number which Nabuchodonosor king of Babylon carried away, and they returned to Jerusalem and to Juda, every man to his city;</p>
-<p lang="en" data-v="7">with Zorobabel, and Jesus, and Neemia, Azaria, and Reelma, Naemani, Mardochæus, Balsan, Maspharath, Esdra, Boguia, Inaum, Baana, Masphar, men of the people of Israel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">The children of Phoros, two thousand one hundred and seventy-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">The children of Saphatia, three hundred and seventy-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">The children of Era, six hundred and fifty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">The children of Phaath Moab, with the children of Jesus and Joab, two thousand six hundred and eighteen.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">The children of Ælam, a thousand two hundred and fifty-four.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">The children of Zathuia, eight hundred and forty-five.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">The children of Zacchu, seven hundred and sixty.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">The children of Banui, six hundred and forty-eight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">The children of Bebi, six hundred and twenty-eight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">The children of Asgad, two thousand three hundred and twenty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">The children of Adonicam, six hundred and sixty-seven.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">The children of Bagoi, two thousand and sixty-seven.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">The children of Edin, six hundred and fifty-five.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">The children of Ater, the son of Ezekias, ninety-eight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">The children of Esam, three hundred and twenty-eight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">The children of Besei, three hundred and twenty-four.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">The children of Ariph, a hundred and twelve: the children of Asen, two hundred and twenty-three.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">The children of Gabaon, ninety-five.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="26">The children of Bæthalem, a hundred and twenty-three: the children of Atopha, fifty-six.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">The children of Anathoth, a hundred and twenty-eight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">The men of Bethasmoth, forty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">The men of Cariatharim, Caphira, and Beroth, seven hundred and forty-three.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">The men of Arama and Gabaa, six hundred and twenty.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">The men of Machemas, a hundred and twenty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">The men of Bæthel and Ai, a hundred and twenty-three.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">The men of Nabia, a hundred and fifty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">The men of Elamaar, one thousand two hundred and fifty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35">The children of Eram, three hundred and twenty.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="36">The children of Jericho, three hundred and forty-five.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="37">The children of Lodadid and Ono, seven hundred and twenty-one.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="38">The children of Sanana, three thousand nine hundred and thirty.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="39">The priests; the sons of Jodae, pertaining to the house of Jesus, nine hundred and seventy-three.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">The children of Emmer, one thousand and fifty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="41">The children of Phaseur, one thousand two hundred and forty-seven.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="42">The children of Eram, a thousand and seventeen.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">The Levites; the children of Jesus the son of Cadmiel, with the children of Uduia, seventy-four.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="44">The singers; the children of Asaph, a hundred and forty-eight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="45">The porters; the children of Salum, the children of Ater, the children of Telmon, the children of Acub, the children of Atita, the children of Sabi, a hundred and thirty-eight.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="46">The Nathinim; the children of Sea, the children of Aspha, the children of Tabaoth,</p>
-<p lang="en" data-v="47">the children of Kiras, the children of Asuia, the children of Phadon,</p>
-<p lang="en" data-v="48">the children of Labana, the children of Agaba, the children of Selmei,</p>
-<p lang="en" data-v="49">the children of Anan, the children of Gadel, the children of Gaar,</p>
-<p lang="en" data-v="50">the children of Raaia, the children of Rasson, the children of Necoda,</p>
-<p lang="en" data-v="51">the children of Gezam, the children of Ozi, the children of Phese,</p>
-<p lang="en" data-v="52">the children of Besi, the children of Meinon, the children of Nephosasi,</p>
-<p lang="en" data-v="53">the children of Bacbuc, the children of Achipha, the children of Arur,</p>
-<p lang="en" data-v="54">the children of Basaloth, the children of Mida, the children of Adasan,</p>
-<p lang="en" data-v="55">the children of Barcue, the children of Sisarath, the children of Thema,</p>
-<p lang="en" data-v="56">the children of Nisia, the children of Atipha.</p>
-<p lang="en" data-v="57">The children of the servants of Solomon; the children of Sutei, the children of Sapharat, the children of Pherida,</p>
-<p lang="en" data-v="58">the children of Jelel, the children of Dorcon, the children of Gadael,</p>
-<p lang="en" data-v="59">the children of Saphatia, the children of Ettel, the children of Phacarath, the children of Sabaim, the children of Emim.</p>
-<p lang="en" data-v="60">All the Nathinim, and children of the servants of Solomon, were three hundred and ninety-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="61">And these went up from Thelmeleth, Thelaresa, Charub, Eron, Jemer: but they could not declare the houses of their families, or their seed, whether they were of Israel.</p>
-<p lang="en" data-v="62">The children of Dalaia, the children of Tobia, the children of Necoda, six hundred and forty-two.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="63">And of the priests; the children of Ebia, the children of Acos, the children of Berzelli, for they took wives of the daughters of Berzelli the Galaadite, and they were called by their name.</p>
-<p lang="en" data-v="64">These sought the pedigree of their company, and it was not found, and they were removed as polluted from the priesthood.</p>
-<p lang="en" data-v="65">And the Athersastha said, that they should not eat of the most holy things, until a priest should stand up to give light.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="66">And all the congregation was about forty-two thousand three hundred and sixty,</p>
-<p lang="en" data-v="67">besides their men-servants and their maid-servants: these were seven thousand three hundred and thirty-seven: and the singing-men and singing-women, two hundred and forty-five.</p>
-<p lang="en" data-v="69">Two thousand seven hundred asses.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="70">And part of the heads of families gave into the treasury to Neemias for the work a thousand pieces of gold, fifty bowls, and thirty priests&#x27; garments.</p>
-<p lang="en" data-v="71">And some of the heads of families gave into the treasuries of the work, twenty thousand pieces of gold, and two thousand three hundred pounds of silver.</p>
-<p lang="en" data-v="72">And the rest of the people gave twenty thousand pieces of gold, and two thousand two hundred pounds of silver, and sixty-seven priests&#x27; garments.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="73">And the priests, and Levites, and porters, and singers, and some of the people, and the Nathinim, and all Israel, dwelt in their cities.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-esdras-18.html">2 Ésdras (Ésdras en Neemías) 18</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And the seventh month arrived, and the children of Israel were settled in their cities; and all the people were gathered as one man to the broad place before the water-gate, and they told Esdras the scribe to bring the book of the law of Moses, which the Lord commanded Israel.</p>
-<p lang="en" data-v="2">So Esdras the priest brought the law before the congregation both of men and women, and every one who had understanding was present to hearken, on the first day of the seventh month.</p>
-<p lang="en" data-v="3">And he read in it from the time of sun-rise to the middle of the day, before the men and the women; and they understood it, and the ears of all the people were attentive to the book of the law.</p>
-<p lang="en" data-v="4">And Esdras the scribe stood on a wooden stage, and there stood next to him Mattathias, and Samæas, and Ananias, and Urias, and Chelcia, and Maasia, on his right hand; and on his left Phadæas, and Misael, and Melchias, and Asom, and Asabadma, and Zacharias, and Mesollam.</p>
-<p lang="en" data-v="5">And Esdras opened the book before all the people, for he was above the people; and it came to pass when he had opened it, that all the people stood.</p>
-<p lang="en" data-v="6">And Esdras blessed the Lord, the great God: and all the people answered, and said, Amen, lifting up their hands: and they bowed down and worshipped the Lord with their face to the ground.</p>
-<p lang="en" data-v="7">And Jesus and Banaias and Sarabias instructed the people in the law, and the people stood in their place.</p>
-<p lang="en" data-v="8">And they read in the book of the law of God, and Esdras taught, and instructed them distinctly in the knowledge of the Lord, and the people understood the law in the reading.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And Neemias, and Esdras the priest and scribe, and the Levites, and they that instructed the people, spoke and said to all the people, It is a holy day to the Lord our God; do not mourn, nor weep. For all the people wept when they heard the words of the law.</p>
-<p lang="en" data-v="10">And the governor said to them, Go, eat the fat, and drink the sweet, and send portions to them that have nothing; for the day is holy to our Lord: and faint not, for the Lord is our strength.</p>
-<p lang="en" data-v="11">And the Levites caused all the people to be silent, saying, Be silent, for it is a holy day, and despond not.</p>
-<p lang="en" data-v="12">So all the people departed to eat, and to drink, and to send portions, and to make great mirth, for they understood the words which he made known to them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And on the second day the heads of families assembled with all the people, also the priests and Levites, to Esdras the scribe, to attend to all the words of the law.</p>
-<p lang="en" data-v="14">And they found written in the law which the Lord commanded Moses, that the children of Israel should dwell in booths, in the feast in the seventh month:</p>
-<p lang="en" data-v="15">and that they should sound with trumpets in all their cities, and in Jerusalem. And Esdras said, Go forth to the mountain, and bring branches of olive, and branches of cypress trees, and branches of myrtle, and branches of palm trees, and branches of every thick tree, to make booths, according to that which was written.</p>
-<p lang="en" data-v="16">And the people went forth, and brought them, and made booths for themselves, each one upon his roof, and in their courts, and in the courts of the house of God, and in the streets of the city, and as far as the gate of Ephraim.</p>
-<p lang="en" data-v="17">And all the congregation who had returned from the captivity, made booths, and dwelt in booths: for the children of Israel had not done so from the days of Jesus the son of Naue until that day: and there was great joy.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And Esdras read in the book of the law of God daily, from the first day even to the last day: and they kept the feast seven days; and on the eighth day a solemn assembly, according to the ordinance.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-328.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-328.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-327.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-329.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 328</h1><p class="pl-eenv"><a class="lzbtn" href="dag-328-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;hebreeen-12&quot;, &quot;Hebreeën 12&quot;], [&quot;hebreeen-13&quot;, &quot;Hebreeën 13&quot;], [&quot;2-esdras-17&quot;, &quot;2 Ésdras (Ésdras en Neemías) 17&quot;], [&quot;2-esdras-18&quot;, &quot;2 Ésdras (Ésdras en Neemías) 18&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-troon.html">Lied voor de troon en het Lam (Openbaring 4:8, 11; 5:9–14; 7:9–12)</a> (Engels)</li>
 <li><a href="../../psalmen/psalm118.html">Psalm 118:1–16 (Alef–Beth)</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-327.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-329.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

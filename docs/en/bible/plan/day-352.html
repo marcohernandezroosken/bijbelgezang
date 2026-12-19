@@ -1,256 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 352</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-351.html">‹ Previous day</a><a href="day-353.html">Next day ›</a><a href="day-352-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 352</h1>
-<section>
-<h2><a href="../1-johannes-5.html">1 Ioánnes 5</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Whosoever believeth that Jesus is the Christ is born of God: and every one that loveth him that begat loveth him also that is begotten of him.</p>
-<p lang="en" data-v="2">By this we know that we love the children of God, when we love God, and keep his commandments.</p>
-<p lang="en" data-v="3">For this is the love of God, that we keep his commandments: and his commandments are not grievous.</p>
-<p lang="en" data-v="4">For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.</p>
-<p lang="en" data-v="5">Who is he that overcometh the world, but he that believeth that Jesus is the Son of God?</p>
-<p lang="en" data-v="6">This is he that came by water and blood, even Jesus Christ; not by water only, but by water and blood. And it is the Spirit that beareth witness, because the Spirit is truth.</p>
-<p lang="en" data-v="7">For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.</p>
-<p lang="en" data-v="8">And there are three that bear witness in earth, the Spirit, and the water, and the blood: and these three agree in one.</p>
-<p lang="en" data-v="9">If we receive the witness of men, the witness of God is greater: for this is the witness of God which he hath testified of his Son.</p>
-<p lang="en" data-v="10">He that believeth on the Son of God hath the witness in himself: he that believeth not God hath made him a liar; because he believeth not the record that God gave of his Son.</p>
-<p lang="en" data-v="11">And this is the record, that God hath given to us eternal life, and this life is in his Son.</p>
-<p lang="en" data-v="12">He that hath the Son hath life; and he that hath not the Son of God hath not life.</p>
-<p lang="en" data-v="13">These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe on the name of the Son of God.</p>
-<p lang="en" data-v="14">And this is the confidence that we have in him, that, if we ask any thing according to his will, he heareth us:</p>
-<p lang="en" data-v="15">And if we know that he hear us, whatsoever we ask, we know that we have the petitions that we desired of him.</p>
-<p lang="en" data-v="16">If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life for them that sin not unto death. There is a sin unto death: I do not say that he shall pray for it.</p>
-<p lang="en" data-v="17">All unrighteousness is sin: and there is a sin not unto death.</p>
-<p lang="en" data-v="18">We know that whosoever is born of God sinneth not; but he that is begotten of God keepeth himself, and that wicked one toucheth him not.</p>
-<p lang="en" data-v="19">And we know that we are of God, and the whole world lieth in wickedness.</p>
-<p lang="en" data-v="20">And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life.</p>
-<p lang="en" data-v="21">Little children, keep yourselves from idols. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-johannes-1.html">2 Ioánnes</a></h2>
-<div class="al">
-<p lang="en" data-v="1">The elder unto the elect lady and her children, whom I love in the truth; and not I only, but also all they that have known the truth;</p>
-<p lang="en" data-v="2">For the truth’s sake, which dwelleth in us, and shall be with us for ever.</p>
-<p lang="en" data-v="3">Grace be with you, mercy, and peace, from God the Father, and from the Lord Jesus Christ, the Son of the Father, in truth and love.</p>
-<p lang="en" data-v="4">I rejoiced greatly that I found of thy children walking in truth, as we have received a commandment from the Father.</p>
-<p lang="en" data-v="5">And now I beseech thee, lady, not as though I wrote a new commandment unto thee, but that which we had from the beginning, that we love one another.</p>
-<p lang="en" data-v="6">And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.</p>
-<p lang="en" data-v="7">For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.</p>
-<p lang="en" data-v="8">Look to yourselves, that we lose not those things which we have wrought, but that we receive a full reward.</p>
-<p lang="en" data-v="9">Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.</p>
-<p lang="en" data-v="10">If there come any unto you, and bring not this doctrine, receive him not into your house, neither bid him God speed:</p>
-<p lang="en" data-v="11">For he that biddeth him God speed is partaker of his evil deeds.</p>
-<p lang="en" data-v="12">Having many things to write unto you, I would not write with paper and ink: but I trust to come unto you, and speak face to face, that our joy may be full.</p>
-<p lang="en" data-v="13">The children of thy elect sister greet thee. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../3-johannes-1.html">3 Ioánnes</a></h2>
-<div class="al">
-<p lang="en" data-v="1">The elder unto the wellbeloved Gaius, whom I love in the truth.</p>
-<p lang="en" data-v="2">Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.</p>
-<p lang="en" data-v="3">For I rejoiced greatly, when the brethren came and testified of the truth that is in thee, even as thou walkest in the truth.</p>
-<p lang="en" data-v="4">I have no greater joy than to hear that my children walk in truth.</p>
-<p lang="en" data-v="5">Beloved, thou doest faithfully whatsoever thou doest to the brethren, and to strangers;</p>
-<p lang="en" data-v="6">Which have borne witness of thy charity before the church: whom if thou bring forward on their journey after a godly sort, thou shalt do well:</p>
-<p lang="en" data-v="7">Because that for his name’s sake they went forth, taking nothing of the Gentiles.</p>
-<p lang="en" data-v="8">We therefore ought to receive such, that we might be fellowhelpers to the truth.</p>
-<p lang="en" data-v="9">I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not.</p>
-<p lang="en" data-v="10">Wherefore, if I come, I will remember his deeds which he doeth, prating against us with malicious words: and not content therewith, neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church.</p>
-<p lang="en" data-v="11">Beloved, follow not that which is evil, but that which is good. He that doeth good is of God: but he that doeth evil hath not seen God.</p>
-<p lang="en" data-v="12">Demetrius hath good report of all men, and of the truth itself: yea, and we also bear record; and ye know that our record is true.</p>
-<p lang="en" data-v="13">I had many things to write, but I will not with ink and pen write unto thee:</p>
-<p lang="en" data-v="14">But I trust I shall shortly see thee, and we shall speak face to face. Peace be to thee. Our friends salute thee. Greet the friends by name.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-makkabeeen-8.html">1 Maccabees 8</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them;</p>
-<p lang="en" data-v="2">and that they were men of great valour. It was told him also of their wars and noble acts which they had done among the Galatians, and how they had conquered them, and brought them under tribute;</p>
-<p lang="en" data-v="3">and what they had done in the country of Spain, for the winning of the mines of the silver and gold which is there;</p>
-<p lang="en" data-v="4">and that by their policy and patience they had conquered all the place, though it were very far from them; and the kings also that came against them from the uttermost part of the earth, till they had discomfited them, and given them a great overthrow, so that the rest did give them tribute every year:</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Beside this, how they had discomfited in battle Philip, and Perseus, king of the Citims, with others that lifted up themselves against them, and had overcome them:</p>
-<p lang="en" data-v="6">how also Antiochus the great king of Asia, that came against them in battle, having an hundred and twenty elephants, with horsemen, and chariots, and a very great army, was discomfited by them;</p>
-<p lang="en" data-v="7">and how they took him alive, and covenanted that he and such as reigned after him should pay a great tribute, and give hostages, and that which was agreed upon,</p>
-<p lang="en" data-v="8">and the country of India, and Media, and Lydia, and of the goodliest countries, which they took of him, and gave to king Eumenes.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">Moreover how the Grecians had determined to come and destroy them;</p>
-<p lang="en" data-v="10">and that they, having knowledge thereof, sent against them a certain captain, and fighting with them slew many of them, and carried away captives their wives and their children, and spoiled them, and took possession of their lands, and pulled down their strong holds, and brought them to be their servants unto this day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="11">It was told him besides, how they destroyed and brought under their dominion all other kingdoms and isles that at any time resisted them;</p>
-<p lang="en" data-v="12">but with their friends and such as relied upon them they kept amity: and that they had conquered kingdoms both far and nigh, insomuch as all that heard of their name were afraid of them:</p>
-<p lang="en" data-v="13">also that, whom they would help to a kingdom, those reign; and whom again they would, they displace: finally, that they were greatly exalted:</p>
-<p lang="en" data-v="14">yet for all this none of them wore a crown, or was clothed in purple, to be magnified thereby:</p>
-<p lang="en" data-v="15">moreover how they had made for themselves a senate house, wherein three hundred and twenty men sat in council daily, consulting alway for the people, to the end they might be well ordered:</p>
-<p lang="en" data-v="16">and that they committed their government to one man every year, who ruled over all their country, and that all were obedient to that one, and that there was neither envy nor emulation among them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">In consideration of these things, Judas chose Eupolemus the son of John, the son of Accos, and Jason the son of Eleazar, and sent them to Rome, to make a league of amity and confederacy with them,</p>
-<p lang="en" data-v="18">and to intreat them that they would take the yoke from them; for they saw that the kingdom of the Grecians did oppress Israel with servitude.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">They went therefore to Rome, which was a very great journey, and came into the senate, where they spake and said,</p>
-<p lang="en" data-v="20">Judas Maccabeus with his brethren, and the people of the Jews, have sent us unto you, to make a confederacy and peace with you, and that we might be registered your confederates and friends.</p>
-<p lang="en" data-v="21">So that matter pleased the Romans well.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And this is the copy of the epistle which the senate wrote back again in tables of brass, and sent to Jerusalem, that there they might have by them a memorial of peace and confederacy:</p>
-<p lang="en" data-v="23">Good success be to the Romans, and to the people of the Jews, by sea and by land for ever: the sword also and enemy be far from them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">If there come first any war upon the Romans or any of their confederates throughout all their dominion,</p>
-<p lang="en" data-v="25">the people of the Jews shall help them, as the time shall be appointed, with all their heart:</p>
-<p lang="en" data-v="26">neither shall they give any thing unto them that make war upon them, or aid them with victuals, weapons, money, or ships, as it hath seemed good unto the Romans: but they shall keep their covenants without taking any thing therefore.</p>
-<p lang="en" data-v="27">In the same manner also, if war come first upon the nation of the Jews, the Romans shall help them with all their heart, according as the time shall be appointed them:</p>
-<p lang="en" data-v="28">neither shall victuals be given to them that take part against them, or weapons, or money, or ships, as it hath seemed good to the Romans; but they shall keep their covenants, and that without deceit.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="29">According to these articles did the Romans make a covenant with the people of the Jews.</p>
-<p lang="en" data-v="30">Howbeit if hereafter the one party or the other shall think meet to add or diminish any thing, they may do it at their pleasures, and whatsoever they shall add or take away shall be ratified.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="31">And as touching the evils that king Demetrius doeth to the Jews, we have written unto him, saying, Wherefore hast thou made thy yoke heavy upon our friends and confederates the Jews?</p>
-<p lang="en" data-v="32">If therefore they complain any more against thee, we will do them justice, and fight with thee by sea and by land.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-makkabeeen-9.html">1 Maccabees 9</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Furthermore when Demetrius heard that Nicanor and his host were slain in battle, he sent Bacchides and Alcimus into the land of Judea the second time, and with them the chief strength of his host:</p>
-<p lang="en" data-v="2">who went forth by the way that leadeth to Galgala, and pitched their tents before Masaloth, which is in Arbela, and after they had won it, they slew much people.</p>
-<p lang="en" data-v="3">Also the first month of the hundred fifty and second year they encamped before Jerusalem:</p>
-<p lang="en" data-v="4">from whence they removed, and went to Berea, with twenty thousand footmen and two thousand horsemen.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Now Judas had pitched his tents at Eleasa, and three thousand chosen men with him:</p>
-<p lang="en" data-v="6">who seeing the multitude of the other army to be so great, were sore afraid; whereupon many conveyed themselves out of the host, insomuch as there abode of them no more but eight hundred men.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">When Judas therefore saw that his host slipt away, and that the battle pressed upon him, he was sore troubled in mind, and much distressed, for that he had no time to gather them together.</p>
-<p lang="en" data-v="8">Nevertheless unto them that remained he said, Let us arise and go up against our enemies, if peradventure we may be able to fight with them.</p>
-<p lang="en" data-v="9">But they dehorted him, saying, We shall never be able: let us now rather save our lives, and hereafter we will return with our brethren, and fight against them: for we are but few.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Then Judas said, God forbid that I should do this thing, and flee away from them: if our time be come, let us die manfully for our brethren, and let us not stain our honour.</p>
-<p lang="en" data-v="11">With that the host of Bacchides removed out of their tents, and stood over against them, their horsemen being divided into two troops, and their slingers and archers going before the host, and they that marched in the foreward were all mighty men.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">As for Bacchides, he was in the right wing: so the host drew near on the two parts, and sounded their trumpets.</p>
-<p lang="en" data-v="13">They also of Judas&#x27; side, even they sounded their trumpets also, so that the earth shook at the noise of the armies, and the battle continued from morning till night.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Now when Judas perceived that Bacchides and the strength of his army were on the right side, he took with him all the hardy men,</p>
-<p lang="en" data-v="15">who discomfited the right wing, and pursued them unto the mount Azotus.</p>
-<p lang="en" data-v="16">But when they of the left wing saw that they of the right wing were discomfited, they followed upon Judas and those that were with him hard at the heels from behind:</p>
-<p lang="en" data-v="17">whereupon there was a sore battle, insomuch as many were slain on both parts.</p>
-<p lang="en" data-v="18">Judas also was killed, and the remnant fled.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">Then Jonathan and Simon took Judas their brother, and buried him in the sepulchre of his fathers in Modin.</p>
-<p lang="en" data-v="20">Moreover they bewailed him, and all Israel made great lamentation for him, and mourned many days, saying,</p>
-<p lang="en" data-v="21">How is the valiant man fallen, that delivered Israel!</p>
-<p lang="en" data-v="22">As for the other things concerning Judas and his wars, and the noble acts which he did, and his greatness, they are not written, for they were very many.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">Now after the death of Judas the wicked began to put forth their heads in all the coasts of Israel, and there arose up all such as wrought iniquity.</p>
-<p lang="en" data-v="24">In those days also was there a very great famine, by reason whereof the country revolted, and went with them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">Then Bacchides chose the wicked men, and made them lords of the country.</p>
-<p lang="en" data-v="26">And they made enquiry and search for Judas&#x27; friends, and brought them unto Bacchides, who took vengeance of them, and used them despitefully.</p>
-<p lang="en" data-v="27">So was there a great affliction in Israel, the like whereof was not since the time that a prophet was not seen among them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">For this cause all Judas&#x27; friends came together, and said unto Jonathan,</p>
-<p lang="en" data-v="29">Since thy brother Judas died, we have no man like him to go forth against our enemies, and Bacchides, and against them of our nation that are adversaries to us.</p>
-<p lang="en" data-v="30">Now therefore we have chosen thee this day to be our prince and captain in his stead, that thou mayest fight our battles.</p>
-<p lang="en" data-v="31">Upon this Jonathan took the governance upon him at that time, and rose up instead of his brother Judas.</p>
-<p lang="en" data-v="32">But when Bacchides gat knowledge thereof, he sought for to slay him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">Then Jonathan, and Simon his brother, and all that were with him, perceiving that, fled into the wilderness of Thecoe, and pitched their tents by the water of the pool Asphar.</p>
-<p lang="en" data-v="34">Which when Bacchides understood, he came near to Jordan with all his host upon the sabbath day.</p>
-<p lang="en" data-v="35">Now Jonathan had sent his brother John, a captain of the people, to pray his friends the Nabathites, that they might leave with them their carriage, which was much.</p>
-<p lang="en" data-v="36">But the children of Jambri came out of Medaba, and took John, and all that he had, and went their way with it.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="37">After this came word to Jonathan and Simon his brother, that the children of Jambri made a great marriage, and were bringing the bride from Nadabatha with a great train, as being the daughter of one of the great princes of Chanaan.</p>
-<p lang="en" data-v="38">Therefore they remembered John their brother, and went up, and hid themselves under the covert of the mountain:</p>
-<p lang="en" data-v="39">where they lifted up their eyes, and looked, and, behold, there was much ado and great carriage: and the bridegroom came forth, and his friends and brethren, to meet them with drums, and instruments of music, and many weapons.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">Then Jonathan and they that were with him rose up against them from the place where they lay in ambush, and made a slaughter of them in such sort, as many fell down dead, and the remnant fled into the mountain, and they took all their spoils.</p>
-<p lang="en" data-v="41">Thus was the marriage turned into mourning, and the noise of their melody into lamentation.</p>
-<p lang="en" data-v="42">So when they had avenged fully the blood of their brother, they turned again to the marsh of Jordan.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">Now when Bacchides heard hereof, he came on the sabbath day unto the banks of Jordan with a great power.</p>
-<p lang="en" data-v="44">Then Jonathan said to his company, Let us go up now and fight for our lives, for it standeth not with us to day, as in time past:</p>
-<p lang="en" data-v="45">for, behold, the battle is before us and behind us, and the water of Jordan on this side and that side, the marsh likewise and wood, neither is there place for us to turn aside.</p>
-<p lang="en" data-v="46">Wherefore cry ye now unto heaven, that ye may be delivered from the hand of your enemies.</p>
-<p lang="en" data-v="47">With that they joined battle, and Jonathan stretched forth his hand to smite Bacchides, but he turned back from him.</p>
-<p lang="en" data-v="48">Then Jonathan and they that were with him leapt into Jordan, and swam over unto the farther bank: howbeit the other passed not over Jordan unto them.</p>
-<p lang="en" data-v="49">So there were slain of Bacchides&#x27; side that day about a thousand men.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="50">Afterward returned Bacchides to Jerusalem, and repaired the strong cities in Judea; the fort in Jericho, and Emmaus, and Bethhoron, and Bethel, and Thamnatha, Pharathoni, and Taphon, these did he strengthen with high walls, with gates, and with bars.</p>
-<p lang="en" data-v="51">And in them he set a garrison, that they might work malice upon Israel.</p>
-<p lang="en" data-v="52">He fortified also the city Bethsura, and Gazara, and the tower, and put forces in them, and provision of victuals.</p>
-<p lang="en" data-v="53">Besides, he took the chief men&#x27;s sons in the country for hostages, and put them into the tower at Jerusalem to be kept.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="54">Moreover in the hundred fifty and third year, in the second month, Alcimus commanded that the wall of the inner court of the sanctuary should be pulled down; he pulled down also the works of the prophets.</p>
-<p lang="en" data-v="55">And as he began to pull down, even at that time was Alcimus plagued, and his enterprizes hindered: for his mouth was stopped, and he was taken with a palsy, so that he could no more speak any thing, nor give order concerning his house.</p>
-<p lang="en" data-v="56">So Alcimus died at that time with great torment.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="57">Now when Bacchides saw that Alcimus was dead, he returned to the king: whereupon the land of Juda was in rest two years.</p>
-<p lang="en" data-v="58">Then all the ungodly men held a council, saying, Behold, Jonathan and his company are at ease, and dwell without care: now therefore we will bring Bacchides hither, who shall take them all in one night.</p>
-<p lang="en" data-v="59">So they went and consulted with him.</p>
-<p lang="en" data-v="60">Then removed he, and came with a great host, and sent letters privily to his adherents in Judea, that they should take Jonathan and those that were with him: howbeit they could not, because their counsel was known unto them.</p>
-<p lang="en" data-v="61">Wherefore they took of the men of the country, that were authors of that mischief, about fifty persons, and slew them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="62">Afterward Jonathan, and Simon, and they that were with him, got them away to Bethbasi, which is in the wilderness, and they repaired the decays thereof, and made it strong.</p>
-<p lang="en" data-v="63">Which thing when Bacchides knew, he gathered together all his host, and sent word to them that were of Judea.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="64">Then went he and laid siege against Bethbasi; and they fought against it a long season, and made engines of war.</p>
-<p lang="en" data-v="65">But Jonathan left his brother Simon in the city, and went forth himself into the country, and with a certain number went he forth.</p>
-<p lang="en" data-v="66">And he smote Odonarres and his brethren, and the children of Phasiron in their tent.</p>
-<p lang="en" data-v="67">And when he began to smite them, and came up with his forces, Simon and his company went out of the city, and burned up the engines of war,</p>
-<p lang="en" data-v="68">and fought against Bacchides, who was discomfited by them, and they afflicted him sore: for his counsel and travail was in vain.</p>
-<p lang="en" data-v="69">Wherefore he was very wroth at the wicked men that gave him counsel to come into the country, insomuch as he slew many of them, and purposed to return into his own country.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="70">Whereof when Jonathan had knowledge, he sent ambassadors unto him, to the end he should make peace with him, and deliver them the prisoners.</p>
-<p lang="en" data-v="71">Which thing he accepted, and did according to his demands, and sware unto him that he would never do him harm all the days of his life.</p>
-<p lang="en" data-v="72">When therefore he had restored unto him the prisoners that he had taken aforetime out of the land of Judea, he returned and went his way into his own land, neither came he any more into their borders.</p>
-<p lang="en" data-v="73">Thus the sword ceased from Israel: but Jonathan dwelt at Machmas, and began to govern the people; and he destroyed the ungodly men out of Israel.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-352.html" hreflang="nl" lang="nl">NL</a><a href="day-352.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-351.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-353.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 352</h1><p class="pl-eenv"><a class="lzbtn" href="day-352-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;1-johannes-5&quot;, &quot;1 Ioánnes 5&quot;], [&quot;2-johannes-1&quot;, &quot;2 Ioánnes&quot;], [&quot;3-johannes-1&quot;, &quot;3 Ioánnes&quot;], [&quot;1-makkabeeen-8&quot;, &quot;1 Maccabees 8&quot;], [&quot;1-makkabeeen-9&quot;, &quot;1 Maccabees 9&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/cant-pascha.html">Easter anthem (Christ our passover) (1 Corinthians 5:7–8; Romans 6:9–11; 1 Corinthians 15:20–22)</a></li>
 <li><a href="../../../en/psalms/psalm137.html">Psalm 137</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-351.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-353.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

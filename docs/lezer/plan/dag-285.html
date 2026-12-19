@@ -1,315 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 285</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-284.html">‹ Vorige dag</a><a href="dag-286.html">Volgende dag ›</a><a href="dag-285-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 285</h1>
-<section>
-<h2><a href="../efeziers-4.html">Efeziërs 4</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called,</p>
-<p lang="en" data-v="2">With all lowliness and meekness, with longsuffering, forbearing one another in love;</p>
-<p lang="en" data-v="3">Endeavouring to keep the unity of the Spirit in the bond of peace.</p>
-<p lang="en" data-v="4">There is one body, and one Spirit, even as ye are called in one hope of your calling;</p>
-<p lang="en" data-v="5">One Lord, one faith, one baptism,</p>
-<p lang="en" data-v="6">One God and Father of all, who is above all, and through all, and in you all.</p>
-<p lang="en" data-v="7">But unto every one of us is given grace according to the measure of the gift of Christ.</p>
-<p lang="en" data-v="8">Wherefore he saith, When he ascended up on high, he led captivity captive, and gave gifts unto men.</p>
-<p lang="en" data-v="9">(Now that he ascended, what is it but that he also descended first into the lower parts of the earth?</p>
-<p lang="en" data-v="10">He that descended is the same also that ascended up far above all heavens, that he might fill all things.)</p>
-<p lang="en" data-v="11">And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers;</p>
-<p lang="en" data-v="12">For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ:</p>
-<p lang="en" data-v="13">Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ:</p>
-<p lang="en" data-v="14">That we henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive;</p>
-<p lang="en" data-v="15">But speaking the truth in love, may grow up into him in all things, which is the head, even Christ:</p>
-<p lang="en" data-v="16">From whom the whole body fitly joined together and compacted by that which every joint supplieth, according to the effectual working in the measure of every part, maketh increase of the body unto the edifying of itself in love.</p>
-<p lang="en" data-v="17">This I say therefore, and testify in the Lord, that ye henceforth walk not as other Gentiles walk, in the vanity of their mind,</p>
-<p lang="en" data-v="18">Having the understanding darkened, being alienated from the life of God through the ignorance that is in them, because of the blindness of their heart:</p>
-<p lang="en" data-v="19">Who being past feeling have given themselves over unto lasciviousness, to work all uncleanness with greediness.</p>
-<p lang="en" data-v="20">But ye have not so learned Christ;</p>
-<p lang="en" data-v="21">If so be that ye have heard him, and have been taught by him, as the truth is in Jesus:</p>
-<p lang="en" data-v="22">That ye put off concerning the former conversation the old man, which is corrupt according to the deceitful lusts;</p>
-<p lang="en" data-v="23">And be renewed in the spirit of your mind;</p>
-<p lang="en" data-v="24">And that ye put on the new man, which after God is created in righteousness and true holiness.</p>
-<p lang="en" data-v="25">Wherefore putting away lying, speak every man truth with his neighbour: for we are members one of another.</p>
-<p lang="en" data-v="26">Be ye angry, and sin not: let not the sun go down upon your wrath:</p>
-<p lang="en" data-v="27">Neither give place to the devil.</p>
-<p lang="en" data-v="28">Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth.</p>
-<p lang="en" data-v="29">Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers.</p>
-<p lang="en" data-v="30">And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption.</p>
-<p lang="en" data-v="31">Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice:</p>
-<p lang="en" data-v="32">And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.</p>
-</div>
-</section>
-<section>
-<h2><a href="../efeziers-5.html">Efeziërs 5</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Be ye therefore followers of God, as dear children;</p>
-<p lang="en" data-v="2">And walk in love, as Christ also hath loved us, and hath given himself for us an offering and a sacrifice to God for a sweetsmelling savour.</p>
-<p lang="en" data-v="3">But fornication, and all uncleanness, or covetousness, let it not be once named among you, as becometh saints;</p>
-<p lang="en" data-v="4">Neither filthiness, nor foolish talking, nor jesting, which are not convenient: but rather giving of thanks.</p>
-<p lang="en" data-v="5">For this ye know, that no whoremonger, nor unclean person, nor covetous man, who is an idolater, hath any inheritance in the kingdom of Christ and of God.</p>
-<p lang="en" data-v="6">Let no man deceive you with vain words: for because of these things cometh the wrath of God upon the children of disobedience.</p>
-<p lang="en" data-v="7">Be not ye therefore partakers with them.</p>
-<p lang="en" data-v="8">For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light:</p>
-<p lang="en" data-v="9">(For the fruit of the Spirit is in all goodness and righteousness and truth;)</p>
-<p lang="en" data-v="10">Proving what is acceptable unto the Lord.</p>
-<p lang="en" data-v="11">And have no fellowship with the unfruitful works of darkness, but rather reprove them.</p>
-<p lang="en" data-v="12">For it is a shame even to speak of those things which are done of them in secret.</p>
-<p lang="en" data-v="13">But all things that are reproved are made manifest by the light: for whatsoever doth make manifest is light.</p>
-<p lang="en" data-v="14">Wherefore he saith, Awake thou that sleepest, and arise from the dead, and Christ shall give thee light.</p>
-<p lang="en" data-v="15">See then that ye walk circumspectly, not as fools, but as wise,</p>
-<p lang="en" data-v="16">Redeeming the time, because the days are evil.</p>
-<p lang="en" data-v="17">Wherefore be ye not unwise, but understanding what the will of the Lord is.</p>
-<p lang="en" data-v="18">And be not drunk with wine, wherein is excess; but be filled with the Spirit;</p>
-<p lang="en" data-v="19">Speaking to yourselves in psalms and hymns and spiritual songs, singing and making melody in your heart to the Lord;</p>
-<p lang="en" data-v="20">Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ;</p>
-<p lang="en" data-v="21">Submitting yourselves one to another in the fear of God.</p>
-<p lang="en" data-v="22">Wives, submit yourselves unto your own husbands, as unto the Lord.</p>
-<p lang="en" data-v="23">For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body.</p>
-<p lang="en" data-v="24">Therefore as the church is subject unto Christ, so let the wives be to their own husbands in every thing.</p>
-<p lang="en" data-v="25">Husbands, love your wives, even as Christ also loved the church, and gave himself for it;</p>
-<p lang="en" data-v="26">That he might sanctify and cleanse it with the washing of water by the word,</p>
-<p lang="en" data-v="27">That he might present it to himself a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish.</p>
-<p lang="en" data-v="28">So ought men to love their wives as their own bodies. He that loveth his wife loveth himself.</p>
-<p lang="en" data-v="29">For no man ever yet hated his own flesh; but nourisheth and cherisheth it, even as the Lord the church:</p>
-<p lang="en" data-v="30">For we are members of his body, of his flesh, and of his bones.</p>
-<p lang="en" data-v="31">For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh.</p>
-<p lang="en" data-v="32">This is a great mystery: but I speak concerning Christ and the church.</p>
-<p lang="en" data-v="33">Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband.</p>
-</div>
-</section>
-<section>
-<h2><a href="../bel-1.html">Bel en de draak</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And king Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom.</p>
-<p lang="en" data-v="2">And Daniel conversed with the king, and was honoured above all his friends.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">Now the Babylonians had an idol, called Bel, and there were spent upon him every day twelve great measures of fine flour, and forty sheep, and six vessels of wine.</p>
-<p lang="en" data-v="4">And the king worshipped it, and went daily to adore it: but Daniel worshipped his own God. And the king said unto him, Why dost not thou worship Bel?</p>
-<p lang="en" data-v="5">Who answered and said, Because I may not worship idols made with hands, but the living God, who hath created the heaven and the earth, and hath sovereignty over all flesh.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">Then said the king unto him, Thinkest thou not that Bel is a living god? seest thou not how much he eateth and drinketh every day?</p>
-<p lang="en" data-v="7">Then Daniel smiled, and said, O king, be not deceived: for this is but clay within, and brass without, and did never eat or drink any thing.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">So the king was wroth, and called for his priests, and said unto them, If ye tell me not who this is that devoureth these expences, ye shall die.</p>
-<p lang="en" data-v="9">But if ye can certify me that Bel devoureth them, then Daniel shall die: for he hath spoken blasphemy against Bel. And Daniel said unto the king, Let it be according to thy word.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Now the priests of Bel were threescore and ten, beside their wives and children. And the king went with Daniel into the temple of Bel.</p>
-<p lang="en" data-v="11">So Bel&#x27;s priests said, Lo, we go out: but thou, O king, set on the meat, and make ready the wine, and shut the door fast, and seal it with thine own signet;</p>
-<p lang="en" data-v="12">and to-morrow when thou comest in, if thou findest not that Bel hath eaten up all, we will suffer death: or else Daniel, that speaketh falsely against us.</p>
-<p lang="en" data-v="13">And they little regarded it: for under the table they had made a privy entrance, whereby they entered in continually, and consumed those things.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">So when they were gone forth, the king set meats before Bel. Now Daniel had commanded his servants to bring ashes, and those they strewed throughout all the temple in the presence of the king alone: then went they out, and shut the door, and sealed it with the king&#x27;s signet, and so departed.</p>
-<p lang="en" data-v="15">Now in the night came the priests with their wives and children, as they were wont to do, and did eat and drink up all.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">In the morning betime the king arose, and Daniel with him.</p>
-<p lang="en" data-v="17">And the king said, Daniel, are the seals whole? And he said, Yea, O king, they be whole.</p>
-<p lang="en" data-v="18">And as soon as he had opened the door, the king looked upon the table, and cried with a loud voice, Great art thou, O Bel, and with thee is no deceit at all.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="19">Then laughed Daniel, and held the king that he should not go in, and said, Behold now the pavement, and mark well whose footsteps are these.</p>
-<p lang="en" data-v="20">And the king said, I see the footsteps of men, women, and children. And then the king was angry,</p>
-<p lang="en" data-v="21">and took the priests with their wives and children, who shewed him the private doors, where they came in, and consumed such things as were upon the table.</p>
-<p lang="en" data-v="22">Therefore the king slew them, and delivered Bel into Daniel&#x27;s power, who destroyed him and his temple.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="23">And in that same place there was a great dragon, which they of Babylon worshipped.</p>
-<p lang="en" data-v="24">And the king said unto Daniel, Wilt thou also say that this is of brass? lo, he liveth, he eateth and drinketh; thou canst not say that he is no living god: therefore worship him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">Then said Daniel unto the king, I will worship the Lord my God: for he is the living God.</p>
-<p lang="en" data-v="26">But give me leave, O king, and I shall slay this dragon without sword or staff. The king said, I give thee leave.</p>
-<p lang="en" data-v="27">Then Daniel took pitch, and fat, and hair, and did seethe them together, and made lumps thereof: this he put in the dragon&#x27;s mouth, and so the dragon burst in sunder: and Daniel said, Lo, these are the gods ye worship.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">When they of Babylon heard that, they took great indignation, and conspired against the king, saying, The king is become a Jew, and he hath destroyed Bel, he hath slain the dragon, and put the priests to death.</p>
-<p lang="en" data-v="29">So they came to the king, and said, Deliver us Daniel, or else we will destroy thee and thine house.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="30">Now when the king saw that they pressed him sore, being constrained, he delivered Daniel unto them;</p>
-<p lang="en" data-v="31">who cast him into the lions&#x27; den: where he was six days.</p>
-<p lang="en" data-v="32">And in the den there were seven lions, and they had given them every day two carcases, and two sheep: which then were not given to them, to the intent they might devour Daniel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="33">Now there was in Jewry a prophet, called Habbacuc, who had made pottage, and had broken bread in a bowl, and was going into the field, for to bring it to the reapers.</p>
-<p lang="en" data-v="34">But the angel of the Lord said unto Habbacuc, Go, carry the dinner that thou hast into Babylon unto Daniel, who is in the lions&#x27; den.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="35">And Habbacuc said, Lord, I never saw Babylon; neither do I know where the den is.</p>
-<p lang="en" data-v="36">Then the angel of the Lord took him by the crown, and bare him by the hair of his head, and through the vehemency of his spirit set him in Babylon over the den.</p>
-<p lang="en" data-v="37">And Habbacuc cried, saying, O Daniel, Daniel, take the dinner which God hath sent thee.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="38">And Daniel said, Thou hast remembered me, O God: neither hast thou forsaken them that seek thee and love thee.</p>
-<p lang="en" data-v="39">So Daniel arose, and did eat: and the angel of the Lord set Habbacuc in his own place again immediately.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="40">Upon the seventh day the king went to bewail Daniel: and when he came to the den, he looked in, and, behold, Daniel was sitting.</p>
-<p lang="en" data-v="41">Then cried the king with a loud voice, saying, Great art thou, O Lord God of Daniel, and there is none other beside thee.</p>
-<p lang="en" data-v="42">And he drew him out, and cast those that were the cause of his destruction into the den: and they were devoured in a moment before his face.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-1.html">1 Kronieken 1</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Adam, Seth, Enos,</p>
-<p lang="en" data-v="2">and Cainan, Maleleel, Jared,</p>
-<p lang="en" data-v="3">Enoch, Mathusala, Lamech,</p>
-<p lang="en" data-v="4">Noe: the sons of Noe, Sem, Cham, Japheth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">The sons of Japheth, Gamer, Magog, Madaim, Jovan, Helisa, Thobel, Mosoch, and Thiras.</p>
-<p lang="en" data-v="6">And the sons of Gamer, Aschanaz, and Riphath, and Thorgama.</p>
-<p lang="en" data-v="7">And the sons of Jovan, Helisa, and Tharsis, the Citians, and Rhodians.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And the sons of Cham, Chus, and Mesraim, Phud and Chanaan.</p>
-<p lang="en" data-v="9">And the sons of Chus, Saba, and Evila, and Sabatha, and Regma, and Sebethaca: and the sons of Regma, Saba, and Dadan.</p>
-<p lang="en" data-v="10">And Chus begot Nebrod: he began to be a mighty hunter on the earth.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">The sons of Sem, Ælam, and Assur,</p>
-<p lang="en" data-v="24">and Arphaxad, Sala,</p>
-<p lang="en" data-v="25">Eber, Pheleg, Ragan,</p>
-<p lang="en" data-v="26">Seruch, Nachor, Tharrha,</p>
-<p lang="en" data-v="27">Abraam.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">And the sons of Abraam, Isaac, and Ismael.</p>
-<p lang="en" data-v="29">And these are their generations: the first-born of Ismael, Nabæoth, and Kedar, Nabdeel, Massam,</p>
-<p lang="en" data-v="30">Masma, Iduma, Masse, Chondan, Thæman,</p>
-<p lang="en" data-v="31">Jettur, Naphes, Kedma: these are the sons of Ismael.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="32">And the sons of Chettura Abraam&#x27;s concubine:—and she bore him Zembram, Jexan, Madiam, Madam, Sobac, Soe: and the sons of Jexan; Dædan, and Sabai;</p>
-<p lang="en" data-v="33">and the sons of Madiam; Gephar, and Opher, and Enoch, and Abida, and Eldada; all these were the sons of Chettura.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">And Abraam begot Isaac: and the sons of Isaac were Jacob, and Esau.</p>
-<p lang="en" data-v="35">The sons of Esau, Eliphaz, and Raguel, and Jeul, and Jeglom, and Core.</p>
-<p lang="en" data-v="36">The sons of Eliphaz: Thæman, and Omar, Sophar, and Goötham, and Kenez, and Thamna, and Amalec.</p>
-<p lang="en" data-v="37">And the sons of Raguel, Naches, Zare, Some, and Moze.</p>
-<p lang="en" data-v="38">The sons of Seir, Lotan, Sobal, Sebegon, Ana, Deson, Osar, and Disan.</p>
-<p lang="en" data-v="39">And the sons of Lotan, Chorri, and Æman; and the sister of Lotan was Thamna.</p>
-<p lang="en" data-v="40">The sons of Sobal; Alon, Machanath, Tæbel, Sophi, and Onan: and the sons of Sebegon; Æth, and Sonan.</p>
-<p lang="en" data-v="41">The sons of Sonan, Dæson: and the sons of Dæson; Emeron, and Asebon, and Jethram, and Charran.</p>
-<p lang="en" data-v="42">And the sons of Hosar, Balaam, and Zucam, and Acan: the sons of Disan, Os, and Aran.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="43">And these are their kings, Balac the son of Beor; and the name of his city was Dennaba.</p>
-<p lang="en" data-v="44">And Balac died, and Jobab the son of Zara of Bosorrha reigned in his stead.</p>
-<p lang="en" data-v="45">And Jobab died, and Asom of the land of the Thæmanites reigned in his stead.</p>
-<p lang="en" data-v="46">And Asom died, and Adad the son of Barad reigned in his stead, who smote Madiam in the plain of Moab: and the name of his city was Gethaim.</p>
-<p lang="en" data-v="47">And Adad died, and Sebla of Masecca reigned in his stead.</p>
-<p lang="en" data-v="48">And Sebla died, and Saul of Rhoboth by the river reigned in his stead.</p>
-<p lang="en" data-v="49">And Saul died, and Balaennor son of Achobor reigned in his stead.</p>
-<p lang="en" data-v="50">And Balaennor died, and Adad son of Barad reigned in his stead; and the name of his city was Phogor.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="51">The princes of Edom: prince Thamna, prince Golada, prince Jether,</p>
-<p lang="en" data-v="52">prince Elibamas, prince Elas, prince Phinon,</p>
-<p lang="en" data-v="53">prince Kenez, prince Thæman, prince Babsar, prince Magediel,</p>
-<p lang="en" data-v="54">prince Zaphoin. These are the princes of Edom.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-kronieken-2.html">1 Kronieken 2</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">These are the names of the sons of Israel;</p>
-<p lang="en" data-v="2">Ruben, Symeon, Levi, Juda, Issachar, Zabulon, Dan, Joseph, Benjamin, Nephthali, Gad, Aser.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="3">The sons of Juda; Er, Aunan, Selom. These three were born to him of the daughter of Sava the Chananitish woman: and Er, the first-born of Juda, was wicked before the Lord, and he slew him.</p>
-<p lang="en" data-v="4">And Thamar his daughter-in-law bore to him Phares, and Zara: all the sons of Juda were five.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">The sons of Phares, Esrom, and Jemuel.</p>
-<p lang="en" data-v="6">And the sons of Zara, Zambri, and Ætham, and Æmuan, and Calchal, and Darad, in all five.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="7">And the sons of Charmi; Achar the troubler of Israel, who was disobedient in the accursed thing.</p>
-<p lang="en" data-v="8">And the sons of Ætham; Azarias,</p>
-<p lang="en" data-v="9">and the sons of Esrom who were born to him; Jerameel, and Aram, and Chaleb.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">And Aram begot Aminadab, and Aminadab begot Naasson, chief of the house of Juda.</p>
-<p lang="en" data-v="11">And Naasson begot Salmon, and Salmon begot Booz,</p>
-<p lang="en" data-v="12">and Booz begot Obed, and Obed begot Jessæ.</p>
-<p lang="en" data-v="13">And Jessæ begot his first-born Eliab, Aminadab was the second, Samaa the third,</p>
-<p lang="en" data-v="14">Nathanael the fourth, Zabdai the fifth,</p>
-<p lang="en" data-v="15">Asam the sixth, David the seventh.</p>
-<p lang="en" data-v="16">And their sister was Saruia, and another Abigaia: and the sons of Saruia were Abisa, and Joab, and Asael, three.</p>
-<p lang="en" data-v="17">And Abigaia bore Amessab: and the father of Amessab was Jothor the Ismaelite.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And Chaleb the son of Esrom took Gazuba to wife, and Jerioth: and these were her sons; Jasar, and Subab, and Ardon.</p>
-<p lang="en" data-v="19">And Gazuba died; and Chaleb took to himself Ephrath, and she bore to him Or.</p>
-<p lang="en" data-v="20">And Or begot Uri, and Uri begot Beseleel.</p>
-<p lang="en" data-v="21">And after this Esron went in to the daughter of Machir the father of Galaad, and he took her when he was sixty-five years old; and she bore him Seruch.</p>
-<p lang="en" data-v="22">And Seruch begot Jair, and he had twenty-three cities in Galaad.</p>
-<p lang="en" data-v="23">And he took Gedsur and Aram, the towns of Jair from them; with Canath and its towns, sixty cities. All these belonged to the sons of Machir the father of Galaad.</p>
-<p lang="en" data-v="24">And after the death of Esron, Chaleb came to Ephratha; and the wife of Esron was Abia; and she bore him Ascho the father of Thecoe.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">And the sons of Jerameel the first-born of Esron were, the first-born Ram, and Banaa, and Aram, and Asan his brother.</p>
-<p lang="en" data-v="26">And Jerameel had another wife, and her name was Atara: she is the mother of Ozom.</p>
-<p lang="en" data-v="27">And the sons of Ram the first-born of Jerameel were Maas, and Jamin, and Acor.</p>
-<p lang="en" data-v="28">And the sons of Ozom were, Samai, and Jadae: and the sons of Samai; Nadab, and Abisur.</p>
-<p lang="en" data-v="29">And the name of the wife of Abisur was Abichaia, and she bore him Achabar, and Moel.</p>
-<p lang="en" data-v="30">And the sons of Nadab; Salad and Apphain; and Salad died without children.</p>
-<p lang="en" data-v="31">And the sons of Apphain, Isemiel; and the sons of Isemiel, Sosan; and the sons of Sosan, Dadai.</p>
-<p lang="en" data-v="32">And the sons of Dadai, Achisamas, Jether, Jonathan: and Jether died childless.</p>
-<p lang="en" data-v="33">And the sons of Jonathan; Phaleth, and Hozam. These were the sons of Jerameel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">And Sosan had no sons, but daughters. And Sosan had an Egyptian servant, and his name was Jochel.</p>
-<p lang="en" data-v="35">And Sosan gave his daughter to Jochel his servant to wife; and she bore him Ethi.</p>
-<p lang="en" data-v="36">And Ethi begot Nathan, and Nathan begot Zabed,</p>
-<p lang="en" data-v="37">and Zabed begot Aphamel, and Aphamel begot Obed.</p>
-<p lang="en" data-v="38">And Obed begot Jeu, and Jeu begot Azarias,</p>
-<p lang="en" data-v="39">and Azarias begot Chelles, and Chelles begot Eleasa,</p>
-<p lang="en" data-v="40">and Eleasa begot Sosomai, and Sosomai begot Salum,</p>
-<p lang="en" data-v="41">and Salum begot Jechemias, and Jechemias begot Elisama, and Elisama begot Ismael.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="42">And the sons of Chaleb the brother of Jerameel were, Marisa his first-born, he is the father of Ziph:—and the sons of Marisa the father of Chebron.</p>
-<p lang="en" data-v="43">And the sons of Chebron; Core, and Thapphus, and Recom, and Samaa.</p>
-<p lang="en" data-v="44">And Samaa begot Raem the father of Jeclan: and Jeclan begot Samai.</p>
-<p lang="en" data-v="45">And his son was Maon: and Maon is the father of Bæthsur.</p>
-<p lang="en" data-v="46">And Gæpha the concubine of Chaleb bore Aram, and Mosa, and Gezue.</p>
-<p lang="en" data-v="47">And the sons of Addai were Ragem, and Joatham, and Sogar, and Phalec, and Gæpha, and Sagae.</p>
-<p lang="en" data-v="48">And Chaleb&#x27;s concubine Mocha bore Saber, and Tharam.</p>
-<p lang="en" data-v="49">She bore also Sagae the father of Madmena, and Sau the father of Machabena, and the father of Gæbal: and the daughter of Chaleb was Ascha.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="50">These were the sons of Chaleb: the sons of Or the first-born of Ephratha; Sobal the father of Cariathiarim,</p>
-<p lang="en" data-v="51">Salomon the father of Bætha, Lammon the father of Bæthalaem, and Arim the father of Bethgedor.</p>
-<p lang="en" data-v="52">And the sons of Sobal the father of Cariathiarim were Araa, and Æsi, and Ammanith,</p>
-<p lang="en" data-v="53">and Umasphaë, cities of Jair; Æthalim, and Miphithim, and Hesamathim, and Hemasaraim; from these went forth the Sarathæans, and the sons of Esthaam.</p>
-<p lang="en" data-v="54">The sons of Salomon; Bæthalaem, the Netophathite, Ataroth of the house of Joab, and half of the family of Malathi, Esari.</p>
-<p lang="en" data-v="55">The families of the scribes dwelling in Jabis; Thargathiim, and Samathiim, and Sochathim, these are the Kinæans that came of Hemath, the father of the house of Rechab.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-285.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-285.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-284.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-286.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 285</h1><p class="pl-eenv"><a class="lzbtn" href="dag-285-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;efeziers-4&quot;, &quot;Efeziërs 4&quot;], [&quot;efeziers-5&quot;, &quot;Efeziërs 5&quot;], [&quot;bel-1&quot;, &quot;Bel en de draak&quot;], [&quot;1-kronieken-1&quot;, &quot;1 Kronieken 1&quot;], [&quot;1-kronieken-2&quot;, &quot;1 Kronieken 2&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../en/psalms/cant-bruiloft.html">Halleluia, de bruiloft van het Lam (Openbaring 15:3–4; 19:1–8)</a> (Engels)</li>
 <li><a href="../../en/psalms/psalm77.html">Psalm 77:1–39</a> (Engels)</li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-284.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-286.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>

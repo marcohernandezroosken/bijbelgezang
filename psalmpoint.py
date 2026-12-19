@@ -2796,7 +2796,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '<div class="instel-thema"><span>Weergave</span>' + THEMA_KNOP + '</div>'
                 '</div></details></div>')
     if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
-        lab = nav["read"][2] if len(nav["read"]) > 2 else "Luister in Voorleesbijbel"
+        lab = nav["read"][2] if len(nav["read"]) > 2 else "Lees in de Bijbel"
         body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">{esc(lab)}</a></p>')
     if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein
         body.append(f'<p class="psalmtitle intext">{esc(meta["psalmtitle"])}</p>')

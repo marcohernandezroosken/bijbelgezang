@@ -1,179 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 212</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-211.html">‹ Previous day</a><a href="day-213.html">Next day ›</a><a href="day-212-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 212</h1>
-<section>
-<h2><a href="../matteus-28.html">Matthaíos 28</a></h2>
-<div class="al">
-<p lang="en" data-v="1">In the end of the sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the sepulchre.</p>
-<p lang="en" data-v="2">And, behold, there was a great earthquake: for the angel of the Lord descended from heaven, and came and rolled back the stone from the door, and sat upon it.</p>
-<p lang="en" data-v="3">His countenance was like lightning, and his raiment white as snow:</p>
-<p lang="en" data-v="4">And for fear of him the keepers did shake, and became as dead men.</p>
-<p lang="en" data-v="5">And the angel answered and said unto the women, Fear not ye: for I know that ye seek Jesus, which was crucified.</p>
-<p lang="en" data-v="6">He is not here: for he is risen, as he said. Come, see the place where the Lord lay.</p>
-<p lang="en" data-v="7">And go quickly, and tell his disciples that he is risen from the dead; and, behold, he goeth before you into Galilee; there shall ye see him: lo, I have told you.</p>
-<p lang="en" data-v="8">And they departed quickly from the sepulchre with fear and great joy; and did run to bring his disciples word.</p>
-<p lang="en" data-v="9">And as they went to tell his disciples, behold, Jesus met them, saying, All hail. And they came and held him by the feet, and worshipped him.</p>
-<p lang="en" data-v="10">Then said Jesus unto them, Be not afraid: go tell my brethren that they go into Galilee, and there shall they see me.</p>
-<p lang="en" data-v="11">Now when they were going, behold, some of the watch came into the city, and shewed unto the chief priests all the things that were done.</p>
-<p lang="en" data-v="12">And when they were assembled with the elders, and had taken counsel, they gave large money unto the soldiers,</p>
-<p lang="en" data-v="13">Saying, Say ye, His disciples came by night, and stole him away while we slept.</p>
-<p lang="en" data-v="14">And if this come to the governor’s ears, we will persuade him, and secure you.</p>
-<p lang="en" data-v="15">So they took the money, and did as they were taught: and this saying is commonly reported among the Jews until this day.</p>
-<p lang="en" data-v="16">Then the eleven disciples went away into Galilee, into a mountain where Jesus had appointed them.</p>
-<p lang="en" data-v="17">And when they saw him, they worshipped him: but some doubted.</p>
-<p lang="en" data-v="18">And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth.</p>
-<p lang="en" data-v="19">Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:</p>
-<p lang="en" data-v="20">Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-1.html">Esaḯas 1</a></h2>
-<div class="al">
-<p lang="en" data-v="1">The vision which Esaias the son of Amos saw, which he saw against Juda and against Jerusalem, in the reign of Ozias, and Joatham, and Achaz, and Ezekias, who reigned over Judea.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Hear, O heaven, and hearken, O earth: for the Lord has spoken, saying, I have begotten and reared up children, but they have rebelled against me.</p>
-<p lang="en" data-v="3">The ox knows his owner, and the ass his master&#x27;s crib: but Israel does not know me, and the people has not regarded me.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="4">Ah sinful nation, a people full of sins, an evil seed, lawless children: ye have forsaken the Lord, and provoked the Holy One of Israel.</p>
-<p lang="en" data-v="5">Why should ye be smitten any more, transgressing more and more? the whole head is pained, and the whole heart sad.</p>
-<p lang="en" data-v="6">From the feet to the head, there is no soundness in them; neither wound, nor bruise, nor festering ulcer are healed: it is not possible to apply a plaister, nor oil, nor bandages.</p>
-<p lang="en" data-v="7">Your land is desolate, your cities burned with fire: your land, strangers devour it in your presence, and it is made desolate, overthrown by strange nations.</p>
-<p lang="en" data-v="8">The daughter of Sion shall be deserted as a tent in a vineyard, and as a storehouse of fruits in a garden of cucumbers, as a besieged city.</p>
-<p lang="en" data-v="9">And if the Lord of Sabaoth had not left us a seed, we should have been as Sodoma, and we should have been made like to Gomorrha.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Hear the word of the Lord, ye rulers of Sodoma; attend to the law of God, thou people of Gomorrha.</p>
-<p lang="en" data-v="11">Of what value to me is the abundance of your sacrifices? saith the Lord: I am full of whole-burnt-offerings of rams; and I delight not in the fat of lambs, and the blood of bulls and goats:</p>
-<p lang="en" data-v="12">neither shall ye come with these to appear before me; for who has required these things at your hands? Ye shall no more tread my court.</p>
-<p lang="en" data-v="13">Though ye bring fine flour, it is vain; incense is an abomination to me; I cannot bear your new moons, and your sabbaths, and the great day;</p>
-<p lang="en" data-v="14">your fasting, and rest from work, your new moons also, and your feasts my soul hates: ye have become loathsome to me; I will no more pardon your sins.</p>
-<p lang="en" data-v="15">When ye stretch forth your hands, I will turn away mine eyes from you: and though ye make many supplications, I will not hearken to you; for your hands are full of blood.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Wash you, be clean; remove your iniquities from your souls before mine eyes; cease from your iniquities;</p>
-<p lang="en" data-v="17">learn to do well; diligently seek judgment, deliver him that is suffering wrong, plead for the orphan, and obtain justice for the widow.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And come, let us reason together, saith the Lord: and though your sins be as purple, I will make them white as snow; and though they be as scarlet, I will make them white as wool.</p>
-<p lang="en" data-v="19">And if ye be willing, and hearken to me, ye shall eat the good of the land:</p>
-<p lang="en" data-v="20">but if ye be not willing, nor hearken to me, a sword shall devour you: for the mouth of the Lord has spoken this.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">How has the faithful city Sion, once full of judgment, become a harlot! wherein righteousness lodged, but now murderers.</p>
-<p lang="en" data-v="22">Your silver is worthless, thy wine merchants mix the wine with water.</p>
-<p lang="en" data-v="23">Thy princes are rebellious, companions of thieves, loving bribes, seeking after rewards; not pleading for orphans, and not heeding the cause of widows.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="24">Therefore thus saith the Lord, the Lord of hosts, Woe to the mighty men of Israel; for my wrath shall not cease against mine adversaries, and I will execute judgment on mine enemies.</p>
-<p lang="en" data-v="25">And I will bring my hand upon thee, and purge thee completely, and I will destroy the rebellious, and will take away from thee all transgressors.</p>
-<p lang="en" data-v="26">And I will establish thy judges as before, and thy counsellors as at the beginning: and afterward thou shalt be called the city of righteousness, the faithful mother-city Sion.</p>
-<p lang="en" data-v="27">For her captives shall be saved with judgment, and with mercy.</p>
-<p lang="en" data-v="28">And the transgressors and the sinners shall be crushed together, and they that forsake the Lord shall be utterly consumed.</p>
-<p lang="en" data-v="29">For they shall be ashamed of their idols, which they delighted in, and they are made ashamed of the gardens which they coveted.</p>
-<p lang="en" data-v="30">For they shall be as a turpentine tree that has cast its leaves, and as a garden that has no water.</p>
-<p lang="en" data-v="31">And their strength shall be as a thread of tow, and their works as sparks, and the transgressors and the sinners shall be burnt up together, and there shall be none to quench them.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-2.html">Esaḯas 2</a></h2>
-<div class="al">
-<p lang="en" data-v="1">The word which came to Esaias the son of Amos concerning Judea, and concerning Jerusalem.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">For in the last days the mountain of the Lord shall be glorious, and the house of God shall be on the top of the mountains, and it shall be exalted above the hills; and all nations shall come to it.</p>
-<p lang="en" data-v="3">And many nations shall go and say, Come, and let us go up to the mountain of the Lord, and to the house of the God of Jacob; and he will tell us his way, and we will walk in it: for out of Sion shall go forth the law, and the word of the Lord out of Jerusalem.</p>
-<p lang="en" data-v="4">And he shall judge among the nations, and shall rebuke many people: and they shall beat their swords into plough-shares, and their spears into sickles: and nation shall not take up sword against nation, neither shall they learn to war any more.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">And now, O house of Jacob, come, and let us walk in the light of the Lord.</p>
-<p lang="en" data-v="6">For he has forsaken his people the house of Israel, because their land is filled as at the beginning with divinations, as the land of the Philistines, and many strange children were born to them.</p>
-<p lang="en" data-v="7">For their land is filled with silver and gold, and there was no number of their treasures; their land also is filled with horses, and there was no number of their chariots.</p>
-<p lang="en" data-v="8">And the land is filled with abominations, even the works of their hands; and they have worshipped the works which their fingers made.</p>
-<p lang="en" data-v="9">And the mean man bowed down, and the great man was humbled: and I will not pardon them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="10">Now therefore enter ye into the rocks, and hide yourselves in the earth, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth.</p>
-<p lang="en" data-v="11">For the eyes of the Lord are high, but man is low; and the haughtiness of men shall be brought low, and the Lord alone shall be exalted in that day.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">For the day of the Lord of hosts shall be upon every one that is proud and haughty, and upon every one that is high and towering, and they shall be brought down;</p>
-<p lang="en" data-v="13">and upon every cedar of Libanus, of them that are high and towering, and upon every oak of Basan,</p>
-<p lang="en" data-v="14">and upon every high mountain, and upon every high hill,</p>
-<p lang="en" data-v="15">and upon every high tower, and upon every high wall,</p>
-<p lang="en" data-v="16">and upon every ship of the sea, and upon every display of fine ships.</p>
-<p lang="en" data-v="17">And every man shall be brought low, and the pride of men shall fall: and the Lord alone shall be exalted in that day.</p>
-<p lang="en" data-v="18">And they shall hide all idols made with hands,</p>
-<p lang="en" data-v="19">having carried them into the caves, and into the clefts of the rocks, and into the caverns of the earth, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth.</p>
-<p lang="en" data-v="20">For in that day a man shall cast forth his silver and gold abominations, which they made in order to worship vanities and bats;</p>
-<p lang="en" data-v="21">to enter into the caverns of the solid rock, and into the clefts of the rocks, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-3.html">Esaḯas 3</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Behold now, the Lord, the Lord of hosts, will take away from Jerusalem and from Judea the mighty man and mighty woman, the strength of bread, and the strength of water,</p>
-<p lang="en" data-v="2">the great and mighty man, the warrior and the judge, and the prophet, and the counsellor, and the elder,</p>
-<p lang="en" data-v="3">the captain of fifty also, and the honourable counsellor, and the wise artificer, and the intelligent hearer.</p>
-<p lang="en" data-v="4">And I will make youths their princes, and mockers shall have dominion over them.</p>
-<p lang="en" data-v="5">And the people shall fall, man upon man, and every man upon his neighbour: the child shall insult the elder man, and the base the honourable.</p>
-<p lang="en" data-v="6">For a man shall lay hold of his brother, as one of his father&#x27;s household, saying, Thou hast raiment, be thou our ruler, and let my meat be under thee.</p>
-<p lang="en" data-v="7">And he shall answer in that day, and say, I will not be thy ruler; for I have no bread in my house, nor raiment: I will not be the ruler of this people.</p>
-<p lang="en" data-v="8">For Jerusalem is ruined, and Judea has fallen, and their tongues have spoken with iniquity, disobedient as they are towards the Lord.</p>
-<p lang="en" data-v="9">Wherefore now their glory has been brought low, and the shame of their countenance has withstood them, and they have proclaimed their sin as Sodom, and made it manifest.</p>
-<p lang="en" data-v="10">Woe to their soul, for they have devised an evil counsel against themselves, saying against themselves, Let us bind the just, for he is burdensome to us: therefore shall they eat the fruits of their works.</p>
-<p lang="en" data-v="11">Woe to the transgressor! evils shall happen to him according to the works of his hands.</p>
-<p lang="en" data-v="12">O my people, your exactors strip you, and extortioners rule over you: O my people, they that pronounce you blessed lead you astray, and pervert the path of your feet.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">But now the Lord will stand up for judgment, and will enter into judgment with his people.</p>
-<p lang="en" data-v="14">The Lord himself shall enter into judgment with the elders of the people, and with their rulers: but why have ye set my vineyard on fire, and why is the spoil of the poor in your houses?</p>
-<p lang="en" data-v="15">Why do ye wrong my people, and shame the face of the poor?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">Thus saith the Lord, Because the daughters of Sion are haughty, and have walked with an outstretched neck, and with winking of the eyes, and motion of the feet, at the same time drawing their garments in trains, and at the same time sporting with their feet:</p>
-<p lang="en" data-v="17">therefore the Lord will humble the chief daughters of Sion, and the Lord will expose their form in that day;</p>
-<p lang="en" data-v="18">and the Lord will take away the glory of their raiment, the curls and the fringes, and the crescents,</p>
-<p lang="en" data-v="19">and the chains, and the ornaments of their faces,</p>
-<p lang="en" data-v="20">and the array of glorious ornaments, and the armlets, and the bracelets, and the wreathed work, and the finger-rings, and the ornaments for the right hand, and the ear-rings,</p>
-<p lang="en" data-v="21">and the garments with scarlet borders, and the garments with purple grounds,</p>
-<p lang="en" data-v="22">and the shawls to be worn in the house, and the Spartan transparent dresses,</p>
-<p lang="en" data-v="23">and those made of fine linen, and the purple ones, and the scarlet ones, and the fine linen, interwoven with gold and purple, and the light coverings for couches.</p>
-<p lang="en" data-v="24">And there shall be instead of a sweet smell, dust; and instead of a girdle, thou shalt gird thyself with a rope; and instead of a golden ornament for the head, thou shalt have baldness on account of thy works; and instead of a tunic with a scarlet ground, thou shalt gird thyself with sackcloth.</p>
-<p lang="en" data-v="25">And thy most beautiful son whom thou lovest shall fall by the sword; and your mighty men shall fall by the sword, and shall be brought low.</p>
-<p lang="en" data-v="26">And the stores of your ornaments shall mourn, and thou shalt be left alone, and shalt be levelled with the ground.</p>
-</div>
-</section>
-<section>
-<h2><a href="../jesaja-4.html">Esaḯas 4</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And seven women shall take hold of one man, saying, We will eat our own bread, and wear our own raiment: only let thy name be called upon us, and take away our reproach.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">And in that day God shall shine gloriously in counsel on the earth, to exalt and glorify the remnant of Israel.</p>
-<p lang="en" data-v="3">And it shall be, that the remnant left in Sion, and the remnant left in Jerusalem, even all that are appointed to life in Jerusalem, shall be called holy.</p>
-<p lang="en" data-v="4">For the Lord shall wash away the filth of the sons and daughters of Sion, and shall purge out the blood from the midst of them, with the spirit of judgment, and the spirit of burning.</p>
-<p lang="en" data-v="5">And he shall come, and it shall be with regard to every place of mount Sion, yea, all the region round about it shall a cloud overshadow by day, and there shall be as it were the smoke and light of fire burning by night: and upon all the glory shall be a defence.</p>
-<p lang="en" data-v="6">And it shall be for a shadow from the heat, and as a shelter and a hiding-place from inclemency of weather and from rain.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-212.html" hreflang="nl" lang="nl">NL</a><a href="day-212.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-211.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-213.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 212</h1><p class="pl-eenv"><a class="lzbtn" href="day-212-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;matteus-28&quot;, &quot;Matthaíos 28&quot;], [&quot;jesaja-1&quot;, &quot;Esaḯas 1&quot;], [&quot;jesaja-2&quot;, &quot;Esaḯas 2&quot;], [&quot;jesaja-3&quot;, &quot;Esaḯas 3&quot;], [&quot;jesaja-4&quot;, &quot;Esaḯas 4&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-zacharias.html">Ode of Zacharías (Lóukas 1:68–79)</a></li>
 <li><a href="../../../en/psalms/cant-tobit-2.html">Song of Tobít II (Tobít 13:9–18)</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-211.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-213.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

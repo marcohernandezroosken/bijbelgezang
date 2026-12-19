@@ -1,144 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-site="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bible in a year, day 54</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../../../lezer/lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Read-aloud Bible</a><a href="day-53.html">‹ Previous day</a><a href="day-55.html">Next day ›</a><a href="day-54-gr.html">with Greek below</a><button type="button" id="wv" data-a="Reading view" data-b="Plain view">Reading view</button></nav>
-<main>
-<h1>Bible in a year, day 54</h1>
-<section>
-<h2><a href="../1-korintiers-11.html">1 Corinthians 11</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Be ye followers of me, even as I also am of Christ.</p>
-<p lang="en" data-v="2">Now I praise you, brethren, that ye remember me in all things, and keep the ordinances, as I delivered them to you.</p>
-<p lang="en" data-v="3">But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.</p>
-<p lang="en" data-v="4">Every man praying or prophesying, having his head covered, dishonoureth his head.</p>
-<p lang="en" data-v="5">But every woman that prayeth or prophesieth with her head uncovered dishonoureth her head: for that is even all one as if she were shaven.</p>
-<p lang="en" data-v="6">For if the woman be not covered, let her also be shorn: but if it be a shame for a woman to be shorn or shaven, let her be covered.</p>
-<p lang="en" data-v="7">For a man indeed ought not to cover his head, forasmuch as he is the image and glory of God: but the woman is the glory of the man.</p>
-<p lang="en" data-v="8">For the man is not of the woman; but the woman of the man.</p>
-<p lang="en" data-v="9">Neither was the man created for the woman; but the woman for the man.</p>
-<p lang="en" data-v="10">For this cause ought the woman to have power on her head because of the angels.</p>
-<p lang="en" data-v="11">Nevertheless neither is the man without the woman, neither the woman without the man, in the Lord.</p>
-<p lang="en" data-v="12">For as the woman is of the man, even so is the man also by the woman; but all things of God.</p>
-<p lang="en" data-v="13">Judge in yourselves: is it comely that a woman pray unto God uncovered?</p>
-<p lang="en" data-v="14">Doth not even nature itself teach you, that, if a man have long hair, it is a shame unto him?</p>
-<p lang="en" data-v="15">But if a woman have long hair, it is a glory to her: for her hair is given her for a covering.</p>
-<p lang="en" data-v="16">But if any man seem to be contentious, we have no such custom, neither the churches of God.</p>
-<p lang="en" data-v="17">Now in this that I declare unto you I praise you not, that ye come together not for the better, but for the worse.</p>
-<p lang="en" data-v="18">For first of all, when ye come together in the church, I hear that there be divisions among you; and I partly believe it.</p>
-<p lang="en" data-v="19">For there must be also heresies among you, that they which are approved may be made manifest among you.</p>
-<p lang="en" data-v="20">When ye come together therefore into one place, this is not to eat the Lord’s supper.</p>
-<p lang="en" data-v="21">For in eating every one taketh before other his own supper: and one is hungry, and another is drunken.</p>
-<p lang="en" data-v="22">What? have ye not houses to eat and to drink in? or despise ye the church of God, and shame them that have not? What shall I say to you? shall I praise you in this? I praise you not.</p>
-<p lang="en" data-v="23">For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:</p>
-<p lang="en" data-v="24">And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me.</p>
-<p lang="en" data-v="25">After the same manner also he took the cup, when he had supped, saying, This cup is the new testament in my blood: this do ye, as oft as ye drink it, in remembrance of me.</p>
-<p lang="en" data-v="26">For as often as ye eat this bread, and drink this cup, ye do shew the Lord’s death till he come.</p>
-<p lang="en" data-v="27">Wherefore whosoever shall eat this bread, and drink this cup of the Lord, unworthily, shall be guilty of the body and blood of the Lord.</p>
-<p lang="en" data-v="28">But let a man examine himself, and so let him eat of that bread, and drink of that cup.</p>
-<p lang="en" data-v="29">For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord’s body.</p>
-<p lang="en" data-v="30">For this cause many are weak and sickly among you, and many sleep.</p>
-<p lang="en" data-v="31">For if we would judge ourselves, we should not be judged.</p>
-<p lang="en" data-v="32">But when we are judged, we are chastened of the Lord, that we should not be condemned with the world.</p>
-<p lang="en" data-v="33">Wherefore, my brethren, when ye come together to eat, tarry one for another.</p>
-<p lang="en" data-v="34">And if any man hunger, let him eat at home; that ye come not together unto condemnation. And the rest will I set in order when I come.</p>
-</div>
-</section>
-<section>
-<h2><a href="../1-korintiers-12.html">1 Corinthians 12</a></h2>
-<div class="al">
-<p lang="en" data-v="1">Now concerning spiritual gifts, brethren, I would not have you ignorant.</p>
-<p lang="en" data-v="2">Ye know that ye were Gentiles, carried away unto these dumb idols, even as ye were led.</p>
-<p lang="en" data-v="3">Wherefore I give you to understand, that no man speaking by the Spirit of God calleth Jesus accursed: and that no man can say that Jesus is the Lord, but by the Holy Ghost.</p>
-<p lang="en" data-v="4">Now there are diversities of gifts, but the same Spirit.</p>
-<p lang="en" data-v="5">And there are differences of administrations, but the same Lord.</p>
-<p lang="en" data-v="6">And there are diversities of operations, but it is the same God which worketh all in all.</p>
-<p lang="en" data-v="7">But the manifestation of the Spirit is given to every man to profit withal.</p>
-<p lang="en" data-v="8">For to one is given by the Spirit the word of wisdom; to another the word of knowledge by the same Spirit;</p>
-<p lang="en" data-v="9">To another faith by the same Spirit; to another the gifts of healing by the same Spirit;</p>
-<p lang="en" data-v="10">To another the working of miracles; to another prophecy; to another discerning of spirits; to another divers kinds of tongues; to another the interpretation of tongues:</p>
-<p lang="en" data-v="11">But all these worketh that one and the selfsame Spirit, dividing to every man severally as he will.</p>
-<p lang="en" data-v="12">For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ.</p>
-<p lang="en" data-v="13">For by one Spirit are we all baptized into one body, whether we be Jews or Gentiles, whether we be bond or free; and have been all made to drink into one Spirit.</p>
-<p lang="en" data-v="14">For the body is not one member, but many.</p>
-<p lang="en" data-v="15">If the foot shall say, Because I am not the hand, I am not of the body; is it therefore not of the body?</p>
-<p lang="en" data-v="16">And if the ear shall say, Because I am not the eye, I am not of the body; is it therefore not of the body?</p>
-<p lang="en" data-v="17">If the whole body were an eye, where were the hearing? If the whole were hearing, where were the smelling?</p>
-<p lang="en" data-v="18">But now hath God set the members every one of them in the body, as it hath pleased him.</p>
-<p lang="en" data-v="19">And if they were all one member, where were the body?</p>
-<p lang="en" data-v="20">But now are they many members, yet but one body.</p>
-<p lang="en" data-v="21">And the eye cannot say unto the hand, I have no need of thee: nor again the head to the feet, I have no need of you.</p>
-<p lang="en" data-v="22">Nay, much more those members of the body, which seem to be more feeble, are necessary:</p>
-<p lang="en" data-v="23">And those members of the body, which we think to be less honourable, upon these we bestow more abundant honour; and our uncomely parts have more abundant comeliness.</p>
-<p lang="en" data-v="24">For our comely parts have no need: but God hath tempered the body together, having given more abundant honour to that part which lacked:</p>
-<p lang="en" data-v="25">That there should be no schism in the body; but that the members should have the same care one for another.</p>
-<p lang="en" data-v="26">And whether one member suffer, all the members suffer with it; or one member be honoured, all the members rejoice with it.</p>
-<p lang="en" data-v="27">Now ye are the body of Christ, and members in particular.</p>
-<p lang="en" data-v="28">And God hath set some in the church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues.</p>
-<p lang="en" data-v="29">Are all apostles? are all prophets? are all teachers? are all workers of miracles?</p>
-<p lang="en" data-v="30">Have all the gifts of healing? do all speak with tongues? do all interpret?</p>
-<p lang="en" data-v="31">But covet earnestly the best gifts: and yet shew I unto you a more excellent way.</p>
-</div>
-</section>
-<section>
-<h2><a href="../leviticus-27.html">Leviticus 27</a></h2>
-<div class="al">
-<p lang="en" data-v="1">And the Lord spoke to Moses, saying,</p>
-<p lang="en" data-v="2">Speak to the children of Israel, and thou shalt say to them, Whosoever shall vow a vow as the valuation of his soul for the Lord,</p>
-<p lang="en" data-v="3">the valuation of a male from twenty years old to sixty years old shall be—his valuation shall be fifty didrachms of silver by the standard of the sanctuary.</p>
-<p lang="en" data-v="4">And the valuation of a female shall be thirty didrachms.</p>
-<p lang="en" data-v="5">And if it be from five years old to twenty, the valuation of a male shall be twenty didrachms, and of a female ten didrachms.</p>
-<p lang="en" data-v="6">And from a month old to five years old, the valuation of a male shall be five didrachms, and of a female, three didrachms of silver.</p>
-<p lang="en" data-v="7">And if from sixty years old and upward, if it be a male, his valuation shall be fifteen didrachms of silver, and if a female, ten didrachms.</p>
-<p lang="en" data-v="8">And if the man be too poor for the valuation, he shall stand before the priest; and the priest shall value him: according to what the man who has vowed can afford, the priest shall value him.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="9">And if it be from the cattle that are offered as a gift to the Lord, whoever shall offer one of these to the Lord, it shall be holy.</p>
-<p lang="en" data-v="10">He shall not change it, a good for a bad, or a bad for a good; and if he do at all change it, a beast for a beast, it and the substitute shall be holy.</p>
-<p lang="en" data-v="11">And if it be any unclean beast, of which none are offered as a gift to the Lord, he shall set the beast before the priest.</p>
-<p lang="en" data-v="12">And the priest shall make a valuation between the good and the bad, and accordingly as the priest shall value it, so shall it stand.</p>
-<p lang="en" data-v="13">And if the worshipper will at all redeem it, he shall add the fifth part to its value.</p>
-<p lang="en" data-v="14">And whatsoever man shall consecrate his house as holy to the Lord, the priest shall make a valuation of it between the good and the bad: as the priest shall value it, so shall it stand.</p>
-<p lang="en" data-v="15">And if he that has sanctified it should redeem his house, he shall add to it the fifth part of the money of the valuation, and it shall be his.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="16">And if a man should hallow to the Lord a part of the field of his possession, then the valuation shall be according to its seed, fifty didrachms of silver for a homer of barley.</p>
-<p lang="en" data-v="17">And if he should sanctify his field from the year of release, it shall stand according to his valuation.</p>
-<p lang="en" data-v="18">And if he should sanctify his field in the latter time after the release, the priest shall reckon to him the money for the remaining years, until the next year of release, and it shall be deducted as an equivalent from his full valuation.</p>
-<p lang="en" data-v="19">And if he that sanctified the field would redeem it, he shall add to its value the fifth part of the money, and it shall be his.</p>
-<p lang="en" data-v="20">And if he do not redeem the field, but should sell the field to another man, he shall not after redeem it.</p>
-<p lang="en" data-v="21">But the field shall be holy to the Lord after the release, as separated land; the priest shall have possession of it.</p>
-<p lang="en" data-v="22">And if he should consecrate to the Lord of a field which he has bought, which is not of the field of his possession,</p>
-<p lang="en" data-v="23">the priest shall reckon to him the full valuation from the year of release, and he shall pay the valuation in that day as holy to the Lord.</p>
-<p lang="en" data-v="24">And in the year of release the land shall be restored to the man of whom the other bought it, whose the possession of the land was.</p>
-<p lang="en" data-v="25">And every valuation shall be by holy weights: the didrachm shall be twenty oboli.</p>
-<p lang="en" data-v="26">And every first-born which shall be produced among thy cattle shall be the Lord&#x27;s, and no man shall sanctify it: whether calf or sheep, it is the Lord&#x27;s.</p>
-<p lang="en" data-v="27">But if he should redeem an unclean beast, according to its valuation, then he shall add the fifth part to it, and it shall be his; and if he redeem it not, it shall be sold according to its valuation.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="28">And every dedicated thing which a man shall dedicate to the Lord of all that he has, whether man or beast, or of the field of his possession, he shall not sell it, nor redeem it: every devoted thing shall be most holy to the Lord.</p>
-<p lang="en" data-v="29">And whatever shall be dedicated of men, shall not be ransomed, but shall be surely put to death.</p>
-<p lang="en" data-v="30">Every tithe of the land, both of the seed of the land, and of the fruit of trees, is the Lord&#x27;s, holy to the Lord.</p>
-<p lang="en" data-v="31">And if a man should at all redeem his tithe, he shall add the fifth part to it, and it shall be his.</p>
-<p lang="en" data-v="32">And every tithe of oxen, and of sheep, and whatsoever may come in numbering under the rod, the tenth shall be holy to the Lord.</p>
-<p lang="en" data-v="33">Thou shalt not change a good for a bad, or a bad for a good; and if thou shouldest at all change it, its equivalent also shall be holy, it shall not be redeemed.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="34">These are the commandments which the Lord commanded Moses for the sons of Israel in mount Sina.</p>
-</div>
-</section>
-<h2>Then sing</h2>
-<ul>
+<nav class="taalknop" aria-label="Language"><a href="../../../lezer/plan/dag-54.html" hreflang="nl" lang="nl">NL</a><a href="day-54.html" hreflang="en" lang="en" class="on" aria-current="true">EN</a></nav><script>try{localStorage.setItem('bg_taal',"en")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="day-53.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-55.html" title="Next day" aria-label="Next day">›</a></nav><h1 class="ch">Bible in a year, day 54</h1><p class="pl-eenv"><a class="lzbtn" href="day-54-simple.html">Simple view</a> <span>Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;1-korintiers-11&quot;, &quot;1 Corinthians 11&quot;], [&quot;1-korintiers-12&quot;, &quot;1 Corinthians 12&quot;], [&quot;leviticus-27&quot;, &quot;Leviticus 27&quot;]]"></div><div class="plzangblok"><h2>Then sing</h2>
+<ul class="plzang">
 <li><a href="../../../en/psalms/ode-filippenzen.html">Confession from Philippians (Philippians 2:6–11)</a></li>
 <li><a href="../../../en/psalms/psalm37.html">Psalm 37</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="day-53.html" title="Previous day" aria-label="Previous day">‹</a><a class="home" href="../index.html">Bible</a><a class="next" href="day-55.html" title="Next day" aria-label="Next day">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — freely available for non-commercial use under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" rel="license">CC BY-NC 4.0</a>, with attribution.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback or questions</a></p><p class="thema"><span class="seg" role="group" aria-label="Display"><button type="button" data-m="licht" title="Light" aria-label="Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Dark" aria-label="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatic: dark from an hour before sunset until sunrise" aria-label="Automatic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../../../lezer/lezer.js"></script>
 </body>
 </html>

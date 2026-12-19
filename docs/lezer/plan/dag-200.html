@@ -1,192 +1,51 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="nl" data-site="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bijbel in een jaar, dag 200</title>
-<style>:root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}h2{font-size:1.15em;margin:1.6em 0 .4em}h2 a{color:inherit;text-decoration:none}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .55em}p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}nav a{margin-right:1em}a{color:#a33}nav button{font:inherit;color:#a33;background:none;border:1px solid currentColor;border-radius:1em;padding:.1em .7em;cursor:pointer}html.lees{background:#fbf8f1;color:#2b2724}html.lees body{font-size:1.15em;line-height:1.7;max-width:36em}html.lees h1{font-weight:400;font-size:1.9em;text-align:center;margin:.6em 0 .2em;letter-spacing:.01em}html.lees h2{font-weight:400;font-variant:small-caps;letter-spacing:.06em;color:#9b2c2c;text-align:center;font-size:1.25em;margin:2.2em 0 .8em}html.lees h2 a:hover{text-decoration:underline}html.lees section+section h2::before{content:"\2756";display:block;font-size:.7em;opacity:.5;margin-bottom:1.2em}html.lees .al{text-align:justify;hyphens:auto;margin:0 0 .9em;text-indent:1.3em}html.lees .al:first-of-type{text-indent:0}html.lees.zonder-gr .al p{display:inline;margin:0}html.lees.zonder-gr .al p::after{content:" "}html.lees p[data-v]::before{content:attr(data-v);font-family:system-ui,sans-serif;font-size:.6em;font-weight:600;color:#9b2c2c;vertical-align:.55em;margin-right:.25em;text-indent:0}html.lees.met-gr .al{text-indent:0;text-align:left}html.lees p.gr{opacity:.75;margin-left:1.2em}html.lees ul{list-style:none;padding:0;text-align:center}html.lees li{margin:.3em 0}@media(prefers-color-scheme:dark){html.lees{background:#1c1a18;color:#e6e0d6}html.lees h2,html.lees p[data-v]::before{color:#e08a7c}a,nav button{color:#e08a7c}}</style>
-<script>var h=document.documentElement;h.classList.add('zonder-gr');try{if(localStorage.getItem('bg_plan_lees')==='1')h.classList.add('lees')}catch(e){}</script>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<link rel="stylesheet" href="../lezer.css">
 </head>
 <body>
-<nav><a href="../index.html">Voorleesbijbel</a><a href="dag-199.html">‹ Vorige dag</a><a href="dag-201.html">Volgende dag ›</a><a href="dag-200-gr.html">met Grieks eronder</a><button type="button" id="wv" data-a="Leesweergave" data-b="Kale weergave">Leesweergave</button></nav>
-<main>
-<h1>Bijbel in een jaar, dag 200</h1>
-<section>
-<h2><a href="../matteus-15.html">Matthaíos 15</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying,</p>
-<p lang="en" data-v="2">Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.</p>
-<p lang="en" data-v="3">But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition?</p>
-<p lang="en" data-v="4">For God commanded, saying, Honour thy father and mother: and, He that curseth father or mother, let him die the death.</p>
-<p lang="en" data-v="5">But ye say, Whosoever shall say to his father or his mother, It is a gift, by whatsoever thou mightest be profited by me;</p>
-<p lang="en" data-v="6">And honour not his father or his mother, he shall be free. Thus have ye made the commandment of God of none effect by your tradition.</p>
-<p lang="en" data-v="7">Ye hypocrites, well did Esaias prophesy of you, saying,</p>
-<p lang="en" data-v="8">This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me.</p>
-<p lang="en" data-v="9">But in vain they do worship me, teaching for doctrines the commandments of men.</p>
-<p lang="en" data-v="10">And he called the multitude, and said unto them, Hear, and understand:</p>
-<p lang="en" data-v="11">Not that which goeth into the mouth defileth a man; but that which cometh out of the mouth, this defileth a man.</p>
-<p lang="en" data-v="12">Then came his disciples, and said unto him, Knowest thou that the Pharisees were offended, after they heard this saying?</p>
-<p lang="en" data-v="13">But he answered and said, Every plant, which my heavenly Father hath not planted, shall be rooted up.</p>
-<p lang="en" data-v="14">Let them alone: they be blind leaders of the blind. And if the blind lead the blind, both shall fall into the ditch.</p>
-<p lang="en" data-v="15">Then answered Peter and said unto him, Declare unto us this parable.</p>
-<p lang="en" data-v="16">And Jesus said, Are ye also yet without understanding?</p>
-<p lang="en" data-v="17">Do not ye yet understand, that whatsoever entereth in at the mouth goeth into the belly, and is cast out into the draught?</p>
-<p lang="en" data-v="18">But those things which proceed out of the mouth come forth from the heart; and they defile the man.</p>
-<p lang="en" data-v="19">For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies:</p>
-<p lang="en" data-v="20">These are the things which defile a man: but to eat with unwashen hands defileth not a man.</p>
-<p lang="en" data-v="21">Then Jesus went thence, and departed into the coasts of Tyre and Sidon.</p>
-<p lang="en" data-v="22">And, behold, a woman of Canaan came out of the same coasts, and cried unto him, saying, Have mercy on me, O Lord, thou son of David; my daughter is grievously vexed with a devil.</p>
-<p lang="en" data-v="23">But he answered her not a word. And his disciples came and besought him, saying, Send her away; for she crieth after us.</p>
-<p lang="en" data-v="24">But he answered and said, I am not sent but unto the lost sheep of the house of Israel.</p>
-<p lang="en" data-v="25">Then came she and worshipped him, saying, Lord, help me.</p>
-<p lang="en" data-v="26">But he answered and said, It is not meet to take the children’s bread, and to cast it to dogs.</p>
-<p lang="en" data-v="27">And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table.</p>
-<p lang="en" data-v="28">Then Jesus answered and said unto her, O woman, great is thy faith: be it unto thee even as thou wilt. And her daughter was made whole from that very hour.</p>
-<p lang="en" data-v="29">And Jesus departed from thence, and came nigh unto the sea of Galilee; and went up into a mountain, and sat down there.</p>
-<p lang="en" data-v="30">And great multitudes came unto him, having with them those that were lame, blind, dumb, maimed, and many others, and cast them down at Jesus’ feet; and he healed them:</p>
-<p lang="en" data-v="31">Insomuch that the multitude wondered, when they saw the dumb to speak, the maimed to be whole, the lame to walk, and the blind to see: and they glorified the God of Israel.</p>
-<p lang="en" data-v="32">Then Jesus called his disciples unto him, and said, I have compassion on the multitude, because they continue with me now three days, and have nothing to eat: and I will not send them away fasting, lest they faint in the way.</p>
-<p lang="en" data-v="33">And his disciples say unto him, Whence should we have so much bread in the wilderness, as to fill so great a multitude?</p>
-<p lang="en" data-v="34">And Jesus saith unto them, How many loaves have ye? And they said, Seven, and a few little fishes.</p>
-<p lang="en" data-v="35">And he commanded the multitude to sit down on the ground.</p>
-<p lang="en" data-v="36">And he took the seven loaves and the fishes, and gave thanks, and brake them, and gave to his disciples, and the disciples to the multitude.</p>
-<p lang="en" data-v="37">And they did all eat, and were filled: and they took up of the broken meat that was left seven baskets full.</p>
-<p lang="en" data-v="38">And they that did eat were four thousand men, beside women and children.</p>
-<p lang="en" data-v="39">And he sent away the multitude, and took ship, and came into the coasts of Magdala.</p>
-</div>
-</section>
-<section>
-<h2><a href="../2-koningen-25.html">2 Koningen (4 Koninkrijken) 25</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">And it came to pass in the ninth year of his reign, in the tenth month, that Nabuchodonosor king of Babylon came, and all his host, against Jerusalem; and he encamped against it, and built a mound against it.</p>
-<p lang="en" data-v="2">And the city was besieged until the eleventh year of king Sedekias on the ninth day of the month.</p>
-<p lang="en" data-v="3">And the famine prevailed in the city, and there was no bread for the people of the land.</p>
-<p lang="en" data-v="4">And the city was broken up, and all the men of war went forth by night, by the way of the gate between the walls, this is the gate of the king&#x27;s garden: and the Chaldeans were set against the city round about: and the king went by the way of the plain.</p>
-<p lang="en" data-v="5">And the force of the Chaldeans pursued the king, and overtook him in the plains of Jericho: and all his army was dispersed from about him.</p>
-<p lang="en" data-v="6">And they took the king, and brought him to the king of Babylon to Reblatha; and he gave judgment upon him.</p>
-<p lang="en" data-v="7">And he slew the sons of Sedekias before his eyes, and put out the eyes of Sedekias, and bound him in fetters, and brought him to Babylon.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">And in the fifth month, on the seventh day of the month (this is the nineteenth year of Nabuchodonosor king of Babylon), came Nabuzardan, captain of the guard, who stood before the king of Babylon, to Jerusalem.</p>
-<p lang="en" data-v="9">And he burnt the house of the Lord, and the king&#x27;s house, and all the houses of Jerusalem, even every house did the captain of the guard burn.</p>
-<p lang="en" data-v="10">And the force of the Chaldeans pulled down the wall of Jerusalem round about.</p>
-<p lang="en" data-v="11">And Nabuzardan the captain of the guard removed the rest of the people that were left in the city, and the men who had deserted to the king of Babylon, and the rest of the multitude.</p>
-<p lang="en" data-v="12">But the captain of the guard left of the poor of the land to be vine-dressers and husbandmen.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">And the Chaldeans broke to pieces the brazen pillars that were in the house of the Lord, and the bases, and the brazen sea that was in the house of the Lord, and carried their brass to Babylon.</p>
-<p lang="en" data-v="14">And the caldrons, and the shovels, and the bowls, and the censers, and all the brazen vessels with which they minister, he took.</p>
-<p lang="en" data-v="15">And the captain of the guard took the fire-pans, and the gold and silver bowls.</p>
-<p lang="en" data-v="16">Two pillars, and one sea, and the bases which Solomon made for the house of the Lord: there was no weight of the brass of all the vessels.</p>
-<p lang="en" data-v="17">The height of one pillar was eighteen cubits, and the chapiter upon it was of brass: and the height of the chapiter was three cubits: the border, and the pomegranates on the chapiter round about were all of brass: and so it was with the second pillar with its border.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="18">And the captain of the guard took Saraias the high-priest, and Sophonias the second in order, and the three door-keepers.</p>
-<p lang="en" data-v="19">And they took out of the city one eunuch who was commander of the men of war, and five men that saw the face of the king, that were found in the city, and the secretary of the commander-in-chief, who took account of the people of the land, and sixty men of the people of the land that were found in the city.</p>
-<p lang="en" data-v="20">And Nabuzardan the captain of the guard took them, and brought them to the king of Babylon to Reblatha.</p>
-<p lang="en" data-v="21">And the king of Babylon smote them and slew them at Reblatha in the land of Æmath. So Juda was carried away from his land.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="22">And as for the people that were left in the land of Juda, whom Nabuchodonosor king of Babylon left, even over them he set Godolias son of Achicam son of Saphan.</p>
-<p lang="en" data-v="23">And all the captains of the host, they and their men, heard that the king of Babylon had thus appointed Godolias, and they came to Godolias to Massephath, both Ismael the son of Nathanias, and Jona son of Careth, and Saraias, son of Thanamath the Netophathite, and Jezonias son of a Machathite, they and their men.</p>
-<p lang="en" data-v="24">And Godolias swore to them and their men, and said to them, Fear not the incursion of the Chaldeans; dwell in the land, and serve the king of Babylon, and it shall be well with you.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="25">And it came to pass in the seventh month that Ismael son of Nathanias son of Helisama, of the seed royal, came, and ten men with him, and he smote Godolias, that he died, him and the Jews and the Chaldeans that were with him in Massepha.</p>
-<p lang="en" data-v="26">And all the people, great and small rose up, they and the captains of the forces, and went into Egypt; because they were afraid of the Chaldeans.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="27">And it came to pass in the thirty-seventh year of the carrying away of Joachim king of Juda, in the twelfth month, on the twenty-seventh day of the month, that Evialmarodec king of Babylon in the first year of his reign lifted up the head of Joachim king of Juda, and brought him out of his prison-house.</p>
-<p lang="en" data-v="28">And he spoke kindly to him, and set his throne above the thrones of the kings that were with him in Babylon;</p>
-<p lang="en" data-v="29">and changed his prison garments: and he ate bread continually before him all the days of his life.</p>
-<p lang="en" data-v="30">And his portion, a continual portion, was given him out of the house of the king, a daily rate for every day all the days of his life.</p>
-</div>
-</section>
-<section>
-<h2><a href="../obadja-1.html">Abdióu</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">The vision of Obdias. Thus saith the Lord God to Idumea; I have heard a report from the Lord, and he has sent forth a message to the nations.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Arise ye, and let us rise up against her to war.</p>
-<p lang="en" data-v="3">Behold, I have made thee small among the Gentiles: thou art greatly dishonoured. The pride of thine heart has elated thee, dwelling as thou dost in the holes of the rocks, as one that exalts his habitation, saying in his heart, Who will bring me down to the ground?</p>
-<p lang="en" data-v="4">If thou shouldest mount up as the eagle, and if thou shouldest make thy nest among the stars, thence will I bring thee down, saith the Lord.</p>
-<p lang="en" data-v="5">If thieves came in to thee, or robbers by night, where wouldest thou have been cast away? would they not have stolen just enough for themselves? and if grape-gatherers went in to thee, would they not leave a gleaning?</p>
-</div>
-<div class="al">
-<p lang="en" data-v="6">How has Esau been searched out, and how have his hidden things been detected?</p>
-<p lang="en" data-v="7">They sent thee to thy coasts: all the men of thy covenant have withstood thee; thine allies have prevailed against thee, they have set snares under thee: they have no understanding.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">In that day, saith the Lord, I will destroy the wise men out of Idumea, and understanding out of the mount of Esau.</p>
-<p lang="en" data-v="9">And thy warriors from Thæman shall be dismayed, to the end that man may be cut off from the mount of Esau.</p>
-<p lang="en" data-v="10">Because of the slaughter and the sin committed against thy brother Jacob, shame shall cover thee, and thou shalt be cut off for ever.</p>
-<p lang="en" data-v="11">From the day that thou stoodest in opposition to him, in the days when foreigners were taking captive his forces, and strangers entered into his gates, and cast lots on Jerusalem, thou also wast as one of them.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="12">And thou shouldest not have looked on the day of thy brother in the day of strangers; nor shouldest thou have rejoiced against the children of Juda in the day of their destruction; neither shouldest thou have boasted in the day of their affliction.</p>
-<p lang="en" data-v="13">Neither shouldest thou have gone into the gates of the people in the day of their troubles; nor yet shouldest thou have looked upon their gathering in the day of their destruction, nor shouldest thou have attacked their host in the day of their perishing.</p>
-<p lang="en" data-v="14">Neither shouldest thou have stood at the opening of their passages, to destroy utterly those of them that were escaping; neither shouldest thou have shut up his fugitives in the day of affliction.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">For the day of the Lord is near upon all the Gentiles: as thou hast done, so shall it be done to thee: thy recompense shall be returned on thine own head.</p>
-<p lang="en" data-v="16">For as thou hast drunk upon my holy mountain, so shall all the nations drink wine; they shall drink, and go down, and be as if they were not.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="17">But on mount Sion there shall be deliverance, and there shall be a sanctuary; and the house of Jacob shall take for an inheritance those that took them for an inheritance.</p>
-<p lang="en" data-v="18">And the house of Jacob shall be fire, and the house of Joseph a flame, and the house of Esau shall be for stubble; and Israel shall flame forth against them, and shall devour them, and there shall not be a corn-field left to the house of Esau; because the Lord has spoken.</p>
-<p lang="en" data-v="19">And they that dwell in the south shall inherit the mount of Esau, and they in the plain the Philistines: and they shall inherit the mount of Ephraim, and the plain of Samaria, and Benjamin, and the land of Galaad.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="20">And this shall be the domain of the captivity of the children of Israel, the land of the Chananites as far as Sarepta; and the captives of Jerusalem shall inherit as far as Ephratha; they shall inherit the cities of the south.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="21">And they that escape shall come up from mount Sion, to take vengeance on the mount of Esau; and the kingdom shall be the Lord&#x27;s.</p>
-</div>
-</section>
-<section>
-<h2><a href="../joel-1.html">Ioél 1</a> <small>(Engels)</small></h2>
-<div class="al">
-<p lang="en" data-v="1">The word of the Lord which came to Joel the son of Bathuel.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="2">Hear these words, ye elders, and hearken all ye that inhabit the land. Have such things happened in your days, or in the days of your fathers?</p>
-<p lang="en" data-v="3">Tell your children concerning them, and let your children tell their children, and their children another generation.</p>
-<p lang="en" data-v="4">The leavings of the caterpillar has the locust eaten, and the leavings of the locust has the palmerworm eaten, and the leavings of the palmerworm has the cankerworm eaten.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="5">Awake, ye drunkards, from your wine, and weep: mourn, all ye that drink wine to drunkenness: for joy and gladness are removed from your mouth.</p>
-<p lang="en" data-v="6">For a strong and innumerable nation is come up against my land, their teeth are lion&#x27;s teeth, and their back teeth those of a lion&#x27;s whelp.</p>
-<p lang="en" data-v="7">He has ruined my vine, and utterly broken my fig-trees: he has utterly searched my vine, and cast it down; he has peeled its branches.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="8">Lament to me more than a virgin girded with sackcloth for the husband of her youth.</p>
-<p lang="en" data-v="9">The meat-offering and drink-offering are removed from the house of the Lord: mourn, ye priests that serve at the altar of the Lord.</p>
-<p lang="en" data-v="10">For the plains languish: let the land mourn, for the corn languishes; the wine is dried up, the oil becomes scarce;</p>
-<p lang="en" data-v="11">the husbandmen are consumed: mourn your property on account of the wheat and barley; for the harvest has perished from off the field.</p>
-<p lang="en" data-v="12">The vine is dried up, and the fig-trees are become few; the pomegranate, and palm-tree, and apple, and all the trees of the field are dried up: for the sons of men have abolished joy.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="13">Gird yourselves with sackcloth, and lament, ye priests: mourn, ye that serve at the altar: go in, sleep in sackcloths, ye that minister to God: for the meat-offering and drink-offering are withheld from the house of your God.</p>
-</div>
-<div class="al">
-<p lang="en" data-v="14">Sanctify a fast, proclaim a solemn service, gather the elders and all the inhabitants of the land into the house of your God, and cry earnestly to the Lord,</p>
-</div>
-<div class="al">
-<p lang="en" data-v="15">Alas, alas, alas for the day! for the day of the Lord is nigh, and it will come as trouble upon trouble.</p>
-<p lang="en" data-v="16">Your meat has been destroyed before your eyes, joy and gladness from out of the house of your God.</p>
-<p lang="en" data-v="17">The heifers have started at their mangers, the treasures are abolished, the wine-presses are broken down; for the corn is withered.</p>
-<p lang="en" data-v="18">What shall we store up for ourselves? the herds of cattle have mourned, because they had no pasture; and the flocks of sheep have been utterly destroyed.</p>
-<p lang="en" data-v="19">To thee, O Lord, will I cry: for fire has devoured the fair places of the wilderness, and a flame has burnt up all the trees of the field.</p>
-<p lang="en" data-v="20">And the cattle of the field have looked up to thee: for the fountains of waters have been dried up, and fire has devoured the fair places of the wilderness.</p>
-</div>
-</section>
-<h2>Daarna zingen</h2>
-<ul>
+<nav class="taalknop" aria-label="Taal"><a href="dag-200.html" hreflang="nl" lang="nl" class="on" aria-current="true">NL</a><a href="../../en/bible/plan/day-200.html" hreflang="en" lang="en">EN</a></nav><script>try{localStorage.setItem('bg_taal',"nl")}catch(e){}</script>
+<div class="wrap lz">
+<nav class="pnav "><a class="prev" href="dag-199.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-201.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav><h1 class="ch">Bijbel in een jaar, dag 200</h1><p class="pl-eenv"><a class="lzbtn" href="dag-200-eenvoudig.html">Eenvoudige weergave</a> <span>Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.</span></p><div class="lzbar" id="lzbar">
+<div class="lzg lztaal"><select id="lzT1" aria-label="Taal van de tekst" data-i-aria="textlang"></select>
+<label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
+<button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
+<div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></summary><div class="instel-in">
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+</div></details></div>
+</div><div class="plandag" id="plan" data-chs="[[&quot;matteus-15&quot;, &quot;Matthaíos 15&quot;], [&quot;2-koningen-25&quot;, &quot;2 Koningen (4 Koninkrijken) 25&quot;], [&quot;obadja-1&quot;, &quot;Abdióu&quot;], [&quot;joel-1&quot;, &quot;Ioél 1&quot;]]"></div><div class="plzangblok"><h2>Daarna zingen</h2>
+<ul class="plzang">
 <li><a href="../../oden/zaligsprekingen.html">Zaligsprekingen (Matthaíos 5:3–12)</a></li>
 <li><a href="../../psalmen/psalm18.html">Psalm 18</a></li>
 </ul>
-</main>
-<script>(function(){var b=document.getElementById('wv'),h=document.documentElement;function z(){b.textContent=h.classList.contains('lees')?b.dataset.b:b.dataset.a}z();b.onclick=function(){var a=h.classList.toggle('lees');try{localStorage.setItem('bg_plan_lees',a?'1':'0')}catch(e){}z()}})()</script>
+</div><nav class="pnav bottom"><a class="prev" href="dag-199.html" title="Vorige dag" aria-label="Vorige dag">‹</a><a class="home" href="../index.html">Bijbel</a><a class="next" href="dag-201.html" title="Volgende dag" aria-label="Volgende dag">›</a></nav>
+<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script src="../lezer.js"></script>
 </body>
 </html>
