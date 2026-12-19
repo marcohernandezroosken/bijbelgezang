@@ -315,7 +315,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   elke pagina (`pp.taal_knop`, CSS `TAAL_CSS` in THEMA_CSS) naar dezelfde pagina in de andere taal; zet ook `bg_taal`.
 - **Brenton zingen**: `tools/brenton_psalmen.py` maakt bronnen/en/psalm<N>.txt (alle 151) uit bronnen/engels/lxx/psalmen.txt:
   opschrift -> psalmtitle, "Pause." -> `~ Pause`, vers in twee halfregels bij het sterkste leesteken (buiging † bij >16
-  lettergrepen, >12 bij een ; of :; een vers vanaf 30 lettergrepen met drie sterke leestekens = twee paren mediatie + slot; Marco 19 dec., Song of Love), toon = die van de Nederlandse bron (zonder -nl) of standaardtonen.md, doxologie Openb. 5:13 KJV, pointering met
+  lettergrepen, >12 bij een ; of :; een vers vanaf 30 lettergrepen met drie sterke leestekens = twee paren mediatie + slot; Marco 19 dec., Song of Love); elk vers een EVEN aantal halfregels (anders zingt de rest op de verkeerde helft van de melodie; alleen twee korte verzen na elkaar vormen samen een paar, Magnificat 46/47), te lange stukken ook vóór een buiging opnieuw gedeeld, geen deling vlak na een aanroep ('O Lord,'), Marco 19 dec. avond, Ps 138:1, toon = die van de Nederlandse bron (zonder -nl) of standaardtonen.md, doxologie Openb. 5:13 KJV, pointering met
   palmer.py (`palmer.zet_taal("en")`, lettergrepen/klemtoon uit `tools/engels.py`, cmudict). build.py (`brenton`) roept het aan en
   zet docs/en/psalms/ (Engelse bediening, `vertaal_en`/`UI_EN` in psalmpoint.py). **Marco 16 dec. (avond): de Nederlandse site toont
   alleen Nederlandse inhoud** (geen docs/brenton/, geen tekstkeuze in het zangmenu of op de beginpagina, geen Engelse canticles);

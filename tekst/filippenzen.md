@@ -8,7 +8,7 @@ pointering: palmer
 transpose: G
 
 [6] Hij, Die in de gestaltenis van God zijnde,
-    het niet beschouwd heeft als iets om vast te grijpen, om aan God gelijk te zijn,
+    het niet beschouwd heeft als iets om vast te grijpen, † om aan God gelijk te zijn,
 
 [7] maar Zichzelf heeft ontledigd, † de gestaltenis van een slaaf aannemende,
     gemaakt wordende in de gelijkenis van de mensen,

@@ -7,7 +7,8 @@ toon:          VI
 pointering:    palmer
 transpose:     G
 
-Isa. 61:10 And they shall greatly rejoice in the Lord. Let my soul rejoice in the Lord; †
+Isa. 61:10 And they shall greatly rejoice in the Lord. †
+   Let my soul rejoice in the Lord; †
    for he has clothed me with the robe of salvation, †
    and the garment of |joy:
    he has put a mitre on me as on a bridegroom, †

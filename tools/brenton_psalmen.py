@@ -123,8 +123,10 @@ def splits(words, min_l=3, leesteken=False):
         if acc < min_l or tot - acc < min_l:
             continue
         k = 2.5 * kracht(words[i - 1])
+        if k and kracht(words[i - 1]) < 3 and i >= 2 and words[i - 2].lower() in ("o", "oh"):
+            k *= 0.5                                # na een aanroep ('O Lord,') loopt de zin door (Ps 139:9)
         if not k and words[i].lower() in ("and", "but", "for", "that", "who", "which", "when", "because"):
-            k = 0.8
+            k = 1.2                                 # vóór een voegwoord (Kol. 1:19: 'the Father | that in him')
         if leesteken and kracht(words[i - 1]) < 1.4:
             continue
         c = abs(acc - (tot - acc)) / tot * 6 - k
@@ -139,8 +141,9 @@ FLEX_VOEGW = 20     # zonder leesteken: vóór and/but/for/... vanaf 20 lettergr
 LANG = 30           # een vers vanaf 30 lettergrepen met drie sterke leestekens: vier halfregels (twee paren)
 
 
-def halfregel(words, flex=FLEX):
-    """-> [regels]; een lange halfregel krijgt een buiging: de eerste regel eindigt op ' †'."""
+def stukken(words, flex=FLEX):
+    """Een halfregel in stukken tussen buigingen: elk stuk dat te lang is wordt opnieuw gedeeld, ook het eerste
+    (Kol. 1:16, Marco 19 dec.)."""
     tot = sum(lgr(w) for w in words)
     sterk = any(kracht(w) >= 3 for w in words[:-1])
     if tot > flex or (sterk and tot > FLEX_STERK):
@@ -148,18 +151,53 @@ def halfregel(words, flex=FLEX):
         if i is None and tot > FLEX_VOEGW:
             i = splits(words, 6)
         if i is not None:
-            return [" ".join(words[:i]) + " †"] + halfregel(words[i:], flex)
+            return stukken(words[:i], flex) + stukken(words[i:], flex)
+    return [words]
+
+
+def halfregel(words, flex=FLEX):
+    """-> [regels]; een lange halfregel krijgt een buiging: elke regel behalve de laatste eindigt op ' †'."""
+    st = stukken(words, flex)
     # '|' vóór het laatste woord: gemarkeerd, palmer.py zet de echte pointering
-    return [" ".join(words[:-1] + ["|" + words[-1]])]
+    return [" ".join(p) + " †" for p in st[:-1]] + [" ".join(st[-1][:-1] + ["|" + st[-1][-1]])]
 
 
-def vers(t, eerste=False):
+def _halfregels(a, b):
+    return sum(1 for r in a + (b or []) if not r.endswith("†"))
+
+
+_OPEN = False       # het vorige vers was één halfregel en wacht op het volgende (Magnificat 46/47)
+
+
+def vers(t, eerste=False, volgende=None):
+    """-> (regels, regels of None). Elk vers krijgt een even aantal halfregels (mediatie + slot), anders zingt de
+    rest van het gezang op de verkeerde helft van de melodie (Marco 19 dec., Ps 138:1). Alleen twee korte verzen
+    na elkaar mogen samen één paar vormen. volgende = de tekst van het volgende vers (of None)."""
+    global _OPEN
+    if eerste:
+        _OPEN = False
+    a, b = _vers(t, eerste)
+    if _halfregels(a, b) % 2 == 0:
+        _OPEN = False
+        return a, b
+    if _OPEN:                                       # tweede helft van een paar korte verzen
+        _OPEN = False
+        return a, b
+    if volgende and _halfregels(*_vers(volgende)) == 1:
+        _OPEN = True
+        return a, b
+    return _vers(t, eerste, forceer=True)
+
+
+def _vers(t, eerste=False, forceer=False):
     words = t.split()
     if len(words) < 2:
         return [t], None
-    i = splits(words, 9 if eerste else 4)          # vers 1: ruimte voor intonatie + mediatie
+    i = splits(words, 7 if eerste else 4)          # vers 1: ruimte voor intonatie + mediatie (Fil. 2:6: was 9)
+    if i is None and forceer:
+        i = splits(words, 3) or splits(words, 2)
     kort = sum(lgr(w) for w in words) <= 14
-    if kort and (i is None or kracht(words[i - 1]) < 1.4):
+    if kort and not forceer and (i is None or kracht(words[i - 1]) < 1.4):
         return halfregel(words), None               # kort vers zonder leesteken: één halfregel (Magnificat 46/47)
     if i is None:
         i = max(1, len(words) // 2)
@@ -169,6 +207,9 @@ def vers(t, eerste=False):
         for d in (words[:i], words[i:]):
             j = splits(d, 5, True)
             if j is None or kracht(d[j - 1]) < 1.4:
+                break
+            a_, b_ = sum(lgr(w) for w in d[:j]), sum(lgr(w) for w in d[j:])
+            if min(a_, b_) < 0.33 * (a_ + b_) and kracht(d[j - 1]) < 3:   # geen los staartje (Kol. 1:20 'or things in heaven')
                 break
             delen.append((d[:j], d[j:]))
         if len(delen) == 2 and kracht(words[i - 1]) >= 3:
@@ -186,14 +227,16 @@ def maak(n, verzen, mt, toon):
     if titel:
         out.append(f"psalmtitle:    {titel}")
     out += [f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
-    for v, t in verzen:
+    schoon = [re.sub(r"\s*\bPause[.:]\s*", " ", t).strip() for v, t in verzen]
+    for k, (v, t) in enumerate(verzen):
         pause = bool(re.search(r"\bPause[.:]", t))
-        t = re.sub(r"\s*\bPause[.:]\s*", " ", t).strip()
+        t = schoon[k]
         if not t:
             if pause:
                 out.insert(len(out) - 1, "~ Pause")
             continue
-        a, b = vers(t, eerste=not any(re.match(r"^\d+\. ", x) for x in out))
+        volg = next((x for x in schoon[k + 1:] if x), None)
+        a, b = vers(t, eerste=not any(re.match(r"^\d+\. ", x) for x in out), volgende=volg)
         regels = a + (b or [])
         if not v.isdigit() and out and out[-1] == "":     # onderverzen (115:4a): in hetzelfde vers
             out.pop()
@@ -244,8 +287,8 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
         out.append(f"psalmtitle:    {titel}")
     out += [f"heading:       {plaats}", f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
     eerste = True
-    for v, t in verzen:
-        a, b = vers(t, eerste=eerste)
+    for k, (v, t) in enumerate(verzen):
+        a, b = vers(t, eerste=eerste, volgende=verzen[k + 1][1] if k + 1 < len(verzen) else None)
         eerste = False
         regels = a + (b or [])
         out.append(f"{v}. " + regels[0])
@@ -314,13 +357,14 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     out += [f"heading:       {plaats}"]
     out += ([f"toon:          {toon}", "pointering:    palmer"] if toon else []) + ["transpose:     G", ""]
     eerste = True
-    for v, t, voor, na in verzen:
+    for k, (v, t, voor, na) in enumerate(verzen):
         if not t:                                   # alleen verhaal: rubriek met het versnummer
             out += [f"~ {v} {voor}", ""]
             continue
         if voor:
             out.append(f"~ {voor}")
-        a, b = vers(t, eerste=eerste)
+        volg = next((x[1] for x in verzen[k + 1:] if x[1]), None)
+        a, b = vers(t, eerste=eerste, volgende=volg)
         eerste = False
         regels = a + (b or [])
         if not toon:
