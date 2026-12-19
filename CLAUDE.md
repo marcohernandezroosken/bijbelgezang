@@ -343,7 +343,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel, NL en EN (`JAARPLAN_AAN` in lezer.py), met ‹ › per dag, de lezingen,
   de twee gezangen en een link naar de dagpagina. **Kaartje Vandaag** (Marco 19 dec. avond): `tools/vandaag.js` (-> docs/lezer/vandaag.js,
   `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's van Psalmboek en Bijbel, NL en EN; kort: lezingen, gezangen,
-  knop naar de dagpagina. Drie vormen (`KAART` 1 kaartje, 2 smalle balk, 3 datumblok; `?kaart=N` om te vergelijken); Marco kiest nog
+  knop naar de dagpagina. Elk hoofdstuk en gezang een eigen rij, ochtend (NT + canticle, zon) en avond (OT + psalm, maan) apart, knop "Alles achter elkaar lezen" (Marco 19 dec.). Drie vormen (`KAART` 1 twee vakken, 2 tijdlijn, 3 lijst; `?kaart=N` om te vergelijken); Marco kiest nog
   (artifact "Kaartje Vandaag: drie vormen"), voorlopig 1. **Dagpagina** (Marco 19 dec., `leesplan` in lezer.py): docs/lezer/plan/dag-<n>.html
   (EN docs/en/bible/plan/day-<n>.html) = gewone weergave zoals een Bijbelhoofdstuk (taalkeuze, Parallel, versnummers, alinea's); lezer.js
   (`laadPlan`) haalt de hoofdstukken op uit de hoofdstukpagina's. Knop "Eenvoudige weergave" -> dag-<n>-eenvoudig.html (EN -simple), met
