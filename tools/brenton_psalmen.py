@@ -364,8 +364,19 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     import cantica
     verzen, titel = [], ""          # (label, gezongen tekst, rubriek ervoor, rubriek erna)
     handplan = {}                   # index in verzen -> regels met de hand (cantica.INDELING)
+    koppen, wacht = {}, None        # index in verzen -> kop boven een stuk uit een ander hoofdstuk (Marco 19 dec.)
+    hfdst = []                      # [(boek, h), [ranges]] in volgorde
+    for r in ranges:
+        if hfdst and hfdst[-1][0] == (r[1], r[2]):
+            hfdst[-1][1].append(r)
+        else:
+            hfdst.append(((r[1], r[2]), [r]))
+    kop_van = {}
+    if len(hfdst) > 1:
+        for (boek, h), rs in hfdst:
+            kop_van[(boek, h, rs[0][3])] = cantica.plaats(rs, cantica.NAMEN_EN)
     for deel, boek, h, v1, v2 in ranges:
-        eerste_stuk = True
+        wacht = kop_van.get((boek, h, v1), wacht)
         for line in open(os.path.join(ROOT, "bronnen", "engels", deel, boek + ".txt"), encoding="utf-8"):
             if "\t" not in line:
                 continue
@@ -373,9 +384,6 @@ def maak_cant(slug, naam, ranges, plaats, toon):
             c, v = ref.split(":")
             if int(c) == h and v.isdigit() and v1 <= int(v) <= v2:
                 lab = v
-                if len(ranges) > 1 and eerste_stuk:
-                    lab = f"{AFK.get(boek, boek[:3].title() + '.')} {h}:{v}"
-                eerste_stuk = False
                 t, voor, na = t.strip(), "", ""
                 if (boek, ref) in cantica.AANHANGEN:
                     l, tt, vv, nn = verzen[-1]
@@ -400,6 +408,8 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                     ind = cantica.INDELING[(boek, ref)]
                     assert " ".join(ind.replace(" / ", " ").replace(" † ", " ").split()) == " ".join(t.split()), (boek, ref)
                     handplan[len(verzen)] = hand(ind)
+                if wacht:
+                    koppen[len(verzen)], wacht = wacht, None
                 verzen.append((lab, t, voor, na))
     # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
     lab0, t0, voor0, na0 = verzen[0]
@@ -422,6 +432,8 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     nt = all(r[0] == "nt" for r in ranges)
     plan, nr = verdeel([verzen[k][1] for k in gez], {i: handplan[k] for i, k in enumerate(gez) if k in handplan}, nt), 0
     for k, (v, t, voor, na) in enumerate(verzen):
+        if k in koppen:
+            out.append(f"§ {koppen[k]}")
         if not t:                                   # alleen verhaal: rubriek met het versnummer
             out += [f"~ {v} {voor}", ""]
             continue

@@ -472,6 +472,13 @@ def apply_mode(meta, src):
         meta["subtitle"] = f"Toon {name.removesuffix('-nk').removesuffix('-nl')}"         # Palmers andere keuzes niet tonen (Marco, 6 dec.)
 
 
+def rubriek_html(rb, extra=""):
+    """Een rubriek (cursief, niet gezongen) of, met '§ ', een kop boven een stuk uit een ander hoofdstuk."""
+    if rb.startswith("§ "):
+        return f'<p class="perikoop">{esc(rb[2:])}</p>'
+    return f'<p class="rubric{extra}">{esc(rb)}</p>'
+
+
 def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
             "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no", "pointering": "",
@@ -487,11 +494,14 @@ def parse_file(path):
     for ln, line in enumerate(raw, 1):
         if not line.strip() or line.lstrip().startswith("#"):
             continue
-        if line.lstrip().startswith("~"):              # rubric after the verse above
+        if line.lstrip()[:1] in "~§":                  # rubric after the verse above; '§' = kop boven een stuk
+            rb = line.strip()[1:].strip()
+            if line.lstrip().startswith("§"):
+                rb = "§ " + rb                         # kop met de verzen van het stuk (Marco 19 dec.)
             if verses:
-                verses[-1].setdefault("rubrics", []).append(line.strip()[1:].strip())
+                verses[-1].setdefault("rubrics", []).append(rb)
             else:                                      # before verse 1 (e.g. '1 Alf')
-                meta.setdefault("lead_rubrics", []).append(line.strip()[1:].strip())
+                meta.setdefault("lead_rubrics", []).append(rb)
             continue
         m = key_re.match(line.strip())
         if m and not verses:
@@ -1727,6 +1737,8 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .half[class*=" ind"]>.vnum{position:absolute;transform:translateX(calc(-100% - .35em))}
 .rubric{font-style:italic;color:var(--accent);margin:-.3em 0 __VGAP__em 0;font-size:.95em;text-align:left}   /* altijd links (Marco 19 dec.) */
 .rubric.lead{margin:0 0 .5em}
+.perikoop{font-variant:small-caps;letter-spacing:.03em;color:var(--accent);font-size:.95em;margin:1.1em 0 .35em;text-align:left}
+.perikoop:first-of-type{margin-top:.2em}
 .w{white-space:nowrap}
 .s{position:relative;display:inline-block;line-height:1}
 .s svg{position:absolute;left:50%;overflow:visible;fill:var(--note);pointer-events:none}
@@ -2812,7 +2824,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
     if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein
         body.append(f'<p class="psalmtitle intext">{esc(meta["psalmtitle"])}</p>')
     for rb in meta.get("lead_rubrics", []):
-        body.append(f'<p class="rubric lead">{esc(rb)}</p>')
+        body.append(rubriek_html(rb, " lead"))
     seq = []
     ctr = [0]
     lay = song_layout(meta, verses, raw=True)          # raw: keep tenor-pitch cadence notes
@@ -2846,7 +2858,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
         for rb in v.get("rubrics", []):
-            body.append(f'<p class="rubric">{esc(rb)}</p>')
+            body.append(rubriek_html(rb))
     script = INSTR_JS + SING_JS % (json.dumps(seq), base_m)
     title = f"{meta['label']} {meta['chapter']}".strip() + (" — Septuagint Bible" if ui == "en" else " — Septuaginta Bijbel")
     rec = ' data-rec="fade"' if st.get("lijn") else ""   # recitatie zonder lijn: variant (fade/stip/stiplicht/vaag)
@@ -2940,7 +2952,7 @@ def render_html(meta, verses, out, size, step_pt, mode, verse_gap_em):
         vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
         for rb in v.get("rubrics", []):
-            body.append(f'<p class="rubric">{esc(rb)}</p>')
+            body.append(rubriek_html(rb))
     title = f"Psalm {meta['chapter']}".strip()
     doc = (f'<!DOCTYPE html>\n<html lang="nl"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'

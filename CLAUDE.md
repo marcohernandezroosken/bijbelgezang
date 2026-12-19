@@ -121,6 +121,7 @@ Header `sleutel: waarde`, dan genummerde verzen. Voorbeeld: `bronnen/psalm11.txt
   wat de mediatie zelf ook deed). Loopt de zang over een versnummer heen (vers begint met een slot,
   of de vorige regel eindigde op een pauze), dan vervalt de witruimte tussen die verzen (`verse join`).
 - `~ Diapsalma` = rubriek (cursief na het vers erboven, niet gezongen).
+- `§ Romans 6:9–11` = kop boven een stuk (`.perikoop`, klein kapitaal, rood); tools/brenton_psalmen.py zet die bij een canticle uit meer hoofdstukken bij elke hoofdstukwissel, de verzen houden dan alleen hun nummer (Marco 19 dec.).
 - Staff/formule bovenaan komt uit `mediation:`/`ending:` in de header als die er staan.
 
 ## Psalm 1–10 (uit LaTeX)
