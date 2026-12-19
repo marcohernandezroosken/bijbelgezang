@@ -1810,7 +1810,10 @@ def syllable_beats(sub, base=0.55):
     get a little more time than a light, open syllable such as 'de' or 'na'."""
     low = sub.lower()
     cons = sum(1 for ch in low if ch.isalpha() and ch not in SYL_VOWELS)
-    return base + min(0.45, 0.09 * max(0, cons - 1))
+    # Marco 19 dec.: subtieler (was 0,09 per medeklinker, max. 0,45); in het Engels zegt de spelling weinig
+    # ('first', 'thought'), daar nog minder
+    stap, kap = (0.025, 0.1) if TEKST_TAAL == "en" else (0.05, 0.25)
+    return base + min(kap, stap * max(0, cons - 1))
 
 
 GRIEKS_KLINKER = "aeiouy"
@@ -2060,7 +2063,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                     b = syllable_beats(sub)
                     rol = ""
                     if opstart and opstart[0] == wi and opstart[1] == nsub[0]:
-                        b = max(b * OPSTART, 1.25)
+                        b = max(syllable_beats("", 0.55) * OPSTART, 1.25)   # niet naar het aantal letters (Marco 19 dec.)
                         rol = "o"                     # + 0,5 s in de speler (Marco 19 dec.)
                     nsub[0] += 1
                     toks.append(("r", (add(sub, [tenor_m], b, "syl", 0, rol), sub)))
