@@ -497,8 +497,9 @@ def parse_file(path):
         if m and not verses:
             meta[m.group(1).lower()] = m.group(2).strip()
             continue
-        mnum = num_re.match(line)
-        m = mnum or lab_re.match(line)
+        mlab = lab_re.match(line)                      # eerst een verwijzing ("1 Cor. 5:7"), anders was "1" het vers
+        mnum = None if mlab else num_re.match(line)
+        m = mnum or mlab
         if m:
             # a verse introduced by a reference label (e.g. "Op. 5:13"), such as the
             # doxology / Gloria, gets extra space above it

@@ -8,7 +8,7 @@ pointering:    palmer
 transpose:     G
 
 ~ This is a faithful saying, and worthy of all acceptation, that
-1 Tim. 1:15 Christ Jesus |came |in|to |the =world
+1 Tim. 1:15 Christ Je/sus |came |in|to |the =world
    to save sinners; of whom |I |am |chief.
 
 ~ 16 Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting.
