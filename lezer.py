@@ -589,11 +589,9 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                          f'<span class="cnt">{html.escape(b[3])}</span></summary>'
                          f'<div class="grid">{cells}</div></details>')
         secties.append(f'<h2 data-en="{kop_en}">{kop}</h2>' + ''.join(items))
-    uitleg_nl = ('Lees de Bijbel in het Nederlands, het Grieks of het Engels, één tekst of twee onder elkaar (Parallel). '
-                 'In de instellingen kunt u de Griekse woorden aanwijzen die een '
-                 'ingang in de concordantie hebben.')
-    uitleg_en = ('Read the Bible in Greek or English, one text or two together (Parallel). '
-                 'In the settings you can mark the Greek words that have an entry in the concordance.')
+    # Marco 19 dec.: deze zin als kopregel
+    uitleg_nl = 'Lees de Septuaginta Bijbel in het Nederlands, Grieks of Engels.'
+    uitleg_en = 'Read the Septuagint Bible in English, Greek or Dutch.'
     alleen = ('<label class="alleen-knop"><input type="checkbox" id="alleenNl" checked> Alleen hoofdstukken met '
               'Nederlandse vertaling</label>' if nl_site else '')
     nav_site = (f'<a href="{root}index.html">Psalmboek</a><a href="index.html" class="on" aria-current="page">Bijbel</a>'
@@ -603,8 +601,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                  if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enóch: {BRON_EN["overig"]} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
-{f'<div id="vandaag"></div><script src="{base}vandaag.js" data-root="{root}" data-site="{site}"></script>' if JAARPLAN_AAN else ''}
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}</p>
+{f'<div id="vandaag"></div><script src="{base}vandaag.js" data-root="{root}" data-site="{site}"></script>' if JAARPLAN_AAN else ''}
 <div class="filter"><input id="q" type="search" placeholder="Zoek een boek…" aria-label="Zoek een boek" data-i-ph="findbook">{alleen}</div>
 <div id="boeken">{''.join(secties)}</div>
 <p class="empty" id="none" hidden>—</p>
