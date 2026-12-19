@@ -1725,7 +1725,7 @@ body{margin:0;background:var(--paper);color:var(--ink);
 .half.ind1{padding-left:2.2em}.half.ind2{padding-left:4.4em}.half.ind3{padding-left:6.6em}
 .verse.join{margin-top:-__VGAP__em}
 .half[class*=" ind"]>.vnum{position:absolute;transform:translateX(calc(-100% - .35em))}
-.rubric{font-style:italic;color:var(--accent);margin:-.3em 0 __VGAP__em 2.2em;font-size:.95em}
+.rubric{font-style:italic;color:var(--accent);margin:-.3em 0 __VGAP__em 0;font-size:.95em;text-align:left}   /* altijd links (Marco 19 dec.) */
 .rubric.lead{margin:0 0 .5em}
 .w{white-space:nowrap}
 .s{position:relative;display:inline-block;line-height:1}

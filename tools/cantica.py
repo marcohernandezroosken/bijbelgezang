@@ -100,8 +100,17 @@ TONEN = {
 # WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
 WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
-            ("openbaring", "19:4"): "*"}
+            ("openbaring", "19:4"): "*", ("1-timoteus", "1:16"): "*"}   # 1 Tim. 1:16 niet tonen (Marco 19 dec.)
 AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
+
+# Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timótheos): (boek, "h:v") -> de gezongen tekst met
+# " / " tussen de halfregels en " † " bij een buiging. Zonder de tekens moet de tekst gelijk zijn aan de bron.
+INDELING = {
+    ("1-timoteus", "1:17"): "Now unto the King eternal, immortal, invisible, † the only wise God, / "
+                            "be honour and glory for ever and ever. Amen.",
+    ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "
+                            "preached unto the Gentiles, / believed on in the world, / received up into glory.",
+}
 
 # de bestaande oden in de NT-cyclus (Nederlandse pagina in docs/oden/, Engelse in docs/en/psalms/)
 BESTAAND = {
@@ -127,7 +136,6 @@ ALLE = NT + OT
 VERTELLING = {
     ("1-korintiers", "5:7"): ("Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even", ""),
     ("1-timoteus", "1:15"): ("This is a faithful saying, and worthy of all acceptation, that", ""),
-    ("1-timoteus", "1:16"): ("*", ""),
     ("1-timoteus", "3:16"): ("And without controversy great is the mystery of godliness:", ""),
     ("1-timoteus", "6:15"): ("Which in his times he shall shew,", ""),
     ("2-timoteus", "2:11"): ("It is a faithful saying:", ""),

@@ -188,26 +188,39 @@ def drie(t):
     return halfregel(words[:i]) + halfregel(words[i:j]) + halfregel(words[j:]), None
 
 
-def verdeel(teksten):
+def hand(indeling):
+    """Regelverdeling met de hand (cantica.INDELING): ' / ' = nieuwe halfregel, ' † ' = buiging."""
+    regels = []
+    for h in indeling.split(" / "):
+        st = [d.split() for d in h.split(" † ")]
+        regels += [" ".join(p) + " †" for p in st[:-1]] + [" ".join(st[-1][:-1] + ["|" + st[-1][-1]])]
+    return regels, None
+
+
+def verdeel(teksten, vast_plan=None, nt=False):
     """-> [(regels, regels of None)] per vers. Elk vers krijgt een even aantal halfregels (mediatie + slot), anders
     zingt de rest van het gezang op de verkeerde helft van de melodie (Marco 19 dec., Ps 138:1). Een kort vers van
     één halfregel vormt een paar met een ander kort vers ernaast (Magnificat 46/47), of met een buurvers dat drie
     delen heeft (Marco 19 dec., Joh. 1:1-2: twee keer de melodie); anders wordt het zelf in tweeën gedeeld."""
-    plan = [_vers(t, eerste=(k == 0)) for k, t in enumerate(teksten)]
+    vast_plan = vast_plan or {}
+    plan = [vast_plan.get(k) or _vers(t, eerste=(k == 0), nt=nt) for k, t in enumerate(teksten)]
     tel = [_halfregels(*x) for x in plan]
-    vast = [False] * len(plan)                      # al aan een paar besteed
+    vast = [k in vast_plan for k in range(len(plan))]   # al aan een paar besteed (of met de hand verdeeld)
     k = 0
     while k < len(plan):
         if tel[k] % 2 == 0:
             k += 1
             continue
-        if k + 1 < len(plan) and tel[k + 1] % 2 == 1:
+        if k + 1 < len(plan) and tel[k + 1] % 2 == 1 and not (vast[k] and vast[k + 1]):
             vast[k] = vast[k + 1] = True
             k += 2
             continue
         stap = 1
+        if vast[k]:                                 # met de hand verdeeld en oneven: het buurvers past zich aan
+            k += 1
+            continue
         if splits(teksten[k].split(), 4, True) is not None:   # het vers heeft zelf een leesteken om te delen
-            plan[k] = _vers(teksten[k], k == 0, forceer=True)
+            plan[k] = _vers(teksten[k], k == 0, forceer=True, nt=nt)
             tel[k] = _halfregels(*plan[k])
             k += 1
             continue
@@ -220,13 +233,16 @@ def verdeel(teksten):
                     stap = 2 if n > k else 1
                     break
         else:
-            plan[k] = _vers(teksten[k], k == 0, forceer=True)
+            plan[k] = _vers(teksten[k], k == 0, forceer=True, nt=nt)
             tel[k] = _halfregels(*plan[k])
         k += stap
     return plan
 
 
-def _vers(t, eerste=False, forceer=False):
+LANG_NT = 24        # NT-canticles (Marco 19 dec.): een vers met vier delen mag over twee melodieën, ook bij komma's
+
+
+def _vers(t, eerste=False, forceer=False, nt=False):
     words = t.split()
     if len(words) < 2:
         return [t], None
@@ -239,7 +255,7 @@ def _vers(t, eerste=False, forceer=False):
     if i is None:
         i = max(1, len(words) // 2)
     tot = sum(lgr(w) for w in words)
-    if tot >= LANG and not eerste:                  # 1 Kor. 13:8 en 12: twee paren mediatie + slot
+    if tot >= (LANG_NT if nt else LANG) and not eerste:   # 1 Kor. 13:8 en 12: twee paren mediatie + slot
         delen = []
         for d in (words[:i], words[i:]):
             j = splits(d, 5, True)
@@ -249,7 +265,7 @@ def _vers(t, eerste=False, forceer=False):
             if min(a_, b_) < 0.33 * (a_ + b_) and kracht(d[j - 1]) < 3:   # geen los staartje (Kol. 1:20 'or things in heaven')
                 break
             delen.append((d[:j], d[j:]))
-        if len(delen) == 2 and kracht(words[i - 1]) >= 3:
+        if len(delen) == 2 and kracht(words[i - 1]) >= (1.4 if nt else 3):
             return sum((halfregel(a) + halfregel(b) for a, b in delen), []), None
     return halfregel(words[:i]), halfregel(words[i:])
 
@@ -325,7 +341,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
         out.append(f"psalmtitle:    {titel}")
     out += [f"heading:       {plaats}", f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
     eerste = True
-    plan = verdeel([t for v, t in verzen])
+    plan = verdeel([t for v, t in verzen], nt=(deel == "nt"))
     for k, (v, t) in enumerate(verzen):
         a, b = plan[k]
         eerste = False
@@ -347,6 +363,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     Verhalende woorden (cantica.VERTELLING) worden een rubriek: cursief, niet gezongen."""
     import cantica
     verzen, titel = [], ""          # (label, gezongen tekst, rubriek ervoor, rubriek erna)
+    handplan = {}                   # index in verzen -> regels met de hand (cantica.INDELING)
     for deel, boek, h, v1, v2 in ranges:
         eerste_stuk = True
         for line in open(os.path.join(ROOT, "bronnen", "engels", deel, boek + ".txt"), encoding="utf-8"):
@@ -378,7 +395,12 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if eind:
                     assert t.endswith(eind), (boek, ref, eind)
                     na, t = eind, t[:-len(eind)].strip()
-                verzen.append((lab, t[:1].upper() + t[1:], voor, na))
+                t = t[:1].upper() + t[1:]
+                if (boek, ref) in cantica.INDELING:
+                    ind = cantica.INDELING[(boek, ref)]
+                    assert " ".join(ind.replace(" / ", " ").replace(" † ", " ").split()) == " ".join(t.split()), (boek, ref)
+                    handplan[len(verzen)] = hand(ind)
+                verzen.append((lab, t, voor, na))
     # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
     lab0, t0, voor0, na0 = verzen[0]
     if not voor0:
@@ -396,7 +418,9 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     out += [f"heading:       {plaats}"]
     out += ([f"toon:          {toon}", "pointering:    palmer"] if toon else []) + ["transpose:     G", ""]
     eerste = True
-    plan, nr = verdeel([x[1] for x in verzen if x[1]]), 0
+    gez = [k for k, x in enumerate(verzen) if x[1]]
+    nt = all(r[0] == "nt" for r in ranges)
+    plan, nr = verdeel([verzen[k][1] for k in gez], {i: handplan[k] for i, k in enumerate(gez) if k in handplan}, nt), 0
     for k, (v, t, voor, na) in enumerate(verzen):
         if not t:                                   # alleen verhaal: rubriek met het versnummer
             out += [f"~ {v} {voor}", ""]
