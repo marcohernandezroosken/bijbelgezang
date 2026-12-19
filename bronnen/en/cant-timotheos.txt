@@ -3,45 +3,47 @@
 label:         Confessions from Timótheos
 chapter:       
 heading:       1 Timótheos 1:15–17; 2:5–6; 3:16; 6:15–16; 2 Timótheos 2:11–13
+toon:          III.5
+pointering:    palmer
 transpose:     G
 
 ~ This is a faithful saying, and worthy of all acceptation, that
-1 Tim. 1:15 Christ Jesus came into the world to
-   save sinners; of whom I am chief.
+1 Tim. 1:15 Christ Jesus |came |in|to |the =world =to
+   save sinners; of whom |I |am |chief.
 
 ~ 16 Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting.
 
-17. Now unto the King eternal, immortal, invisible,
-   the only wise God, be honour and glory for ever and ever. Amen.
+17. Now unto the King eternal, immortal, in|vi|si|ble,
+   the only wise God, be honour and glory for ever and |e|ver. |A=men.
 
-1 Tim. 2:5 For there is one God,
-   and one mediator between God and men, the man Christ Jesus;
+1 Tim. 2:5 For |there |is |one |God,
+   and one mediator between God and men, the man |Christ |Je|sus;
 
-6. Who gave himself a ransom for all,
-   to be testified in due time.
+6. Who gave himself a |ran|som |for |all,
+   to be testified |in |due |time.
 
 ~ And without controversy great is the mystery of godliness:
-1 Tim. 3:16 God was manifest in the flesh, justified in the Spirit, seen of angels,
-   preached unto the Gentiles, believed on in the world, received up into glory.
+1 Tim. 3:16 God was manifest in the flesh, justified in the Spirit, |seen |of |an|gels,
+   preached unto the Gentiles, believed on in the world, received |up |in|to =glo=ry.
 
 ~ Which in his times he shall shew,
-1 Tim. 6:15 Who is the blessed and only Potentate,
-   the King of kings, and Lord of lords;
+1 Tim. 6:15 Who is the blessed and |on|ly |Po|ten=tate,
+   the King of kings, and |Lord |of |lords;
 
-16. Who only hath immortality, dwelling in the light which no man can approach unto;
-   whom no man hath seen, nor can see: to whom be honour and power everlasting. Amen.
+16. Who only hath immortality, dwelling in the light which no man |can |ap|proach |un=to;
+   whom no man hath seen, nor can see: to whom be honour and power ever|last|ing. |A=men.
 
 ~ It is a faithful saying:
-2 Tim. 2:11 For if we be dead with him,
-   we shall also live with him:
+2 Tim. 2:11 For if we |be |dead |with |him,
+   we shall also |live |with |him:
 
-12. If we suffer, we shall also reign with him:
-   if we deny him, he also will deny us:
+12. If we suffer, we shall |al|so |reign |with =him:
+   if we deny him, he also |will |de|ny =us:
 
-13. If we believe not, yet he abideth faithful:
-   he cannot deny himself.
+13. If we believe not, yet he |a|bi|deth |faith=ful:
+   he cannot de|ny |him|self.
 
-Rev. 5:13 Blessing, and honour, and glory, and power,
-   be unto him that sitteth upon the throne,
-   and unto the Lamb
-   for ever and ever. Amen.
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the =throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A=men.

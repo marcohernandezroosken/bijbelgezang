@@ -3,95 +3,97 @@
 label:         Song of the three young men
 chapter:       
 heading:       Daniél 3:57–88
+toon:          VIII.6
+pointering:    palmer
 transpose:     G
 
-57. O all ye works of the Lord, bless ye the Lord:
-   praise and exalt him above all for ever.
+57. O all ye works of the Lord, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-58. O ye heavens, bless ye the Lord:
-   praise and exalt him above all for ever.
+58. O ye heavens, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-59. O ye angels of the Lord, bless ye the Lord:
-   praise and exalt him above all for ever.
+59. O ye angels of the Lord, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-60. O all ye waters that be above the heaven, bless ye the Lord:
-   praise and exalt him above all for ever.
+60. O all ye waters that be above the heaven, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-61. O all ye powers of the Lord, bless ye the Lord:
-   praise and exalt him above all for ever.
+61. O all ye powers of the Lord, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-62. O ye sun and moon, bless ye the Lord:
-   praise and exalt him above all for ever.
+62. O ye sun and moon, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-63. O ye stars of heaven, bless ye the Lord:
-   praise and exalt him above all for ever.
+63. O ye stars of heaven, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-64. O every shower and dew, bless ye the Lord:
-   praise and exalt him above all for ever.
+64. O every shower and dew, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-65. O all ye winds, bless ye the Lord:
-   praise and exalt him above all for ever.
+65. O all ye winds, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-66. O ye fire and heat, bless ye the Lord:
-   praise and exalt him above all for ever.
+66. O ye fire and heat, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-71. O ye nights and days, bless ye the Lord:
-   praise and exalt him above all for ever.
+71. O ye nights and days, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-72. O ye light and darkness, bless ye the Lord:
-   praise and exalt him above all for ever.
+72. O ye light and darkness, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-73. O ye lightnings and clouds, bless ye the Lord:
-   praise and exalt him above all for ever.
+73. O ye lightnings and clouds, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-74. O let the earth bless the Lord:
-   praise and exalt him above all for ever.
+74. O let the earth bless the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-75. O ye mountains and little hills, bless ye the Lord:
-   praise and exalt him above all for ever.
+75. O ye mountains and little hills, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-76. O all ye things that grow on the earth, bless ye the Lord:
-   praise and exalt him above all for ever.
+76. O all ye things that grow on the earth, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-77. O ye seas and rivers, bless ye the Lord:
-   praise and exalt him above all for ever.
+77. O ye seas and rivers, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-78. O ye fountains, bless ye the Lord:
-   praise and exalt him above all for ever.
+78. O ye fountains, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-79. O ye whales, and all that move in the waters, bless ye the Lord:
-   praise and exalt him above all for ever.
+79. O ye whales, and all that move in the waters, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-80. O all ye fowls of the air, bless ye the Lord:
-   praise and exalt him above all for ever.
+80. O all ye fowls of the air, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-81. O all ye beasts and cattle, bless ye the Lord:
-   praise and exalt him above all for ever.
+81. O all ye beasts and cattle, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-82. O ye children of men, bless ye the Lord:
-   praise and exalt him above all for ever.
+82. O ye children of men, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-83. O Israel, bless ye the Lord:
-   praise and exalt him above all for ever.
+83. O Israel, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-84. O ye priests of the Lord, bless ye the Lord:
-   praise and exalt him above all for ever.
+84. O ye priests of the Lord, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-85. O ye servants of the Lord, bless ye the Lord:
-   praise and exalt him above all for ever.
+85. O ye servants of the Lord, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-86. O ye spirits and souls of the righteous, bless ye the Lord:
-   praise and exalt him above all for ever.
+86. O ye spirits and souls of the righteous, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
-87. O ye holy and humble men of heart, bless ye the Lord:
-   praise and exalt him above all for ever.
+87. O ye holy and humble men of heart, bless ye the |Lord:
+   praise and exalt him above |all |for |e|ver.
 
 88. O Ananias, Azarias, and Misael, bless ye the Lord; †
-   praise and exalt him above all for ever:
+   praise and exalt him above all for |e|ver:
    for he hath delivered us from hell, and saved us from the hand of death, and delivered us out of the midst of the furnace and burning flame: †
-   even out of the midst of the fire hath he delivered us.
+   even out of the midst of the fire hath |he |de|li|vered =us.
 
-Rev. 5:13 Blessing, and honour, and glory, and power,
-   be unto him that sitteth upon the throne,
-   and unto the Lamb
-   for ever and ever. Amen.
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

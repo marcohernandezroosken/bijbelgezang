@@ -3,34 +3,36 @@
 label:         Doxologies
 chapter:       
 heading:       Romans 16:25–27; Hebrews 13:20–21; Ióudas 1:24–25
+toon:          VIII.6
+pointering:    palmer
 transpose:     G
 
 Rom. 16:25 Now to him that is of power to stablish you according to my gospel, †
-   and the preaching of Jesus Christ,
+   and the preaching of Jesus |Christ,
    according to the revelation of the mystery, †
-   which was kept secret since the world began,
+   which was kept secret |since |the |world |be=gan,
 
-26. But now is made manifest, and by the scriptures of the prophets,
+26. But now is made manifest, and by the scriptures of the |pro|phets,
    according to the commandment of the everlasting God, †
-   made known to all nations for the obedience of faith:
+   made known to all nations for the o|be|dience |of |faith:
 
-27. To God only wise,
-   be glory through Jesus Christ for ever. Amen.
+27. To God only |wise,
+   be glory through Jesus Christ for |e|ver. |A|men.
 
-Heb. 13:20 Now the God of peace, that brought again from the dead our Lord Jesus,
-   that great shepherd of the sheep, through the blood of the everlasting covenant,
+Heb. 13:20 Now the God of peace, that brought again from the dead our Lord |Je|sus,
+   that great shepherd of the sheep, through the blood of the ever|last|ing |co|ve=nant,
 
 21. Make you perfect in every good work to do his will, †
-   working in you that which is wellpleasing in his sight, through Jesus Christ;
-   to whom be glory for ever and ever. Amen.
+   working in you that which is wellpleasing in his sight, through Jesus |Christ;
+   to whom be glory for ever and |e|ver. |A|men.
 
-Jude. 1:24 Now unto him that is able to keep you from falling,
-   and to present you faultless before the presence of his glory with exceeding joy,
+Jude. 1:24 Now unto him that is able to keep you from |fall|ing,
+   and to present you faultless before the presence of his glory with ex|ceed|ing |joy,
 
-25. To the only wise God our Saviour, be glory and majesty,
-   dominion and power, both now and ever. Amen.
+25. To the only wise God our Saviour, be glory and |ma|jes=ty,
+   dominion and power, both now and |e|ver. |A|men.
 
-Rev. 5:13 Blessing, and honour, and glory, and power,
-   be unto him that sitteth upon the throne,
-   and unto the Lamb
-   for ever and ever. Amen.
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

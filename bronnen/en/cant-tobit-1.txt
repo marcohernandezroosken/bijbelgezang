@@ -4,34 +4,36 @@ label:         Song of Tobít I
 chapter:       
 psalmtitle:    Then Tobit wrote a prayer of rejoicing, and said,
 heading:       Tobít 13:1–8
+toon:          IV.5
+pointering:    palmer
 transpose:     G
 
-1. Blessed be God that liveth for
-   ever, and blessed be his kingdom.
+1. Bless/ed be God |that |li|veth |for
+   ever, and |bless|ed |be |his |king=dom.
 
-2. For he doth scourge, and hath mercy: he leadeth down to hell, and bringeth up again:
-   neither is there any that can avoid his hand.
+2. For he doth scourge, and hath mercy: he leadeth down to hell, and |brin|geth |up |a=gain:
+   neither is there any that |can |a|void |his |hand.
 
-3. Confess him before the Gentiles, ye children of Israel:
-   for he hath scattered us among them.
+3. Confess him before the Gentiles, ye children |of |Is|ra|el:
+   for he hath |scat|tered |us |a|mong =them.
 
-4. There declare his greatness, and extol him before all the living:
-   for he is our Lord, and he is the God our Father for ever.
+4. There declare his greatness, and extol him before |all |the |liv|ing:
+   for he is our Lord, and he is the God our |Fa|ther |for |e|ver.
 
-5. And he will scourge us for our iniquities, and will have mercy again,
-   and will gather us out of all nations, among whom he hath scattered us.
+5. And he will scourge us for our iniquities, and will have |mer|cy |a|gain,
+   and will gather us out of all nations, among whom |he |hath |scat|tered |us.
 
 6. If ye turn to him with your whole heart, and with your whole mind, and deal uprightly before him, then will he turn unto you, and will not hide his face from you. †
    Therefore see what he will do with you, and confess him with your whole mouth, †
-   and praise the Lord of might, and extol the everlasting King.
+   and praise the Lord of might, and extol the ever|last|ing |King.
    In the land of my captivity do I praise him, and declare his might and majesty to a sinful nation. †
    O ye sinners, turn and do justice before him: †
-   who can tell if he will accept you, and have mercy on you?
+   who can tell if he will accept you, and |have |mer|cy |on |you?
 
-7. I will extol my God, and my soul shall praise the King of heaven,
-   and shall rejoice in his greatness.
+7. I will extol my God, and my soul shall praise the |King |of |heav|en,
+   and shall re|joice |in |his |great|ness.
 
-Rev. 5:13 Blessing, and honour, and glory, and power,
-   be unto him that sitteth upon the throne,
-   and unto the Lamb
-   for ever and ever. Amen.
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that |sit|teth |u|pon |the =throne,
+   and |un|to |the |Lamb
+   for ever |and |e|ver. |A|men.

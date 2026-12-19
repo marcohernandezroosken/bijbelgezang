@@ -4,22 +4,24 @@ label:         The Lord's Prayer
 chapter:       
 psalmtitle:    After this manner therefore pray ye:
 heading:       Matthew 6:9–13
+toon:          VI
+pointering:    palmer
 transpose:     G
 
-9. Our Father which art in heaven, Hallowed be thy name.
+9. Our Fa/ther which art in heaven, Hallowed be thy |name.
 
-10. Thy kingdom come.
-   Thy will be done in earth, as it is in heaven.
+10. |Thy |king|dom |come.
+   Thy will be done in earth, as it is in |heav|en.
 
-11. Give us this day our daily bread.
+11. Give us this day |our |dai|ly |bread.
 
-12. And forgive us our debts,
-   as we forgive our debtors.
+12. And forgive us our |debts,
+   as we for|give |our |deb|tors.
 
-13. And lead us not into temptation, but deliver us from evil:
-   For thine is the kingdom, and the power, and the glory, for ever. Amen.
+13. And lead us not into temptation, but deliver us from |e|vil:
+   For thine is the kingdom, and the power, and the glory, for |e|ver. |A|men.
 
-Rev. 5:13 Blessing, and honour, and glory, and power,
-   be unto him that sitteth upon the throne,
-   and unto the Lamb
-   for ever and ever. Amen.
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

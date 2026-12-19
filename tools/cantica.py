@@ -3,8 +3,7 @@ bestonden) en 31 oudtestamentische canticles (Septuaginta-boek Oden + het kathol
 
 Ze staan (voorlopig) alleen in het Engels: KJV voor het NT, Brenton voor het OT, gemaakt door tools/brenton_psalmen.py
 (bronnen/en/<slug>.txt -> docs/en/psalms/ en docs/brenton/). Marco vertaalt ze later zelf.
-Toon: nog niet gekozen (tonen nooit zelf doorvoeren, eerst voorstellen): recto tono tot Marco een toon kiest; een toon
-in TONEN hieronder zet de canticle in die toon.
+Toon: TONEN hieronder (keuze Marco 19 dec. 2026); tonen nooit zelf wijzigen, eerst voorstellen. Zonder toon: recto tono.
 
 Elk item: (slug, Nederlandse naam, Engelse naam, [(deel, boek, hoofdstuk, eerste, laatste), ...])
 Versnummers volgen de bronnen in bronnen/engels/ (Brenton-telling voor de LXX).
@@ -76,8 +75,27 @@ OT = [
     ("cant-manasses", "Gebed van Manassés", "Prayer of Manassés", [("lxx", "gebed-van-manasse", 1, 1, 15)]),
 ]
 
-# toon per canticle zodra Marco er een kiest (bv. "cant-proloog": "VIII.1"); zonder toon: recto tono
-TONEN = {}
+# toon per canticle (keuze Marco 19 dec. 2026: voorstel versie 2, Claude-doc "Voorstel modi voor de nieuwe canticles");
+# zonder toon: recto tono
+TONEN = {
+    # NT-cyclus
+    "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-pascha": "V.1", "cant-liefde": "IV.4",
+    "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-troon": "VIII.5", "cant-overwinning": "I.2",
+    "cant-bruiloft": "VI",
+    # NT buiten de cyclus
+    "cant-proloog": "III.4", "cant-romeinen-8": "V.2", "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
+    "cant-efeziers-2": "IV.1", "cant-titos": "I.5", "cant-hebreeen": "VII.4", "cant-god-is-liefde": "VI",
+    "cant-doxologieen": "VIII.6",
+    # OT
+    "cant-ionas": "I.3", "cant-tobit-1": "IV.5", "cant-tobit-2": "V.1", "cant-esaias-2": "VII.6",
+    "cant-wijngaard": "IV.2", "cant-mouses-zee": "I.1", "cant-esaias-12": "VIII.2", "cant-esaias-26a": "V.2",
+    "cant-esaias-26b": "VI", "cant-esaias-33": "III.2", "cant-ezekias": "II.1", "cant-esaias-40": "VIII.4",
+    "cant-esaias-42": "V.1", "cant-esaias-45": "VII.2", "cant-sion": "VI", "cant-jerusalem": "I.6",
+    "cant-ambakoum": "IV.1", "cant-ioudith": "VII.1", "cant-ieremias-14": "II.2", "cant-herder": "V.2",
+    "cant-mouses-1": "I.8", "cant-mouses-2": "III.3", "cant-nieuw-hart": "VI", "cant-azarias": "II.1",
+    "cant-gezegend": "VII.5", "cant-drie-jongemannen": "VIII.6", "cant-david": "I.4", "cant-anna": "VIII.4",
+    "cant-manasses": "II.1", "cant-sirach": "III.6", "cant-wijsheid": "VIII.5",
+}
 
 # Marco 16 dec.: een los "Amen" komt achter de vorige zangregel; de tekst ertussen vervalt (niet als rubriek).
 # WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.

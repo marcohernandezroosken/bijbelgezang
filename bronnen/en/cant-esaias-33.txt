@@ -3,23 +3,25 @@
 label:         Who shall dwell with the fire
 chapter:       
 heading:       Esaḯas 33:13–16
+toon:          III.2
+pointering:    palmer
 transpose:     G
 
-13. They that are afar off shall hear what I
-   have done; they that draw nigh shall know my strength.
+13. They that are afar off |shall |hear |what |I
+   have done; they that draw nigh |shall |know |my |strength.
 
-14. The sinners in Sion have departed; trembling shall seize the ungodly.
-   Who will tell you that a fire is kindled? Who will tell you of the eternal place?
+14. The sinners in Sion have departed; trembling shall |seize |the |un|god=ly.
+   Who will tell you that a fire is kindled? Who will tell you of the e|ter|nal |place?
 
 15. He that walks in righteousness, speaking rightly, †
-   hating transgression and iniquity, and shaking his hands from gifts,
+   hating transgression and iniquity, and shaking |his |hands |from |gifts,
    stopping his ears that he should not hear the judgment of blood, †
-   shutting his eyes that he should not see injustice;
+   shutting his eyes that he should not |see |in|jus|tice;
 
-16. He shall dwell in a high cave of a strong rock:
-   bread shall be given him, and his water shall be sure.
+16. He shall dwell in a high |cave |of |a |strong =rock:
+   bread shall be given him, and his |wa|ter |shall |be =sure.
 
-Rev. 5:13 Blessing, and honour, and glory, and power,
-   be unto him that sitteth upon the throne,
-   and unto the Lamb
-   for ever and ever. Amen.
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the |throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A|men.
