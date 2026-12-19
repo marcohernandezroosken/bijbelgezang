@@ -770,8 +770,10 @@ def song_layout(meta, verses, raw=False):
                 nxt = "end"
             roles[vi, i] = nxt
     out, level, prev_end, prev_role, prev_line = [], 0, None, None, None
+    song_layout.rollen = []                           # per verse: "med" / "end" per display line (speler)
     for vi, v in enumerate(verses):
         disp, levels, joined = [], [], False
+        song_layout.rollen.append([])
         for i in range(len(v["lines"])):
             role = roles[vi, i]
             for line in source_line_display(meta, v, i, raw):
@@ -784,6 +786,7 @@ def song_layout(meta, verses, raw=False):
                     joined = prev_end is not None or role == prev_role or role == "end"
                 disp.append(line)
                 levels.append(level)
+                song_layout.rollen[-1].append(role)
                 prev_end, prev_role, prev_line = line_end(line), role, line
         if v.get("rubrics"):
             prev_end, prev_role, prev_line = None, None, None  # a rubric breaks the chain
@@ -1958,11 +1961,11 @@ def html_line_sing(words, st, meta, ctr):
     tenor_m = step_to_midi(meta, 0)
     html, entries, last_real = [], [], -1
 
-    def add(text, pitches, beats=1.0, cls="syl", pointed=0):
+    def add(text, pitches, beats=1.0, cls="syl", pointed=0, rol=""):
         nonlocal last_real
         ei = ctr[0]
         ctr[0] += 1
-        entries.append([ei, pitches, beats, pointed])   # pointed: 1 = formulenoot (mediatie/slot)
+        entries.append([ei, pitches, beats, pointed] + ([rol] if rol else []))   # pointed: 1 = formulenoot; rol: o = eerste klemtoon, e = slotnoot
         if pitches is not None:
             last_real = len(entries) - 1
         return f'<span class="{cls}" data-i="{ei}">'
@@ -2048,15 +2051,18 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
                     fresh = False
                 toks.append(("o", add(s, [step_to_midi(meta, t) for t in rn], float(len(rn)),
                                       ("syl acc" if isinstance(s, Acc) else "syl")
-                                      + (" slur" if len(rn) > 1 else ""), 1)
+                                      + (" slur" if len(rn) > 1 else ""), 1,
+                                      "e" if st.get("rol") == "end" else "")
                              + html_syllable(s, rn if isinstance(rn, Dup) else list(rn), st) + "</span>"))
             else:
                 for sub in syllabify(s):
                     b = syllable_beats(sub)
+                    rol = ""
                     if opstart and opstart[0] == wi and opstart[1] == nsub[0]:
                         b = max(b * OPSTART, 1.25)
+                        rol = "o"                     # + 0,5 s in de speler (Marco 19 dec.)
                     nsub[0] += 1
-                    toks.append(("r", (add(sub, [tenor_m], b), sub)))
+                    toks.append(("r", (add(sub, [tenor_m], b, "syl", 0, rol), sub)))
                     fresh = True
     tail = []                                         # a closing * or † stays off the line
     while toks and toks[-1][0] in ("p", " "):
@@ -2532,7 +2538,8 @@ SING_JS = """(function(){
  function tone(t,f,dur,vel){ BG_INSTR.play(ac,INS,t,f,dur,vel,voices); }
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
  function recompute(){ var slot=slotLen(), acc=0, k; cum=[]; durs=[];
-  for(k=0;k<seq.length;k++){ cum.push(acc); durs.push(seq[k][2]*slot); acc+=durs[k]; } total=acc; }
+  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Marco 19 dec.: eerste klemtoon + 0,5 s, slot 10%% sneller
+   cum.push(acc); durs.push(seq[k][2]*slot*(r==="e"?0.9:1)+(r==="o"?0.5:0)); acc+=durs[k]; } total=acc; }
  var nextIdx=0, AHEAD=window.__bgAhead||8, feed=null;                          // seconds of audio scheduled in advance
  var LEG=0.05;                                               // legato: a note overlaps the next a little
  var GAP=0.08;                                               // herhaalde noot: duidelijke onderbreking
@@ -2804,9 +2811,12 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         body.append(f'<p class="rubric lead">{esc(rb)}</p>')
     seq = []
     ctr = [0]
-    for v, (disp, levels, joined) in zip(verses, song_layout(meta, verses, raw=True)):  # raw: keep tenor-pitch cadence notes
+    lay = song_layout(meta, verses, raw=True)          # raw: keep tenor-pitch cadence notes
+    rollen = song_layout.rollen
+    for vi_, (v, (disp, levels, joined)) in enumerate(zip(verses, lay)):
         halves = []
         for k, words in enumerate(disp):
+            st["rol"] = rollen[vi_][k] if meta.get("ending") else None
             cls = "half" + (f" ind{levels[k]}" if levels[k] else "")
             num = f'<span class="vnum">{v["number"]}</span>' if (k == 0 and v["number"]) else ""
             sty = ""
