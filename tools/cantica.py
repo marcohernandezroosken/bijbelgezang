@@ -10,7 +10,7 @@ Versnummers volgen de bronnen in bronnen/engels/ (Brenton-telling voor de LXX).
 """
 
 NT = [
-    ("cant-onzevader", "Het gebed des Heeren", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
+    ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
     ("cant-pascha", "Paaslied (Christus ons Pascha)", "Easter anthem (Christ our passover)",
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
     ("cant-proloog", "Proloog van Ioánnes", "Prologue of Ioánnes", [("nt", "johannes", 1, 1, 14)]),

@@ -42,6 +42,11 @@ transpose: G
 ## 6
 bron: De Liturgie (Onze Vader)
 
+### cant-onzevader | Het gebed van de Heer | Matthaíos 6:9–13
+toon: VI
+pointering: palmer
+transpose: G
+
 [9] Onze Vader die in de hemelen is,
     laat Uw Naam geheiligd worden.
 [10] Laat Uw koninkrijk komen;
@@ -51,5 +56,6 @@ bron: De Liturgie (Onze Vader)
 [12] En vergeef ons onze schulden,
     zoals ook wij onze schuldenaren vergeven.
 [13] En leid ons niet in beproeving,
-    maar verlos ons van de boze.
-    Amen.
+    maar verlos ons van de boze. Amen.
+
+[doxologie]

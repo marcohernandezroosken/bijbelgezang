@@ -38,11 +38,12 @@ BRON_KJV = {"nl": "Tekst: King James Version (publiek domein).", "en": "Text: Ki
 ODES = [
     ("1", "Ode van Moüsés", "ode-mouses"),
     ("2", "Zaligsprekingen", "zaligsprekingen"),
-    ("3", "Ode van Mariám", "ode-mariam"),
-    ("4", "Ode van Zacharías", "ode-zacharias"),
-    ("5", "Ode van Sumeón", "ode-sumeon"),
-    ("6", "Belijdenis uit Filippenzen", "ode-filippenzen"),
-    ("7", "Belijdenis uit Kolossenzen", "ode-kolossenzen"),
+    ("3", "Het gebed van de Heer", "cant-onzevader"),      # Marco 19 dec.: ook in het Nederlands (toon VI, zoals Engels)
+    ("4", "Ode van Mariám", "ode-mariam"),
+    ("5", "Ode van Zacharías", "ode-zacharias"),
+    ("6", "Ode van Sumeón", "ode-sumeon"),
+    ("7", "Belijdenis uit Filippenzen", "ode-filippenzen"),
+    ("8", "Belijdenis uit Kolossenzen", "ode-kolossenzen"),
 ]
 
 PAGE_CSS = """
@@ -351,7 +352,7 @@ def brenton(a, available):
     for slug, naam_nl, naam, ranges in cantica.ALLE:
         if os.path.exists(os.path.join(BRENTON_SRC, slug + ".txt")):
             d0, boek, h, v1, _ = ranges[0]
-            items.append((slug, slug, naam, None, f"{boek}-{h}.html#v{v1}"))
+            items.append((slug, slug, naam, available.get(slug), f"{boek}-{h}.html#v{v1}"))
             oden[slug] = naam
     pp.zet_tekst_taal("en")
     try:

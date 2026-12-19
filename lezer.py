@@ -636,7 +636,9 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
                               'en': [f'{ennaam} ({pl})', f'en/psalms/{slug}.html', 0]}
             else:
                 c = next(x for x in cantica.ALLE if x[0] == slug)
-                zang[slug] = {'nl': [f'{c[1]} ({cantica.plaats(c[3], cantica.NAMEN_NL)})', f'en/psalms/{slug}.html', 1],
+                ned = bestaat(f'oden/{slug}.html')      # canticle met eigen Nederlandse pagina (Onze Vader, 19 dec.)
+                zang[slug] = {'nl': [f'{c[1]} ({cantica.plaats(c[3], cantica.NAMEN_NL)})',
+                                     f'oden/{slug}.html' if ned else f'en/psalms/{slug}.html', 0 if ned else 1],
                               'en': [f'{c[2]} ({cantica.plaats(c[3], cantica.NAMEN_EN)})', f'en/psalms/{slug}.html', 0]}
         return slug
     uit = []
