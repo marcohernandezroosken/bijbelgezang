@@ -325,7 +325,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   zet docs/en/psalms/ (Engelse bediening, `vertaal_en`/`UI_EN` in psalmpoint.py). **Marco 16 dec. (avond): de Nederlandse site toont
   alleen Nederlandse inhoud** (geen docs/brenton/, geen tekstkeuze in het zangmenu of op de beginpagina, geen Engelse canticles);
   de enige uitzondering is Engels/Grieks kiezen in de Voorleesbijbel. **Marco 19 dec. (avond):** op de NL-beginpagina zijn psalmen en canticles die alleen in het
-  Engels bestaan wél klikbaar (naar docs/en/psalms/; psalmen als gestippelde cel, canticles met label "Engels", Nederlandse naam uit
+  Engels bestaan wél klikbaar (naar docs/en/psalms/; psalmen als grijze cel zoals vroeger (Marco 19 dec.: gestippeld te onduidelijk), canticles met label "Engels", Nederlandse naam uit
   cantica); de OT-canticles staan ingeklapt (`details.ot`). `write_index` in build.py.
 - OSMD staat één keer in docs/osmd.min.js (`nav["osmd"]`), niet meer in elke pagina.
 - **Voorleesbijbel = de lezer**: docs/bijbel/*.html zijn doorverwijzingen naar docs/lezer/ (`doorverwijzen` in build.py).

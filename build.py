@@ -75,7 +75,6 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .odes a{color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:.5em;flex:1}
 .odes a:hover{color:var(--accent)}
 .odes li.off{color:#a69f92;background:#faf8f2}
-.cell.en{border-style:dashed;color:var(--mute,#6b645a);font-style:italic}
 .odes .en,.legenda .en{font-size:.72em;color:var(--mute,#6b645a);border:1px solid var(--line);border-radius:999px;padding:0 .45em;font-family:system-ui,sans-serif}
 .legenda{color:var(--mute,#6b645a);font-size:.85em;margin:.7em 0 0}
 .legenda .cell{display:inline-flex;width:1.7em;vertical-align:middle;margin-right:.3em}
@@ -408,7 +407,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
         if nl:
             cells.append(f'<a class="cell" href="{nl}">{n}</a>')
         elif n in brenton_nums:
-            cells.append(f'<a class="cell en" href="en/psalms/psalm{n}.html" title="Psalm {n} (Engels)" lang="en">{n}</a>')
+            cells.append(f'<a class="cell off" href="en/psalms/psalm{n}.html" title="Psalm {n} (Engels)" lang="en">{n}</a>')
         else:
             cells.append(f'<span class="cell off">{n}</span>')
     grid = "\n".join(cells)
@@ -469,7 +468,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 {grid}
   </div>
 
-  <p class="legenda"><span class="cell en">1</span> alleen in het Engels (Brenton)</p>
+  <p class="legenda"><span class="cell off">1</span> grijs: alleen in het Engels (Brenton)</p>
 
   <h2>Hymnes en oden</h2>
   <ul class="odes">
