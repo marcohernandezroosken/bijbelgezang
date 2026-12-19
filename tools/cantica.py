@@ -14,7 +14,6 @@ NT = [
     ("cant-pascha", "Paaslied (Christus ons Pascha)", "Christ our Passover",
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
     ("cant-proloog", "Proloog van Ioánnes", "Prologue of Ioánnes", [("nt", "johannes", 1, 1, 14)]),
-    ("cant-romeinen-8", "Niets zal ons scheiden", "Nothing shall separate us", [("nt", "romeinen", 8, 31, 39)]),
     ("cant-romeinen-11", "Lof van Gods wijsheid", "The depth of God's wisdom", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Lied van de liefde", "Song of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Lofzang uit Efeziërs", "Hymn from Ephesians", [("nt", "efeziers", 1, 3, 14)]),
@@ -83,7 +82,7 @@ TONEN = {
     "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-troon": "VIII.5", "cant-overwinning": "I.2",
     "cant-bruiloft": "VI",
     # NT buiten de cyclus
-    "cant-proloog": "III.4", "cant-romeinen-8": "V.2", "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
+    "cant-proloog": "III.4", "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
     "cant-efeziers-2": "IV.1", "cant-titos": "I.5", "cant-hebreeen": "VII.4", "cant-god-is-liefde": "VI",
     "cant-doxologieen": "VIII.6",
     # OT
