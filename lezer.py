@@ -635,7 +635,7 @@ q.addEventListener('input',filter);filter();}})();
 
 def jaarplan_json(lz_dir, boeken, nl, root_dir):
     """docs/lezer/jaarplan.json voor het blok 'Vandaag' en het doorlopen van de lezingen (tools/jaarplan.py, lezer.js).
-    Zang-links zijn relatief aan docs/; zonder Nederlandse zangpagina linkt de Nederlandse site naar de Engelse (en/psalms/)."""
+    Zang-links zijn relatief aan docs/; zonder Nederlandse zangpagina linkt de Nederlandse site naar de Engelse tekst met Nederlandse bediening (brenton/, Marco 19 dec.)."""
     import sys
     sys.path.insert(0, os.path.join(HERE, 'tools'))
     import jaarplan
@@ -655,7 +655,7 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
             nums = [int(v) for v in nlv if v.isdigit()]
             ned = bestaat(f'psalmen/psalm{p}.html') and nums and max(nums) >= (b or 0)
             zang[k] = {'nl': [f'Psalm {p}{vs}' + (f' ({rub})' if rub else ''),
-                              f'psalmen/psalm{p}.html' if ned else f'en/psalms/psalm{p}.html', 0 if ned else 1],
+                              f'psalmen/psalm{p}.html' if ned else f'brenton/psalm{p}.html', 0 if ned else 1],
                        'en': [f'Psalm {p}{vs}', f'en/psalms/psalm{p}.html', 0]}
         return k
 
@@ -665,13 +665,13 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
                 nlnaam, ennaam = cantica.BESTAAND[slug]
                 pl = plaats_oud.get(slug, '')
                 ned = bestaat(f'oden/{slug}.html')
-                zang[slug] = {'nl': [f'{nlnaam} ({pl})', f'oden/{slug}.html' if ned else f'en/psalms/{slug}.html', 0 if ned else 1],
+                zang[slug] = {'nl': [f'{nlnaam} ({pl})', f'oden/{slug}.html' if ned else f'brenton/{slug}.html', 0 if ned else 1],
                               'en': [f'{ennaam} ({pl})', f'en/psalms/{slug}.html', 0]}
             else:
                 c = next(x for x in cantica.ALLE if x[0] == slug)
                 ned = bestaat(f'oden/{slug}.html')      # canticle met eigen Nederlandse pagina (Onze Vader, 19 dec.)
                 zang[slug] = {'nl': [f'{c[1]} ({cantica.plaats(c[3], cantica.NAMEN_NL)})',
-                                     f'oden/{slug}.html' if ned else f'en/psalms/{slug}.html', 0 if ned else 1],
+                                     f'oden/{slug}.html' if ned else f'brenton/{slug}.html', 0 if ned else 1],
                               'en': [f'{c[2]} ({cantica.plaats(c[3], cantica.NAMEN_EN)})', f'en/psalms/{slug}.html', 0]}
         return slug
     uit = []

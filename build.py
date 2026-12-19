@@ -364,27 +364,39 @@ def brenton(a, available):
             oden[slug] = naam
     pp.zet_tekst_taal("en")
     try:
-        # Marco 16 dec. (avond): de Nederlandse site toont alleen Nederlands; Engels alleen op de Engelse site (geen docs/brenton/ meer)
-        for ui, d, osmd in (("en", os.path.join(EN_DIR, "psalms"), "../../osmd.min.js"),):
+        # Marco 19 dec.: wat alleen in het Engels bestaat, staat ook op de Nederlandse site (docs/brenton/, Nederlandse bediening,
+        # zonder tekstkeuze), zodat een bezoeker in de Nederlandse site blijft; de rest van docs/brenton/ wordt opgeruimd
+        nl_dir = os.path.join(OUT, "brenton")
+        os.makedirs(nl_dir, exist_ok=True)
+        alleen_en = {it[1] for it in items if not it[3]}
+        for f in glob.glob(os.path.join(nl_dir, "*.html")):
+            if os.path.basename(f)[:-5] not in alleen_en:
+                os.remove(f)
+        for ui, d, osmd in (("en", os.path.join(EN_DIR, "psalms"), "../../osmd.min.js"), ("nl", nl_dir, "../osmd.min.js")):
             os.makedirs(d, exist_ok=True)
             for k, (key, stem, naam, nl_rel, lees) in enumerate(items):
+                if ui == "nl" and nl_rel:
+                    continue
                 meta, verses = pp.parse_file(os.path.join(BRENTON_SRC, stem + ".txt"))
                 pr = items[k - 1] if k else None
                 nx = items[k + 1] if k + 1 < len(items) else None
-                nav = {"prev": (f"{pr[1]}.html", pr[2]) if pr else None,
-                       "next": (f"{nx[1]}.html", nx[2]) if nx else None,
+                if ui == "nl":                   # buren met een Nederlandse pagina: daarheen
+                    buur = lambda it: (f"../{it[3]}" if it[3] else f"{it[1]}.html", it[2]) if it else None
+                    nav = {"prev": buur(pr), "next": buur(nx)}
+                else:
+                    nav = {"prev": (f"{pr[1]}.html", pr[2]) if pr else None,
+                           "next": (f"{nx[1]}.html", nx[2]) if nx else None}
+                nav.update({
                        "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui] if isinstance(key, int) or key in ot_cant else BRON_KJV[ui],
-                       "keuze": None, "pt": None}
+                       "keuze": None, "pt": None})
                 if ui == "nl":
                     nav["home"] = ("../index.html", "Septuaginta Bijbel")
                     nav["read"] = (f"../lezer/{lees}", "", "Lees in de Bijbel")
                     nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{stem}.html", "nl")
-                    nav["tekst"] = ([("nl", "Nederlands", f"../{nl_rel}", False)] if nl_rel else []) + \
-                                   [("en", "English (Brenton)" if isinstance(key, int) or key in ot_cant else "English (KJV)", f"{stem}.html", True)]
                 else:
                     nav["home"] = ("../index.html", "Septuagint Bible")
                     nav["read"] = (f"../bible/{lees}", "", "Read in the Bible")
-                    nav["taalknop"] = pp.taal_knop(f"../../{nl_rel}" if nl_rel else "../../index.html", "#", "en")
+                    nav["taalknop"] = pp.taal_knop(f"../../{nl_rel}" if nl_rel else f"../../brenton/{stem}.html", "#", "en")
                 pp.render_sing_html(meta, verses, os.path.join(d, f"{stem}.html"),
                                     a.size, a.step, a.style, a.versegap, nav)
     finally:
@@ -456,7 +468,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
         if nl:
             cells.append(f'<a class="cell" href="{nl}">{n}</a>')
         elif n in brenton_nums:
-            cells.append(f'<a class="cell off" href="en/psalms/psalm{n}.html" title="Psalm {n} (Engels)" lang="en">{n}</a>')
+            cells.append(f'<a class="cell off" href="brenton/psalm{n}.html" title="Psalm {n} (Engels)" lang="en">{n}</a>')
         else:
             cells.append(f'<span class="cell off">{n}</span>')
     grid = "\n".join(cells)
@@ -473,13 +485,13 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
         if slug in available:
             rijen.append((slug, available[slug], title, b, False))
         elif slug in brenton_oden:
-            rijen.append((slug, f"en/psalms/{slug}.html", title, b, True))
+            rijen.append((slug, f"brenton/{slug}.html", title, b, True))
         else:
             rijen.append((slug, None, title, b, False))
     gezien = {slug for _, _, slug in ODES}
     for c in cantica.NT + cantica.OT:             # canticles die alleen in het Engels bestaan
         if c[0] not in gezien and c[0] in brenton_oden:
-            rijen.append((c[0], f"en/psalms/{c[0]}.html", c[1], bron_nl[c[0]], True))
+            rijen.append((c[0], f"brenton/{c[0]}.html", c[1], bron_nl[c[0]], True))
 
     def lijst(rs):
         out = []
