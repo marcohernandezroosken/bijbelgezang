@@ -75,6 +75,14 @@ a.cell:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 .odes a{color:inherit;text-decoration:none;display:flex;align-items:baseline;gap:.5em;flex:1}
 .odes a:hover{color:var(--accent)}
 .odes li.off{color:#a69f92;background:#faf8f2}
+.cell.en{border-style:dashed;color:var(--mute,#6b645a);font-style:italic}
+.odes .en,.legenda .en{font-size:.72em;color:var(--mute,#6b645a);border:1px solid var(--line);border-radius:999px;padding:0 .45em;font-family:system-ui,sans-serif}
+.legenda{color:var(--mute,#6b645a);font-size:.85em;margin:.7em 0 0}
+.legenda .cell{display:inline-flex;width:1.7em;vertical-align:middle;margin-right:.3em}
+details.ot{margin-top:2em}details.ot>summary{cursor:pointer;list-style:none}
+details.ot>summary::-webkit-details-marker{display:none}
+details.ot>summary h2{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 .9em}
+details.ot>summary h2::after{content:"▸";font-size:.8em}details.ot[open]>summary h2::after{content:"▾"}
 .tools{text-align:center;margin:1.6em 0 0}
 .sitenav{display:flex;flex-wrap:wrap;justify-content:center;gap:.6em 1em;margin:.9em 0 0}
 .sitenav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
@@ -390,24 +398,41 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
     Nederlands: alleen Nederlandse inhoud (Marco 16 dec.); Engels (Brenton, alle canticles) alleen op docs/en/."""
     brenton_nums = set(brenton_nums)
     brenton_oden = brenton_oden or {}
+    # Marco 19 dec.: psalmen en canticles die alleen in het Engels bestaan zijn op de Nederlandse site klikbaar (naar
+    # docs/en/psalms/, gemarkeerd als Engels); de canticles uit het Oude Testament staan ingeklapt
+    import cantica
+    ot_c = {c[0] for c in cantica.OT}
     cells = []
     for n in range(1, 152):                       # 151 psalmen
         nl = available.get(n)
-        attr = ""
         if nl:
-            cells.append(f'<a class="cell" href="{nl}"{attr}>{n}</a>')
+            cells.append(f'<a class="cell" href="{nl}">{n}</a>')
+        elif n in brenton_nums:
+            cells.append(f'<a class="cell en" href="en/psalms/psalm{n}.html" title="Psalm {n} (Engels)" lang="en">{n}</a>')
         else:
-            cells.append(f'<span class="cell off"{attr}>{n}</span>')
+            cells.append(f'<span class="cell off">{n}</span>')
     grid = "\n".join(cells)
+    EN = ' <span class="en">Engels</span>'
     odes = []
+    k = 0
     for n, title, slug in ODES:
-        inner = (f'<span class="n">{n}</span>'
-                 f'<span class="t">{_html.escape(title)}</span>')
+        k += 1
+        inner = f'<span class="n">{k}</span><span class="t">{_html.escape(title)}</span>'
         if slug in available:
             odes.append(f'<li><a href="{available[slug]}">{inner}</a></li>')
+        elif slug in brenton_oden:
+            odes.append(f'<li><a href="en/psalms/{slug}.html">{inner}{EN}</a></li>')
         else:
             odes.append(f'<li class="off">{inner}</li>')
+    gezien = {slug for _, _, slug in ODES}
+    for c in cantica.NT:                          # NT-canticles die alleen in het Engels bestaan
+        if c[0] in gezien or c[0] not in brenton_oden:
+            continue
+        k += 1
+        odes.append(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{k}</span><span class="t">{_html.escape(c[1])}</span>{EN}</a></li>')
     odes_html = "\n".join(odes)
+    ot_nl = "\n".join(f'<li><a href="en/psalms/{c[0]}.html"><span class="n">{i}</span><span class="t">{_html.escape(c[1])}</span>{EN}</a></li>'
+                       for i, c in enumerate([c for c in cantica.OT if c[0] in brenton_oden], 1))
     doc = f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -444,10 +469,18 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 {grid}
   </div>
 
+  <p class="legenda"><span class="cell en">1</span> alleen in het Engels (Brenton)</p>
+
   <h2>Hymnes en oden</h2>
   <ul class="odes">
 {odes_html}
   </ul>
+
+  <details class="ot"><summary><h2>Canticles uit het Oude Testament</h2></summary>
+  <ul class="odes">
+{ot_nl}
+  </ul>
+  </details>
   {pp.site_footer()}
 </div>
 </body>

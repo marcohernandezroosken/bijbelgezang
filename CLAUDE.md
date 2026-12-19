@@ -323,7 +323,9 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   palmer.py (`palmer.zet_taal("en")`, lettergrepen/klemtoon uit `tools/engels.py`, cmudict). build.py (`brenton`) roept het aan en
   zet docs/en/psalms/ (Engelse bediening, `vertaal_en`/`UI_EN` in psalmpoint.py). **Marco 16 dec. (avond): de Nederlandse site toont
   alleen Nederlandse inhoud** (geen docs/brenton/, geen tekstkeuze in het zangmenu of op de beginpagina, geen Engelse canticles);
-  de enige uitzondering is Engels/Grieks kiezen in de Voorleesbijbel.
+  de enige uitzondering is Engels/Grieks kiezen in de Voorleesbijbel. **Marco 19 dec. (avond):** op de NL-beginpagina zijn psalmen en canticles die alleen in het
+  Engels bestaan wél klikbaar (naar docs/en/psalms/; psalmen als gestippelde cel, canticles met label "Engels", Nederlandse naam uit
+  cantica); de OT-canticles staan ingeklapt (`details.ot`). `write_index` in build.py.
 - OSMD staat één keer in docs/osmd.min.js (`nav["osmd"]`), niet meer in elke pagina.
 - **Voorleesbijbel = de lezer**: docs/bijbel/*.html zijn doorverwijzingen naar docs/lezer/ (`doorverwijzen` in build.py).
   lezer.py bouwt twee keer: `site='nl'` (docs/lezer/, met lezer.css/js en audio) en `site='en'` (docs/en/bible/, gebruikt
