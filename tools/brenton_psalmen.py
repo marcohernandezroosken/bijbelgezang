@@ -166,27 +166,64 @@ def _halfregels(a, b):
     return sum(1 for r in a + (b or []) if not r.endswith("†"))
 
 
-_OPEN = False       # het vorige vers was één halfregel en wacht op het volgende (Magnificat 46/47)
+def drie(t):
+    """Een vers in drie halfregels bij twee leestekens (Joh. 1:1 'In the beginning was the Word, | and the Word was
+    with God, | and the Word was God.'), of None."""
+    words = t.split()
+    syl = [lgr(w) for w in words]
+    best = None
+    for i in range(1, len(words)):
+        for j in range(i + 1, len(words)):
+            delen = [sum(syl[:i]), sum(syl[i:j]), sum(syl[j:])]
+            if min(delen) < 4 or kracht(words[i - 1]) < 1.4 or kracht(words[j - 1]) < 1.4:
+                continue
+            if any(kracht(w) >= 1.4 for w in words[:i - 1] + words[i:j - 1]) and max(delen) > FLEX:
+                continue
+            c = (max(delen) - min(delen)) / sum(delen) - 0.3 * (kracht(words[i - 1]) + kracht(words[j - 1]))
+            if best is None or c < best[0]:
+                best = (c, i, j)
+    if not best:
+        return None
+    _, i, j = best
+    return halfregel(words[:i]) + halfregel(words[i:j]) + halfregel(words[j:]), None
 
 
-def vers(t, eerste=False, volgende=None):
-    """-> (regels, regels of None). Elk vers krijgt een even aantal halfregels (mediatie + slot), anders zingt de
-    rest van het gezang op de verkeerde helft van de melodie (Marco 19 dec., Ps 138:1). Alleen twee korte verzen
-    na elkaar mogen samen één paar vormen. volgende = de tekst van het volgende vers (of None)."""
-    global _OPEN
-    if eerste:
-        _OPEN = False
-    a, b = _vers(t, eerste)
-    if _halfregels(a, b) % 2 == 0:
-        _OPEN = False
-        return a, b
-    if _OPEN:                                       # tweede helft van een paar korte verzen
-        _OPEN = False
-        return a, b
-    if volgende and _halfregels(*_vers(volgende)) == 1:
-        _OPEN = True
-        return a, b
-    return _vers(t, eerste, forceer=True)
+def verdeel(teksten):
+    """-> [(regels, regels of None)] per vers. Elk vers krijgt een even aantal halfregels (mediatie + slot), anders
+    zingt de rest van het gezang op de verkeerde helft van de melodie (Marco 19 dec., Ps 138:1). Een kort vers van
+    één halfregel vormt een paar met een ander kort vers ernaast (Magnificat 46/47), of met een buurvers dat drie
+    delen heeft (Marco 19 dec., Joh. 1:1-2: twee keer de melodie); anders wordt het zelf in tweeën gedeeld."""
+    plan = [_vers(t, eerste=(k == 0)) for k, t in enumerate(teksten)]
+    tel = [_halfregels(*x) for x in plan]
+    vast = [False] * len(plan)                      # al aan een paar besteed
+    k = 0
+    while k < len(plan):
+        if tel[k] % 2 == 0:
+            k += 1
+            continue
+        if k + 1 < len(plan) and tel[k + 1] % 2 == 1:
+            vast[k] = vast[k + 1] = True
+            k += 2
+            continue
+        stap = 1
+        if splits(teksten[k].split(), 4, True) is not None:   # het vers heeft zelf een leesteken om te delen
+            plan[k] = _vers(teksten[k], k == 0, forceer=True)
+            tel[k] = _halfregels(*plan[k])
+            k += 1
+            continue
+        for n in (k - 1, k + 1):                    # eerst het vers ervoor (Joh. 1:1 bij 1:2)
+            if 0 <= n < len(plan) and not vast[n] and tel[n] == 2:
+                d = drie(teksten[n])
+                if d:
+                    plan[n], tel[n] = d, 3
+                    vast[n] = vast[k] = True
+                    stap = 2 if n > k else 1
+                    break
+        else:
+            plan[k] = _vers(teksten[k], k == 0, forceer=True)
+            tel[k] = _halfregels(*plan[k])
+        k += stap
+    return plan
 
 
 def _vers(t, eerste=False, forceer=False):
@@ -228,6 +265,7 @@ def maak(n, verzen, mt, toon):
         out.append(f"psalmtitle:    {titel}")
     out += [f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
     schoon = [re.sub(r"\s*\bPause[.:]\s*", " ", t).strip() for v, t in verzen]
+    plan, nr = verdeel([x for x in schoon if x]), 0
     for k, (v, t) in enumerate(verzen):
         pause = bool(re.search(r"\bPause[.:]", t))
         t = schoon[k]
@@ -235,8 +273,8 @@ def maak(n, verzen, mt, toon):
             if pause:
                 out.insert(len(out) - 1, "~ Pause")
             continue
-        volg = next((x for x in schoon[k + 1:] if x), None)
-        a, b = vers(t, eerste=not any(re.match(r"^\d+\. ", x) for x in out), volgende=volg)
+        a, b = plan[nr]
+        nr += 1
         regels = a + (b or [])
         if not v.isdigit() and out and out[-1] == "":     # onderverzen (115:4a): in hetzelfde vers
             out.pop()
@@ -287,8 +325,9 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
         out.append(f"psalmtitle:    {titel}")
     out += [f"heading:       {plaats}", f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
     eerste = True
+    plan = verdeel([t for v, t in verzen])
     for k, (v, t) in enumerate(verzen):
-        a, b = vers(t, eerste=eerste, volgende=verzen[k + 1][1] if k + 1 < len(verzen) else None)
+        a, b = plan[k]
         eerste = False
         regels = a + (b or [])
         out.append(f"{v}. " + regels[0])
@@ -357,14 +396,15 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     out += [f"heading:       {plaats}"]
     out += ([f"toon:          {toon}", "pointering:    palmer"] if toon else []) + ["transpose:     G", ""]
     eerste = True
+    plan, nr = verdeel([x[1] for x in verzen if x[1]]), 0
     for k, (v, t, voor, na) in enumerate(verzen):
         if not t:                                   # alleen verhaal: rubriek met het versnummer
             out += [f"~ {v} {voor}", ""]
             continue
         if voor:
             out.append(f"~ {voor}")
-        volg = next((x[1] for x in verzen[k + 1:] if x[1]), None)
-        a, b = vers(t, eerste=eerste, volgende=volg)
+        a, b = plan[nr]
+        nr += 1
         eerste = False
         regels = a + (b or [])
         if not toon:

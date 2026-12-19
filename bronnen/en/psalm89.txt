@@ -7,11 +7,11 @@ toon:          IV.5
 pointering:    palmer
 transpose:     G
 
-1. Lord, thou hast |been |our |re|fuge
-   in |all |ge|ne|ra|tions.
+1. Lord, thou hast been our refuge in |all |ge|ne|ra=tions.
 
-2. Before the mountains existed, |and |be|fore |the =earth
-   and the world were formed, even from |age |to |age, |Thou |art.
+2. Before the |moun|tains |e|xis|ted,
+   and before the earth and |the |world |were |formed,
+   even from |age |to |age, |Thou |art.
 
 3. Turn not man |back |to |his |low =place,
    whereas thou saidst, Re|turn, |ye |sons |of |men?
@@ -39,11 +39,10 @@ transpose:     G
    and the greater part of them would be |la|bour |and |trou=ble;
    for weakness overtakes us, and |we |shall |be |chas|tened.
 
-11. |Who |knows |the
-   |pow|er |of |thy |wrath?
+11. Who knows the |pow|er |of |thy =wrath?
 
-12. and who knows how to number his days because of the |fear |of |thy |wrath?
-   So manifest thy right hand, †
+12. and who knows how to number his days because of |the |fear |of |thy |wrath?
+   So |ma|ni|fest |thy =right =hand,
    and those that are instructed in |wis|dom |in |the |heart.
 
 13. Return, |O |Lord, |how |long?
