@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of Ioudíth
 chapter:       
-psalmtitle:    And Judith said,
+psalmtitle:    2 And Judith said,
 heading:       Ioudíth 16:2–17
 toon:          VII.1
 pointering:    palmer

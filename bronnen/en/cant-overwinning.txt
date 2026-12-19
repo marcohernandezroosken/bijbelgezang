@@ -7,12 +7,12 @@ toon:          I.2
 pointering:    palmer
 transpose:     G
 
-§ Revelation 11:15, 17–18
-~ And the seventh angel sounded; and there were great voices in heaven, saying,
+§ Revelation 11
+~ 15 And the seventh angel sounded; and there were great voices in heaven, saying,
 15. The king/doms of this world are become the kingdoms of our Lord, and of his |Christ;
    and he shall reign for |e|ver |and |e=ver.
 
-~ Saying,
+~ 17 Saying,
 17. We give thee thanks, O LORD God Almighty, †
    which art, and wast, and art to |come;
    because thou hast taken to thee thy great |pow|er, |and |hast =reigned.
@@ -23,8 +23,8 @@ transpose:     G
    and to the saints, and them that fear thy name, small and |great;
    and shouldest destroy them |which |des|troy |the =earth.
 
-§ Revelation 12:10–12
-~ And I heard a loud voice saying in heaven,
+§ Revelation 12
+~ 10 And I heard a loud voice saying in heaven,
 10. Now is come salvation, and |strength,
    and the kingdom of our God, and the |pow|er |of |his =Christ:
    for the accuser of our brethren is |cast |down,

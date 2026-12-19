@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of Tobít I
 chapter:       
-psalmtitle:    Then Tobit wrote a prayer of rejoicing, and said,
+psalmtitle:    1 Then Tobit wrote a prayer of rejoicing, and said,
 heading:       Tobít 13:1–8
 toon:          IV.5
 pointering:    palmer

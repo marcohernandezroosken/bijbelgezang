@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Blessing of David
 chapter:       
-psalmtitle:    And king David blessed the Lord before the congregation, saying,
+psalmtitle:    10 And king David blessed the Lord before the congregation, saying,
 heading:       1 Chronicles 29:10–13
 toon:          I.4
 pointering:    palmer

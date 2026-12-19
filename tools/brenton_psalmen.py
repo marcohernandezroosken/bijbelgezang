@@ -335,6 +335,9 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
     m = re.match(r"^(And \w+ said,)\s+(.*)$", verzen[0][1])      # Luke 1:46 'And Mary said, My soul ...'
     if m:
         titel, verzen[0] = m.group(1), (verzen[0][0], m.group(2)[:1].upper() + m.group(2)[1:])
+        lead = lead or verzen[0][0]
+    if titel:                                    # rode tekst boven een vers krijgt ook het versnummer (Marco 19 dec.)
+        titel = f"{lead} {titel}"
     out = ["# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);",
            "# niet met de hand bewerken", f"label:         {naam}", "chapter:       "]
     if titel:
@@ -374,7 +377,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     kop_van = {}
     if len(hfdst) > 1:
         for (boek, h), rs in hfdst:
-            kop_van[(boek, h, rs[0][3])] = cantica.plaats(rs, cantica.NAMEN_EN)
+            kop_van[(boek, h, rs[0][3])] = f"{cantica.NAMEN_EN.get(boek, boek)} {h}"   # alleen het hoofdstuk (Marco 19 dec.)
     for deel, boek, h, v1, v2 in ranges:
         wacht = kop_van.get((boek, h, v1), wacht)
         for line in open(os.path.join(ROOT, "bronnen", "engels", deel, boek + ".txt"), encoding="utf-8"):
@@ -420,6 +423,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
             t0 = m.group(2)
         elif m:
             titel, t0 = m.group(1), m.group(2)
+            titel = f"{lab0} {titel}"            # ook het versnummer (Marco 19 dec.)
         verzen[0] = (lab0, t0[:1].upper() + t0[1:], voor0, na0)
     out = ["# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);",
            "# niet met de hand bewerken", f"label:         {naam}", "chapter:       "]
@@ -438,7 +442,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
             out += [f"~ {v} {voor}", ""]
             continue
         if voor:
-            out.append(f"~ {voor}")
+            out.append(f"~ {v} {voor}")            # met het versnummer, ook als het vers eronder hetzelfde is
         a, b = plan[nr]
         nr += 1
         eerste = False
@@ -449,7 +453,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
         out.append(f"{v}{sep}" + regels[0])
         out += ["   " + r for r in regels[1:]]
         if na:
-            out.append(f"~ {na}")
+            out.append(f"~ {v} {na}")
         out.append("")
     out += DOXO if toon else [r.replace("|", "") for r in DOXO]
     return "\n".join(out) + "\n"

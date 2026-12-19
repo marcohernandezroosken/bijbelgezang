@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Ode of Zacharías
 chapter:       
-psalmtitle:    And his father Zacharias was filled with the Holy Ghost, and prophesied, saying,
+psalmtitle:    67 And his father Zacharias was filled with the Holy Ghost, and prophesied, saying,
 heading:       Lóukas 1:68–79
 toon:          II.1
 pointering:    palmer

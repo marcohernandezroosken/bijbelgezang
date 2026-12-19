@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         The Lord's Prayer
 chapter:       
-psalmtitle:    After this manner therefore pray ye:
+psalmtitle:    9 After this manner therefore pray ye:
 heading:       Matthew 6:9–13
 toon:          VI
 pointering:    palmer

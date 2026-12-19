@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Ode of Mariám
 chapter:       
-psalmtitle:    And Mary said,
+psalmtitle:    46 And Mary said,
 heading:       Lóukas 1:46–55
 toon:          VIII.1
 pointering:    palmer

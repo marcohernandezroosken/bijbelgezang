@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of Moüsés at the sea
 chapter:       
-psalmtitle:    Then sang Moses and the children of Israel this song to God, and spoke,
+psalmtitle:    1 Then sang Moses and the children of Israel this song to God, and spoke,
 heading:       Exodus 15:1–19
 toon:          I.1
 pointering:    palmer
