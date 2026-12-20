@@ -75,6 +75,22 @@ def verdeel(chs, dagen):
     return out
 
 
+# hoofdstukken die op dezelfde dag gelezen worden (Marco 20 dec.: Openbaring 2-3, de brieven aan de gemeenten)
+SAMEN = [("openbaring", "2", "3")]
+
+
+def verdeel_samen(chs, dagen):
+    """verdeel(), maar de hoofdstukken uit SAMEN blijven bij elkaar."""
+    groepen = []
+    for x in chs:
+        if groepen and any(x[0] == b and x[1] == tot and groepen[-1][-1][:2] == (b, van) for b, van, tot in SAMEN):
+            groepen[-1].append(x)
+        else:
+            groepen.append([x])
+    dag = verdeel([(g, None, sum(w for *_, w in g)) for g in groepen], dagen)
+    return [[x for g, _, _ in d for x in g] for d in dag]
+
+
 def psalmen():
     """De 167 zang-eenheden: (psalm, eerste vers of None, laatste vers of None, rubriek)."""
     units = []
@@ -94,7 +110,7 @@ def plan():
     ot = [c for spec in OT for c in hoofdstukken(spec, "lxx")]
     nt = [c for s in NT for c in hoofdstukken((s,), "nt")]
     o = verdeel(ot, 365)
-    n = verdeel(nt, 183) + verdeel(nt, 182)
+    n = verdeel_samen(nt, 183) + verdeel_samen(nt, 182)
     waar = {}
     for i, dag in enumerate(o):
         for slug, c, _ in dag:
