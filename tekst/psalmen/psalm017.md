@@ -8,7 +8,7 @@ transpose: G
 
 [2] [formule] Ik zal U liefhebben, o Heer, Mijn Kracht!
 
-[3] [formule] De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlossing;
+[3] [formule] De Heer is Mijn Standvastigheid, Mijn Toevlucht en Mijn Verlosser;
     Mijn God is Mijn Helper en Ik zal op Hem hopen;
     Mijn Verdediger, de Hoorn van Mijn redding en Mijn Ondersteuner.
 
@@ -141,10 +141,35 @@ U heeft allen die tegen Mij opstonden onder Mij bij de voeten geboden.
 [42] Zij riepen uit en er was niemand om te redden;
     *ja,* tot de Heer, en Hij luisterde niet naar hen.
 
-[43] U zult Mij verlossen van het tegenspreken van het volk; +
+[43] En ik zal hen verpulveren als stof voor het aangezicht van de wind;
+als modder op de straat zal ik hen vermorzelen.
+
+[44] U zult Mij verlossen van het tegenspreken van het volk; +
 U zult Mij aanstellen als hoofd van de natiën;
 een volk dat Ik niet gekend heb zal Mij dienen.
 
+[45] Bij het horen met het oor, gehoorzaamde hij mij;
+de vreemde kinderen logen tegen mij.
+
+[46] De vreemde kinderen zijn oud geworden,
+en zij zijn mank *afweken* van hun paden.
+
+[47] De Heer leeft, en gezegend zij Mijn God,
+en moge de God van Mijn redding verhoogd worden.
+
+[48] God is het, die vor Mij wreekt [^Letterlijk: die Mij wraak geeft],
+en Die de volken aan Mij onderschikt heeft;
+
+[49] Mijn Verlosser van Mijn toornige vijanden, +
+U zult Mij opheffen boven hen die tegen Mij opstaan,
+van de onrechtvaardige man zult U mij verlossen.
+
+[50] Daarom zal ik U openlijk beleiden onder de natiën, o Heer,
+en voor Uw Naam psalmzingen:
+
+[51] *Hij, Die* de reddingen van Zijn Koning groot maakt, +
+en genade toont aan Zijn gezalfde, Dauíd,
+en aan zijn Zaad tot in eeuwigheid.
 
 [doxologie]
 
