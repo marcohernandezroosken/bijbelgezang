@@ -73,7 +73,7 @@
   }
   function lezing(d, x) {            // [slug, h] -> link naar het hoofdstuk
     var b = d.boek[x[0]], naam = b ? b[SITE === 'en' ? 1 : 0] : x[0], een = b && b[2] === 1;
-    return { html: '<a href="' + esc(ROOT + T.bible + x[0] + '-' + x[1] + '.html') + '">' + esc(naam + (een ? '' : ' ' + x[1])) + '</a>', soort: T.read, ic: BOEK };
+    return { html: '<a href="' + esc(ROOT + T.bible + x[0] + '-' + x[1] + '.html') + '">' + esc(naam + (een ? '' : ' ' + x[1] + (x[2] ? '–' + x[2] : ''))) + '</a>', soort: T.read, ic: BOEK };
   }
   function zang(d, k) {
     var z = d.zang[k][SITE];
@@ -87,7 +87,14 @@
   function maak(box, d, off) {         // off = dagen vanaf vandaag (Marco 19 dec.: knoppen gisteren en morgen)
     var nu = new Date(); nu.setDate(nu.getDate() + off);
     var n = dagnr(nu), x = d.dagen[n - 1];
-    var ochtend = x.n.map(function (c) { return lezing(d, c); }).concat([zang(d, x.c)]);
+    var nt = [];                      // Marco 20 dec.: hoofdstukken uit d.samen als één regel ('Openbaring 2–3')
+    x.n.forEach(function (c) {
+      var v = nt[nt.length - 1];
+      if (v && v[0] === c[0] && (d.samen || []).some(function (s) { return s[0] === c[0] && s[1] === v[1] && s[2] === c[1]; }))
+        v[2] = c[1];
+      else nt.push([c[0], c[1], null]);
+    });
+    var ochtend = nt.map(function (c) { return lezing(d, c); }).concat([zang(d, x.c)]);
     var avond = x.o.map(function (c) { return lezing(d, c); }).concat(x.z.map(function (k) { return zang(d, k); }));
     var datum = '';
     try { datum = nu.toLocaleDateString(SITE === 'en' ? 'en-GB' : 'nl-NL', { weekday: 'long', day: 'numeric', month: 'long' }); } catch (e) { }

@@ -149,6 +149,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .par .ins{display:inline-block;width:1.6em}
 .pl-eenv{text-align:center;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;color:var(--mute);margin:.2em 0 1em}
 .pl-eenv .lzbtn{display:inline-block;text-decoration:none;margin:0 .4em .3em 0}
+.lz .pl-verv{text-align:center;color:var(--accent);font-size:1.3em;margin:1.2em 0 .4em;font-weight:600}
 .pldeel h2{font-size:1.3em;margin:1.8em 0 .6em;color:var(--accent);text-align:center}
 .pldeel h2 a{color:inherit;text-decoration:none}.pldeel h2 small{font-size:.6em;color:var(--mute);font-weight:400}
 .plzangblok{margin-top:2em}.plzangblok h2{font-size:1.2em;text-align:center;color:var(--accent)}

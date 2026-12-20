@@ -59,7 +59,7 @@
         var doc = new DOMParser().parseFromString(x[2], 'text/html'), a = doc.querySelector('article.par');
         var sec = document.createElement('section');
         sec.className = 'pldeel';
-        sec.innerHTML = '<h2><a href="' + esc(x[1]) + '">' + esc(c[1]) + '</a> <small class="pl-en" hidden>' + esc(pt('en')) + '</small></h2>';
+        sec.innerHTML = c[1] ? '<h2><a href="' + esc(x[1]) + '">' + esc(c[1]) + '</a> <small class="pl-en" hidden>' + esc(pt('en')) + '</small></h2>' : '<p class="pl-verv">' + esc(c[0].replace(/^.*-/, '')) + '</p>';   // leeg = vervolg (Openbaring 2–3): alleen het hoofdstuknummer
         if (a) {
           a.removeAttribute('data-page');
           a.querySelectorAll('[id]').forEach(function (e) { e.id = c[0] + '-' + e.id; });

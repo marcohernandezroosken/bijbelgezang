@@ -178,6 +178,7 @@ CSS = """
 .par .ins{display:inline-block;width:1.6em}
 .pl-eenv{text-align:center;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;color:var(--mute);margin:.2em 0 1em}
 .pl-eenv .lzbtn{display:inline-block;text-decoration:none;margin:0 .4em .3em 0}
+.lz .pl-verv{text-align:center;color:var(--accent);font-size:1.3em;margin:1.2em 0 .4em;font-weight:600}
 .pldeel h2{font-size:1.3em;margin:1.8em 0 .6em;color:var(--accent);text-align:center}
 .pldeel h2 a{color:inherit;text-decoration:none}.pldeel h2 small{font-size:.6em;color:var(--mute);font-weight:400}
 .plzangblok{margin-top:2em}.plzangblok h2{font-size:1.2em;text-align:center;color:var(--accent)}
@@ -678,7 +679,7 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
     for d in dagen:
         z = [ps_key(*x[1:]) if x[0] == 'ps' else c_key(x[1]) for x in d['z']]
         uit.append({'n': d['n'], 'o': d['o'], 'z': z, 'c': c_key(d['c'])})
-    data = {'boek': boek, 'zang': zang, 'dagen': uit}
+    data = {'boek': boek, 'zang': zang, 'dagen': uit, 'samen': jaarplan.SAMEN}   # samen: één regel 'Openbaring 2–3'
     txt = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
     path = os.path.join(lz_dir, 'jaarplan.json')
     if not os.path.exists(path) or open(path, encoding='utf-8').read() != txt:
@@ -800,6 +801,11 @@ def leesplan(out_dir, site, data, boeken, nl, root):
             schrijf(dag(n, e + g), doc)
         # de gewone weergave: de hoofdstukken haalt lezer.js op
         chs = [[f'{sl}-{c}', naam(sl, c)] for sl, c in x['n'] + x['o']]
+        for k in range(1, len(chs)):                 # Marco 20 dec.: Openbaring 2 en 3 als één kop 'Openbaring 2–3'
+            (s0, c0), (s1, c1) = (x['n'] + x['o'])[k - 1], (x['n'] + x['o'])[k]
+            if s0 == s1 and [s0, c0, c1] in [list(t) for t in data.get('samen', [])]:
+                chs[k - 1][1] = f'{chs[k - 1][1]}–{c1}'
+                chs[k][1] = ''
         nav = lambda cls='': (f'<nav class="pnav {cls}"><a class="prev" href="{dag(vor)}" title="{T["vorige"]}" aria-label="{T["vorige"]}">‹</a>'
                               f'<a class="home" href="../index.html">{T["terug"]}</a>'
                               f'<a class="next" href="{dag(volg)}" title="{T["volgende"]}" aria-label="{T["volgende"]}">›</a></nav>')
