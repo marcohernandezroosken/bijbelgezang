@@ -1,4 +1,4 @@
-# controle: 3107cb07d30e28cb
+# controle: c85bf8b07ccc69a5
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -144,30 +144,30 @@ transpose:     G
 42. Zij riepen uit en er was niemand om te |red|den;
    ja, tot de Heer, en Hij |luis|ter|de |niet =naar =hen.
 
-43. En ik zal hen verpulveren als stof voor het aangezicht van de |wind;
-   als modder op de straat zal ik |hen |ver|mor|ze=len.
+43. En Ik zal hen verpulveren als stof voor het aangezicht van de |wind;
+   als modder op de straat zal Ik |hen |ver|mor|ze=len.
 
 44. U zult Mij verlossen van het tegenspreken van het volk; †
    U zult Mij aanstellen als hoofd van de |na|ti=ën;
    een volk dat Ik niet gekend heb |zal |Mij |die|nen.
 
-45. Bij het horen met het oor, gehoorzaamde |hij |mij;
-   de vreemde kinderen |lo|gen |te|gen =mij.
+45. Bij het horen met het oor, gehoorzaamde |hij |Mij;
+   de vreemde kinderen |lo|gen |te|gen =Mij.
 
 46. De vreemde kinderen zijn oud ge|wor|den,
-   en zij zijn mank afweken |van |hun |pa|den.
+   en zij zijn mank afgeweken |van |hun |pa|den.
 
 47. De Heer leeft, en gezegend zij Mijn |God,
    en moge de God van Mijn |red|ding |ver|hoogd =wor=den.
 
-48. God is het, die vor Mij |wreekt ,
+48. God is het, Die voor Mij |wreekt ,
    en Die de volken aan Mij |on|der|schikt |heeft;
 
 49. Mijn Verlosser van Mijn toornige vijanden, †
    U zult Mij opheffen boven hen die tegen Mij |op|staan,
-   van de onrechtvaardige man zult U |mij |ver|los|sen.
+   van de onrechtvaardige man zult U |Mij |ver|los|sen.
 
-50. Daarom zal ik U openlijk beleiden onder de natiën, o |Heer,
+50. Daarom zal Ik U openlijk belijden onder de natiën, o |Heer,
    en voor Uw |Naam |psalm|zin|gen:
 
 51. Hij, Die de reddingen van Zijn Koning groot maakt, †
