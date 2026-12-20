@@ -1,4 +1,4 @@
-# controle: 377cd0e3a4f274fb
+# controle: 12ebbebf00dded14
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -11,7 +11,7 @@ transpose:     G
 
 2. Ik zal U liefhebben, o Heer, Mijn |Kracht!
 
-3. De Heer is Mijn Standvastigheid, Mijn Toevlucht en |Mijn |Ver|los|sing;
+3. De Heer is Mijn Standvastigheid, Mijn Toevlucht en |Mijn |Ver|los|ser;
    Mijn God is Mijn Helper en Ik zal op Hem |ho|pen;
    Mijn Verdediger, de Hoorn van Mijn redding en |Mijn |On=der|steu|ner.
 
@@ -144,9 +144,35 @@ transpose:     G
 42. Zij riepen uit en er was niemand om te |red|den;
    ja, tot de Heer, en Hij |luis|ter=de |niet |naar =hen.
 
-43. U zult Mij verlossen van het tegenspreken van het volk; †
+43. En ik zal hen verpulveren als stof voor het aangezicht van de |wind;
+   als modder op de straat zal ik |hen |ver|mor|ze=len.
+
+44. U zult Mij verlossen van het tegenspreken van het volk; †
    U zult Mij aanstellen als hoofd van de |na|ti=ën;
    een volk dat Ik niet gekend heb |zal |Mij |die|nen.
+
+45. Bij het horen met het oor, gehoorzaamde |hij |mij;
+   de vreemde kinderen |lo|gen |te|gen =mij.
+
+46. De vreemde kinderen zijn oud ge|wor|den,
+   en zij zijn mank afweken |van |hun |pa|den.
+
+47. De Heer leeft, en gezegend zij Mijn |God,
+   en moge de God van Mijn |red|ding =ver|hoogd |wor=den.
+
+48. God is het, die vor Mij |wreekt ,
+   en Die de volken aan Mij |on|der|schikt |heeft;
+
+49. Mijn Verlosser van Mijn toornige vijanden, †
+   U zult Mij opheffen boven hen die tegen Mij |op|staan,
+   van de onrechtvaardige man zult U |mij |ver|los|sen.
+
+50. Daarom zal ik U openlijk beleiden onder de natiën, o |Heer,
+   en voor |Uw |Naam |psalm|zin=gen:
+
+51. Hij, Die de reddingen van Zijn Koning groot maakt, †
+   en genade toont aan Zijn gezalfde, Dau|íd,
+   en aan zijn Zaad |tot |in |eeu|wig=heid.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de zegen |en |de |eer
