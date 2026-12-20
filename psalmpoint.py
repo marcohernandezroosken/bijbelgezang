@@ -1013,6 +1013,38 @@ def nk_marks(n, acc):
     return out
 
 
+def zonder_herhaling(f):
+    """Een melisme zonder dezelfde noot twee keer achter elkaar (Marco 20 dec.: III.5 (B-A-A) -> (B-A),
+    ook in andere modi); een groep van één noot verliest de haakjes. Alleen voor de versimpelde pointing."""
+    def groep(m):
+        uit = []
+        for n in m.group(1).split("-"):
+            if not uit or n.lstrip("^") != uit[-1].lstrip("^"):
+                uit.append(n)
+        return uit[0] if len(uit) == 1 else "(" + "-".join(uit) + ")"
+    return re.sub(r"\(([^()]*)\)", groep, f) if f else f
+
+
+def versimpel_melismen(meta, verses):
+    """meta en verzen met zonder_herhaling op de formules (mediatie, slot, intonatie)."""
+    meta = dict(meta)
+    for k in ("mediation", "ending", "intonation"):
+        if meta.get(k):
+            meta[k] = zonder_herhaling(meta[k])
+    nieuw = []
+    for v in verses:
+        regels, v = v["lines"], dict(v)
+        v["lines"] = []
+        for x in regels:
+            x = list(x)
+            x[1] = zonder_herhaling(x[1])
+            if len(x) > 3 and isinstance(x[3], str):     # intonatie op deze regel
+                x[3] = zonder_herhaling(x[3])
+            v["lines"].append(x)
+        nieuw.append(v)
+    return meta, nieuw
+
+
 def stijl_marks(n, acc, rol, meta):
     """Notenbalk bovenaan (Marco 13 dec.): {note index: {'doorz', 'weg'}} volgens de pointering
     van deze pagina. 'doorz' = mag herhaald worden (open halve noot), 'weg' = mag wegvallen
@@ -2786,6 +2818,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         meta = dict(meta, pt_stijl="versimpeld")
     if meta.get("pt_stijl") == "versimpeld":            # versimpelde pointing: geen vette klemtonen
         body.append('<style>.acc{font-weight:inherit}</style>')
+        meta, verses = versimpel_melismen(meta, verses)  # geen herhaalde noot in een melisme (Marco 20 dec.)
     frag = osmd_fragment(meta, verses, (nav or {}).get("osmd"))
     if frag:
         body.append(frag)

@@ -382,6 +382,11 @@ twee accenten op het laatste accent); wegvallen de voorbereidende noten vóór h
 noten na het laatste accent (mechanische mediaties van I en VI: alle noten behalve de laatste). De
 `-nk`-proef houdt zijn eigen tekens; met de hand gepointeerde pagina's krijgen geen tekens.
 
+**Melismen zonder herhaalde noot** (Marco 20 dec.): in de versimpelde pointing zingt een melisme nooit twee keer
+dezelfde noot achter elkaar: III.5 `(B-A-A)` wordt `(B-A)` (getransponeerd: (F-E-E) -> (F-E)), I.8 `(G-F-F)` -> `(G-F)`,
+IV.2 `(E-D,-D,)` -> `(E-D,)`. Dat gebeurt bij het renderen (`zonder_herhaling` in psalmpoint.py); het aantal neumen
+en dus de pointering blijven gelijk, modi.txt en Palmers pointering houden de oorspronkelijke groepen.
+
 ## 13. Psalm 11–14 op Palmer (Marco 13 december 2026)
 
 Psalm 11–14 hadden de eigen pointering van de vertaler. Sinds 13 december staan ze, net als de andere
