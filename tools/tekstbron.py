@@ -118,6 +118,8 @@ def read(path):
             cur["head"] = False
         cur["body"].append((line, w))
     for u in units:
+        if u["soort"] == "psalm":
+            standaard_meta(u)
         body = u.pop("body")
         u.pop("head")
         while body and not body[-1][0].strip():
@@ -128,6 +130,40 @@ def read(path):
         else:
             song(u, body)
     return [u for u in units if u["soort"] != "hoofdstuk" or u["tekst"].strip() or u["meta"]]
+
+
+_STANDAARD = None
+
+
+def standaardtonen():
+    """{LXX-nummer: toon} uit de kolom 'Standaard' van standaardtonen.md (Palmers opties)."""
+    global _STANDAARD
+    if _STANDAARD is None:
+        _STANDAARD = {}
+        p = os.path.join(ROOT, "standaardtonen.md")
+        if os.path.exists(p):
+            for line in open(p, encoding="utf-8"):
+                m = re.match(r"^\|\s*(\d+)\s*\|[^|]*\|[^|]*\|\s*([IVX]+(?:\.\d+)?(?:-nl)?)\s*\|", line)
+                if m:
+                    _STANDAARD[int(m.group(1))] = m.group(2)
+    return _STANDAARD
+
+
+def standaard_meta(u):
+    """Een psalm zonder `toon:` krijgt de standaardtoon uit standaardtonen.md, met `pointering: palmer`
+    en `transpose: G` (Marco 20 dec. 2026). `toon: recto tono` (of `toon: geen`) = bewust zonder melodie."""
+    m = u["meta"]
+    if m.get("toon", "").strip().lower() in ("recto tono", "geen"):
+        del m["toon"]
+        return
+    if m.get("toon"):
+        return
+    toon = standaardtonen().get(u["num"])
+    if not toon:
+        return
+    m["toon"] = toon
+    m.setdefault("pointering", "palmer")
+    m.setdefault("transpose", "G")
 
 
 def chapter_text(body):

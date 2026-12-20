@@ -138,7 +138,7 @@ lettergreep; `=`/`||` voegt de gebruiker zelf toe waar nodig.
 De gebruiker koos op 5 dec. 2026 per twijfelgeval (commentaar `gekozen:` in modi.txt): bij
 I.1, I.2, II.2, IV.6 en VIII.5 Palmers lezing (de oude eigen invoer staat erachter als "was").
 De TOONKEUZE per psalm voor 1–15 is van de gebruiker zelf: niet aanpassen.
-**Standaardtoon voor alle 150 psalmen** (Marco 11 dec.): `standaardtonen.md` (Palmers opties; criteria: geen gelijk slot bij
+**Standaardtoon voor alle 150 psalmen** (Marco 11 dec.; sinds 20 dec. automatisch voor een psalm in tekst/ zonder `toon:`, met `pointering: palmer` en `transpose: G`, `standaard_meta` in tools/tekstbron.py; `toon: recto tono` = zonder melodie): `standaardtonen.md` (Palmers opties; criteria: geen gelijk slot bij
 opeenvolgende psalmen, evenwicht over de modi, liefst geen gelijk slot binnen 5 psalmen). Nieuwe psalmen krijgen die toon als `toon:`.
 Psalm 16, 17 en 97 zijn daarop omgezet (VII.7, V.2, VI; de oude toon is nu `alternatief:`).
 Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze; psalm 118 (uit

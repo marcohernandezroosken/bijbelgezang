@@ -69,7 +69,8 @@ transpose: G
 ```
 
 - Kop: `# Psalm <nummer> | <beginwoorden>`; bij een afwijkende Hebreeuwse telling `# Psalm 11 (12) | ...`.
-- Gegevens direct onder de kop: `toon:` (de psalmtoon), `alternatief:` (om uit te proberen op de site),
+- Gegevens direct onder de kop: `toon:` (de psalmtoon; laat u die weg, dan krijgt de psalm vanzelf de standaardtoon
+  uit `standaardtonen.md` met `pointering: palmer` en `transpose: G`; `toon: recto tono` = bewust zonder melodie), `alternatief:` (om uit te proberen op de site),
   `pointering: palmer` (automatisch; zonder deze regel blijft je eigen pointering in psalm 11–14 staan
   zolang de tekst van die halfregel niet verandert), `transpose: G`.
 - `>` = het opschrift. Elke regel is een **halfregel**; per vers wisselen mediatie en slot af (bij een
