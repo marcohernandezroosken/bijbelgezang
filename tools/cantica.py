@@ -14,7 +14,7 @@ NT = [
     ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
     ("cant-pascha", "Christus, ons Pascha", "Christ, our Passover",
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
-    ("cant-romeinen-11", "Lofzang van Paulos", "Praise of Paulos", [("nt", "romeinen", 11, 33, 36)]),
+    ("cant-romeinen-11", "Lofzang van Páulos", "Praise of Páulos", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Gezegend zij de God en Vader van onze Heer Iesóus de Gezalfde", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 10)]),
     ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
