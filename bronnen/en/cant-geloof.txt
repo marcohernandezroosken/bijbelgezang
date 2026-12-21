@@ -1,0 +1,149 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         Hymn of faith
+chapter:       
+heading:       Hebrews 11:4–40
+toon:          I.5
+pointering:    palmer
+transpose:     G
+
+4. By faith Abel offered unto God a more excellent sacrifice than |Cain,
+   by which he obtained witness that |he |was |righ|teous,
+   God testifying of his |gifts:
+   and by it he being |dead |yet |spea|keth.
+
+5. By faith Enoch was translated that he should not |see |death;
+   and was not found, because |God |had |trans|la=ted =him:
+   for before his translation he had this testi|mo|ny,
+   |that |he |pleased |God.
+
+6. But without faith it is impossible to |please |him:
+   for he that cometh to God must be|lieve |that |he |is,
+   and that he is a |re|war=der
+   of them that dili|gent|ly |seek |him.
+
+7. By faith Noah, being warned of God of things not seen as |yet,
+   moved with fear, prepared an ark to the |sav|ing |of |his =house;
+   by the which he condemned the |world,
+   and became heir of the righteousness |which |is |by |faith.
+
+8. By faith Abraham, when he was called to go out into a |place
+   which he should after receive for an in|he|ri|tance, |obe=yed;
+   and he |went |out,
+   not knowing |whi|ther |he |went.
+
+9. By faith he sojourned in the land of |pro|mise,
+   as in |a |strange |coun|try,
+   dwelling in tabernacles with Isaac and |Ja|cob,
+   the heirs with him of |the |same |pro|mise:
+
+10. For he looked for a city which hath foun|da|tions,
+   whose builder and |ma|ker |is |God.
+
+11. Through faith also Sara herself received strength to con|ceive |seed,
+   and was delivered of a child when |she |was |past |age,
+   because she judged him |faith|ful
+   |who |had |pro|mised.
+
+12. Therefore sprang there even of one, and him as good as |dead,
+   so many as the stars of the |sky |in |mul|ti=tude,
+   and as the |sand
+   which is by the sea shore in|nu|me|ra|ble.
+
+13. These all died in faith, not having received the |pro|mi=ses,
+   but having |seen |them |a|far =off,
+   and were persuaded of them, and em|braced |them,
+   and confessed that they were strangers and |pil|grims |on |the =earth.
+
+14. For they that say such things de|clare
+   plainly that they |seek |a |coun|try.
+
+15. And truly, if they had been mindful of that country from whence they |came |out,
+   they might have had opportunity |to |have |re|turned.
+
+16. But now they desire a better |coun|try,
+   that is, |an |heav|en|ly:
+   wherefore God is not ashamed to be called their |God:
+   for he hath prepared for |them |a |ci|ty.
+
+17. By faith Abraham, when he was tried, offered up |I|saac:
+   and he that had received the promises offered up his |on|ly |be|got=ten =son,
+
+18. Of whom it was |said,
+   That in Isaac shall |thy |seed |be |called:
+
+19. Accounting that God was able to raise him up, even from the |dead;
+   from whence also he received him |in |a |fi|gure.
+
+20. By faith Isaac blessed |Ja|cob
+   and Esau con|cern|ing |things |to =come.
+
+21. By faith Jacob, when he was a dying, blessed both the sons of |Jo|seph;
+   and worshipped, leaning upon the |top |of |his |staff.
+
+22. By faith Joseph, when he died, made mention of the departing of the children of |Is|ra=el;
+   and gave commandment con|cern|ing |his |bones.
+
+23. By faith Moses, when he was born, was hid three months of his |pa|rents,
+   because they saw he was |a |pro|per |child;
+   and they were not a|fraid
+   of the |king’s |com|mand|ment.
+
+24. By faith Moses, when he was come to |years,
+   refused to be called the son of |Pha|raoh’s |daugh|ter;
+
+25. Choosing rather to suffer affliction with the people of |God,
+   than to enjoy the pleasures of |sin |for |a |sea=son;
+
+26. Esteeming the reproach of Christ greater riches than the treasures in |E|gypt:
+   for he had respect unto the recompence |of |the |re|ward.
+
+27. By faith he forsook Egypt, not fearing the wrath of the |king:
+   for he endured, as seeing him who |is |in|vi|si=ble.
+
+28. Through faith he kept the passover, and the sprinkling of |blood,
+   lest he that destroyed the |first|born |should |touch =them.
+
+29. By faith they passed through the Red sea as by |dry |land:
+   which the Egyptians assaying |to |do |were |drowned.
+
+30. By faith the walls of Jericho |fell |down,
+   after they were compassed a|bout |se|ven |days.
+
+31. By faith the harlot Rahab perished not with them that be|lieved |not,
+   when she had re|ceived |the |spies |with =peace.
+
+32. And what shall I |more |say?
+   for the time would fail me to |tell |of |Ge|deon,
+   and of Barak, and of Samson, and of |Jeph|thae;
+   of David also, and Samuel, and |of |the |pro|phets:
+
+33. Who through faith subdued kingdoms, wrought |righ|teous=ness,
+   obtained promises, stopped the |mouths |of |li|ons,
+
+34. Quenched the violence of fire, escaped the edge of the |sword,
+   out of |weak|ness |were |made =strong,
+   waxed valiant in |fight,
+   turned to flight the armies of |the |a|li|ens.
+
+35. Women received their dead raised to life a|gain:
+   and others were tortured, not ac|cept|ing |de|li=ve=rance;
+   that they might ob|tain
+   a |bet|ter |re|sur=rec=tion:
+
+36. And others had trial of cruel mockings and |scourg|ings,
+   yea, moreover of |bonds |and |im|pri=son=ment:
+
+37. They were stoned, they were sawn a|sun|der,
+   were tempted, were |slain |with |the |sword:
+   they wandered about in sheepskins and |goat|skins;
+   being destitute, af|flic|ted, |tor|men=ted;
+
+38. (Of whom the world was not |wor|thy:)
+   they wandered in deserts, and in mountains, and in dens and |caves |of |the |earth.
+
+39. And these all, having obtained a good report |through |faith,
+   re|ceived |not |the |pro=mise:
+
+40. God having provided some better |thing |for =us,
+   that they without us should not |be |made |per|fect.

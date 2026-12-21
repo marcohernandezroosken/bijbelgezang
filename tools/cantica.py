@@ -15,11 +15,13 @@ NT = [
     ("cant-pascha", "Paaslied (Christus ons Pascha)", "Christ our Passover",
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
     ("cant-romeinen-11", "O the depth of the riches", "O the depth of the riches", [("nt", "romeinen", 11, 33, 36)]),
-    ("cant-liefde", "Lied van de liefde", "Song of love", [("nt", "1-korintiers", 13, 4, 13)]),
+    ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Blessed be the God and Father of our Lord Jesus Christ", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 12)]),
     ("cant-timotheos", "Belijdenissen uit Timótheos", "Confessions from Timótheos",   # Marco 21 dec.: beschrijvende titel
      [("nt", "1-timoteus", 1, 17, 17), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
+    # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
+    ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
     ("cant-petros", "Christ also suffered for us", "Christ also suffered for us", [("nt", "1-petrus", 2, 21, 25)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
     ("cant-openbaring", "Oden van Openbaring", "Odes of Revelation",   # Marco 21 dec.: beschrijvende titel
@@ -85,7 +87,7 @@ OT = [
 TONEN = {
     # NT-cyclus
     "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-pascha": "V.1", "cant-liefde": "IV.4",
-    "cant-timotheos": "III.5", "cant-petros": "II.2",
+    "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-geloof": "I.5",   # toon voorgesteld door Claude 21 dec.
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
     "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
@@ -198,6 +200,21 @@ INDELING = {
                              "all things were created / by him, and for him:",
     ("kolossenzen", "1:20"): "And, having made peace through the blood of his cross, / by him to reconcile all things unto himself; / "
                              "by him, I say, / whether they be things in earth, or things in heaven.",
+    # Hymne van het geloof (Hebreeën 11, Marco 21 dec.): zonder buigingen
+    ("hebreeen", "11:4"): "By faith Abel offered unto God a more excellent sacrifice than Cain, / by which he obtained witness that he was righteous, / God testifying of his gifts: / and by it he being dead yet speaketh.",
+    ("hebreeen", "11:5"): "By faith Enoch was translated that he should not see death; / and was not found, because God had translated him: / for before his translation he had this testimony, / that he pleased God.",
+    ("hebreeen", "11:6"): "But without faith it is impossible to please him: / for he that cometh to God must believe that he is, / and that he is a rewarder / of them that diligently seek him.",
+    ("hebreeen", "11:8"): "By faith Abraham, when he was called to go out into a place / which he should after receive for an inheritance, obeyed; / and he went out, / not knowing whither he went.",
+    ("hebreeen", "11:11"): "Through faith also Sara herself received strength to conceive seed, / and was delivered of a child when she was past age, / because she judged him faithful / who had promised.",
+    ("hebreeen", "11:12"): "Therefore sprang there even of one, and him as good as dead, / so many as the stars of the sky in multitude, / and as the sand / which is by the sea shore innumerable.",
+    ("hebreeen", "11:19"): "Accounting that God was able to raise him up, even from the dead; / from whence also he received him in a figure.",
+    ("hebreeen", "11:21"): "By faith Jacob, when he was a dying, blessed both the sons of Joseph; / and worshipped, leaning upon the top of his staff.",
+    ("hebreeen", "11:22"): "By faith Joseph, when he died, made mention of the departing of the children of Israel; / and gave commandment concerning his bones.",
+    ("hebreeen", "11:23"): "By faith Moses, when he was born, was hid three months of his parents, / because they saw he was a proper child; / and they were not afraid / of the king’s commandment.",
+    ("hebreeen", "11:32"): "And what shall I more say? / for the time would fail me to tell of Gedeon, / and of Barak, and of Samson, and of Jephthae; / of David also, and Samuel, and of the prophets:",
+    ("hebreeen", "11:34"): "Quenched the violence of fire, escaped the edge of the sword, / out of weakness were made strong, / waxed valiant in fight, / turned to flight the armies of the aliens.",
+    ("hebreeen", "11:35"): "Women received their dead raised to life again: / and others were tortured, not accepting deliverance; / that they might obtain / a better resurrection:",
+    ("hebreeen", "11:38"): "(Of whom the world was not worthy:) / they wandered in deserts, and in mountains, and in dens and caves of the earth.",
     ("1-timoteus", "1:17"): "Now unto the King eternal, immortal, invisible, † the only wise God, / "
                             "be honour and glory for ever and ever. Amen.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "
