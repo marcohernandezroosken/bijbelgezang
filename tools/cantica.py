@@ -14,7 +14,6 @@ NT = [
     ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
     ("cant-pascha", "Paaslied (Christus ons Pascha)", "Christ our Passover",
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
-    ("cant-proloog", "Proloog van Ioánnes", "Prologue of Ioánnes", [("nt", "johannes", 1, 1, 14)]),
     ("cant-romeinen-11", "O the depth of the riches", "O the depth of the riches", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Lied van de liefde", "Song of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Blessed be the God and Father of our Lord Jesus Christ", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 14)]),
@@ -91,7 +90,7 @@ TONEN = {
     "cant-timotheos": "III.5", "cant-petros": "II.2",
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
-    "cant-proloog": "III.4", "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
+    "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
     "cant-doxologieen": "VIII.6",
     # OT
     "cant-ionas": "I.3", "cant-tobit-1": "IV.5", "cant-tobit-2": "V.1",
