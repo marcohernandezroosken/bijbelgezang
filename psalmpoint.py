@@ -399,7 +399,9 @@ MODE_FIELDS = ("intonation", "reciting note", "mediation", "ending")
 def load_modes(path):
     """modi.txt -> {modus: {intonation, reciting note, mediation, ending}}.
     One mode per line: name, intonation, reciting note, mediation, ending
-    (whitespace-separated); '#' starts a comment."""
+    (whitespace-separated), and optionally a 6th column with a SECOND reciting
+    note (tonus peregrinus, Marco 21 dec.): the note the second half of every
+    verse recites on, still written as a plain A-G letter; '#' starts a comment."""
     modes = {}
     with open(path, encoding="utf-8") as f:
         for ln, line in enumerate(f, 1):
@@ -407,10 +409,11 @@ def load_modes(path):
             if not line:
                 continue
             parts = line.split()
-            if len(parts) != 5:
+            if len(parts) not in (5, 6):
                 raise ValueError(f"{path}:{ln}: expected 'modus intonatie reciteertoon "
-                                 f"mediatie slot', got {line!r}")
-            modes[parts[0]] = dict(zip(MODE_FIELDS, parts[1:]))
+                                 f"mediatie slot [reciteertoon2]', got {line!r}")
+            modes[parts[0]] = dict(zip(MODE_FIELDS, parts[1:5]))
+            modes[parts[0]]["reciting note 2"] = parts[5] if len(parts) == 6 else ""
     for name, m in list(modes.items()):            # '-nk': accent op stijgende noten (proef Marco 10 dec.)
         if name.endswith(("-nl", "-plechtig")) or m["ending"] == "-":
             continue
@@ -481,7 +484,7 @@ def rubriek_html(rb, extra=""):
 
 def parse_file(path):
     meta = {"label": "Psalm", "chapter": "", "psalmtitle": "", "heading": "auto", "heading_words": "5",
-            "subtitle": "", "tenor": "C", "reciting note": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no", "pointering": "",
+            "subtitle": "", "tenor": "C", "reciting note": "", "reciting note 2": "", "intonation": "", "intonation_each_verse": "no", "plechtig": "no", "pointering": "",
             "tenor_on_line": "yes", "transpose": "", "legend": "no", "title": "",
             "mediation": "", "ending": "", "toon": "", "alternatief": "", "psalmgewijs": ""}
     keys = "|".join(sorted(meta, key=len, reverse=True))
@@ -535,6 +538,15 @@ def parse_file(path):
     meta["tenor"] = (meta["tenor"].strip().upper() or "C")[0]
     if meta["tenor"] not in LETTERS:
         raise ValueError("tenor must be a letter A-G")
+    # Tonus peregrinus (Marco 21 dec.): the second half of every verse recites on a
+    # DIFFERENT note (modi.txt's 6th column). Everything else -- the mediation/ending
+    # formulas, the pointing -- is still written with plain A-G letters relative to
+    # 'tenor' as usual (e.g. 'G' for a note a step below an A tenor); only the plain
+    # recitation of an 'end'-role line (see song_layout's 'roles') needs to know how
+    # far below/above the tenor that second reciting note sits (html_line_sing).
+    meta["tenor2"] = (meta["reciting note 2"].strip().upper() or "")[:1]
+    if meta["tenor2"] and meta["tenor2"] not in LETTERS:
+        raise ValueError("reciting note 2 must be a letter A-G")
     # The header's mediation / ending go on the marked (| = ||) half-lines.  They
     # alternate through the whole song, also across verse numbers (a half-verse may
     # stand in a verse of its own): 1st = mediation (printed with a '*'), 2nd = ending
@@ -2012,8 +2024,12 @@ def opstart_klemtoon(words):
 def html_line_sing(words, st, meta, ctr):
     """-> (html, entries). Every syllable is a highlightable <span class="syl">; entries
     are [elementIndex, pitches_or_null, beats]. Reciting text is split into syllables
-    automatically; the last syllable of the line (the cadence note) is held 2 beats."""
-    tenor_m = step_to_midi(meta, 0)
+    automatically; the last syllable of the line (the cadence note) is held 2 beats.
+    Tonus peregrinus (Marco 21 dec.): on an 'end'-role line (st['rol'], see song_layout),
+    plain recitation sits on 'tenor2' instead of 'tenor' -- the formula notes themselves
+    need no such switch, since they are plain A-G letters already relative to 'tenor'."""
+    basis = note_step(meta["tenor2"], meta["tenor"]) if meta.get("tenor2") and st.get("rol") == "end" else 0
+    tenor_m = step_to_midi(meta, basis)
     html, entries, last_real = [], [], -1
 
     def add(text, pitches, beats=1.0, cls="syl", pointed=0, rol=""):
