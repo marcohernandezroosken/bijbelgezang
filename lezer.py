@@ -679,7 +679,7 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
     for d in dagen:
         z = [ps_key(*x[1:]) if x[0] == 'ps' else c_key(x[1]) for x in d['z']]
         uit.append({'n': d['n'], 'o': d['o'], 'z': z, 'c': c_key(d['c'])})
-    data = {'boek': boek, 'zang': zang, 'dagen': uit, 'samen': jaarplan.SAMEN}   # samen: één regel 'Openbaring 2–3'
+    data = {'boek': boek, 'zang': zang, 'dagen': uit}
     txt = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
     path = os.path.join(lz_dir, 'jaarplan.json')
     if not os.path.exists(path) or open(path, encoding='utf-8').read() != txt:
@@ -800,12 +800,16 @@ def leesplan(out_dir, site, data, boeken, nl, root):
                    f'<main>\n<h1>{titel}</h1>\n{body}\n{zang}</main>\n</body>\n</html>\n')
             schrijf(dag(n, e + g), doc)
         # de gewone weergave: de hoofdstukken haalt lezer.js op
-        chs = [[f'{sl}-{c}', naam(sl, c)] for sl, c in x['n'] + x['o']]
-        for k in range(1, len(chs)):                 # Marco 20 dec.: Openbaring 2 en 3 als één kop 'Openbaring 2–3'
-            (s0, c0), (s1, c1) = (x['n'] + x['o'])[k - 1], (x['n'] + x['o'])[k]
-            if s0 == s1 and [s0, c0, c1] in [list(t) for t in data.get('samen', [])]:
-                chs[k - 1][1] = f'{chs[k - 1][1]}–{c1}'
+        seq = x['n'] + x['o']
+        chs = [[f'{sl}-{c}', naam(sl, c)] for sl, c in seq]
+        head = 0                     # Marco 21 dec.: opeenvolgende hoofdstukken altijd als één kop ('Openbaring 2–3')
+        for k in range(1, len(chs)):
+            (s0, c0), (s1, c1) = seq[k - 1], seq[k]
+            if s0 == s1 and c0.isdigit() and c1.isdigit() and int(c1) == int(c0) + 1:
+                chs[head][1] = naam(s0, seq[head][1]) + f'–{c1}'
                 chs[k][1] = ''
+            else:
+                head = k
         nav = lambda cls='': (f'<nav class="pnav {cls}"><a class="prev" href="{dag(vor)}" title="{T["vorige"]}" aria-label="{T["vorige"]}">‹</a>'
                               f'<a class="home" href="../index.html">{T["terug"]}</a>'
                               f'<a class="next" href="{dag(volg)}" title="{T["volgende"]}" aria-label="{T["volgende"]}">›</a></nav>')
