@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Blessed be the God and Father of our Lord Jesus Christ
 chapter:       
-heading:       Ephesians 1:3–12
+heading:       Ephesians 1:3–9, 12
 toon:          VII.5
 pointering:    palmer
 transpose:     G
@@ -27,16 +27,6 @@ transpose:     G
 
 9. Having made known unto us the |mys|te|ry |of =his =will,
    according to his good pleasure which he hath |pur|posed |in |him=self:
-
-10. That in the dispensation of the |ful|ness |of |times
-   he might gather together in |one |all |things |in =Christ,
-   both which are in heaven, and |which |are |on |earth;
-   |e|ven |in |him:
-
-11. In whom also we have ob|tained |an |in|he=ri=tance,
-   being predestinated according to the |pur|pose |of |him
-   who |wor|keth |all |things
-   after the counsel |of |his |own |will:
 
 12. That we should be to the |praise |of |his |glo=ry,
    who first |trus|ted |in |Christ.
