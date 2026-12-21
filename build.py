@@ -369,6 +369,7 @@ def brenton(a, available):
         nl_dir = os.path.join(OUT, "brenton")
         os.makedirs(nl_dir, exist_ok=True)
         alleen_en = {it[1] for it in items if not it[3]}
+        naam_nl = {c[0]: c[1] for c in cantica.ALLE}      # Nederlandse namen van de canticles (Marco 21 dec.)
         for f in glob.glob(os.path.join(nl_dir, "*.html")):
             if os.path.basename(f)[:-5] not in alleen_en:
                 os.remove(f)
@@ -378,10 +379,12 @@ def brenton(a, available):
                 if ui == "nl" and nl_rel:
                     continue
                 meta, verses = pp.parse_file(os.path.join(BRENTON_SRC, stem + ".txt"))
+                if ui == "nl" and stem in naam_nl:
+                    meta["label"] = naam_nl[stem]
                 pr = items[k - 1] if k else None
                 nx = items[k + 1] if k + 1 < len(items) else None
                 if ui == "nl":                   # buren met een Nederlandse pagina: daarheen
-                    buur = lambda it: (f"../{it[3]}" if it[3] else f"{it[1]}.html", it[2]) if it else None
+                    buur = lambda it: (f"../{it[3]}" if it[3] else f"{it[1]}.html", naam_nl.get(it[1], it[2])) if it else None
                     nav = {"prev": buur(pr), "next": buur(nx)}
                 else:
                     nav = {"prev": (f"{pr[1]}.html", pr[2]) if pr else None,
