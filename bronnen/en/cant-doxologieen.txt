@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Now to him that is of power to stablish you
+label:         Doxologies
 chapter:       
 heading:       Romans 16:25–27; Hebrews 13:20–21; Ióudas 1:24–25
 toon:          VIII.6

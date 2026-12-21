@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Holy, holy, holy, Lord God Almighty
+label:         Odes of Revelation
 chapter:       
 heading:       Revelation 4:8, 11; 5:9–14; 7:9–12; 11:15, 17–18; 12:10–12; 15:3–4; 19:1–8
 toon:          VIII.5

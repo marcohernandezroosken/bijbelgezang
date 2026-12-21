@@ -18,19 +18,19 @@ NT = [
     ("cant-romeinen-11", "O the depth of the riches", "O the depth of the riches", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Lied van de liefde", "Song of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Blessed be the God and Father of our Lord Jesus Christ", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 14)]),
-    ("cant-timotheos", "Now unto the King eternal, immortal, invisible", "Now unto the King eternal, immortal, invisible",
+    ("cant-timotheos", "Belijdenissen uit Timótheos", "Confessions from Timótheos",   # Marco 21 dec.: beschrijvende titel
      [("nt", "1-timoteus", 1, 17, 17), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
     ("cant-petros", "Christ also suffered for us", "Christ also suffered for us", [("nt", "1-petrus", 2, 21, 25)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
-    ("cant-openbaring", "Holy, holy, holy, Lord God Almighty", "Holy, holy, holy, Lord God Almighty",
+    ("cant-openbaring", "Oden van Openbaring", "Odes of Revelation",   # Marco 21 dec.: beschrijvende titel
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
       ("nt", "openbaring", 7, 9, 12), ("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
       ("nt", "openbaring", 12, 10, 12), ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
       ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
-    ("cant-doxologieen", "Now to him that is of power to stablish you", "Now to him that is of power to stablish you",
+    ("cant-doxologieen", "Doxologieën", "Doxologies",   # samengesteld: beschrijvende titel (Marco 21 dec.)
      [("nt", "romeinen", 16, 25, 27), ("nt", "hebreeen", 13, 20, 21), ("nt", "judas", 1, 24, 25)]),
 ]
 
