@@ -1,0 +1,220 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         I am the man that sees poverty
+chapter:       
+heading:       Lamentations 3:1–66
+toon:          VI
+pointering:    palmer
+transpose:     G
+
+~ 1 Aleph.
+1. I am the man that sees |po|ver=ty,
+   through the rod of his |wrath |u|pon |me.
+
+2. He has |ta|ken =me,
+   and led me a|way |in|to |dark=ness,
+   and not into |light.
+
+3. Nay, against me has he turned his |hand |all |the |day.
+
+4. He has made old my flesh and my |skin;
+   he has |bro|ken |my |bones.
+
+~ 5 Beth.
+5. He has built against me, and compassed my |head,
+   and brought tra|vail |u|pon |me.
+
+6. He has set me in dark |pla|ces,
+   as them that |have |long |been |dead.
+
+7. He has builded against me, and I cannot |come |forth:
+   he has made my |bra|zen |chain |hea=vy.
+
+~ 8 Gimel.
+8. Yea, though I cry and |shout,
+   he |shuts |out |my |prayer.
+
+~ 9 Daleth.
+9. He has built up my |ways,
+   he |has |hedged |my |paths;
+
+10. He has troubled me, as a she-bear lying in |wait:
+   he is to me as a lion in |se|cret |pla|ces.
+
+11. He pursued me after I departed, and brought me to a |stand:
+   he has |ut|ter|ly |ruined =me.
+
+~ 12 He.
+12. He has bent his |bow,
+   and set me as a |mark |for |the |ar=row.
+
+13. He has caused the arrows of |his
+   quiver to enter |in|to |my |reins.
+
+14. I became a laughing-stock to all my |peo|ple;
+   and their |song |all |the |day.
+
+~ 15 Vau.
+15. He has filled me with |bit|ter=ness,
+   he has |drenched |me |with |gall.
+
+16. And he has dashed out my teeth with |gra|vel,
+   he has |fed |me |with |a=shes.
+
+17. He has also removed my soul from |peace:
+   I for|got |pros|pe|ri=ty.
+
+18. Therefore my success has |pe|rished,
+   and my |hope |from |the |Lord.
+
+~ 19 Zain.
+19. I remembered by reason of my |po|ver=ty,
+   and because of persecution my bitterness and gall shall |be |re|mem|bered;
+
+20. And my |soul |shall
+   |me|di|tate |with =me.
+
+21. This will I lay up in my |heart,
+   therefore |will |I |en|dure.
+
+~ 25 Teth.
+25. The Lord is good to them that |wait |for =him:
+   the |soul |which |shall |seek =him
+
+26. Is good, and shall |wait |for,
+   and quietly expect sal|va|tion |of |the =Lord.
+
+~ 27 Teth.
+27. It is good for a man when he bears a yoke in his |youth.
+
+28. He |will |sit |a|lone,
+   and be |si|lent,
+   because he has |borne |it |u|pon =him.
+
+~ 30 Jod.
+30. He will give his cheek to him that |smites |him:
+   he will be filled |full |with |re|proa=ches.
+
+31. For the Lord |will |not
+   re|ject |for |e|ver.
+
+~ 32 Chaph.
+32. For he that has brought down will |pi|ty,
+   and that according to the abundance |of |his |mer|cy.
+
+33. He has not answered in anger from his |heart,
+   though he has brought low the |chil|dren |of |a =man.
+
+~ 34 Lamed.
+34. To bring down under his |feet
+   all the |pri|so|ners |of =the =earth,
+
+35. To turn aside the judgment |of |a
+   man before the |face |of |the |Most =High,
+
+36. To condemn a man unjustly in his |judg|ment,
+   the Lord has not |gi|ven |com|mand=ment.
+
+37. Who has thus spoken, and it has come to |pass?
+   the Lord has |not |com|man|ded =it.
+
+38. Out of the mouth of the |Most |High
+   there shall not come forth |e|vil |and |good.
+
+~ 39 Mem.
+39. Why should a living man com|plain,
+   a man con|cern|ing |his |sin?
+
+~ 40 Nun.
+40. Our way has been searched out and e|xa|mined,
+   and we will |turn |to |the |Lord.
+
+41. Let us lift up our |hearts |with =our
+   hands to the lofty |One |in |heav|en.
+
+42. We have sinned, we have trans|gressed;
+   and thou |hast |not |par|doned.
+
+~ 43 Samech.
+43. Thou hast visited us in wrath, and driven us a|way:
+   thou hast slain, thou |hast |not |pi|tied.
+
+44. Thou hast veiled thyself with a cloud because of |prayer,
+   that |I |might |be |blind,
+
+45. And be cast |off. |Ain.
+   Thou hast set us alone in the |midst |of |the |na=tions.
+
+46. All our enemies |have
+   opened their |mouth |a|gainst |us.
+
+47. Fear and wrath are come upon |us,
+   sus|pense |and |des|truc=tion.
+
+48. Mine eye shall pour down torrents of |wa|ter,
+   for the destruction of the daughter |of |my |peo|ple.
+
+~ 49 Phe.
+49. Mine eye is drowned with tears, and I will not be |si|lent,
+   so that |there |shall |be |no =rest,
+
+50. Until the Lord |look |down,
+   and be|hold |from |heav|en.
+
+51. Mine eye shall prey upon my |soul,
+   because of all the daughters |of |the |ci|ty.
+
+~ 52 Tsade.
+52. The fowlers chased me as a |spar|row,
+   all mine enemies destroyed my life in a |pit |wi|thout |cause,
+
+53. And |laid |a
+   |stone |u|pon |me.
+
+54. Water flowed over my |head:
+   I said, |I |am |cut |off.
+
+~ 55 Koph.
+55. I called upon thy |name,
+   O Lord, out of the |lo|west |dun|geon.
+
+56. Thou heardest my |voice:
+   close not thine ears to |my |sup|pli|ca=tion.
+
+57. Thou drewest nigh to my |help:
+   in the day wherein I called upon thee thou |saidst |to |me, |Fear =not.
+
+~ 58 Rechs.
+58. O Lord, thou hast pleaded the causes of my |soul;
+   thou |hast |re|deemed |my =life.
+
+59. Thou hast seen, O Lord, my |trou|bles:
+   thou |hast |judged |my |cause.
+
+60. Thou hast seen all their |ven|geance,
+   thou hast looked on all their de|vi|ces |a|gainst =me.
+
+~ 61 Chsen.
+61. Thou hast heard their re|proach
+   and all their de|vi|ces |a|gainst =me;
+
+62. The lips of them that rose up a|gainst |me,
+   and their plots a|gainst |me |all |the =day;
+
+63. Their sitting down and their rising |up:
+   look thou |u|pon |their |eyes.
+
+64. Thou wilt render them a |re|com=pence,
+   O Lord, according to the |works |of |their |hands.
+
+~ 65 Thau.
+65. Thou wilt give them as a |co|ver=ing,
+   the |grief |of |my |heart.
+
+66. Thou wilt persecute them in |an|ger,
+   and wilt consume them from under the |heav|en, |O |Lord.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

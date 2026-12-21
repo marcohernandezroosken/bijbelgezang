@@ -1,0 +1,151 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         How has the Lord darkened in his wrath the daughter of Sion
+chapter:       
+heading:       Lamentations 2:1–22
+toon:          IV.6
+pointering:    palmer
+transpose:     G
+
+~ 1 Aleph.
+1. How has the Lord darkened in his wrath the |daugh|ter |of |Si=on!
+   he has cast down the glory of Israel from heaven to earth, †
+   and has not remembered his |foot=stool.
+
+~ 2 Beth.
+2. In the day of his wrath the Lord has overwhelmed her as in the |sea, |and |not |spared:
+   he has brought down in his fury all the beautiful things of |Ja=cob;
+   he has brought down to the ground the strong-holds of the |daugh|ter |of |Ju=da:
+   he has profaned her king and her |prin=ces.
+
+~ 3 Gimel.
+3. He has broken in his fierce anger all the |horn |of |Is|ra=el:
+   he has turned back his right hand from the face of the enemy, †
+   and has kindled a flame in Jacob as fire, †
+   and it has devoured all things round a|bout.
+
+~ 4 Daleth.
+4. He has bent his bow as an op|pos|ing |e|ne=my:
+   he has strengthened his right hand as an adversary, †
+   and has destroyed all the desirable things of my †
+   eyes in the tabernacle of the daughter of Sion: †
+   he has poured forth his anger as |fire.
+
+~ 5 He.
+5. The Lord is become as an enemy: †
+   he has overwhelmed Israel as in the sea, †
+   he has over|whelmed |her |pa|la=ces:
+   he has destroyed his strong-holds, †
+   and has multiplied the afflicted and humbled ones to the daughter of |Ju=da.
+
+~ 6 Vau.
+6. And he has scattered his tabernacle as a vine, †
+   he |has |marred |his |feast:
+   the Lord has forgotten the feast and the sabbath which he appointed in Sion, †
+   and in the fury of his wrath has vexed the king, and priest, and |prince.
+
+~ 7 Zain.
+7. The Lord has rejected his altar, †
+   he has cast off his sanctuary, †
+   he has broken by the hand of the enemy the wall of |her |pa|la|ces;
+   they have uttered their voice in the house of the Lord as on a feast |day.
+
+~ 8 Heth.
+8. And he has turned to destroy the wall of the |daugh|ter |of |Zion:
+   he has stretched out the measuring line, †
+   he has not turned back his hand from afflicting her: †
+   therefore the bulwark mourned, and the wall was weakened with |it.
+
+~ 9 Teth.
+9. Her gates are sunk into the ground: †
+   he has destroyed and broken to pieces her bars, †
+   and her king and her prince a|mong |the |Gen|tiles:
+   there is no law, nay, her prophets have seen no vision from the |Lord.
+
+~ 10 Jod.
+10. The elders of the daughter of Sion have sat upon the ground, †
+   they |have |kept |si|lence:
+   they have cast up dust upon their |heads;
+   they have girded them|selves |with |sack|cloths:
+   they have brought down to the ground the chief virgins in Je|ru=sa=lem.
+
+~ 11 Chaph.
+11. Mine eyes have failed with tears, my heart is troubled, †
+   my glory is cast down to the ground, †
+   for the destruction of the daughter |of |my |peo|ple;
+   while the infant and suckling swoon in the streets of the |ci=ty.
+
+~ 12 Lamed.
+12. They |said |to |their |mo=thers,
+   Where is corn and |wine?
+   while they fainted like wounded men in the |streets |of |the |ci=ty,
+   while their souls were poured out into their mother's |bo=som.
+
+~ 13 Mem.
+13. What shall I |tes|ti|fy |to =thee,
+   or what shall I compare to thee, O daughter of Je|ru=sa=lem?
+   who shall save and comfort thee, O virgin |daugh|ter |of |Si=on?
+   for the cup of thy destruction is enlarged: who shall heal |thee?
+
+~ 14 Nun.
+14. Thy prophets have seen for thee |va|ni|ties |and =fol=ly:
+   and they have not discovered thine iniquity, †
+   to turn back thy cap|ti=vi=ty;
+   but they have seen for |thee |vain |bur|dens,
+   and worthless |vi=sions.
+
+~ 15 Samech.
+15. All that go by the way have |clapped |their |hands |at =thee;
+   they have hissed and shaken their head at the daughter of Je|ru=sa=lem.
+   Is this the |ci|ty, |they |say,
+   the crown of joy of all the |earth?
+
+~ 16 Ain.
+16. All thine enemies have opened their |mouth |a|gainst |thee:
+   they have hissed and gnashed their teeth, and said, We have swallowed her |up:
+   moreover this is the |day |which |we |looked =for;
+   we have found it, we have seen |it.
+
+~ 17 Phe.
+17. The Lord has done that |which |he |pur|posed;
+   he has accomplished his word, †
+   even the things which he commanded from the ancient |days:
+   he has thrown down, |and |has |not |spared:
+   and he has caused the enemy to rejoice over thee, †
+   he has exalted the horn of him that afflicted |thee.
+
+~ 18 Tsade.
+18. Their heart cried to the Lord, Ye |walls |of |Si|on,
+   pour down tears like torrents day and |night:
+   |give |thy|self |no =rest;
+   let not the apple of thine eyes |cease.
+
+~ 19 Koph.
+19. Arise, rejoice in the night at the be|ginn|ing |of |thy =watch:
+   pour out thy heart as water before the face of the |Lord:
+   lift up thy hands to him for the |life |of |thine |in=fants,
+   who faint for hunger at the top of all the |streets.
+
+~ 20 Rhechs.
+20. Behold, O Lord, and see for whom thou |hast |ga|thered |thus.
+   Shall the women eat the fruit of their womb? †
+   the cook has made a |ga=ther=ing:
+   shall the infants sucking at |the |breasts |be |slain?
+   wilt thou slay the priest and prophet in the sanctuary of the |Lord?
+
+~ 21 Chsen.
+21. The child and old man have lain |down |in |the |street:
+   my virgins and my young men are gone into cap|ti=vi=ty:
+   thou hast slain them with the |sword |and |with |fa=mine;
+   in the day of thy wrath thou hast mangled them, thou hast not |spared.
+
+~ 22 Thau.
+22. He has called my sojourners round about to a solemn day, †
+   and there was not in the day of the wrath of †
+   the Lord any one that es|caped |or |was |left;
+   whereas I have strengthened and multiplied all mine |e=ne=mies.
+
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth upon the |throne,
+   and |un|to |the |Lamb
+   for ever and ever. |A=men.

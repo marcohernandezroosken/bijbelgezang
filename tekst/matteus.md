@@ -37,8 +37,6 @@ transpose: G
 [12] Verblijd u en verheug u,
     want zo hebben zij ook de profeten vervolgd † die er voor u allen waren.
 
-[doxologie]
-
 ## 6
 bron: De Liturgie (Onze Vader)
 
@@ -57,5 +55,3 @@ transpose: G
     zoals ook wij onze schuldenaren vergeven.
 [13] En leid ons niet in beproeving,
     maar verlos ons van de boze. Amen.
-
-[doxologie]

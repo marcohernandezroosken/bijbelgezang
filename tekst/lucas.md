@@ -37,8 +37,6 @@ transpose: G
 [55] Zoals Hij gesproken heeft tot onze vaders:
     tot Abraä́m, en zijn zaad tot in eeuwigheid.”
 
-[doxologie]
-
 ### ode-zacharias | Ode van Zacharías | Lóukas 1:68–79
 toon: II.1-nl
 plechtig: ja
@@ -85,8 +83,6 @@ transpose: G
 [79] om te schijnen op hen die gezeten zijn in de duisternis en de schaduw van de dood;
     om onze voeten te richten in de weg van de vrede.”
 
-[doxologie]
-
 ## 2
 
 ### ode-sumeon | Ode van Sumeón | Lóukas 2:29–32
@@ -103,5 +99,3 @@ transpose: G
 
 [32] een Licht tot openbaring voor de natiën,
     en de Glorie van Uw volk, Israël!”
-
-[doxologie]

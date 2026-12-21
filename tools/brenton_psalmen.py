@@ -352,7 +352,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
         out.append(f"{v}. " + regels[0])
         out += ["   " + r for r in regels[1:]]
         out.append("")
-    out += DOXO
+    # Marco 21 dec.: geen doxologie meer aan het eind van de NT-oden
     return "\n".join(out) + "\n"
 
 
@@ -374,10 +374,11 @@ def maak_cant(slug, naam, ranges, plaats, toon):
             hfdst[-1][1].append(r)
         else:
             hfdst.append(((r[1], r[2]), [r]))
-    zangers = cantica.ZANGERS.get(slug)  # alleen wie zingt, "h:v" bij een nieuw hoofdstuk (Marco 21 dec.)
+    zangers = cantica.ZANGERS.get(slug)  # alleen wie zingt (Marco 21 dec.)
+    hv = slug in cantica.HV              # "h:v" bij een nieuw hoofdstuk, geen hoofdstukkop (Marco 21 dec.)
     laatste_h = None                     # hoofdstuk van het laatst getoonde vers
     kop_van = {}
-    if len(hfdst) > 1 and zangers is None:
+    if len(hfdst) > 1 and not hv:
         for (boek, h), rs in hfdst:
             kop_van[(boek, h, rs[0][3])] = f"{cantica.NAMEN_EN.get(boek, boek)} {h}"   # alleen het hoofdstuk (Marco 19 dec.)
     for deel, boek, h, v1, v2 in ranges:
@@ -408,6 +409,10 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if eind:
                     assert t.endswith(eind), (boek, ref, eind)
                     na, t = eind, t[:-len(eind)].strip()
+                weg_eind = cantica.WEGLATEN_EIND.get((boek, ref))
+                if weg_eind:
+                    assert t.endswith(weg_eind), (boek, ref, weg_eind)
+                    t = t[:-len(weg_eind)].rstrip() + "."
                 if zangers is not None:
                     if not t:                       # alleen verhaal: vervalt
                         continue
@@ -419,7 +424,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                     handplan[len(verzen)] = hand(ind)
                 if wacht:
                     koppen[len(verzen)], wacht = wacht, None
-                if zangers is not None and (boek, h) != laatste_h:
+                if hv and (boek, h) != laatste_h:
                     lab, laatste_h = f"{h}:{v}", (boek, h)
                 verzen.append((lab, t, voor, na))
     # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
@@ -465,7 +470,10 @@ def maak_cant(slug, naam, ranges, plaats, toon):
         if na:
             out.append(f"~ {v} {na}")
         out.append("")
-    out += DOXO if toon else [r.replace("|", "") for r in DOXO]
+    if slug not in {c[0] for c in cantica.NT}:     # Marco 21 dec.: geen doxologie aan het eind van NT-canticles
+        out += DOXO if toon else [r.replace("|", "") for r in DOXO]
+    while out and out[-1] == "":
+        out.pop()
     return "\n".join(out) + "\n"
 
 

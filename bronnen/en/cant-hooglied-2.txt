@@ -1,0 +1,70 @@
+# GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
+# niet met de hand bewerken
+label:         The voice of my kinsman
+chapter:       
+heading:       Song of Songs 2:8–17; 3:1–5
+toon:          V.2
+pointering:    palmer
+transpose:     G
+
+2:8. The voice of my kinsman! be|hold,
+   he comes leaping over the mountains, bounding |o|ver |the |hills.
+
+9. My kinsman is like a roe or a young hart on the mountains of |Bæthel:
+   behold, he is behind our wall, †
+   looking through the windows, peeping |through |the |lat|ti=ces.
+
+10. My kinsman answers, and says to me, |Rise |up,
+   come, my companion, my |fair |one, |my |dove.
+
+11. For, behold, the winter is |past,
+   the rain is gone, it |has |de|par|ted.
+
+12. The flowers are seen in the land; †
+   the time of pruning has ar|rived;
+   the voice of the turtle-dove has been |heard |in |our |land.
+
+13. The fig-tree has put forth its |young |figs,
+   the vines put forth the tender grape, |they |yield |a |smell:
+   arise, come, my com|pa|nion,
+   my fair one, |my |dove; |yea, |come.
+
+14. Thou art my dove, in the shelter of the rock, near the |wall:
+   shew me thy face, and cause me to hear thy voice; †
+   for thy voice is sweet, and thy countenance |is |beau|ti|ful.
+
+15. Take us the little foxes that spoil the |vines:
+   for our vines put |forth |ten|der |grapes.
+
+16. My kinsman is mine, and I |am |his:
+   he feeds his flock a|mong |the |li|lies.
+
+17. Until the day dawn, and the shadows depart, turn, my |kins|man,
+   be thou like to a roe or young hart on the mountains |of |the |ra|vines.
+
+3:1. By night on my bed I sought him whom my |soul |loves:
+   I sought him, but found him not; †
+   I called him, but he |hear|kened |not |to =me.
+
+2. I will rise now, and go about in the city, †
+   in the market-places, †
+   and in the streets, and I will seek him whom my |soul |loves:
+   I sought him, but |I |found |him |not.
+
+3. The watchmen who go their rounds in the city |found |me.
+   I said, Have ye seen him |whom |my |soul |loves?
+
+4. It was as a little while after I parted from |them,
+   that I found him |whom |my |soul |loves:
+   I held him, and did not let him go, †
+   until I brought him into my mother's |house,
+   and into the chamber of her |that |con|ceived |me.
+
+5. I have charged you, O daughters of Jerusalem, †
+   by the powers and by the virtues of the |field,
+   that ye rouse not nor awake my |love, |un|til |he =please.
+
+Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
+   be unto him that sitteth |u|pon |the |throne,
+   and unto the |Lamb
+   for ever and |e|ver. |A|men.

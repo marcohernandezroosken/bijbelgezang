@@ -9,8 +9,8 @@ transpose:     G
 
 § 1 Timótheos 1
 ~ 15 This is a faithful saying, and worthy of all acceptation, that
-15. Christ Je/sus |came |in|to |the =world
-   to save sinners; of whom |I |am |chief.
+15. Christ Je|sus |came |in|to
+   the world to |save |sin|ners.
 
 17. Now unto the King eternal, immortal, invisible, †
    the |on|ly |wise |God,
@@ -52,8 +52,3 @@ transpose:     G
 
 13. If we believe not, yet he a|bi|deth |faith|ful:
    he cannot de|ny |him|self.
-
-Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
-   be unto him that sitteth |u|pon |the =throne,
-   and |un|to |the |Lamb
-   for ever and |e|ver. |A=men.

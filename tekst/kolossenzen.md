@@ -28,5 +28,3 @@ transpose: G
 [20] [formule] en door Hem alles met Zichzelf te verzoenen,
     vrede makende door het bloed van Zijn kruis, door Hem,
     hetzij wezens op het land, hetzij in de hemel.
-
-[doxologie]

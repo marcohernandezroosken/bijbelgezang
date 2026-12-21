@@ -24,5 +24,3 @@ transpose: G
 
 [11] en iedere tong openlijk zou belijden: † “Iesóus de Gezalfde is Heer”,
     tot de glorie van God de Vader.
-
-[doxologie]

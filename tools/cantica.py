@@ -67,6 +67,29 @@ OT = [
     ("cant-azarias", "Gebed van Azarías", "Prayer of Azarías", [("lxx", "daniel", 3, 26, 45)]),
     ("cant-gezegend", "Gezegend bent U", "Blessed art thou", [("lxx", "daniel", 3, 52, 56)]),
     ("cant-drie-jongemannen", "Lied van de drie jongemannen", "Song of the three young men", [("lxx", "daniel", 3, 57, 88)]),
+    # Marco 21 dec.: heel Hooglied en Klaagliederen, in natuurlijke delen (Hooglied: tot elk refrein "I have charged you")
+    ("cant-hooglied-1", "Let him kiss me with the kisses of his mouth", "Let him kiss me with the kisses of his mouth",
+     [("lxx", "hooglied", 1, 1, 17), ("lxx", "hooglied", 2, 1, 7)]),
+    ("cant-hooglied-2", "The voice of my kinsman", "The voice of my kinsman",
+     [("lxx", "hooglied", 2, 8, 17), ("lxx", "hooglied", 3, 1, 5)]),
+    ("cant-hooglied-3", "Who is this that comes up from the wilderness", "Who is this that comes up from the wilderness",
+     [("lxx", "hooglied", 3, 6, 11), ("lxx", "hooglied", 4, 1, 16), ("lxx", "hooglied", 5, 1, 1)]),
+    ("cant-hooglied-4", "I sleep, but my heart is awake", "I sleep, but my heart is awake",
+     [("lxx", "hooglied", 5, 2, 16), ("lxx", "hooglied", 6, 1, 3)]),
+    ("cant-hooglied-5", "Thou art fair, my companion", "Thou art fair, my companion",
+     [("lxx", "hooglied", 6, 4, 12), ("lxx", "hooglied", 7, 1, 14), ("lxx", "hooglied", 8, 1, 4)]),
+    ("cant-hooglied-6", "Who is this that comes up all white", "Who is this that comes up all white",
+     [("lxx", "hooglied", 8, 5, 14)]),
+    ("cant-klaagliederen-1", "How does the city that was filled with people sit solitary", "How does the city that was filled with people sit solitary",
+     [("lxx", "klaagliederen", 1, 1, 22)]),
+    ("cant-klaagliederen-2", "How has the Lord darkened in his wrath the daughter of Sion", "How has the Lord darkened in his wrath the daughter of Sion",
+     [("lxx", "klaagliederen", 2, 1, 22)]),
+    ("cant-klaagliederen-3", "I am the man that sees poverty", "I am the man that sees poverty",
+     [("lxx", "klaagliederen", 3, 1, 66)]),
+    ("cant-klaagliederen-4", "How will the gold be tarnished", "How will the gold be tarnished",
+     [("lxx", "klaagliederen", 4, 1, 22)]),
+    ("cant-klaagliederen-5", "Remember, O Lord, what has happened to us", "Remember, O Lord, what has happened to us",
+     [("lxx", "klaagliederen", 5, 1, 22)]),
     ("cant-ionas", "Gebed van Ionás", "Prayer of Ionás", [("lxx", "jona", 2, 3, 10)]),
     ("cant-ambakoum", "Gebed van Ambakóum", "Prayer of Ambakóum", [("lxx", "habakuk", 3, 2, 19)]),
     ("cant-manasses", "Gebed van Manassés", "Prayer of Manassés", [("lxx", "gebed-van-manasse", 1, 1, 15)]),
@@ -92,6 +115,11 @@ TONEN = {
     "cant-mouses-1": "I.8", "cant-mouses-2": "III.3", "cant-nieuw-hart": "VI", "cant-azarias": "II.1",
     "cant-gezegend": "VII.5", "cant-drie-jongemannen": "VIII.6", "cant-david": "I.4", "cant-anna": "VIII.4",
     "cant-manasses": "II.1", "cant-sirach": "III.6", "cant-wijsheid": "VIII.5",
+    # Hooglied en Klaagliederen (Claude 21 dec., op verzoek van Marco "geef alle nieuwe canticles melodieën")
+    "cant-hooglied-1": "VIII.1", "cant-hooglied-2": "V.2", "cant-hooglied-3": "VII.7", "cant-hooglied-4": "I.7",
+    "cant-hooglied-5": "III.7", "cant-hooglied-6": "VIII.3",
+    "cant-klaagliederen-1": "II.1", "cant-klaagliederen-2": "IV.6", "cant-klaagliederen-3": "VI",
+    "cant-klaagliederen-4": "II.2", "cant-klaagliederen-5": "IV.7",
 }
 
 # Marco 16 dec.: een los "Amen" komt achter de vorige zangregel; de tekst ertussen vervalt (niet als rubriek).
@@ -99,6 +127,8 @@ TONEN = {
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
 WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
             ("openbaring", "19:4"): "*", ("1-timoteus", "1:16"): "*"}   # 1 Tim. 1:16 niet tonen (Marco 19 dec.)
+# WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt (Marco 21 dec.: "of whom I am chief" weg)
+WEGLATEN_EIND = {("1-timoteus", "1:15"): "; of whom I am chief."}
 AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
 
 # Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timótheos): (boek, "h:v") -> de gezongen tekst met
@@ -160,6 +190,8 @@ ZANGERS = {
         ("openbaring", "19:6"): "The great multitude:",
     },
 }
+# geen kop per hoofdstuk, maar "h:v" bij het eerste vers van elk hoofdstuk (Marco 21 dec.)
+HV = set(ZANGERS) | {f"cant-hooglied-{i}" for i in range(1, 7)}
 
 
 # Verhalende woorden worden niet gezongen (Marco 16 dec.): ze staan als rubriek (cursief, niet gezongen) boven het vers.
@@ -172,6 +204,7 @@ VERTELLING = {
     ("1-timoteus", "6:15"): ("Which in his times he shall shew,", ""),
     ("2-timoteus", "2:11"): ("It is a faithful saying:", ""),
     ("1-petrus", "2:21"): ("For even hereunto were ye called:", ""),
+    ("hooglied", "1:1"): ("*", ""),
     ("jesaja", "6:3"): ("And one cried to the other, and they said,", ""),
     ("matteus", "21:9"): ("And the multitudes that went before, and that followed, cried, saying,", ""),
     ("openbaring", "4:8"): ("And the four beasts had each of them six wings about him; and they were full of eyes within: "
@@ -200,9 +233,9 @@ NAMEN_NL = {"johannes": "Ioánnes", "romeinen": "Romeinen", "1-korintiers": "1 K
             "exodus": "Exodus", "deuteronomium": "Deuteronomium", "1-samuel": "1 Koninkrijken", "1-kronieken": "1 Kronieken",
             "tobit": "Tobít", "judit": "Ioudíth", "wijsheid": "Wijsheid", "sirach": "Sirách", "jesaja": "Esaḯas",
             "jeremia": "Ieremías", "ezechiel": "Iezekiél", "daniel": "Daniél", "jona": "Ionás", "habakuk": "Ambakóum",
-            "gebed-van-manasse": "Gebed van Manassés"}
+            "gebed-van-manasse": "Gebed van Manassés", "hooglied": "Hooglied", "klaagliederen": "Klaagliederen"}
 NAMEN_EN = dict(NAMEN_NL, romeinen="Romans", efeziers="Ephesians", hebreeen="Hebrews", openbaring="Revelation", lucas="Luke", matteus="Matthew",
-                deuteronomium="Deuteronomy", wijsheid="Wisdom", **{"1-korintiers": "1 Corinthians", "1-samuel": "1 Kingdoms",
+                deuteronomium="Deuteronomy", wijsheid="Wisdom", hooglied="Song of Songs", klaagliederen="Lamentations", **{"1-korintiers": "1 Corinthians", "1-samuel": "1 Kingdoms",
                 "1-kronieken": "1 Chronicles", "gebed-van-manasse": "Prayer of Manassés"})
 
 
@@ -219,3 +252,20 @@ def plaats(ranges, namen):
             out.append(f"{namen.get(boek, boek)} {h}:{v}")
         vorig = (boek, h)
     return "; ".join(out)
+
+
+def _letters():
+    """Klaagliederen: de Hebreeuwse letter vooraan een vers ("Aleph.") wordt een rubriek, zoals in Psalm 118."""
+    import os
+    pad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bronnen", "engels", "lxx", "klaagliederen.txt")
+    for line in open(pad, encoding="utf-8"):
+        if "\t" in line:
+            ref, t = line.split("\t", 1)
+            m = __import__("re").match(r"^([A-Z][a-z]{1,6}\.)\s", t)
+            if m and m.group(1)[:-1] in LETTERNAMEN:
+                VERTELLING[("klaagliederen", ref)] = (m.group(1), "")
+
+
+LETTERNAMEN = {"Aleph", "Beth", "Gimel", "Daleth", "He", "Vau", "Zain", "Heth", "Teth", "Jod", "Chaph", "Lamed", "Mem",
+               "Nun", "Samech", "Ain", "Phe", "Tsade", "Koph", "Rechs", "Rhechs", "Chsen", "Thau"}
+_letters()
