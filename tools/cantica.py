@@ -16,7 +16,7 @@ NT = [
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
     ("cant-romeinen-11", "O diepte van de rijkdom", "O the depth of the riches", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
-    ("cant-efeziers-1", "Gezegend zij de God en Vader van onze Heer Iesóus de Gezalfde", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 9), ("nt", "efeziers", 1, 12, 12)]),
+    ("cant-efeziers-1", "Gezegend zij de God en Vader van onze Heer Iesóus de Gezalfde", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 10)]),
     ("cant-timotheos", "Belijdenissen uit Timótheos", "Confessions from Timótheos",   # Marco 21 dec.: beschrijvende titel
      [("nt", "1-timoteus", 1, 17, 17), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
@@ -170,6 +170,8 @@ INDELING = {
     ("efeziers", "1:5"): "Having predestinated us unto the adoption of children by Jesus Christ to himself, / "
                          "according to the good pleasure of his will,",
     ("efeziers", "1:8"): "Wherein he hath abounded toward us / in all wisdom and prudence;",
+    ("efeziers", "1:10"): "That in the dispensation of the fulness of times / he might gather together in one all things in Christ, / "
+                          "both which are in heaven, and which are on earth; / even in him:",
     ("1-petrus", "2:23"): "Who, when he was reviled, reviled not again; / when he suffered, he threatened not; / "
                           "but committed himself / to him that judgeth righteously:",
     ("1-petrus", "2:24"): "Who his own self bare our sins / in his own body on the tree, / "
