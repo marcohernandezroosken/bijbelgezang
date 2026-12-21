@@ -374,8 +374,10 @@ def maak_cant(slug, naam, ranges, plaats, toon):
             hfdst[-1][1].append(r)
         else:
             hfdst.append(((r[1], r[2]), [r]))
+    zangers = cantica.ZANGERS.get(slug)  # alleen wie zingt, "h:v" bij een nieuw hoofdstuk (Marco 21 dec.)
+    laatste_h = None                     # hoofdstuk van het laatst getoonde vers
     kop_van = {}
-    if len(hfdst) > 1:
+    if len(hfdst) > 1 and zangers is None:
         for (boek, h), rs in hfdst:
             kop_van[(boek, h, rs[0][3])] = f"{cantica.NAMEN_EN.get(boek, boek)} {h}"   # alleen het hoofdstuk (Marco 19 dec.)
     for deel, boek, h, v1, v2 in ranges:
@@ -406,6 +408,10 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if eind:
                     assert t.endswith(eind), (boek, ref, eind)
                     na, t = eind, t[:-len(eind)].strip()
+                if zangers is not None:
+                    if not t:                       # alleen verhaal: vervalt
+                        continue
+                    voor, na = zangers.get((boek, ref), ""), ""
                 t = t[:1].upper() + t[1:]
                 if (boek, ref) in cantica.INDELING:
                     ind = cantica.INDELING[(boek, ref)]
@@ -413,6 +419,8 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                     handplan[len(verzen)] = hand(ind)
                 if wacht:
                     koppen[len(verzen)], wacht = wacht, None
+                if zangers is not None and (boek, h) != laatste_h:
+                    lab, laatste_h = f"{h}:{v}", (boek, h)
                 verzen.append((lab, t, voor, na))
     # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
     lab0, t0, voor0, na0 = verzen[0]
@@ -441,7 +449,9 @@ def maak_cant(slug, naam, ranges, plaats, toon):
         if not t:                                   # alleen verhaal: rubriek met het versnummer
             out += [f"~ {v} {voor}", ""]
             continue
-        if voor:
+        if voor and zangers is not None:
+            out.append(f"~ {voor}")                # wie zingt, zonder versnummer
+        elif voor:
             out.append(f"~ {v} {voor}")            # met het versnummer, ook als het vers eronder hetzelfde is
         a, b = plan[nr]
         nr += 1
@@ -449,7 +459,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
         regels = a + (b or [])
         if not toon:
             regels = [r.replace("|", "") for r in regels]
-        sep = " " if not v.isdigit() else ". "
+        sep = ". " if re.fullmatch(r"\d+(?::\d+)?", v) else " "
         out.append(f"{v}{sep}" + regels[0])
         out += ["   " + r for r in regels[1:]]
         if na:

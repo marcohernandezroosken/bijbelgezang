@@ -26,14 +26,11 @@ NT = [
     ("cant-hebreeen", "God, who at sundry times and in divers manners", "God, who at sundry times and in divers manners", [("nt", "hebreeen", 1, 1, 4)]),
     ("cant-petros", "Christ also suffered for us", "Christ also suffered for us", [("nt", "1-petrus", 2, 21, 25)]),
     ("cant-god-is-liefde", "Beloved, let us love one another", "Beloved, let us love one another", [("nt", "1-johannes", 4, 7, 16)]),
-    ("cant-troon", "Holy, holy, holy, Lord God Almighty", "Holy, holy, holy, Lord God Almighty",
+    # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
+    ("cant-openbaring", "Holy, holy, holy, Lord God Almighty", "Holy, holy, holy, Lord God Almighty",
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
-      ("nt", "openbaring", 7, 9, 12)]),
-    ("cant-overwinning", "The kingdoms of this world are become the kingdoms of our Lord", "The kingdoms of this world are become the kingdoms of our Lord",
-     [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
-      ("nt", "openbaring", 12, 10, 12)]),
-    ("cant-bruiloft", "Great and marvellous are thy works", "Great and marvellous are thy works",
-     [("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
+      ("nt", "openbaring", 7, 9, 12), ("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
+      ("nt", "openbaring", 12, 10, 12), ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
       ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
@@ -80,8 +77,8 @@ OT = [
 TONEN = {
     # NT-cyclus
     "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-pascha": "V.1", "cant-liefde": "IV.4",
-    "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-troon": "VIII.5", "cant-overwinning": "I.2",
-    "cant-bruiloft": "VI",
+    "cant-timotheos": "III.5", "cant-petros": "II.2",
+    "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
     "cant-proloog": "III.4", "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
     "cant-efeziers-2": "IV.1", "cant-titos": "I.5", "cant-hebreeen": "VII.4", "cant-god-is-liefde": "VI",
@@ -138,9 +135,31 @@ BESTAAND = {
 # de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
 CYCLUS = ["ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "zaligsprekingen", "cant-onzevader",
           "cant-pascha", "cant-liefde", "ode-filippenzen", "ode-kolossenzen", "cant-timotheos", "cant-petros",
-          "cant-troon", "cant-overwinning", "cant-bruiloft"]   # keuze Marco 16 dec. (+ Lied van de engelen)
+          "cant-openbaring"]   # keuze Marco 16 dec. (+ Lied van de engelen); Openbaring sinds 21 dec. één canticle
 
 ALLE = NT + OT
+
+# Marco 21 dec.: in deze canticles geen verhalende zinnen als rubriek, maar alleen wie er zingt ("The great multitude:");
+# verzen die helemaal verhaal zijn vervallen. Geen kop per hoofdstuk: het eerste vers van elk hoofdstuk krijgt "h:v".
+# slug -> {(boek, "h:v"): wie zingt}
+ZANGERS = {
+    "cant-openbaring": {
+        ("openbaring", "4:8"): "The four beasts:",
+        ("openbaring", "4:11"): "The four and twenty elders:",
+        ("openbaring", "5:9"): "The four beasts and the four and twenty elders:",
+        ("openbaring", "5:12"): "Many angels:",
+        ("openbaring", "5:13"): "Every creature:",
+        ("openbaring", "7:10"): "The great multitude:",
+        ("openbaring", "7:12"): "All the angels:",
+        ("openbaring", "11:15"): "Great voices in heaven:",
+        ("openbaring", "11:17"): "The four and twenty elders:",
+        ("openbaring", "12:10"): "A loud voice in heaven:",
+        ("openbaring", "15:3"): "They that had gotten the victory over the beast:",
+        ("openbaring", "19:1"): "Much people in heaven:",
+        ("openbaring", "19:5"): "A voice out of the throne:",
+        ("openbaring", "19:6"): "The great multitude:",
+    },
+}
 
 
 # Verhalende woorden worden niet gezongen (Marco 16 dec.): ze staan als rubriek (cursief, niet gezongen) boven het vers.

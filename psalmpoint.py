@@ -486,7 +486,7 @@ def parse_file(path):
             "mediation": "", "ending": "", "toon": "", "alternatief": "", "psalmgewijs": ""}
     keys = "|".join(sorted(meta, key=len, reverse=True))
     key_re = re.compile(rf"^({keys})\s*:\s*(.*)$", re.I)
-    num_re = re.compile(r"^\s*(\d+)\.?\s+(.*)$")
+    num_re = re.compile(r"^\s*(\d+(?::\d+)?)\.?\s+(.*)$")   # ook "5:9" bij een nieuw hoofdstuk
     lab_re = re.compile(r"^\s*((?:[1-3]\s?)?[A-Za-z]{1,6}\.\s?\d+[:,]\d+(?:[-–]\d+)?)\s+(.*)$")
     verses = []
     with open(path, encoding="utf-8") as f:
