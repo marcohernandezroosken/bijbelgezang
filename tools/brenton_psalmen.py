@@ -35,6 +35,13 @@ DOXO = ["Rev. 5:13 Blessing, and honour, and glory, and |power,",
         "   for ever and ever. |Amen."]
 
 
+# Extra toon, naast de standaardtoon, als devmodus-keuze (Marco's eigen keuze of een
+# proef; zie build.py 'melodieen'). Psalm 113 (LXX; = MT 114+115, "In exitu Israel"):
+# tonus peregrinus, Marco's eigen onderzoek 21 dec. 2026 (IX.1 in modi.txt, ⚠ lezing
+# onzeker, nog niet bevestigd/beluisterd).
+ALTERNATIEF = {113: "IX.1"}
+
+
 def lees():
     ps = {}
     for line in open(SRC, encoding="utf-8"):
@@ -270,7 +277,7 @@ def _vers(t, eerste=False, forceer=False, nt=False):
     return halfregel(words[:i]), halfregel(words[i:])
 
 
-def maak(n, verzen, mt, toon):
+def maak(n, verzen, mt, toon, alt=""):
     titel, verzen = opschrift(verzen)
     out = ["# GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/lxx/psalmen.txt (Brenton 1851, publiek domein);",
            "# niet met de hand bewerken",
@@ -279,7 +286,8 @@ def maak(n, verzen, mt, toon):
            ]
     if titel:
         out.append(f"psalmtitle:    {titel}")
-    out += [f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
+    out += [f"toon:          {toon}"] + ([f"alternatief:   {alt}"] if alt else []) \
+         + ["pointering:    palmer", "transpose:     G", ""]
     schoon = [re.sub(r"\s*\bPause[.:]\s*", " ", t).strip() for v, t in verzen]
     plan, nr = verdeel([x for x in schoon if x]), 0
     for k, (v, t) in enumerate(verzen):
@@ -495,7 +503,7 @@ def main():
         mt, std = tt.get(n, ("", "VIII.1"))
         toon = (nl_toon(n) or std).removesuffix("-nl")
         path = os.path.join(OUT, f"psalm{n}.txt")
-        txt = maak(n, ps[n], mt, toon)
+        txt = maak(n, ps[n], mt, toon, ALTERNATIEF.get(n, ""))
         open(path, "w", encoding="utf-8").write(txt)
         palmer.herpointeer(path)
         import psalmpoint as pp
