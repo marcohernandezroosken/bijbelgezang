@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Sing a new hymn to the Lord
 chapter:       
-heading:       Esaḯas 42:10–16
+heading:       Esaḯas 42:10–12
 toon:          V.1
 pointering:    palmer
 transpose:     G
@@ -20,25 +20,6 @@ transpose:     G
 
 12. They shall give glory to |God,
    and shall proclaim his praises |in |the |is|lands.
-
-13. The Lord God of hosts shall go forth, and crush the |war:
-   he shall stir up jealousy, †
-   and shall shout mightily a|gainst |his |e|ne=mies.
-
-14. I have been |si|lent:
-   shall I also always be |si|lent |and |for=bear?
-   I have endured like a travailing |wo|man:
-   I will now amaze and |wi|ther |at |once.
-
-15. I will make desolate mountains and |hills,
-   and will dry |up |all |their |grass;
-   and I will make the rivers |is|lands,
-   and |dry |up |the |pools.
-
-16. And I will bring the blind by a way that they |knew |not,
-   and I will cause them to tread paths which |they |have |not |known:
-   I will turn darkness into light for them, and crooked things into |straight.
-   These things will I do, and will |not |for|sake |them.
 
 Rev. 5:13 Blessing, and honour, and glory, and |pow|er,
    be unto him that sitteth |u|pon |the |throne,

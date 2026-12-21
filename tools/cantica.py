@@ -18,14 +18,10 @@ NT = [
     ("cant-romeinen-11", "O the depth of the riches", "O the depth of the riches", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Lied van de liefde", "Song of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Blessed be the God and Father of our Lord Jesus Christ", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 14)]),
-    ("cant-efeziers-2", "For he is our peace", "For he is our peace", [("nt", "efeziers", 2, 14, 18)]),
-    ("cant-timotheos", "Christ Jesus came into the world", "Christ Jesus came into the world",
-     [("nt", "1-timoteus", 1, 15, 17), ("nt", "1-timoteus", 2, 5, 6), ("nt", "1-timoteus", 3, 16, 16),
+    ("cant-timotheos", "Now unto the King eternal, immortal, invisible", "Now unto the King eternal, immortal, invisible",
+     [("nt", "1-timoteus", 1, 17, 17), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
-    ("cant-titos", "The grace of God that bringeth salvation hath appeared", "The grace of God that bringeth salvation hath appeared", [("nt", "titus", 2, 11, 14), ("nt", "titus", 3, 4, 7)]),
-    ("cant-hebreeen", "God, who at sundry times and in divers manners", "God, who at sundry times and in divers manners", [("nt", "hebreeen", 1, 1, 4)]),
     ("cant-petros", "Christ also suffered for us", "Christ also suffered for us", [("nt", "1-petrus", 2, 21, 25)]),
-    ("cant-god-is-liefde", "Beloved, let us love one another", "Beloved, let us love one another", [("nt", "1-johannes", 4, 7, 16)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
     ("cant-openbaring", "Holy, holy, holy, Lord God Almighty", "Holy, holy, holy, Lord God Almighty",
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
@@ -49,21 +45,13 @@ OT = [
     ("cant-ioudith", "Lied van Ioudíth", "Song of Ioudíth", [("lxx", "judit", 16, 2, 17)]),
     ("cant-wijsheid", "O God of my fathers, and Lord of mercy", "O God of my fathers, and Lord of mercy", [("lxx", "wijsheid", 9, 1, 12)]),
     ("cant-sirach", "Have mercy upon us, O Lord God of all", "Have mercy upon us, O Lord God of all", [("lxx", "sirach", 33, 1, 11), ("lxx", "sirach", 36, 17, 22)]),
-    ("cant-esaias-2", "In the last days the mountain of the Lord shall be glorious", "In the last days the mountain of the Lord shall be glorious", [("lxx", "jesaja", 2, 2, 5)]),
-    ("cant-wijngaard", "Lied van de wijngaard", "Song of the vineyard", [("lxx", "jesaja", 5, 1, 9)]),
+    ("cant-wijngaard", "Lied van de wijngaard", "Song of the vineyard", [("lxx", "jesaja", 5, 1, 7)]),
     ("cant-esaias-12", "I will bless thee, O Lord", "I will bless thee, O Lord", [("lxx", "jesaja", 12, 1, 6)]),
     ("cant-esaias-26a", "Behold a strong city", "Behold a strong city", [("lxx", "jesaja", 26, 1, 7)]),
     ("cant-esaias-26b", "The way of the Lord is judgment", "The way of the Lord is judgment", [("lxx", "jesaja", 26, 8, 20)]),
-    ("cant-esaias-33", "They that are afar off shall hear what I have done", "They that are afar off shall hear what I have done", [("lxx", "jesaja", 33, 13, 16)]),
     ("cant-ezekias", "Lied van Ezekías", "Song of Ezekías", [("lxx", "jesaja", 38, 10, 20)]),
-    ("cant-esaias-40", "Behold the Lord! The Lord is coming with strength", "Behold the Lord! The Lord is coming with strength", [("lxx", "jesaja", 40, 10, 17)]),
-    ("cant-esaias-42", "Sing a new hymn to the Lord", "Sing a new hymn to the Lord", [("lxx", "jesaja", 42, 10, 16)]),
-    ("cant-esaias-45", "Thou art God, yet we knew it not", "Thou art God, yet we knew it not", [("lxx", "jesaja", 45, 15, 25)]),
-    ("cant-sion", "They shall greatly rejoice in the Lord", "They shall greatly rejoice in the Lord", [("lxx", "jesaja", 61, 10, 11), ("lxx", "jesaja", 62, 1, 5)]),
-    ("cant-jerusalem", "Rejoice, O Jerusalem", "Rejoice, O Jerusalem", [("lxx", "jesaja", 66, 10, 14)]),
+    ("cant-esaias-42", "Sing a new hymn to the Lord", "Sing a new hymn to the Lord", [("lxx", "jesaja", 42, 10, 12)]),
     ("cant-ieremias-14", "Let your eyes shed tears day and night", "Let your eyes shed tears day and night", [("lxx", "jeremia", 14, 17, 21)]),
-    ("cant-herder", "Hear the words of the Lord, ye nations", "Hear the words of the Lord, ye nations", [("lxx", "jeremia", 38, 10, 14)]),
-    ("cant-nieuw-hart", "I will take you out from the nations", "I will take you out from the nations", [("lxx", "ezechiel", 36, 24, 28)]),
     ("cant-azarias", "Gebed van Azarías", "Prayer of Azarías", [("lxx", "daniel", 3, 26, 45)]),
     ("cant-gezegend", "Gezegend bent U", "Blessed art thou", [("lxx", "daniel", 3, 52, 56)]),
     ("cant-drie-jongemannen", "Lied van de drie jongemannen", "Song of the three young men", [("lxx", "daniel", 3, 57, 88)]),
@@ -104,15 +92,14 @@ TONEN = {
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
     "cant-proloog": "III.4", "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
-    "cant-efeziers-2": "IV.1", "cant-titos": "I.5", "cant-hebreeen": "VII.4", "cant-god-is-liefde": "VI",
     "cant-doxologieen": "VIII.6",
     # OT
-    "cant-ionas": "I.3", "cant-tobit-1": "IV.5", "cant-tobit-2": "V.1", "cant-esaias-2": "VII.6",
+    "cant-ionas": "I.3", "cant-tobit-1": "IV.5", "cant-tobit-2": "V.1",
     "cant-wijngaard": "IV.2", "cant-mouses-zee": "I.1", "cant-esaias-12": "VIII.2", "cant-esaias-26a": "V.2",
-    "cant-esaias-26b": "VI", "cant-esaias-33": "III.2", "cant-ezekias": "II.1", "cant-esaias-40": "VIII.4",
-    "cant-esaias-42": "V.1", "cant-esaias-45": "VII.2", "cant-sion": "VI", "cant-jerusalem": "I.6",
-    "cant-ambakoum": "IV.1", "cant-ioudith": "VII.1", "cant-ieremias-14": "II.2", "cant-herder": "V.2",
-    "cant-mouses-1": "I.8", "cant-mouses-2": "III.3", "cant-nieuw-hart": "VI", "cant-azarias": "II.1",
+    "cant-esaias-26b": "VI", "cant-ezekias": "II.1",
+    "cant-esaias-42": "V.1",
+    "cant-ambakoum": "IV.1", "cant-ioudith": "VII.1", "cant-ieremias-14": "II.2",
+    "cant-mouses-1": "I.8", "cant-mouses-2": "III.3", "cant-azarias": "II.1",
     "cant-gezegend": "VII.5", "cant-drie-jongemannen": "VIII.6", "cant-david": "I.4", "cant-anna": "VIII.4",
     "cant-manasses": "II.1", "cant-sirach": "III.6", "cant-wijsheid": "VIII.5",
     # Hooglied en Klaagliederen (Claude 21 dec., op verzoek van Marco "geef alle nieuwe canticles melodieën")
@@ -126,9 +113,9 @@ TONEN = {
 # WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
 WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
-            ("openbaring", "19:4"): "*", ("1-timoteus", "1:16"): "*"}   # 1 Tim. 1:16 niet tonen (Marco 19 dec.)
+            ("openbaring", "19:4"): "*"}
 # WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt (Marco 21 dec.: "of whom I am chief" weg)
-WEGLATEN_EIND = {("1-timoteus", "1:15"): "; of whom I am chief."}
+WEGLATEN_EIND = {}
 AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
 
 # Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timótheos): (boek, "h:v") -> de gezongen tekst met
@@ -199,7 +186,6 @@ HV = set(ZANGERS) | {f"cant-hooglied-{i}" for i in range(1, 7)}
 # "*" als begin = het hele vers is verhaal.
 VERTELLING = {
     ("1-korintiers", "5:7"): ("Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even", ""),
-    ("1-timoteus", "1:15"): ("This is a faithful saying, and worthy of all acceptation, that", ""),
     ("1-timoteus", "3:16"): ("And without controversy great is the mystery of godliness:", ""),
     ("1-timoteus", "6:15"): ("Which in his times he shall shew,", ""),
     ("2-timoteus", "2:11"): ("It is a faithful saying:", ""),

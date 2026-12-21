@@ -35,7 +35,6 @@ NT = ["jakobus", "galaten", "matteus", "1-tessalonicenzen", "2-tessalonicenzen",
 
 # oudtestamentische canticles: op de dag dat dit hoofdstuk gelezen wordt (Deut. 32 en Tobít 13 hebben er twee)
 CANT_OT = {c[0]: (c[3][0][1], c[3][0][2]) for c in cantica.OT}
-CANT_OT["cant-sion"] = ("jesaja", 62)
 
 SPLIT = {9: [(1, 21), (22, 39)], 17: [(1, 25), (26, 51)], 68: [(1, 19), (20, 37)], 77: [(1, 39), (40, 72)],
          88: [(1, 19), (20, 53)], 105: [(1, 23), (24, 48)]}

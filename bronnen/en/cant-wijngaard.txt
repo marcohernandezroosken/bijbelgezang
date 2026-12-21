@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of the vineyard
 chapter:       
-heading:       Esaḯas 5:1–9
+heading:       Esaḯas 5:1–7
 toon:          IV.2
 pointering:    palmer
 transpose:     G
@@ -41,15 +41,6 @@ transpose:     G
    I expected it to bring forth judgment, †
    and it brought |forth |i|ni|qui=ty;
    and not |righ|teous|ness, |but |a =cry.
-
-8. Woe to them that join house to house, and add field to field, †
-   that they may take away something |of |their |neigh|bour's:
-   will ye dwell a|lone |u|pon |the |land?
-
-9. For these things have reached the ears of |the |Lord |of |hosts:
-   for though many houses should be built, †
-   many and fair houses shall be desolate, †
-   and there shall be no in|ha|bi|tants |in |them.
 
 Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
    be unto him that |sit|teth |u|pon |the =throne,
