@@ -29,8 +29,6 @@ NT = [
     ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
       ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
-    ("cant-doxologieen", "Doxologieën", "Doxologies",   # samengesteld: beschrijvende titel (Marco 21 dec.)
-     [("nt", "romeinen", 16, 25, 27), ("nt", "hebreeen", 13, 20, 21), ("nt", "judas", 1, 24, 25)]),
 ]
 
 OT = [
@@ -91,7 +89,6 @@ TONEN = {
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
     "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
-    "cant-doxologieen": "VIII.6",
     # OT
     "cant-ionas": "I.3", "cant-tobit-1": "IV.5", "cant-tobit-2": "V.1",
     "cant-wijngaard": "IV.2", "cant-mouses-zee": "I.1", "cant-esaias-12": "VIII.2", "cant-esaias-26a": "V.2",
