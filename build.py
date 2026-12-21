@@ -548,7 +548,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
   </ul>
   </details>
 
-  <h2>Canticles uit het Nieuwe Testament</h2>
+  <h2>Hymnes en oden</h2>
   <ul class="odes">
 {odes_html}
   </ul>
@@ -613,7 +613,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 {ot_en}
   </ul>
 
-  <h2>New Testament canticles</h2>
+  <h2>Hymns and odes</h2>
   <ul class="odes">
 {odes_en}
   </ul>
