@@ -344,7 +344,14 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
         out.append(f"psalmtitle:    {titel}")
     out += [f"heading:       {plaats}", f"toon:          {toon}", "pointering:    palmer", "transpose:     G", ""]
     eerste = True
-    plan = verdeel([t for v, t in verzen], nt=(deel == "nt"))
+    import cantica
+    vast = {}                                    # verzen met de hand verdeeld (cantica.INDELING, Marco 21 dec.)
+    for k, (v, t) in enumerate(verzen):
+        ind = cantica.INDELING.get((boek, f"{h}:{v}"))
+        if ind:
+            assert " ".join(ind.replace(" / ", " ").replace(" † ", " ").split()) == " ".join(t.split()), (boek, h, v)
+            vast[k] = hand(ind)
+    plan = verdeel([t for v, t in verzen], vast, nt=(deel == "nt"))
     for k, (v, t) in enumerate(verzen):
         a, b = plan[k]
         eerste = False

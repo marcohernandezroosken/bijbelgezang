@@ -162,6 +162,50 @@ INDELING = {
     ("openbaring", "19:2"): "For true and righteous are his judgments: / for he hath judged the great whore, / "
                             "which did corrupt the earth with her fornication, / "
                             "and hath avenged the blood of his servants at her hand.",
+    # NT-canticles nagelopen (Marco 21 dec.): buigingen alleen waar een halfregel anders te lang wordt
+    ("matteus", "6:10"): "Thy kingdom come. / Thy will be done in earth, as it is in heaven.",
+    ("matteus", "6:11"): "Give us this day / our daily bread.",
+    ("johannes", "1:14"): "And the Word was made flesh, and dwelt among us, / (and we beheld his glory, "
+                          "the glory as of the only begotten of the Father,) † full of grace and truth.",
+    ("efeziers", "1:3"): "Blessed be the God and Father of our Lord Jesus Christ, / "
+                         "who hath blessed us with all spiritual blessings in heavenly places in Christ:",
+    ("efeziers", "1:4"): "According as he hath chosen us in him before the foundation of the world, / "
+                         "that we should be holy and without blame before him in love:",
+    ("efeziers", "1:5"): "Having predestinated us unto the adoption of children by Jesus Christ to himself, / "
+                         "according to the good pleasure of his will,",
+    ("efeziers", "1:8"): "Wherein he hath abounded toward us / in all wisdom and prudence;",
+    ("efeziers", "1:10"): "That in the dispensation of the fulness of times / he might gather together in one all things in Christ, / "
+                          "both which are in heaven, and which are on earth; / even in him:",
+    ("efeziers", "1:11"): "In whom also we have obtained an inheritance, / being predestinated according to the purpose of him / "
+                          "who worketh all things / after the counsel of his own will:",
+    ("efeziers", "1:14"): "Which is the earnest of our inheritance / until the redemption of the purchased possession, / "
+                          "unto the praise / of his glory.",
+    ("1-petrus", "2:23"): "Who, when he was reviled, reviled not again; / when he suffered, he threatened not; / "
+                          "but committed himself / to him that judgeth righteously:",
+    ("1-petrus", "2:24"): "Who his own self bare our sins / in his own body on the tree, / "
+                          "that we, being dead to sins, should live unto righteousness: / by whose stripes ye were healed.",
+    ("matteus", "21:9"): "Hosanna to the son of David: / Blessed is he that cometh / in the name of the Lord; / "
+                         "Hosanna in the highest.",
+    ("romeinen", "16:25"): "Now to him that is of power to stablish you according to my gospel, / and the preaching of Jesus Christ, / "
+                           "according to the revelation of the mystery, / which was kept secret since the world began,",
+    ("hebreeen", "13:20"): "Now the God of peace, / that brought again from the dead our Lord Jesus, / "
+                           "that great shepherd of the sheep, / through the blood of the everlasting covenant,",
+    ("hebreeen", "13:21"): "Make you perfect in every good work to do his will, / working in you that which is wellpleasing in his sight, / "
+                           "through Jesus Christ; to whom be glory / for ever and ever. Amen.",
+    ("judas", "1:24"): "Now unto him that is able to keep you from falling, / and to present you faultless / "
+                       "before the presence of his glory / with exceeding joy,",
+    # NT-oden (Engels, KJV)
+    ("lucas", "1:73"): "The oath which he sware / to our father Abraham,",
+    ("lucas", "1:74"): "That he would grant unto us, † that we being delivered out of the hand of our enemies / "
+                       "might serve him without fear,",
+    ("lucas", "1:77"): "To give knowledge of salvation / unto his people by the remission of their sins,",
+    ("matteus", "5:12"): "Rejoice, and be exceeding glad: for great is your reward in heaven: / "
+                         "for so persecuted they the prophets which were before you.",
+    ("kolossenzen", "1:16"): "For by him were all things created, / that are in heaven, and that are in earth, / "
+                             "visible and invisible, / whether they be thrones, or dominions, or principalities, or powers: / "
+                             "all things were created / by him, and for him:",
+    ("kolossenzen", "1:20"): "And, having made peace through the blood of his cross, / by him to reconcile all things unto himself; / "
+                             "by him, I say, / whether they be things in earth, or things in heaven.",
     ("1-timoteus", "1:17"): "Now unto the King eternal, immortal, invisible, † the only wise God, / "
                             "be honour and glory for ever and ever. Amen.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "
