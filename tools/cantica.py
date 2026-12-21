@@ -16,7 +16,7 @@ NT = [
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
     ("cant-romeinen-11", "O the depth of the riches", "O the depth of the riches", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Lied van de liefde", "Song of love", [("nt", "1-korintiers", 13, 4, 13)]),
-    ("cant-efeziers-1", "Blessed be the God and Father of our Lord Jesus Christ", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 14)]),
+    ("cant-efeziers-1", "Blessed be the God and Father of our Lord Jesus Christ", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 12)]),
     ("cant-timotheos", "Belijdenissen uit Timótheos", "Confessions from Timótheos",   # Marco 21 dec.: beschrijvende titel
      [("nt", "1-timoteus", 1, 17, 17), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
@@ -175,8 +175,6 @@ INDELING = {
                           "both which are in heaven, and which are on earth; / even in him:",
     ("efeziers", "1:11"): "In whom also we have obtained an inheritance, / being predestinated according to the purpose of him / "
                           "who worketh all things / after the counsel of his own will:",
-    ("efeziers", "1:14"): "Which is the earnest of our inheritance / until the redemption of the purchased possession, / "
-                          "unto the praise / of his glory.",
     ("1-petrus", "2:23"): "Who, when he was reviled, reviled not again; / when he suffered, he threatened not; / "
                           "but committed himself / to him that judgeth righteously:",
     ("1-petrus", "2:24"): "Who his own self bare our sins / in his own body on the tree, / "
