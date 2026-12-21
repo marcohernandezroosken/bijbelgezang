@@ -394,6 +394,8 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if (boek, ref) in cantica.AANHANGEN:
                     l, tt, vv, nn = verzen[-1]
                     verzen[-1] = (l, tt + " " + cantica.AANHANGEN[(boek, ref)], vv, nn)
+                    if len(verzen) - 1 in handplan:         # met de hand verdeeld: het aangehangen woord komt achteraan
+                        handplan[len(verzen) - 1] += " " + cantica.AANHANGEN[(boek, ref)]
                 weg = cantica.WEGLATEN.get((boek, ref))
                 if weg == "*":
                     continue
@@ -421,7 +423,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if (boek, ref) in cantica.INDELING:
                     ind = cantica.INDELING[(boek, ref)]
                     assert " ".join(ind.replace(" / ", " ").replace(" † ", " ").split()) == " ".join(t.split()), (boek, ref)
-                    handplan[len(verzen)] = hand(ind)
+                    handplan[len(verzen)] = ind
                 if wacht:
                     koppen[len(verzen)], wacht = wacht, None
                 if hv and (boek, h) != laatste_h:
@@ -447,7 +449,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     eerste = True
     gez = [k for k, x in enumerate(verzen) if x[1]]
     nt = all(r[0] == "nt" for r in ranges)
-    plan, nr = verdeel([verzen[k][1] for k in gez], {i: handplan[k] for i, k in enumerate(gez) if k in handplan}, nt), 0
+    plan, nr = verdeel([verzen[k][1] for k in gez], {i: hand(handplan[k]) for i, k in enumerate(gez) if k in handplan}, nt), 0
     for k, (v, t, voor, na) in enumerate(verzen):
         if k in koppen:
             out.append(f"§ {koppen[k]}")

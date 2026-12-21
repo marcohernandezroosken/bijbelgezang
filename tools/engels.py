@@ -33,6 +33,32 @@ EIGEN = {"blessed": ("bless-ed", 0), "cursed": ("curs-ed", 0), "beloved": ("be-l
          "heavens": ("heav-ens", 0), "fire": ("fire", 0), "power": ("pow-er", 0), "hour": ("hour", 0),
          # CMU noemt eerst het werkwoord; in de Schrift meestal bijvoeglijk/zelfstandig (Marco 19 dec.: 'which is perfect')
          "perfect": ("per-fect", 0), "desert": ("de-sert", 0), "deserts": ("de-serts", 0), "present": ("pre-sent", 0)}
+# Marco 21 dec.: lettergrepen die CMU/de spelling fout telde (twee klinkers achter elkaar, -ed na d/t, achtervoegsels);
+# gecontroleerd tegen CMU met tools/... (alle woorden in bronnen/en/ waar het aantal niet klopte)
+EIGEN.update({
+    "created": ("cre-a-ted", 1), "create": ("cre-ate", 1), "creation": ("cre-a-tion", 1),
+    "kindred": ("kin-dred", 0), "wicked": ("wick-ed", 0), "wickedly": ("wick-ed-ly", 0),
+    "wickedness": ("wick-ed-ness", 0), "hatred": ("ha-tred", 0), "hundred": ("hun-dred", 0),
+    "sacred": ("sa-cred", 0), "crooked": ("crook-ed", 0), "wretched": ("wretch-ed", 0), "ruined": ("ru-ined", 0),
+    "cruel": ("cru-el", 0), "doers": ("do-ers", 0), "evildoers": ("e-vil-do-ers", 0), "liar": ("li-ar", 0),
+    "lion": ("li-on", 0), "lions": ("li-ons", 0), "quiet": ("qui-et", 0), "quietly": ("qui-et-ly", 0),
+    "violent": ("vi-o-lent", 0), "violently": ("vi-o-lent-ly", 0), "glorious": ("glo-ri-ous", 0),
+    "envious": ("en-vi-ous", 0), "obedience": ("o-be-di-ence", 1), "obedient": ("o-be-di-ent", 1),
+    "superior": ("su-pe-ri-or", 1), "memorial": ("me-mo-ri-al", 1), "spiritual": ("spi-ri-tu-al", 0),
+    "perpetual": ("per-pet-u-al", 1), "sanctuary": ("sanc-tu-ar-y", 0), "sanctuaries": ("sanc-tu-ar-ies", 0),
+    "melodious": ("me-lo-di-ous", 1), "giant": ("gi-ant", 0), "giants": ("gi-ants", 0), "hades": ("ha-des", 0),
+    "zion": ("Zi-on", 0), "moab": ("Mo-ab", 0), "syria": ("Syr-i-a", 0), "judea": ("Ju-de-a", 1),
+    "arabia": ("A-ra-bi-a", 1), "arabians": ("A-ra-bi-ans", 1), "ethiopia": ("E-thi-o-pi-a", 2),
+    "ethiopian": ("E-thi-o-pi-an", 2), "ethiopians": ("E-thi-o-pi-ans", 2), "assyrian": ("As-syr-i-an", 1),
+    "chariot": ("char-i-ot", 0), "chariots": ("char-i-ots", 0), "aliens": ("a-li-ens", 0), "fiery": ("fi-er-y", 0),
+    "mightier": ("might-i-er", 0), "pursuer": ("pur-su-er", 1), "pursuers": ("pur-su-ers", 1),
+    "genuine": ("gen-u-ine", 0), "vehement": ("ve-he-ment", 0), "amiable": ("a-mi-a-ble", 0),
+    "anxiety": ("anx-i-e-ty", 1), "cassia": ("cas-si-a", 0), "barriers": ("bar-ri-ers", 0),
+    "immediately": ("im-me-di-ate-ly", 1), "continually": ("con-tin-u-al-ly", 1), "nevertheless": ("nev-er-the-less", 3),
+    "whatsoever": ("what-so-ev-er", 2), "whomsoever": ("whom-so-ev-er", 2), "overseer": ("o-ver-se-er", 2),
+    "preeminence": ("pre-em-i-nence", 1), "zacharias": ("Za-cha-ri-as", 2), "evening": ("eve-ning", 0),
+    "business": ("busi-ness", 0), "mesopotamia": ("Mes-o-po-ta-mi-a", 3), "irremediable": ("ir-re-me-di-a-ble", 2),
+})
 SAMEN = ("th", "ch", "sh", "ph", "wh", "gh", "ck", "qu", "dg")
 VAST = ("bl", "br", "cl", "cr", "dr", "fl", "fr", "gl", "gr", "pl", "pr", "tr", "thr", "chr", "shr", "tw", "dw", "wr", "kn")
 

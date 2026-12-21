@@ -133,6 +133,35 @@ INDELING = {
                                "but when I became a man, / I put away childish things.",
     ("1-korintiers", "13:12"): "For now we see through a glass, darkly; † but then face to face: / "
                                "now I know in part; † but then shall I know even as also I am known.",
+    # Oden van Openbaring (Marco 21 dec.: lijnverdeling met de hand nagelopen; geen buigingen waar een eigen halfregel kan)
+    ("openbaring", "4:8"): "Holy, holy, holy, LORD God Almighty, / which was, and is, and is to come.",
+    ("openbaring", "4:11"): "Thou art worthy, O Lord, / to receive glory and honour and power: / for thou hast created all things, / "
+                            "and for thy pleasure they are and were created.",
+    ("openbaring", "5:9"): "Thou art worthy to take the book, and to open the seals thereof: / "
+                           "for thou wast slain, and hast redeemed us to God by thy blood / out of every kindred, and tongue, / "
+                           "and people, and nation;",
+    ("openbaring", "5:10"): "And hast made us unto our God kings and priests: / and we shall reign on the earth.",
+    ("openbaring", "5:12"): "Worthy is the Lamb that was slain / to receive power, and riches, and wisdom, / "
+                            "and strength, and honour, / and glory, and blessing.",
+    ("openbaring", "5:13"): "Blessing, and honour, and glory, and power, / be unto him that sitteth upon the throne, / "
+                            "and unto the Lamb / for ever and ever.",
+    ("openbaring", "7:10"): "Salvation to our God which sitteth upon the throne, / and unto the Lamb.",
+    ("openbaring", "7:12"): "Blessing, and glory, and wisdom, and thanksgiving, / and honour, and power, and might, / "
+                            "be unto our God / for ever and ever. Amen.",
+    ("openbaring", "11:15"): "The kingdoms of this world are become the kingdoms of our Lord, and of his Christ; / "
+                             "and he shall reign for ever and ever.",
+    ("openbaring", "11:17"): "We give thee thanks, O LORD God Almighty, † which art, and wast, and art to come; / "
+                             "because thou hast taken to thee thy great power, and hast reigned.",
+    ("openbaring", "11:18"): "And the nations were angry, / and thy wrath is come, / and the time of the dead, that they should be judged, / "
+                             "and that thou shouldest give reward unto thy servants the prophets, / "
+                             "and to the saints, and them that fear thy name, small and great; / "
+                             "and shouldest destroy them which destroy the earth.",
+    ("openbaring", "12:11"): "And they overcame him by the blood of the Lamb, / and by the word of their testimony; / "
+                             "and they loved not their lives / unto the death.",
+    ("openbaring", "19:1"): "Alleluia; Salvation, and glory, and honour, / and power, unto the Lord our God:",
+    ("openbaring", "19:2"): "For true and righteous are his judgments: / for he hath judged the great whore, / "
+                            "which did corrupt the earth with her fornication, / "
+                            "and hath avenged the blood of his servants at her hand.",
     ("1-timoteus", "1:17"): "Now unto the King eternal, immortal, invisible, † the only wise God, / "
                             "be honour and glory for ever and ever. Amen.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "

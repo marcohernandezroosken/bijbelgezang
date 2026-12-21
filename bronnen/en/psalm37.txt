@@ -22,7 +22,7 @@ transpose:     G
 6. My bruises have become noisome and cor|rupt,
    because of |my |foo|lish|ness.
 
-7. I have been wretched and bowed down con|ti|nual=ly:
+7. I have been wretched and bowed down continu|al|ly:
    I went with a mourning |coun|te|nance |all =the =day.
 
 8. For my soul is filled with |mock|ings;
@@ -57,7 +57,7 @@ transpose:     G
    for when my feet were moved, they spoke |boast|ing|ly |a=gainst =me.
 
 18. For I am ready for |plagues,
-   and my grief is con|ti|nual|ly |be=fore =me.
+   and my grief is continu|al|ly |be|fore =me.
 
 19. For I will declare mine i|ni|qui=ty,
    and be dis|tressed |for |my |sin.
