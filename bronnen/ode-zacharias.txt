@@ -1,4 +1,4 @@
-# controle: a18bee35d0cf76c4
+# controle: e01f0eaa3648c11c
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Zacharías
 chapter:       
@@ -46,8 +46,3 @@ transpose:     G
 
 79. om te schij/nen op hen die gezeten zijn in de duisternis en de scha|duw |van |de |dood;
    om onze voeten te richten in de weg van |de |vre|de.”
-
-Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
-   zij de zegen en |de |eer
-   en de glo|rie |en |de |kracht
-   tot in de eeuwen van de eeu|wen. |A|men!

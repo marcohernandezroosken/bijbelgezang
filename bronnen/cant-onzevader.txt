@@ -1,4 +1,4 @@
-# controle: f36b12d9a02bc6a3
+# controle: 555d9ba28303e347
 # GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
 label:         Het gebed van de Heer
 chapter:       
@@ -18,8 +18,3 @@ transpose:     G
    zoals ook wij onze schulde|na|ren |ver|ge=ven.
 13. En leid ons niet in be|proe|ving,
    maar verlos ons van de |bo|ze. |A|men.
-
-Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de |ze|gen |en |de =eer
-   en de glorie en de |kracht
-   tot in de eeuwen van de |eeu|wen. |A|men!

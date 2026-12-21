@@ -1,4 +1,4 @@
-# controle: 61a4ec196ba5e5c4
+# controle: 9798c961d6d9df33
 # GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
 label:         Zaligsprekingen
 chapter:       
@@ -37,8 +37,3 @@ transpose:     G
 
 12. Verblijd u en ver|heug |u,
    want zo hebben zij ook de profeten vervolgd † die er voor u |al|len |wa|ren.
-
-Op. 5:13 Aan Hem die op de troon zit en aan |het |Lam
-   zij de zegen |en |de |eer
-   en de glorie en |de |kracht
-   tot in de eeuwen van de |eeu|wen. |A|men!

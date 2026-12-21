@@ -1,4 +1,4 @@
-# controle: 6a89d2352513b141
+# controle: 6abc165fcca0f2cc
 # GEGENEREERD uit tekst/kolossenzen.md door tools/latex2bron.py; bewerk tekst/kolossenzen.md, niet dit bestand
 label:         Belijdenis uit Kolossenzen
 chapter:       
@@ -29,8 +29,3 @@ transpose:     G
 20. en door Hem alles met Zichzelf |te |ver|zoe|nen,
    vrede makende door het bloed van Zijn kruis, |door |Hem,
    hetzij wezens op het land, hetzij |in |de |he|mel.
-
-Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
-   zij de zegen |en |de |eer
-   en de glorie en de |kracht
-   tot in de eeuwen van de |eeu|wen. |A|men!

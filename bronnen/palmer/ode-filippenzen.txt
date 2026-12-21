@@ -1,4 +1,4 @@
-# controle: 293a0b2689f072d1
+# controle: efa54c3f7c950368
 # GEGENEREERD uit tekst/filippenzen.md door tools/latex2bron.py; bewerk tekst/filippenzen.md, niet dit bestand
 label:         Belijdenis uit Filippenzen
 chapter:       
@@ -25,8 +25,3 @@ transpose:     G
 
 11. en iedere tong openlijk zou belijden: † “Iesóus de Ge|zalf|de |is |Heer”,
    tot de glorie van |God |de |Va|der.
-
-Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
-   zij de zegen |en |de |eer
-   en de glorie |en |de |kracht
-   tot in de eeuwen van de |eeu|wen. |A|men!
