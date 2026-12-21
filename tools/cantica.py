@@ -26,7 +26,7 @@ NT = [
     ("cant-openbaring", "Oden van Openbaring", "Odes of Revelation",   # Marco 21 dec.: beschrijvende titel
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
       ("nt", "openbaring", 7, 9, 12), ("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
-      ("nt", "openbaring", 12, 10, 12), ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
+      ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
       ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
@@ -156,8 +156,6 @@ INDELING = {
                              "and that thou shouldest give reward unto thy servants the prophets, / "
                              "and to the saints, and them that fear thy name, small and great; / "
                              "and shouldest destroy them which destroy the earth.",
-    ("openbaring", "12:11"): "And they overcame him by the blood of the Lamb, / and by the word of their testimony; / "
-                             "and they loved not their lives / unto the death.",
     ("openbaring", "19:1"): "Alleluia; Salvation, and glory, and honour, / and power, unto the Lord our God:",
     ("openbaring", "19:2"): "For true and righteous are his judgments: / for he hath judged the great whore, / "
                             "which did corrupt the earth with her fornication, / "
@@ -243,7 +241,6 @@ ZANGERS = {
         ("openbaring", "7:12"): "All the angels:",
         ("openbaring", "11:15"): "Great voices in heaven:",
         ("openbaring", "11:17"): "The four and twenty elders:",
-        ("openbaring", "12:10"): "A loud voice in heaven:",
         ("openbaring", "15:3"): "They that had gotten the victory over the beast:",
         ("openbaring", "19:1"): "Much people in heaven:",
         ("openbaring", "19:5"): "A voice out of the throne:",
@@ -277,7 +274,6 @@ VERTELLING = {
     ("openbaring", "7:10"): ("And cried with a loud voice, saying,", ""),
     ("openbaring", "11:15"): ("And the seventh angel sounded; and there were great voices in heaven, saying,", ""),
     ("openbaring", "11:17"): ("Saying,", ""),
-    ("openbaring", "12:10"): ("And I heard a loud voice saying in heaven,", ""),
     ("openbaring", "15:3"): ("And they sing the song of Moses the servant of God, and the song of the Lamb, saying,", ""),
     ("openbaring", "19:1"): ("And after these things I heard a great voice of much people in heaven, saying,", ""),
     ("openbaring", "19:3"): ("And again they said,", ""),

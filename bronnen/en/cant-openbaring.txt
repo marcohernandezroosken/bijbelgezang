@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Odes of Revelation
 chapter:       
-heading:       Revelation 4:8, 11; 5:9–14; 7:9–12; 11:15, 17–18; 12:10–12; 15:3–4; 19:1–8
+heading:       Revelation 4:8, 11; 5:9–14; 7:9–12; 11:15, 17–18; 15:3–4; 19:1–8
 toon:          VIII.5
 pointering:    palmer
 transpose:     G
@@ -63,22 +63,6 @@ transpose:     G
    and that thou shouldest give reward unto thy |ser|vants |the |pro=phets,
    and to the saints, and them that fear thy name, small and |great;
    and shouldest destroy them |which |des|troy |the =earth.
-
-~ A loud voice in heaven:
-12:10. Now is come salvation, and |strength,
-   and the kingdom of our God, and the |pow|er |of |his =Christ:
-   for the accuser of our brethren is |cast |down,
-   which accused them before our |God |day |and |night.
-
-11. And they overcame him by the blood of the |Lamb,
-   and by the word of their |tes|ti|mo|ny;
-   and they loved not their |lives
-   |un|to |the |death.
-
-12. Therefore rejoice, ye heavens, and ye that |dwell |in =them.
-   Woe to the inhabiters of the |earth |and |of |the =sea!
-   for the devil is come down unto you, having |great |wrath,
-   because he knoweth that he hath |but |a |short |time.
 
 ~ They that had gotten the victory over the beast:
 15:3. Great and marvellous are thy works, Lord God Al|migh|ty;
