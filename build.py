@@ -542,13 +542,13 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 
   <p class="legenda"><span class="cell off">1</span> grijs: alleen in het Engels (Brenton)</p>
 
-  <details class="ot"><summary><h2>OT Hymnes</h2></summary>
+  <details class="ot"><summary><h2>OT Hymnes en oden</h2></summary>
   <ul class="odes">
 {ot_nl}
   </ul>
   </details>
 
-  <h2>NT Hymnes</h2>
+  <h2>NT Hymnes en oden</h2>
   <ul class="odes">
 {odes_html}
   </ul>
@@ -608,12 +608,12 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 {cells}
   </div>
 
-  <h2>OT Hymns</h2>
+  <h2>OT Hymns and odes</h2>
   <ul class="odes">
 {ot_en}
   </ul>
 
-  <h2>NT Hymns</h2>
+  <h2>NT Hymns and odes</h2>
   <ul class="odes">
 {odes_en}
   </ul>
