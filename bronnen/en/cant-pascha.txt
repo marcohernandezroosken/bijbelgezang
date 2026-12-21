@@ -1,22 +1,20 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Christ our Passover
+label:         Christ, our Passover
 chapter:       
 heading:       1 Corinthians 5:7–8; Romans 6:9–11; 1 Corinthians 15:20–22
 toon:          V.1
 pointering:    palmer
 transpose:     G
 
-§ 1 Corinthians 5
-~ 7 Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even
-7. Christ our passover is sacrificed for |us:
+~ 5:7 Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even
+5:7. Christ our passover is sacrificed for |us:
 
 8. Therefore let us keep the feast, not |with |old |lea|ven,
    neither with the leaven of malice and |wick|ed=ness;
    but with the unleavened bread of sin|ce|ri|ty |and =truth.
 
-§ Romans 6
-9. Knowing that Christ being raised from the dead dieth no |more;
+6:9. Knowing that Christ being raised from the dead dieth no |more;
    death hath no more do|mi|nion |o|ver =him.
 
 10. For in that he died, he died unto |sin |once:
@@ -25,8 +23,7 @@ transpose:     G
 11. Likewise reckon ye also yourselves to be dead indeed unto |sin,
    but alive unto God through |Je|sus |Christ |our =Lord.
 
-§ 1 Corinthians 15
-20. But now is Christ risen from the |dead,
+15:20. But now is Christ risen from the |dead,
    and become the firstfruits |of |them |that |slept.
 
 21. For since by man |came |death,

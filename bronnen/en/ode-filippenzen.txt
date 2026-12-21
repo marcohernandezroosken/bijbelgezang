@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Confession from Philippians
+label:         Philippians hymn
 chapter:       
 heading:       Philippians 2:6–11
 toon:          VII.1

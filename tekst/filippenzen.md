@@ -2,7 +2,7 @@
 
 ## 2
 
-### ode-filippenzen | Belijdenis uit Filippenzen | Filippenzen 2:6–11
+### ode-filippenzen | Filippenzen-hymne | Filippenzen 2:6–11
 toon: VII.1
 pointering: palmer
 transpose: G

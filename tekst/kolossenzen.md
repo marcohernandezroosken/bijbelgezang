@@ -2,7 +2,7 @@
 
 ## 1
 
-### ode-kolossenzen | Belijdenis uit Kolossenzen | Kolossenzen 1:15–20
+### ode-kolossenzen | Kolossenzen-hymne | Kolossenzen 1:15–20
 toon: VIII.1
 pointering: palmer
 transpose: G

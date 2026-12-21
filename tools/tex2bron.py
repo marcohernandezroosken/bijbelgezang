@@ -38,8 +38,8 @@ CHAPTER = {9: "9 (9–10)", 10: "10 (11)", 118: "118 (119)"}
 # Cantica (latex/cantica.tex): begin van de \alineatitel -> (bestand, naam, opschrift).
 # Zonder toon in CANTICA_TONEN: recto tono (alles op de reciteertoon).
 CANTICA = {
-    "Kolossenzenhymne": ("ode-kolossenzen", "Belijdenis uit Kolossenzen", "Kolossenzen 1:15–20"),
-    "Filippenzenhymne": ("ode-filippenzen", "Belijdenis uit Filippenzen", "Filippenzen 2:6–11"),
+    "Kolossenzenhymne": ("ode-kolossenzen", "Kolossenzen-hymne", "Kolossenzen 1:15–20"),
+    "Filippenzenhymne": ("ode-filippenzen", "Filippenzen-hymne", "Filippenzen 2:6–11"),
     "De zaligsprekingen": ("zaligsprekingen", "Zaligsprekingen", "Matthaíos 5:3–12"),
 }
 CANTICA_TONEN = {"ode-kolossenzen": "VIII.1", "ode-filippenzen": "VII.1", "zaligsprekingen": "I.1"}  # bestand -> modus, zie bronnen/modi.txt

@@ -12,17 +12,17 @@ Versnummers volgen de bronnen in bronnen/engels/ (Brenton-telling voor de LXX).
 
 NT = [
     ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
-    ("cant-pascha", "Paaslied (Christus ons Pascha)", "Christ our Passover",
+    ("cant-pascha", "Christus, ons Pascha", "Christ, our Passover",
      [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
-    ("cant-romeinen-11", "O diepte van de rijkdom", "O the depth of the riches", [("nt", "romeinen", 11, 33, 36)]),
+    ("cant-romeinen-11", "Lofzang van Paulos", "Praise of Paulos", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Gezegend zij de God en Vader van onze Heer Iesóus de Gezalfde", "Blessed be the God and Father of our Lord Jesus Christ", [("nt", "efeziers", 1, 3, 10)]),
-    ("cant-timotheos", "Belijdenissen uit Timótheos", "Confessions from Timótheos",   # Marco 21 dec.: beschrijvende titel
-     [("nt", "1-timoteus", 1, 17, 17), ("nt", "1-timoteus", 3, 16, 16),
+    ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
+     [("nt", "1-timoteus", 1, 15, 17), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
-    ("cant-petros", "Ook de Gezalfde heeft voor ons geleden", "Christ also suffered for us", [("nt", "1-petrus", 2, 21, 25)]),
+    ("cant-petros", "Belijdenis van Pétros", "Confession of Pétros", [("nt", "1-petrus", 2, 21, 25)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
     ("cant-openbaring", "Oden van Openbaring", "Odes of Revelation",   # Marco 21 dec.: beschrijvende titel
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
@@ -111,9 +111,9 @@ TONEN = {
 # WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
 WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
-            ("openbaring", "19:4"): "*"}
+            ("openbaring", "19:4"): "*", ("1-timoteus", "1:16"): "*"}   # 1 Tim. 1:16 niet tonen (Marco 19 dec.)
 # WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt (Marco 21 dec.: "of whom I am chief" weg)
-WEGLATEN_EIND = {}
+WEGLATEN_EIND = {("1-timoteus", "1:15"): "; of whom I am chief."}   # Marco 21 dec.: alleen deze woorden weg
 AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
 
 # Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timótheos): (boek, "h:v") -> de gezongen tekst met
@@ -225,8 +225,8 @@ BESTAAND = {
     "ode-mariam": ("Ode van Mariám", "Ode of Mariám"),
     "ode-zacharias": ("Ode van Zacharías", "Ode of Zacharías"),
     "ode-sumeon": ("Ode van Sumeón", "Ode of Sumeón"),
-    "ode-filippenzen": ("Belijdenis uit Filippenzen", "Confession from Philippians"),
-    "ode-kolossenzen": ("Belijdenis uit Kolossenzen", "Confession from Colossians"),
+    "ode-filippenzen": ("Filippenzen-hymne", "Philippians hymn"),
+    "ode-kolossenzen": ("Kolossenzen-hymne", "Colossians hymn"),
 }
 
 # de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
@@ -268,6 +268,7 @@ VERTELLING = {
     ("1-timoteus", "3:16"): ("And without controversy great is the mystery of godliness:", ""),
     ("1-timoteus", "6:15"): ("Which in his times he shall shew,", ""),
     ("2-timoteus", "2:11"): ("It is a faithful saying:", ""),
+    ("1-timoteus", "1:15"): ("This is a faithful saying, and worthy of all acceptation, that", ""),
     ("1-petrus", "2:21"): ("For even hereunto were ye called:", ""),
     ("hooglied", "1:1"): ("*", ""),
     ("jesaja", "6:3"): ("And one cried to the other, and they said,", ""),

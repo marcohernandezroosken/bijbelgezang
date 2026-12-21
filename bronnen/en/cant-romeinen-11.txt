@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         O the depth of the riches
+label:         Praise of Paulos
 chapter:       
 heading:       Romans 11:33–36
 toon:          VIII.3

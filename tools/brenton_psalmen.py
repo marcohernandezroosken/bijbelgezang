@@ -316,8 +316,8 @@ ODEN = [
     ("ode-mariam", "Ode of Mariám", "nt", "lucas", 1, 46, 55, None, "Lóukas 1:46–55"),
     ("ode-zacharias", "Ode of Zacharías", "nt", "lucas", 1, 68, 79, 67, "Lóukas 1:68–79"),
     ("ode-sumeon", "Ode of Sumeón", "nt", "lucas", 2, 29, 32, None, "Lóukas 2:29–32"),
-    ("ode-filippenzen", "Confession from Philippians", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
-    ("ode-kolossenzen", "Confession from Colossians", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
+    ("ode-filippenzen", "Philippians hymn", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
+    ("ode-kolossenzen", "Colossians hymn", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
 ]
 
 
@@ -382,7 +382,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
         else:
             hfdst.append(((r[1], r[2]), [r]))
     zangers = cantica.ZANGERS.get(slug)  # alleen wie zingt (Marco 21 dec.)
-    hv = slug in cantica.HV              # "h:v" bij een nieuw hoofdstuk, geen hoofdstukkop (Marco 21 dec.)
+    hv = slug in cantica.HV or len(hfdst) > 1   # "h:v" bij een nieuw hoofdstuk, geen hoofdstukkop (Marco 21 dec.)
     laatste_h = None                     # hoofdstuk van het laatst getoonde vers
     kop_van = {}
     if len(hfdst) > 1 and not hv:
