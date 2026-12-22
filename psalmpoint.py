@@ -1818,21 +1818,18 @@ def esc(s):
     return html.escape(s, quote=False)
 
 
-FLAT_W = 1.7                                   # room for a flat (mol) sign before its notehead
-
-
 def html_neume(neume, st):
+    """Marco 21 dec.: een mol/kruis (Flat) staat alleen in de bladmuziek bovenaan
+    (true_pitch_name/music21); in de meezingnotatie zelf wordt geen voorteken getekend,
+    alleen de klank verschilt (native_white_midi)."""
     shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"], bool(st.get("lijn")))
     u = st["step"]                              # em per step
     below = min(neume) < 0
-    if any(isinstance(s, Flat) for s in neume):     # Marco 21 dec.: maak ruimte voor de mol
-        x0 -= FLAT_W
     if st.get("lijn"):                          # experiment: all notes above the text, around ONE line
         top = -st["L"] - y1 * u
     else:
         top = (1 + st["gap_b"] - y1 * u) if below else (-st["gap_a"] - y1 * u)
     inner = []
-    hi = 0
     for sh in shapes:
         if sh[0] == "line":
             lv = f' class="lg" data-lv="{round(sh[2] / VK_LIJN)}"' if st.get("lijn") else ""
@@ -1840,11 +1837,6 @@ def html_neume(neume, st):
                          f'stroke="var(--note)" stroke-width="{LINE_W_LIJN if st.get("lijn") else LINE_W}"/>')
         elif sh[0] == "head":
             cx, cy = sh[1], -sh[2]
-            if isinstance(neume[hi], Flat):         # mol vlak voor de nootkop (Marco 21 dec.)
-                inner.append(f'<text x="{cx - HALF_W - FLAT_W * 0.55:.3f}" y="{cy:g}" '
-                             f'font-size="2.5" text-anchor="middle" dominant-baseline="central" '
-                             f'fill="var(--note)">\u266d</text>')
-            hi += 1
             wit = ' style="fill:var(--paper);stroke:var(--note);stroke-width:.32"' \
                 if st.get("wit") and isinstance(neume, Dup) else ""
             rx, ry = (LONG, SHORT) if not wit else (round(LONG - .16, 3), round(SHORT - .16, 3))
@@ -1864,7 +1856,7 @@ def html_neume(neume, st):
 
 def html_mark(neume, st):
     if st["mode"] == "numbers":
-        label = "-".join(f"{abs(n)}\u266d" if isinstance(n, Flat) else str(abs(n)) for n in neume)
+        label = "-".join(str(abs(n)) for n in neume)
         return f'<span class="num {"d" if min(neume) < 0 else "u"}">{label}</span>'
     return html_neume(neume, st)
 
