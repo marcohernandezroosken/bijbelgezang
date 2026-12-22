@@ -1152,7 +1152,10 @@ def formula_sequence(meta, verses):
     measures.append([("n", 0, 4)])               # reciting tenor (hollow whole note)
     if med:
         measures.append(cadence(med, accents(med_s), "med"))
-    measures.append([("n", 0, 4)])               # reciting tenor
+    # Tonus peregrinus (Marco 22 dec.): the second half recites on 'tenor2' (modi.txt's
+    # 6th column) instead of the main tenor -- shown here too, not only in html_whole.
+    basis2 = note_step(meta["tenor2"], tenor) if meta.get("tenor2") else 0
+    measures.append([("n", basis2, 4)])           # reciting tenor
     if end:
         measures.append(cadence(end, accents(end_s)))
     return measures
@@ -2058,7 +2061,7 @@ def html_line_sing(words, st, meta, ctr):
         return f'<span class="{cls}" data-i="{ei}">'
 
     if st.get("lijn"):
-        return _html_line_lijn(words, st, meta, add, entries, tenor_m, lambda: last_real)
+        return _html_line_lijn(words, st, meta, add, entries, tenor_m, lambda: last_real, basis)
     for w in words:
         inner = []
         for s, rn in w:                               # rn = raw neume (kept even if tenor-pitch)
@@ -2100,20 +2103,32 @@ def html_clef(st):
             f'<path d="{G_CLEF}"/></svg></span>')
 
 
-def html_whole(st):
-    """A whole note (4/4) on the reciting line: an open oval with a slanted hole."""
+def html_whole(st, step=0):
+    """A whole note (4/4) on the reciting line: an open oval with a slanted hole.
+    step != 0 (Marco 22 dec.: tonus peregrinus, a second reciting tone) draws it
+    'step' diatonic steps from the line instead, like any other note (VK_LIJN),
+    with a ledger line if needed -- same geometry convention as neume_geometry."""
     u = st["step"]
     rx, ry = LONG * 1.45, SHORT * 1.35
-    x0, y1 = -rx - 0.1, ry + 0.1
-    inner = (f'<ellipse cx="0" cy="0" rx="{rx:.3f}" ry="{ry:.3f}"/>'
-             f'<ellipse cx="0" cy="0" rx="{rx * 0.48:.3f}" ry="{ry * 0.62:.3f}" '
-             f'transform="rotate(-55)" style="fill:var(--paper)"/>')
-    return (f'<svg class="whole" viewBox="{x0:.3f} {-y1:.3f} {-2 * x0:.3f} {2 * y1:.3f}" '
+    cy = -step * VK_LIJN
+    x0 = -rx - 0.1
+    y0, y1 = min(0.0, cy) - ry - 0.1, max(0.0, cy) + ry + 0.1
+    ledger = ""
+    d = 1 if step > 0 else -1
+    for m in range(2, abs(step) + 1, 2):
+        ly = -d * m * VK_LIJN
+        ledger += (f'<line class="lg" data-lv="{d * m}" x1="{x0 - LINE_OVER:.3f}" '
+                   f'x2="{-x0 + LINE_OVER:.3f}" y1="{ly:g}" y2="{ly:g}" '
+                   f'stroke="var(--note)" stroke-width="{LINE_W_LIJN}"/>')
+    inner = (f'<ellipse cx="0" cy="{cy:g}" rx="{rx:.3f}" ry="{ry:.3f}"/>'
+             f'<ellipse cx="0" cy="{cy:g}" rx="{rx * 0.48:.3f}" ry="{ry * 0.62:.3f}" '
+             f'transform="rotate(-55 0 {cy:g})" style="fill:var(--paper)"/>')
+    return (f'<svg class="whole" viewBox="{x0:.3f} {-y1:.3f} {-2 * x0:.3f} {y1 - y0:.3f}" '
             f'style="top:{-st["L"] - y1 * u:.3f}em;margin-left:{x0 * u:.3f}em;'
-            f'width:{-2 * x0 * u:.3f}em;height:{2 * y1 * u:.3f}em" aria-hidden="true">{inner}</svg>')
+            f'width:{-2 * x0 * u:.3f}em;height:{(y1 - y0) * u:.3f}em" aria-hidden="true">{ledger}{inner}</svg>')
 
 
-def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
+def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last, basis=0):
     """Experiment 'één lijn': the reciting note is ONE line above the text (span.ln);
     recitation is drawn as one long note on that line (span.rec over the whole run,
     spaces included), every formula note is an oval on / above / below the line with
@@ -2164,7 +2179,7 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last):
         elif t[0] == "r":
             if not whole_here:
                 whole_here = True
-                items.append((t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st)}</span></span>', "first"))
+                items.append((t[1][0] + f'<span class="s">{esc(t[1][1])}{html_whole(st, basis)}</span></span>', "first"))
             else:
                 items.append((t[1][0] + esc(t[1][1]) + "</span>", False))
         elif t[0] == "o":
