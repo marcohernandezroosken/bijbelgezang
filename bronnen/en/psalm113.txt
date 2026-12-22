@@ -3,8 +3,8 @@
 label:         Psalm
 chapter:       113
 psalmtitle:    Alleluia.
-toon:          VIII.1
-alternatief:   IX.1
+toon:          IX.1
+alternatief:   VIII.1
 pointering:    palmer
 transpose:     G
 

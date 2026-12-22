@@ -35,11 +35,13 @@ DOXO = ["Rev. 5:13 Blessing, and honour, and glory, and |power,",
         "   for ever and ever. |Amen."]
 
 
+# Psalm 113 (LXX; = MT 114+115, "In exitu Israel"): tonus peregrinus, Marco's eigen onderzoek
+# 21-22 dec. 2026 (IX.1 in modi.txt). Marco 22 dec.: live als de standaardtoon van de Engelse
+# pagina; de oude toon (VIII.1, de Nederlandse pagina houdt die) blijft als devmodus-keuze.
+TOON_OVERRIDE = {113: "IX.1"}
 # Extra toon, naast de standaardtoon, als devmodus-keuze (Marco's eigen keuze of een
-# proef; zie build.py 'melodieen'). Psalm 113 (LXX; = MT 114+115, "In exitu Israel"):
-# tonus peregrinus, Marco's eigen onderzoek 21 dec. 2026 (IX.1 in modi.txt, ⚠ lezing
-# onzeker, nog niet bevestigd/beluisterd).
-ALTERNATIEF = {113: "IX.1"}
+# proef; zie build.py 'melodieen').
+ALTERNATIEF = {113: "VIII.1"}
 
 
 def lees():
@@ -501,7 +503,7 @@ def main():
     ps = lees()
     for n in sorted(ps):
         mt, std = tt.get(n, ("", "VIII.1"))
-        toon = (nl_toon(n) or std).removesuffix("-nl")
+        toon = TOON_OVERRIDE.get(n) or (nl_toon(n) or std).removesuffix("-nl")
         path = os.path.join(OUT, f"psalm{n}.txt")
         txt = maak(n, ps[n], mt, toon, ALTERNATIEF.get(n, ""))
         open(path, "w", encoding="utf-8").write(txt)
