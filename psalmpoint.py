@@ -218,11 +218,18 @@ def register_fonts(user_font=None):
 
 
 # ---- parsing ---------------------------------------------------------------
+class Flat(int):
+    """A note written with a trailing '♭' (B♭ etc., Marco 21 dec.: tonus peregrinus):
+    same diatonic step/position as the plain letter, a semitone lower in pitch (see
+    native_white_midi) and drawn with a flat sign before the notehead (html_neume)."""
+
+
 def note_step(tok, tenor):
     letter = tok[0].upper()
     d = (LETTERS.index(letter) - LETTERS.index(tenor)) % 7
     step = d if d <= 3 else d - 7
-    return step + 7 * (tok.count("'") - tok.count(","))
+    step += 7 * (tok.count("'") - tok.count(","))
+    return Flat(step) if "♭" in tok else step
 
 
 def transpose_target(meta):
@@ -286,10 +293,14 @@ def _anchor_octave(letter):
 
 def native_white_midi(meta, step):
     """MIDI of the plain white note 'step' diatonic steps from the NATIVE reciting
-    note (no transposition, no accidentals) -- the chant as originally notated."""
+    note (no transposition, no accidentals) -- the chant as originally notated.
+    A Flat step (explicit '♭' in the source, Marco 21 dec.) is a semitone lower;
+    true_pitch_name picks this up automatically (it already spells any such
+    difference from the 'white' pitch as an accidental)."""
     bi = LETTERS.index(meta["tenor"])
     idx = bi + step
-    return _white_midi(LETTERS[idx % 7], _anchor_octave(meta["tenor"]) + idx // 7)
+    m = _white_midi(LETTERS[idx % 7], _anchor_octave(meta["tenor"]) + idx // 7)
+    return m - 1 if isinstance(step, Flat) else m
 
 
 def transpose_delta(meta):
@@ -319,6 +330,8 @@ def read_note(s, i):
         raise ValueError(f"note letter A-G expected at '{s[i:i + 5]}' in pointing '{s}'")
     j = i + 1
     while j < len(s) and s[j] in "',":
+        j += 1
+    if j < len(s) and s[j] == "♭":                  # flat (mol), e.g. 'B♭' (see note_step)
         j += 1
     return s[i:j], j
 
@@ -1805,15 +1818,21 @@ def esc(s):
     return html.escape(s, quote=False)
 
 
+FLAT_W = 1.7                                   # room for a flat (mol) sign before its notehead
+
+
 def html_neume(neume, st):
     shapes, (x0, y0, x1, y1) = neume_geometry(neume, st["on_line"], bool(st.get("lijn")))
     u = st["step"]                              # em per step
     below = min(neume) < 0
+    if any(isinstance(s, Flat) for s in neume):     # Marco 21 dec.: maak ruimte voor de mol
+        x0 -= FLAT_W
     if st.get("lijn"):                          # experiment: all notes above the text, around ONE line
         top = -st["L"] - y1 * u
     else:
         top = (1 + st["gap_b"] - y1 * u) if below else (-st["gap_a"] - y1 * u)
     inner = []
+    hi = 0
     for sh in shapes:
         if sh[0] == "line":
             lv = f' class="lg" data-lv="{round(sh[2] / VK_LIJN)}"' if st.get("lijn") else ""
@@ -1821,6 +1840,11 @@ def html_neume(neume, st):
                          f'stroke="var(--note)" stroke-width="{LINE_W_LIJN if st.get("lijn") else LINE_W}"/>')
         elif sh[0] == "head":
             cx, cy = sh[1], -sh[2]
+            if isinstance(neume[hi], Flat):         # mol vlak voor de nootkop (Marco 21 dec.)
+                inner.append(f'<text x="{cx - HALF_W - FLAT_W * 0.55:.3f}" y="{cy:g}" '
+                             f'font-size="2.5" text-anchor="middle" dominant-baseline="central" '
+                             f'fill="var(--note)">\u266d</text>')
+            hi += 1
             wit = ' style="fill:var(--paper);stroke:var(--note);stroke-width:.32"' \
                 if st.get("wit") and isinstance(neume, Dup) else ""
             rx, ry = (LONG, SHORT) if not wit else (round(LONG - .16, 3), round(SHORT - .16, 3))
@@ -1840,7 +1864,7 @@ def html_neume(neume, st):
 
 def html_mark(neume, st):
     if st["mode"] == "numbers":
-        label = "-".join(str(abs(n)) for n in neume)
+        label = "-".join(f"{abs(n)}\u266d" if isinstance(n, Flat) else str(abs(n)) for n in neume)
         return f'<span class="num {"d" if min(neume) < 0 else "u"}">{label}</span>'
     return html_neume(neume, st)
 

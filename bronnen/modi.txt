@@ -83,12 +83,11 @@ VIII-plechtig  GA(G-C)    C             (C-B)(C-D)D^(C-D)C   -
 #
 # Tonus peregrinus / de "Irregular or Peregrine Tone" (Marco 21 dec. 2026): het enige
 # gezang met TWEE reciteertonen (7e kolom = de reciteertoon van het tweede halfvers,
-# sinds 21 dec. ondersteund in psalmpoint.py). ⚠ lezing onzeker: 'B' hier is eigenlijk
-# B-mol (nog niet ondersteund, vervangen door B; klinkt iets scherper dan Palmers eigen
-# noot); verder gebaseerd op de eerdere lezing hieronder (toen "PER" terzijde gelegd) en
-# op Marco's eigen foto van de Sarum/Palmer-pagina. Nog NIET op de voorkeur van wie dan
-# ook gecontroleerd: eerst beluisteren en vergelijken.
-IX.1       AB         A             GF        FD,F(E-D,)   G   # ⚠ reciteertoon2 G; 'B' = eigenlijk B-mol
+# sinds 21 dec. ondersteund in psalmpoint.py) en met een mol (♭, sinds 21 dec. ook
+# ondersteund). ⚠ lezing onzeker: gebaseerd op de eerdere lezing hieronder (toen "PER"
+# terzijde gelegd) en op Marco's eigen foto van de Sarum/Palmer-pagina. Nog NIET op de
+# voorkeur van wie dan ook gecontroleerd: eerst beluisteren en vergelijken.
+IX.1       AB♭        A             GF        FD,F(E-D,)   G   # reciteertoon2 G
 #
 # Niet opgenomen:
 # IV.4t    DC D CDED CDECA   -- niet opgenomen: = IV.4 een kwart hoger; klinkt gelijk na transpositie
