@@ -180,7 +180,8 @@ INDELING = {
                           "both which are in heaven, and which are on earth; / even in him:",
     ("1-petrus", "2:23"): "Who, when he was reviled, reviled not again; / when he suffered, he threatened not; / "
                           "but committed himself / to him that judgeth righteously:",
-    ("1-petrus", "2:24"): "Who his own self bare our sins / in his own body on the tree, / "
+    # Marco 23 dec.: 2 halfregels (één heel couplet) i.p.v. 3, nu het vers bij "righteousness" eindigt.
+    ("1-petrus", "2:24"): "Who his own self bare our sins in his own body on the tree, / "
                           "that we, being dead to sins, should live unto righteousness.",
     ("matteus", "21:9"): "Hosanna to the son of David: / Blessed is he that cometh / in the name of the Lord; / "
                          "Hosanna in the highest.",
