@@ -12,17 +12,15 @@ Versnummers volgen de bronnen in bronnen/engels/ (Brenton-telling voor de LXX).
 
 NT = [
     ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
-    ("cant-pascha", "Christus, ons Pascha", "Christ, our Passover",
-     [("nt", "1-korintiers", 5, 7, 8), ("nt", "romeinen", 6, 9, 11), ("nt", "1-korintiers", 15, 20, 22)]),
     ("cant-romeinen-11", "Ode van Páulos", "Ode of Páulos", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-efeziers-1", "Efezen-hymne", "Ephesians hymn", [("nt", "efeziers", 1, 3, 10)]),
     ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
-     [("nt", "1-timoteus", 1, 15, 17), ("nt", "1-timoteus", 3, 16, 16),
+     [("nt", "1-timoteus", 1, 15, 16), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
-    ("cant-petros", "Belijdenis van Pétros", "Confession of Pétros", [("nt", "1-petrus", 2, 21, 25)]),
+    ("cant-petros", "Belijdenis van Pétros", "Confession of Pétros", [("nt", "1-petrus", 2, 22, 24)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
     ("cant-openbaring", "Oden van Openbaring", "Odes of Revelation",   # Marco 21 dec.: beschrijvende titel
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
@@ -86,7 +84,7 @@ OT = [
 # zonder toon: recto tono
 TONEN = {
     # NT-cyclus
-    "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-pascha": "V.1", "cant-liefde": "IV.4",
+    "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-liefde": "IV.4",
     "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-geloof": "I.5",   # toon voorgesteld door Claude 21 dec.
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
@@ -111,10 +109,18 @@ TONEN = {
 # WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
 WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
-            ("openbaring", "19:4"): "*", ("1-timoteus", "1:16"): "*"}   # 1 Tim. 1:16 niet tonen (Marco 19 dec.)
+            ("openbaring", "19:4"): "*"}
+            # 1 Tim. 1:16 stond hier verborgen ("*"); nu 1:17 weg is (Marco 23 dec.) weer getoond, anders is de
+            # eerste regel van "De getrouwe woorden" te kort (alleen 1:15).
 # WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt (Marco 21 dec.: "of whom I am chief" weg)
-WEGLATEN_EIND = {("1-timoteus", "1:15"): "; of whom I am chief."}   # Marco 21 dec.: alleen deze woorden weg
+WEGLATEN_EIND = {("1-timoteus", "1:15"): "; of whom I am chief.",
+                  # Marco 23 dec.: Belijdenis van Pétros eindigt bij "should live unto righteousness" (de rest spreekt
+                  # de lezer("s) aan met "ye").
+                  ("1-petrus", "2:24"): ": by whose stripes ye were healed."}
 AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
+# VERVANG: (boek, "h:v") -> (oude tekst, nieuwe tekst), een stukje van het vers vervangen (Marco 23 dec.: "Who did no
+# sin" -> "He who did not sin", zodat het vers op zichzelf kan staan nu vers 21 ervoor is weggelaten).
+VERVANG = {("1-petrus", "2:22"): ("Who did no sin", "He who did not sin")}
 
 # Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timótheos): (boek, "h:v") -> de gezongen tekst met
 # " / " tussen de halfregels en " † " bij een buiging. Zonder de tekens moet de tekst gelijk zijn aan de bron.
@@ -175,7 +181,7 @@ INDELING = {
     ("1-petrus", "2:23"): "Who, when he was reviled, reviled not again; / when he suffered, he threatened not; / "
                           "but committed himself / to him that judgeth righteously:",
     ("1-petrus", "2:24"): "Who his own self bare our sins / in his own body on the tree, / "
-                          "that we, being dead to sins, should live unto righteousness: / by whose stripes ye were healed.",
+                          "that we, being dead to sins, should live unto righteousness.",
     ("matteus", "21:9"): "Hosanna to the son of David: / Blessed is he that cometh / in the name of the Lord; / "
                          "Hosanna in the highest.",
     ("romeinen", "16:25"): "Now to him that is of power to stablish you according to my gospel, / and the preaching of Jesus Christ, / "
@@ -213,8 +219,8 @@ INDELING = {
     ("hebreeen", "11:34"): "Quenched the violence of fire, escaped the edge of the sword, / out of weakness were made strong, / waxed valiant in fight, / turned to flight the armies of the aliens.",
     ("hebreeen", "11:35"): "Women received their dead raised to life again: / and others were tortured, not accepting deliverance; / that they might obtain / a better resurrection:",
     ("hebreeen", "11:38"): "(Of whom the world was not worthy:) / they wandered in deserts, and in mountains, and in dens and caves of the earth.",
-    ("1-timoteus", "1:17"): "Now unto the King eternal, immortal, invisible, † the only wise God, / "
-                            "be honour and glory for ever and ever. Amen.",
+    ("1-timoteus", "1:16"): "Howbeit for this cause I obtained mercy, / that in me first Jesus Christ might shew forth all longsuffering, / "
+                            "for a pattern to them which should hereafter believe on him / to life everlasting.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "
                             "preached unto the Gentiles, / believed on in the world, / received up into glory.",
 }
@@ -225,14 +231,15 @@ BESTAAND = {
     "ode-mariam": ("Ode van Mariám", "Ode of Mariám"),
     "ode-zacharias": ("Ode van Zacharías", "Ode of Zacharías"),
     "ode-sumeon": ("Ode van Sumeón", "Ode of Sumeón"),
-    "ode-filippenzen": ("Filippenzen-hymne", "Philippians hymn"),
-    "ode-kolossenzen": ("Kolossenzen-hymne", "Colossians hymn"),
+    "ode-filippenzen": ("Filippenzen-belijdenis", "Philippians confession"),
+    "ode-kolossenzen": ("Kolossenzen-belijdenis", "Colossians confession"),
 }
 
 # de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
 CYCLUS = ["ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "zaligsprekingen", "cant-onzevader",
-          "cant-pascha", "cant-liefde", "ode-filippenzen", "ode-kolossenzen", "cant-timotheos", "cant-petros",
-          "cant-openbaring"]   # keuze Marco 16 dec. (+ Lied van de engelen); Openbaring sinds 21 dec. één canticle
+          "cant-liefde", "ode-filippenzen", "ode-kolossenzen", "cant-timotheos", "cant-petros",
+          "cant-openbaring"]   # keuze Marco 16 dec. (+ Lied van de engelen); Openbaring sinds 21 dec. één canticle;
+                               # Christus ons Pascha verwijderd (Marco 23 dec.)
 
 ALLE = NT + OT
 
@@ -269,7 +276,6 @@ VERTELLING = {
     ("1-timoteus", "6:15"): ("Which in his times he shall shew,", ""),
     ("2-timoteus", "2:11"): ("It is a faithful saying:", ""),
     ("1-timoteus", "1:15"): ("This is a faithful saying, and worthy of all acceptation, that", ""),
-    ("1-petrus", "2:21"): ("For even hereunto were ye called:", ""),
     ("hooglied", "1:1"): ("*", ""),
     ("jesaja", "6:3"): ("And one cried to the other, and they said,", ""),
     ("matteus", "21:9"): ("And the multitudes that went before, and that followed, cried, saying,", ""),

@@ -326,8 +326,8 @@ ODEN = [
     ("ode-mariam", "Ode of Mariám", "nt", "lucas", 1, 46, 55, None, "Lóukas 1:46–55"),
     ("ode-zacharias", "Ode of Zacharías", "nt", "lucas", 1, 68, 79, 67, "Lóukas 1:68–79"),
     ("ode-sumeon", "Ode of Sumeón", "nt", "lucas", 2, 29, 32, None, "Lóukas 2:29–32"),
-    ("ode-filippenzen", "Philippians hymn", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
-    ("ode-kolossenzen", "Colossians hymn", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
+    ("ode-filippenzen", "Philippians confession", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
+    ("ode-kolossenzen", "Colossians confession", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
 ]
 
 
@@ -432,6 +432,11 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if weg_eind:
                     assert t.endswith(weg_eind), (boek, ref, weg_eind)
                     t = t[:-len(weg_eind)].rstrip() + "."
+                vervang = cantica.VERVANG.get((boek, ref))
+                if vervang:
+                    oud, nieuw = vervang
+                    assert oud in t, (boek, ref, oud)
+                    t = t.replace(oud, nieuw, 1)
                 if zangers is not None:
                     if not t:                       # alleen verhaal: vervalt
                         continue

@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Colossians hymn
+label:         Colossians confession
 chapter:       
 heading:       Colossians 1:15–20
 toon:          VIII.1

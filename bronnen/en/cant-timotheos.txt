@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         The faithful sayings
 chapter:       
-heading:       1 Timótheos 1:15–17; 3:16; 6:15–16; 2 Timótheos 2:11–13
+heading:       1 Timótheos 1:15–16; 3:16; 6:15–16; 2 Timótheos 2:11–13
 toon:          III.5
 pointering:    palmer
 transpose:     G
@@ -11,9 +11,10 @@ transpose:     G
 1:15. Christ Je|sus |came |in|to
    the world to |save |sin|ners.
 
-17. Now unto the King eternal, immortal, invisible, †
-   the |on|ly |wise |God,
-   be honour and glory for ever and |e|ver. |A=men.
+16. Howbeit for this |cause |I |ob|tained =mer=cy,
+   that in me first Jesus Christ might shew forth all long|suf|fer|ing,
+   for a pattern to them which should he|reaf|ter |be|lieve =on =him
+   to |life |e|ver=last=ing.
 
 ~ 3:16 And without controversy great is the mystery of godliness:
 3:16. God was |ma|ni|fest |in =the =flesh,

@@ -1,6 +1,6 @@
-# controle: bff0409f2ed65d92
+# controle: a28db7b86f13c845
 # GEGENEREERD uit tekst/filippenzen.md door tools/latex2bron.py; bewerk tekst/filippenzen.md, niet dit bestand
-label:         Filippenzen-hymne
+label:         Filippenzen-belijdenis
 chapter:       
 psalmtitle:    
 heading:       Filippenzen 2:6–11

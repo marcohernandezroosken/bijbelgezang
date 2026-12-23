@@ -1,6 +1,6 @@
-# controle: de9ede7f8112be33
+# controle: 75e6398d1bb8e33e
 # GEGENEREERD uit tekst/kolossenzen.md door tools/latex2bron.py; bewerk tekst/kolossenzen.md, niet dit bestand
-label:         Kolossenzen-hymne
+label:         Kolossenzen-belijdenis
 chapter:       
 psalmtitle:    
 heading:       Kolossenzen 1:15–20
