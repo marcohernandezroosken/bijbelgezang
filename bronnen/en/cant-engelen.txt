@@ -1,25 +1,26 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of the angels (Sanctus and Gloria)
+label:         Holy, holy, holy
 chapter:       
 heading:       Esaḯas 6:3; Luke 2:14; Matthew 21:9; Revelation 4:8
 toon:          VII.3
 pointering:    palmer
 transpose:     G
 
-~ 6:3 And one cried to the other, and they said,
-6:3. Ho/ly, holy, holy, is |the |Lord |of |hosts:
+~ The seraphim:
+Jes. 6:3 Ho/ly, holy, holy, is |the |Lord |of |hosts:
    the whole earth is |full |of |his |glo=ry.
 
-2:14. Glory to |God |in |the |hi=ghest,
+~ The angels:
+Luk. 2:14 Glory to |God |in |the |hi=ghest,
    and on earth peace, |good |will |to|ward =men.
 
-~ 21:9 And the multitudes that went before, and that followed, cried, saying,
-21:9. Hosanna to the |son |of |Da|vid:
+~ The multitude:
+Matt. 21:9 Hosanna to the |son |of |Da|vid:
    Blessed is |he |that |co|meth
    in the |name |of |the |Lord;
    Hosanna |in |the |hi|ghest.
 
-~ 4:8 And the four beasts had each of them six wings about him; and they were full of eyes within: and they rest not day and night, saying,
-4:8. Holy, holy, holy, LORD |God |Al|migh|ty,
+~ The four beasts:
+Op. 4:8 Holy, holy, holy, LORD |God |Al|migh|ty,
    which was, and is, |and |is |to |come.

@@ -7,7 +7,7 @@ toon:          VIII.1
 pointering:    palmer
 transpose:     G
 
-~ 1:1 The Song of songs, which is Solomon's.
+~ Hoogl. 1:1 The Song of songs, which is Solomon's.
 
 2. Let him kiss me with the kisses of his |mouth:
    for thy breasts are |bet|ter |than |wine.
@@ -67,7 +67,7 @@ transpose:     G
 17. The beams of our house are |ce|dars,
    our ceilings |are |of |cy|press.
 
-2:1. I am a flower of the |plain,
+Hoogl. 2:1 I am a flower of the |plain,
    a lily |of |the |val|leys.
 
 2. As a lily a|mong |thorns,

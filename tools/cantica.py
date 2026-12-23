@@ -14,19 +14,18 @@ NT = [
     ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
     ("cant-romeinen-11", "Ode van Páulos", "Ode of Páulos", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
-    ("cant-efeziers-1", "Efezen-hymne", "Ephesians hymn", [("nt", "efeziers", 1, 3, 10)]),
     ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
      [("nt", "1-timoteus", 1, 15, 16), ("nt", "1-timoteus", 3, 16, 16),
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
-    ("cant-petros", "Belijdenis van Pétros", "Confession of Pétros", [("nt", "1-petrus", 2, 22, 24)]),
+    ("cant-petros", "Belijdenis uit 1 Pétros", "Confession from 1 Pétros", [("nt", "1-petrus", 2, 22, 24)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
-    ("cant-openbaring", "Oden van Openbaring", "Odes of Revelation",   # Marco 21 dec.: beschrijvende titel
+    ("cant-openbaring", "Oden uit Openbaring", "Odes from Revelation",   # Marco 21 dec.: beschrijvende titel; 23 dec.: "uit"
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
       ("nt", "openbaring", 7, 9, 12), ("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
       ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
-    ("cant-engelen", "Lied van de engelen (Sanctus en Gloria)", "Song of the angels (Sanctus and Gloria)",
+    ("cant-engelen", "Heilig, heilig, heilig", "Holy, holy, holy",   # Marco 23 dec.: naam ingekort
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
       ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
 ]
@@ -88,7 +87,7 @@ TONEN = {
     "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-geloof": "I.5",   # toon voorgesteld door Claude 21 dec.
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
-    "cant-romeinen-11": "VIII.3", "cant-efeziers-1": "VII.5",
+    "cant-romeinen-11": "VIII.3",
     # OT
     "cant-ionas": "I.3", "cant-tobit-1": "IV.5", "cant-tobit-2": "V.1",
     "cant-wijngaard": "IV.2", "cant-mouses-zee": "I.1", "cant-esaias-12": "VIII.2", "cant-esaias-26a": "V.2",
@@ -169,15 +168,6 @@ INDELING = {
     ("matteus", "6:11"): "Give us this day / our daily bread.",
     ("johannes", "1:14"): "And the Word was made flesh, and dwelt among us, / (and we beheld his glory, "
                           "the glory as of the only begotten of the Father,) † full of grace and truth.",
-    ("efeziers", "1:3"): "Blessed be the God and Father of our Lord Jesus Christ, / "
-                         "who hath blessed us with all spiritual blessings in heavenly places in Christ:",
-    ("efeziers", "1:4"): "According as he hath chosen us in him before the foundation of the world, / "
-                         "that we should be holy and without blame before him in love:",
-    ("efeziers", "1:5"): "Having predestinated us unto the adoption of children by Jesus Christ to himself, / "
-                         "according to the good pleasure of his will,",
-    ("efeziers", "1:8"): "Wherein he hath abounded toward us / in all wisdom and prudence;",
-    ("efeziers", "1:10"): "That in the dispensation of the fulness of times / he might gather together in one all things in Christ, / "
-                          "both which are in heaven, and which are on earth; / even in him:",
     ("1-petrus", "2:23"): "Who, when he was reviled, reviled not again; / when he suffered, he threatened not; / "
                           "but committed himself / to him that judgeth righteously:",
     # Marco 23 dec.: 2 halfregels (één heel couplet) i.p.v. 3, nu het vers bij "righteousness" eindigt.
@@ -262,6 +252,14 @@ ZANGERS = {
         ("openbaring", "19:1"): "Much people in heaven:",
         ("openbaring", "19:5"): "A voice out of the throne:",
         ("openbaring", "19:6"): "The great multitude:",
+    },
+    # Marco 23 dec.: kort wie zingt, i.p.v. de volledige verhalende zin (LXX Jes. 6:2 noemt serafs, geen cherubs;
+    # Luk. 2:13 "a multitude of the heavenly host"; Mt. 21:9 "the multitudes").
+    "cant-engelen": {
+        ("jesaja", "6:3"): "The seraphim:",
+        ("lucas", "2:14"): "The angels:",
+        ("matteus", "21:9"): "The multitude:",
+        ("openbaring", "4:8"): "The four beasts:",
     },
 }
 # geen kop per hoofdstuk, maar "h:v" bij het eerste vers van elk hoofdstuk (Marco 21 dec.)

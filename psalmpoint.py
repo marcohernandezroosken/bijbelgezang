@@ -531,10 +531,12 @@ def parse_file(path):
             # doxology / Gloria, gets extra space above it
             nr = m.group(1)
             # rode verteltekst vlak erboven met hetzelfde versnummer ("~ 15 This is a faithful saying, ..."): het nummer
-            # staat daar al en wordt niet herhaald (Marco 19 dec.); niet bij een letterkop als '~ 1 Alf' (één woord)
+            # staat daar al en wordt niet herhaald (Marco 19 dec.); niet bij een letterkop als '~ 1 Alf' (één woord).
+            # Ook bij een verwijzing met afgekorte boeknaam ("~ 1 Tim. 1:15 ...", Marco 23 dec.): vandaar "m" i.p.v.
+            # alleen "mnum" hier.
             vorige = (verses[-1].get("rubrics") or [""])[-1] if verses else \
                 ((meta.get("lead_rubrics") or [""])[-1] or meta.get("psalmtitle", ""))
-            if mnum and re.match(rf"^{re.escape(nr)} \S+ \S+", vorige):
+            if m and re.match(rf"^{re.escape(nr)} \S+ \S+", vorige):
                 nr = ""
             verses.append({"number": nr, "lines": [], "alternate": mnum is None})
             line = m.group(2)

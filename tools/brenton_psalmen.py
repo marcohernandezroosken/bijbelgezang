@@ -373,9 +373,13 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
     return "\n".join(out) + "\n"
 
 
-# afkortingen voor het eerste vers van elk stuk in een canticle uit meer plaatsen ("Rev. 5:9")
-AFK = {"romeinen": "Rom.", "hebreeen": "Heb.", "judas": "Jude.", "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.",
-       "titus": "Tit.", "openbaring": "Rev.", "sirach": "Sir.", "jesaja": "Isa.", "lucas": "Lk.", "matteus": "Mt.", "1-korintiers": "1 Cor."}
+# Afgekorte boeknamen bij elk hoofdstuk:vers-label in een canticle uit meer hoofdstukken (Marco 23 dec.: bv. "Op. 4:8").
+AFK = {"1-korintiers": "1 Kor.", "1-kronieken": "1 Kron.", "1-petrus": "1 Petr.", "1-samuel": "1 Sam.",
+       "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.", "daniel": "Dan.", "deuteronomium": "Deut.",
+       "efeziers": "Ef.", "exodus": "Ex.", "gebed-van-manasse": "Geb. v. Man.", "habakuk": "Hab.",
+       "hebreeen": "Hebr.", "hooglied": "Hoogl.", "jeremia": "Jer.", "jesaja": "Jes.", "jona": "Jona",
+       "judit": "Jdt.", "klaagliederen": "Klaagl.", "lucas": "Luk.", "matteus": "Matt.", "openbaring": "Op.",
+       "romeinen": "Rom.", "sirach": "Sir.", "titus": "Tit.", "tobit": "Tob.", "wijsheid": "Wijsh."}
 
 
 def maak_cant(slug, naam, ranges, plaats, toon):
@@ -449,7 +453,8 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                 if wacht:
                     koppen[len(verzen)], wacht = wacht, None
                 if hv and (boek, h) != laatste_h:
-                    lab, laatste_h = f"{h}:{v}", (boek, h)
+                    afk = AFK.get(boek)
+                    lab, laatste_h = (f"{afk} {h}:{v}" if afk else f"{h}:{v}"), (boek, h)
                 verzen.append((lab, t, voor, na))
     # een inleidende zin ("Then Tobit wrote a prayer ..., and said,") wordt het opschrift
     lab0, t0, voor0, na0 = verzen[0]

@@ -7,8 +7,8 @@ toon:          III.5
 pointering:    palmer
 transpose:     G
 
-~ 1:15 This is a faithful saying, and worthy of all acceptation, that
-1:15. Christ Je|sus |came |in|to
+~ 1 Tim. 1:15 This is a faithful saying, and worthy of all acceptation, that
+1 Tim. 1:15 Christ Je|sus |came |in|to
    the world to |save |sin|ners.
 
 16. Howbeit for this |cause |I |ob|tained =mer=cy,
@@ -16,16 +16,16 @@ transpose:     G
    for a pattern to them which should he|reaf|ter |be|lieve =on =him
    to |life |e|ver=last=ing.
 
-~ 3:16 And without controversy great is the mystery of godliness:
-3:16. God was |ma|ni|fest |in =the =flesh,
+~ 1 Tim. 3:16 And without controversy great is the mystery of godliness:
+1 Tim. 3:16 God was |ma|ni|fest |in =the =flesh,
    justified in |the |Spi|rit,
    |seen |of |an|gels,
    preached unto |the |Gen|tiles,
    be|lieved |on |in |the =world,
    received |up |in|to =glo=ry.
 
-~ 6:15 Which in his times he shall shew,
-6:15. Who is the blessed and |on|ly |Po|ten=tate,
+~ 1 Tim. 6:15 Which in his times he shall shew,
+1 Tim. 6:15 Who is the blessed and |on|ly |Po|ten=tate,
    the King of kings, and |Lord |of |lords;
 
 16. Who only hath im|mor|ta|li|ty,
@@ -33,8 +33,8 @@ transpose:     G
    whom no man hath |seen, |nor |can |see:
    to whom be honour and power ever|last|ing. |A=men.
 
-~ 2:11 It is a faithful saying:
-2:11. For if we |be |dead |with |him,
+~ 2 Tim. 2:11 It is a faithful saying:
+2 Tim. 2:11 For if we |be |dead |with |him,
    we shall also |live |with |him:
 
 12. If we suffer, we shall |al|so |reign |with =him:
