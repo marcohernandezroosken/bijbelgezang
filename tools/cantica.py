@@ -16,12 +16,12 @@ NT = [
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
      [("nt", "1-timoteus", 1, 15, 16), ("nt", "1-timoteus", 3, 16, 16),
-      ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
+      ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13),
+      # Marco 24 dec.: Títos 3:3-7 hoort hier ook bij (3:8 noemt het een "faithful saying"), i.p.v. een
+      # eigen canticle; vanaf "we ourselves also" (3:3 begint met "For", weg) tot en met vers 7.
+      ("nt", "titus", 3, 3, 7)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
-    # Marco 24 dec.: Títos 3:3-7, vanaf "we ourselves also" (3:3 begint met "For", weg) tot aan het
-    # postscript "This is a faithful saying" (3:8, niet opgenomen).
-    ("cant-titos", "Belijdenis uit Títos", "Confession from Titus", [("nt", "titus", 3, 3, 7)]),
     ("cant-petros", "Belijdenis uit 1 Pétros", "Confession from 1 Pétros", [("nt", "1-petrus", 2, 22, 24)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
     ("cant-openbaring", "Oden uit Openbaring", "Odes from Revelation",   # Marco 21 dec.: beschrijvende titel; 23 dec.: "uit"
@@ -88,7 +88,6 @@ TONEN = {
     # NT-cyclus
     "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-liefde": "IV.4",
     "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-geloof": "I.5",   # toon voorgesteld door Claude 21 dec.
-    "cant-titos": "V.1",   # toon voorgesteld door Claude 24 dec.
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
     "cant-romeinen-11": "VIII.3",
@@ -215,7 +214,9 @@ INDELING = {
     ("hebreeen", "11:35"): "Women received their dead raised to life again: / and others were tortured, not accepting deliverance; / that they might obtain / a better resurrection:",
     ("hebreeen", "11:38"): "(Of whom the world was not worthy:) / they wandered in deserts, and in mountains, and in dens and caves of the earth.",
     # Marco 24 dec.: buiging midden in het korte vers 15, i.p.v. één doorlopende halfregel.
-    ("1-timoteus", "1:15"): "Christ Jesus came into the world † to save sinners.",
+    # Marco 24 dec.: eigen halfregel voor "to save sinners" i.p.v. een buiging binnen de mediatie
+    # (reciteernoot niet overslaan; de terminatie wordt vanzelf ingekort als er te weinig lettergrepen zijn).
+    ("1-timoteus", "1:15"): "Christ Jesus came into the world / to save sinners.",
     ("1-timoteus", "1:16"): "Howbeit for this cause I obtained mercy, / that in me first Jesus Christ might shew forth all longsuffering, / "
                             "for a pattern to them which should hereafter believe on him / to life everlasting.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "

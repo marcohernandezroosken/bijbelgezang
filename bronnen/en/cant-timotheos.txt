@@ -2,43 +2,58 @@
 # niet met de hand bewerken
 label:         The faithful sayings
 chapter:       
-heading:       1 Timótheos 1:15–16; 3:16; 6:15–16; 2 Timótheos 2:11–13
+heading:       1 Timótheos 1:15–16; 3:16; 6:15–16; 2 Timótheos 2:11–13; Títos 3:3–7
 toon:          III.5
 pointering:    palmer
 transpose:     G
 
 ~ 1 Tim. 1:15 This is a faithful saying, and worthy of all acceptation, that
-1 Tim. 1:15 Christ Jesus came into the world †
-   |to |save |sin|ners.
+1 Tim. 1:15 Christ Je/sus |came |in|to |the =world
+   to |save |sin|ners.
 
-16. Howbeit for this cause I ob|tained |mer|cy,
-   that in me first Jesus Christ might shew |forth |all |long|suf=fer=ing,
-   for a pattern to them which should hereafter be|lieve |on |him
-   to |life |e|ver|last=ing.
+16. Howbeit for this |cause |I |ob|tained =mer=cy,
+   that in me first Jesus Christ might shew forth all long|suf|fer|ing,
+   for a pattern to them which should he|reaf|ter |be|lieve =on =him
+   to |life |e|ver=last=ing.
 
 ~ 1 Tim. 3:16 And without controversy great is the mystery of godliness:
-1 Tim. 3:16 God was manifest |in |the |flesh,
-   justified |in |the |Spi|rit,
-   |seen |of |an=gels,
-   |preached |un|to |the =Gen=tiles,
-   believed on |in |the |world,
-   received |up |in|to |glo=ry.
+1 Tim. 3:16 God was |ma|ni|fest |in =the =flesh,
+   justified in |the |Spi|rit,
+   |seen |of |an|gels,
+   preached unto |the |Gen|tiles,
+   be|lieved |on |in |the =world,
+   received |up |in|to =glo=ry.
 
 ~ 1 Tim. 6:15 Which in his times he shall shew,
-1 Tim. 6:15 Who is the blessed and only |Po|ten|tate,
-   the King of kings, |and |Lord |of |lords;
+1 Tim. 6:15 Who is the blessed and |on|ly |Po|ten=tate,
+   the King of kings, and |Lord |of |lords;
 
-16. Who only hath immor|ta|li|ty,
-   dwelling in the light which no |man |can |ap|proach =un=to;
-   whom no man hath seen, |nor |can |see:
-   to whom be honour and power ever|last|ing. |A|men.
+16. Who only hath im|mor|ta|li|ty,
+   dwelling in the light which no man can ap|proach |un|to;
+   whom no man hath |seen, |nor |can |see:
+   to whom be honour and power ever|last|ing. |A=men.
 
 ~ 2 Tim. 2:11 It is a faithful saying:
-2 Tim. 2:11 For if we be |dead |with |him,
-   we shall |al|so |live |with =him:
+2 Tim. 2:11 For if we |be |dead |with |him,
+   we shall also |live |with |him:
 
-12. If we suffer, we shall also |reign |with |him:
-   if we deny him, he also |will |de|ny |us:
+12. If we suffer, we shall |al|so |reign |with =him:
+   if we deny him, he also |will |de|ny =us:
 
-13. If we believe not, yet he a|bi|deth |faith=ful:
-   he |can|not |de|ny =him=self.
+13. If we believe not, yet he a|bi|deth |faith|ful:
+   he cannot de|ny |him|self.
+
+Tit. 3:3 We ourselves also were sometimes foolish, disobedient, deceived, serving divers |lusts |and |plea|sures,
+   living in malice and envy, hateful, and hating |one |a|no=ther.
+
+4. But after that the |kind|ness |and |love
+   of God our Saviour toward |man |ap|peared,
+
+5. Not by works of righteousness which we have done, but according to his |mer|cy |he |saved =us,
+   by the washing of regeneration, and renewing of the |Ho|ly |Ghost;
+
+6. Which he shed on |us |a|bun|dant=ly
+   through Jesus |Christ |our |Sa=viour;
+
+7. That being |jus|ti|fied |by =his =grace,
+   we should be made heirs according to the hope of e|ter|nal |life.
