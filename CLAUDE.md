@@ -391,3 +391,8 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 
 - **Bron- en licentieregels altijd onderaan** (Marco 19 dec.): in de lezer via `page(..., onder=...)` vlak boven de footer, onder de vorige/volgende-knoppen.
 - **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam, anders de eerste deelzin van de tekst (geen bedachte namen).
+
+## Testversies met andere naamgeving (Marco 24 dec. 2026)
+`docs/versie-a/` (Latijns-Nederlandse namen) en `docs/versie-b/` (idem, maar -us wordt -os): momentopnamen van de Nederlandse
+site, gemaakt met `python3 tools/naamgeving.py a b` uit de lijst `tools/naamgeving/namen.txt` (naam nu | A | B | klemtoon). tekst/ en
+de gewone site houden de Griekse transliteratie tot Marco kiest. build.py ververst de testversies niet.

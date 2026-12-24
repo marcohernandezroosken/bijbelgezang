@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>πυρόω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie B</b> · <a href="../../versie-a/concordantie/puroo.html">versie A</a> · <a href="../../concordantie/puroo.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>πυρόω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span><span class="l-nl" lang="nl">LXX 19 · deutero 9 · NT 6 · alleen Brenton 1</span><span class="l-en" lang="en">LXX 19 · deutero 9 · NT 6 · Brenton only 1</span></span><span><span class="l-nl" lang="nl">psalm 17: vers 31 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 31 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (πυρόω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat πυρόω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt πυρόω niet voor. Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (πυρόω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders πυρόω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). πυρόω does not occur in 1 Enoch. Verses found only in Brenton's Greek text are marked.</p>
+<h2><span class="l-nl" lang="nl">A. Gelouterd in het vuur: zilver of goud, en Gods woorden die beproefd en zuiver zijn</span><span class="l-en" lang="en">A. Refined in the fire: silver or gold, and God's words that are tested and pure</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>gelouterd · gezuiverd · beproefd</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>refined · purified · tried in the fire</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 22:31</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 22:31</span></strong> <span class="gr">ὁ ἰσχυρός ἄμωμος ἡ ὁδὸς αὐτοῦ τὸ ῥῆμα κυρίου κραταιόν <strong>πεπυρωμένον</strong> ὑπερασπιστής ἐστιν πᾶσιν τοῖς πεποιθόσιν ἐπ᾿ αὐτῷ</span><span class="en">As for the Mighty One, his way is blameless: the word of the Lord is strong and <u>tried in the fire</u>: he is a protector to all that put their trust in him.</span></li>
+<li><strong>Ps 11:7</strong> <span class="gr">τὰ λόγια κυρίου λόγια ἁγνά ἀργύριον <strong>πεπυρωμένον</strong> δοκίμιον τῇ γῇ κεκαθαρισμένον ἑπταπλασίως</span><span class="en">The oracles of the Lord are pure oracles; as silver <u>tried in the fire</u>, proved in a furnace of earth, purified seven times.</span></li>
+<li><strong>Ps 17:31</strong> <span class="gr">ὁ θεός μου ἄμωμος ἡ ὁδὸς αὐτοῦ τὰ λόγια κυρίου <strong>πεπυρωμένα</strong> ὑπερασπιστής ἐστιν πάντων τῶν ἐλπιζόντων ἐπ᾿ αὐτόν</span><span class="en">As for my God, his way is perfect: the oracles of the Lord are <u>tried in the fire</u>; he is a protector of all them that hope in him.</span></li>
+<li><strong>Ps 118:140</strong> <span class="gr"><strong>πεπυρωμένον</strong> τὸ λόγιόν σου σφόδρα καὶ ὁ δοῦλός σου ἠγάπησεν αὐτό</span><span class="en">Thy word has been very fully <u>tried</u>; and thy servant loves it.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 10:20</span><span class="l-en" lang="en">Prov 10:20</span></strong> <span class="gr">ἄργυρος <strong>πεπυρωμένος</strong> γλῶσσα δικαίου καρδία δὲ ἀσεβοῦς ἐκλείψει</span><span class="en">The tongue of the just is <u>tried</u> silver; but the heart of the ungodly shall fail.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 30:5</span><span class="l-en" lang="en">Prov 30:5</span></strong> <span class="gr">πάντες λόγοι θεοῦ <strong>πεπυρωμένοι</strong> ὑπερασπίζει δὲ αὐτὸς τῶν εὐλαβουμένων αὐτόν</span><span class="en">For all the words of God are <u>tried in the fire</u>, and he defends those that reverence him.</span><span class="nb l-nl" lang="nl">Bij Brenton Spr 24:22k.</span><span class="nb l-en" lang="en">Brenton: Prov 24:22k.</span></li>
+<li><strong>Job 22:25</strong> <span class="gr">ἔσται οὖν σου ὁ παντοκράτωρ βοηθὸς ἀπὸ ἐχθρῶν καθαρὸν δὲ ἀποδώσει σε ὥσπερ ἀργύριον <strong>πεπυρωμένον</strong></span><span class="en">So the Almighty shall be thy helper from enemies, and he shall bring thee forth pure as silver that has been <u>tried by fire</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 17:43</span><span class="l-en" lang="en">Pss. Sol. 17:43</span></strong> <span class="gr">τὰ ῥήματα αὐτοῦ <strong>πεπυρωμένα</strong> ὑπὲρ χρυσίον τὸ πρῶτον τίμιον ἐν συναγωγαῖς διακρινεῖ λαοῦ φυλὰς ἡγιασμένου οἱ λόγοι αὐτοῦ ὡς λόγοι ἁγίων ἐν μέσῳ λαῶν ἡγιασμένων</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">Klaagl 4:7</span><span class="l-en" lang="en">Lam 4:7</span></strong> <span class="gr">ΖΑΙΝ. Ἐκαθαριώθησαν Ναζιραῖοι αὐτῆς ὑπὲρ χιόνα, ἔλαμψαν ὑπὲρ γάλα, <strong>ἐπυρώθησαν</strong>, ὑπὲρ λίθου σαπφείρου τὸ ἀπόσπασμα αὐτῶν.</span><span class="en">Zain. Her Nazarites were made purer than snow, they were whiter than milk, they were <u>purified as with fire</u>, their polishing was superior to sapphire stone.</span><span class="nb l-nl" lang="nl">Alleen in de Griekse tekst van Brenton; Rahlfs leest ἐπυρρώθησαν (van πυρρόω, rood worden).</span><span class="nb l-en" lang="en">Only in Brenton's Greek text; Rahlfs reads ἐπυρρώθησαν (from πυρρόω, to be red).</span></li>
+<li><strong><span class="l-nl" lang="nl">Op 3:18</span><span class="l-en" lang="en">Rev 3:18</span></strong> <span class="gr">συμβουλεύω σοι ἀγοράσαι παρ’ ἐμοῦ χρυσίον <strong>πεπυρωμένον</strong> ἐκ πυρὸς ἵνα πλουτήσῃς, καὶ ἱμάτια λευκὰ ἵνα περιβάλῃ καὶ μὴ φανερωθῇ ἡ αἰσχύνη τῆς γυμνότητός σου, καὶ κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς.</span><span class="en">I counsel thee to buy of me gold <u>tried in the fire</u>, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Mensen louteren of beproeven (God die hart en nieren toetst)</span><span class="l-en" lang="en">B. Refining or testing people (God who tests heart and reins)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>louteren · beproeven · zuiveren</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>refine · test · purge</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Judith 8:27</span><span class="l-en" lang="en">Jdt 8:27</span></strong> <span class="gr">ὅτι οὐ καθὼς ἐκείνους <strong>ἐπύρωσεν</strong> εἰς ἐτασμὸν τῆς καρδίας αὐτῶν καὶ ἡμᾶς οὐκ ἐξεδίκησεν ἀλλ᾿ εἰς νουθέτησιν μαστιγοῖ κύριος τοὺς ἐγγίζοντας αὐτῷ</span><span class="en">For he hath not <u>tried us in the fire</u>, as he did them, for the examination of their hearts, neither hath he taken vengeance on us: but the Lord doth scourge them that come near unto him, to admonish them.</span></li>
+<li><strong>Ps 16:3</strong> <span class="gr">ἐδοκίμασας τὴν καρδίαν μου ἐπεσκέψω νυκτός <strong>ἐπύρωσάς</strong> με καὶ οὐχ εὑρέθη ἐν ἐμοὶ ἀδικία</span><span class="en">Thou hast proved mine heart; thou hast visited me by night; thou hast <u>tried me as with fire</u>, and unrighteousness has not been found in me: I am purposed that my mouth shall not speak amiss.</span></li>
+<li><strong>Ps 25:2</strong> <span class="gr">δοκίμασόν με κύριε καὶ πείρασόν με <strong>πύρωσον</strong> τοὺς νεφρούς μου καὶ τὴν καρδίαν μου</span><span class="en">Prove me, O Lord, and try me; <u>purify as with fire</u> my reins and my heart.</span></li>
+<li><strong>Ps 65:10</strong> <span class="gr">ὅτι ἐδοκίμασας ἡμᾶς ὁ θεός <strong>ἐπύρωσας</strong> ἡμᾶς ὡς <strong>πυροῦται</strong> τὸ ἀργύριον</span><span class="en">For thou, O God, hast proved us; thou hast <u>tried us with fire</u> as silver <u>is tried</u>.</span></li>
+<li><strong>Ps 104:19</strong> <span class="gr">μέχρι τοῦ ἐλθεῖν τὸν λόγον αὐτοῦ τὸ λόγιον κυρίου <strong>ἐπύρωσεν</strong> αὐτόν</span><span class="en">until the time that his cause came on; the word of the Lord <u>tried him as fire</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">Zach 13:9</span><span class="l-en" lang="en">Zech 13:9</span></strong> <span class="gr">καὶ διάξω τὸ τρίτον διὰ πυρὸς καὶ <strong>πυρώσω</strong> αὐτούς ὡς <strong>πυροῦται</strong> τὸ ἀργύριον καὶ δοκιμῶ αὐτούς ὡς δοκιμάζεται τὸ χρυσίον αὐτὸς ἐπικαλέσεται τὸ ὄνομά μου κἀγὼ ἐπακούσομαι αὐτῷ καὶ ἐρῶ λαός μου οὗτός ἐστιν καὶ αὐτὸς ἐρεῖ κύριος ὁ θεός μου</span><span class="en">And I will bring the third part through the fire, and I will <u>try</u> them as silver <u>is tried</u>, and I will prove them as gold is proved: they shall call upon my name, and I will hear them, and say, This is my people: and they shall say, The Lord is my God.</span></li>
+<li><strong><span class="l-nl" lang="nl">Esa 1:25</span><span class="l-en" lang="en">Isa 1:25</span></strong> <span class="gr">καὶ ἐπάξω τὴν χεῖρά μου ἐπὶ σὲ καὶ <strong>πυρώσω</strong> σε εἰς καθαρόν τοὺς δὲ ἀπειθοῦντας ἀπολέσω καὶ ἀφελῶ πάντας ἀνόμους ἀπὸ σοῦ καὶ πάντας ὑπερηφάνους ταπεινώσω</span><span class="en">And I will bring my hand upon thee, and <u>purge thee completely</u>, and I will destroy the rebellious, and will take away from thee all transgressors.</span></li>
+<li><strong>Jer 9:6</strong> <span class="gr">διὰ τοῦτο τάδε λέγει κύριος ἰδοὺ ἐγὼ <strong>πυρώσω</strong> αὐτοὺς καὶ δοκιμῶ αὐτούς ὅτι ποιήσω ἀπὸ προσώπου πονηρίας θυγατρὸς λαοῦ μου</span><span class="en">Therefore thus saith the Lord, Behold, I will <u>try them with fire</u>, and prove them; for I will do thus because of the wickedness of the daughter of my people.</span></li>
+<li><strong>Dan 11:35</strong> <span class="gr">καὶ ἀπὸ τῶν συνιέντων ἀσθενήσουσιν τοῦ <strong>πυρῶσαι</strong> αὐτοὺς καὶ τοῦ ἐκλέξασθαι καὶ τοῦ ἀποκαλυφθῆναι ἕως καιροῦ πέρας ὅτι ἔτι εἰς καιρόν</span><span class="en">And some of them that understand shall fall, to <u>try them as with fire</u>, and to test them, and that they may be manifested at the time of the end, for the matter is yet for a set time.</span></li>
+<li><strong>Dan 12:10</strong> <span class="gr">ἐκλεγῶσιν καὶ ἐκλευκανθῶσιν καὶ <strong>πυρωθῶσιν</strong> πολλοί καὶ ἀνομήσωσιν ἄνομοι καὶ οὐ συνήσουσιν πάντες ἄνομοι καὶ οἱ νοήμονες συνήσουσιν</span><span class="en">Many must be tested, and thoroughly whitened, and <u>tried with fire</u>, and sanctified; but the transgressors shall transgress: and none of the transgressors shall understand; but the wise shall understand.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Letterlijk gloeien of branden: verhit metaal, vuur, brandende pijlen, de hemel in brand</span><span class="l-en" lang="en">C. Literally glowing or burning: heated metal, fire, flaming darts, the heavens on fire</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>gloeiend · brandend · in vuur gezet</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>glowing · burning · set on fire</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Est 5:1d</span><span class="l-en" lang="en">Esth 5:1d</span></strong> <span class="gr">καὶ ἄρας τὸ πρόσωπον αὐτοῦ <strong>πεπυρωμένον</strong> δόξῃ ἐν ἀκμῇ θυμοῦ ἔβλεψεν καὶ ἔπεσεν ἡ βασίλισσα καὶ μετέβαλεν τὸ χρῶμα αὐτῆς ἐν ἐκλύσει καὶ κατεπέκυψεν ἐπὶ τὴν κεφαλὴν τῆς ἅβρας τῆς προπορευομένης</span><span class="en">And having raised his face <u>resplendent</u> with glory, he looked with intense anger: and the queen fell, and changed her colour as she fainted; and she bowed herself upon the head of the maid that went before her.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 10:3</span><span class="l-en" lang="en">2 Macc 10:3</span></strong> <span class="gr">καὶ τὸν νεὼ καθαρίσαντες ἕτερον θυσιαστήριον ἐποίησαν καὶ <strong>πυρώσαντες</strong> λίθους καὶ πῦρ ἐκ τούτων λαβόντες ἀνήνεγκαν θυσίας μετὰ διετῆ χρόνον καὶ θυμίαμα καὶ λύχνους καὶ τῶν ἄρτων τὴν πρόθεσιν ἐποιήσαντο</span><span class="en">And having cleansed the temple they made another altar, and striking stones they <u>took fire</u> out of them, and offered a sacrifice after two years, and set forth incense, and lights, and shewbread.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 9:17</span><span class="l-en" lang="en">4 Macc 9:17</span></strong> <span class="gr">ὁ δὲ εἶπεν οὐχ οὕτως ἰσχυρὸς ὑμῶν ἐστιν ὁ τροχός ὦ μιαροὶ διάκονοι ὥστε μου τὸν λογισμὸν ἄγξαι τέμνετέ μου τὰ μέλη καὶ <strong>πυροῦτέ</strong> μου τὰς σάρκας καὶ στρεβλοῦτε τὰ ἄρθρα</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 11:19</span><span class="l-en" lang="en">4 Macc 11:19</span></strong> <span class="gr">καὶ ὀβελίσκους ὀξεῖς <strong>πυρώσαντες</strong> τοῖς νώτοις προσέφερον καὶ τὰ πλευρὰ διαπείραντες αὐτοῦ τὰ σπλάγχνα διέκαιον</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ef 6:16</span><span class="l-en" lang="en">Eph 6:16</span></strong> <span class="gr">ἐν πᾶσιν ἀναλαβόντες τὸν θυρεὸν τῆς πίστεως, ἐν ᾧ δυνήσεσθε πάντα τὰ βέλη τοῦ πονηροῦ τὰ <strong>πεπυρωμένα</strong> σβέσαι·</span><span class="en">Above all, taking the shield of faith, wherewith ye shall be able to quench all the <u>fiery</u> darts of the wicked. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">2 Petr 3:12</span><span class="l-en" lang="en">2 Pet 3:12</span></strong> <span class="gr">προσδοκῶντας καὶ σπεύδοντας τὴν παρουσίαν τῆς τοῦ Θεοῦ ἡμέρας, δι’ ἣν οὐρανοὶ <strong>πυρούμενοι</strong> λυθήσονται καὶ στοιχεῖα καυσούμενα τήκεται·</span><span class="en">Looking for and hasting unto the coming of the day of God, wherein the heavens <u>being on fire</u> shall be dissolved, and the elements shall melt with fervent heat? <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Op 1:15</span><span class="l-en" lang="en">Rev 1:15</span></strong> <span class="gr">καὶ οἱ πόδες αὐτοῦ ὅμοιοι χαλκολιβάνῳ ὡς ἐν καμίνῳ <strong>πεπυρωμένης</strong>, καὶ ἡ φωνὴ αὐτοῦ ὡς φωνὴ ὑδάτων πολλῶν,</span><span class="en">And his feet like unto fine brass, as if they <u>burned</u> in a furnace; and his voice as the sound of many waters. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Ontbranden van gevoel: toorn, verdriet, begeerte, verontwaardiging</span><span class="l-en" lang="en">D. Inflamed with emotion: anger, grief, desire, indignation</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>ontstoken · ontbrand · branden</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>inflamed · kindled · burn</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Makk 4:38</span><span class="l-en" lang="en">2 Macc 4:38</span></strong> <span class="gr">καὶ <strong>πυρωθεὶς</strong> τοῖς θυμοῖς παραχρῆμα τὴν τοῦ Ἀνδρονίκου πορφύραν περιελόμενος καὶ τοὺς χιτῶνας περιρρήξας περιαγαγὼν καθ᾿ ὅλην τὴν πόλιν ἐπ᾿ αὐτὸν τὸν τόπον οὗπερ τὸν Ονιαν ἠσέβησεν ἐκεῖ τὸν μιαιφόνον ἀπεκόσμησεν τοῦ κυρίου τὴν ἀξίαν αὐτῷ κόλασιν ἀποδόντος</span><span class="en">And being <u>kindled</u> with anger, forthwith he took away Andronicus his purple, and rent off his clothes, and leading him through the whole city unto that very place, where he had committed impiety against Onias, there slew he the cursed murderer. Thus the Lord rewarded him his punishment, as he had deserved.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 10:35</span><span class="l-en" lang="en">2 Macc 10:35</span></strong> <span class="gr">ὑποφαινούσης δὲ τῆς πέμπτης ἡμέρας εἴκοσι νεανίαι τῶν περὶ τὸν Μακκαβαῖον <strong>πυρωθέντες</strong> τοῖς θυμοῖς διὰ τὰς βλασφημίας προσβαλόντες τῷ τείχει ἀρρενωδῶς καὶ θηριώδει θυμῷ τὸν ἐμπίπτοντα ἔκοπτον</span><span class="en">Nevertheless upon the fifth day early twenty young men of Maccabeus' company, <u>inflamed</u> with anger because of the blasphemies, assaulted the wall manly, and with a fierce courage killed all that they met withal.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 14:45</span><span class="l-en" lang="en">2 Macc 14:45</span></strong> <span class="gr">ἔτι δὲ ἔμπνους ὑπάρχων καὶ <strong>πεπυρωμένος</strong> τοῖς θυμοῖς ἐξαναστὰς φερομένων κρουνηδὸν τῶν αἱμάτων καὶ δυσχερῶν τῶν τραυμάτων ὄντων δρόμῳ τοὺς ὄχλους διελθὼν καὶ στὰς ἐπί τινος πέτρας ἀπορρῶγος</span><span class="en">Nevertheless, while there was yet breath within him, being <u>inflamed</u> with anger, he rose up; and though his blood gushed out like spouts of water, and his wounds were grievous, yet he ran through the midst of the throng; and standing upon a steep rock,</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 4:2</span><span class="l-en" lang="en">3 Macc 4:2</span></strong> <span class="gr">τοῖς δὲ Ιουδαίοις ἄληκτον πένθος ἦν καὶ πανόδυρτος μετὰ δακρύων βοὴ στεναγμοῖς <strong>πεπυρωμένης</strong> πάντοθεν αὐτῶν τῆς καρδίας ὀλοφυρομένων τὴν ἀπροσδόκητον ἐξαίφνης αὐτοῖς ἐπικριθεῖσαν ὀλεθρίαν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 7:9</span><span class="l-en" lang="en">1 Cor 7:9</span></strong> <span class="gr">εἰ δὲ οὐκ ἐγκρατεύονται, γαμησάτωσαν· κρεῖττον γάρ ἐστιν γαμεῖν ἢ <strong>πυροῦσθαι</strong>.</span><span class="en">But if they cannot contain, let them marry: for it is better to marry than to <u>burn</u>. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kor 11:29</span><span class="l-en" lang="en">2 Cor 11:29</span></strong> <span class="gr">τίς ἀσθενεῖ, καὶ οὐκ ἀσθενῶ; τίς σκανδαλίζεται καὶ οὐκ ἐγὼ <strong>πυροῦμαι;</strong></span><span class="en">Who is weak, and I am not weak? who is offended, and I <u>burn</u> not? <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>πυρόω (πῦρ), burn with fire, burn up, τὰς Ἀθήνας Hdt. 7.8, 8.102 […]; burn as a burnt sacrifice, ὀσφῦν A. Pr. 497 […]: — Pass., to be set on fire, to be burnt, πυρωθέντων Τρώων Pi. P. 11.33 […]. 2. metaph., set on fire, inflame […]: — Pass., to be inflamed or excited, παραγγέλμασιν … πυρωθεὶς καρδίαν A. Ag. 481 (lyr.) […], cf. 2 Ep.Cor. 11.29. II. abs., produce fire […]: — Pass., to become fire, to be ignited, Pl. Ti. 51b […]. III. treat with fire: roast, grill […]; melt, [ἀργυρώματα] IG 7.303.15; make red hot, Ph. 1.625 (Pass.) […]. 2. Pass., to be affected by fire, ὁ χρυσὸς οὐ πυροῦται Id. Mete. 378b4. 3. of gold, to be proved or tested by fire, χρυσίον πεπυρωμένον ἐκ πυρός Apoc. 3.18: metaph., proved by fire, approved, LXX Ps. 17(18).31, 118(119).140, Ph. 1.57.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>πυρόω, -ῶ (&lt; πῦρ) […] to set on fire, burn up. In NT always pass., to be set on fire, to burn: Eph 6:16, II Pe 3:12; ptcp., glowing, Re 1:15. Metaph., of grief or indignation, II Co 11:29; of lust, I Co 7:9. Of metals (cf. Jb 22:25, Ps 11 (12):7, Za 13:9), to be refined or purified by fire: Re 3:18 (and so in RV, Re 1:15, but v. supr.).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

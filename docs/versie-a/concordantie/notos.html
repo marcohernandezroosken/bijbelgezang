@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>νῶτος — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie A</b> · <a href="../../versie-b/concordantie/notos.html">versie B</a> · <a href="../../concordantie/notos.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>νῶτος</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span>LXX 43 · deutero 5 · NT 1</span><span><span class="l-nl" lang="nl">psalm 17: vers 41 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 41 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (νῶτος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat νῶτος weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt νῶτος niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (νῶτος in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders νῶτος underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). νῶτος does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. De rug van mens of dier (lichaamsdeel; last, slagen, buigen)</span><span class="l-en" lang="en">A. The back of a person or animal (part of the body; burden, blows, bowing)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>rug · schouders · lijf</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>back · shoulders · body</b></p>
+<ul>
+<li><strong>Gen 9:23</strong> <span class="gr">καὶ λαβόντες Σημ καὶ Ιαφεθ τὸ ἱμάτιον ἐπέθεντο ἐπὶ τὰ δύο <strong>νῶτα</strong> αὐτῶν καὶ ἐπορεύθησαν ὀπισθοφανῶς καὶ συνεκάλυψαν τὴν γύμνωσιν τοῦ πατρὸς αὐτῶν καὶ τὸ πρόσωπον αὐτῶν ὀπισθοφανές καὶ τὴν γύμνωσιν τοῦ πατρὸς αὐτῶν οὐκ εἶδον</span><span class="en">And Sem and Japheth having taken a garment, put it on both their <u>backs</u> and went backwards, and covered the nakedness of their father; and their face was backward, and they saw not the nakedness of their father.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 4:18</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 4:18</span></strong> <span class="gr">καὶ ἐγένετο ὡς ἐμνήσθη τῆς κιβωτοῦ τοῦ θεοῦ καὶ ἔπεσεν ἀπὸ τοῦ δίφρου ὀπισθίως ἐχόμενος τῆς πύλης καὶ συνετρίβη ὁ <strong>νῶτος</strong> αὐτοῦ καὶ ἀπέθανεν ὅτι πρεσβύτης ὁ ἄνθρωπος καὶ βαρύς καὶ αὐτὸς ἔκρινεν τὸν Ισραηλ εἴκοσι ἔτη</span><span class="en">And it came to pass, when he mentioned the ark of God, that he fell from the seat backward near the gate, and his <u>back</u> was broken, and he died, for he was an old man and heavy: and he judged Israel twenty years.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 11:19</span><span class="l-en" lang="en">4 Macc 11:19</span></strong> <span class="gr">καὶ ὀβελίσκους ὀξεῖς πυρώσαντες τοῖς <strong>νώτοις</strong> προσέφερον καὶ τὰ πλευρὰ διαπείραντες αὐτοῦ τὰ σπλάγχνα διέκαιον</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong>Ps 65:11</strong> <span class="gr">εἰσήγαγες ἡμᾶς εἰς τὴν παγίδα ἔθου θλίψεις ἐπὶ τὸν <strong>νῶτον</strong> ἡμῶν</span><span class="en">Thou broughtest us into the snare; thou laidest afflictions on our <u>back</u>.</span></li>
+<li><strong>Ps 68:24</strong> <span class="gr">σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν καὶ τὸν <strong>νῶτον</strong> αὐτῶν διὰ παντὸς σύγκαμψον</span><span class="en">Let their eyes be darkened that they should not see; and bow down their <u>back</u> continually.</span></li>
+<li><strong>Ps 80:7</strong> <span class="gr">ἀπέστησεν ἀπὸ ἄρσεων τὸν <strong>νῶτον</strong> αὐτοῦ αἱ χεῖρες αὐτοῦ ἐν τῷ κοφίνῳ ἐδούλευσαν</span><span class="en">He removed his <u>back</u> from burdens: his hands slaved in making the baskets.</span></li>
+<li><strong>Ps 128:3</strong> <span class="gr">ἐπὶ τοῦ <strong>νώτου</strong> μου ἐτέκταινον οἱ ἁμαρτωλοί ἐμάκρυναν τὴν ἀνομίαν αὐτῶν</span><span class="en">The sinners wrought upon my <u>back</u>: they prolonged their iniquity.</span></li>
+<li><strong>Sir 21:15</strong> <span class="gr">λόγον σοφὸν ἐὰν ἀκούσῃ ἐπιστήμων αἰνέσει αὐτὸν καὶ ἐπ᾿ αὐτὸν προσθήσει ἤκουσεν ὁ σπαταλῶν καὶ ἀπήρεσεν αὐτῷ καὶ ἀπέστρεψεν αὐτὸν ὀπίσω τοῦ <strong>νώτου</strong> αὐτοῦ</span><span class="en">If a skilful man hear a wise word, he will commend it, and add unto it: but when one of no understanding heareth it, it displeaseth him, and he casteth it behind his <u>back</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 10:2</span><span class="l-en" lang="en">Pss. Sol. 10:2</span></strong> <span class="gr">ὁ ἑτοιμάζων <strong>νῶτον</strong> εἰς μάστιγας καθαρισθήσεται χρηστὸς γὰρ ὁ κύριος τοῖς ὑπομένουσιν παιδείαν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">Esa 50:6</span><span class="l-en" lang="en">Isa 50:6</span></strong> <span class="gr">τὸν <strong>νῶτόν</strong> μου δέδωκα εἰς μάστιγας τὰς δὲ σιαγόνας μου εἰς ῥαπίσματα τὸ δὲ πρόσωπόν μου οὐκ ἀπέστρεψα ἀπὸ αἰσχύνης ἐμπτυσμάτων</span><span class="en">I gave my <u>back</u> to scourges, and my cheeks to blows; and I turned not away my face from the shame of spitting:</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 1:18</span><span class="l-en" lang="en">Ezek 1:18</span></strong> <span class="gr">οὐδ᾿ οἱ <strong>νῶτοι</strong> αὐτῶν καὶ ὕψος ἦν αὐτοῖς καὶ εἶδον αὐτά καὶ οἱ <strong>νῶτοι</strong> αὐτῶν πλήρεις ὀφθαλμῶν κυκλόθεν τοῖς τέσσαρσιν</span><span class="en">neither did their <u>backs</u> turn: and they were high: and I beheld them, and the <u>backs</u> of them four were full of eyes round about.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 10:12</span><span class="l-en" lang="en">Ezek 10:12</span></strong> <span class="gr">καὶ οἱ <strong>νῶτοι</strong> αὐτῶν καὶ αἱ χεῖρες αὐτῶν καὶ αἱ πτέρυγες αὐτῶν καὶ οἱ τροχοὶ πλήρεις ὀφθαλμῶν κυκλόθεν τοῖς τέσσαρσιν τροχοῖς αὐτῶν</span><span class="en">And their <u>backs</u>, and their hands, and their wings, and the wheels, were full of eyes round about the four wheels.</span></li>
+<li><strong>Rom 11:10</strong> <span class="gr">σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν, καὶ τὸν <strong>νῶτον</strong> αὐτῶν διὰ παντὸς σύνκαμψον.</span><span class="en">Let their eyes be darkened, that they may not see, and bow down their <u>back</u> alway. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. De rug toekeren: vluchten of zich afkeren</span><span class="l-en" lang="en">B. Turning the back: fleeing or turning away</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>de rug toekeren · op de vlucht slaan · zich afkeren</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>turn the back · take to flight · turn away</b></p>
+<ul>
+<li><strong>Gen 49:8</strong> <span class="gr">Ιουδα σὲ αἰνέσαισαν οἱ ἀδελφοί σου αἱ χεῖρές σου ἐπὶ <strong>νώτου</strong> τῶν ἐχθρῶν σου προσκυνήσουσίν σοι οἱ υἱοὶ τοῦ πατρός σου</span><span class="en">Juda, thy brethren have praised thee, and thy hands shall be on the <u>back</u> of thine enemies; thy father's sons shall do thee reverence.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 22:41</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 22:41</span></strong> <span class="gr">καὶ τοὺς ἐχθρούς μου ἔδωκάς μοι <strong>νῶτον</strong> τοὺς μισοῦντάς με καὶ ἐθανάτωσας αὐτούς</span><span class="en">And thou hast caused mine enemies <u>to flee</u> before me, even them that hated me, and thou hast slain them.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 19:29</span><span class="l-en" lang="en">2 Esd 19:29</span></strong> <span class="gr">καὶ ἐπεμαρτύρω αὐτοῖς ἐπιστρέψαι αὐτοὺς εἰς τὸν νόμον σου καὶ οὐκ ἤκουσαν ἀλλὰ ἐν ταῖς ἐντολαῖς σου καὶ ἐν τοῖς κρίμασί σου ἡμάρτοσαν ἃ ποιήσας αὐτὰ ἄνθρωπος ζήσεται ἐν αὐτοῖς καὶ ἔδωκαν <strong>νῶτον</strong> ἀπειθοῦντα καὶ τράχηλον αὐτῶν ἐσκλήρυναν καὶ οὐκ ἤκουσαν</span><span class="en">And thou didst testify against them, to bring them back to thy law: but they hearkened not, but sinned against thy commandments and thy judgments, which if a man do, he shall live in them; and they <u>turned their back</u>, and hardened their neck, and heard not.</span><span class="nb l-nl" lang="nl">Bij Brenton Nehemias 9:29.</span><span class="nb l-en" lang="en">Brenton: Neh 9:29.</span></li>
+<li><strong>Ps 17:41</strong> <span class="gr">καὶ τοὺς ἐχθρούς μου ἔδωκάς μοι <strong>νῶτον</strong> καὶ τοὺς μισοῦντάς με ἐξωλέθρευσας</span><span class="en">And thou hast made mine enemies <u>turn their backs</u> before me; and thou hast destroyed them that hated me.</span></li>
+<li><strong>Ps 20:13</strong> <span class="gr">ὅτι θήσεις αὐτοὺς <strong>νῶτον</strong> ἐν τοῖς περιλοίποις σου ἑτοιμάσεις τὸ πρόσωπον αὐτῶν</span><span class="en">For thou shalt make them <u>turn their back</u> in thy latter end, thou wilt prepare their face.</span></li>
+<li><strong><span class="l-nl" lang="nl">Zach 7:11</span><span class="l-en" lang="en">Zech 7:11</span></strong> <span class="gr">καὶ ἠπείθησαν τοῦ προσέχειν καὶ ἔδωκαν <strong>νῶτον</strong> παραφρονοῦντα καὶ τὰ ὦτα αὐτῶν ἐβάρυναν τοῦ μὴ εἰσακούειν</span><span class="en">But they refused to attend, and madly <u>turned their back</u>, and made their ears heavy, so that they should not hear.</span></li>
+<li><strong>Jer 2:27</strong> <span class="gr">τῷ ξύλῳ εἶπαν ὅτι πατήρ μου εἶ σύ καὶ τῷ λίθῳ σὺ ἐγέννησάς με καὶ ἔστρεψαν ἐπ᾿ ἐμὲ <strong>νῶτα</strong> καὶ οὐ πρόσωπα αὐτῶν καὶ ἐν τῷ καιρῷ τῶν κακῶν αὐτῶν ἐροῦσιν ἀνάστα καὶ σῶσον ἡμᾶς</span><span class="en">They said to a stock, Thou art my father; and to a stone, Thou hast begotten me: and they have turned their <u>backs</u> to me, and not their faces: yet in the time of their afflictions they will say, Arise, and save us.</span></li>
+<li><strong>Jer 31:39</strong> <span class="gr">πῶς κατήλλαξεν πῶς ἔστρεψεν <strong>νῶτον</strong> Μωαβ ᾐσχύνθη καὶ ἐγένετο Μωαβ εἰς γέλωτα καὶ ἐγκότημα πᾶσιν τοῖς κύκλῳ αὐτῆς</span><span class="en">How has he changed! how has Moab <u>turned his back</u>! Moab is put to shame, and become a laughing-stock, and an object of anger to all that are round about him.</span></li>
+<li><strong>Jer 39:33</strong> <span class="gr">καὶ ἐπέστρεψαν πρός με <strong>νῶτον</strong> καὶ οὐ πρόσωπον καὶ ἐδίδαξα αὐτοὺς ὄρθρου καὶ ἐδίδαξα καὶ οὐκ ἤκουσαν ἐπιλαβεῖν παιδείαν</span><span class="en">And they turned the <u>back</u> to me, and not the face: whereas I taught them early in the morning, but they hearkened no more to receive instruction.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Een verharde rug: halsstarrigheid</span><span class="l-en" lang="en">C. A hardened back: stubbornness</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>nek · harde rug · halsstarrigheid</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>neck · stiff back · stubbornness</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">4 Kon(2 Kon) 17:14</span><span class="l-en" lang="en">4 Kgdms (2 Kgs) 17:14</span></strong> <span class="gr">καὶ οὐκ ἤκουσαν καὶ ἐσκλήρυναν τὸν <strong>νῶτον</strong> αὐτῶν ὑπὲρ τὸν <strong>νῶτον</strong> τῶν πατέρων αὐτῶν</span><span class="en">But they hearkened not, and made their <u>neck</u> harder than the <u>neck</u> of their fathers.</span></li>
+<li><strong>Bar 2:33</strong> <span class="gr">καὶ ἀποστρέψουσιν ἀπὸ τοῦ <strong>νώτου</strong> αὐτῶν τοῦ σκληροῦ καὶ ἀπὸ πονηρῶν πραγμάτων αὐτῶν ὅτι μνησθήσονται τῆς ὁδοῦ πατέρων αὐτῶν τῶν ἁμαρτόντων ἔναντι κυρίου</span><span class="en">and return from their <u>stiff neck</u>, and from their wicked deeds: for they shall remember the way of their fathers, which sinned before the Lord.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Achterzijde of oppervlak van een plaats of voorwerp (κατὰ νώτου = achter)</span><span class="l-en" lang="en">D. Rear side or surface of a place or object (κατὰ νώτου = behind)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>achter · achterzijde · rand</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>behind · rear · rim</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 37:12</span><span class="l-en" lang="en">Exod 37:12</span></strong> <span class="gr">ἱστία πεντεκαίδεκα πήχεων τὸ κατὰ <strong>νώτου</strong> καὶ οἱ στῦλοι αὐτῶν τρεῖς καὶ αἱ βάσεις αὐτῶν τρεῖς</span><span class="en">And on the east side curtains of fifty cubits of fifteen cubits <u>behind</u>,</span><span class="nb l-nl" lang="nl">Bij Brenton Ex 37:11.</span><span class="nb l-en" lang="en">Brenton: Exod 37:11.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 37:13</span><span class="l-en" lang="en">Exod 37:13</span></strong> <span class="gr">καὶ ἐπὶ τοῦ <strong>νώτου</strong> τοῦ δευτέρου ἔνθεν καὶ ἔνθεν κατὰ τὴν πύλην τῆς αὐλῆς αὐλαῖαι πεντεκαίδεκα πήχεων καὶ οἱ στῦλοι αὐτῶν τρεῖς καὶ αἱ βάσεις αὐτῶν τρεῖς</span><span class="en">And at the second <u>back</u> on this side and on that by the gate of the court, curtains of fifteen cubits, their pillars three and their sockets three;</span></li>
+<li><strong>Num 34:11</strong> <span class="gr">καὶ καταβήσεται τὰ ὅρια ἀπὸ Σεπφαμ Αρβηλα ἀπὸ ἀνατολῶν ἐπὶ πηγάς καὶ καταβήσεται τὰ ὅρια Βηλα ἐπὶ <strong>νώτου</strong> θαλάσσης Χεναρα ἀπὸ ἀνατολῶν</span><span class="en">And the border shall go down from Sepphamar to Bela eastward to the fountains, and the border shall go down from Bela <u>behind</u> the sea Chenereth eastward.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 15:8</span><span class="l-en" lang="en">Josh 15:8</span></strong> <span class="gr">καὶ ἀναβαίνει τὰ ὅρια εἰς φάραγγα Ονομ ἐπὶ <strong>νώτου</strong> Ιεβους ἀπὸ λιβός αὕτη ἐστὶν Ιερουσαλημ καὶ διεκβάλλει τὰ ὅρια ἐπὶ κορυφὴν ὄρους ἥ ἐστιν κατὰ πρόσωπον φάραγγος Ονομ πρὸς θαλάσσης ἥ ἐστιν ἐκ μέρους γῆς Ραφαϊν ἐπὶ βορρᾶ</span><span class="en">And the borders go up to the valley of Ennom, <u>behind</u> Jebus southward; this is Jerusalem: and the borders terminate at the top of the mountain, which is before the valley of Ennom toward the sea, which is by the side of the land of Raphain northward.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 15:10</span><span class="l-en" lang="en">Josh 15:10</span></strong> <span class="gr">καὶ περιελεύσεται ὅριον ἀπὸ Βααλ ἐπὶ θάλασσαν καὶ παρελεύσεται εἰς ὄρος Ασσαρες ἐπὶ <strong>νώτου</strong> πόλιν Ιαριμ ἀπὸ βορρᾶ αὕτη ἐστὶν Χασλων καὶ καταβήσεται ἐπὶ Πόλιν ἡλίου καὶ παρελεύσεται ἐπὶ λίβα</span><span class="en">And the border will go round from Baal to the sea, and will go on to the mount of Assar <u>behind</u> the city of Jarin northwards; this is Chaslon: and it will come down to the city of the Sun, and will go on to the south.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 15:11</span><span class="l-en" lang="en">Josh 15:11</span></strong> <span class="gr">καὶ διεκβαλεῖ τὸ ὅριον κατὰ <strong>νώτου</strong> Ακκαρων ἐπὶ βορρᾶν καὶ διεκβαλεῖ τὰ ὅρια εἰς Σακχαρωνα καὶ παρελεύσεται ὄρος τῆς Βαλα καὶ διεκβαλεῖ ἐπὶ Ιαβνηλ καὶ ἔσται ἡ διέξοδος τῶν ὁρίων ἐπὶ θάλασσαν</span><span class="en">And the border terminates <u>behind</u> Accaron northward, and the borders will terminate at Socchoth, and the borders will go on to the south, and will terminate at Lebna, and the issue of the borders will be at the sea; and their borders shall be toward the sea, the great sea shall be the boundary.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 18:12</span><span class="l-en" lang="en">Josh 18:12</span></strong> <span class="gr">καὶ ἐγενήθη αὐτῶν τὰ ὅρια ἀπὸ βορρᾶ ἀπὸ τοῦ Ιορδάνου προσαναβήσεται τὰ ὅρια κατὰ <strong>νώτου</strong> Ιεριχω ἀπὸ βορρᾶ καὶ ἀναβήσεται ἐπὶ τὸ ὄρος ἐπὶ τὴν θάλασσαν καὶ ἔσται αὐτοῦ ἡ διέξοδος ἡ Μαδβαρῖτις Βαιθων</span><span class="en">And their borders were northward: the borders shall go up from Jordan <u>behind</u> Jericho northward, and shall go up to the mountain westward, and the issue of it shall be Bæthon of Mabdara.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 18:13</span><span class="l-en" lang="en">Josh 18:13</span></strong> <span class="gr">καὶ διελεύσεται ἐκεῖθεν τὰ ὅρια Λουζα ἐπὶ <strong>νώτου</strong> Λουζα ἀπὸ λιβός αὕτη ἐστὶν Βαιθηλ καὶ καταβήσεται τὰ ὅρια Μααταρωθορεχ ἐπὶ τὴν ὀρεινήν ἥ ἐστιν πρὸς λίβα Βαιθωρων ἡ κάτω</span><span class="en">And the borders will go forth thence to Luz, <u>behind</u> Luz, from the south of it; this is Bæthel: and the borders shall go down to Maatarob Orech, to the hill country, which is southward of Bæthoron the lower.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 18:16</span><span class="l-en" lang="en">Josh 18:16</span></strong> <span class="gr">καὶ καταβήσεται τὰ ὅρια ἐπὶ μέρους τοῦ ὄρους ὅ ἐστιν κατὰ πρόσωπον νάπης Ονναμ ὅ ἐστιν ἐκ μέρους Εμεκραφαϊν ἀπὸ βορρᾶ καὶ καταβήσεται Γαιεννα ἐπὶ <strong>νώτου</strong> Ιεβουσαι ἀπὸ λιβὸς καὶ καταβήσεται ἐπὶ πηγὴν Ρωγηλ</span><span class="en">And the borders shall extend down on one side, this is in front of the forest of Sonnam, which is on the side of Emec Raphain northward, and it shall come down to Gæenna <u>behind</u> Jebusai southward: it shall come down to the fountain of Rogel.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 18:18</span><span class="l-en" lang="en">Josh 18:18</span></strong> <span class="gr">καὶ διελεύσεται κατὰ <strong>νώτου</strong> Βαιθαραβα ἀπὸ βορρᾶ καὶ καταβήσεται</span><span class="en">and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over <u>behind</u> Bætharaba northward, and shall go down to the borders behind the sea northward.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 18:19</span><span class="l-en" lang="en">Josh 18:19</span></strong> <span class="gr">ἐπὶ τὰ ὅρια ἐπὶ <strong>νώτου</strong> Βαιθαγλα ἀπὸ βορρᾶ καὶ ἔσται ἡ διέξοδος τῶν ὁρίων ἐπὶ λοφιὰν τῆς θαλάσσης τῶν ἁλῶν ἐπὶ βορρᾶν εἰς μέρος τοῦ Ιορδάνου ἀπὸ λιβός ταῦτα τὰ ὅριά ἐστιν ἀπὸ λιβός</span><span class="en">and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over behind Bætharaba northward, and shall go down to the borders <u>behind</u> the sea northward.</span><span class="nb l-nl" lang="nl">Bij Brenton aan het eind van Nave 18:18.</span><span class="nb l-en" lang="en">Brenton: at the end of Josh 18:18.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 7:19</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 7:19</span></strong> <span class="gr">καὶ τὸ ἔργον τῶν τροχῶν ἔργον τροχῶν ἅρματος αἱ χεῖρες αὐτῶν καὶ οἱ <strong>νῶτοι</strong> αὐτῶν καὶ ἡ πραγματεία αὐτῶν τὰ πάντα χωνευτά</span><span class="en">And the work of the wheels was as the work of chariot wheels: their axles, and their <u>felloes</u>, and the rest of their work, were all molten.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 3:24</span><span class="l-en" lang="en">3 Macc 3:24</span></strong> <span class="gr">διὸ καὶ τεκμηρίοις καλῶς πεπεισμένοι τούτους κατὰ πάντα δυσνοεῖν ἡμῖν τρόπον καὶ προνοούμενοι μήποτε αἰφνιδίου μετέπειτα ταραχῆς ἐνστάσης ἡμῖν τοὺς δυσσεβεῖς τούτους κατὰ <strong>νώτου</strong> προδότας καὶ βαρβάρους ἔχωμεν πολεμίους</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong>Job 15:26</strong> <span class="gr">ἔδραμεν δὲ ἐναντίον αὐτοῦ ὕβρει ἐν πάχει <strong>νώτου</strong> ἀσπίδος αὐτοῦ</span><span class="en">And he has run against him with insolence, on the thickness of the <u>back</u> of his shield.</span></li>
+<li><strong><span class="l-nl" lang="nl">Esa 17:12</span><span class="l-en" lang="en">Isa 17:12</span></strong> <span class="gr">οὐαὶ πλῆθος ἐθνῶν πολλῶν ὡς θάλασσα κυμαίνουσα οὕτως ταραχθήσεσθε καὶ <strong>νῶτος</strong> ἐθνῶν πολλῶν ὡς ὕδωρ ἠχήσει</span><span class="en">Woe to the multitude of many nations, as the swelling sea, so shall ye be confounded; and the <u>force</u> of many nations shall sound like water;</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 40:18</span><span class="l-en" lang="en">Ezek 40:18</span></strong> <span class="gr">καὶ αἱ στοαὶ κατὰ <strong>νώτου</strong> τῶν πυλῶν κατὰ τὸ μῆκος τῶν πυλῶν τὸ περίστυλον τὸ ὑποκάτω</span><span class="en">And the porticos were <u>behind</u> the gates; according to the length of the gates, was the lower peristyle.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 40:40</span><span class="l-en" lang="en">Ezek 40:40</span></strong> <span class="gr">καὶ κατὰ <strong>νώτου</strong> τοῦ ῥόακος τῶν ὁλοκαυτωμάτων τῆς βλεπούσης πρὸς βορρᾶν δύο τράπεζαι πρὸς ἀνατολὰς καὶ κατὰ <strong>νώτου</strong> τῆς δευτέρας καὶ τοῦ αιλαμ τῆς πύλης δύο τράπεζαι κατὰ ἀνατολάς</span><span class="en">And <u>behind</u> the drain for the whole-burnt-offerings at the north gate, two tables eastward <u>behind</u> the second gate; and behind the porch of the gate two tables eastward.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 40:41</span><span class="l-en" lang="en">Ezek 40:41</span></strong> <span class="gr">τέσσαρες ἔνθεν καὶ τέσσαρες ἔνθεν κατὰ <strong>νώτου</strong> τῆς πύλης ἐπ᾿ αὐτὰς σφάξουσι τὰ θύματα κατέναντι τῶν ὀκτὼ τραπεζῶν τῶν θυμάτων</span><span class="en">Four on one side and four on the other side <u>behind</u> the gate; upon them they kill the victims, in front of the eight tables of sacrifices.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 40:44</span><span class="l-en" lang="en">Ezek 40:44</span></strong> <span class="gr">καὶ εἰσήγαγέν με εἰς τὴν αὐλὴν τὴν ἐσωτέραν καὶ ἰδοὺ δύο ἐξέδραι ἐν τῇ αὐλῇ τῇ ἐσωτέρᾳ μία κατὰ <strong>νώτου</strong> τῆς πύλης τῆς βλεπούσης πρὸς βορρᾶν φέρουσα πρὸς νότον καὶ μία κατὰ <strong>νώτου</strong> τῆς πύλης τῆς πρὸς νότον βλεπούσης δὲ πρὸς βορρᾶν</span><span class="en">And he brought me into the inner court, and behold there were two chambers in the inner court, one <u>behind</u> the gate looking to the north, turning southward, and one <u>behind</u> the southern gate, but which looks to the north.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 42:16</span><span class="l-en" lang="en">Ezek 42:16</span></strong> <span class="gr">καὶ ἔστη κατὰ <strong>νώτου</strong> τῆς πύλης τῆς βλεπούσης κατὰ ἀνατολὰς καὶ διεμέτρησεν πεντακοσίους ἐν τῷ καλάμῳ τοῦ μέτρου</span><span class="en">And he stood <u>behind</u> the gate looking eastward, and measured five hundred cubits with the measuring reed.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 46:19</span><span class="l-en" lang="en">Ezek 46:19</span></strong> <span class="gr">καὶ εἰσήγαγέν με εἰς τὴν εἴσοδον τῆς κατὰ <strong>νώτου</strong> τῆς πύλης εἰς τὴν ἐξέδραν τῶν ἁγίων τῶν ἱερέων τὴν βλέπουσαν πρὸς βορρᾶν καὶ ἰδοὺ τόπος ἐκεῖ κεχωρισμένος</span><span class="en">And he brought me into the entrance of the place <u>behind</u> the gate, into the chamber of the sanctuary belonging to the priests, that looks toward the north: and, behold, there was a place set apart.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>νῶτον, τό, or νῶτος, ὁ, pl. always νῶτα, τά in early writers (οἱ νῶτοι LXX 3 Ki. 7.19(33)) […]: back, both of men and animals: sg., of a man, Il. 5.147, 13.289, etc.; of a boar […]; of horses […]; of an eagle, Pi. P. 1.9 […]; of men in battle, τὰ νῶτα ἐντρέψαι to turn the back, i.e. flee, Hdt. 7.211; νῶτον ἐπιστρέψαι Orac. ib. 141; […] δοτέον τὰ ν. Plu. 2.787f; δεῖξαι νῶτα Id. Marc. 12 […]; κατὰ νώτου in rear, κατὰ νώτου γενέσθαι τινός Hdt. 1.9, 10; τὸ στρατόπεδον κατὰ ν. λαβεῖν ib. 75 […]. II. metaph., any wide surface, esp. of the sea, ἐπ᾿ εὐρέα νῶτα θαλάσσης Il. 2.159 […]; also of the land […]; of the sky […]. 2. ridge of a hill or rock, Pi. O. 7.87 […]; of a chariot, E. Tr. 572 […]. 3. nave of a wheel, LXX l.c. 4. back of a page […].</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>νῶτος, -ου, ὁ, in Att. most freq. τὸ νῶτον, and in pl. always τὰ νῶτα, [in LXX, ὁ ν., pl., οἱ νῶτοι, and τὰ νῶτα, …] the back: Ro 11:10 (LXX).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>καταδιώκω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie A</b> · <a href="../../versie-b/concordantie/katadioko.html">versie B</a> · <a href="../../concordantie/katadioko.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>καταδιώκω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 79 · deutero 8 · NT 1</span><span><span class="l-nl" lang="nl">psalm 17: vers 38 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 38 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (καταδιώκω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat καταδιώκω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt καταδιώκω niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (καταδιώκω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders καταδιώκω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). καταδιώκω does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Achtervolgen in oorlog of op de vlucht (letterlijk)</span><span class="l-en" lang="en">A. Pursuing in war or flight (literal)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>achtervolgen · nazetten · najagen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>pursue · chase · follow after</b></p>
+<ul>
+<li><strong>Gen 14:14</strong> <span class="gr">ἀκούσας δὲ Αβραμ ὅτι ᾐχμαλώτευται Λωτ ὁ ἀδελφὸς αὐτοῦ ἠρίθμησεν τοὺς ἰδίους οἰκογενεῖς αὐτοῦ τριακοσίους δέκα καὶ ὀκτώ καὶ <strong>κατεδίωξεν</strong> ὀπίσω αὐτῶν ἕως Δαν</span><span class="en">And Abram having heard that Lot his nephew had been taken captive, numbered his own home-born servants three hundred and eighteen, and <u>pursued after</u> them to Dan.</span></li>
+<li><strong>Gen 31:36</strong> <span class="gr">ὠργίσθη δὲ Ιακωβ καὶ ἐμαχέσατο τῷ Λαβαν ἀποκριθεὶς δὲ Ιακωβ εἶπεν τῷ Λαβαν τί τὸ ἀδίκημά μου καὶ τί τὸ ἁμάρτημά μου ὅτι <strong>κατεδίωξας</strong> ὀπίσω μου</span><span class="en">And Jacob was angry, and strove with Laban; and Jacob answered and said to Laban, What is my injustice, and what my sin, that thou hast <u>pursued after</u> me,</span></li>
+<li><strong>Gen 35:5</strong> <span class="gr">καὶ ἐξῆρεν Ισραηλ ἐκ Σικιμων καὶ ἐγένετο φόβος θεοῦ ἐπὶ τὰς πόλεις τὰς κύκλῳ αὐτῶν καὶ οὐ <strong>κατεδίωξαν</strong> ὀπίσω τῶν υἱῶν Ισραηλ</span><span class="en">So Israel departed from Secima, and the fear of God was upon the cities round about them, and they did not <u>pursue after</u> the children of Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 14:4</span><span class="l-en" lang="en">Exod 14:4</span></strong> <span class="gr">ἐγὼ δὲ σκληρυνῶ τὴν καρδίαν Φαραω καὶ <strong>καταδιώξεται</strong> ὀπίσω αὐτῶν καὶ ἐνδοξασθήσομαι ἐν Φαραω καὶ ἐν πάσῃ τῇ στρατιᾷ αὐτοῦ καὶ γνώσονται πάντες οἱ Αἰγύπτιοι ὅτι ἐγώ εἰμι κύριος καὶ ἐποίησαν οὕτως</span><span class="en">And I will harden the heart of Pharao, and he shall <u>pursue after</u> them; and I will be glorified in Pharao, and in all his host, and all the Egyptians shall know that I am the Lord. And they did so.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 14:8</span><span class="l-en" lang="en">Exod 14:8</span></strong> <span class="gr">καὶ ἐσκλήρυνεν κύριος τὴν καρδίαν Φαραω βασιλέως Αἰγύπτου καὶ τῶν θεραπόντων αὐτοῦ καὶ <strong>κατεδίωξεν</strong> ὀπίσω τῶν υἱῶν Ισραηλ οἱ δὲ υἱοὶ Ισραηλ ἐξεπορεύοντο ἐν χειρὶ ὑψηλῇ</span><span class="en">And the Lord hardened the heart of Pharao king of Egypt, and of his servants, and he <u>pursued after</u> the children of Israel; and the children of Israel went forth with a high hand.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 14:9</span><span class="l-en" lang="en">Exod 14:9</span></strong> <span class="gr">καὶ <strong>κατεδίωξαν</strong> οἱ Αἰγύπτιοι ὀπίσω αὐτῶν καὶ εὕροσαν αὐτοὺς παρεμβεβληκότας παρὰ τὴν θάλασσαν καὶ πᾶσα ἡ ἵππος καὶ τὰ ἅρματα Φαραω καὶ οἱ ἱππεῖς καὶ ἡ στρατιὰ αὐτοῦ ἀπέναντι τῆς ἐπαύλεως ἐξ ἐναντίας Βεελσεπφων</span><span class="en">And the Egyptians <u>pursued after</u> them, and found them encamped by the sea; and all the cavalry and the chariots of Pharao, and the horsemen, and his host were before the village, over against Beel-sepphon.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 14:23</span><span class="l-en" lang="en">Exod 14:23</span></strong> <span class="gr"><strong>κατεδίωξαν</strong> δὲ οἱ Αἰγύπτιοι καὶ εἰσῆλθον ὀπίσω αὐτῶν πᾶσα ἡ ἵππος Φαραω καὶ τὰ ἅρματα καὶ οἱ ἀναβάται εἰς μέσον τῆς θαλάσσης</span><span class="en">And the Egyptians <u>pursued</u> them and went in after them, and every horse of Pharao, and his chariots, and his horsemen, into the midst of the sea.</span></li>
+<li><strong>Deut 1:44</strong> <span class="gr">καὶ ἐξῆλθεν ὁ Αμορραῖος ὁ κατοικῶν ἐν τῷ ὄρει ἐκείνῳ εἰς συνάντησιν ὑμῖν καὶ <strong>κατεδίωξαν</strong> ὑμᾶς ὡς εἰ ποιήσαισαν αἱ μέλισσαι καὶ ἐτίτρωσκον ὑμᾶς ἀπὸ Σηιρ ἕως Ερμα</span><span class="en">And the Amorite who dwelt in that mountain came out to meet you, and <u>pursued</u> you as bees do, and wounded you from Seir to Herma.</span></li>
+<li><strong>Deut 11:4</strong> <span class="gr">καὶ ὅσα ἐποίησεν τὴν δύναμιν τῶν Αἰγυπτίων τὰ ἅρματα αὐτῶν καὶ τὴν ἵππον αὐτῶν ὡς ἐπέκλυσεν τὸ ὕδωρ τῆς θαλάσσης τῆς ἐρυθρᾶς ἐπὶ προσώπου αὐτῶν <strong>καταδιωκόντων</strong> αὐτῶν ἐκ τῶν ὀπίσω ὑμῶν καὶ ἀπώλεσεν αὐτοὺς κύριος ἕως τῆς σήμερον ἡμέρας</span><span class="en">and what he did to the host of the Egyptians, and to their chariots, and their cavalry, and their host; how he made the water of the Red Sea to overwhelm the face of them as they <u>pursued after</u> you, and the Lord destroyed them until this day;</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 2:5</span><span class="l-en" lang="en">Josh 2:5</span></strong> <span class="gr">ὡς δὲ ἡ πύλη ἐκλείετο ἐν τῷ σκότει καὶ οἱ ἄνδρες ἐξῆλθον οὐκ ἐπίσταμαι ποῦ πεπόρευνται <strong>καταδιώξατε</strong> ὀπίσω αὐτῶν εἰ καταλήμψεσθε αὐτούς</span><span class="en">but when the gate was shut in the evening, the men went out; I know not whither they are gone: <u>follow after</u> them, if ye may overtake them.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 2:7</span><span class="l-en" lang="en">Josh 2:7</span></strong> <span class="gr">καὶ οἱ ἄνδρες <strong>κατεδίωξαν</strong> ὀπίσω αὐτῶν ὁδὸν τὴν ἐπὶ τοῦ Ιορδάνου ἐπὶ τὰς διαβάσεις καὶ ἡ πύλη ἐκλείσθη καὶ ἐγένετο ὡς ἐξήλθοσαν οἱ διώκοντες ὀπίσω αὐτῶν</span><span class="en">And the men <u>followed after</u> them in the way to Jordan to the fords; and the gate was shut.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 2:16</span><span class="l-en" lang="en">Josh 2:16</span></strong> <span class="gr">καὶ εἶπεν αὐτοῖς εἰς τὴν ὀρεινὴν ἀπέλθετε μὴ συναντήσωσιν ὑμῖν οἱ <strong>καταδιώκοντες</strong> καὶ κρυβήσεσθε ἐκεῖ τρεῖς ἡμέρας ἕως ἂν ἀποστρέψωσιν οἱ <strong>καταδιώκοντες</strong> ὀπίσω ὑμῶν καὶ μετὰ ταῦτα ἀπελεύσεσθε εἰς τὴν ὁδὸν ὑμῶν</span><span class="en">and she said to them, Depart into the hill-country, lest the <u>pursuers</u> meet you, and ye shall be hidden there three days until your <u>pursuers</u> return from after you, and afterwards ye shall depart on your way.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 2:22</span><span class="l-en" lang="en">Josh 2:22</span></strong> <span class="gr">καὶ ἐπορεύθησαν καὶ ἤλθοσαν εἰς τὴν ὀρεινὴν καὶ κατέμειναν ἐκεῖ τρεῖς ἡμέρας καὶ ἐξεζήτησαν οἱ <strong>καταδιώκοντες</strong> πάσας τὰς ὁδοὺς καὶ οὐχ εὕροσαν</span><span class="en">And they came to the hill-country, and remained there three days; and the <u>pursuers</u> searched all the roads, and found them not.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 7:5</span><span class="l-en" lang="en">Josh 7:5</span></strong> <span class="gr">καὶ ἀπέκτειναν ἀπ᾿ αὐτῶν ἄνδρες Γαι εἰς τριάκοντα καὶ ἓξ ἄνδρας καὶ <strong>κατεδίωξαν</strong> αὐτοὺς ἀπὸ τῆς πύλης καὶ συνέτριψαν αὐτοὺς ἐπὶ τοῦ καταφεροῦς καὶ ἐπτοήθη ἡ καρδία τοῦ λαοῦ καὶ ἐγένετο ὥσπερ ὕδωρ</span><span class="en">And the men of Gai slew of them to the number of thirty-six men, and they <u>pursued</u> them from the gate, and destroyed them from the steep hill; and the heart of the people was alarmed and became as water.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 8:16</span><span class="l-en" lang="en">Josh 8:16</span></strong> <span class="gr">καὶ <strong>κατεδίωξαν</strong> ὀπίσω τῶν υἱῶν Ισραηλ καὶ αὐτοὶ ἀπέστησαν ἀπὸ τῆς πόλεως</span><span class="en">And they <u>pursued after</u> the children of Israel, and they themselves went to a distance from the city.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 8:17</span><span class="l-en" lang="en">Josh 8:17</span></strong> <span class="gr">οὐ κατελείφθη οὐθεὶς ἐν τῇ Γαι ὃς οὐ <strong>κατεδίωξεν</strong> ὀπίσω Ισραηλ καὶ κατέλιπον τὴν πόλιν ἀνεῳγμένην καὶ <strong>κατεδίωξαν</strong> ὀπίσω Ισραηλ</span><span class="en">There was no one left in Gai who did not <u>pursue after</u> Israel; and they left the city open, and <u>pursued after</u> Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 8:24</span><span class="l-en" lang="en">Josh 8:24</span></strong> <span class="gr">καὶ ὡς ἐπαύσαντο οἱ υἱοὶ Ισραηλ ἀποκτέννοντες πάντας τοὺς ἐν τῇ Γαι τοὺς ἐν τοῖς πεδίοις καὶ ἐν τῷ ὄρει ἐπὶ τῆς καταβάσεως οὗ <strong>κατεδίωξαν</strong> αὐτοὺς ἀπ᾿ αὐτῆς εἰς τέλος καὶ ἀπέστρεψεν Ἰησοῦς εἰς Γαι καὶ ἐπάταξεν αὐτὴν ἐν στόματι ῥομφαίας</span><span class="en">And when the children of Israel had ceased slaying all that were in Gai, and in the fields, and in the mountain on the descent, from whence they <u>pursued</u> them even to the end, then Joshua returned to Gai, and smote it with the edge of the sword.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 10:10</span><span class="l-en" lang="en">Josh 10:10</span></strong> <span class="gr">καὶ ἐξέστησεν αὐτοὺς κύριος ἀπὸ προσώπου τῶν υἱῶν Ισραηλ καὶ συνέτριψεν αὐτοὺς κύριος σύντριψιν μεγάλην ἐν Γαβαων καὶ <strong>κατεδίωξαν</strong> αὐτοὺς ὁδὸν ἀναβάσεως Ωρωνιν καὶ κατέκοπτον αὐτοὺς ἕως Αζηκα καὶ ἕως Μακηδα</span><span class="en">And the Lord struck them with terror before the children of Israel; and the Lord destroyed them with a great slaughter at Gabaon; and they <u>pursued</u> them by the way of the going up of Oronin, and they smote them to Azeca and to Makeda.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 10:19</span><span class="l-en" lang="en">Josh 10:19</span></strong> <span class="gr">ὑμεῖς δὲ μὴ ἑστήκατε <strong>καταδιώκοντες</strong> ὀπίσω τῶν ἐχθρῶν ὑμῶν καὶ καταλάβετε τὴν οὐραγίαν αὐτῶν καὶ μὴ ἀφῆτε εἰσελθεῖν εἰς τὰς πόλεις αὐτῶν παρέδωκεν γὰρ αὐτοὺς κύριος ὁ θεὸς ἡμῶν εἰς τὰς χεῖρας ἡμῶν</span><span class="en">But do not ye stand, but <u>pursue after</u> your enemies, and attack the rear of them, and do not suffer them to enter into their cities; for the Lord our God has delivered them into our hands.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 11:8</span><span class="l-en" lang="en">Josh 11:8</span></strong> <span class="gr">καὶ παρέδωκεν αὐτοὺς κύριος ὑποχειρίους Ισραηλ καὶ κόπτοντες αὐτοὺς <strong>κατεδίωκον</strong> ἕως Σιδῶνος τῆς μεγάλης καὶ ἕως Μασερων καὶ ἕως τῶν πεδίων Μασσωχ κατ᾿ ἀνατολὰς καὶ κατέκοψαν αὐτοὺς ἕως τοῦ μὴ καταλειφθῆναι αὐτῶν διασεσῳσμένον</span><span class="en">And the Lord delivered them into the power of Israel; and they smote them and <u>pursued</u> them to great Sidon, and to Maseron, and to the plains of Massoch eastward; and they destroyed them till there was not one of them left that survived.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 24:6</span><span class="l-en" lang="en">Josh 24:6</span></strong> <span class="gr">ἐξ Αἰγύπτου καὶ εἰσήλθατε εἰς τὴν θάλασσαν τὴν ἐρυθράν καὶ <strong>κατεδίωξαν</strong> οἱ Αἰγύπτιοι ὀπίσω τῶν πατέρων ὑμῶν ἐν ἅρμασιν καὶ ἐν ἵπποις εἰς τὴν θάλασσαν τὴν ἐρυθράν</span><span class="en">And afterwards God brought out our fathers from Egypt, and ye entered into the Red Sea; and the Egyptians <u>pursued after</u> our fathers with chariots and horses into the Red Sea.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt 7:25</span><span class="l-en" lang="en">Judg 7:25</span></strong> <span class="gr">καὶ συνέλαβον τοὺς ἄρχοντας Μαδιαμ καὶ τὸν Ωρηβ καὶ τὸν Ζηβ καὶ ἀπέκτειναν τὸν Ωρηβ ἐν Σουρ καὶ τὸν Ζηβ ἀπέκτειναν ἐν Ιακεφζηφ καὶ <strong>κατεδίωξαν</strong> Μαδιαμ καὶ τὴν κεφαλὴν Ωρηβ καὶ Ζηβ ἤνεγκαν πρὸς Γεδεων ἀπὸ πέραν τοῦ Ιορδάνου</span><span class="en">And they took the princes of Madiam, even Oreb and Zeb; and they slew Oreb in Sur Oreb, and they slew Zeb in Jakephzeph; and they <u>pursued</u> Madiam, and brought the heads of Oreb and Zeb to Gedeon from beyond Jordan.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 1:6</span><span class="l-en" lang="en">Judg(A) 1:6</span></strong> <span class="gr">καὶ ἔφυγεν Αδωνιβεζεκ καὶ <strong>κατεδίωξαν</strong> ὀπίσω αὐτοῦ καὶ ἔλαβον αὐτὸν καὶ ἀπέκοψαν τὰ ἄκρα τῶν χειρῶν αὐτοῦ καὶ τῶν ποδῶν αὐτοῦ</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 7:23</span><span class="l-en" lang="en">Judg(A) 7:23</span></strong> <span class="gr">καὶ ἐβόησεν ἀνὴρ Ισραηλ ἐκ Νεφθαλιμ καὶ ἐξ Ασηρ καὶ ἐκ παντὸς Μανασση καὶ <strong>κατεδίωξαν</strong> ὀπίσω Μαδιαμ</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 7:25</span><span class="l-en" lang="en">Judg(A) 7:25</span></strong> <span class="gr">καὶ συνέλαβον τοὺς δύο ἄρχοντας Μαδιαμ τὸν Ωρηβ καὶ τὸν Ζηβ καὶ ἀπέκτειναν τὸν Ωρηβ ἐν Σουριν καὶ τὸν Ζηβ ἀπέκτειναν ἐν Ιακεφζηβ καὶ <strong>κατεδίωξαν</strong> Μαδιαμ καὶ τὴν κεφαλὴν Ωρηβ καὶ Ζηβ ἤνεγκαν πρὸς Γεδεων ἐκ τοῦ πέραν τοῦ Ιορδάνου</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 9:40</span><span class="l-en" lang="en">Judg(A) 9:40</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> αὐτὸν Αβιμελεχ καὶ ἔφυγεν ἀπὸ προσώπου αὐτοῦ καὶ ἔπεσον τραυματίαι πολλοὶ ἕως θυρῶν τῆς πόλεως</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 7:11</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 7:11</span></strong> <span class="gr">καὶ ἐξῆλθαν ἄνδρες Ισραηλ ἐκ Μασσηφαθ καὶ <strong>κατεδίωξαν</strong> τοὺς ἀλλοφύλους καὶ ἐπάταξαν αὐτοὺς ἕως ὑποκάτω τοῦ Βαιθχορ</span><span class="en">And the men of Israel went forth out of Massephath, and <u>pursued</u> the Philistines, and smote them to the parts under Bæthchor.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 17:52</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 17:52</span></strong> <span class="gr">καὶ ἀνίστανται ἄνδρες Ισραηλ καὶ Ιουδα καὶ ἠλάλαξαν καὶ <strong>κατεδίωξαν</strong> ὀπίσω αὐτῶν ἕως εἰσόδου Γεθ καὶ ἕως τῆς πύλης Ἀσκαλῶνος καὶ ἔπεσαν τραυματίαι τῶν ἀλλοφύλων ἐν τῇ ὁδῷ τῶν πυλῶν καὶ ἕως Γεθ καὶ ἕως Ακκαρων</span><span class="en">And the men of Israel and Juda arose, and shouted and <u>pursued</u> them as far as the entrance to Geth, and as far as the gate of Ascalon: and the slain men of the Philistines fell in the way of the gates, both to Geth, and to Accaron.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 23:25</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 23:25</span></strong> <span class="gr">καὶ ἐπορεύθη Σαουλ καὶ οἱ ἄνδρες αὐτοῦ ζητεῖν αὐτόν καὶ ἀπήγγειλαν τῷ Δαυιδ καὶ κατέβη εἰς τὴν πέτραν τὴν ἐν τῇ ἐρήμῳ Μααν καὶ ἤκουσεν Σαουλ καὶ <strong>κατεδίωξεν</strong> ὀπίσω Δαυιδ εἰς τὴν ἔρημον Μααν</span><span class="en">And Saul and his men went to seek him: and they brought word to David, and he went down to the rock that was in the wilderness of Maon: and Saul heard, and <u>followed after</u> David to the wilderness of Maon.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 23:28</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 23:28</span></strong> <span class="gr">καὶ ἀνέστρεψεν Σαουλ μὴ <strong>καταδιώκειν</strong> ὀπίσω Δαυιδ καὶ ἐπορεύθη εἰς συνάντησιν τῶν ἀλλοφύλων διὰ τοῦτο ἐπεκλήθη ὁ τόπος ἐκεῖνος Πέτρα ἡ μερισθεῖσα</span><span class="en">So Saul returned from <u>following after</u> David, and went to meet the Philistines: therefore that place was called The divided Rock.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 30:8</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 30:8</span></strong> <span class="gr">καὶ ἐπηρώτησεν Δαυιδ διὰ τοῦ κυρίου λέγων εἰ <strong>καταδιώξω</strong> ὀπίσω τοῦ γεδδουρ τούτου εἰ καταλήμψομαι αὐτούς καὶ εἶπεν αὐτῷ <strong>καταδίωκε</strong> ὅτι καταλαμβάνων καταλήμψῃ καὶ ἐξαιρούμενος ἐξελῇ</span><span class="en">And David enquired of the Lord, saying, Shall I <u>pursue after</u> this troop? shall I overtake them? and he said to him, <u>Pursue</u>, for thou shalt surely overtake them, and thou shalt surely rescue the captives.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 30:10</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 30:10</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> ἐν τετρακοσίοις ἀνδράσιν ὑπέστησαν δὲ διακόσιοι ἄνδρες οἵτινες ἐκάθισαν πέραν τοῦ χειμάρρου τοῦ Βοσορ</span><span class="en">And he <u>pursued</u> them with four hundred men; and there remained behind two hundred men, who tarried on the other side of the brook Bosor.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 30:22</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 30:22</span></strong> <span class="gr">καὶ ἀπεκρίθη πᾶς ἀνὴρ λοιμὸς καὶ πονηρὸς τῶν ἀνδρῶν τῶν πολεμιστῶν τῶν πορευθέντων μετὰ Δαυιδ καὶ εἶπαν ὅτι οὐ <strong>κατεδίωξαν</strong> μεθ᾿ ἡμῶν οὐ δώσομεν αὐτοῖς ἐκ τῶν σκύλων ὧν ἐξειλάμεθα ὅτι ἀλλ᾿ ἢ ἕκαστος τὴν γυναῖκα αὐτοῦ καὶ τὰ τέκνα αὐτοῦ ἀπαγέσθωσαν καὶ ἀποστρεφέτωσαν</span><span class="en">Then every ill-disposed and bad man of the soldiers who had gone with David, answered and said, Because they did not <u>pursue</u> together with us, we will not give them of the spoils which we have recovered, only let each one lead away with him his wife and his children, and let them return.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 2:19</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 2:19</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> Ασαηλ ὀπίσω Αβεννηρ καὶ οὐκ ἐξέκλινεν τοῦ πορεύεσθαι εἰς δεξιὰ οὐδὲ εἰς ἀριστερὰ κατόπισθεν Αβεννηρ</span><span class="en">And Asael <u>followed after</u> Abenner, and turned not to go to the right hand or to the left from following Abenner.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 2:24</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 2:24</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> Ιωαβ καὶ Αβεσσα ὀπίσω Αβεννηρ καὶ ὁ ἥλιος ἔδυνεν καὶ αὐτοὶ εἰσῆλθον ἕως τοῦ βουνοῦ Αμμαν ὅ ἐστιν ἐπὶ προσώπου γαι ὁδὸν ἔρημον Γαβαων</span><span class="en">And Joab and Abessa <u>pursued after</u> Abenner, and the sun went down: and they went as far as the hill of Amman, which is in the front of Gai, by the desert way of Gabaon.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 2:28</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 2:28</span></strong> <span class="gr">καὶ ἐσάλπισεν Ιωαβ τῇ σάλπιγγι καὶ ἀπέστησαν πᾶς ὁ λαὸς καὶ οὐ <strong>κατεδίωξαν</strong> ὀπίσω τοῦ Ισραηλ καὶ οὐ προσέθεντο ἔτι τοῦ πολεμεῖν</span><span class="en">And Joab sounded the trumpet, and all the people departed, and did not <u>pursue after</u> Israel, and did not fight any longer.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 17:1</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 17:1</span></strong> <span class="gr">καὶ εἶπεν Αχιτοφελ πρὸς Αβεσσαλωμ ἐπιλέξω δὴ ἐμαυτῷ δώδεκα χιλιάδας ἀνδρῶν καὶ ἀναστήσομαι καὶ <strong>καταδιώξω</strong> ὀπίσω Δαυιδ τὴν νύκτα</span><span class="en">And Achitophel said to Abessalom, Let me now choose out for myself twelve thousand men, and I will arise and <u>follow after</u> David this night:</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 20:6</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 20:6</span></strong> <span class="gr">καὶ εἶπεν Δαυιδ πρὸς Αβεσσα νῦν κακοποιήσει ἡμᾶς Σαβεε υἱὸς Βοχορι ὑπὲρ Αβεσσαλωμ καὶ νῦν σὺ λαβὲ μετὰ σεαυτοῦ τοὺς παῖδας τοῦ κυρίου σου καὶ <strong>καταδίωξον</strong> ὀπίσω αὐτοῦ μήποτε ἑαυτῷ εὕρῃ πόλεις ὀχυρὰς καὶ σκιάσει τοὺς ὀφθαλμοὺς ἡμῶν</span><span class="en">And David said to Amessai, Now shall Sabee the son of Bochori do us more harm than Abessalom: now then take thou with thee the servants of thy lord, and <u>follow after</u> him, lest he find for himself strong cities, so will he blind our eyes.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 21:20</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 21:20</span></strong> <span class="gr">ἐπάταξεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἐδευτέρωσεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἔφυγεν Συρία καὶ <strong>κατεδίωξεν</strong> αὐτοὺς Ισραηλ καὶ σῴζεται υἱὸς Αδερ βασιλεὺς Συρίας ἐφ᾿ ἵππου ἱππέως</span><span class="en">smote each one the man next to him; and each one a second time smote the man next to him: and Syria fled, and Israel <u>pursued</u> them; and the son of Ader, even the king of Syria, escapes on the horse of a horseman.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 10:2</span><span class="l-en" lang="en">1 Chr 10:2</span></strong> <span class="gr">καὶ <strong>κατεδίωξαν</strong> ἀλλόφυλοι ὀπίσω Σαουλ καὶ ὀπίσω υἱῶν αὐτοῦ καὶ ἐπάταξαν ἀλλόφυλοι τὸν Ιωναθαν καὶ τὸν Αμιναδαβ καὶ τὸν Μελχισουε υἱοὺς Σαουλ</span><span class="en">And the Philistines <u>pursued after</u> Saul, and after his sons; and the Philistines smote Jonathan, and Aminadab, and Melchisue, sons of Saul.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 13:19</span><span class="l-en" lang="en">2 Chr 13:19</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> Αβια ὀπίσω Ιεροβοαμ καὶ προκατελάβετο παρ᾿ αὐτοῦ πόλεις τὴν Βαιθηλ καὶ τὰς κώμας αὐτῆς καὶ τὴν Ισανα καὶ τὰς κώμας αὐτῆς καὶ τὴν Εφρων καὶ τὰς κώμας αὐτῆς</span><span class="en">And Abia <u>pursued after</u> Jeroboam, and he took from him the cities, Bæthel and her towns, and Jesyna and her towns, and Ephron and her towns.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 14:12</span><span class="l-en" lang="en">2 Chr 14:12</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> Ασα καὶ ὁ λαὸς αὐτοῦ ἕως Γεδωρ καὶ ἔπεσον Αἰθίοπες ὥστε μὴ εἶναι ἐν αὐτοῖς περιποίησιν ὅτι συνετρίβησαν ἐνώπιον κυρίου καὶ ἐναντίον τῆς δυνάμεως αὐτοῦ καὶ ἐσκύλευσαν σκῦλα πολλά</span><span class="en">And Asa and his people <u>pursued</u> them to Gedor; and the Ethiopians fell, so that they could not recover themselves; for they were crushed before the Lord, and before his host; and they took many spoils.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 19:11</span><span class="l-en" lang="en">2 Esd 19:11</span></strong> <span class="gr">καὶ τὴν θάλασσαν ἔρρηξας ἐνώπιον αὐτῶν καὶ παρήλθοσαν ἐν μέσῳ τῆς θαλάσσης ἐν ξηρασίᾳ καὶ τοὺς <strong>καταδιώξαντας</strong> αὐτοὺς ἔρριψας εἰς βυθὸν ὡσεὶ λίθον ἐν ὕδατι σφοδρῷ</span><span class="en">And thou didst cleave the sea before them, and they passed through the midst of the sea on dry land; and thou didst cast into the deep them that were about to <u>pursue</u> them, as a stone in the mighty water.</span><span class="nb l-nl" lang="nl">Bij Brenton Nehemias 9:11.</span><span class="nb l-en" lang="en">Brenton: Neh 9:11.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 7:45</span><span class="l-en" lang="en">1 Macc 7:45</span></strong> <span class="gr">καὶ <strong>κατεδίωκον</strong> αὐτοὺς ὁδὸν ἡμέρας μιᾶς ἀπὸ Αδασα ἕως τοῦ ἐλθεῖν εἰς Γαζηρα καὶ ἐσάλπιζον ὀπίσω αὐτῶν ταῖς σάλπιγξιν τῶν σημασιῶν</span><span class="en">Then they <u>pursued after</u> them a day's journey, from Adasa unto Gazera, sounding an alarm after them with their trumpets.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 10:78</span><span class="l-en" lang="en">1 Macc 10:78</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> ὀπίσω αὐτοῦ εἰς Ἄζωτον καὶ συνῆψαν αἱ παρεμβολαὶ εἰς πόλεμον</span><span class="en">Then Jonathan <u>followed after</u> him to Azotus, where the armies joined battle.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 12:30</span><span class="l-en" lang="en">1 Macc 12:30</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> Ιωναθαν ὀπίσω αὐτῶν καὶ οὐ κατέλαβεν αὐτούς διέβησαν γὰρ τὸν Ἐλεύθερον ποταμόν</span><span class="en">Then Jonathan <u>pursued after</u> them, but overtook them not: for they were gone over the river Eleutherus.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 16:9</span><span class="l-en" lang="en">1 Macc 16:9</span></strong> <span class="gr">τότε ἐτραυματίσθη Ιουδας ὁ ἀδελφὸς Ιωαννου Ιωαννης δὲ <strong>κατεδίωξεν</strong> αὐτούς ἕως ἦλθεν εἰς Κεδρων ἣν ᾠκοδόμησεν</span><span class="en">At that time was Judas John's brother wounded; but John still <u>followed after</u> them, until he came to Cedron, which Cendebeus had built.</span></li>
+<li><strong>Ps 17:38</strong> <span class="gr"><strong>καταδιώξω</strong> τοὺς ἐχθρούς μου καὶ καταλήμψομαι αὐτοὺς καὶ οὐκ ἀποστραφήσομαι ἕως ἂν ἐκλίπωσιν</span><span class="en">I will <u>pursue</u> mine enemies, and overtake them; and I will not turn back until they are consumed.</span></li>
+<li><strong><span class="l-nl" lang="nl">Osee 8:3</span><span class="l-en" lang="en">Hos 8:3</span></strong> <span class="gr">ὅτι Ισραηλ ἀπεστρέψατο ἀγαθά ἐχθρὸν <strong>κατεδίωξαν</strong></span><span class="en">For Israel has turned away from good things; they have <u>pursued</u> an enemy.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mich 2:11</span><span class="l-en" lang="en">Mic 2:11</span></strong> <span class="gr"><strong>κατεδιώχθητε</strong> οὐδενὸς διώκοντος πνεῦμα ἔστησεν ψεῦδος ἐστάλαξέν σοι εἰς οἶνον καὶ μέθυσμα καὶ ἔσται ἐκ τῆς σταγόνος τοῦ λαοῦ τούτου</span><span class="en">ye have fled, no one <u>pursuing</u> you: thy spirit has framed falsehood, it has dropped on thee for wine and strong drink. But it shall come to pass, that out of the dropping of this people,</span></li>
+<li><strong><span class="l-nl" lang="nl">Joël 2:4</span><span class="l-en" lang="en">Joel 2:4</span></strong> <span class="gr">ὡς ὅρασις ἵππων ἡ ὄψις αὐτῶν καὶ ὡς ἱππεῖς οὕτως <strong>καταδιώξονται</strong></span><span class="en">Their appearance is as the appearance of horses; and as horsemen, so shall they <u>pursue</u>.</span></li>
+<li><strong>Jer 52:8</strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> ἡ δύναμις τῶν Χαλδαίων ὀπίσω τοῦ βασιλέως καὶ κατέλαβον αὐτὸν ἐν τῷ πέραν Ιεριχω καὶ πάντες οἱ παῖδες αὐτοῦ διεσπάρησαν ἀπ᾿ αὐτοῦ</span><span class="en">But the host of the Chaldeans <u>pursued after</u> the king, and overtook him in the country beyond Jericho; and all his servants were dispersed from about him.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mk 1:36</span><span class="l-en" lang="en">Mark 1:36</span></strong> <span class="gr">καὶ <strong>κατεδίωξεν</strong> αὐτὸν Σίμων καὶ οἱ μετ’ αὐτοῦ,</span><span class="en">And Simon and they that were with him <u>followed after</u> him. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Vervolgen: de rechtvaardige, de arme of de bidder belagen (vooral in de Psalmen)</span><span class="l-en" lang="en">B. Persecuting the righteous, the poor or the one who prays (above all in the Psalms)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>vervolgen · belagen · opjagen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>persecute · hunt down · harass</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 24:15</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 24:15</span></strong> <span class="gr">καὶ νῦν ὀπίσω τίνος σὺ ἐκπορεύῃ βασιλεῦ Ισραηλ ὀπίσω τίνος <strong>καταδιώκεις</strong> σύ ὀπίσω κυνὸς τεθνηκότος καὶ ὀπίσω ψύλλου ἑνός</span><span class="en">And now after whom dost thou come forth, O king of Israel? after whom dost thou <u>pursue</u>? after a dead dog, and after a flea?</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 25:29</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 25:29</span></strong> <span class="gr">καὶ ἀναστήσεται ἄνθρωπος <strong>καταδιώκων</strong> σε καὶ ζητῶν τὴν ψυχήν σου καὶ ἔσται ἡ ψυχὴ κυρίου μου ἐνδεδεμένη ἐν δεσμῷ τῆς ζωῆς παρὰ κυρίῳ τῷ θεῷ καὶ ψυχὴν ἐχθρῶν σου σφενδονήσεις ἐν μέσῳ τῆς σφενδόνης</span><span class="en">And if a man shall rise up <u>persecuting</u> thee and seeking thy life, yet shall the life of my lord be bound up in the bundle of life with the Lord God, and thou shalt whirl the life of thine enemies as in the midst of a sling.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 26:18</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 26:18</span></strong> <span class="gr">καὶ εἶπεν ἵνα τί τοῦτο <strong>καταδιώκει</strong> ὁ κύριός μου ὀπίσω τοῦ δούλου αὐτοῦ ὅτι τί ἡμάρτηκα καὶ τί εὑρέθη ἐν ἐμοὶ ἀδίκημα</span><span class="en">And he said, Why does my lord thus <u>pursue after</u> his servant? for in what have I sinned? and what unrighteousness has been found in me?</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 26:20</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 26:20</span></strong> <span class="gr">καὶ νῦν μὴ πέσοι τὸ αἷμά μου ἐπὶ τὴν γῆν ἐξ ἐναντίας προσώπου κυρίου ὅτι ἐξελήλυθεν ὁ βασιλεὺς Ισραηλ ζητεῖν τὴν ψυχήν μου καθὼς <strong>καταδιώκει</strong> ὁ νυκτικόραξ ἐν τοῖς ὄρεσιν</span><span class="en">And now let not my blood fall to the ground before the Lord, for the king of Israel has come forth to seek thy life, as the night hawk <u>pursues</u> its prey in the mountains.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judith 16:2</span><span class="l-en" lang="en">Jdt 16:2</span></strong> <span class="gr">ὅτι θεὸς συντρίβων πολέμους κύριος ὅτι εἰς παρεμβολὰς αὐτοῦ ἐν μέσῳ λαοῦ ἐξείλατό με ἐκ χειρὸς <strong>καταδιωκόντων</strong> με</span><span class="en">For God breaketh the battles: for among the camps in the midst of the people he hath delivered me out of the hands of them that <u>persecuted</u> me.</span><span class="nb l-nl" lang="nl">Bij Brenton Judith 16:3.</span><span class="nb l-en" lang="en">Brenton: Jdt 16:3.</span></li>
+<li><strong>Ps 7:6</strong> <span class="gr"><strong>καταδιώξαι</strong> ἄρα ὁ ἐχθρὸς τὴν ψυχήν μου καὶ καταλάβοι καὶ καταπατήσαι εἰς γῆν τὴν ζωήν μου καὶ τὴν δόξαν μου εἰς χοῦν κατασκηνώσαι διάψαλμα</span><span class="en">Let the enemy <u>persecute</u> my soul, and take it; and let him trample my life on the ground, and lay my glory in the dust. Pause.</span></li>
+<li><strong>Ps 30:16</strong> <span class="gr">ἐν ταῖς χερσίν σου οἱ καιροί μου ῥῦσαί με ἐκ χειρὸς ἐχθρῶν μου καὶ ἐκ τῶν <strong>καταδιωκόντων</strong> με</span><span class="en">My lots are in thy hands: deliver me from the hand of mine enemies, and from them that <u>persecute</u> me.</span><span class="nb l-nl" lang="nl">Bij Brenton deels in vers 17.</span><span class="nb l-en" lang="en">Brenton: partly in verse 17.</span></li>
+<li><strong>Ps 34:3</strong> <span class="gr">ἔκχεον ῥομφαίαν καὶ σύγκλεισον ἐξ ἐναντίας τῶν <strong>καταδιωκόντων</strong> με εἰπὸν τῇ ψυχῇ μου σωτηρία σου ἐγώ εἰμι</span><span class="en">Bring forth a sword, and stop the way against them that <u>persecute</u> me: say to my soul, I am thy salvation.</span></li>
+<li><strong>Ps 68:27</strong> <span class="gr">ὅτι ὃν σὺ ἐπάταξας αὐτοὶ <strong>κατεδίωξαν</strong> καὶ ἐπὶ τὸ ἄλγος τῶν τραυματιῶν σου προσέθηκαν</span><span class="en">because they <u>persecuted</u> him whom thou hast smitten; and they have added to the grief of my wounds.</span></li>
+<li><strong>Ps 70:11</strong> <span class="gr">λέγοντες ὁ θεὸς ἐγκατέλιπεν αὐτόν <strong>καταδιώξατε</strong> καὶ καταλάβετε αὐτόν ὅτι οὐκ ἔστιν ὁ ῥυόμενος</span><span class="en">saying, God has forsaken him: <u>persecute</u> ye and take him; for there is none to deliver him.</span></li>
+<li><strong>Ps 108:16</strong> <span class="gr">ἀνθ᾿ ὧν οὐκ ἐμνήσθη τοῦ ποιῆσαι ἔλεος καὶ <strong>κατεδίωξεν</strong> ἄνθρωπον πένητα καὶ πτωχὸν καὶ κατανενυγμένον τῇ καρδίᾳ τοῦ θανατῶσαι</span><span class="en">Because he remembered not to shew mercy, but <u>persecuted</u> the needy and poor man, and that to slay him that was pricked in the heart.</span></li>
+<li><strong>Ps 108:31</strong> <span class="gr">ὅτι παρέστη ἐκ δεξιῶν πένητος τοῦ σῶσαι ἐκ τῶν <strong>καταδιωκόντων</strong> τὴν ψυχήν μου</span><span class="en">For he stood on the right hand of the poor, to save me from them that <u>persecute</u> my soul.</span></li>
+<li><strong>Ps 118:84</strong> <span class="gr">πόσαι εἰσὶν αἱ ἡμέραι τοῦ δούλου σου πότε ποιήσεις μοι ἐκ τῶν <strong>καταδιωκόντων</strong> με κρίσιν</span><span class="en">How many are the days of thy servant? when wilt thou execute judgment for me on them that <u>persecute</u> me?</span></li>
+<li><strong>Ps 118:86</strong> <span class="gr">πᾶσαι αἱ ἐντολαί σου ἀλήθεια ἀδίκως <strong>κατεδίωξάν</strong> με βοήθησόν μοι</span><span class="en">All thy commandments are truth; they <u>persecuted</u> me unjustly; help thou me.</span></li>
+<li><strong>Ps 118:150</strong> <span class="gr">προσήγγισαν οἱ <strong>καταδιώκοντές</strong> με ἀνομίᾳ ἀπὸ δὲ τοῦ νόμου σου ἐμακρύνθησαν</span><span class="en">They have drawn nigh who <u>persecuted</u> me unlawfully; and they are far removed from thy law.</span></li>
+<li><strong>Ps 118:161</strong> <span class="gr">κα᾿ σεν ἄρχοντες <strong>κατεδίωξάν</strong> με δωρεάν καὶ ἀπὸ τῶν λόγων σου ἐδειλίασεν ἡ καρδία μου</span><span class="en">Princes <u>persecuted</u> me without a cause, but my heart feared because of thy words.</span></li>
+<li><strong>Ps 141:7</strong> <span class="gr">πρόσχες πρὸς τὴν δέησίν μου ὅτι ἐταπεινώθην σφόδρα ῥῦσαί με ἐκ τῶν <strong>καταδιωκόντων</strong> με ὅτι ἐκραταιώθησαν ὑπὲρ ἐμέ</span><span class="en">Attend to my supplication, for I am brought very low; deliver me from them that <u>persecute</u> me; for they are stronger than I.</span></li>
+<li><strong>Ps 142:1</strong> <span class="gr">ψαλμὸς τῷ Δαυιδ ὅτε αὐτὸν ὁ υἱὸς <strong>καταδιώκει</strong> κύριε εἰσάκουσον τῆς προσευχῆς μου ἐνώτισαι τὴν δέησίν μου ἐν τῇ ἀληθείᾳ σου ἐπάκουσόν μου ἐν τῇ δικαιοσύνῃ σου</span><span class="en">A Psalm of David, when his son <u>pursued</u> him. O Lord, attend to my prayer: hearken to my supplication in thy truth; hear me in thy righteousness.</span></li>
+<li><strong>Ps 142:3</strong> <span class="gr">ὅτι <strong>κατεδίωξεν</strong> ὁ ἐχθρὸς τὴν ψυχήν μου ἐταπείνωσεν εἰς γῆν τὴν ζωήν μου ἐκάθισέν με ἐν σκοτεινοῖς ὡς νεκροὺς αἰῶνος</span><span class="en">For the enemy has <u>persecuted</u> my soul; he has brought my life down to the ground; he has made me to dwell in a dark place, as those that have been long dead.</span></li>
+<li><strong>Jer 15:15</strong> <span class="gr">κύριε μνήσθητί μου καὶ ἐπίσκεψαί με καὶ ἀθῴωσόν με ἀπὸ τῶν <strong>καταδιωκόντων</strong> με μὴ εἰς μακροθυμίαν γνῶθι ὡς ἔλαβον περὶ σοῦ ὀνειδισμὸν</span><span class="en">O Lord, remember me, and visit me, and vindicate me before them that <u>persecute</u> me; do not bear long with them; know how I have met with reproach for thy sake, from those who set at nought thy words;</span></li>
+<li><strong>Bar 4:25</strong> <span class="gr">τέκνα μακροθυμήσατε τὴν παρὰ τοῦ θεοῦ ἐπελθοῦσαν ὑμῖν ὀργήν <strong>κατεδίωξέν</strong> σε ὁ ἐχθρός σου καὶ ὄψει αὐτοῦ τὴν ἀπώλειαν ἐν τάχει καὶ ἐπὶ τραχήλους αὐτῶν ἐπιβήσῃ</span><span class="en">My children, suffer patiently the wrath that is come upon you from God: for thine enemy hath <u>persecuted</u> thee; but shortly thou shalt see his destruction, and shalt tread upon his neck.</span></li>
+<li><strong><span class="l-nl" lang="nl">Klaagl 1:3</span><span class="l-en" lang="en">Lam 1:3</span></strong> <span class="gr">μετῳκίσθη ἡ Ιουδαία ἀπὸ ταπεινώσεως αὐτῆς καὶ ἀπὸ πλήθους δουλείας αὐτῆς ἐκάθισεν ἐν ἔθνεσιν οὐχ εὗρεν ἀνάπαυσιν πάντες οἱ <strong>καταδιώκοντες</strong> αὐτὴν κατέλαβον αὐτὴν ἀνὰ μέσον τῶν θλιβόντων</span><span class="en">Gimel. Judea is gone into captivity by reason of her affliction, and by reason of the abundance of her servitude: she dwells among the nations, she has not found rest: all her <u>pursuers</u> have overtaken her between her oppressors.</span></li>
+<li><strong><span class="l-nl" lang="nl">Klaagl 3:11</span><span class="l-en" lang="en">Lam 3:11</span></strong> <span class="gr"><strong>κατεδίωξεν</strong> ἀφεστηκότα καὶ κατέπαυσέν με ἔθετό με ἠφανισμένην</span><span class="en">He <u>pursued</u> me after I departed, and brought me to a stand: he has utterly ruined me.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Overdrachtelijk: onheil, vloek of genade die iemand achtervolgt; God die vijanden achtervolgt; zelf iets najagen</span><span class="l-en" lang="en">C. Figurative: evil, curses or mercy that pursue someone; God pursuing enemies; pursuing something oneself</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>achtervolgen · najagen · volgen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>pursue · chase after · follow</b></p>
+<ul>
+<li><strong>Deut 28:22</strong> <span class="gr">πατάξαι σε κύριος ἀπορίᾳ καὶ πυρετῷ καὶ ῥίγει καὶ ἐρεθισμῷ καὶ φόνῳ καὶ ἀνεμοφθορίᾳ καὶ τῇ ὤχρᾳ καὶ <strong>καταδιώξονταί</strong> σε ἕως ἂν ἀπολέσωσίν σε</span><span class="en">The Lord smite thee with distress, and fever, and cold, and inflammation, and blighting, and paleness, and they shall <u>pursue</u> thee until they have destroyed thee.</span></li>
+<li><strong>Deut 28:45</strong> <span class="gr">καὶ ἐλεύσονται ἐπὶ σὲ πᾶσαι αἱ κατάραι αὗται καὶ <strong>καταδιώξονταί</strong> σε καὶ καταλήμψονταί σε ἕως ἂν ἐξολεθρεύσῃ σε καὶ ἕως ἂν ἀπολέσῃ σε ὅτι οὐκ εἰσήκουσας τῆς φωνῆς κυρίου τοῦ θεοῦ σου φυλάξαι τὰς ἐντολὰς αὐτοῦ καὶ τὰ δικαιώματα αὐτοῦ ὅσα ἐνετείλατό σοι</span><span class="en">And all these curses shall come upon thee, and shall <u>pursue</u> thee, and shall overtake thee, until he shall have consumed thee, and until he shall have destroyed thee; because thou didst not hearken to the voice of the Lord thy God, to keep his commands, and his ordinances which he has commanded thee.</span></li>
+<li><strong>Ps 22:6</strong> <span class="gr">καὶ τὸ ἔλεός σου <strong>καταδιώξεταί</strong> με πάσας τὰς ἡμέρας τῆς ζωῆς μου καὶ τὸ κατοικεῖν με ἐν οἴκῳ κυρίου εἰς μακρότητα ἡμερῶν</span><span class="en">Thy mercy also shall <u>follow</u> me all the days of my life: and my dwelling shall be in the house of the Lord for a very long time.</span></li>
+<li><strong>Ps 34:6</strong> <span class="gr">γενηθήτω ἡ ὁδὸς αὐτῶν σκότος καὶ ὀλίσθημα καὶ ἄγγελος κυρίου <strong>καταδιώκων</strong> αὐτούς</span><span class="en">Let their way be dark and slippery, and an angel of the Lord <u>persecuting</u> them.</span></li>
+<li><strong>Ps 37:21</strong> <span class="gr">οἱ ἀνταποδιδόντες κακὰ ἀντὶ ἀγαθῶν ἐνδιέβαλλόν με ἐπεὶ <strong>κατεδίωκον</strong> δικαιοσύνην καὶ ἀπέρριψάν με τὸν ἀγαπητὸν ὡσεὶ νεκρὸν ἐβδελυγμένον</span><span class="en">They that reward evil for good slandered me; because I <u>followed</u> righteousness.</span></li>
+<li><strong>Ps 82:16</strong> <span class="gr">οὕτως <strong>καταδιώξεις</strong> αὐτοὺς ἐν τῇ καταιγίδι σου καὶ ἐν τῇ ὀργῇ σου ταράξεις αὐτούς</span><span class="en">so shalt thou <u>persecute</u> them with thy tempest, and trouble them in thine anger.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 12:26</span><span class="l-en" lang="en">Prov 12:26</span></strong> <span class="gr">ἐπιγνώμων δίκαιος ἑαυτοῦ φίλος ἔσται αἱ δὲ γνῶμαι τῶν ἀσεβῶν ἀνεπιεικεῖς ἁμαρτάνοντας <strong>καταδιώξεται</strong> κακά ἡ δὲ ὁδὸς τῶν ἀσεβῶν πλανήσει αὐτούς</span><span class="en">A just arbitrator shall be his own friend; but mischief shall <u>pursue</u> sinners; and the way of ungodly men shall lead them astray.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 13:21</span><span class="l-en" lang="en">Prov 13:21</span></strong> <span class="gr">ἁμαρτάνοντας <strong>καταδιώξεται</strong> κακά τοὺς δὲ δικαίους καταλήμψεται ἀγαθά</span><span class="en">Evil shall <u>pursue</u> sinners; but good shall overtake the righteous.</span></li>
+<li><strong>Sir 27:17</strong> <span class="gr">στέρξον φίλον καὶ πιστώθητι μετ᾿ αὐτοῦ ἐὰν δὲ ἀποκαλύψῃς τὰ μυστήρια αὐτοῦ μὴ <strong>καταδιώξῃς</strong> ὀπίσω αὐτοῦ</span><span class="en">Love thy friend, and be faithful unto him: but if thou betrayest his secrets, <u>follow</u> no more after him.</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 15:8</span><span class="l-en" lang="en">Pss. Sol. 15:8</span></strong> <span class="gr"><strong>καταδιώξονται</strong> δὲ ἁμαρτωλοὺς καὶ καταλήμψονται καὶ οὐκ ἐκφεύξονται οἱ ποιοῦντες ἀνομίαν τὸ κρίμα κυρίου</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">Osee 2:9</span><span class="l-en" lang="en">Hos 2:9</span></strong> <span class="gr">καὶ <strong>καταδιώξεται</strong> τοὺς ἐραστὰς αὐτῆς καὶ οὐ μὴ καταλάβῃ αὐτούς καὶ ζητήσει αὐτοὺς καὶ οὐ μὴ εὕρῃ αὐτούς καὶ ἐρεῖ πορεύσομαι καὶ ἐπιστρέψω πρὸς τὸν ἄνδρα μου τὸν πρότερον ὅτι καλῶς μοι ἦν τότε ἢ νῦν</span><span class="en">And she shall <u>follow after</u> her lovers, and shall not overtake them; and she shall seek them, but shall not find them: and she shall say, I will go, and return to my former husband; for it was better with me than now.</span></li>
+<li><strong><span class="l-nl" lang="nl">Klaagl 3:66</span><span class="l-en" lang="en">Lam 3:66</span></strong> <span class="gr"><strong>καταδιώξεις</strong> ἐν ὀργῇ καὶ ἐξαναλώσεις αὐτοὺς ὑποκάτω τοῦ οὐρανοῦ κύριε</span><span class="en">Thou wilt <u>persecute</u> them in anger, and wilt consume them from under the heaven, O Lord.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Een kudde opdrijven</span><span class="l-en" lang="en">D. Driving a flock</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>opdrijven · afjakkeren · hard drijven</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>drive · overdrive · drive hard</b></p>
+<ul>
+<li><strong>Gen 33:13</strong> <span class="gr">εἶπεν δὲ αὐτῷ ὁ κύριός μου γινώσκει ὅτι τὰ παιδία ἁπαλώτερα καὶ τὰ πρόβατα καὶ αἱ βόες λοχεύονται ἐπ᾿ ἐμέ ἐὰν οὖν <strong>καταδιώξω</strong> αὐτοὺς ἡμέραν μίαν ἀποθανοῦνται πάντα τὰ κτήνη</span><span class="en">And he said to him, My lord knows, that the children are very tender, and the flocks and the herds with me are with young; if then I shall <u>drive them hard</u> one day, all the cattle will die.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>καταδιώκω, follow hard upon, pursue closely, Th. 1.49, 2.84, LXX Ps. 17(18).38 […]: metaph., try to gain, Plb. 6.42.1. 2. search for, τινα Ev.Marc. 1.36. 3. overdrive cattle, LXX Ge. 33.13.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>καταδιώκω […] "perfective" compound (M, Pr., 116), to pursue closely, follow up; with hostile intent (Thuc., i, 49, Ge 31:36 al.); with kindly intention (Ps 22 (23):6, I Ki 30:22, cf. Si 27:17): Mk 1:36.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

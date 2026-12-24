@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ἴχνος — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie A</b> · <a href="../../versie-b/concordantie/ichnos.html">versie B</a> · <a href="../../concordantie/ichnos.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>ἴχνος</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span>LXX 21 · deutero 10 · NT 3</span><span><span class="l-nl" lang="nl">psalm 17: vers 37 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 37 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ἴχνος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἴχνος weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἴχνος niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ἴχνος in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ἴχνος underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). ἴχνος does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Het lichaamsdeel: voetzool of voet (ook: handpalm)</span><span class="l-en" lang="en">A. The part of the body: sole of the foot or foot (also: palm of the hand)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>voetzool · voet · handpalm</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>sole · foot · palm</b></p>
+<ul>
+<li><strong>Deut 11:24</strong> <span class="gr">πάντα τὸν τόπον οὗ ἐὰν πατήσῃ τὸ <strong>ἴχνος</strong> τοῦ ποδὸς ὑμῶν ὑμῖν ἔσται ἀπὸ τῆς ἐρήμου καὶ Ἀντιλιβάνου καὶ ἀπὸ τοῦ ποταμοῦ τοῦ μεγάλου ποταμοῦ Εὐφράτου καὶ ἕως τῆς θαλάσσης τῆς ἐπὶ δυσμῶν ἔσται τὰ ὅριά σου</span><span class="en">Every place whereon the <u>sole</u> of your foot shall tread shall be yours; from the wilderness and Antilibanus, and from the great river, the river Euphrates, even as far as the west sea shall be your coasts.</span></li>
+<li><strong>Deut 28:35</strong> <span class="gr">πατάξαι σε κύριος ἐν ἕλκει πονηρῷ ἐπὶ τὰ γόνατα καὶ ἐπὶ τὰς κνήμας ὥστε μὴ δύνασθαί σε ἰαθῆναι ἀπὸ <strong>ἴχνους</strong> τῶν ποδῶν σου ἕως τῆς κορυφῆς σου</span><span class="en">The Lord smite thee with an evil sore, on the knees and the legs, so that thou shalt not be able to be healed from the <u>sole</u> of thy foot to the crown of thy head.</span></li>
+<li><strong>Deut 28:65</strong> <span class="gr">ἀλλὰ καὶ ἐν τοῖς ἔθνεσιν ἐκείνοις οὐκ ἀναπαύσει σε οὐδ᾿ οὐ μὴ γένηται στάσις τῷ <strong>ἴχνει</strong> τοῦ ποδός σου καὶ δώσει σοι κύριος ἐκεῖ καρδίαν ἀθυμοῦσαν καὶ ἐκλείποντας ὀφθαλμοὺς καὶ τηκομένην ψυχήν</span><span class="en">Moreover among those nations he will not give thee quiet, neither by any means shall the <u>sole</u> of thy foot have rest; and the Lord shall give thee there another and a misgiving heart, and failing eyes, and a wasting soul.</span></li>
+<li><strong><span class="l-nl" lang="nl">Nave 1:3</span><span class="l-en" lang="en">Josh 1:3</span></strong> <span class="gr">πᾶς ὁ τόπος ἐφ᾿ ὃν ἂν ἐπιβῆτε τῷ <strong>ἴχνει</strong> τῶν ποδῶν ὑμῶν ὑμῖν δώσω αὐτόν ὃν τρόπον εἴρηκα τῷ Μωυσῇ</span><span class="en">Every spot on which ye shall tread I will give it you, as I said to Moses.</span><span class="nb l-nl" lang="nl">Brenton vertaalt τῷ ἴχνει τῶν ποδῶν niet apart ("tread").</span><span class="nb l-en" lang="en">Brenton does not translate τῷ ἴχνει τῶν ποδῶν separately ("tread").</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 5:4</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 5:4</span></strong> <span class="gr">καὶ ἐγένετο ὅτε ὤρθρισαν τὸ πρωί καὶ ἰδοὺ Δαγων πεπτωκὼς ἐπὶ πρόσωπον αὐτοῦ ἐνώπιον κιβωτοῦ διαθήκης κυρίου καὶ ἡ κεφαλὴ Δαγων καὶ ἀμφότερα τὰ <strong>ἴχνη</strong> χειρῶν αὐτοῦ ἀφῃρημένα ἐπὶ τὰ ἐμπρόσθια αμαφεθ ἕκαστον καὶ ἀμφότεροι οἱ καρποὶ τῶν χειρῶν αὐτοῦ πεπτωκότες ἐπὶ τὸ πρόθυρον πλὴν ἡ ῥάχις Δαγων ὑπελείφθη</span><span class="en">And it came to pass when they rose early in the morning, behold, Dagon had fallen on his face before the ark of the covenant of the Lord; and the head of Dagon and both the <u>palms</u> of his hands were cut off each before the threshold, and both the wrists of his hands had fallen on the floor of the porch; only the stump of Dagon was left.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 14:25</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 14:25</span></strong> <span class="gr">καὶ ὡς Αβεσσαλωμ οὐκ ἦν ἀνὴρ ἐν παντὶ Ισραηλ αἰνετὸς σφόδρα ἀπὸ <strong>ἴχνους</strong> ποδὸς αὐτοῦ καὶ ἕως κορυφῆς αὐτοῦ οὐκ ἦν ἐν αὐτῷ μῶμος</span><span class="en">And there was not a man in Israel so very comely as Abessalom: from the <u>sole</u> of his foot even to the crown of his head there was no blemish in him.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 5:17</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 5:17</span></strong> <span class="gr">σὺ οἶδας Δαυιδ τὸν πατέρα μου ὅτι οὐκ ἐδύνατο οἰκοδομῆσαι οἶκον τῷ ὀνόματι κυρίου θεοῦ μου ἀπὸ προσώπου τῶν πολέμων τῶν κυκλωσάντων αὐτὸν ἕως τοῦ δοῦναι κύριον αὐτοὺς ὑπὸ τὰ <strong>ἴχνη</strong> τῶν ποδῶν αὐτοῦ</span><span class="en">Thou knewest my father David, that he could not build a house to the name of the Lord my God because of the wars that compassed him about, until the Lord put them under the <u>soles</u> of his feet.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 18:44</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 18:44</span></strong> <span class="gr">καὶ ἐγένετο ἐν τῷ ἑβδόμῳ καὶ ἰδοὺ νεφέλη μικρὰ ὡς <strong>ἴχνος</strong> ἀνδρὸς ἀνάγουσα ὕδωρ καὶ εἶπεν ἀνάβηθι καὶ εἰπὸν τῷ Αχααβ ζεῦξον τὸ ἅρμα σου καὶ κατάβηθι μὴ καταλάβῃ σε ὁ ὑετός</span><span class="en">And the servant went again seven times: and it came to pass at the seventh time, that, behold, a little cloud like the <u>sole</u> of a man's foot brought water; and he said, Go up, and say to Achaab, Make ready thy chariot, and go down, lest the rain overtake thee.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Kon(2 Kon) 9:35</span><span class="l-en" lang="en">4 Kgdms (2 Kgs) 9:35</span></strong> <span class="gr">καὶ ἐπορεύθησαν θάψαι αὐτὴν καὶ οὐχ εὗρον ἐν αὐτῇ ἄλλο τι ἢ τὸ κρανίον καὶ οἱ πόδες καὶ τὰ <strong>ἴχνη</strong> τῶν χειρῶν</span><span class="en">And they went to bury her; but they found nothing of her but the skull, and the feet, and the <u>palms</u> of her hands.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Kon(2 Kon) 19:24</span><span class="l-en" lang="en">4 Kgdms (2 Kgs) 19:24</span></strong> <span class="gr">ἐγὼ ἔψυξα καὶ ἔπιον ὕδατα ἀλλότρια καὶ ἐξηρήμωσα τῷ <strong>ἴχνει</strong> τοῦ ποδός μου πάντας ποταμοὺς περιοχῆς</span><span class="en">I have refreshed myself, and have drunk strange waters, and I have dried up with the <u>sole</u> of my foot all the rivers of fortified places.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judith 6:4</span><span class="l-en" lang="en">Jdt 6:4</span></strong> <span class="gr">κατακαύσομεν γὰρ αὐτοὺς ἐν αὐτοῖς καὶ τὰ ὄρη αὐτῶν μεθυσθήσεται ἐν τῷ αἵματι αὐτῶν καὶ τὰ πεδία αὐτῶν πληρωθήσεται τῶν νεκρῶν αὐτῶν καὶ οὐκ ἀντιστήσεται τὸ <strong>ἴχνος</strong> τῶν ποδῶν αὐτῶν κατὰ πρόσωπον ἡμῶν ἀλλὰ ἀπωλείᾳ ἀπολοῦνται λέγει ὁ βασιλεὺς Ναβουχοδονοσορ ὁ κύριος πάσης τῆς γῆς εἶπεν γάρ οὐ ματαιωθήσεται τὰ ῥήματα τῶν λόγων αὐτοῦ</span><span class="en">For with them we will tread them under foot, and their mountains shall be drunken with their blood, and their fields shall be filled with their dead bodies, and their <u>footsteps</u> shall not be able to stand before us, for they shall utterly perish, saith king Nabuchodonosor, lord of all the earth: for he said, None of my words shall be in vain.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 43:7</span><span class="l-en" lang="en">Ezek 43:7</span></strong> <span class="gr">καὶ εἶπεν πρός με ἑώρακας υἱὲ ἀνθρώπου τὸν τόπον τοῦ θρόνου μου καὶ τὸν τόπον τοῦ <strong>ἴχνους</strong> τῶν ποδῶν μου ἐν οἷς κατασκηνώσει τὸ ὄνομά μου ἐν μέσῳ οἴκου Ισραηλ τὸν αἰῶνα καὶ οὐ βεβηλώσουσιν οὐκέτι οἶκος Ισραηλ τὸ ὄνομα τὸ ἅγιόν μου αὐτοὶ καὶ οἱ ἡγούμενοι αὐτῶν ἐν τῇ πορνείᾳ αὐτῶν καὶ ἐν τοῖς φόνοις τῶν ἡγουμένων ἐν μέσῳ αὐτῶν</span><span class="en">and he said to me, Son of man, thou hast seen the place of my throne, and the place of the <u>soles</u> of my feet, in which my name shall dwell in the midst of the house of Israel for ever; and the house of Israel shall no more profane my holy name, they and their princes, by their fornication, or by the murders of their princes in the midst of them;</span></li>
+<li><strong>Dan(OG) 10:10</strong> <span class="gr">καὶ ἰδοὺ χεῖρα προσήγαγέ μοι καὶ ἤγειρέ με ἐπὶ τῶν γονάτων ἐπὶ τὰ <strong>ἴχνη</strong> τῶν ποδῶν μου</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, waar het woord ontbreekt.</span><span class="nb l-en" lang="en">Old Greek (OG); Brenton translates Theodotion, where the word is missing.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Letterlijke voetstap of spoor, waar iemand of iets gegaan is</span><span class="l-en" lang="en">B. A literal footprint or track, where someone or something has gone</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>voetstap · spoor · schrede</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>footprint · track · step</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 5:28</span><span class="l-en" lang="en">Judg(A) 5:28</span></strong> <span class="gr">διὰ τῆς θυρίδος διέκυπτεν ἡ μήτηρ Σισαρα διὰ τῆς δικτυωτῆς ἐπιβλέπουσα ἐπὶ τοὺς μεταστρέφοντας μετὰ Σισαρα διὰ τί ἠσχάτισεν τὸ ἅρμα αὐτοῦ παραγενέσθαι διὰ τί ἐχρόνισαν <strong>ἴχνη</strong> ἁρμάτων αὐτοῦ</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst ("wheels").</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text ("wheels").</span></li>
+<li><strong>Ps 17:37</strong> <span class="gr">ἐπλάτυνας τὰ διαβήματά μου ὑποκάτω μου καὶ οὐκ ἠσθένησαν τὰ <strong>ἴχνη</strong> μου</span><span class="en">Thou hast made room for my goings under me, and my <u>footsteps</u> did not fail.</span></li>
+<li><strong>Ps 76:20</strong> <span class="gr">ἐν τῇ θαλάσσῃ ἡ ὁδός σου καὶ αἱ τρίβοι σου ἐν ὕδασι πολλοῖς καὶ τὰ <strong>ἴχνη</strong> σου οὐ γνωσθήσονται</span><span class="en">Thy way is in the sea, and thy paths in many waters, and thy <u>footsteps</u> cannot be known.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 30:19</span><span class="l-en" lang="en">Prov 30:19</span></strong> <span class="gr"><strong>ἴχνη</strong> ἀετοῦ πετομένου καὶ ὁδοὺς ὄφεως ἐπὶ πέτρας καὶ τρίβους νηὸς ποντοπορούσης καὶ ὁδοὺς ἀνδρὸς ἐν νεότητι</span><span class="en">the <u>track</u> of a flying eagle; and the ways of a serpent on a rock; and the paths of a ship passing through the sea; and the ways of a man in youth.</span><span class="nb l-nl" lang="nl">Bij Brenton Spr 24:39.</span><span class="nb l-en" lang="en">Brenton: Prov 24:39.</span></li>
+<li><strong>Job 9:26</strong> <span class="gr">ἦ καὶ ἔστιν ναυσὶν <strong>ἴχνος</strong> ὁδοῦ ἢ ἀετοῦ πετομένου ζητοῦντος βοράν</span><span class="en">Or again, is there a <u>trace</u> of their path left by ships? or is there one of the flying eagle as it seeks its prey?</span></li>
+<li><strong>Job 38:16</strong> <span class="gr">ἦλθες δὲ ἐπὶ πηγὴν θαλάσσης ἐν δὲ <strong>ἴχνεσιν</strong> ἀβύσσου περιεπάτησας</span><span class="en">Or hast thou gone to the source of the sea, and walked in the <u>tracks</u> of the deep?</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 2:4</span><span class="l-en" lang="en">Wis 2:4</span></strong> <span class="gr">καὶ τὸ ὄνομα ἡμῶν ἐπιλησθήσεται ἐν χρόνῳ καὶ οὐθεὶς μνημονεύσει τῶν ἔργων ἡμῶν καὶ παρελεύσεται ὁ βίος ἡμῶν ὡς <strong>ἴχνη</strong> νεφέλης καὶ ὡς ὁμίχλη διασκεδασθήσεται διωχθεῖσα ὑπὸ ἀκτίνων ἡλίου καὶ ὑπὸ θερμότητος αὐτοῦ βαρυνθεῖσα</span><span class="en">and our name shall be forgotten in time, and no man shall have our works in remembrance, and our life shall pass away as the <u>trace</u> of a cloud, and shall be dispersed as a mist, that is driven away with the beams of the sun, and overcome with the heat thereof.</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 5:10</span><span class="l-en" lang="en">Wis 5:10</span></strong> <span class="gr">ὡς ναῦς διερχομένη κυμαινόμενον ὕδωρ ἧς διαβάσης οὐκ ἔστιν <strong>ἴχνος</strong> εὑρεῖν οὐδὲ ἀτραπὸν τρόπιος αὐτῆς ἐν κύμασιν</span><span class="en">and as a ship that passeth over the waves of the water, which when it is gone by, the <u>trace</u> thereof cannot be found, neither the pathway of the keel in the waves:</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 32:13</span><span class="l-en" lang="en">Ezek 32:13</span></strong> <span class="gr">καὶ ἀπολῶ πάντα τὰ κτήνη αὐτῆς ἀφ᾿ ὕδατος πολλοῦ καὶ οὐ μὴ ταράξῃ αὐτὸ ἔτι ποὺς ἀνθρώπου καὶ <strong>ἴχνος</strong> κτηνῶν οὐ μὴ καταπατήσῃ αὐτό</span><span class="en">And I will destroy all her cattle from beside the great water; and the foot of man shall not trouble it any more, and the <u>step</u> of cattle shall no more trample it.</span></li>
+<li><strong>Bel(OG) 1:19</strong> <span class="gr">καὶ ἐγέλασε Δανιηλ σφόδρα καὶ εἶπεν τῷ βασιλεῖ δεῦρο ἰδὲ τὸν δόλον τῶν ἱερέων καὶ εἶπεν Δανιηλ βασιλεῦ ταῦτα τὰ <strong>ἴχνη</strong> τίνος ἐστί</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); niet in Brenton.</span><span class="nb l-en" lang="en">Old Greek (OG); not in Brenton.</span></li>
+<li><strong>Bel 1:19</strong> <span class="gr">καὶ ἐγέλασεν Δανιηλ καὶ ἐκράτησεν τὸν βασιλέα τοῦ μὴ εἰσελθεῖν αὐτὸν ἔσω καὶ εἶπεν ἰδὲ δὴ τὸ ἔδαφος καὶ γνῶθι τίνος τὰ <strong>ἴχνη</strong> ταῦτα</span><span class="en">Then laughed Daniel, and held the king that he should not go in, and said, Behold now the pavement, and mark well whose <u>footsteps</u> are these.</span></li>
+<li><strong>Bel 1:20</strong> <span class="gr">καὶ εἶπεν ὁ βασιλεύς ὁρῶ τὰ <strong>ἴχνη</strong> ἀνδρῶν καὶ γυναικῶν καὶ παιδίων</span><span class="en">And the king said, I see the <u>footsteps</u> of men, women, and children. And then the king was angry,</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Figuurlijk: in iemands voetsporen gaan, een weg of levenswandel</span><span class="l-en" lang="en">C. Figurative: following in someone's footsteps, a way or manner of life</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>voetsporen · spoor · pad</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>footsteps · track · path</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Spr 5:5</span><span class="l-en" lang="en">Prov 5:5</span></strong> <span class="gr">τῆς γὰρ ἀφροσύνης οἱ πόδες κατάγουσιν τοὺς χρωμένους αὐτῇ μετὰ θανάτου εἰς τὸν ᾅδην τὰ δὲ <strong>ἴχνη</strong> αὐτῆς οὐκ ἐρείδεται</span><span class="en">For the feet of folly lead those who deal with her down to the grave with death; and her <u>steps</u> are not established.</span></li>
+<li><strong>Job 11:7</strong> <span class="gr">ἦ <strong>ἴχνος</strong> κυρίου εὑρήσεις ἢ εἰς τὰ ἔσχατα ἀφίκου ἃ ἐποίησεν ὁ παντοκράτωρ</span><span class="en">Wilt thou find out the <u>traces</u> of the Lord? or hast thou come to the end of that which the Almighty has made?</span></li>
+<li><strong>Sir 21:6</strong> <span class="gr">μισῶν ἐλεγμὸν ἐν <strong>ἴχνει</strong> ἁμαρτωλοῦ καὶ ὁ φοβούμενος κύριον ἐπιστρέψει ἐν καρδίᾳ</span><span class="en">He that hateth reproof is in the <u>way</u> of sinners: but he that feareth the Lord will repent from his heart.</span></li>
+<li><strong>Sir 50:29</strong> <span class="gr">ἐὰν γὰρ αὐτὰ ποιήσῃ πρὸς πάντα ἰσχύσει ὅτι φῶς κυρίου τὸ <strong>ἴχνος</strong> αὐτοῦ</span><span class="en">For if he do them, he shall be strong to all things: for the light of the Lord is his <u>path</u>.</span></li>
+<li><strong>Rom 4:12</strong> <span class="gr">καὶ πατέρα περιτομῆς τοῖς οὐκ ἐκ περιτομῆς μόνον ἀλλὰ καὶ τοῖς στοιχοῦσιν τοῖς <strong>ἴχνεσιν</strong> τῆς ἐν ἀκροβυστίᾳ πίστεως τοῦ πατρὸς ἡμῶν Ἀβραάμ.</span><span class="en">And the father of circumcision to them who are not of the circumcision only, but who also walk in the <u>steps</u> of that faith of our father Abraham, which he had being yet uncircumcised. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kor 12:18</span><span class="l-en" lang="en">2 Cor 12:18</span></strong> <span class="gr">παρεκάλεσα Τίτον καὶ συναπέστειλα τὸν ἀδελφόν· μήτι ἐπλεονέκτησεν ὑμᾶς Τίτος; οὐ τῷ αὐτῷ Πνεύματι περιεπατήσαμεν; οὐ τοῖς αὐτοῖς <strong>ἴχνεσιν;</strong></span><span class="en">I desired Titus, and with him I sent a brother. Did Titus make a gain of you? walked we not in the same spirit? walked we not in the same <u>steps</u>? <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Petr 2:21</span><span class="l-en" lang="en">1 Pet 2:21</span></strong> <span class="gr">εἰς τοῦτο γὰρ ἐκλήθητε, ὅτι καὶ Χριστὸς ἔπαθεν ὑπὲρ ὑμῶν, ὑμῖν ὑπολιμπάνων ὑπογραμμὸν ἵνα ἐπακολουθήσητε τοῖς <strong>ἴχνεσιν</strong> αὐτοῦ·</span><span class="en">For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his <u>steps</u>: <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Een zichtbaar teken of kenmerk van iets</span><span class="l-en" lang="en">D. A visible sign or mark of something</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>teken · kenmerk · spoor</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>sign · mark · trace</b></p>
+<ul>
+<li><strong>Gen 42:9</strong> <span class="gr">καὶ ἐμνήσθη Ιωσηφ τῶν ἐνυπνίων ὧν εἶδεν αὐτός καὶ εἶπεν αὐτοῖς κατάσκοποί ἐστε κατανοῆσαι τὰ <strong>ἴχνη</strong> τῆς χώρας ἥκατε</span><span class="en">And Joseph remembered his dream, which he saw; and he said to them, Ye are spies; to observe the <u>marks</u> of the land are ye come.</span></li>
+<li><strong>Gen 42:12</strong> <span class="gr">εἶπεν δὲ αὐτοῖς οὐχί ἀλλὰ τὰ <strong>ἴχνη</strong> τῆς γῆς ἤλθατε ἰδεῖν</span><span class="en">And he said to them, Nay, but ye are come to observe the <u>marks</u> of the land.</span></li>
+<li><strong>Sir 13:26</strong> <span class="gr"><strong>ἴχνος</strong> καρδίας ἐν ἀγαθοῖς πρόσωπον ἱλαρόν καὶ εὕρεσις παραβολῶν διαλογισμοὶ μετὰ κόπων</span><span class="en">A cheerful countenance is a <u>token</u> of a heart that is in prosperity; and the finding out of parables is a wearisome labour of the mind.</span></li>
+<li><strong>Sir 37:17</strong> <span class="gr"><strong>ἴχνος</strong> ἀλλοιώσεως καρδίας τέσσαρα μέρη ἀνατέλλει</span><span class="en">The countenance is a <u>sign</u> of changing of the heart.</span></li>
+<li><strong>Sir 42:19</strong> <span class="gr">ἀπαγγέλλων τὰ παρεληλυθότα καὶ τὰ ἐσόμενα καὶ ἀποκαλύπτων <strong>ἴχνη</strong> ἀποκρύφων</span><span class="en">declaring the things that are past, and for to come, and revealing the <u>steps</u> of hidden things.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>ἴχνος, εος, τό, track, footstep, Od. 17.317, Hes. Op. 680, Hdt. 4.82; of the spoor of game, X. Cyn. 6.15, etc.: metaph., track, trace […]; ἴχνη τῶν πληγῶν Pl. Grg. 524c […]: with neg., not a trace […]; ἴ. ποδὸς θεῖναι, Lat. vestigia ponere, E. IT 752 […]; λεπτὸν ἴ. ἀρβύλης τίθετε step softly, E. Or. 140 […]; ἐν ἴχνεσί τινος πόδα νέμειν (metaph.) Pi. N. 6.15; ἰχνῶν τινος ἔχεσθαι Lib. Or. 64.4; τοῖς στοιχοῦσι τοῖς ἴχνεσι τῆς πίστεως Ep. Rom. 4.12; κατ᾿ ἴχνος ᾄσσειν, κατ᾿ ἴχνη διώκειν, S. Aj. 32, Pl. R. 410b […]; ἴχνους προσάπτεσθαι hit upon a trail, Id. Plt. 290d […]. 2. poet., foot, E. Ba. 1134, Herod. 7.20. 3. hard sole of the foot, LXX De. 11.24, al. […]; sole of a shoe […]; sandal […]. 4. τὰ ἴ. τῶν χειρῶν the palms of the hands, LXX 1 Ki. 5.4. 5. ἴ. ἀνθρώπινον, as a measure of length, Ruf. Anat. 31. 6. track, route in the desert […]. 7. pl., representations of footprints as votive offerings indicating the presence of a God […].</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>ἴχνος, -εος (-ους), τό, […] a track, footstep: metaph. (as freq. in cl.), στοιχεῖν τοῖς ἴ., Ro 4:12; περιπατεῖν τοῖς ἴ., II Co 12:18; ἐπακολουθεῖν τοῖς ἴ., I Pe 2:21 (cf. MM, Exp., xv).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

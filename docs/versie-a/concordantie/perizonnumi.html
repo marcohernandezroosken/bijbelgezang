@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>περιζώννυμι — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie A</b> · <a href="../../versie-b/concordantie/perizonnumi.html">versie B</a> · <a href="../../concordantie/perizonnumi.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>περιζώννυμι</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 33 · deutero 4 · NT 6</span><span><span class="l-nl" lang="nl">psalm 17: verzen 33, 40 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verses 33, 40 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (περιζώννυμι vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat περιζώννυμι weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt περιζώννυμι niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (περιζώννυμι in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders περιζώννυμι underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). περιζώννυμι does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Letterlijk: een kledingstuk, gordel of wapen omdoen</span><span class="l-en" lang="en">A. Literal: putting on a garment, belt or weapon</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>omgorden · aangorden · omdoen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>gird · put on · strap on</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Richt 3:16</span><span class="l-en" lang="en">Judg 3:16</span></strong> <span class="gr">καὶ ἐποίησεν ἑαυτῷ Αωδ μάχαιραν δίστομον σπιθαμῆς τὸ μῆκος αὐτῆς καὶ <strong>περιεζώσατο</strong> αὐτὴν ὑπὸ τὸν μανδύαν ἐπὶ τὸν μηρὸν τὸν δεξιὸν αὐτοῦ</span><span class="en">And Aod made himself a dagger of two edges, of a span long, and he <u>girded</u> it under his cloak upon his right thigh.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 3:16</span><span class="l-en" lang="en">Judg(A) 3:16</span></strong> <span class="gr">καὶ ἐποίησεν ἑαυτῷ Αωδ μάχαιραν δίστομον σπιθαμῆς τὸ μῆκος καὶ <strong>περιεζώσατο</strong> αὐτὴν ὑπὸ τὸν μανδύαν ἐπὶ τὸν μηρὸν τὸν δεξιὸν αὐτοῦ</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 18:11</span><span class="l-en" lang="en">Judg(A) 18:11</span></strong> <span class="gr">καὶ ἀπῆραν ἐκ συγγενείας τοῦ Δαν ἐκ Σαραα καὶ Εσθαολ ἑξακόσιοι ἄνδρες <strong>περιεζωσμένοι</strong> σκεύη πολεμικά</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 18:16</span><span class="l-en" lang="en">Judg(A) 18:16</span></strong> <span class="gr">καὶ οἱ ἑξακόσιοι ἄνδρες <strong>περιεζωσμένοι</strong> σκεύη πολεμικὰ ἐστηλωμένοι παρὰ τὴν θύραν τοῦ πυλῶνος οἱ ἐκ τῶν υἱῶν Δαν</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 18:17</span><span class="l-en" lang="en">Judg(A) 18:17</span></strong> <span class="gr">καὶ ἀνέβησαν οἱ πέντε ἄνδρες οἱ πορευόμενοι κατασκέψασθαι τὴν γῆν ἐπελθόντες ἐκεῖ ἔλαβον τὸ γλυπτὸν καὶ τὸ εφουδ καὶ τὸ θεραφιν καὶ τὸ χωνευτόν καὶ ὁ ἱερεὺς ἐστηλωμένος παρὰ τῇ θύρᾳ τοῦ πυλῶνος καὶ οἱ ἑξακόσιοι ἄνδρες οἱ <strong>περιεζωσμένοι</strong> σκεύη πολεμικά</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 2:18</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 2:18</span></strong> <span class="gr">καὶ Σαμουηλ ἦν λειτουργῶν ἐνώπιον κυρίου παιδάριον <strong>περιεζωσμένον</strong> εφουδ βαρ</span><span class="en">And Samuel ministered before the Lord, a child <u>girt</u> with a linen ephod.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 20:8</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 20:8</span></strong> <span class="gr">καὶ αὐτοὶ παρὰ τῷ λίθῳ τῷ μεγάλῳ τῷ ἐν Γαβαων καὶ Αμεσσαϊ εἰσῆλθεν ἔμπροσθεν αὐτῶν καὶ Ιωαβ <strong>περιεζωσμένος</strong> μανδύαν τὸ ἔνδυμα αὐτοῦ καὶ ἐπ᾿ αὐτῷ <strong>περιεζωσμένος</strong> μάχαιραν ἐζευγμένην ἐπὶ τῆς ὀσφύος αὐτοῦ ἐν κολεῷ αὐτῆς καὶ ἡ μάχαιρα ἐξῆλθεν καὶ ἔπεσεν</span><span class="en">And they were by the great stone that is in Gabaon: and Amessai went in before them: and Joab <u>had upon him</u> a military cloak over his apparel, and over it he was <u>girded</u> with a dagger fastened upon his loins in its scabbard: and the dagger came out, it even came out and fell.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 21:16</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 21:16</span></strong> <span class="gr">καὶ Ιεσβι ὃς ἦν ἐν τοῖς ἐκγόνοις τοῦ Ραφα καὶ ὁ σταθμὸς τοῦ δόρατος αὐτοῦ τριακοσίων σίκλων ὁλκὴ χαλκοῦ καὶ αὐτὸς <strong>περιεζωσμένος</strong> κορύνην καὶ διενοεῖτο πατάξαι τὸν Δαυιδ</span><span class="en">And Jesbi, who was of the progeny of Rapha, and the head of whose spear was three hundred shekels of brass in weight, who also was <u>girt</u> with a club, even he thought to smite David.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Kon(2 Kon) 1:8</span><span class="l-en" lang="en">4 Kgdms (2 Kgs) 1:8</span></strong> <span class="gr">καὶ εἶπον πρὸς αὐτόν ἀνὴρ δασὺς καὶ ζώνην δερματίνην <strong>περιεζωσμένος</strong> τὴν ὀσφὺν αὐτοῦ καὶ εἶπεν Ηλιου ὁ Θεσβίτης οὗτός ἐστιν</span><span class="en">And they said to him, He was a hairy man, and <u>girt</u> with a leathern girdle about his loins. And he said, This is Eliu the Thesbite.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 15:27</span><span class="l-en" lang="en">1 Chr 15:27</span></strong> <span class="gr">καὶ Δαυιδ <strong>περιεζωσμένος</strong> ἐν στολῇ βυσσίνῃ καὶ πάντες οἱ Λευῖται αἴροντες τὴν κιβωτὸν διαθήκης κυρίου καὶ οἱ ψαλτῳδοὶ καὶ Χωνενιας ὁ ἄρχων τῶν ᾠδῶν τῶν ᾀδόντων καὶ ἐπὶ Δαυιδ στολὴ βυσσίνη</span><span class="en">And David was <u>girt</u> with a fine linen robe, and all the Levites who were bearing the ark of the covenant of the Lord, and the singers, and Chonenias the master of the band of singers; also upon David there was a robe of fine linen.</span></li>
+<li><strong>Ps 44:4</strong> <span class="gr"><strong>περίζωσαι</strong> τὴν ῥομφαίαν σου ἐπὶ τὸν μηρόν σου δυνατέ τῇ ὡραιότητί σου καὶ τῷ κάλλει σου</span><span class="en"><u>Gird</u> thy sword upon thy thigh, O Mighty One, in thy comeliness, and in thy beauty;</span></li>
+<li><strong>Sir 45:7</strong> <span class="gr">ἔστησεν αὐτὸν διαθήκην αἰῶνος καὶ ἔδωκεν αὐτῷ ἱερατείαν λαοῦ ἐμακάρισεν αὐτὸν ἐν εὐκοσμίᾳ καὶ <strong>περιέζωσεν</strong> αὐτὸν περιστολὴν δόξης</span><span class="en">An everlasting covenant he made with him, and gave him the priesthood among the people; he beautified him with comely ornaments, and <u>clothed</u> him with a robe of glory.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 44:18</span><span class="l-en" lang="en">Ezek 44:18</span></strong> <span class="gr">καὶ κιδάρεις λινᾶς ἕξουσιν ἐπὶ ταῖς κεφαλαῖς αὐτῶν καὶ περισκελῆ λινᾶ ἕξουσιν ἐπὶ τὰς ὀσφύας αὐτῶν καὶ οὐ <strong>περιζώσονται</strong> βίᾳ</span><span class="en">And they shall have linen mitres upon their heads, and shall have linen drawers upon their loins; and they shall not tightly <u>gird</u> themselves.</span></li>
+<li><strong>Dan(OG) 10:5</strong> <span class="gr">καὶ ἦρα τοὺς ὀφθαλμούς μου καὶ εἶδον καὶ ἰδοὺ ἄνθρωπος εἷς ἐνδεδυμένος βύσσινα καὶ τὴν ὀσφὺν <strong>περιεζωσμένος</strong> βυσσίνῳ καὶ ἐκ μέσου αὐτοῦ φῶς</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion (zie Dan hieronder of hierboven).</span><span class="nb l-en" lang="en">Old Greek (OG); Brenton translates Theodotion (see Dan below or above).</span></li>
+<li><strong>Dan 10:5</strong> <span class="gr">καὶ ἦρα τοὺς ὀφθαλμούς μου καὶ εἶδον καὶ ἰδοὺ ἀνὴρ εἷς ἐνδεδυμένος βαδδιν καὶ ἡ ὀσφὺς αὐτοῦ <strong>περιεζωσμένη</strong> ἐν χρυσίῳ Ωφαζ</span><span class="en">And I lifted up mine eyes, and looked, and behold a man clothed in linen, and his loins were <u>girt</u> with gold of Ophaz:</span></li>
+<li><strong><span class="l-nl" lang="nl">Op 1:13</span><span class="l-en" lang="en">Rev 1:13</span></strong> <span class="gr">καὶ ἐν μέσῳ τῶν λυχνιῶν ὅμοιον υἱὸν ἀνθρώπου, ἐνδεδυμένον ποδήρη καὶ <strong>περιεζωσμένον</strong> πρὸς τοῖς μαστοῖς ζώνην χρυσᾶν·</span><span class="en">And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and <u>girt about</u> the paps with a golden girdle. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Op 15:6</span><span class="l-en" lang="en">Rev 15:6</span></strong> <span class="gr">καὶ ἐξῆλθον οἱ ἑπτὰ ἄγγελοι οἱ ἔχοντες τὰς ἑπτὰ πληγὰς ἐκ τοῦ ναοῦ, ἐνδεδυμένοι λίνον καθαρὸν λαμπρὸν καὶ <strong>περιεζωσμένοι</strong> περὶ τὰ στήθη ζώνας χρυσᾶς.</span><span class="en">And the seven angels came out of the temple, having the seven plagues, clothed in pure and white linen, and having their breasts <u>girded</u> with golden girdles. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Een zak (rouwgewaad) omdoen bij rouw of boete</span><span class="l-en" lang="en">B. Putting on sackcloth in mourning or penitence</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>zich in een zak hullen · een rouwkleed aandoen · zich omgorden met een zak</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>gird oneself with sackcloth · put on sackcloth · wear sackcloth</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 3:31</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 3:31</span></strong> <span class="gr">καὶ εἶπεν Δαυιδ πρὸς Ιωαβ καὶ πρὸς πάντα τὸν λαὸν τὸν μετ᾿ αὐτοῦ διαρρήξατε τὰ ἱμάτια ὑμῶν καὶ <strong>περιζώσασθε</strong> σάκκους καὶ κόπτεσθε ἔμπροσθεν Αβεννηρ καὶ ὁ βασιλεὺς Δαυιδ ἐπορεύετο ὀπίσω τῆς κλίνης</span><span class="en">And David said to Joab and to all the people with him, Rend your garments, and <u>gird</u> yourselves with sackcloth, and lament before Abenner. And king David followed the bier.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 21:32</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 21:32</span></strong> <span class="gr">καὶ <strong>περιεζώσαντο</strong> σάκκους ἐπὶ τὰς ὀσφύας αὐτῶν καὶ ἔθεσαν σχοινία ἐπὶ τὰς κεφαλὰς αὐτῶν καὶ εἶπον τῷ βασιλεῖ Ισραηλ δοῦλός σου υἱὸς Αδερ λέγει ζησάτω δὴ ἡ ψυχή μου καὶ εἶπεν εἰ ἔτι ζῇ ἀδελφός μού ἐστιν</span><span class="en">So they <u>girt</u> sackcloth upon their loins, and put ropes upon their heads, and said to the king of Israel, Thy servant the son of Ader says, Let our souls live, I pray thee. And he said, Does he yet live? He is my brother.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judith 4:14</span><span class="l-en" lang="en">Jdt 4:14</span></strong> <span class="gr">καὶ Ιωακιμ ὁ ἱερεὺς ὁ μέγας καὶ πάντες οἱ παρεστηκότες ἐνώπιον κυρίου ἱερεῖς καὶ οἱ λειτουργοῦντες κυρίῳ σάκκους <strong>περιεζωσμένοι</strong> τὰς ὀσφύας αὐτῶν προσέφερον τὴν ὁλοκαύτωσιν τοῦ ἐνδελεχισμοῦ καὶ τὰς εὐχὰς καὶ τὰ ἑκούσια δόματα τοῦ λαοῦ</span><span class="en">And Joacim the high priest, and all the priests that stood before the Lord, and they which ministered unto the Lord, had their loins <u>girt</u> with sackcloth, and offered the daily burnt offerings, with the vows and free gifts of the people,</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 2:20</span><span class="l-en" lang="en">Pss. Sol. 2:20</span></strong> <span class="gr"><strong>περιεζώσατο</strong> σάκκον ἀντὶ ἐνδύματος εὐπρεπείας σχοινίον περὶ τὴν κεφαλὴν αὐτῆς ἀντὶ στεφάνου</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joël 1:8</span><span class="l-en" lang="en">Joel 1:8</span></strong> <span class="gr">θρήνησον πρός με ὑπὲρ νύμφην <strong>περιεζωσμένην</strong> σάκκον ἐπὶ τὸν ἄνδρα αὐτῆς τὸν παρθενικόν</span><span class="en">Lament to me more than a virgin <u>girded</u> with sackcloth for the husband of her youth.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joël 1:13</span><span class="l-en" lang="en">Joel 1:13</span></strong> <span class="gr"><strong>περιζώσασθε</strong> καὶ κόπτεσθε οἱ ἱερεῖς θρηνεῖτε οἱ λειτουργοῦντες θυσιαστηρίῳ εἰσέλθατε ὑπνώσατε ἐν σάκκοις λειτουργοῦντες θεῷ ὅτι ἀπέσχηκεν ἐξ οἴκου θεοῦ ὑμῶν θυσία καὶ σπονδή</span><span class="en"><u>Gird</u> yourselves with sackcloth, and lament, ye priests: mourn, ye that serve at the altar: go in, sleep in sackcloths, ye that minister to God: for the meat-offering and drink-offering are withheld from the house of your God.</span></li>
+<li><strong><span class="l-nl" lang="nl">Esa 3:24</span><span class="l-en" lang="en">Isa 3:24</span></strong> <span class="gr">καὶ ἔσται ἀντὶ ὀσμῆς ἡδείας κονιορτός καὶ ἀντὶ ζώνης σχοινίῳ ζώσῃ καὶ ἀντὶ τοῦ κόσμου τῆς κεφαλῆς τοῦ χρυσίου φαλάκρωμα ἕξεις διὰ τὰ ἔργα σου καὶ ἀντὶ τοῦ χιτῶνος τοῦ μεσοπορφύρου <strong>περιζώσῃ</strong> σάκκον</span><span class="en">And there shall be instead of a sweet smell, dust; and instead of a girdle, thou shalt gird thyself with a rope; and instead of a golden ornament for the head, thou shalt have baldness on account of thy works; and instead of a tunic with a scarlet ground, thou shalt <u>gird thyself</u> with sackcloth.</span></li>
+<li><strong><span class="l-nl" lang="nl">Esa 15:3</span><span class="l-en" lang="en">Isa 15:3</span></strong> <span class="gr">ἐν ταῖς πλατείαις αὐτῆς <strong>περιζώσασθε</strong> σάκκους καὶ κόπτεσθε ἐπὶ τῶν δωμάτων αὐτῆς καὶ ἐν ταῖς ῥύμαις αὐτῆς πάντες ὀλολύζετε μετὰ κλαυθμοῦ</span><span class="en"><u>Gird</u> yourselves with sackcloth in her streets: and lament upon her roofs, and in her streets, and in her ways; howl all of you with weeping.</span></li>
+<li><strong><span class="l-nl" lang="nl">Esa 32:11</span><span class="l-en" lang="en">Isa 32:11</span></strong> <span class="gr">ἔκστητε λυπήθητε αἱ πεποιθυῖαι ἐκδύσασθε γυμναὶ γένεσθε <strong>περιζώσασθε</strong> σάκκους τὰς ὀσφύας</span><span class="en">Be amazed, be pained, ye confident ones: strip you, bare yourselves, <u>gird</u> your loins;</span></li>
+<li><strong>Jer 4:8</strong> <span class="gr">ἐπὶ τούτοις <strong>περιζώσασθε</strong> σάκκους καὶ κόπτεσθε καὶ ἀλαλάξατε διότι οὐκ ἀπεστράφη ὁ θυμὸς κυρίου ἀφ᾿ ὑμῶν</span><span class="en">For these things <u>gird</u> yourselves with sackclothes, and lament, and howl: for the anger of the Lord is not turned away from you.</span></li>
+<li><strong>Jer 6:26</strong> <span class="gr">θύγατερ λαοῦ μου <strong>περίζωσαι</strong> σάκκον κατάπασαι ἐν σποδῷ πένθος ἀγαπητοῦ ποίησαι σεαυτῇ κοπετὸν οἰκτρόν ὅτι ἐξαίφνης ἥξει ταλαιπωρία ἐφ᾿ ὑμᾶς</span><span class="en">O daughter of my people, <u>gird</u> thyself with sackcloth: sprinkle thyself with ashes; make for thyself pitiable lamentation, as the mourning for a beloved son: for misery will come suddenly upon you.</span></li>
+<li><strong>Jer 30:19</strong> <span class="gr">ἀλάλαξον Εσεβων ὅτι ὤλετο Γαι κεκράξατε θυγατέρες Ραββαθ <strong>περιζώσασθε</strong> σάκκους καὶ ἐπιλημπτεύσασθε καὶ κόψασθε ἐπὶ Μελχομ ὅτι ἐν ἀποικίᾳ βαδιεῖται οἱ ἱερεῖς αὐτοῦ καὶ οἱ ἄρχοντες αὐτοῦ ἅμα</span><span class="en">Howl, O Esebon, for Gai has perished; cry, ye daughters of Rabbath, <u>gird</u> yourselves with sackclothes, and lament; for Melchol shall go into banishment, his priests and his princes together.</span></li>
+<li><strong><span class="l-nl" lang="nl">Klaagl 2:10</span><span class="l-en" lang="en">Lam 2:10</span></strong> <span class="gr">ἐκάθισαν εἰς τὴν γῆν ἐσιώπησαν πρεσβύτεροι θυγατρὸς Σιων ἀνεβίβασαν χοῦν ἐπὶ τὴν κεφαλὴν αὐτῶν <strong>περιεζώσαντο</strong> σάκκους κατήγαγον εἰς γῆν ἀρχηγοὺς παρθένους ἐν Ιερουσαλημ</span><span class="en">Jod. The elders of the daughter of Sion have sat upon the ground, they have kept silence: they have cast up dust upon their heads; they have <u>girded</u> themselves with sackcloths: they have brought down to the ground the chief virgins in Jerusalem.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 7:18</span><span class="l-en" lang="en">Ezek 7:18</span></strong> <span class="gr">καὶ <strong>περιζώσονται</strong> σάκκους καὶ καλύψει αὐτοὺς θάμβος καὶ ἐπὶ πᾶν πρόσωπον αἰσχύνη ἐπ᾿ αὐτούς καὶ ἐπὶ πᾶσαν κεφαλὴν φαλάκρωμα</span><span class="en">And they shall <u>gird</u> themselves with sackcloth, and amazement shall cover them; and shame shall be upon them, even upon every face, and baldness upon every head.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. De lendenen omgorden: zich gereedmaken voor reis, dienst of strijd</span><span class="l-en" lang="en">C. Girding the loins: getting ready for travel, service or battle</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>de lendenen omgorden · zich gereedmaken · zich wapenen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>gird up the loins · get ready · arm oneself</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 12:11</span><span class="l-en" lang="en">Exod 12:11</span></strong> <span class="gr">οὕτως δὲ φάγεσθε αὐτό αἱ ὀσφύες ὑμῶν <strong>περιεζωσμέναι</strong> καὶ τὰ ὑποδήματα ἐν τοῖς ποσὶν ὑμῶν καὶ αἱ βακτηρίαι ἐν ταῖς χερσὶν ὑμῶν καὶ ἔδεσθε αὐτὸ μετὰ σπουδῆς πασχα ἐστὶν κυρίῳ</span><span class="en">And thus shall ye eat it: your loins <u>girded</u>, and your sandals on your feet, and your staves in your hands, and ye shall eat it in haste. It is a passover to the Lord.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Kon(2 Kon) 3:21</span><span class="l-en" lang="en">4 Kgdms (2 Kgs) 3:21</span></strong> <span class="gr">καὶ πᾶσα Μωαβ ἤκουσαν ὅτι ἀνέβησαν οἱ βασιλεῖς πολεμεῖν αὐτούς καὶ ἀνεβόησαν ἐκ παντὸς <strong>περιεζωσμένου</strong> ζώνην καὶ ἐπάνω καὶ ἔστησαν ἐπὶ τοῦ ὁρίου</span><span class="en">And all Moab heard that the three kings were come up to fight against them; and they cried out on every side, even all that were <u>girt</u> with a girdle, and they said, Ho! and stood upon the border.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 3:58</span><span class="l-en" lang="en">1 Macc 3:58</span></strong> <span class="gr">καὶ εἶπεν Ιουδας <strong>περιζώσασθε</strong> καὶ γίνεσθε εἰς υἱοὺς δυνατοὺς καὶ γίνεσθε ἕτοιμοι εἰς πρωὶ τοῦ πολεμῆσαι ἐν τοῖς ἔθνεσιν τούτοις τοῖς ἐπισυνηγμένοις ἐφ᾿ ἡμᾶς ἐξᾶραι ἡμᾶς καὶ τὰ ἅγια ἡμῶν</span><span class="en">And Judas said, <u>Arm yourselves</u>, and be valiant men, and see that ye be in readiness against the morning, that ye may fight with these nations, that are assembled together against us to destroy us and our sanctuary:</span></li>
+<li><strong>Jer 1:17</strong> <span class="gr">καὶ σὺ <strong>περίζωσαι</strong> τὴν ὀσφύν σου καὶ ἀνάστηθι καὶ εἰπὸν πρὸς αὐτοὺς πάντα ὅσα ἂν ἐντείλωμαί σοι μὴ φοβηθῇς ἀπὸ προσώπου αὐτῶν μηδὲ πτοηθῇς ἐναντίον αὐτῶν ὅτι μετὰ σοῦ ἐγώ εἰμι τοῦ ἐξαιρεῖσθαί σε λέγει κύριος</span><span class="en">And do thou <u>gird</u> up thy loins, and stand up, and speak all the words that I shall command thee: be not afraid of their face, neither be thou alarmed before them; for I am with thee to deliver thee, saith the Lord.</span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 12:35</span><span class="l-en" lang="en">Luke 12:35</span></strong> <span class="gr">Ἔστωσαν ὑμῶν αἱ ὀσφύες <strong>περιεζωσμέναι</strong> καὶ οἱ λύχνοι καιόμενοι·</span><span class="en">Let your loins be <u>girded about</u>, and your lights burning; <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 12:37</span><span class="l-en" lang="en">Luke 12:37</span></strong> <span class="gr">μακάριοι οἱ δοῦλοι ἐκεῖνοι, οὓς ἐλθὼν ὁ κύριος εὑρήσει γρηγοροῦντας· ἀμὴν λέγω ὑμῖν ὅτι <strong>περιζώσεται</strong> καὶ ἀνακλινεῖ αὐτοὺς καὶ παρελθὼν διακονήσει αὐτοῖς.</span><span class="en">Blessed are those servants, whom the lord when he cometh shall find watching: verily I say unto you, that he shall <u>gird</u> himself, and make them to sit down to meat, and will come forth and serve them. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 17:8</span><span class="l-en" lang="en">Luke 17:8</span></strong> <span class="gr">ἀλλ’ οὐχὶ ἐρεῖ αὐτῷ Ἑτοίμασον τί δειπνήσω, καὶ <strong>περιζωσάμενος</strong> διακόνει μοι ἕως φάγω καὶ πίω, καὶ μετὰ ταῦτα φάγεσαι καὶ πίεσαι σύ;</span><span class="en">And will not rather say unto him, Make ready wherewith I may sup, and <u>gird</u> thyself, and serve me, till I have eaten and drunken; and afterward thou shalt eat and drink? <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Ef 6:14</span><span class="l-en" lang="en">Eph 6:14</span></strong> <span class="gr">στῆτε οὖν <strong>περιζωσάμενοι</strong> τὴν ὀσφὺν ὑμῶν ἐν ἀληθείᾳ, καὶ ἐνδυσάμενοι τὸν θώρακα τῆς δικαιοσύνης,</span><span class="en">Stand therefore, having your loins <u>girt about</u> with truth, and having on the breastplate of righteousness; <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Figuurlijk: omgord met kracht, vreugde, macht of eer (ook met een vloek als kleed)</span><span class="l-en" lang="en">D. Figurative: girded with strength, joy, power or honour (also with a curse as a garment)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>omgorden · toerusten · bekleden</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>gird · equip · clothe</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 2:4</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 2:4</span></strong> <span class="gr">τόξον δυνατῶν ἠσθένησεν καὶ ἀσθενοῦντες <strong>περιεζώσαντο</strong> δύναμιν</span><span class="en">The bow of the mighty has waxed feeble, and the weak have <u>girded</u> themselves with strength.</span></li>
+<li><strong>Ps 17:33</strong> <span class="gr">ὁ θεὸς ὁ <strong>περιζωννύων</strong> με δύναμιν καὶ ἔθετο ἄμωμον τὴν ὁδόν μου</span><span class="en">It is God that <u>girds</u> me with strength, and has made my way blameless:</span></li>
+<li><strong>Ps 17:40</strong> <span class="gr">καὶ <strong>περιέζωσάς</strong> με δύναμιν εἰς πόλεμον συνεπόδισας πάντας τοὺς ἐπανιστανομένους ἐπ᾿ ἐμὲ ὑποκάτω μου</span><span class="en">For thou hast <u>girded</u> me with strength for war: thou hast beaten down under me all that rose up against me.</span></li>
+<li><strong>Ps 29:12</strong> <span class="gr">ἔστρεψας τὸν κοπετόν μου εἰς χορὸν ἐμοί διέρρηξας τὸν σάκκον μου καὶ <strong>περιέζωσάς</strong> με εὐφροσύνην</span><span class="en">Thou hast turned my mourning into joy for me: thou hast rent off my sackcloth, and <u>girded</u> me with gladness;</span></li>
+<li><strong>Ps 64:7</strong> <span class="gr">ἑτοιμάζων ὄρη ἐν τῇ ἰσχύι αὐτοῦ <strong>περιεζωσμένος</strong> ἐν δυναστείᾳ</span><span class="en">who dost establish the mountains in thy strength, being <u>girded about</u> with power;</span></li>
+<li><strong>Ps 64:13</strong> <span class="gr">πιανθήσονται τὰ ὡραῖα τῆς ἐρήμου καὶ ἀγαλλίασιν οἱ βουνοὶ <strong>περιζώσονται</strong></span><span class="en">The mountains of the wilderness shall be enriched; and the hills shall <u>gird</u> themselves with joy.</span></li>
+<li><strong>Ps 92:1</strong> <span class="gr">εἰς τὴν ἡμέραν τοῦ προσαββάτου ὅτε κατῴκισται ἡ γῆ αἶνος ᾠδῆς τῷ Δαυιδ ὁ κύριος ἐβασίλευσεν εὐπρέπειαν ἐνεδύσατο ἐνεδύσατο κύριος δύναμιν καὶ <strong>περιεζώσατο</strong> καὶ γὰρ ἐστερέωσεν τὴν οἰκουμένην ἥτις οὐ σαλευθήσεται</span><span class="en">For the day before the Sabbath, when the land was first inhabited, the praise of a Song by David. The Lord reigns; he has clothed himself with honour: the Lord has clothed and <u>girded</u> himself with strength; for he has established the world, which shall not be moved.</span></li>
+<li><strong>Ps 108:19</strong> <span class="gr">γενηθήτω αὐτῷ ὡς ἱμάτιον ὃ περιβάλλεται καὶ ὡσεὶ ζώνη ἣν διὰ παντὸς <strong>περιζώννυται</strong></span><span class="en">Let it be to him as a garment which he puts on, and as a girdle with which he <u>girds</u> himself continually.</span></li>
+<li><strong><span class="l-nl" lang="nl">Oden 3:4</span><span class="l-en" lang="en">Odes 3:4</span></strong> <span class="gr">τόξον δυνατῶν ἠσθένησεν καὶ ἀσθενοῦντες <strong>περιεζώσαντο</strong> δύναμιν</span><span class="en">The bow of the mighty has waxed feeble, and the weak have <u>girded</u> themselves with strength.</span><span class="nb l-nl" lang="nl">Ode 3 = 1 Kon(1 Sam) 2:1–10.</span><span class="nb l-en" lang="en">Ode 3 = 1 Kgdms (1 Sam) 2:1–10.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>περιζώννυμι, gird upon a person, π. τὸ ξίφος [τινί] J. AJ 6.9.4, cf. App. Hann. 20 […]; gird, τὸ παιδίον prob. in Ruf. ap. Orib. inc. 20.1: — more freq. in Med. with pf. Pass., gird oneself with, ᾤαν λουτρίδα Theopomp. Com. 37; ἐσθῆτα, τήβεννον, Plu. Rom. 16, Cor. 9; γυμνὸς ὢν τοῦτον τὸν ἄνδρα περιεζώσατο put him on as a defence […], Ar. Pax 687 […]: abs., Κλέων … περιζωσάμενος ἐδημηγόρησε Arist. Ath. 28.3 […]; of a cook, περιεζωσμένος with his apron on, Alex. 174.11 […]; of athletes, Paus. 1.44.1; of a dancer, Plb. 30.22.10.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>περιζώννυμι and -ύω […] to gird (c. dupl. acc., as ὁ περιζωννύων με δύναμιν, Ps 17 (18):32): pass., αἱ ὀσφύες περιεζωσμέναι, Lk 12:35; π. ζώνην χρυσῆν, Re 1:13, 15:6 (but v. infr.). Mid., to gird oneself: Lk 12:37, 17:8 (and so perh. Re 1:13, 15:6 supr., cf. I Ki 2:4); c. acc. rei (fig.), τ. ὀσφύν, Eph 6:14 (seq. ἐν, cf. I Ch 15:27).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

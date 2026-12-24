@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>καταρτίζω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie A</b> · <a href="../../versie-b/concordantie/katartizo.html">versie B</a> · <a href="../../concordantie/katartizo.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>καταρτίζω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span><span class="l-nl" lang="nl">LXX 17 · NT 13 · alleen Brenton 2</span><span class="l-en" lang="en">LXX 17 · NT 13 · Brenton only 2</span></span><span><span class="l-nl" lang="nl">psalm 17: vers 34 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 34 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (καταρτίζω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat καταρτίζω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt καταρτίζω niet voor. Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (καταρτίζω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders καταρτίζω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). καταρτίζω does not occur in 1 Enoch. Verses found only in Brenton's Greek text are marked.</p>
+<h2><span class="l-nl" lang="nl">A. Bouwen en voltooien: muren, een huis, de voorbereiding ervan (2 Esdras)</span><span class="l-en" lang="en">A. Building and completing walls or a house (2 Esdras)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>voltooien · herstellen · opbouwen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>complete · finish · set up</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 4:12</span><span class="l-en" lang="en">2 Esd 4:12</span></strong> <span class="gr">γνωστὸν ἔστω τῷ βασιλεῖ ὅτι οἱ Ιουδαῖοι ἀναβάντες ἀπὸ σοῦ ἐφ᾿ ἡμᾶς ἤλθοσαν εἰς Ιερουσαλημ τὴν πόλιν τὴν ἀποστάτιν καὶ πονηρὰν οἰκοδομοῦσιν καὶ τὰ τείχη αὐτῆς <strong>κατηρτισμένοι</strong> εἰσίν καὶ θεμελίους αὐτῆς ἀνύψωσαν</span><span class="en">Be it known to the king, that the Jews who came up from thee to us have come to Jerusalem the rebellious and wicked city, which they are building, and its walls are <u>set in order</u>, and they have established the foundations of it.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 4:13</span><span class="l-en" lang="en">2 Esd 4:13</span></strong> <span class="gr">νῦν οὖν γνωστὸν ἔστω τῷ βασιλεῖ ὅτι ἐὰν ἡ πόλις ἐκείνη ἀνοικοδομηθῇ καὶ τὰ τείχη αὐτῆς <strong>καταρτισθῶσιν</strong> φόροι οὐκ ἔσονταί σοι οὐδὲ δώσουσιν καὶ τοῦτο βασιλεῖς κακοποιεῖ</span><span class="en">Now then be it known to the king, that if that city be built up, and its walls <u>completed</u>, thou shalt have no tribute, neither will they pay anything, and this injures kings.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 4:16</span><span class="l-en" lang="en">2 Esd 4:16</span></strong> <span class="gr">γνωρίζομεν οὖν ἡμεῖς τῷ βασιλεῖ ὅτι ἐὰν ἡ πόλις ἐκείνη οἰκοδομηθῇ καὶ τὰ τείχη αὐτῆς <strong>καταρτισθῇ</strong> οὐκ ἔστιν σοι εἰρήνη</span><span class="en">We therefore declare to the king, that, if that city be built, and its walls be <u>set up</u>, thou shalt not have peace.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 5:3</span><span class="l-en" lang="en">2 Esd 5:3</span></strong> <span class="gr">ἐν αὐτῷ τῷ καιρῷ ἦλθεν ἐπ᾿ αὐτοὺς Θανθαναι ἔπαρχος πέραν τοῦ ποταμοῦ καὶ Σαθαρβουζανα καὶ οἱ σύνδουλοι αὐτῶν καὶ τοῖα εἶπαν αὐτοῖς τίς ἔθηκεν ὑμῖν γνώμην τοῦ οἰκοδομῆσαι τὸν οἶκον τοῦτον καὶ τὴν χορηγίαν ταύτην <strong>καταρτίσασθαι</strong></span><span class="en">At the same time came there upon them Thanthanai, the governor on this side the river, and Satharbuzanai, and their fellow-servants, and spoke thus to them, Who has ordained a decree for you to build this house, and to <u>provide</u> this preparation?</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 5:9</span><span class="l-en" lang="en">2 Esd 5:9</span></strong> <span class="gr">τότε ἠρωτήσαμεν τοὺς πρεσβυτέρους ἐκείνους καὶ οὕτως εἴπαμεν αὐτοῖς τίς ἔθηκεν ὑμῖν γνώμην τὸν οἶκον τοῦτον οἰκοδομῆσαι καὶ τὴν χορηγίαν ταύτην <strong>καταρτίσασθαι</strong></span><span class="en">Then we asked those elders, and thus we said to them, Who gave you the order to build this house, and to <u>provide</u> this preparation?</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 5:11</span><span class="l-en" lang="en">2 Esd 5:11</span></strong> <span class="gr">καὶ τοιοῦτο ῥῆμα ἀπεκρίθησαν ἡμῖν λέγοντες ἡμεῖς ἐσμεν δοῦλοι τοῦ θεοῦ τοῦ οὐρανοῦ καὶ τῆς γῆς καὶ οἰκοδομοῦμεν τὸν οἶκον ὃς ἦν ᾠκοδομημένος πρὸ τούτου ἔτη πολλά καὶ βασιλεὺς τοῦ Ισραηλ μέγας ᾠκοδόμησεν αὐτὸν καὶ <strong>κατηρτίσατο</strong> αὐτὸν</span><span class="en">And they answered us thus, saying, We are the servants of the God of heaven and earth, and we are building the house which had been built many years before this, and a great king of Israel built it, and <u>established</u> it for them.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 6:14</span><span class="l-en" lang="en">2 Esd 6:14</span></strong> <span class="gr">καὶ οἱ πρεσβύτεροι τῶν Ιουδαίων ᾠκοδομοῦσαν καὶ οἱ Λευῖται ἐν προφητείᾳ Αγγαιου τοῦ προφήτου καὶ Ζαχαριου υἱοῦ Αδδω καὶ ἀνῳκοδόμησαν καὶ <strong>κατηρτίσαντο</strong> ἀπὸ γνώμης θεοῦ Ισραηλ καὶ ἀπὸ γνώμης Κύρου καὶ Δαρείου καὶ Αρθασασθα βασιλέων Περσῶν</span><span class="en">And the elders of the Jews and the Levites built, at the prophecy of Aggæus the prophet, and Zacharias the son of Addo: and they built up, and <u>finished</u> it, by the decree of the God of Israel, and by the decree of Cyrus, and Darius, and Arthasastha, kings of the Persians.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. God die iets bereidt, grondvest of vormt (lof, een lichaam, zon en maan, de wereld)</span><span class="l-en" lang="en">B. God preparing, establishing or forming something (praise, a body, sun and moon, the worlds)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>bereiden · grondvesten · toebereiden</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>prepare · establish · fashion</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 15:17</span><span class="l-en" lang="en">Exod 15:17</span></strong> <span class="gr">Εἰσαγαγὼν καταφύτευσον αὐτοὺς εἰς ὄρος κληρονομίας σου, εἰς ἕτοιμον κατοικητήριόν σου, ὃ <strong>κατηρτίσω</strong>, Κύριε, ἁγίασμα, Κύριε, ὃ ἡτοίμασαν αἱ χεῖρές σου.</span><span class="en">Bring them in and plant them in the mountain of their inheritance, in thy prepared habitation, which thou, O Lord, <u>hast prepared</u>; the sanctuary, O Lord, which thine hands have made ready.</span><span class="nb l-nl" lang="nl">Alleen in de Griekse tekst van Brenton; Rahlfs leest κατειργάσω.</span><span class="nb l-en" lang="en">Only in Brenton's Greek text; Rahlfs reads κατειργάσω.</span></li>
+<li><strong>Ps 8:3</strong> <span class="gr">ἐκ στόματος νηπίων καὶ θηλαζόντων <strong>κατηρτίσω</strong> αἶνον ἕνεκα τῶν ἐχθρῶν σου τοῦ καταλῦσαι ἐχθρὸν καὶ ἐκδικητήν</span><span class="en">Out of the mouth of babes and sucklings hast thou <u>perfected</u> praise, because of thine enemies; that thou mightest put down the enemy and avenger.</span></li>
+<li><strong>Ps 10:3</strong> <span class="gr">ὅτι ἃ <strong>κατηρτίσω</strong> καθεῖλον ὁ δὲ δίκαιος τί ἐποίησεν</span><span class="en">For they have pulled down what thou didst <u>frame</u>, but what has the righteous done?</span></li>
+<li><strong>Ps 39:7</strong> <span class="gr">θυσίαν καὶ προσφορὰν οὐκ ἠθέλησας ὠτία δὲ <strong>κατηρτίσω</strong> μοι ὁλοκαύτωμα καὶ περὶ ἁμαρτίας οὐκ ᾔτησας</span><span class="en">Sacrifice and offering thou wouldest not; but a body hast thou <u>prepared</u> me: whole-burnt-offering and sacrifice for sin thou didst not require.</span></li>
+<li><strong>Ps 67:29</strong> <span class="gr">Ἔντειλαι ὁ Θεὸς τῇ δυνάμει σου, δυνάμωσον ὁ Θεὸς τοῦτο, ὃ <strong>κατηρτίσω</strong> ἐν ἡμῖν.</span><span class="en">O God, command thou thy strength: strengthen, O God, this which thou hast <u>wrought</u> in us.</span><span class="nb l-nl" lang="nl">Alleen in de Griekse tekst van Brenton; Rahlfs leest κατειργάσω.</span><span class="nb l-en" lang="en">Only in Brenton's Greek text; Rahlfs reads κατειργάσω.</span></li>
+<li><strong>Ps 73:16</strong> <span class="gr">σή ἐστιν ἡ ἡμέρα καὶ σή ἐστιν ἡ νύξ σὺ <strong>κατηρτίσω</strong> φαῦσιν καὶ ἥλιον</span><span class="en">The day is thine, and the night is thine; thou hast <u>prepared</u> the sun and the moon.</span></li>
+<li><strong>Ps 88:38</strong> <span class="gr">καὶ ὡς ἡ σελήνη <strong>κατηρτισμένη</strong> εἰς τὸν αἰῶνα καὶ ὁ μάρτυς ἐν οὐρανῷ πιστός διάψαλμα</span><span class="en">and as the moon that is <u>established</u> for ever, and as the faithful witness in heaven. Pause.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mt 21:16</span><span class="l-en" lang="en">Matt 21:16</span></strong> <span class="gr">καὶ εἶπαν αὐτῷ Ἀκούεις τί οὗτοι λέγουσιν; ὁ δὲ Ἰησοῦς λέγει αὐτοῖς Ναί· οὐδέποτε ἀνέγνωτε ὅτι Ἐκ στόματος νηπίων καὶ θηλαζόντων <strong>κατηρτίσω</strong> αἶνον;</span><span class="en">And said unto him, Hearest thou what these say? And Jesus saith unto them, Yea; have ye never read, Out of the mouth of babes and sucklings thou hast <u>perfected</u> praise? <em>(KJV)</em></span></li>
+<li><strong>Rom 9:22</strong> <span class="gr">εἰ δὲ θέλων ὁ Θεὸς ἐνδείξασθαι τὴν ὀργὴν καὶ γνωρίσαι τὸ δυνατὸν αὐτοῦ ἤνεγκεν ἐν πολλῇ μακροθυμίᾳ σκεύη ὀργῆς <strong>κατηρτισμένα</strong> εἰς ἀπώλειαν,</span><span class="en">What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath <u>fitted</u> to destruction: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 10:5</span><span class="l-en" lang="en">Heb 10:5</span></strong> <span class="gr">Διὸ εἰσερχόμενος εἰς τὸν κόσμον λέγει Θυσίαν καὶ προσφορὰν οὐκ ἠθέλησας, σῶμα δὲ <strong>κατηρτίσω</strong> μοι·</span><span class="en">Wherefore when he cometh into the world, he saith, Sacrifice and offering thou wouldest not, but a body hast thou <u>prepared</u> me: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 11:3</span><span class="l-en" lang="en">Heb 11:3</span></strong> <span class="gr">Πίστει νοοῦμεν <strong>κατηρτίσθαι</strong> τοὺς αἰῶνας ῥήματι Θεοῦ, εἰς τὸ μὴ ἐκ φαινομένων τὸ βλεπόμενον γεγονέναι.</span><span class="en">Through faith we understand that the worlds were <u>framed</u> by the word of God, so that things which are seen were not made of things which do appear. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Toerusten en sterk maken: voeten, schreden, dieren, mensen</span><span class="l-en" lang="en">C. Equipping and strengthening: feet, steps, animals, people</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>toerusten · sterk maken · richten</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>equip · make firm · direct</b></p>
+<ul>
+<li><strong>Ps 16:5</strong> <span class="gr"><strong>κατάρτισαι</strong> τὰ διαβήματά μου ἐν ταῖς τρίβοις σου ἵνα μὴ σαλευθῶσιν τὰ διαβήματά μου</span><span class="en"><u>Direct</u> my steps in thy paths, that my steps slip not.</span></li>
+<li><strong>Ps 17:34</strong> <span class="gr">ὁ <strong>καταρτιζόμενος</strong> τοὺς πόδας μου ὡς ἐλάφου καὶ ἐπὶ τὰ ὑψηλὰ ἱστῶν με</span><span class="en">who <u>strengthens</u> my feet as hart's feet, and sets me upon high places.</span></li>
+<li><strong>Ps 28:9</strong> <span class="gr">φωνὴ κυρίου <strong>καταρτιζομένου</strong> ἐλάφους καὶ ἀποκαλύψει δρυμούς καὶ ἐν τῷ ναῷ αὐτοῦ πᾶς τις λέγει δόξαν</span><span class="en">The voice of the Lord <u>strengthens</u> the hinds, and will uncover the thickets: and in his temple every one speaks of his glory.</span></li>
+<li><strong>Ps 67:10</strong> <span class="gr">βροχὴν ἑκούσιον ἀφοριεῖς ὁ θεός τῇ κληρονομίᾳ σου καὶ ἠσθένησεν σὺ δὲ <strong>κατηρτίσω</strong> αὐτήν</span><span class="en">O God, thou wilt grant to thine inheritance a gracious rain; for it was weary, but thou didst <u>refresh</u> it.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Herstellen en volmaken: netten herstellen, iemand terechtbrengen, de gemeente volmaken</span><span class="l-en" lang="en">D. Restoring and making complete: mending nets, restoring someone, perfecting the church</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>herstellen · volmaken · terechtbrengen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>mend · restore · perfect</b></p>
+<ul>
+<li><strong>Ps 79:16</strong> <span class="gr">καὶ <strong>κατάρτισαι</strong> αὐτήν ἣν ἐφύτευσεν ἡ δεξιά σου καὶ ἐπὶ υἱὸν ἀνθρώπου ὃν ἐκραταίωσας σεαυτῷ</span><span class="en">and <u>restore</u> that which thy right hand has planted: and look on the son of man whom thou didst strengthen for thyself.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mt 4:21</span><span class="l-en" lang="en">Matt 4:21</span></strong> <span class="gr">Καὶ προβὰς ἐκεῖθεν εἶδεν ἄλλους δύο ἀδελφούς, Ἰάκωβον τὸν τοῦ Ζεβεδαίου καὶ Ἰωάνην τὸν ἀδελφὸν αὐτοῦ, ἐν τῷ πλοίῳ μετὰ Ζεβεδαίου τοῦ πατρὸς αὐτῶν <strong>καταρτίζοντας</strong> τὰ δίκτυα αὐτῶν· καὶ ἐκάλεσεν αὐτούς.</span><span class="en">And going on from thence, he saw other two brethren, James the son of Zebedee, and John his brother, in a ship with Zebedee their father, <u>mending</u> their nets; and he called them. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Mk 1:19</span><span class="l-en" lang="en">Mark 1:19</span></strong> <span class="gr">Καὶ προβὰς ὀλίγον εἶδεν Ἰάκωβον τὸν τοῦ Ζεβεδαίου καὶ Ἰωάνην τὸν ἀδελφὸν αὐτοῦ, καὶ αὐτοὺς ἐν τῷ πλοίῳ <strong>καταρτίζοντας</strong> τὰ δίκτυα,</span><span class="en">And when he had gone a little farther thence, he saw James the son of Zebedee, and John his brother, who also were in the ship <u>mending</u> their nets. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 6:40</span><span class="l-en" lang="en">Luke 6:40</span></strong> <span class="gr">οὐκ ἔστιν μαθητὴς ὑπὲρ τὸν διδάσκαλον· <strong>κατηρτισμένος</strong> δὲ πᾶς ἔσται ὡς ὁ διδάσκαλος αὐτοῦ.</span><span class="en">The disciple is not above his master: but every one that is <u>perfect</u> shall be as his master. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 1:10</span><span class="l-en" lang="en">1 Cor 1:10</span></strong> <span class="gr">Παρακαλῶ δὲ ὑμᾶς, ἀδελφοί, διὰ τοῦ ὀνόματος τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, ἵνα τὸ αὐτὸ λέγητε πάντες, καὶ μὴ ᾖ ἐν ὑμῖν σχίσματα, ἦτε δὲ <strong>κατηρτισμένοι</strong> ἐν τῷ αὐτῷ νοῒ καὶ ἐν τῇ αὐτῇ γνώμῃ.</span><span class="en">Now I beseech you, brethren, by the name of our Lord Jesus Christ, that ye all speak the same thing, and that there be no divisions among you; but that ye be <u>perfectly joined together</u> in the same mind and in the same judgment. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kor 13:11</span><span class="l-en" lang="en">2 Cor 13:11</span></strong> <span class="gr">Λοιπόν, ἀδελφοί, χαίρετε, <strong>καταρτίζεσθε</strong>, παρακαλεῖσθε, τὸ αὐτὸ φρονεῖτε, εἰρηνεύετε, καὶ ὁ Θεὸς τῆς ἀγάπης καὶ εἰρήνης ἔσται μεθ’ ὑμῶν.</span><span class="en">Finally, brethren, farewell. <u>Be perfect</u>, be of good comfort, be of one mind, live in peace; and the God of love and peace shall be with you. <em>(KJV)</em></span></li>
+<li><strong>Gal 6:1</strong> <span class="gr">Ἀδελφοί, ἐὰν καὶ προλημφθῇ ἄνθρωπος ἔν τινι παραπτώματι, ὑμεῖς οἱ πνευματικοὶ <strong>καταρτίζετε</strong> τὸν τοιοῦτον ἐν πνεύματι πραΰτητος, σκοπῶν σεαυτόν, μὴ καὶ σὺ πειρασθῇς.</span><span class="en">Brethren, if a man be overtaken in a fault, ye which are spiritual, <u>restore</u> such an one in the spirit of meekness; considering thyself, lest thou also be tempted. <em>(KJV)</em></span></li>
+<li><strong>1 Thess 3:10</strong> <span class="gr">νυκτὸς καὶ ἡμέρας ὑπερεκπερισσοῦ δεόμενοι εἰς τὸ ἰδεῖν ὑμῶν τὸ πρόσωπον καὶ <strong>καταρτίσαι</strong> τὰ ὑστερήματα τῆς πίστεως ὑμῶν;</span><span class="en">Night and day praying exceedingly that we might see your face, and might <u>perfect</u> that which is lacking in your faith? <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 13:21</span><span class="l-en" lang="en">Heb 13:21</span></strong> <span class="gr"><strong>καταρτίσαι</strong> ὑμᾶς ἐν παντὶ ἀγαθῷ εἰς τὸ ποιῆσαι τὸ θέλημα αὐτοῦ, ποιῶν ἐν ἡμῖν τὸ εὐάρεστον ἐνώπιον αὐτοῦ διὰ Ἰησοῦ Χριστοῦ, ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.</span><span class="en"><u>Make you perfect</u> in every good work to do his will, working in you that which is wellpleasing in his sight, through Jesus Christ; to whom be glory for ever and ever. Amen. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Petr 5:10</span><span class="l-en" lang="en">1 Pet 5:10</span></strong> <span class="gr">Ὁ δὲ Θεὸς πάσης χάριτος, ὁ καλέσας ὑμᾶς εἰς τὴν αἰώνιον αὐτοῦ δόξαν ἐν Χριστῷ, ὀλίγον παθόντας αὐτὸς <strong>καταρτίσει</strong>, στηρίξει, σθενώσει, θεμελιώσει.</span><span class="en">But the God of all grace, who hath called us unto his eternal glory by Christ Jesus, after that ye have suffered a while, <u>make you perfect</u>, stablish, strengthen, settle you. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>καταρτίζω, adjust, put in order, restore, πάντα ἐς τὠυτό Hdt. 5.106; Μίλητος νοσήσασα στάσι, μέχρι οὗ μιν Πάριοι κατήρτισαν ib. 28 […]; κ. δίκτυα mend, Ev.Matt. 4.21; set a dislocated limb […]: metaph., restore to a right mind, Ep.Gal. 6.1 […]; reconcile, φίλους διαφερομένους Eus.Mynd. 1; make good, τὰ ὑστερήματα τῆς πίστεως 1 Ep.Thess. 3.10: — Med., ἠσθένησε, σὺ δὲ κατηρτίσω αὐτήν LXX Ps. 67(68).10. II. furnish, equip, τετρήρη πληρώματι Plb. 1.47.6 […]; κατηρτισμένος abs., in battle array, Hdt. 9.66; instructed, Ev.Luc. 6.40; prepare, make ready, σφενδόνην Ph. Bel. 78.24: — Med., LXX Ex. 15.17, al.: σῶμα κατηρτίσω μοι Ep.Hebr. 10.5; ὁ τὸν κόσμον καταρτισάμενος PMag.Par. 1.1147 […]: abs. in imper., καταρτίζεσθε 2 Ep.Cor. 13.11.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>καταρτίζω […] to render ἄρτιος, i.e. fit, complete; to mend, repair: Mt 4:21, Mk 1:19; to furnish completely, complete, equip, prepare: pass., Lk 6:40, Ro 9:22, He 11:3; mid., Mt 21:16 (LXX), He 10:5 (LXX); in ethical sense, to prepare, complete, perfect: Ga 6:1 (EV, restore), I Pe 5:10; pass., I Co 1:10 (Field, Notes, 167), II Co 13:11, He 13:21 (cf. προ-καταρτίζω).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

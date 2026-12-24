@@ -1,0 +1,126 @@
+# Naamgeving voor de testversies A en B (Marco 24 dec. 2026); gebruikt door tools/naamgeving.py.
+# Pas gerust aan en draai daarna opnieuw: python3 tools/naamgeving.py a b
+#
+# A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
+# B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
+#
+# naam nu | A | B | lettergrepen en klemtoon A | idem B     (klemtoon in HOOFDLETTERS; leeg = automatisch)
+# --- Nieuwe Testament: namen op -us (A) / -os (B)
+Matthaíos | Mattheüs | Matteös | mat-THE-üs | mat-TE-ös
+Márkos | Markus | Markos
+Lóukas | Lukas | Lukas
+Ioánnes | Johannes | Joannes | jo-HAN-nes | jo-AN-nes
+Iákobos | Jakobus | Jakobos | ja-KO-bus | ja-KO-bos
+Pétros | Petrus | Petros
+Páulos | Paulus | Paulos
+Timótheos | Timotheüs | Timoteös | ti-MO-the-üs | ti-MO-te-ös
+Títos | Titus | Titos
+Filémon | Filemon | Filemon
+Ióudas | Judas | Judas
+Iesóus | Jezus | Jezus | JE-zus | JE-zus
+Mariám | Maria | Mariam | ma-RI-a | MA-ri-am
+Sumeón | Simeon | Symeon | SI-me-on | SY-me-on
+Zacharías | Zacharias | Zacharias | za-cha-RI-as | za-cha-RI-as
+# --- Oude Testament: personen
+Abraä́m | Abraham | Abraham | A-bra-ham | A-bra-ham
+Izaä́k | Izaäk | Izaäk | I-za-äk | I-za-äk
+Iakób | Jakob | Jakob | JA-kob | JA-kob
+Ioséf | Jozef | Jozef | JO-zef | JO-zef
+Moüsés | Moyzes | Moyzes | MOY-zes | MOY-zes
+Dauíd | David | David | DA-vid | DA-vid
+Saóul | Saul | Saul | SAUL | SAUL
+Abessalóm | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom
+Choúsi | Chusi | Chusi | CHU-si | CHU-si
+Iemení | Jemeni | Jemeni | JE-me-ni | JE-me-ni
+Raä́b | Rahab | Rahab | RA-hab | RA-hab
+Chanaä́n | Chanaän | Chanaän | CHA-na-än | CHA-na-än
+Ezekías | Ezechias | Ezechias | e-ze-CHI-as | e-ze-CHI-as
+Azarías | Azarias
+# --- Oude Testament: boeken
+Naué | Nave | Nave
+Routh | Ruth | Ruth
+Samouél | Samuël | Samuël
+Ésdras | Esdras | Esdras
+Neemías | Nehemias | Nehemias
+Esthér | Esther | Esther
+Ioudíth | Judith | Judith
+Tobít | Tobit | Tobit
+Manassés | Manasses | Manasses
+Iób | Job | Job
+Salomón | Salomon | Salomon
+Sirách | Sirach | Sirach
+Oseé | Osee | Osee
+Amós | Amos | Amos
+Michaías | Micheas | Micheas
+Ioél | Joël | Joël
+Abdióu | Abdias | Abdias
+Ionás | Jonas | Jonas
+Naóum | Nahum | Nahum
+Ambakóum | Ambakum | Ambakum
+Sofonías | Sofonias | Sofonias
+Aggaíos | Aggeüs | Aggeös
+Malachías | Malachias | Malachias
+Esaḯas | Esaias | Esaias
+Ieremías | Jeremias | Jeremias
+Baróuch | Baruch | Baruch
+Iezekiél | Ezechiël | Ezechiël
+Sousánna | Susanna | Susanna
+Daniél | Daniël | Daniël
+Enóch | Enoch | Enoch
+# --- overig
+Allelóuia | Alleluja | Alleluja | al-le-LU-ja | al-le-LU-ja
+Géënna | Gehenna | Gehenna
+Tártaros | Tartarus | Tartaros
+# --- Enoch: personen, engelen en plaatsen
+Ábel | Abel | Abel
+Káïn | Kaïn | Kaïn
+Nóë | Noë | Noë
+Iáred | Jared | Jared
+Lámech | Lamech | Lamech
+Lémech | Lemech | Lemech
+Mathousálek | Mathusalek | Mathusalek
+Michaél | Michaël | Michaël
+Gabriél | Gabriël | Gabriël
+Rafaél | Rafaël | Rafaël
+Ouriél | Uriël | Uriël
+Sariél | Sariël | Sariël
+Ragouél | Raguël | Raguël
+Remiél | Remiël | Remiël
+Istraél | Istraël | Istraël
+Azaél | Azaël | Azaël
+Aséäl | Aseäl | Aseäl
+Semiazás | Semiazas | Semiazas
+Semiazá | Semiaza | Semiaza
+Arathák | Arathak | Arathak
+Kimbrá | Kimbra | Kimbra
+Sammané | Sammane | Sammane
+Arearós | Arearos | Arearos
+Semiél | Semiël | Semiël
+Iomiél | Jomiël | Jomiël
+Chochariél | Chochariël | Chochariël
+Ezekiél | Ezechiël | Ezechiël
+Batriél | Batriël | Batriël
+Sathiél | Sathiël | Sathiël
+Atriél | Atriël | Atriël
+Tamiél | Tamiël | Tamiël
+Barakiél | Barakiël | Barakiël
+Ananthná | Ananthna | Ananthna
+Thoniél | Thoniël | Thoniël
+Ramiél | Ramiël | Ramiël
+Rakiél | Rakiël | Rakiël
+Touriél | Turiël | Turiël
+Armarós | Armaros | Armaros
+Chochiél | Chochiël | Chochiël
+Dadouél | Daduël | Daduël
+Zotiél | Zotiël | Zotiël
+Seriél | Seriël | Seriël
+Senisél | Senisel | Senisel
+Ebelsatá | Ebelsata | Ebelsata
+Mandobará | Mandobara | Mandobara
+Babderá | Babdera | Babdera
+Hermoniím | Hermoniïm | Hermoniïm
+Hermóm | Hermom | Hermom
+# --- nog niet in de vertaalde teksten (24 dec.); alvast vastgelegd. Marco 24 dec.: in B ook hier de Griekse vorm
+Aléxandros | Alexander | Alexandros
+Kúros | Cyrus | Kyros
+Akúlas | Aquila | Akylas
