@@ -67,6 +67,7 @@ Iezekiél | Ezechiël | Ezechiël
 Sousánna | Susanna | Susanna
 Daniél | Daniël | Daniël
 Enóch | Enoch | Enoch
+Enó | Eno | Eno
 # --- overig
 Allelóuia | Alleluja | Alleluja | al-le-LU-ja | al-le-LU-ja
 Géënna | Gehenna | Gehenna
