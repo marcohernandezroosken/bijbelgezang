@@ -42,6 +42,8 @@ def namen(versie):
         if not regel or regel.startswith("#"):
             continue
         v = [x.strip() for x in regel.split("|")] + ["", "", ""]
+        if not v[1 + k]:
+            raise SystemExit(f"{LIJST}: geen naam voor versie {versie.upper()}: {regel}")
         tabel[NFC(v[0])] = v[1 + k]
         if v[3 + k]:
             klem.append(v[3 + k])
