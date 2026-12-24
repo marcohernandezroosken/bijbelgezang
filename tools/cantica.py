@@ -210,6 +210,8 @@ INDELING = {
     ("hebreeen", "11:34"): "Quenched the violence of fire, escaped the edge of the sword, / out of weakness were made strong, / waxed valiant in fight, / turned to flight the armies of the aliens.",
     ("hebreeen", "11:35"): "Women received their dead raised to life again: / and others were tortured, not accepting deliverance; / that they might obtain / a better resurrection:",
     ("hebreeen", "11:38"): "(Of whom the world was not worthy:) / they wandered in deserts, and in mountains, and in dens and caves of the earth.",
+    # Marco 24 dec.: buiging midden in het korte vers 15, i.p.v. één doorlopende halfregel.
+    ("1-timoteus", "1:15"): "Christ Jesus came into the world † to save sinners.",
     ("1-timoteus", "1:16"): "Howbeit for this cause I obtained mercy, / that in me first Jesus Christ might shew forth all longsuffering, / "
                             "for a pattern to them which should hereafter believe on him / to life everlasting.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "
