@@ -19,6 +19,9 @@ NT = [
       ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
+    # Marco 24 dec.: Títos 3:3-7, vanaf "we ourselves also" (3:3 begint met "For", weg) tot aan het
+    # postscript "This is a faithful saying" (3:8, niet opgenomen).
+    ("cant-titos", "Belijdenis uit Títos", "Confession from Titus", [("nt", "titus", 3, 3, 7)]),
     ("cant-petros", "Belijdenis uit 1 Pétros", "Confession from 1 Pétros", [("nt", "1-petrus", 2, 22, 24)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
     ("cant-openbaring", "Oden uit Openbaring", "Odes from Revelation",   # Marco 21 dec.: beschrijvende titel; 23 dec.: "uit"
@@ -85,6 +88,7 @@ TONEN = {
     # NT-cyclus
     "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-liefde": "IV.4",
     "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-geloof": "I.5",   # toon voorgesteld door Claude 21 dec.
+    "cant-titos": "V.1",   # toon voorgesteld door Claude 24 dec.
     "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
     # NT buiten de cyclus
     "cant-romeinen-11": "VIII.3",
@@ -108,7 +112,7 @@ TONEN = {
 # WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
 WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
-            ("openbaring", "19:4"): "*"}
+            ("openbaring", "19:4"): "*", ("titus", "3:3"): "For "}   # Marco 24 dec.: begint bij "we ourselves also"
             # 1 Tim. 1:16 stond hier verborgen ("*"); nu 1:17 weg is (Marco 23 dec.) weer getoond, anders is de
             # eerste regel van "De getrouwe woorden" te kort (alleen 1:15).
 # WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt (Marco 21 dec.: "of whom I am chief" weg)
@@ -216,6 +220,13 @@ INDELING = {
                             "for a pattern to them which should hereafter believe on him / to life everlasting.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "
                             "preached unto the Gentiles, / believed on in the world, / received up into glory.",
+    # Marco 24 dec.: zeer korte opsommingen (4+ parallellen) samengevoegd tot een redelijke minimumlengte
+    # per halfregel, i.p.v. één woord per halfregel.
+    ("titus", "3:3"): "We ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, / "
+                      "living in malice and envy, hateful, and hating one another.",
+    ("titus", "3:5"): "Not by works of righteousness which we have done, but according to his mercy he saved us, / "
+                      "by the washing of regeneration, and renewing of the Holy Ghost;",
+    ("titus", "3:7"): "That being justified by his grace, / we should be made heirs according to the hope of eternal life.",
 }
 
 # de bestaande oden in de NT-cyclus (Nederlandse pagina in docs/oden/, Engelse in docs/en/psalms/)
