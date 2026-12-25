@@ -1,6 +1,5 @@
-# controle: e5ee95f17983f58b
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 89
 
 [42] En de honden begonnen de schapen te verslinden, en de zwijnen en de vossen verslonden ze, totdat de Heer van de schapen uit de schapen één ram deed opstaan.

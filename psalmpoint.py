@@ -18,7 +18,7 @@ INPUT FILE   (see psalm14.txt)
 ----------
     label:       Psalm            (header line 1 is "PSALM 14")
     chapter:     14
-    psalmtitle:  Een psalm van Dauíd.
+    psalmtitle:  Een psalm van Dauid.
     heading:     auto             (auto = first 5 words of verse 1; or write it)
     heading_words: 5
     subtitle:    Toon VIII.5
@@ -1907,7 +1907,7 @@ GRIEKS_VAST = ("br", "bl", "kr", "kl", "gr", "gl", "pr", "pl", "tr", "dr", "chr"
 
 
 def grieks(core):
-    """Greek names with an accent or diaeresis (Dauíd, Abraä́m, Iakób, Allelóuia, Aäron):
+    """Greek names with an accent or diaeresis (Dauíd, Abraäm, Aäron):
     every vowel is its own syllable (A-bra-ä́m, I-a-kób), except a diphthong (au eu ou ai
     ei oi: Dau-íd, Mat-thaí-os) and a doubled vowel; a trema always splits (Mo-ü-sés). One consonant goes to the next syllable, muta cum liquida stays
     together (A-bra-), other clusters split (Mat-tha-í-os, A-bes-sa-lóm)."""

@@ -1,6 +1,5 @@
-# controle: ea0145b9ed0f3404
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 26
 
 [1] Vandaar trok ik naar het midden van het land. Ik zag een gezegende plaats, *waar iets* was afgehouwen.

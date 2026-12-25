@@ -4,7 +4,7 @@ alternatief: I.4
 pointering: palmer
 transpose: G
 
-> Ten einde toe; over de verborgenheden van de Zoon; een psalm van Dauíd.
+> Ten einde toe; over de verborgenheden van de Zoon; een psalm van Dauid.
 
 [2] Ik zal U openlijk belijden, o Heer, met heel Mijn hart;
     Ik zal al Uw wonderen vermelden.

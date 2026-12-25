@@ -1,6 +1,5 @@
-# controle: 4e772213957bef1b
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 11
 
 [1] En dan zal Ik de voorraadkamers van de zegen openen, die in de hemel zijn, en ze laten neerdalen op de werken, op het gezwoeg van de zonen van de mensen.

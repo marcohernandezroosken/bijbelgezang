@@ -1,9 +1,8 @@
-# controle: 1d31aba5cdde1253
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 15
 
-[1] En Hij antwoordde mij: “O ware mens, mens van de waarheid, schrijver.” En ik hoorde Zijn stem: “Wees niet bevreesd, Enóch, ware mens en schrijver van de waarheid. Kom hierheen en hoor Mijn stem.
+[1] En Hij antwoordde mij: “O ware mens, mens van de waarheid, schrijver.” En ik hoorde Zijn stem: “Wees niet bevreesd, Enoch, ware mens en schrijver van de waarheid. Kom hierheen en hoor Mijn stem.
 [2] Ga en zeg tegen hen die u hebben gezonden: ‘U allen hadden voor de mensen moeten vragen, niet de mensen voor u allen.
 [3] Waarom hebben u allen de hoge, heilige hemel van de eeuw verlaten, met de vrouwen geslapen, u met de dochters van de mensen verontreinigd en u vrouwen genomen? U allen hebben gedaan als de zonen van het land en u kinderen verwekt, zonen die reuzen zijn.
 [4] En u allen waren heilig en *waren* eeuwige, levende geesten. U allen hebben u verontreinigd in het bloed van de vrouwen, hebben verwekt in bloed van vlees en hebben begeerd in mensenbloed, zoals ook zij vlees en bloed voortbrengen, die sterven en omkomen.

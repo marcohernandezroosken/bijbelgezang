@@ -1,8 +1,7 @@
-# controle: 411285df5a59996e
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
-psalmtitle:    Allelóuia!
+psalmtitle:    Allelouja!
 heading:       Belijd de Heer openlijk en roep Zijn Naam aan
 toon:          III.1
 alternatief:   III.5
@@ -25,7 +24,7 @@ transpose:     G
    Zijn verbijsteringen en de |oor|de|len |van =Zijn =mond,
 
 6. o zaad van Abra|ä́m, |Zijn |sla|ven;
-   o zonen van Iakób, Zijn uitver|ko|re|nen!
+   o zonen van Jakob, Zijn uitver|ko|re|nen!
 
 7. Hij is de |Heer, |on|ze |God;
    Zijn oordelen zijn |in |heel |het |land.
@@ -36,7 +35,7 @@ transpose:     G
 9. dat Hij gemaakt heeft |met |A|bra|ä́m,
    en Zijn |eed |aan |I|za=ä́k,
 
-10. en Hij heeft het Iakób ge|steld |tot |be|vel,
+10. en Hij heeft het Jakob ge|steld |tot |be|vel,
    en aan Israël tot |eeu|wig |tes|ta=ment,
 
 11. zeggende: “Aan u geef Ik het |land |van |Cha|na=ä́n,
@@ -58,7 +57,7 @@ transpose:     G
    alle zekerheid van het brood ver|brij|zel|de |Hij.
 
 17. Hij zond een mens uit voor |Zijn |aan|ge|zicht;
-   Ioséf |werd |ver|kocht |als =slaaf.
+   Josef |werd |ver|kocht |als =slaaf.
 
 18. Zij vernederden zijn |voe|ten |met |boei=en;
    zijn ziel |ging |door |het |ij=zer.
@@ -76,7 +75,7 @@ transpose:     G
    en om zijn oudsten |wijs |te |ma|ken.
 
 23. En Israël |kwam |in |E|gyp=te,
-   en Iakób verbleef als bijwoner in |het |land |van |Cham,
+   en Jakob verbleef als bijwoner in |het |land |van |Cham,
 
 24. en Hij vermeerderde Zijn |volk |o|ver|vloe=dig,
    en maakte hen krachtiger dan |hun |vij|an|den.

@@ -1,6 +1,5 @@
-# controle: 209e6676596d5f60
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 77
 
 [7] […] de Rode Z⟦ee⟧ […]

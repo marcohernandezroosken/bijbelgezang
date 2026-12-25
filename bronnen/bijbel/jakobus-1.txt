@@ -1,10 +1,9 @@
-# controle: cc297cbfbf75b2d3
 # GEGENEREERD uit tekst/jakobus.md door tools/latex2bron.py; bewerk tekst/jakobus.md, niet dit bestand
-boek: Iákobos
+boek: Jakobos
 hoofdstuk: 1
 bron: jacobus.tex
 
-[1] Iákobos, een slaaf van God en de Heer Iesóus de Gezalfde,
+[1] Jakobos, een slaaf van God en de Heer Jesous de Gezalfde,
 Aan de twaalf stammen in de verstrooiing:
 Gegroet!
 

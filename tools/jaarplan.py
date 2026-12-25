@@ -1,7 +1,7 @@
 """Het jaarplan (Marco 16 dec. 2026): de Bijbel in één jaar, chronologisch, Oude en Nieuwe Testament tegelijk.
 
   - Oude Testament (avond): de hele Septuaginta in de orthodoxe canon (zonder 4 Makkabeeën, Marco 16 dec.) met de
-    Griekse delen van Enóch, één keer per jaar, in Marco's volgorde (OT hieronder);
+    Griekse delen van Enoch, één keer per jaar, in Marco's volgorde (OT hieronder);
   - Nieuwe Testament (ochtend): twee keer per jaar (dag 1–183 en 184–365), in Marco's volgorde (NT hieronder);
   - per dag hele hoofdstukken, verdeeld op het aantal Griekse woorden;
   - zingen: 's ochtends een NT-canticle (cyclus van 20, tools/cantica.py), 's avonds een psalm of, op de dag dat de
@@ -33,7 +33,7 @@ NT = ["jakobus", "galaten", "matteus", "1-tessalonicenzen", "2-tessalonicenzen",
       "1-timoteus", "titus", "1-petrus", "2-petrus", "2-timoteus", "judas", "hebreeen", "johannes", "1-johannes",
       "2-johannes", "3-johannes", "openbaring"]
 
-# oudtestamentische canticles: op de dag dat dit hoofdstuk gelezen wordt (Deut. 32 en Tobít 13 hebben er twee)
+# oudtestamentische canticles: op de dag dat dit hoofdstuk gelezen wordt (Deut. 32 en Tobit 13 hebben er twee)
 CANT_OT = {c[0]: (c[3][0][1], c[3][0][2]) for c in cantica.OT}
 
 SPLIT = {9: [(1, 21), (22, 39)], 17: [(1, 25), (26, 51)], 68: [(1, 19), (20, 37)], 77: [(1, 39), (40, 72)],

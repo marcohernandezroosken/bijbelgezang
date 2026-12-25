@@ -1,8 +1,7 @@
-# controle: 09d6cfbb55f92f6b
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)
-psalmtitle:    Ten einde toe; een psalm van Dauíd.
+psalmtitle:    Ten einde toe; een psalm van Dauid.
 heading:       Op de Heer heb Ik Mijn vertrouwen gesteld
 toon:          III.1
 pointering:    palmer

@@ -1,6 +1,5 @@
-# controle: fc59f678c59204e6
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 18
 
 [1] Ik zag de voorraadkamers van alle winden. Ik zag dat Hij daarmee al het geschapene en het fundament van het land had geordend, en ik zag de hoeksteen van het land.

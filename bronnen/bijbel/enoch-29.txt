@@ -1,7 +1,6 @@
-# controle: 0016f38ac03ee6fd
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 29
 
-[1] Vandaar ging ik verder naar een andere plaats, in Babderá, en ik trok naar het oosten van deze berg.
+[1] Vandaar ging ik verder naar een andere plaats, in Babdera, en ik trok naar het oosten van deze berg.
 [2] Ik zag bomen van oordeel die de geur van specerijen verspreidden, van wierook en mirre. Hun bomen leken op notenbomen.

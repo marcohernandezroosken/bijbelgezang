@@ -1,6 +1,5 @@
-# controle: 1d8bd090bec85b27
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 31
 
 [1] Ik zag andere bergen, met daarop bosjes van bomen, en daaruit vloeide een nectar die sarran en galbanum wordt genoemd.

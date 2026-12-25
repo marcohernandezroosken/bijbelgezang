@@ -4,7 +4,7 @@ pointering: palmer
 alternatief: V.2
 transpose: G
 
-> Een psalm van Dauíd.
+> Een psalm van Dauid.
 
 [1] O Heer, wie zal verblijven in Uw tabernakel?
     En wie zal zich legeren op Uw heilige berg?

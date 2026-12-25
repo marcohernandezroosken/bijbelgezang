@@ -1,15 +1,14 @@
-# controle: 58a2ea5111e6acd0
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 21
 
 [1] En ik reisde tot aan de ongevormde *plaats*.
 [2] En daar zag ik iets vreeswekkends. Ik zag geen hemel daarboven, en ik zag geen gefundeerd land, maar een ongevormde en vreeswekkende plaats.
 [3] En daar zag ik zeven van de sterren van de hemel, daarin gebonden en geworpen, als grote bergen en brandend in vuur.
 [4] Toen zei ik: “Om welke reden zijn zij gebonden, en waarom zijn zij hierheen geworpen?”
-[5] Toen zei Ouriél tegen mij, een van de heilige boodschappers die bij mij was en zelf over hen stond, en hij zei tegen mij: “Enóch, waarnaar vraagt u en waarover zoekt u zo gretig de waarheid?
+[5] Toen zei Ouriël tegen mij, een van de heilige boodschappers die bij mij was en zelf over hen stond, en hij zei tegen mij: “Enoch, waarnaar vraagt u en waarover zoekt u zo gretig de waarheid?
 [6] Dit zijn die sterren van de hemel die het gebod van de Heer hebben overtreden. Hier zijn zij gebonden totdat tienduizend jaar vervuld zijn, de tijd van hun zonden.”
 [7] En vandaar reisde ik naar een andere plaats, vreeswekkender dan deze. Daar zag ik nog vreeswekkender dingen, een groot vuur dat daar brandde en vlamde. De plaats had een spleet tot aan de afgrond en was vol zuilen van groot vuur die neerdaalden. Ik kon maat noch breedte zien of schatten.
 [8] Toen zei ik: “Hoe vreeswekkend is die plaats en hoe huiveringwekkend om te zien!”
-[9] Toen antwoordde een van de heilige boodschappers die bij mij was mij en zei: “Enóch, waarom bent u bevreesd en zo ontsteld?” En ik antwoordde: “Vanwege dit vreeswekkende *schouwspel* en het huiveringwekkende aanzien.”
+[9] Toen antwoordde een van de heilige boodschappers die bij mij was mij en zei: “Enoch, waarom bent u bevreesd en zo ontsteld?” En ik antwoordde: “Vanwege dit vreeswekkende *schouwspel* en het huiveringwekkende aanzien.”
 [10] En hij zei: “Deze plaats is een gevangenis van boodschappers. Hier zullen zij voor altijd en eeuwig opgesloten worden.”

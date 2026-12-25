@@ -1,6 +1,5 @@
-# controle: aa262cb988c75994
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 17
 
 [1] En zij namen mij mee en brachten mij naar een plaats waar zij die daar zijn als vlammend vuur worden en, wanneer zij willen, als mensen verschijnen.

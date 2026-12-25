@@ -4,7 +4,7 @@ alternatief: II.2 II.1-nl
 pointering: palmer
 transpose: G
 
-> Ten einde toe; voor de erfgename; een psalm van Dauíd.
+> Ten einde toe; voor de erfgename; een psalm van Dauid.
 
 [2] Geef gehoor aan Mijn uitspraken, o Heer;
     versta Mijn uitroep.

@@ -1,6 +1,5 @@
-# controle: 46bbfd00617d03f3
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 30
 
 [1] Voorbij deze *plaatsen* trok ik ver naar het oosten. Ik zag een andere grote plaats, een ravijn met water,

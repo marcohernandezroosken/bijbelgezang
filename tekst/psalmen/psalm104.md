@@ -4,7 +4,7 @@ alternatief: III.5
 pointering: palmer
 transpose: G
 
-> Allelóuia!
+> Allelouja!
 
 [1] Belijd de Heer openlijk en roep Zijn Naam aan;
     verkondig Zijn werken onder de natiën.
@@ -21,8 +21,8 @@ transpose: G
 [5] Gedenk Zijn wonderen, die Hij verricht heeft;
     Zijn verbijsteringen en de oordelen van Zijn mond,
 
-[6] o zaad van Abraä́m, Zijn slaven;
-    o zonen van Iakób, Zijn uitverkorenen!
+[6] o zaad van Abraäm, Zijn slaven;
+    o zonen van Jakob, Zijn uitverkorenen!
 
 [7] Hij is de Heer, onze God;
     Zijn oordelen zijn in heel het land.
@@ -30,13 +30,13 @@ transpose: G
 [8] Hij heeft Zijn testament tot in eeuwigheid gedacht;
     het Woord dat Hij bevolen heeft tot in duizend generaties,
 
-[9] dat Hij gemaakt heeft met Abraä́m,
-    en Zijn eed aan Izaä́k,
+[9] dat Hij gemaakt heeft met Abraäm,
+    en Zijn eed aan Izaäk,
 
-[10] en Hij heeft het Iakób gesteld tot bevel,
+[10] en Hij heeft het Jakob gesteld tot bevel,
     en aan Israël tot eeuwig testament,
 
-[11] zeggende: “Aan u geef Ik het land van Chanaä́n,
+[11] zeggende: “Aan u geef Ik het land van Chanaän,
     het gebied van uw erfdeel.”
 
 [12] Toen zij klein van aantal waren,
@@ -55,7 +55,7 @@ transpose: G
     alle zekerheid van het brood verbrijzelde Hij.
 
 [17] Hij zond een mens uit voor Zijn aangezicht;
-    Ioséf werd verkocht als slaaf.
+    Josef werd verkocht als slaaf.
 
 [18] Zij vernederden zijn voeten met boeien;
     zijn ziel ging door het ijzer.
@@ -73,7 +73,7 @@ transpose: G
     en om zijn oudsten wijs te maken.
 
 [23] En Israël kwam in Egypte,
-    en Iakób verbleef als bijwoner in het land van Cham,
+    en Jakob verbleef als bijwoner in het land van Cham,
 
 [24] en Hij vermeerderde Zijn volk overvloedig,
     en maakte hen krachtiger dan hun vijanden.
@@ -81,7 +81,7 @@ transpose: G
 [25] Hij veranderde hun hart om Zijn volk te haten;
     om bedrieglijk om te gaan met Zijn slaven.
 
-[26] Hij zond Moüsés, Zijn slaaf, uit;
+[26] Hij zond Moüses, Zijn slaaf, uit;
     Aäron, die Hij uitverkoren had.
 
 [27] Hij stelde Zijn woorden en tekenen in hun midden,
@@ -130,7 +130,7 @@ transpose: G
     er gingen rivieren door het droge,
 
 [42] omdat Hij Zijn heilig woord gedacht,
-    aan Abraä́m, Zijn slaaf.
+    aan Abraäm, Zijn slaaf.
 
 [43] En Hij leidde Zijn volk uit met vreugde,
     en Zijn uitverkorenen met vrolijkheid.

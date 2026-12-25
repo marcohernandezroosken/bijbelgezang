@@ -3,6 +3,8 @@
 
   python3 tools/naamgeving.py a b c d     -> docs/versie-a/ ... docs/versie-d/  (D = huidige namen zonder accenten)
 
+Werkt alleen op de repo van vóór 25 dec. 2026 (commit e20d3045): daarna is versie D de gewone naamgeving.
+
 Per versie: een tijdelijke kopie van de repo, daarin de namen vervangen (tools/naamgeving/namen.txt), build.py draaien
 (dus ook lettergrepen, klemtoon en pointering opnieuw) en alleen de Nederlandse site terugzetten. tekst/ en de gewone
 site blijven ongewijzigd. De testversies zijn een momentopname: build.py ververst ze niet.
@@ -57,7 +59,8 @@ def namen(versie):
 
 def zonder_accent(naam, tabel, klem):
     """Versie D: de huidige naam zonder klemtoonteken, en een i die een lettergreep opent vóór een klinker wordt j
-    (I-e-sóus -> Je-sous, E-sa-ḯ-as -> E-sa-jas; Marco 25 dec.). Verder lettergrepen en klemtoon zoals nu."""
+    (I-e-sóus -> Je-sous, E-sa-ḯ-as -> E-sa-jas; Marco 25 dec.). Een e die na een klinker een lettergreep opent
+    krijgt een trema (Daniël, Joël). Verder lettergrepen en klemtoon zoals nu."""
     if ROOT not in sys.path:
         sys.path.insert(0, ROOT)
     import psalmpoint as pp
@@ -66,7 +69,8 @@ def zonder_accent(naam, tabel, klem):
         return
     sy = []                                                # [lettergreep, klemtoon]
     j = klem_op_i = False
-    for x in pp.grieks(naam):
+    los = NFC(re.sub("ee(?!\u0308)", "ee\u0308", unicodedata.normalize("NFD", naam)).replace("ii\u0301", "ii\u0308\u0301"))   # Neëmias, Hermoniïm
+    for x in pp.grieks(los):
         k, acc = kaal(x), "\u0301" in unicodedata.normalize("NFD", x)
         if j and unicodedata.normalize("NFD", k)[0].lower() not in "aeiou":      # I-za-äk: geen klinker erna, blijft i
             sy.append([losse_i, klem_op_i])
@@ -80,6 +84,8 @@ def zonder_accent(naam, tabel, klem):
             j, klem_op_i = ("J" if k.isupper() else "j"), acc
             losse_i = k
             continue
+        if k[0] == "e" and sy and sy[-1][0][-1].lower() in "aeiouïë":      # Da-ni-ël, Ne-ë-mi-as (Marco 25 dec.)
+            k = "ë" + k[1:]
         sy.append([k, acc])
     if j:
         raise SystemExit(f"versie D: {naam} eindigt op een losse i")

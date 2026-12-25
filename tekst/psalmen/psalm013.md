@@ -3,7 +3,7 @@ toon: IV.6
 pointering: palmer
 transpose: G
 
-> Ten einde toe; een psalm van Dauíd.
+> Ten einde toe; een psalm van Dauid.
 
 [1] De dwaas heeft in zijn hart gezegd: “Er is geen God”;
     zij hebben verdorven en zijn gruwelijk geworden in hun daden.
@@ -36,6 +36,6 @@ transpose: G
     omdat de Heer zijn hoop is.
 
 [7] Wie zal Israël redding schenken vanuit Sion?
-    Wanneer de Heer de schaamte van Zijn volk omkeert, zal Iakób zich verheugen en zal Israël vrolijk zijn.
+    Wanneer de Heer de schaamte van Zijn volk omkeert, zal Jakob zich verheugen en zal Israël vrolijk zijn.
 
 [doxologie]

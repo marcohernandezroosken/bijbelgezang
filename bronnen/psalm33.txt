@@ -1,8 +1,7 @@
-# controle: d07eede45b99746d
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
-psalmtitle:    Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
+psalmtitle:    Een psalm van Dauid, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
 heading:       Ik zal de Heer altijd zegenen
 toon:          V.2
 alternatief:   VIII.1

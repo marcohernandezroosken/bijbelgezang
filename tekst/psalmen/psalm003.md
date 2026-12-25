@@ -4,7 +4,7 @@ alternatief: VI
 pointering: palmer
 transpose: G
 
-> Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalóm.
+> Een psalm van Dauid, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalom.
 
 [2] O Heer, waarom zijn zij vermenigvuldigd die Mij verdrukken?
     Velen staan tegen Mij op.

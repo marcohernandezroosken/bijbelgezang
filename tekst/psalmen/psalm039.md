@@ -3,7 +3,7 @@ toon: VI
 pointering: palmer
 transpose: G
 
-> Ten einde toe; een psalm van Dauíd.
+> Ten einde toe; een psalm van Dauid.
 
 [2] Ik heb wachtend gewacht op de Heer,
     en Hij heeft op Mij gelet en geluisterd naar Mijn gebed,

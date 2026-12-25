@@ -3,7 +3,7 @@ toon: VIII.2
 pointering: palmer
 transpose: G
 
-> Ten einde toe; over de wijnvaten; een psalm van Dauíd.
+> Ten einde toe; over de wijnvaten; een psalm van Dauid.
 
 [2] O Heer, onze Heer, hoe wonderbaar is Uw Naam in heel het land,
     want Uw majesteit is ver boven de hemelen verheven!

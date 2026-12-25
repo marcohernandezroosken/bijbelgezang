@@ -1,6 +1,5 @@
-# controle: c0e6eecb0060fa5a
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 78
 
 [1] […] roept / noemt⟦…⟧ […] (woordvorm onvolledig)

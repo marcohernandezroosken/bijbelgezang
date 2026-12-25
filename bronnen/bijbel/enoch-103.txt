@@ -1,6 +1,5 @@
-# controle: 78559fb3567c3f27
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 103
 
 [1] Ik zweer u allen […]

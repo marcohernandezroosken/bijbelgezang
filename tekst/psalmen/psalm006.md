@@ -4,7 +4,7 @@ alternatief: II.1
 pointering: palmer
 transpose: G
 
-> Ten einde toe; onder de hymnes; over de achtste; een psalm van Dauíd.
+> Ten einde toe; onder de hymnes; over de achtste; een psalm van Dauid.
 
 [2] O Heer, bestraf Mij niet in Uw woede,
     noch tuchtig Mij in Uw toorn.

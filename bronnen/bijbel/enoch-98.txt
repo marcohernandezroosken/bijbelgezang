@@ -1,6 +1,5 @@
-# controle: 93ae3772fb30eed0
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 98
 
 [1] En nu zweer ik u allen, de verstandigen en niet de dwazen, dat u allen veel wetteloosheden op het land zullen zien.

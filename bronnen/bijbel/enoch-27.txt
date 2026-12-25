@@ -1,6 +1,5 @@
-# controle: 8dc216c4d3d280dd
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 27
 
 [1] Ik zei: “Waarom is dit land gezegend en helemaal vol bomen, maar is dit ravijn vervloekt?”

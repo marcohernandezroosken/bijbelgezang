@@ -10,7 +10,7 @@ Wat het nakijkt:
   1. spelling       hunspell met het Nederlandse woordenboek (OpenTaal, pakket hunspell-nl),
                     plus tools/taalcontrole/woorden.txt (namen, oude vormen, eigen woorden)
   2. vertaalkeuzes  tools/taalcontrole/regels.txt (vaste weergaven, vorm A of B)
-  3. namen          dezelfde naam met verschillende accenten (Dauíd / David, Mariám / Máriam)
+  3. namen          dezelfde naam met verschillende accenten (Dauid / David, Mariam / Máriam)
   4. hoofdletters   'die' na God/Heer/U (Die), en Ik/Mij/Mijn door elkaar met ik/mij/mijn in één psalm
   5. grammatica     mogelijke d/t-fouten (Die Mij omgord), dubbele woorden (uw Uw)
   6. opmaak         dubbele spaties, spatie voor leesteken, aanhalingstekens, versnummers
@@ -38,7 +38,7 @@ SOORTEN = [
     ("opmaak", "Opmaak en versnummers"),
 ]
 
-L = r"(?:[^\W\d_]|[\u0300-\u036f])"            # letter, ook met los accent (Abraä́m)
+L = r"(?:[^\W\d_]|[\u0300-\u036f])"            # letter, ook met los accent (Abraäm)
 WOORD = re.compile(r"%s+(?:[’'-]%s+)*" % (L, L), re.UNICODE)
 
 

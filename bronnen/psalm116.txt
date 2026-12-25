@@ -1,8 +1,7 @@
-# controle: 953bb88d588ee820
 # GEGENEREERD uit tekst/psalmen/psalm116.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm116.md, niet dit bestand
 label:         Psalm
 chapter:       116 (117)
-psalmtitle:    Allelóuia!
+psalmtitle:    Allelouja!
 heading:       Prijs de Heer, alle natiën
 toon:          V.1
 alternatief:   VII.5

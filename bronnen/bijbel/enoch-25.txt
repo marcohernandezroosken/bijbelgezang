@@ -1,9 +1,8 @@
-# controle: 9ef7b65c9bb80d22
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 25
 
-[1] Hij zei tegen mij: “Enóch, wat vraagt u, en waarom verwonderde u zich over de geur van de boom? Waarom wilt u de waarheid weten?”
+[1] Hij zei tegen mij: “Enoch, wat vraagt u, en waarom verwonderde u zich over de geur van de boom? Waarom wilt u de waarheid weten?”
 [2] Toen antwoordde ik hem: “Ik wil over alles weten, maar het allermeest over deze boom.”
 [3] Hij antwoordde: “Deze hoge berg, waarvan de top lijkt op de troon van God, is de zetel waarop de grote Heer, de Heilige van de Glorie, de Koning van de eeuw, gaat zitten wanneer Hij neerdaalt om ten goede naar het land om te zien.
 [4] En *dit is* de boom van de welriekende geur. Geen vlees heeft de bevoegdheid hem aan te raken tot het grote oordeel, waarin *er* vergelding voor allen en voltooiing tot in eeuwigheid *zal zijn*. Dan zal aan rechtvaardigen en vromen gegeven worden

@@ -2,7 +2,7 @@
 # Niet gegenereerd; wordt niet bijgewerkt als de tekst in tekst/ verandert.
 label:         Psalm
 chapter:       12 (13)
-psalmtitle:    Ten einde toe; een psalm van Dauíd.
+psalmtitle:    Ten einde toe; een psalm van Dauid.
 heading:       Hoe lang, o Heer, zult U Mij ten einde toe verlaten
 toon:          II.1
 alternatief:   III.5 II.1-nl

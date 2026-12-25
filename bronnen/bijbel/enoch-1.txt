@@ -1,10 +1,9 @@
-# controle: 2a099a40cc8dd866
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 1
 
-[1] Het woord van de zegen van Enóch, zoals hij de uitverkoren rechtvaardigen zegende, die er zullen zijn op de dag van benauwdheid, om alle vijanden weg te nemen. En rechtvaardigen zullen gered worden.
-[2] En zijn gelijkenis opnemend, zei Enóch: Een rechtvaardig mens is hij. Een visioen van God was voor hem geopend, terwijl hij het visioen van de Heilige en van de hemel had. *Hij* toonde *het* mij, en ik hoorde heiligen die heilige dingen spraken, en zoals ik alles van hen hoorde, begreep ik *het* terwijl ik toekeek. En ik had de huidige generatie niet in gedachten, maar ik spreek over een *generatie* die ver weg is.
+[1] Het woord van de zegen van Enoch, zoals hij de uitverkoren rechtvaardigen zegende, die er zullen zijn op de dag van benauwdheid, om alle vijanden weg te nemen. En rechtvaardigen zullen gered worden.
+[2] En zijn gelijkenis opnemend, zei Enoch: Een rechtvaardig mens is hij. Een visioen van God was voor hem geopend, terwijl hij het visioen van de Heilige en van de hemel had. *Hij* toonde *het* mij, en ik hoorde heiligen die heilige dingen spraken, en zoals ik alles van hen hoorde, begreep ik *het* terwijl ik toekeek. En ik had de huidige generatie niet in gedachten, maar ik spreek over een *generatie* die ver weg is.
 [3] En over de uitverkorenen spreek ik nu, en over hen heb ik mijn gelijkenis opgenomen. En mijn grote Heilige zal uit Zijn woonplaats komen,
 [4] en de God van de eeuwigheid zal het land betreden, op de berg Sinaï. En Hij zal verschijnen uit Zijn kamp, en Hij zal verschijnen in de kracht van Zijn sterkte, vanuit de hemel van de hemelen.
 [5] En allen zullen vrezen en de Wachters zullen geloven, en zij zullen verborgen dingen zingen aan alle uiteinden *van het land*. En alle uiteinden van het land zullen beven, en siddering en grote vrees zullen hen aangrijpen tot aan de einden van het land.

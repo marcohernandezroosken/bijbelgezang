@@ -2,7 +2,7 @@
 # Niet gegenereerd; wordt niet bijgewerkt als de tekst in tekst/ verandert.
 label:         Psalm
 chapter:       14 (15)
-psalmtitle:    Een psalm van Dauíd.
+psalmtitle:    Een psalm van Dauid.
 heading:       O Heer, wie zal verblijven in Uw tabernakel
 toon:          VIII.5
 alternatief:   V.2

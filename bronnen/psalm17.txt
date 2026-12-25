@@ -1,8 +1,7 @@
-# controle: c85bf8b07ccc69a5
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
-psalmtitle:    Ten einde toe; van de knecht van de Heer, Dauíd; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saóul, en hij zei:
+psalmtitle:    Ten einde toe; van de knecht van de Heer, Dauid; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saoul, en hij zei:
 heading:       Ik zal U liefhebben, o Heer, Mijn Kracht
 toon:          V.2
 alternatief:   I.2

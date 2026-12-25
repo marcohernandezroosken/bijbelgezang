@@ -1,15 +1,14 @@
-# controle: c4e88d62bc13dffd
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 22
 
 [1] Vandaar trok ik naar een andere plaats. Naar het westen wees hij mij een andere berg, groot en hoog, *met* harde rotsen.
 [2] Daarin *waren* vier holle plaatsen, diep en zeer glad. Drie ervan *waren* donker en één *was* licht, met midden daarin een waterbron. Ik zei: “Hoe glad en geheel diep zijn deze holten, en hoe donker om te zien!”
-[3] Toen antwoordde Rafaél, een van de heilige boodschappers die bij mij was: “*Dit zijn* de holle plaatsen, zodat de geesten van de zielen van de doden daarin worden verzameld. Juist daarvoor zijn ze bestemd: om hier alle zielen van de mensen te verzamelen.
+[3] Toen antwoordde Rafaël, een van de heilige boodschappers die bij mij was: “*Dit zijn* de holle plaatsen, zodat de geesten van de zielen van de doden daarin worden verzameld. Juist daarvoor zijn ze bestemd: om hier alle zielen van de mensen te verzamelen.
 [4] Deze plaatsen hebben zij gemaakt om hen vast te houden tot de dag van hun oordeel, tot de vaststelling en de vastgestelde tijd waarin het grote oordeel over hen zal plaatsvinden.”
 [5] Ik zag dode mensen die een verzoek deden. Zijn stem drong door tot de hemel en deed een verzoek.
-[6] Ik vroeg Rafaél, de boodschapper die bij mij was: “Van wie is deze geest die een verzoek doet, dat zijn stem zo doordringt en een verzoek doet tot aan de hemel?”
-[7] Hij antwoordde mij: “Dit is de geest die is uitgegaan uit Ábel, die Káïn, zijn broer, heeft vermoord. Ábel doet een verzoek over hem totdat *hij* zijn zaad van het oppervlak van het land vernietigt; en uit het zaad van de mensen is zijn zaad verdwenen.”
+[6] Ik vroeg Rafaël, de boodschapper die bij mij was: “Van wie is deze geest die een verzoek doet, dat zijn stem zo doordringt en een verzoek doet tot aan de hemel?”
+[7] Hij antwoordde mij: “Dit is de geest die is uitgegaan uit Abel, die Kaïn, zijn broer, heeft vermoord. Abel doet een verzoek over hem totdat *hij* zijn zaad van het oppervlak van het land vernietigt; en uit het zaad van de mensen is zijn zaad verdwenen.”
 [8] Toen vroeg ik over alle omringende holten: “Waarom zijn ze van elkaar gescheiden?”
 [9] Hij antwoordde mij: “Deze drie zijn gemaakt om de geesten van de doden te scheiden. En zo werd *een plaats* afgezonderd voor de geesten van de rechtvaardigen, waar de waterbron daarin licht is.
 [10] En zo werd *een plaats* geschapen voor de zondaars, wanneer zij sterven en in het land worden begraven, terwijl er tijdens hun leven geen oordeel over hen is gekomen.

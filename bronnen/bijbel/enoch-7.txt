@@ -1,6 +1,5 @@
-# controle: 160c7020ffce2b9c
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 7
 
 [1] Zij namen vrouwen voor zichzelf; ieder van hen koos vrouwen voor zichzelf. Zij begonnen bij hen naar binnen te gaan en zich aan hen te verontreinigen. Zij leerden hun tovermiddelen, bezweringen en het snijden van wortels, en wezen hun de kruiden aan.

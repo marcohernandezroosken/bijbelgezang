@@ -1,9 +1,9 @@
-# Iákobos
+# Jakobos
 
 ## 1
 bron: jacobus.tex
 
-[1] Iákobos, een slaaf van God en de Heer Iesóus de Gezalfde,
+[1] Jakobos, een slaaf van God en de Heer Jesous de Gezalfde,
 Aan de twaalf stammen in de verstrooiing:
 Gegroet!
 
@@ -20,7 +20,7 @@ En[^Of mogelijk *Dit weten u allen, mijn geliefde broers. Maar ...*] laat ieder 
 ## 2
 bron: jacobus.tex
 
-[1] Mijn broers, beoefen[^Let. *houd*] uw geloof in onze Heer Iesóus de Gezalfde van de glorie niet met aanzien des persoons. [2] Want als een man met een gouden ring uw vergadering[^Gr. *synagoge*] binnenkomt in sierlijke kleren, en er ook een arme binnenkomt in vuile kleren, [3] en u allen opkijken tegen degene die sierlijke kleren draagt en zeggen: “Gaat u maar hier zitten, op de mooie plaats,” en tegen de arme zeggen: “Gaat u maar daar staan,” of: “Gaat u maar zitten onder mijn voetrust,” [4] hebben u allen *dan* geen onderscheid onder uzelf gemaakt, en zijn u allen *dan geen* rechters geworden van kwade gedachten?
+[1] Mijn broers, beoefen[^Let. *houd*] uw geloof in onze Heer Jesous de Gezalfde van de glorie niet met aanzien des persoons. [2] Want als een man met een gouden ring uw vergadering[^Gr. *synagoge*] binnenkomt in sierlijke kleren, en er ook een arme binnenkomt in vuile kleren, [3] en u allen opkijken tegen degene die sierlijke kleren draagt en zeggen: “Gaat u maar hier zitten, op de mooie plaats,” en tegen de arme zeggen: “Gaat u maar daar staan,” of: “Gaat u maar zitten onder mijn voetrust,” [4] hebben u allen *dan* geen onderscheid onder uzelf gemaakt, en zijn u allen *dan geen* rechters geworden van kwade gedachten?
 
 [5] Luister, mijn geliefde broers! Heeft de Heer de armen van de wereld niet uitverkoren om rijk te zijn in geloof en erfgenamen van het koninkrijk dat Hij beloofd heeft aan wie Hem liefhebben? [6] Maar u allen hebben de arme onteerd! Onderdrukken de rijken u allen niet, en zijn zij het niet die *u allen* naar de rechtbank slepen? [7] Zijn zij het niet die de Goede Naam lasteren, waarnaar u allen vernoemd zijn?
 
@@ -30,9 +30,9 @@ bron: jacobus.tex
 
 [14] Wat is het nut, mijn broers, als iemand zegt dat hij geloof heeft, maar geen werken heeft? Kan dat geloof hem redden? [15] Als een broer of zus naakt is en gebrek heeft aan dagelijks eten, [16] en één van u zegt tegen hen: “Vertrek in vrede; word opgewarmd en verzadigd!” maar u allen geven hun niet de nodige dingen voor het lichaam, wat is *dan* het nut *daarvan*? [17] Zo is ook het geloof dood, als het geen werken heeft, op zichzelf staande.
 
-[18] Maar iemand zal zeggen: “U heeft geloof, en ik heb werken.”[^Mogelijk loopt dit citaat door tot het einde van het vers.] Toon mij uw geloof zonder werken! En ik zal u het geloof tonen door mijn werken. [19] U gelooft dat God één is? U doet wel; de daimonen[^Of *demonen*. Een woord uit de Griekse mythologie voor wijze *halfgoden*, maar in de LXX: *kwade geesten*] geloven het ook, en zij beven. [20] Wilt u weten, o nutteloos mens, dat geloof zonder werken dood is? [21] Is Abraä́m onze vader niet uit werken rechtvaardig verklaard toen hij Izaä́k, zijn zoon, aanbood op het altaar? [22] U ziet dus dat het geloof samenwerkte met zijn werken, en uit zijn werken is zijn geloof volmaakt, [23] en de Schrift werd vervuld, die zegt: “{Abraä́m geloofde God, en het werd hem tot rechtvaardigheid gerekend},” en hij werd een vriend van God genoemd.
+[18] Maar iemand zal zeggen: “U heeft geloof, en ik heb werken.”[^Mogelijk loopt dit citaat door tot het einde van het vers.] Toon mij uw geloof zonder werken! En ik zal u het geloof tonen door mijn werken. [19] U gelooft dat God één is? U doet wel; de daimonen[^Of *demonen*. Een woord uit de Griekse mythologie voor wijze *halfgoden*, maar in de LXX: *kwade geesten*] geloven het ook, en zij beven. [20] Wilt u weten, o nutteloos mens, dat geloof zonder werken dood is? [21] Is Abraäm onze vader niet uit werken rechtvaardig verklaard toen hij Izaäk, zijn zoon, aanbood op het altaar? [22] U ziet dus dat het geloof samenwerkte met zijn werken, en uit zijn werken is zijn geloof volmaakt, [23] en de Schrift werd vervuld, die zegt: “{Abraäm geloofde God, en het werd hem tot rechtvaardigheid gerekend},” en hij werd een vriend van God genoemd.
 
-[24] U allen zien dus dat de mens uit werken rechtvaardig verklaard wordt, en niet uit geloof alleen. [25] Zo is ook Raä́b, de hoer, uit werken rechtvaardig verklaard, toen zij de boodschappers ontving en via een andere weg wegstuurde. [26] Want zoals het lichaam zonder geest dood is, zo is ook het geloof zonder werken dood.
+[24] U allen zien dus dat de mens uit werken rechtvaardig verklaard wordt, en niet uit geloof alleen. [25] Zo is ook Raäb, de hoer, uit werken rechtvaardig verklaard, toen zij de boodschappers ontving en via een andere weg wegstuurde. [26] Want zoals het lichaam zonder geest dood is, zo is ook het geloof zonder werken dood.
 
 ## 3
 bron: jacobus.tex
@@ -41,7 +41,7 @@ bron: jacobus.tex
 
 [3] Als wij nu bitten in de mond van paarden leggen zodat zij ons gehoorzamen, sturen wij ook heel hun lichaam. [4] Zie, zelfs het schip, zo groot zijnde en gedreven door de wind, wordt door het allerkleinste roer gestuurd, waar de neiging van de stuurman ook heen wil. [5] Zo is ook de tong een klein lichaamsdeel, en roemt zij van grote dingen. Zie hoe klein een vuurtje zo groot een bos in de brand steekt!
 
-[6] Ja, de tong is een vuur; de wereld van onrechtvaardigheid. De tong zit tussen onze lichaamsdelen. Zij vervuilt heel het lichaam en zet de levensloop[^Letterlijk *het circuit van de geboorte*] in de brand, en wordt *zelf* in de brand gezet door Géënna[^Ofwel *de hel*].
+[6] Ja, de tong is een vuur; de wereld van onrechtvaardigheid. De tong zit tussen onze lichaamsdelen. Zij vervuilt heel het lichaam en zet de levensloop[^Letterlijk *het circuit van de geboorte*] in de brand, en wordt *zelf* in de brand gezet door Geënna[^Ofwel *de hel*].
 
 [7] Want elk soort beest en vogel, reptiel en zeedier wordt getemd en is getemd door de menselijke soort, [8] maar de tong kan geen mens temmen. *Het is* een onstabiel kwaad; vol van dodelijk gif. [9] Daarmee zegenen wij de Heer en Vader, en daarmee vervloeken wij de mens die naar het beeld van God ontstaan is. [10] Uit dezelfde mond komt zegen en vloek voort. Dit hoort, mijn broers, niet zo te gebeuren! [11] Een bron spuit toch niet uit dezelfde ader zowel zoet als bitter water? [12] Een vijgenboom kan toch, mijn broers, geen olijven voortbrengen, of een wijnstok vijgen – noch een zoute *waterbron* zoet water?
 

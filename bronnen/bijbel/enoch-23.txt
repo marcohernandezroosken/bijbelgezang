@@ -1,9 +1,8 @@
-# controle: 23445d4d1385de9c
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 23
 
 [1] Vandaar trok ik naar een andere plaats, naar het westen, bij de uiteinden van het land.
 [2] Ik zag vuur dat voortliep, niet rustte en zijn loop niet onderbrak. Overdag en ’s nachts ging het onafgebroken door.
 [3] Ik vroeg: “Wat is dit dat geen rust heeft?”
-[4] Toen antwoordde Ragouél, een van de heilige boodschappers die bij mij was: “Dit is de loop van het vuur. Het vuur in het westen jaagt alle lichten van de hemel voort.”
+[4] Toen antwoordde Ragouël, een van de heilige boodschappers die bij mij was: “Dit is de loop van het vuur. Het vuur in het westen jaagt alle lichten van de hemel voort.”

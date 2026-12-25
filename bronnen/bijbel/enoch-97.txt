@@ -1,6 +1,5 @@
-# controle: c53f5f5daf65fa0d
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 97
 
 [1] Rechtvaardigen, geloof dat de zondaars te schande zullen worden en zullen omkomen op de dag van de onrechtvaardigheid.[^Vers 1–5 ontbreken in het Grieks (het handschrift begint midden in vers 6). Ze staan hier als inleiding, vertaald uit de Ethiopische tekst via de Engelse vertaling van R.H. Charles (1917, publiek domein); dit is dus geen vertaling uit het Grieks.]

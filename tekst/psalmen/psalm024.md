@@ -4,7 +4,7 @@ alternatief: II.1
 pointering: palmer
 transpose: G
 
-> Een psalm van Dauíd.
+> Een psalm van Dauid.
 
 [1] [formule] Tot U, o Heer, hef Ik Mijn ziel op, Mijn God.
 

@@ -3,7 +3,7 @@ toon: III.5
 pointering: palmer
 transpose: G
 
-> Ten einde toe; een psalm van Dauíd.
+> Ten einde toe; een psalm van Dauid.
 
 [2] De hemelen vermelden de glorie van God;
     en de standvastigheid verkondigt het werk van Zijn handen.

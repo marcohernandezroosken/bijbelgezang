@@ -1,6 +1,5 @@
-# controle: 0170b2456b91ffca
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 99
 
 [1] Wee u allen, die daden van dwaling doen en met leugenachtige werken eer en glorie ontvangen. U allen zijn verloren; er is voor u allen geen redding ten goede.

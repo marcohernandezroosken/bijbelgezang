@@ -19,15 +19,36 @@ mijd: \b(ulieden|jullie|Jullie)\b => u allen
 kies: hoogten / hoogtes
 
 # --- namen (Griekse vorm)
-mijd: \bDavid\b => Dauíd
-mijd: \bSaül\b => Saóul
-mijd: \bAbraham\b => Abraä́m
-mijd: \bIzaäk\b => Izaä́k
-mijd: \bJakob\b => Iakób
-mijd: \bJezus\b => Iesóus
-mijd: \b(Mozes|Moÿzes)\b => Moüsés
-mijd: \bMaria\b => Mariám
-mijd: \bJozef\w* => Ioséf
+mijd: \bDavid\b => Dauid
+mijd: \bSaül\b => Saoul
+mijd: \bAbraham\b => Abraäm
+mijd: \bJezus\b => Jesous
+mijd: \b(Mozes|Moÿzes)\b => Moüses
+mijd: \bMaria\b => Mariam
+# spelling met klemtoonteken (tot 25 dec. 2026)
+mijd: \bAbessalóm\b => Abessalom
+mijd: \bAbraä́m\b => Abraäm
+mijd: \bAllelóuia\b => Allelouja
+mijd: \bChanaä́n\b => Chanaän
+mijd: \bChoúsi\b => Chousi
+mijd: \bDauíd\b => Dauid
+mijd: \bGéënna\b => Geënna
+mijd: \bIakób\b => Jakob
+mijd: \bIákobos\b => Jakobos
+mijd: \bIemení\b => Jemeni
+mijd: \bIesóus\b => Jesous
+mijd: \bIoséf\b => Josef
+mijd: \bIoánnes\b => Joannes
+mijd: \bIzaä́k\b => Izaäk
+mijd: \bLóukas\b => Loukas
+mijd: \bMariám\b => Mariam
+mijd: \bMatthaíos\b => Matthaios
+mijd: \bMoüsés\b => Moüses
+mijd: \bRaä́b\b => Raäb
+mijd: \bSaóul\b => Saoul
+mijd: \bSumeón\b => Sumeon
+mijd: \bZacharías\b => Zacharias
+mijd: \bJozef\w* => Josef
 
 # --- vaste weergaven van Griekse woorden
 mijd: \b[Bb]eschermer\w* => Verdediger | ὑπερασπιστής

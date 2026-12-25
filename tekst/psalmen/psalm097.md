@@ -4,7 +4,7 @@ alternatief: I.4
 pointering: palmer
 transpose: G
 
-> Een psalm van Dauíd.
+> Een psalm van Dauid.
 
 [1] Zing een nieuw lied voor de Heer,
     want de Heer heeft wonderen verricht.
@@ -14,7 +14,7 @@ transpose: G
 [2] De Heer heeft Zijn redding bekend gemaakt;
     tegenover de natiën heeft Hij Zijn rechtvaardigheid geopenbaard.
 
-[3] Hij heeft Zijn genade aan Iakób gedacht en Zijn waarheid aan het huis van Israël;
+[3] Hij heeft Zijn genade aan Jakob gedacht en Zijn waarheid aan het huis van Israël;
     alle einden van het land hebben de redding van onze God gezien.
 
 [4] Jubel voor God, heel het land;

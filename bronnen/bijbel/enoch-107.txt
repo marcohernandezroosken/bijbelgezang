@@ -1,8 +1,7 @@
-# controle: 867b061a83bad8e6
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 107
 
 [1] Toen aanschouwde ik wat geschreven stond ⟦op die tafelen⟧, dat de ene generatie er⟦ger zal zijn⟧ dan de andere. En ik zag dit totdat een generatie van rechtvaardigheid ⟦opstaat⟧. En het kwaad zal vergaan en de zonde zal weggaan van het land, en de goede dingen zullen op het land komen, over hen.
-[2] En nu, loop weg, kind, en geef Lámech, uw zoon, te kennen dat dit kind dat geboren is naar recht zijn kind is en niet bedrieglijk.
-[3] En toen Mathousálek de woorden van Enóch, zijn vader, hoorde, want hij had hem *dit* op verborgen wijze geopenbaard, en zijn naam werd Nóë genoemd, die het land vrolijk maakt na de ondergang.
+[2] En nu, loop weg, kind, en geef Lamech, uw zoon, te kennen dat dit kind dat geboren is naar recht zijn kind is en niet bedrieglijk.
+[3] En toen Mathousalek de woorden van Enoch, zijn vader, hoorde, want hij had hem *dit* op verborgen wijze geopenbaard, en zijn naam werd Noë genoemd, die het land vrolijk maakt na de ondergang.

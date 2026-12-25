@@ -3,7 +3,7 @@ toon: III.1
 pointering: palmer
 transpose: G
 
-> Ten einde toe; een psalm van Dauíd.
+> Ten einde toe; een psalm van Dauid.
 
 [1] Op de Heer heb Ik Mijn vertrouwen gesteld,
     hoe zullen u allen tot Mijn ziel zeggen: † “Vlucht naar de bergen als een musje”?

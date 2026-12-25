@@ -1,8 +1,7 @@
-# controle: a6300f79c70eac41
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
-psalmtitle:    Allelóuia.
+psalmtitle:    Allelouja.
 heading:       Gelukzalig zijn de onbevlekten van weg
 toon:          III.5
 pointering:    palmer

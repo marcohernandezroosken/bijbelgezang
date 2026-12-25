@@ -4,7 +4,7 @@ alternatief: III.5
 pointering: palmer
 transpose: G
 
-> Een gebed van Dauíd.
+> Een gebed van Dauid.
 
 [1] Luister, o Heer, naar Mijn rechtvaardigheid;
     let op Mijn smeekbede.

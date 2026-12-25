@@ -4,7 +4,7 @@ pointering: palmer
 alternatief: VII.1
 transpose: G
 
-> Ten einde toe; over de achtste dag; een psalm van Dauíd.
+> Ten einde toe; over de achtste dag; een psalm van Dauid.
 
 [2] Red Mij, o Heer, want de vrome is vergaan;
     want waarheden zijn zeldzaam geworden onder de zonen van de mensen.

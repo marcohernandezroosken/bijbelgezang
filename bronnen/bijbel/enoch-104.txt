@@ -1,6 +1,5 @@
-# controle: 0833a8aa45b41d2e
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 104
 
 [1] Ik zweer u allen dat de boodschappers in de hemel ⟦u⟧ ten goede in gedachtenis brengen voor het aangezicht van de glorie van de Grote.

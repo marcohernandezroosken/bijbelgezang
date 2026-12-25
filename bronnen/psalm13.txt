@@ -1,8 +1,7 @@
-# controle: e33f099fc210fb33
 # GEGENEREERD uit tekst/psalmen/psalm013.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm013.md, niet dit bestand
 label:         Psalm
 chapter:       13 (14)
-psalmtitle:    Ten einde toe; een psalm van Dauíd.
+psalmtitle:    Ten einde toe; een psalm van Dauid.
 heading:       De dwaas heeft in zijn hart gezegd
 toon:          IV.6
 pointering:    palmer
@@ -39,7 +38,7 @@ transpose:     G
    omdat de Heer zijn hoop |is.
 
 7. Wie zal Israël redding |schen|ken |van|uit =Si=on?
-   Wanneer de Heer de schaamte van Zijn volk omkeert, zal Iakób zich verheugen en zal Israël vrolijk |zijn.
+   Wanneer de Heer de schaamte van Zijn volk omkeert, zal Jakob zich verheugen en zal Israël vrolijk |zijn.
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam
    zij de zegen en de |eer

@@ -1,7 +1,7 @@
 """De LaTeX-bron (latex/boeken/) lezen en omzetten naar de bronnen van de site.
 
 Opmaak van de bron (zie latex/LEESMIJ.md):
-  \\boek{Iákobos}            een bijbelboek (een bestand per boek; psalmen: latex/boeken/psalmen/)
+  \\boek{Jakobos}            een bijbelboek (een bestand per boek; psalmen: latex/boeken/psalmen/)
   \\hoofdstuk{1}             een hoofdstuk; tekst erna = gewone bijbeltekst
   \\psalm{11 (12)}{kop}      een psalm (LXX-nummer, MT tussen haakjes) met de beginwoorden als kop
   \\begin{ode}{slug}{naam}{plaats} ... \\end{ode}   een gezongen ode op zijn bijbelplaats

@@ -23,12 +23,12 @@ Alles buiten `tekst/` wordt gemaakt; bewerk `latex/boeken/` of `bronnen/` dus ni
 ## Bijbelboek
 
 ```
-# Iákobos
+# Jakobos
 
 ## 1
 bron: jacobus.tex
 
-[1] Iákobos, een slaaf van God en de Heer Iesóus de Gezalfde,
+[1] Jakobos, een slaaf van God en de Heer Jesous de Gezalfde,
 Aan de twaalf stammen in de verstrooiing:
 Gegroet!
 
@@ -37,7 +37,7 @@ Gegroet!
 
 | Wat | Schrijf |
 | --- | --- |
-| boek / hoofdstuk | `# Iákobos` / `## 2` |
+| boek / hoofdstuk | `# Jakobos` / `## 2` |
 | versnummer | `[12]`, ook midden in een regel |
 | nieuwe alinea | lege regel |
 | nieuwe regel (poëzie) | gewoon een nieuwe regel |
@@ -56,7 +56,7 @@ alternatief: VI
 pointering: palmer
 transpose: G
 
-> Een psalm van Dauíd, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalóm.
+> Een psalm van Dauid, toen hij wegvluchtte van het aangezicht van zijn zoon Abessalom.
 
 [2] O Heer, waarom zijn zij vermenigvuldigd die Mij verdrukken?
     Velen staan tegen Mij op.
@@ -91,10 +91,10 @@ Een gezongen ode staat in het boek, onder zijn hoofdstuk:
 ```
 ## 1
 
-### ode-mariam | Ode van Mariám | Lóukas 1:46–55
+### ode-mariam | Ode van Mariam | Loukas 1:46–55
 toon: VIII.1
 
-> En Mariám zei:
+> En Mariam zei:
 
 [46] [formule] “Mijn ziel maakt de Heer groot,
 ...

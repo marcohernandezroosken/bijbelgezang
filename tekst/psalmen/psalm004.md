@@ -3,7 +3,7 @@ toon: VIII.1
 pointering: palmer
 transpose: G
 
-> Ten einde toe; een ode van Dauíd onder de psalmen.
+> Ten einde toe; een ode van Dauid onder de psalmen.
 
 [2] Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid naar Mij.
     In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister naar Mijn gebed.

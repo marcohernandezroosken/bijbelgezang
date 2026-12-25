@@ -2,7 +2,7 @@
 # Niet gegenereerd; wordt niet bijgewerkt als de tekst in tekst/ verandert.
 label:         Psalm
 chapter:       11 (12)
-psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.
+psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauid.
 heading:       Red Mij, o Heer
 toon:          I.2
 alternatief:   VII.1

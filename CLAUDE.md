@@ -58,15 +58,15 @@ notenbalk/psalm<N>.svg  de OSMD-notenbalk van de website, uitgelezen door tools/
 `docs/bijbel/<slug>-<hoofdstuk>.html` plus `docs/bijbel/index.html`: een browser per boek met alle
 hoofdstuknummers (beschikbare rood en klikbaar, de rest grijs), zoekveld op boeknaam, per hoofdstuk
 vorige/volgende, een hoofdstukstrook, voetnoten onderaan. Boeken en aantallen hoofdstukken: `BOOKS` in
-bijbel.py (Griekse boeknamen Matthaíos, Márkos, Lóukas, Ioánnes, Iákobos, Pétros, Ióudas, Timótheos, Títos, Filémon, keuze Marco 7 dec.; slugs/URL's ongewijzigd; oude namen werken via `ALIAS` en in het zoekveld; Korintiërs enz. blijven) (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronregel = weergaveregel,
+bijbel.py (Griekse boeknamen Matthaios, Markos, Loukas, Joannes, Jakobos, Petros, Joudas, Timotheos, Titos, Filemon, keuze Marco 7 dec.; slugs/URL's ongewijzigd; oude namen werken via `ALIAS` en in het zoekveld; Korintiërs enz. blijven) (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronregel = weergaveregel,
 lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` OT-citaat (kleinkapitaal),
 `[^..]` voetnoot, `[@..]` verwijzing. Dit formaat wordt nu gegenereerd uit latex/boeken/ (tools/latex2bron.py);
-het oude tools/tex2bijbel.py (vervangt 'ulieden'/'jullie' door 'u allen', Heere door Heer, Jezus door Iesóus) is verouderd.
+het oude tools/tex2bijbel.py (vervangt 'ulieden'/'jullie' door 'u allen', Heere door Heer, Jezus door Jesous) is verouderd.
 Liturgie-fragmenten (Matt 6, Joh 6, 1 Kor 11, Num 6) staan er als losse hoofdstukken; Ps 116 (117) is een gezongen psalm
 (V.1, uit de liturgie). Alle gezongen psalmen staan ook als leestekst in de browser (`from_psalter`).
 De oden/cantica (`ODES` in build.py) staan ook op hun bijbelplaats (`from_ode`, plaats uit `heading:`,
 bv. Lukas 1:46–55 -> Lucas 1); meerdere bronnen voor één hoofdstuk worden samengevoegd (`merge`, Lucas 1 =
-Mariám + Zacharías), met per stuk een link "Zing mee: <naam>". **Eén bron per tekst:** hetzelfde vers in
+Mariam + Zacharias), met per stuk een link "Zing mee: <naam>". **Eén bron per tekst:** hetzelfde vers in
 twee bronnen geeft een bouwfout. De vertaling pas je aan in **tekst/** (Marco 9 dec.: eenvoudige tekst is leidend); `latex/boeken/`, `bronnen/*.txt` en
 `bronnen/bijbel/*.txt` zijn gegenereerd door tools/latex2bron.py (niet met de hand bewerken; het script
 stopt als een bron na het genereren veranderd is). Kop-gegevens van een psalm/ode (toon, alternatief,
@@ -145,21 +145,21 @@ Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze; psalm 118 (uit
 `latex/psalm17-118.tex`, v. 1–24, letterkoppen als rubriek `~ 2 Beth`; `~` vóór vers 1 = `lead_rubrics`)
 heeft voorlopig Palmers keuze III.5 (TONEN[118] in tex2bron; de afdelingen hebben bij Palmer eigen, onleesbare suggesties);
 psalm 39 heeft toon VI (Palmer, opgegeven door Marco 6 dec.). Oden (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
-Zacharías II.1, Sumeón III.1, Zaligsprekingen I.1; 'Filippenzen-hymne' VII.1 en 'Kolossenzen-hymne'
+Zacharias II.1, Sumeon III.1, Zaligsprekingen I.1; 'Filippenzen-hymne' VII.1 en 'Kolossenzen-hymne'
 VIII.1 (keuze Marco 6 dec. uit voorstellen; tonen nooit zelf doorvoeren, eerst voorstellen)
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
 Wijzigt het aantal noten van een modus, dan moet de pointering mee (aantal `|`).
-**II.1-nl** (Marco 9 dec., POINTERING.md § 10): Nederlandse klemtoon in het slot van II.1 (bij G: F accent, D verplicht, E mag weg; eindklemtoon krijgt de E); standaard bij psalm 6, 24 en Zacharías psalmgewijs. III/VII-nl en de Byzantijnse tonen zijn teruggedraaid (branch `natuurlijke-klemtoon`). Psalm 12 (met de hand) en de plechtige vorm blijven Palmer.
+**II.1-nl** (Marco 9 dec., POINTERING.md § 10): Nederlandse klemtoon in het slot van II.1 (bij G: F accent, D verplicht, E mag weg; eindklemtoon krijgt de E); standaard bij psalm 6, 24 en Zacharias psalmgewijs. III/VII-nl en de Byzantijnse tonen zijn teruggedraaid (branch `natuurlijke-klemtoon`). Psalm 12 (met de hand) en de plechtige vorm blijven Palmer.
 **`-nk`** (Marco 10 dec., POINTERING.md § 11): proef met het accent op de stijgende noten (`stijgend` in psalmpoint.py, `plaats_nk` in tools/palmer.py); build.py zet bij elke psalm/ode met `toon:` automatisch een extra devmodus-keuze `Toon <toon>-nk` (`psalm<N>-<toon>-nk.html`); herhaalde noten (`=`) zijn daar wit. Standaardpagina's en bronnen ongewijzigd.
 **Pointering: zie `POINTERING.md`** (Palmers regels in onze notatie, werkwijze per halfregel, controle). Grenzen (6 dec.): kort woordje op het accent mag, hooguit één extra lettergreep per noot (POINTERING.md § 4.4). Alle bronnen behalve
-Mariám/Zacharías (met de hand) zijn gezet met `tools/palmer.py`; psalm 11–14 sinds 13 dec. ook (Marco), zijn oude eigen pointering staat in `bronnen/eigen/psalm<N>.txt` en wordt door build.py (`melodieen`) een devmodus-keuze "Eigen (<toon>)" op `psalm<N>-eigen.html` (niet gegenereerd, volgt tekstwijzigingen niet)
+Mariam/Zacharias (met de hand) zijn gezet met `tools/palmer.py`; psalm 11–14 sinds 13 dec. ook (Marco), zijn oude eigen pointering staat in `bronnen/eigen/psalm<N>.txt` en wordt door build.py (`melodieen`) een devmodus-keuze "Eigen (<toon>)" op `psalm<N>-eigen.html` (niet gegenereerd, volgt tekstwijzigingen niet)
 (`pointering: palmer` in de kop; klemtoon-uitzonderingen in `tools/klemtoon.txt`, hoofdletters = klemtoon). **Eigen `|` in tekst/** (Marco 12 dec., POINTERING.md § 12): één `|` in een halfregel = daar begint de formule (ook midden in een woord); vanaf daar één noot per lettergreep (13 dec.: te kort = laatste noten weg, te lang = laatste noot herhaald, `vast_begin`); losse `+` in tekst/ = `†`; **Standaard sinds 13 dec.: de VERSIMPELDE pointering** (POINTERING.md § 14, `begin_versimpeld`): één noot per lettergreep, alleen de eerste noot is accent (13 dec. avond), voorkeur: precies > 1 erbij > 1 weg > 2 erbij; 18 dec. (Marco): formules > 2 noten liever 2 erbij (2,0) dan 1 weg (2,6), lidwoord e.d. op de eerste noot 1,5 (18 dec. avond; was 2,8); korte formules (1-2 noten) vaker 1 weg naar de laatste klemtoon (0,4) (POINTERING.md § 14); geen herhaalde noot binnen een melisme (Marco 20 dec.: III.5 (B-A-A) -> (B-A), ook I.8 en IV.2; `zonder_herhaling`/`versimpel_melismen` in psalmpoint.py, bij het renderen van de versimpelde pagina's; modi.txt en Palmers pagina's ongewijzigd); geen vet (site en PDF), accentstreepje alleen op de eerste noot; Palmers pointering staat in `bronnen/palmer/` en op `<naam>-palmer.html`, te kiezen in het instellingenmenu ("Pointing", zo heet het in de site, `bg_pointering`, `pt_head`/`pt_menu` in psalmpoint.py); in de notenbalk bovenaan: herhaalbare noten als open halve noot, weglaatbare tussen haakjes, per pointing (`stijl_marks`, POINTERING.md § 14); regels zonder `|` gaan automatisch. Psalm 1 en 11 hadden Marco's eigen `|`; sinds 13 dec. (avond) ook automatisch, zijn versies staan in `archief/eigen-pointing/` (niet gebouwd). Daarnaast
 `tools/controleer_pointering.py` (meldt accent op zwakke woordjes en `=` waar Palmers open noot op de volgende noot ligt).
-Máriam (Magnificat) en Zacharías (Benedictus) hebben `plechtig: ja`: intonatie en mediatie uit `II-plechtig` /
+Máriam (Magnificat) en Zacharias (Benedictus) hebben `plechtig: ja`: intonatie en mediatie uit `II-plechtig` /
 `VIII-plechtig` in modi.txt (Palmer p. 276–278; het woord 'plechtig' staat niet op de pagina), intonatie in elk vers (begin van elke mediatie-halfregel); `fit_intro`
 neemt de hele intonatie, of de eerste twee noten op één lettergreep als er één te weinig is, of laat hem weg.
 `/` splitst alleen een woord (geen noot); in die odes zijn alle `|` na de intonatie formulenoten (`strict`).
-`psalmgewijs: standaard` (Máriam, Zacharías; Marco 8 dec.): de standaardpagina is psalmgewijs (dezelfde toon zonder `plechtig`, gepointeerd met tools/palmer.py), de plechtige vorm staat op `<ode>-plechtig.html` (knop Psalmgewijs | Plechtig). `psalmgewijs: ja` = plechtig blijft standaard, psalmgewijs als tweede knop.
+`psalmgewijs: standaard` (Máriam, Zacharias; Marco 8 dec.): de standaardpagina is psalmgewijs (dezelfde toon zonder `plechtig`, gepointeerd met tools/palmer.py), de plechtige vorm staat op `<ode>-plechtig.html` (knop Psalmgewijs | Plechtig). `psalmgewijs: ja` = plechtig blijft standaard, psalmgewijs als tweede knop.
 Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog onbekend.
 
 ## Belangrijke ontwerpkeuzes (niet terugdraaien zonder reden)
@@ -275,14 +275,14 @@ Teksten per vers uitgelijnd (rij per vers, `.vr` met cellen `.c.g/.c.e/.c.n`):
 - Engels (Marco 15 dec.): `bronnen/engels/lxx/*.txt` = Brentons Engelse vertaling (zelfde uitgave, dus dezelfde versnummers;
   onderverzen als Esther 1:1b gesplitst; de regel '<Boek> < h > ... Public Domain' achter het laatste vers eruit; geen Engels voor 3–4 Makk), `bronnen/engels/nt/*.txt` = KJV; eenmalig met
   `tools/engels_bron.py` uit github ctatum20/brenton-septuagint-data en aruljohn/Bible-kjv.
-- **Enóch** (Marco 16 dec.): de Griekse delen van 1 Enóch, achteraan bij de profeten (Marco 16 dec.; laatste in `LXX` in
+- **Enoch** (Marco 16 dec.): de Griekse delen van 1 Enoch, achteraan bij de profeten (Marco 16 dec.; laatste in `LXX` in
   lezer.py, eigen bronregel via `BRON['overig']`). Grieks: `bronnen/grieks/lxx/enoch.txt` uit de Online Critical Pseudepigrapha (CC BY 4.0; Akhmim 1–32,
   Syncellus 6:6, Vat. gr. 1809 89:42–49, Chester Beatty–Michigan 97–107, P.Oxy. 2069-snippers weggelaten op verzoek van Marco), eenmalig uit
   verzen-parallel.json van Marco's pakket; editietekens ([ ], { }, . . .) bewust laten staan. Nederlands: `tekst/enoch.md`
   (⟦…⟧ = vertaalde editieaanvulling, […] = gat). Het Nederlands is een AI-vertaling (Marco 16 dec.: zo aangeven; hij vertaalt
-  Enóch zelf als eerste na de psalmen): `AI_BOEKEN`/`AI_LET`/`AI_BRON` in lezer.py geven een melding boven de tekst, een
+  Enoch zelf als eerste na de psalmen): `AI_BOEKEN`/`AI_LET`/`AI_BRON` in lezer.py geven een melding boven de tekst, een
   badge "AI-vertaling" in de index (zonder "x van y vertaald") en een eigen bronregel.
-  97:1–5 (Marco 16 dec.): inleiding vóór de Brief, alleen Nederlands, vertaald uit Charles' Engels (Ethiopisch), met voetnoot. Alleen hoofdstukken met Grieks; in bijbel.py als ("Enóch", "enoch", 107).
+  97:1–5 (Marco 16 dec.): inleiding vóór de Brief, alleen Nederlands, vertaald uit Charles' Engels (Ethiopisch), met voetnoot. Alleen hoofdstukken met Grieks; in bijbel.py als ("Enoch", "enoch", 107).
   Engels (Marco 16 dec.): `bronnen/engels/lxx/enoch.txt`, AI-werkvertaling uit het Grieks die Marco aanleverde (gemaakt op basis van
   projectmap henoch/enoch-vertaling-feedback.md), 97:1–5 naar Charles; met opmaak (*cursief*, [^voetnoot], ⟦…⟧), daarom via
   `OPMAAK_EN` in lezer.py door inline_nl. Ethiopische aanvullingen via Charles uit het pakket zijn niet opgenomen.
@@ -335,11 +335,11 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   parallel; EN: Engels + Grieks parallel); zonder Nederlands in een hoofdstuk eerst Engels. NL-index: zonder vertaling grijs
   (`.zonder`), schakelaar "Alleen hoofdstukken met Nederlandse vertaling" standaard aan (`bg_vb_alleen`). Concordantiewoorden
   alleen aangewezen met de schakelaar in de instellingen (`bg_vb_cw`, `html.cw-aan`).
-- Boeknamen die persoonsnamen zijn: Griekse transliteratie (`NAAM` in lezer.py: Ioudíth, Tobít, Iób, Esaḯas, ...).
+- Boeknamen die persoonsnamen zijn: Griekse transliteratie (`NAAM` in lezer.py: Joudith, Tobit, Job, Esajas, ...).
 
 ## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026)
 - `tools/jaarplan.py` = het plan (Marco's chronologische volgorde, met de aanpassingen uit het Claude-document "Jaarplan lezen en
-  zingen (voorstel)"): OT (LXX, orthodoxe canon zonder 4 Makk, met Enóch vooraan) 1x, NT 2x (dag 1–183, 184–365), hele hoofdstukken
+  zingen (voorstel)"): OT (LXX, orthodoxe canon zonder 4 Makk, met Enoch vooraan) 1x, NT 2x (dag 1–183, 184–365), hele hoofdstukken
   verdeeld op Griekse woorden. Zingen: 's ochtends een NT-canticle (cyclus `CYCLUS` in tools/cantica.py), 's avonds een psalm of een
   OT-canticle; alle psalmen (118 in 11 delen; 9, 17, 68, 77, 88, 105 in 2) en alle 31 OT-canticles 2x per jaar (canticle op de leesdag
   en 182 dagen later), waar nodig twee korte naburige psalmen op één dag. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
@@ -379,8 +379,8 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
    bevestigd).
 3. **Hymnes en oden**: 7 stuks in bijbelse volgorde (`ODES` in `build.py`). Zaligsprekingen,
    Filippenzen en Kolossenzen hebben een pagina (recto tono; de gebruiker geeft de toon later;
-   in de LaTeX staan transpositie-hints `| -7` / `| -5`). Moüsés, Máriam, Zacharías, Sumeón
-   (Máriam, Zacharías, Sumeón inmiddels ook toegevoegd, recto tono; Moüsés heeft nog geen bron).
+   in de LaTeX staan transpositie-hints `| -7` / `| -5`). Moüses, Máriam, Zacharias, Sumeon
+   (Máriam, Zacharias, Sumeon inmiddels ook toegevoegd, recto tono; Moüses heeft nog geen bron).
 
 ## Werkwijze / verificatie
 - Na wijzigingen: `python3 build.py`, visueel controleren met het voorgeïnstalleerde
@@ -392,9 +392,13 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - **Bron- en licentieregels altijd onderaan** (Marco 19 dec.): in de lezer via `page(..., onder=...)` vlak boven de footer, onder de vorige/volgende-knoppen.
 - **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam, anders de eerste deelzin van de tekst (geen bedachte namen).
 
-## Testversies met andere naamgeving (Marco 24-25 dec. 2026)
-`docs/versie-a/` (Latijns-Nederlands), `docs/versie-b/` (idem, maar -us wordt -os), `docs/versie-c/` (Byzantijns/modern: Iisous,
-Pavlos, Mattheos) en `docs/versie-d/` (huidige namen zonder accenten): momentopnamen van de Nederlandse site, gemaakt met
-`python3 tools/naamgeving.py a b c d` uit de lijst `tools/naamgeving/namen.txt` (D automatisch). tekst/ en de gewone site houden
-de Griekse transliteratie tot Marco kiest. build.py ververst de testversies niet. De mappen zijn samen ±450 MB (Pages: max. 1 GB):
-na de keuze verwijderen.
+## Naamgeving (Marco 25 dec. 2026: versie D gekozen)
+Alle namen op de site (NL en EN), in tekst/ en in de code: de Griekse transliteratie ZONDER klemtoonteken. Regels:
+- trema waar een e na een klinker een lettergreep opent (Daniël, Joël, Oseë, Neëmias) en waar het al stond (Abraäm, Moüses);
+- een i die vóór een klinker een lettergreep opent wordt j (Jesous, Jakob, Joannes, Esajas, Allelouja), niet vóór een
+  medeklinker (Izaäk) en niet na een medeklinker (Zacharias, Mariam).
+Lettergrepen en klemtoon van de namen staan in `tools/klemtoon.txt` (nieuwe naam: daar toevoegen). De oude spelling met accent
+wordt door de taalcontrole gemeld (`regels.txt`); boekkoppen met de oude naam werken nog (`ALIAS` in bijbel.py). URL's ongewijzigd.
+Testversies `docs/versie-a/` (Latijns-Nederlands), `-b/` (-os), `-c/` (Byzantijns), `-d/` (= de gekozen vorm): momentopnamen, niet
+ververst door build.py, samen ±450 MB (Pages: max. 1 GB). Gemaakt met `tools/naamgeving.py` uit de oude namen: dat script werkt
+alleen op de repo van vóór de omzetting (commit e20d3045). Mogen weg zodra Marco dat goedvindt.

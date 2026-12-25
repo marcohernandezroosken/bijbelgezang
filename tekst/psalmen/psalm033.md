@@ -4,7 +4,7 @@ alternatief: VIII.1
 pointering: palmer
 transpose: G
 
-> Een psalm van Dauíd, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
+> Een psalm van Dauid, toen hij zijn aangezicht veranderd had voor Abimelech; en hij liet hem gaan, en hij ging weg.
 
 [2] Ik zal de Heer altijd zegenen;
     Zijn lof zal voortdurend in Mijn mond zijn.

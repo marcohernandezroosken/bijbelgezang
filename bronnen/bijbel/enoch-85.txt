@@ -1,6 +1,5 @@
-# controle: e7c6c70dd9840594
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 85
 
 [10] […] en […] de andere […]

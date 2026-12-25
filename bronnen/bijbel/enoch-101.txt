@@ -1,6 +1,5 @@
-# controle: ee4c8590f74c6314
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 101
 
 [1] Neem dan de werken van de Allerhoogste waar, zonen van de mensen, en vrees het kwade voor Zijn aangezicht te doen.

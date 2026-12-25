@@ -1,6 +1,5 @@
-# controle: 5b5df052d15c6efa
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 2
 
 [1] Let op alle werken in de hemel: hoe zij hun wegen niet hebben veranderd. Let op de lichten in de hemel: hoe alles opkomt en ondergaat, elk op de vastgestelde tijd op zijn plaats gesteld. Op hun feesttijden verschijnen ze en ze overtreden hun eigen orde niet.

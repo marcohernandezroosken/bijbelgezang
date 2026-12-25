@@ -3,7 +3,7 @@ toon: III.5
 pointering: palmer
 transpose: G
 
-> Allelóuia.
+> Allelouja.
 
 ~ 1 Alf
 [1] Gelukzalig zijn de onbevlekten van weg,

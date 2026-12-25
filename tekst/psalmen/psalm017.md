@@ -4,7 +4,7 @@ alternatief: I.2
 pointering: palmer
 transpose: G
 
-> Ten einde toe; van de knecht van de Heer, Dauíd; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saóul, en hij zei:
+> Ten einde toe; van de knecht van de Heer, Dauid; hetgene wat hij sprak tot de Heer; de woorden van deze ode, op de dag waarop de Heer hem verloste uit de hand van al zijn vijanden en van Saoul, en hij zei:
 
 [2] [formule] Ik zal U liefhebben, o Heer, Mijn Kracht!
 
@@ -168,7 +168,7 @@ transpose: G
     en voor Uw Naam psalmzingen:
 
 [51] *Hij, Die* de reddingen van Zijn Koning groot maakt, +
-    en genade toont aan Zijn gezalfde, Dauíd,
+    en genade toont aan Zijn gezalfde, Dauid,
     en aan zijn Zaad tot in eeuwigheid.
 
 [doxologie]

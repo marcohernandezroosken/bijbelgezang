@@ -1,6 +1,5 @@
-# controle: 72710f1373c5bec9
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 14
 
 [1] Boek van woorden van rechtvaardigheid en van terechtwijzing van de Wachters van oudsher, naar het gebod van de grote Heilige in dit visioen.
@@ -26,5 +25,5 @@ hoofdstuk: 14
 [21] En geen boodschapper kon dit huis binnengaan en Zijn aangezicht zien, vanwege de eer en de glorie. En geen vlees kon van Hem
 [22] het rondom vlammende vuur zien. En groot vuur stond naast Hem en niemand komt dicht bij Hem. Rondom staan tienduizenden maal tienduizenden voor Zijn aangezicht, en ieder woord van Hem is een daad.
 [23] En de heiligen onder de boodschappers die dicht bij Hem komen, gaan ’s nachts niet weg en wijken niet van Hem.
-[24] En ik had tot dan toe op mijn aangezicht gelegen en gebeefd. En de Heer riep mij met Zijn mond en zei tegen mij: “Kom hierheen, Enóch, en hoor Mijn woord.”
+[24] En ik had tot dan toe op mijn aangezicht gelegen en gebeefd. En de Heer riep mij met Zijn mond en zei tegen mij: “Kom hierheen, Enoch, en hoor Mijn woord.”
 [25] En een van de heiligen kwam naar mij toe, richtte mij op, deed mij staan en bracht mij tot aan de deur. Ik boog echter mijn aangezicht neer.

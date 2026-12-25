@@ -1,8 +1,7 @@
-# controle: ffa5090d31085e17
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 28
 
-[1] Vandaar ging ik naar het midden van Mandobará. Ik zag dat het verlaten was, en dat het alleen
+[1] Vandaar ging ik naar het midden van Mandobara. Ik zag dat het verlaten was, en dat het alleen
 [2] vol bomen *was*, en *ik zag* water dat, zonder regen, van bovenaf van de zaden werd aangevoerd.
 [3] Als een rijkgevulde waterleiding voert het, naar het noorden toe, ten westen, van alle kanten water en dauw aan.
