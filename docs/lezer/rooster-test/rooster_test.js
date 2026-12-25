@@ -1,16 +1,16 @@
 /* rooster_test.js — testversie van het nieuwe leesrooster (Marco 25 dec. 2026); gegevens en pagina's: tools/rooster_test.py.
- * Het kaartje heeft de vorm van het gewone kaartje Vandaag (tools/vandaag.js, vorm 1: dezelfde CSS), met de vakken Zingen, Lezen
- * en Psalm van de week in plaats van ochtend en avond.
+ * Het kaartje heeft de vorm van het gewone kaartje Vandaag (tools/vandaag.js, vorm 1: dezelfde CSS), met de vakken Psalm van de week,
+ * Zingen en Lezen in plaats van ochtend en avond.
  * index.html = kaartje + overzicht; dag.html?n=<dag>&j=<jaar> = de hele lezing onder elkaar. Dit script staat vóór lezer.js, dat
  * daarna de hoofdstukken uit data-chs ophaalt. */
 (function () {
   'use strict';
   var me = document.currentScript, ROOT = me.dataset.root, EN = me.dataset.site === 'en', D = window.BG_ROOSTER, N = D.dagen.length;
   var T = EN ? { today: 'Today', yest: 'Yesterday', tom: 'Tomorrow', prev: 'Previous day', next: 'Next day', plan: 'Bible in a year', day: 'day',
-    week: 'Psalm of the week', mem: 'memorise', sing: 'Sing', read: 'Read', all: 'Read everything in one go', alt: 'or open each part above on its own',
+    week: 'Psalm of the week', sing: 'Sing', read: 'Read', all: 'Read everything in one go', alt: 'or open each part above on its own',
     begin: 'The schedule starts on {d}. This is the first day.', weer: 'second time', days: 'days', one: 'day', rooster: 'Schedule', en: 'English', bible: 'en/bible/', ps: 'en/psalms/psalm' }
     : { today: 'Vandaag', yest: 'Gisteren', tom: 'Morgen', prev: 'Vorige dag', next: 'Volgende dag', plan: 'Bijbel in een jaar', day: 'dag',
-      week: 'Psalm van de week', mem: 'memoriseren', sing: 'Zingen', read: 'Lezen', all: 'Alles achter elkaar lezen', alt: 'of open hierboven elk onderdeel apart',
+      week: 'Psalm van de week', sing: 'Zingen', read: 'Lezen', all: 'Alles achter elkaar lezen', alt: 'of open hierboven elk onderdeel apart',
       begin: 'Het rooster begint op {d}. Dit is de eerste dag.', weer: 'tweede keer', days: 'dagen', one: 'dag', rooster: 'Rooster', en: 'Engels', bible: 'lezer/', ps: 'psalmen/psalm' };
   var BOEK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 6.5C10 5 7 4.6 3.5 5v13c3.5-.4 6.5 0 8.5 1.5 2-1.5 5-1.9 8.5-1.5V5C17 4.6 14 5 12 6.5zM12 6.5v13"/></svg>';
   var NOOT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 17.5a3 3 0 1 1-2-2.83V5l11-2v12.5a3 3 0 1 1-2-2.83V7.4L9 8.7z"/></svg>';
@@ -44,7 +44,7 @@
     /* alleen in de testversie: dagpagina en overzicht */
     '.rt-nav{display:flex;justify-content:space-between;gap:.5em;margin:1em 0}' +
     '.rt-nav a{' + S + 'font-size:.82em;color:var(--accent);border:1px solid rgba(var(--accent-rgb),.45);border-radius:999px;padding:.4em .9em;text-decoration:none}' +
-    '.rt-begin{text-align:center;font-style:italic;color:var(--mute)}.rt-datum{text-align:center;color:var(--mute);margin:-.3em 0 1.2em}' +
+    '.rt-var{text-align:center;font-size:.9em}.rt-var a{color:var(--accent)}.rt-begin{text-align:center;font-style:italic;color:var(--mute)}.rt-datum{text-align:center;color:var(--mute);margin:-.3em 0 1.2em}' +
     '.rt-deel{max-width:40em;margin:.8em auto}.rt-deel a{color:var(--accent);text-decoration:none}.rt-deel a:hover{text-decoration:underline}' +
     '.rt-deel>summary{cursor:pointer;color:var(--accent);font-size:1.1em;padding:.3em 0}' +
     '.rt-deel table{width:100%;border-collapse:collapse;font-size:.9em}.rt-deel td{padding:.35em .4em;border-top:1px solid rgba(var(--accent-rgb),.15);vertical-align:top}' +
@@ -91,7 +91,7 @@
   function lezen(x) {
     return vak(BOEK, T.read, groepen(x.l).map(function (g) { return '<a href="' + ROOT + T.bible + g[0] + '-' + g[1] + '.html">' + esc(naam(g)) + '</a>'; }));
   }
-  function weekvak(d, cls) { return vak(WEEK, T.week + ' · ' + T.mem, ['<a href="' + ROOT + T.ps + psalm(d) + '.html">Psalm ' + psalm(d) + '</a>'], cls); }
+  function weekvak(d, cls) { return vak(WEEK, T.week, ['<a href="' + ROOT + T.ps + psalm(d) + '.html">Psalm ' + psalm(d) + '</a>'], cls); }
 
   function kaart(d) {
     var n = dagnr(d), x = D.dagen[n - 1], off = tel(NU, d), lang = fmt(d, { weekday: 'long', day: 'numeric', month: 'long' });
@@ -100,7 +100,7 @@
     $('rtKaart').innerHTML = (NU < START && tel(START, d) === 0 ? '<p class="rt-begin">' + esc(T.begin.replace('{d}', fmt(d, { day: 'numeric', month: 'long', year: 'numeric' }))) + '</p>' : '') +
       '<div class="vd vd1"><div class="vd-kop"><h2>' + esc(kop) + '</h2><small>' + (kop.toLowerCase() === lang.toLowerCase() ? '' : esc(lang) + ' · ') + T.plan + ', ' + T.day + ' ' + n + '</small><span class="vd-nav">' +
       (d > START ? knop(-1, '‹ ' + (off === 1 ? T.today : off === 0 ? T.yest : T.prev)) : '') + knop(1, (off === -1 ? T.today : off === 0 ? T.tom : T.next) + ' ›') + '</span></div>' +
-      '<div class="vd-vakken">' + zingen(x) + lezen(x) + weekvak(d, ' vd-week') + '</div>' +
+      '<div class="vd-vakken">' + weekvak(d, ' vd-week') + zingen(x) + lezen(x) + '</div>' +
       '<div class="vd-voet"><a class="vd-knop" href="' + dagurl(n, d.getFullYear()) + '">' + T.all + ' ›</a><span>' + T.alt + '</span></div></div>';
     $('rtKaart').querySelectorAll('button').forEach(function (b) { b.onclick = function () { kaart(plus(d, +b.dataset.d)); }; });
   }
@@ -147,7 +147,7 @@
     $('plan').dataset.chs = JSON.stringify(chs);
     $('rtTitel').textContent = lezing(x);
     $('rtLied').innerHTML = '<p class="rt-datum">' + esc(fmt(dt, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })) + ' · ' + T.day + ' ' + n + '</p>' +
-      '<div class="vd vd1"><div class="vd-vakken">' + zingen(x) + weekvak(dt) + '</div></div>';
+      '<div class="vd vd1"><div class="vd-vakken">' + weekvak(dt) + zingen(x) + '</div></div>';
     document.querySelectorAll('.rt-nav').forEach(function (e) {
       e.innerHTML = '<a href="' + (n > 1 ? dagurl(n - 1, j) : dagurl(N, j - 1)) + '">‹ ' + T.prev + '</a><a href="index.html">' + T.rooster + '</a><a href="' +
         (n < N ? dagurl(n + 1, j) : dagurl(1, j + 1)) + '">' + T.next + ' ›</a>';
