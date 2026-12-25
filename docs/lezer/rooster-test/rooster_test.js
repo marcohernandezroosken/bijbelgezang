@@ -1,13 +1,13 @@
 /* rooster_test.js — testversie van het nieuwe leesrooster (Marco 25 dec. 2026); gegevens en pagina's: tools/rooster_test.py.
- * Volgorde per dag: toewijding (psalm van de week), OT-lied, NT-lied, lezing. Geen ochtend/avond.
+ * Volgorde per dag: memoriseren (psalm van de week), zingen (OT-lied, dan NT-lied, zonder dat erbij te zeggen), lezing. Geen ochtend/avond.
  * index.html = kaartje van vandaag + overzicht; dag.html?n=<dag> = de hele lezing onder elkaar. Dit script staat vóór lezer.js,
  * dat daarna de hoofdstukken uit data-chs ophaalt. */
 (function () {
   'use strict';
   var me = document.currentScript, ROOT = me.dataset.root, EN = me.dataset.site === 'en', D = window.BG_ROOSTER, N = D.dagen.length;
-  var T = EN ? { today: 'Today', day: 'day', of: 'of', week: 'Week', dev: 'Devotion', devx: 'psalm of the week, to practise', ot: 'Old Testament song', nt: 'New Testament song',
+  var T = EN ? { today: 'Today', day: 'day', of: 'of', week: 'Week', dev: 'Memorise', devx: 'psalm of the week', sing: 'Sing',
     read: 'Reading', open: 'Open the reading', prev: 'Previous day', next: 'Next day', begin: 'The schedule starts on {d}. Below is the first day.', weer: 'second time', days: 'days', one: 'day', all: 'Schedule', en: 'English', map: 'en/bible/' }
-    : { today: 'Vandaag', day: 'dag', of: 'van', week: 'Week', dev: 'Toewijding', devx: 'psalm van de week, om te oefenen', ot: 'Lied uit het Oude Testament', nt: 'Lied uit het Nieuwe Testament',
+    : { today: 'Vandaag', day: 'dag', of: 'van', week: 'Week', dev: 'Memoriseren', devx: 'psalm van de week', sing: 'Zingen',
       read: 'Lezing', open: 'Open de lezing', prev: 'Vorige dag', next: 'Volgende dag', begin: 'Het rooster begint op {d}. Hieronder staat de eerste dag.', weer: 'tweede keer', days: 'dagen', one: 'dag', all: 'Rooster', en: 'Engels', map: 'lezer/' };
   var CSS = '.rt{margin:1.1em auto 1.5em;max-width:36em;border:1px solid rgba(var(--accent-rgb),.3);border-radius:14px;padding:1em 1.1em 1.1em}' +
     '.rt a,.rt-lied a,.rt-deel a{color:var(--accent);text-decoration:none}.rt a:hover,.rt-lied a:hover,.rt-deel a:hover{text-decoration:underline}' +
@@ -15,7 +15,7 @@
     '.rt-sub,.rt-l{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.8em;color:var(--mute)}' +
     '.rt-sub{margin:.1em 0 .8em}.rt-r{padding:.5em 0;border-top:1px solid rgba(var(--accent-rgb),.15)}.rt-l{display:block}' +
     '.rt-dev{background:rgba(var(--accent-rgb),.07);border-radius:10px;padding:.6em .8em;margin-bottom:.6em}.rt-dev+.rt-r{border-top:0}' +
-    '.rt-les{font-size:1.15em}.rt-en{font:.68em system-ui,sans-serif;color:var(--mute);border:1px solid rgba(var(--accent-rgb),.3);border-radius:999px;padding:.05em .45em;margin-left:.4em}' +
+    '.rt-z{padding:.12em 0}.rt-les{font-size:1.15em}.rt-en{font:.68em system-ui,sans-serif;color:var(--mute);border:1px solid rgba(var(--accent-rgb),.3);border-radius:999px;padding:.05em .45em;margin-left:.4em}' +
     '.rt-voet{display:flex;gap:.5em;flex-wrap:wrap;align-items:center;margin-top:.8em}' +
     '.rt-k{font:600 .85em system-ui,sans-serif;background:var(--accent);color:var(--paper)!important;border-radius:999px;padding:.55em 1.1em}' +
     '.rt-voet button,.rt-nav a{font:.82em system-ui,sans-serif;cursor:pointer;background:none;color:var(--accent);border:1px solid rgba(var(--accent-rgb),.45);border-radius:999px;padding:.4em .9em;text-decoration:none}' +
@@ -52,10 +52,11 @@
     var z = D.zang[k][EN ? 'en' : 'nl'];
     return '<a href="' + esc(ROOT + z[1]) + '">' + esc(z[0].replace(/ \(.*\)$/, '')) + '</a>' + (z[2] ? '<span class="rt-en">' + T.en + '</span>' : '');
   }
-  function toewijding(x) { return '<a href="' + ROOT + (EN ? 'en/psalms/' : 'psalmen/') + 'psalm' + x.w + '.html">Psalm ' + x.w + '</a>'; }
+  function memoriseren(x) { return '<a href="' + ROOT + (EN ? 'en/psalms/' : 'psalmen/') + 'psalm' + x.w + '.html">Psalm ' + x.w + '</a>'; }
   function rij(l, h, c) { return '<div class="' + (c || 'rt-r') + '"><span class="rt-l">' + l + '</span>' + h + '</div>'; }
   function liederen(x) {
-    return rij('<b>' + T.dev + '</b> · ' + T.devx, toewijding(x), 'rt-dev') + rij(T.ot, x.z.map(lied).join(' · ')) + rij(T.nt, lied(x.c));
+    return rij('<b>' + T.dev + '</b> · ' + T.devx, memoriseren(x), 'rt-dev') +
+      rij('<b>' + T.sing + '</b>', x.z.concat([x.c]).map(function (k) { return '<div class="rt-z">' + lied(k) + '</div>'; }).join(''));
   }
   function om(n) { return (n - 1 + N) % N + 1; }
   function plek(n) { return T.week + ' ' + Math.ceil(n / 7) + ' · ' + T.day + ' ' + n + ' ' + T.of + ' ' + N; }
@@ -66,7 +67,7 @@
     var d = lang(n);
     h += '<div class="rt"><h2>' + esc(verschil >= 0 && n === VANDAAG ? T.today : d.charAt(0).toUpperCase() + d.slice(1)) + '</h2><p class="rt-sub">' +
       (verschil >= 0 && n === VANDAAG ? esc(d) + ' · ' : '') + plek(n) + '</p>' + liederen(x) +
-      rij(T.read, '<a class="rt-les" href="dag.html?n=' + n + '">' + esc(lezing(x)) + '</a>') +
+      rij('<b>' + T.read + '</b>', '<a class="rt-les" href="dag.html?n=' + n + '">' + esc(lezing(x)) + '</a>') +
       '<div class="rt-voet"><a class="rt-k" href="dag.html?n=' + n + '">' + T.open + ' ›</a><button type="button" data-d="-1">‹ ' + T.prev +
       '</button><button type="button" data-d="1">' + T.next + ' ›</button></div></div>';
     $('rtKaart').innerHTML = h;

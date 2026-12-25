@@ -355,7 +355,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - **Testversie nieuw leesrooster** (Marco 25 dec.; het gewone jaarplan is ongewijzigd): `tools/rooster_test.py` (plan + pagina's) en
   `tools/rooster_test.js` -> docs/lezer/rooster-test/ en docs/en/bible/rooster-test/ (index.html, dag.html?n=), nergens gelinkt. Per dag:
   OT-lied, NT-lied, één lezing uit één boek (OT/NT om en om, zelfde volgorde als het jaarplan); per week (ma-zo) een
-  toewijdingspsalm (`TOEWIJDING`). 364 dagen vanaf ma 4 jan. 2027: OT 1x, NT 2x, NT iets langzamer (`NT_TEMPO`), geen psalmen in de
+  psalm om te memoriseren (`MEMORISEREN`); de liederen staan samen onder Zingen, zonder OT/NT erbij. 364 dagen vanaf ma 4 jan. 2027: OT 1x, NT 2x, NT iets langzamer (`NT_TEMPO`), geen psalmen in de
   lezingen (Marco 25 dec. avond); startdatum en de rest van de opzet wachten op Marco's akkoord.
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament

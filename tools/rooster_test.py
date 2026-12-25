@@ -1,12 +1,12 @@
 """Testversie van het nieuwe leesrooster (Marco 25 dec. 2026). Het gewone jaarplan (tools/jaarplan.py) blijft zoals het is.
 
-  - Toewijding: één psalm per week om te oefenen, maandag tot en met zondag (TOEWIJDING, de psalmen met eigen vertaling);
+  - Memoriseren (eerst Toewijding genoemd): één psalm per week, maandag tot en met zondag (MEMORISEREN, de psalmen met eigen vertaling);
   - elke dag eerst een oudtestamentisch lied (psalm of OT-canticle), dan een nieuwtestamentisch lied, dan één lezing;
   - de lezing komt uit één boek tegelijk (korte boeken samen, SAMEN_OT/SAMEN_NT), afwisselend Oude en Nieuwe Testament, elk in
     de volgorde van jaarplan.py;
   - Marco 25 dec. (avond): in één jaar het OT één keer en het NT twee keer, het NT iets langzamer dan het OT (NT_TEMPO), en
     geen psalmen in de lezingen (die worden gezongen);
-  - 364 dagen = 52 weken, zodat dag 1 en de toewijdingspsalm altijd op maandag vallen;
+  - 364 dagen = 52 weken, zodat dag 1 en de psalm van de week altijd op maandag vallen;
   - psalmen en OT-canticles elke 182 dagen één ronde (dus twee keer per jaar, zoals in het jaarplan); een canticle valt in
     één van de twee rondes op de dag dat zijn hoofdstuk gelezen wordt (of kort erna, als die dag al een canticle heeft).
 """
@@ -22,7 +22,7 @@ DAGEN, RONDE = 364, 182
 START = "2027-01-04"            # maandag; dag 1
 NT_TEMPO = 0.7                  # woorden per dag in het NT ten opzichte van het OT
 # vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
-TOEWIJDING = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
+MEMORISEREN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 # korte boeken die één leesblok vormen (achter elkaar in de volgorde van jaarplan.py)
 SAMEN_OT = [("richteren", "ruth"), ("obadja", "joel", "jona"), ("nahum", "sefanja", "habakuk"),
             ("klaagliederen", "baruch", "brief-van-jeremia"), ("susanna", "daniel", "bel"),
@@ -118,18 +118,18 @@ def plan():
     lez = lezingen()
     ronde = ot_liederen(lez)
     return [{"t": t, "l": [[s, c] for s, c, _ in dag], "z": ronde[i % RONDE],
-             "c": cantica.CYCLUS[i % len(cantica.CYCLUS)], "w": TOEWIJDING[i // 7 % len(TOEWIJDING)]}
+             "c": cantica.CYCLUS[i % len(cantica.CYCLUS)], "w": MEMORISEREN[i // 7 % len(MEMORISEREN)]}
             for i, (t, dag) in enumerate(lez)]
 
 
 
 T = {
     "nl": dict(titel="Leesrooster (testversie)", map="lezer/", dag="Lezing van de dag", bijbel="Bijbel",
-               uitleg="Elke dag twee liederen en één lezing, en elke week een psalm om te oefenen. Dit is een testversie: "
+               uitleg="Elke dag twee liederen en één lezing, en elke week een psalm om te memoriseren. Dit is een testversie: "
                       "het gewone leesplan op de site is niet veranderd.",
                boeken="De volgorde van de boeken", weken="Het rooster per week"),
     "en": dict(titel="Reading schedule (test version)", map="en/bible/", dag="Reading of the day", bijbel="Bible",
-               uitleg="Two songs and one reading each day, and one psalm to practise each week. This is a test version: "
+               uitleg="Two songs and one reading each day, and one psalm to memorise each week. This is a test version: "
                       "the regular reading plan on the site has not changed.",
                boeken="The order of the books", weken="The schedule week by week"),
 }
@@ -187,4 +187,4 @@ if __name__ == "__main__":
     for t in "on":
         ws = [sum(w for *_, w in d) for x, d in lez if x == t]
         print(t, len(ws), round(st.mean(ws)), min(ws), max(ws), [round(q) for q in st.quantiles(ws, n=10)])
-    print(sorted({int(p) for p in TOEWIJDING}), len(TOEWIJDING))
+    print(sorted({int(p) for p in MEMORISEREN}), len(MEMORISEREN))
