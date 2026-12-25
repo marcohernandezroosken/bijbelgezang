@@ -2,11 +2,13 @@
 
   - Toewijding: één psalm per week om te oefenen, maandag tot en met zondag (TOEWIJDING, de psalmen met eigen vertaling);
   - elke dag eerst een oudtestamentisch lied (psalm of OT-canticle), dan een nieuwtestamentisch lied, dan één lezing;
-  - de lezing komt uit één boek tegelijk, afwisselend Oude en Nieuwe Testament, elk in de volgorde van jaarplan.py;
-  - tempo: NT ongeveer één middellang hoofdstuk, OT één lang of twee korte (hele hoofdstukken, op Griekse woorden);
-  - alles één keer in 728 dagen = 104 weken, zodat dag 1 en de toewijdingspsalm altijd op maandag vallen;
+  - de lezing komt uit één boek tegelijk (korte boeken samen, SAMEN_OT/SAMEN_NT), afwisselend Oude en Nieuwe Testament, elk in
+    de volgorde van jaarplan.py;
+  - Marco 25 dec. (avond): in één jaar het OT één keer en het NT twee keer, het NT iets langzamer dan het OT (NT_TEMPO), en
+    geen psalmen in de lezingen (die worden gezongen);
+  - 364 dagen = 52 weken, zodat dag 1 en de toewijdingspsalm altijd op maandag vallen;
   - psalmen en OT-canticles elke 182 dagen één ronde (dus twee keer per jaar, zoals in het jaarplan); een canticle valt in
-    één van de vier rondes op de dag dat zijn hoofdstuk gelezen wordt (of kort erna, als die dag al een canticle heeft).
+    één van de twee rondes op de dag dat zijn hoofdstuk gelezen wordt (of kort erna, als die dag al een canticle heeft).
 """
 import html
 import json
@@ -16,12 +18,17 @@ import shutil
 import jaarplan as jp
 import cantica
 
-DAGEN, RONDE = 728, 182
+DAGEN, RONDE = 364, 182
 START = "2027-01-04"            # maandag; dag 1
-NT_WOORDEN = 500                # streefomvang per dag (Griekse woorden); het OT vult de overige dagen
+NT_TEMPO = 0.7                  # woorden per dag in het NT ten opzichte van het OT
 # vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
 TOEWIJDING = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
-SAMEN_NT = [("2-johannes", "3-johannes")]       # samen op één dag
+# korte boeken die één leesblok vormen (achter elkaar in de volgorde van jaarplan.py)
+SAMEN_OT = [("richteren", "ruth"), ("obadja", "joel", "jona"), ("nahum", "sefanja", "habakuk"),
+            ("klaagliederen", "baruch", "brief-van-jeremia"), ("susanna", "daniel", "bel"),
+            ("2-kronieken", "gebed-van-manasse"), ("haggai", "zacharia")]
+SAMEN_NT = [("1-tessalonicenzen", "2-tessalonicenzen"), ("filemon", "filippenzen"), ("1-timoteus", "titus"),
+            ("1-petrus", "2-petrus"), ("2-timoteus", "judas"), ("1-johannes", "2-johannes", "3-johannes")]
 
 
 def blokken(lijst, dagen):
@@ -44,20 +51,27 @@ def blokken(lijst, dagen):
     return beste[n][1]
 
 
+def leesblokken(boeken, deel, samen):
+    """[[(slug, hoofdstuk, woorden), ...]] per boek of groepje korte boeken."""
+    uit = []
+    for spec in boeken:
+        h = jp.hoofdstukken(spec, deel)
+        if any(uit and uit[-1][-1][0] == a and spec[0] == b for g in samen for a, b in zip(g, g[1:])):
+            uit[-1] = uit[-1] + h
+        else:
+            uit.append(h)
+    return uit
+
+
 def lezingen():
     """-> [(testament, [(slug, hoofdstuk, woorden), ...]) per dag]"""
-    ot = [jp.hoofdstukken(s, "lxx") for s in jp.OT]
-    nt = []
-    for s in jp.NT:
-        h = jp.hoofdstukken((s,), "nt")
-        if any(s == b for _, b in SAMEN_NT):
-            nt[-1] = nt[-1] + h
-        else:
-            nt.append(h)
+    ot = leesblokken([s for s in jp.OT if s[0] != "psalmen"], "lxx", SAMEN_OT)
+    nt = leesblokken([(s,) for s in jp.NT], "nt", SAMEN_NT)
     som = lambda b: sum(w for *_, w in b)
-    ntd = [blokken(b, max(1, round(som(b) / NT_WOORDEN))) for b in nt]
+    tempo = (sum(map(som, ot)) + 2 * sum(map(som, nt)) / NT_TEMPO) / DAGEN       # OT-woorden per dag
+    ntd = [blokken(b, max(1, round(som(b) / (tempo * NT_TEMPO)))) for b in nt] * 2
     rest = DAGEN - sum(map(len, ntd))
-    # het aantal dagen per OT-boek: naar verhouding, afgerond zodat het totaal precies klopt
+    # het aantal dagen per OT-blok: naar verhouding, afgerond zodat het totaal precies klopt
     kan = [max(1, min(len(b), round(som(b) * rest / sum(map(som, ot))))) for b in ot]
     while sum(kan) != rest:
         if sum(kan) < rest:
@@ -67,8 +81,8 @@ def lezingen():
             i = min((i for i in range(len(ot)) if kan[i] > 1), key=lambda i: som(ot[i]) / (kan[i] - 1))
             kan[i] -= 1
     otd = [blokken(b, k) for b, k in zip(ot, kan)]
-    # afwisselen: de OT-boeken in evenveel groepen als er NT-boeken zijn, zo gelijk mogelijk in dagen; na elke groep één
-    # NT-boek, zodat het Nieuwe Testament nooit lang wegblijft. Openbaring sluit af.
+    # afwisselen: de OT-blokken in evenveel groepen als er NT-blokken zijn (twee rondes), zo gelijk mogelijk in dagen; na elke groep één
+    # NT-blok, zodat het Nieuwe Testament nooit lang wegblijft. Openbaring sluit elke ronde af.
     groepen = blokken([(i, None, len(d)) for i, d in enumerate(otd)], len(ntd))
     uit = []
     for groep, nieuw in zip(groepen, ntd):
@@ -100,7 +114,7 @@ def ot_liederen(lez):
 
 
 def plan():
-    """-> 728 dagen: {'t': 'o'|'n', 'l': [[slug, h], ...], 'z': OT-lied, 'c': NT-lied, 'w': psalm van de week}"""
+    """-> 364 dagen: {'t': 'o'|'n', 'l': [[slug, h], ...], 'z': OT-lied, 'c': NT-lied, 'w': psalm van de week}"""
     lez = lezingen()
     ronde = ot_liederen(lez)
     return [{"t": t, "l": [[s, c] for s, c, _ in dag], "z": ronde[i % RONDE],

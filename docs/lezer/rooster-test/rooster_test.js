@@ -6,9 +6,9 @@
   'use strict';
   var me = document.currentScript, ROOT = me.dataset.root, EN = me.dataset.site === 'en', D = window.BG_ROOSTER, N = D.dagen.length;
   var T = EN ? { today: 'Today', day: 'day', of: 'of', week: 'Week', dev: 'Devotion', devx: 'psalm of the week, to practise', ot: 'Old Testament song', nt: 'New Testament song',
-    read: 'Reading', open: 'Open the reading', prev: 'Previous day', next: 'Next day', begin: 'The schedule starts on {d}. Below is the first day.', days: 'days', one: 'day', all: 'Schedule', en: 'English', map: 'en/bible/' }
+    read: 'Reading', open: 'Open the reading', prev: 'Previous day', next: 'Next day', begin: 'The schedule starts on {d}. Below is the first day.', weer: 'second time', days: 'days', one: 'day', all: 'Schedule', en: 'English', map: 'en/bible/' }
     : { today: 'Vandaag', day: 'dag', of: 'van', week: 'Week', dev: 'Toewijding', devx: 'psalm van de week, om te oefenen', ot: 'Lied uit het Oude Testament', nt: 'Lied uit het Nieuwe Testament',
-      read: 'Lezing', open: 'Open de lezing', prev: 'Vorige dag', next: 'Volgende dag', begin: 'Het rooster begint op {d}. Hieronder staat de eerste dag.', days: 'dagen', one: 'dag', all: 'Rooster', en: 'Engels', map: 'lezer/' };
+      read: 'Lezing', open: 'Open de lezing', prev: 'Vorige dag', next: 'Volgende dag', begin: 'Het rooster begint op {d}. Hieronder staat de eerste dag.', weer: 'tweede keer', days: 'dagen', one: 'dag', all: 'Rooster', en: 'Engels', map: 'lezer/' };
   var CSS = '.rt{margin:1.1em auto 1.5em;max-width:36em;border:1px solid rgba(var(--accent-rgb),.3);border-radius:14px;padding:1em 1.1em 1.1em}' +
     '.rt a,.rt-lied a,.rt-deel a{color:var(--accent);text-decoration:none}.rt a:hover,.rt-lied a:hover,.rt-deel a:hover{text-decoration:underline}' +
     '.rt h2{margin:0;font-size:1.2em;color:var(--accent);border:0;padding:0;text-align:left;text-transform:none;letter-spacing:0}' +
@@ -75,15 +75,19 @@
 
   if ($('rtKaart')) {
     kaart(VANDAAG);
-    var blok = [];                       // één regel per boek
+    var blok = [], gezien = {};          // één regel per boek; korte boeken kunnen een dag delen
     D.dagen.forEach(function (x, i) {
-      var v = blok[blok.length - 1], a = x.l[0], z = x.l[x.l.length - 1];
-      if (v && v.b === a[0]) { v.tot = i + 1; v.z = z; } else blok.push({ b: a[0], t: x.t, van: i + 1, tot: i + 1, a: a, z: z });
+      groepen(x.l).forEach(function (g) {
+        var v = blok[blok.length - 1];
+        if (v && v.b === g[0]) { v.tot = i + 1; v.z = g[2]; return; }
+        blok.push({ b: g[0], t: x.t, van: i + 1, tot: i + 1, a: g[1], z: g[2], weer: x.t === 'n' && gezien[g[0]] });
+        gezien[g[0]] = true;
+      });
     });
     $('rtBoeken').innerHTML = '<table>' + blok.map(function (b) {
-      var deel = D.boek[b.b][2] > 1 && b.b === '1-koningen' ? ' ' + b.a[1] + '–' + b.z[1] : '', n = b.tot - b.van + 1;
-      return '<tr><td class="t">' + (b.t === 'n' ? 'NT' : 'OT') + '</td><td><a href="dag.html?n=' + b.van + '">' + esc(boek(b.b) + deel + (b.z[0] !== b.b ? '; ' + boek(b.z[0]) : '')) +
-        '</a></td><td>' + esc(kort(b.van)) + ' · ' + n + ' ' + (n === 1 ? T.one : T.days) + '</td></tr>';
+      var deel = b.b === '1-koningen' ? ' ' + b.a + '–' + b.z : '', n = b.tot - b.van + 1;
+      return '<tr><td class="t">' + (b.t === 'n' ? 'NT' : 'OT') + '</td><td><a href="dag.html?n=' + b.van + '">' + esc(boek(b.b) + deel) + '</a>' +
+        (b.weer ? ' <small>(' + T.weer + ')</small>' : '') + '</td><td>' + esc(kort(b.van)) + ' · ' + n + ' ' + (n === 1 ? T.one : T.days) + '</td></tr>';
     }).join('') + '</table>';
     var w = '';
     for (var i = 0; i < N; i += 7) {
