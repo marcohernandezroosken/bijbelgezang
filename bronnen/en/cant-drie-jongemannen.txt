@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of the three young men
 chapter:       
-heading:       Daniél 3:57–88
+heading:       Daniël 3:57–88
 toon:          VIII.6
 pointering:    palmer
 transpose:     G

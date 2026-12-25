@@ -1,3 +1,4 @@
+# controle: 77510ce9e30bfb4f
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)

@@ -1,3 +1,4 @@
+# controle: 5a2d44eb54a53548
 # GEGENEREERD uit tekst/johannes.md door tools/latex2bron.py; bewerk tekst/johannes.md, niet dit bestand
 boek: Joannes
 hoofdstuk: 6

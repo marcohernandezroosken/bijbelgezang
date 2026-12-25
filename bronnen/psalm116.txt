@@ -1,3 +1,4 @@
+# controle: 62b36fbfec11bd47
 # GEGENEREERD uit tekst/psalmen/psalm116.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm116.md, niet dit bestand
 label:         Psalm
 chapter:       116 (117)

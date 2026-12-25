@@ -1,3 +1,4 @@
+# controle: e385c872dac82366
 # GEGENEREERD uit tekst/psalmen/psalm001.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm001.md, niet dit bestand
 label:         Psalm
 chapter:       1

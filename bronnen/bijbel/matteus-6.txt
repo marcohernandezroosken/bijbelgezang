@@ -1,3 +1,4 @@
+# controle: 8b8ed762f92b144f
 # GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
 boek: Matthaios
 hoofdstuk: 6

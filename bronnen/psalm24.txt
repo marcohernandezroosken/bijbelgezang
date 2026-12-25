@@ -1,3 +1,4 @@
+# controle: 8793883bd8f1bb32
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)

@@ -1,3 +1,4 @@
+# controle: 476df588f92ca96d
 # GEGENEREERD uit tekst/psalmen/psalm005.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm005.md, niet dit bestand
 label:         Psalm
 chapter:       5

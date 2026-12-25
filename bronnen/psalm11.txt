@@ -1,3 +1,4 @@
+# controle: 525380ec5b199bfe
 # GEGENEREERD uit tekst/psalmen/psalm011.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm011.md, niet dit bestand
 label:         Psalm
 chapter:       11 (12)

@@ -1,3 +1,4 @@
+# controle: 90530b75c4677932
 # GEGENEREERD uit tekst/numeri.md door tools/latex2bron.py; bewerk tekst/numeri.md, niet dit bestand
 boek: Numeri
 hoofdstuk: 6

@@ -1,9 +1,9 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Ode of Mariám
+label:         Ode of Mariam
 chapter:       
 psalmtitle:    46 And Mary said,
-heading:       Lóukas 1:46–55
+heading:       Loukas 1:46–55
 toon:          VIII.1
 pointering:    palmer
 transpose:     G

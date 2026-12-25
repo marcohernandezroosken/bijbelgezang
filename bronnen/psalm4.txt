@@ -1,3 +1,4 @@
+# controle: 6aa9b21cd9ea0f6e
 # GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4

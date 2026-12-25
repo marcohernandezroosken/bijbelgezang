@@ -1,3 +1,4 @@
+# controle: 4e86547bf924e69d
 # GEGENEREERD uit tekst/jakobus.md door tools/latex2bron.py; bewerk tekst/jakobus.md, niet dit bestand
 boek: Jakobos
 hoofdstuk: 4

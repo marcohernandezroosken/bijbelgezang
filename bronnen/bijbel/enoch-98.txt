@@ -1,3 +1,4 @@
+# controle: 9653ab146f306fd6
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 98

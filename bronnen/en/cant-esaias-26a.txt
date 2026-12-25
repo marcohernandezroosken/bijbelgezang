@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Behold a strong city
 chapter:       
-heading:       Esaḯas 26:1–7
+heading:       Esajas 26:1–7
 toon:          V.2
 pointering:    palmer
 transpose:     G

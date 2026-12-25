@@ -1,3 +1,4 @@
+# controle: abc44d1ac7f8d7bb
 # GEGENEREERD uit tekst/spreuken.md door tools/latex2bron.py; bewerk tekst/spreuken.md, niet dit bestand
 boek: Spreuken
 hoofdstuk: 1

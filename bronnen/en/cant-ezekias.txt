@@ -1,8 +1,8 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of Ezekías
+label:         Song of Ezekias
 chapter:       
-heading:       Esaḯas 38:10–20
+heading:       Esajas 38:10–20
 toon:          II.1
 pointering:    palmer
 transpose:     G

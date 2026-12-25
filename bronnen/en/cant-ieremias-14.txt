@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Let your eyes shed tears day and night
 chapter:       
-heading:       Ieremías 14:17–21
+heading:       Jeremias 14:17–21
 toon:          II.2
 pointering:    palmer
 transpose:     G

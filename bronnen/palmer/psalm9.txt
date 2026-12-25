@@ -1,8 +1,8 @@
-# controle: 36894cb1ccae07c8
+# controle: 0313478dd266c368
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
-psalmtitle:    Ten einde toe; over de verborgenheden van de Zoon; een psalm van Dauíd.
+psalmtitle:    Ten einde toe; over de verborgenheden van de Zoon; een psalm van Dauid.
 heading:       Ik zal U openlijk belijden, o Heer
 toon:          VII.7
 alternatief:   I.4

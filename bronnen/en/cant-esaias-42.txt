@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Sing a new hymn to the Lord
 chapter:       
-heading:       Esaḯas 42:10–12
+heading:       Esajas 42:10–12
 toon:          V.1
 pointering:    palmer
 transpose:     G

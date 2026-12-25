@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         The way of the Lord is judgment
 chapter:       
-heading:       Esaḯas 26:8–20
+heading:       Esajas 26:8–20
 toon:          VI
 pointering:    palmer
 transpose:     G

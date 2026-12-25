@@ -1,3 +1,4 @@
+# controle: 5437701b800cdd39
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Zacharias
 chapter:       

@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Holy, holy, holy
 chapter:       
-heading:       Esaḯas 6:3; Luke 2:14; Matthew 21:9; Revelation 4:8
+heading:       Esajas 6:3; Luke 2:14; Matthew 21:9; Revelation 4:8
 toon:          VII.3
 pointering:    palmer
 transpose:     G

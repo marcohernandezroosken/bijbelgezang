@@ -1,3 +1,4 @@
+# controle: 203c9b024cb98f6f
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -170,7 +171,7 @@ transpose:     G
    en voor Uw |Naam |psalm|zin|gen:
 
 51. Hij, Die de reddingen van Zijn Koning groot maakt, †
-   en genade toont aan Zijn gezalfde, Dau|íd,
+   en genade toont aan Zijn gezalfde, Dau|id,
    en aan zijn Zaad tot |in |eeu|wig|heid.
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam

@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of the vineyard
 chapter:       
-heading:       Esaḯas 5:1–7
+heading:       Esajas 5:1–7
 toon:          IV.2
 pointering:    palmer
 transpose:     G

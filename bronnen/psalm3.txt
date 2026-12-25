@@ -1,3 +1,4 @@
+# controle: 9d2c99831ec2b7a6
 # GEGENEREERD uit tekst/psalmen/psalm003.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm003.md, niet dit bestand
 label:         Psalm
 chapter:       3

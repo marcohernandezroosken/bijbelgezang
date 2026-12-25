@@ -1,9 +1,9 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of Ioudíth
+label:         Song of Joudith
 chapter:       
 psalmtitle:    2 And Judith said,
-heading:       Ioudíth 16:2–17
+heading:       Joudith 16:2–17
 toon:          VII.1
 pointering:    palmer
 transpose:     G

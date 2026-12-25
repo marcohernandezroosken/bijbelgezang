@@ -1,8 +1,8 @@
-# controle: 2d0f1f54a7f1b747
+# controle: 5026e42b1e0c76f1
 # GEGENEREERD uit tekst/psalmen/psalm015.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm015.md, niet dit bestand
 label:         Psalm
 chapter:       15 (16)
-psalmtitle:    Een inscriptie van Dauíd.
+psalmtitle:    Een inscriptie van Dauid.
 heading:       Bewaak Mij, o Heer
 toon:          I.1
 pointering:    palmer

@@ -1,8 +1,8 @@
-# controle: 9a0949100c95da7a
+# controle: 24bbf3f4cce81177
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
-psalmtitle:    Allelóuia!
+psalmtitle:    Allelouja!
 heading:       Belijd de Heer openlijk en roep Zijn Naam aan
 toon:          III.1
 alternatief:   III.5
@@ -24,8 +24,8 @@ transpose:     G
 5. Gedenk Zijn wonderen, die |Hij |ver|richt |heeft;
    Zijn verbijsteringen en de oordelen |van |Zijn |mond,
 
-6. o zaad van Abra|ä́m, |Zijn |sla|ven;
-   o zonen van Iakób, Zijn |uit|ver|ko|re=nen!
+6. o zaad van Abra|äm, |Zijn |sla|ven;
+   o zonen van Jakob, Zijn |uit|ver|ko|re=nen!
 
 7. Hij is de Heer, |on|ze |God;
    Zijn oordelen zijn in |heel |het |land.
@@ -33,13 +33,13 @@ transpose:     G
 8. Hij heeft Zijn testament tot in eeuwig|heid |ge|dacht;
    het Woord dat Hij bevolen heeft tot in duizend |ge|ne|ra|ties,
 
-9. dat Hij gemaakt heeft |met |A=bra|ä́m,
-   en Zijn eed aan |I|za|ä́k,
+9. dat Hij gemaakt heeft |met |A=bra|äm,
+   en Zijn eed aan |I|za|äk,
 
-10. en Hij heeft het Iakób gesteld |tot |be|vel,
+10. en Hij heeft het Jakob gesteld |tot |be|vel,
    en aan Israël tot |eeu|wig |tes|ta=ment,
 
-11. zeggende: “Aan u geef Ik het land |van |Cha=na|ä́n,
+11. zeggende: “Aan u geef Ik het land |van |Cha=na|än,
    het gebied |van |uw |erf|deel.”
 
 12. Toen zij klein van |aan|tal |wa|ren,
@@ -58,7 +58,7 @@ transpose:     G
    alle zekerheid van het brood ver|brij|zel|de |Hij.
 
 17. Hij zond een mens uit |voor |Zijn |aan|ge=zicht;
-   Ioséf werd ver|kocht |als |slaaf.
+   Josef werd ver|kocht |als |slaaf.
 
 18. Zij vernederden zijn |voe|ten =met |boei|en;
    zijn ziel ging |door |het |ij|zer.
@@ -76,7 +76,7 @@ transpose:     G
    en om zijn oudsten |wijs |te |ma|ken.
 
 23. En Israël |kwam |in |E|gyp=te,
-   en Iakób verbleef als bijwoner in het |land |van |Cham,
+   en Jakob verbleef als bijwoner in het |land |van |Cham,
 
 24. en Hij vermeerderde Zijn |volk |o=ver|vloe|dig,
    en maakte hen krachtiger |dan |hun |vij|an=den.
@@ -84,7 +84,7 @@ transpose:     G
 25. Hij veranderde hun hart om Zijn |volk |te |ha|ten;
    om bedrieglijk om te gaan |met |Zijn |sla|ven.
 
-26. Hij zond Moü|sés, |Zijn |slaaf, |uit;
+26. Hij zond Moü|ses, |Zijn |slaaf, |uit;
    Aäron, die Hij |uit|ver|ko|ren =had.
 
 27. Hij stelde Zijn woorden en tekenen |in |hun |mid|den,
@@ -133,7 +133,7 @@ transpose:     G
    er gingen rivieren |door |het |dro|ge,
 
 42. omdat Hij Zijn heilig |woord |ge|dacht,
-   aan Abra|ä́m, |Zijn |slaaf.
+   aan Abra|äm, |Zijn |slaaf.
 
 43. En Hij leidde Zijn volk |uit |met |vreug|de,
    en Zijn uitverkore|nen |met |vro|lijk=heid.

@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         The Beatitudes
 chapter:       
-heading:       Matthaíos 5:3–12
+heading:       Matthaios 5:3–12
 toon:          I.1
 pointering:    palmer
 transpose:     G

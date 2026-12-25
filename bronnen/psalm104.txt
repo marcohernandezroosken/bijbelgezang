@@ -1,3 +1,4 @@
+# controle: 91c3a3632a0b9ad6
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
@@ -23,7 +24,7 @@ transpose:     G
 5. Gedenk Zijn wonderen, die |Hij |ver|richt |heeft;
    Zijn verbijsteringen en de |oor|de|len |van =Zijn =mond,
 
-6. o zaad van Abra|ä́m, |Zijn |sla|ven;
+6. o zaad van Abra|äm, |Zijn |sla|ven;
    o zonen van Jakob, Zijn uitver|ko|re|nen!
 
 7. Hij is de |Heer, |on|ze |God;
@@ -32,13 +33,13 @@ transpose:     G
 8. Hij heeft Zijn testament tot in |eeu|wig|heid |ge=dacht;
    het Woord dat Hij bevolen heeft tot in |dui|zend |ge|ne=ra=ties,
 
-9. dat Hij gemaakt heeft |met |A|bra|ä́m,
-   en Zijn |eed |aan |I|za=ä́k,
+9. dat Hij gemaakt heeft |met |A|bra|äm,
+   en Zijn |eed |aan |I|za=äk,
 
 10. en Hij heeft het Jakob ge|steld |tot |be|vel,
    en aan Israël tot |eeu|wig |tes|ta=ment,
 
-11. zeggende: “Aan u geef Ik het |land |van |Cha|na=ä́n,
+11. zeggende: “Aan u geef Ik het |land |van |Cha|na=än,
    het ge|bied |van |uw |erf=deel.”
 
 12. Toen zij klein van |aan|tal |wa|ren,
@@ -83,7 +84,7 @@ transpose:     G
 25. Hij veranderde hun hart om Zijn |volk |te |ha|ten;
    om bedrieglijk om te |gaan |met |Zijn |sla=ven.
 
-26. Hij zond Moü|sés, |Zijn |slaaf, |uit;
+26. Hij zond Moü|ses, |Zijn |slaaf, |uit;
    Aäron, die Hij uitver|ko|ren |had.
 
 27. Hij stelde Zijn woorden en tekenen |in |hun |mid|den,
@@ -132,7 +133,7 @@ transpose:     G
    er gingen rivieren |door |het |dro|ge,
 
 42. omdat Hij Zijn |hei|lig |woord |ge=dacht,
-   aan Abra|ä́m, |Zijn |slaaf.
+   aan Abra|äm, |Zijn |slaaf.
 
 43. En Hij leidde Zijn |volk |uit |met |vreug=de,
    en Zijn uitverkorenen |met |vro|lijk|heid.

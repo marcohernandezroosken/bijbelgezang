@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Have mercy upon us, O Lord God of all
 chapter:       
-heading:       Sirách 33:1–11; 36:17–22
+heading:       Sirach 33:1–11; 36:17–22
 toon:          III.6
 pointering:    palmer
 transpose:     G

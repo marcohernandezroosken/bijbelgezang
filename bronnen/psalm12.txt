@@ -1,3 +1,4 @@
+# controle: f25f0f02e18dd303
 # GEGENEREERD uit tekst/psalmen/psalm012.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm012.md, niet dit bestand
 label:         Psalm
 chapter:       12 (13)

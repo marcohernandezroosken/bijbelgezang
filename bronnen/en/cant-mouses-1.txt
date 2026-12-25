@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of Moüsés I
+label:         Song of Moüses I
 chapter:       
 heading:       Deuteronomy 32:1–21
 toon:          I.8

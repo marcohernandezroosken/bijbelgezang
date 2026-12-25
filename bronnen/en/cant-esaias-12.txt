@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         I will bless thee, O Lord
 chapter:       
-heading:       Esaḯas 12:1–6
+heading:       Esajas 12:1–6
 toon:          VIII.2
 pointering:    palmer
 transpose:     G

@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Blessed art thou
 chapter:       
-heading:       Daniél 3:52–56
+heading:       Daniël 3:52–56
 toon:          VII.5
 pointering:    palmer
 transpose:     G

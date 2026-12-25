@@ -1,4 +1,4 @@
-# controle: 158a8c28b915e1b9
+# controle: 57fba5bc5e202e04
 # GEGENEREERD uit tekst/filippenzen.md door tools/latex2bron.py; bewerk tekst/filippenzen.md, niet dit bestand
 label:         Filippenzen-belijdenis
 chapter:       
@@ -20,8 +20,8 @@ transpose:     G
 9. Daarom heeft God Hem ook uiterma|te |ver|hoogd,
    en Hem een Naam gegeven, die boven |el|ke |naam |is,
 
-10. zodat in de Naam van Iesóus elke |knie |zich |bui=gen |zou:
+10. zodat in de Naam van Jesous elke |knie |zich |bui=gen |zou:
    van degenen, die in de hemel, en die op het land, † en die |on|der =het |land |zijn;
 
-11. en iedere tong openlijk zou belijden: † “Iesóus de Ge|zalf|de |is |Heer”,
+11. en iedere tong openlijk zou belijden: † “Jesous de Ge|zalf|de |is |Heer”,
    tot de glorie van |God |de |Va|der.

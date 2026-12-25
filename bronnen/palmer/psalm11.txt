@@ -1,8 +1,8 @@
-# controle: 7491b9a8fbdc40b1
+# controle: 20bc1ecd90239976
 # GEGENEREERD uit tekst/psalmen/psalm011.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm011.md, niet dit bestand
 label:         Psalm
 chapter:       11 (12)
-psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauíd.
+psalmtitle:    Ten einde toe; over de achtste dag; een psalm van Dauid.
 heading:       Red Mij, o Heer
 toon:          I.2
 alternatief:   VII.1

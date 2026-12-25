@@ -1,9 +1,9 @@
-# controle: 822a340f4c741200
+# controle: 1f0a183f8aafba47
 # GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
 label:         Het gebed van de Heer
 chapter:       
 psalmtitle:    
-heading:       Matthaíos 6:9–13
+heading:       Matthaios 6:9–13
 toon:          VI
 pointering:    palmer
 transpose:     G

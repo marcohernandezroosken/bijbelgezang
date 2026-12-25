@@ -1,9 +1,9 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Ode of Zacharías
+label:         Ode of Zacharias
 chapter:       
 psalmtitle:    67 And his father Zacharias was filled with the Holy Ghost, and prophesied, saying,
-heading:       Lóukas 1:68–79
+heading:       Loukas 1:68–79
 toon:          II.1
 pointering:    palmer
 transpose:     G

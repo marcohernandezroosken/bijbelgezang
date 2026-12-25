@@ -1,3 +1,4 @@
+# controle: 9b6c5501aa9ac9fb
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Sumeon
 chapter:       
