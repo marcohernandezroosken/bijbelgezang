@@ -6,7 +6,8 @@
 #     In A en B wordt een Griekse theta altijd th.
 # C = Byzantijnse/moderne spelling, geen Latijnse vormen: eu = ev/ef, au = av/af, ai = e, ei = i, upsilon = y, beta = b,
 #     delta = d; ook eta = i (aanname), theta = th, ou = ou. Trema waar twee klinkers los klinken.
-# D = de huidige namen zonder klemtoontekens (het trema blijft): maakt het script zelf, zonder kolom.
+# D = de huidige namen zonder klemtoontekens (het trema blijft), en een I aan het begin van een lettergreep vóór een klinker
+#     wordt J (Jesous, Jakob, Esajas; Marco 25 dec.): maakt het script zelf, zonder kolom.
 #
 # naam nu | A | B | C | lettergrepen en klemtoon A | idem B | idem C     (klemtoon in HOOFDLETTERS; leeg = automatisch)
 # --- Nieuwe Testament: namen op -us (A) / -os (B)
@@ -55,7 +56,7 @@ Manassés | Manasses | Manasses | Manassis
 Iób | Job | Job | Iob
 Salomón | Salomon | Salomon | Salomon
 Sirách | Sirach | Sirach | Sirach
-Oseé | Osee | Osee | Osië
+Oseë́ | Oseë | Oseë | Osië
 Amós | Amos | Amos | Amos
 Michaías | Micheas | Micheas | Micheas
 Ioél | Joël | Joël | Ioïl

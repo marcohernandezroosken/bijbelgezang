@@ -27,7 +27,7 @@ NFC = lambda s: unicodedata.normalize("NFC", s)
 LETTER = r"[^\W\d_]|[\u0300-\u036f]"
 
 # afkortingen van boeken waarvan de naam verandert: concordantie (NL) en de canticles (AFK in brenton_psalmen.py)
-AFK_CONC = {"Joz": "Nave", "Joz(A)": "Nave(A)", "Judit": "Judith", "Hos": "Osee", "Micha": "Mich", "Jona": "Jonas",
+AFK_CONC = {"Joz": "Nave", "Joz(A)": "Nave(A)", "Judit": "Judith", "Hos": "Oseë", "Micha": "Mich", "Jona": "Jonas",
             "Obadja": "Abd", "Hab": "Amb", "Sef": "Sof", "Hag": "Agg", "Jes": "Esa", "1 Henoch": "1 Enoch"}
 AFK_CANT = {'"Hab."': '"Amb."', '"Jes."': '"Esa."', '"jona": "Jona"': '"jona": "Jonas"'}
 PROZA_CONC = {"Nehemia": "Nehemias", "Josia": "Josias", "Judit": "Judith", "Henoch": "Enoch", "Salomo": "Salomon", "Joz": "Nave"}
@@ -56,17 +56,36 @@ def namen(versie):
 
 
 def zonder_accent(naam, tabel, klem):
-    """Versie D: de huidige naam zonder klemtoonteken; lettergrepen en klemtoon blijven zoals nu (klemtoon.txt)."""
+    """Versie D: de huidige naam zonder klemtoonteken, en een i die een lettergreep opent vóór een klinker wordt j
+    (I-e-sóus -> Je-sous, E-sa-ḯ-as -> E-sa-jas; Marco 25 dec.). Verder lettergrepen en klemtoon zoals nu."""
     if ROOT not in sys.path:
         sys.path.insert(0, ROOT)
     import psalmpoint as pp
     kaal = lambda s: NFC(unicodedata.normalize("NFD", s).replace("\u0301", ""))
     if kaal(naam) == NFC(naam):                            # geen klemtoonteken (Routh, Korintiërs)
         return
-    tabel[NFC(naam)] = kaal(naam)
-    sy = pp.grieks(naam)
-    if len(sy) > 1:
-        klem.append("-".join(kaal(x).upper() if "\u0301" in unicodedata.normalize("NFD", x) else kaal(x).lower() for x in sy))
+    sy = []                                                # [lettergreep, klemtoon]
+    j = klem_op_i = False
+    for x in pp.grieks(naam):
+        k, acc = kaal(x), "\u0301" in unicodedata.normalize("NFD", x)
+        if j and unicodedata.normalize("NFD", k)[0].lower() not in "aeiou":      # I-za-äk: geen klinker erna, blijft i
+            sy.append([losse_i, klem_op_i])
+            j = False
+        if j:                                              # de i hiervoor wordt de j van deze lettergreep
+            k = j + k.lower()
+            if klem_op_i and sy:
+                sy[-1][1] = True
+            j = False
+        elif k.lower() in ("i", "ï"):
+            j, klem_op_i = ("J" if k.isupper() else "j"), acc
+            losse_i = k
+            continue
+        sy.append([k, acc])
+    if j:
+        raise SystemExit(f"versie D: {naam} eindigt op een losse i")
+    tabel[NFC(naam)] = "".join(k for k, _ in sy)
+    if any(acc for _, acc in sy):
+        klem.append("-".join(k.upper() if acc else k.lower() for k, acc in sy))
 
 
 def vervanger(tabel):
