@@ -1,130 +1,133 @@
-# Naamgeving voor de testversies A en B (Marco 24 dec. 2026); gebruikt door tools/naamgeving.py.
-# Pas gerust aan en draai daarna opnieuw: python3 tools/naamgeving.py a b
+# Naamgeving voor de testversies A, B, C en D (Marco 24-25 dec. 2026); gebruikt door tools/naamgeving.py.
+# Pas gerust aan en draai daarna opnieuw: python3 tools/naamgeving.py a b c d
 #
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
+#     In A en B wordt een Griekse theta altijd th.
+# C = Byzantijnse/moderne spelling, geen Latijnse vormen: eu = ev/ef, au = av/af, ai = e, ei = i, upsilon = y, beta = b,
+#     delta = d; ook eta = i (aanname), theta = th, ou = ou. Trema waar twee klinkers los klinken.
+# D = de huidige namen zonder klemtoontekens (het trema blijft): maakt het script zelf, zonder kolom.
 #
-# Een Griekse theta wordt in beide versies altijd th (Marco 25 dec. 2026).
-#
-# naam nu | A | B | lettergrepen en klemtoon A | idem B     (klemtoon in HOOFDLETTERS; leeg = automatisch)
+# naam nu | A | B | C | lettergrepen en klemtoon A | idem B | idem C     (klemtoon in HOOFDLETTERS; leeg = automatisch)
 # --- Nieuwe Testament: namen op -us (A) / -os (B)
-Matthaíos | Mattheüs | Mattheös | mat-THE-üs | mat-THE-ös
-Márkos | Markus | Markos
-Lóukas | Lukas | Lukas
-Ioánnes | Johannes | Joannes | jo-HAN-nes | jo-AN-nes
-Iákobos | Jakobus | Jakobos | ja-KO-bus | ja-KO-bos
-Pétros | Petrus | Petros
-Páulos | Paulus | Paulos
-Timótheos | Timotheüs | Timotheös | ti-MO-the-üs | ti-MO-the-ös
-Títos | Titus | Titos
-Filémon | Filemon | Filemon
-Ióudas | Judas | Judas
-Iesóus | Jezus | Jezus | JE-zus | JE-zus
-Mariám | Maria | Mariam | ma-RI-a | MA-ri-am
-Sumeón | Simeon | Symeon | SI-me-on | SY-me-on
-Zacharías | Zacharias | Zacharias | za-cha-RI-as | za-cha-RI-as
-Tessalonicenzen | Thessalonicenzen | Thessalonicenzen
+Matthaíos | Mattheüs | Mattheös | Mattheos | mat-THE-üs | mat-THE-ös | mat-THE-os
+Márkos | Markus | Markos | Markos
+Lóukas | Lukas | Lukas | Loukas
+Ioánnes | Johannes | Joannes | Ioannis | jo-HAN-nes | jo-AN-nes | i-o-AN-nis
+Iákobos | Jakobus | Jakobos | Iakobos | ja-KO-bus | ja-KO-bos | i-A-ko-bos
+Pétros | Petrus | Petros | Petros
+Páulos | Paulus | Paulos | Pavlos |  |  | PAV-los
+Timótheos | Timotheüs | Timotheös | Timotheos | ti-MO-the-üs | ti-MO-the-ös
+Títos | Titus | Titos | Titos
+Filémon | Filemon | Filemon | Filimon
+Ióudas | Judas | Judas | Ioudas
+Iesóus | Jezus | Jezus | Iisous | JE-zus | JE-zus | i-i-SOUS
+Mariám | Maria | Mariam | Mariam | ma-RI-a | MA-ri-am | ma-ri-AM
+Sumeón | Simeon | Symeon | Symeon | SI-me-on | SY-me-on | sy-me-ON
+Zacharías | Zacharias | Zacharias | Zacharias | za-cha-RI-as | za-cha-RI-as | za-cha-RI-as
+Tessalonicenzen | Thessalonicenzen | Thessalonicenzen | Thessalonicenzen
+Korintiërs | Korinthiërs | Korinthiërs | Korinthiërs
 # --- Oude Testament: personen
-Abraä́m | Abraham | Abraham | A-bra-ham | A-bra-ham
-Izaä́k | Izaäk | Izaäk | I-za-äk | I-za-äk
-Iakób | Jakob | Jakob | JA-kob | JA-kob
-Ioséf | Jozef | Jozef | JO-zef | JO-zef
-Moüsés | Moyzes | Moyzes | MOY-zes | MOY-zes
-Dauíd | David | David | DA-vid | DA-vid
-Saóul | Saul | Saul | SAUL | SAUL
-Abessalóm | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom
-Choúsi | Chusi | Chusi | CHU-si | CHU-si
-Iemení | Jemeni | Jemeni | JE-me-ni | JE-me-ni
-Raä́b | Rahab | Rahab | RA-hab | RA-hab
-Chanaä́n | Chanaän | Chanaän | CHA-na-än | CHA-na-än
-Ezekías | Ezechias | Ezechias | e-ze-CHI-as | e-ze-CHI-as
-Azarías | Azarias | Azarias
+Abraä́m | Abraham | Abraham | Abraäm | A-bra-ham | A-bra-ham | a-bra-ÄM
+Izaä́k | Izaäk | Izaäk | Isaäk | I-za-äk | I-za-äk | i-sa-ÄK
+Iakób | Jakob | Jakob | Iakob | JA-kob | JA-kob | i-a-KOB
+Ioséf | Jozef | Jozef | Iosif | JO-zef | JO-zef | i-o-SIF
+Moüsés | Moyzes | Moyzes | Moÿsis | MOY-zes | MOY-zes | mo-ÿ-SIS
+Dauíd | David | David | David | DA-vid | DA-vid | da-VID
+Saóul | Saul | Saul | Saoul | SAUL | SAUL | sa-OUL
+Abessalóm | Abessalom | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom | a-bes-sa-LOM
+Choúsi | Chusi | Chusi | Chousi | CHU-si | CHU-si | chou-SI
+Iemení | Jemeni | Jemeni | Iemeni | JE-me-ni | JE-me-ni | i-e-me-NI
+Raä́b | Rahab | Rahab | Raäb | RA-hab | RA-hab | ra-ÄB
+Chanaä́n | Chanaän | Chanaän | Chanaän | CHA-na-än | CHA-na-än | cha-na-ÄN
+Ezekías | Ezechias | Ezechias | Ezekias | e-ze-CHI-as | e-ze-CHI-as | e-ze-KI-as
+Azarías | Azarias | Azarias | Azarias
 # --- Oude Testament: boeken
-Naué | Nave | Nave
-Routh | Ruth | Ruth
-Samouél | Samuël | Samuël
-Ésdras | Esdras | Esdras
-Neemías | Nehemias | Nehemias
-Esthér | Esther | Esther
-Ioudíth | Judith | Judith
-Tobít | Tobit | Tobit
-Manassés | Manasses | Manasses
-Iób | Job | Job
-Salomón | Salomon | Salomon
-Sirách | Sirach | Sirach
-Oseé | Osee | Osee
-Amós | Amos | Amos
-Michaías | Micheas | Micheas
-Ioél | Joël | Joël
-Abdióu | Abdias | Abdias
-Ionás | Jonas | Jonas
-Naóum | Nahum | Nahum
-Ambakóum | Ambakum | Ambakum
-Sofonías | Sofonias | Sofonias
-Aggaíos | Aggeüs | Aggeös
-Malachías | Malachias | Malachias
-Esaḯas | Esaias | Esaias
-Ieremías | Jeremias | Jeremias
-Baróuch | Baruch | Baruch
-Iezekiél | Ezechiël | Ezechiël
-Sousánna | Susanna | Susanna
-Daniél | Daniël | Daniël
-Enóch | Enoch | Enoch
-Enó | Eno | Eno
+Naué | Nave | Nave | Navi
+Routh | Ruth | Ruth | Routh
+Samouél | Samuël | Samuël | Samouil
+Ésdras | Esdras | Esdras | Esdras
+Neemías | Nehemias | Nehemias | Neemias
+Esthér | Esther | Esther | Esthir
+Ioudíth | Judith | Judith | Ioudith
+Tobít | Tobit | Tobit | Tobit
+Manassés | Manasses | Manasses | Manassis
+Iób | Job | Job | Iob
+Salomón | Salomon | Salomon | Salomon
+Sirách | Sirach | Sirach | Sirach
+Oseé | Osee | Osee | Osië
+Amós | Amos | Amos | Amos
+Michaías | Micheas | Micheas | Micheas
+Ioél | Joël | Joël | Ioïl
+Abdióu | Abdias | Abdias | Abdiou
+Ionás | Jonas | Jonas | Ionas
+Naóum | Nahum | Nahum | Naoum
+Ambakóum | Ambakum | Ambakum | Ambakoum
+Sofonías | Sofonias | Sofonias | Sofonias
+Aggaíos | Aggeüs | Aggeös | Aggeos
+Malachías | Malachias | Malachias | Malachias
+Esaḯas | Esaias | Esaias | Isaïas
+Ieremías | Jeremias | Jeremias | Ieremias
+Baróuch | Baruch | Baruch | Barouch
+Iezekiél | Ezechiël | Ezechiël | Iezekiil
+Sousánna | Susanna | Susanna | Sousanna
+Daniél | Daniël | Daniël | Daniil
+Enóch | Enoch | Enoch | Enoch
+Enó | Eno | Eno | Eno
 # --- overig
-Allelóuia | Alleluja | Alleluja | al-le-LU-ja | al-le-LU-ja
-Géënna | Gehenna | Gehenna
-Tártaros | Tartarus | Tartaros
+Allelóuia | Alleluja | Alleluja | Allilouia | al-le-LU-ja | al-le-LU-ja | al-li-LOU-i-a
+Géënna | Gehenna | Gehenna | Geënna
+Tártaros | Tartarus | Tartaros | Tartaros
 # --- Enoch: personen, engelen en plaatsen
-Ábel | Abel | Abel
-Káïn | Kaïn | Kaïn
-Nóë | Noë | Noë
-Iáred | Jared | Jared
-Lámech | Lamech | Lamech
-Lémech | Lemech | Lemech
-Mathousálek | Mathusalek | Mathusalek
-Michaél | Michaël | Michaël
-Gabriél | Gabriël | Gabriël
-Rafaél | Rafaël | Rafaël
-Ouriél | Uriël | Uriël
-Sariél | Sariël | Sariël
-Ragouél | Raguël | Raguël
-Remiél | Remiël | Remiël
-Istraél | Istraël | Istraël
-Azaél | Azaël | Azaël
-Aséäl | Aseäl | Aseäl
-Semiazás | Semiazas | Semiazas
-Semiazá | Semiaza | Semiaza
-Arathák | Arathak | Arathak
-Kimbrá | Kimbra | Kimbra
-Sammané | Sammane | Sammane
-Arearós | Arearos | Arearos
-Semiél | Semiël | Semiël
-Iomiél | Jomiël | Jomiël
-Chochariél | Chochariël | Chochariël
-Ezekiél | Ezechiël | Ezechiël
-Batriél | Batriël | Batriël
-Sathiél | Sathiël | Sathiël
-Atriél | Atriël | Atriël
-Tamiél | Tamiël | Tamiël
-Barakiél | Barakiël | Barakiël
-Ananthná | Ananthna | Ananthna
-Thoniél | Thoniël | Thoniël
-Ramiél | Ramiël | Ramiël
-Rakiél | Rakiël | Rakiël
-Touriél | Turiël | Turiël
-Armarós | Armaros | Armaros
-Chochiél | Chochiël | Chochiël
-Dadouél | Daduël | Daduël
-Zotiél | Zotiël | Zotiël
-Seriél | Seriël | Seriël
-Senisél | Senisel | Senisel
-Ebelsatá | Ebelsata | Ebelsata
-Mandobará | Mandobara | Mandobara
-Babderá | Babdera | Babdera
-Hermoniím | Hermoniïm | Hermoniïm
-Hermóm | Hermom | Hermom
+Ábel | Abel | Abel | Abel
+Káïn | Kaïn | Kaïn | Kaïn
+Nóë | Noë | Noë | Noë
+Iáred | Jared | Jared | Iared
+Lámech | Lamech | Lamech | Lamech
+Lémech | Lemech | Lemech | Lemech
+Mathousálek | Mathusalek | Mathusalek | Mathousalek
+Michaél | Michaël | Michaël | Michaïl
+Gabriél | Gabriël | Gabriël | Gabriil
+Rafaél | Rafaël | Rafaël | Rafaïl
+Ouriél | Uriël | Uriël | Ouriil
+Sariél | Sariël | Sariël | Sariil
+Ragouél | Raguël | Raguël | Ragouil
+Remiél | Remiël | Remiël | Remiil
+Istraél | Istraël | Istraël | Istraïl
+Azaél | Azaël | Azaël | Azaïl
+Aséäl | Aseäl | Aseäl | Aseäl
+Semiazás | Semiazas | Semiazas | Semiazas
+Semiazá | Semiaza | Semiaza | Semiaza
+Arathák | Arathak | Arathak | Arathak
+Kimbrá | Kimbra | Kimbra | Kimbra
+Sammané | Sammane | Sammane | Sammani
+Arearós | Arearos | Arearos | Arearos
+Semiél | Semiël | Semiël | Semiil
+Iomiél | Jomiël | Jomiël | Iomiil
+Chochariél | Chochariël | Chochariël | Chochariil
+Ezekiél | Ezechiël | Ezechiël | Ezekiil
+Batriél | Batriël | Batriël | Batriil
+Sathiél | Sathiël | Sathiël | Sathiil
+Atriél | Atriël | Atriël | Atriil
+Tamiél | Tamiël | Tamiël | Tamiil
+Barakiél | Barakiël | Barakiël | Barakiil
+Ananthná | Ananthna | Ananthna | Ananthna
+Thoniél | Thoniël | Thoniël | Thoniil
+Ramiél | Ramiël | Ramiël | Ramiil
+Rakiél | Rakiël | Rakiël | Rakiil
+Touriél | Turiël | Turiël | Touriil
+Armarós | Armaros | Armaros | Armaros
+Chochiél | Chochiël | Chochiël | Chochiil
+Dadouél | Daduël | Daduël | Dadouil
+Zotiél | Zotiël | Zotiël | Zotiil
+Seriél | Seriël | Seriël | Seriil
+Senisél | Senisel | Senisel | Senisil
+Ebelsatá | Ebelsata | Ebelsata | Ebelsata
+Mandobará | Mandobara | Mandobara | Mandobara
+Babderá | Babdera | Babdera | Babdira
+Hermoniím | Hermoniïm | Hermoniïm | Hermoniïm
+Hermóm | Hermom | Hermom | Hermom
 # --- nog niet in de vertaalde teksten (24 dec.); alvast vastgelegd. Marco 24 dec.: in B ook hier de Griekse vorm
-Aléxandros | Alexander | Alexandros
-Kúros | Cyrus | Kyros
-Akúlas | Aquila | Akylas
+Aléxandros | Alexander | Alexandros | Alexandros
+Kúros | Cyrus | Kyros | Kyros
+Akúlas | Aquila | Akylas | Akylas

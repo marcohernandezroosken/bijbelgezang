@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ἀντιλαμβάνω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie C</b> · <a href="../../versie-a/concordantie/antilambano.html">A</a> <a href="../../versie-b/concordantie/antilambano.html">B</a> <a href="../../versie-d/concordantie/antilambano.html">D</a> · <a href="../../concordantie/antilambano.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>ἀντιλαμβάνω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord (meestal medium: ἀντιλαμβάνομαι)</span><span class="l-en" lang="en">verb (mostly middle: ἀντιλαμβάνομαι)</span></span><span><span class="l-nl" lang="nl">LXX 40 · deutero 13 · NT 3 · 1 Henoch 1</span><span class="l-en" lang="en">LXX 40 · deutero 13 · NT 3 · 1 Enoch 1</span></span><span><span class="l-nl" lang="nl">psalm 17: vers 36 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verse 36 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ἀντιλαμβάνω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἀντιλαμβάνω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89).</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ἀντιλαμβάνω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ἀντιλαμβάνω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89).</p>
+<h2><span class="l-nl" lang="nl">A. Vastpakken, grijpen; zich vasthouden aan (God, wijsheid, de wet, vreemde goden)</span><span class="l-en" lang="en">A. Taking hold of, grasping; clinging to (God, wisdom, the law, foreign gods)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>vastpakken · grijpen · zich vastklampen aan</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>take hold of · grasp · cling to</b></p>
+<ul>
+<li><strong>Gen 48:17</strong> <span class="gr">ἰδὼν δὲ Ιωσηφ ὅτι ἐπέβαλεν ὁ πατὴρ τὴν δεξιὰν αὐτοῦ ἐπὶ τὴν κεφαλὴν Εφραιμ βαρὺ αὐτῷ κατεφάνη καὶ <strong>ἀντελάβετο</strong> Ιωσηφ τῆς χειρὸς τοῦ πατρὸς αὐτοῦ ἀφελεῖν αὐτὴν ἀπὸ τῆς κεφαλῆς Εφραιμ ἐπὶ τὴν κεφαλὴν Μανασση</span><span class="en">And Joseph having seen that his father put his right hand on the head of Ephraim—it seemed grievous to him; and Joseph <u>took hold of</u> the hand of his father, to remove it from the head of Ephraim to the head of Manasse.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 9:9</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 9:9</span></strong> <span class="gr">καὶ ἐροῦσιν ἀνθ᾿ ὧν ἐγκατέλιπον κύριον θεὸν αὐτῶν ὃς ἐξήγαγεν τοὺς πατέρας αὐτῶν ἐξ Αἰγύπτου ἐξ οἴκου δουλείας καὶ <strong>ἀντελάβοντο</strong> θεῶν ἀλλοτρίων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν κύριος ἐπ᾿ αὐτοὺς τὴν κακίαν ταύτην</span><span class="en">And men shall say, Because they forsook the Lord their God, who brought out their fathers from Egypt, out of the house of bondage, and they <u>attached themselves</u> to strange gods, and worshipped them, and served them: therefore the Lord has brought this evil upon them.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 7:22</span><span class="l-en" lang="en">2 Chr 7:22</span></strong> <span class="gr">καὶ ἐροῦσιν διότι ἐγκατέλιπον κύριον τὸν θεὸν τῶν πατέρων αὐτῶν τὸν ἐξαγαγόντα αὐτοὺς ἐκ γῆς Αἰγύπτου καὶ <strong>ἀντελάβοντο</strong> θεῶν ἑτέρων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν ἐπ᾿ αὐτοὺς πᾶσαν τὴν κακίαν ταύτην</span><span class="en">And men shall say, Because they forsook the Lord God of their fathers, who brought them out of the land of Egypt, and they <u>attached themselves</u> to other gods, and worshipped them, and served them: and therefore he has brought upon them all this evil.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 2:48</span><span class="l-en" lang="en">1 Macc 2:48</span></strong> <span class="gr">καὶ <strong>ἀντελάβοντο</strong> τοῦ νόμου ἐκ χειρὸς τῶν ἐθνῶν καὶ τῶν βασιλέων καὶ οὐκ ἔδωκαν κέρας τῷ ἁμαρτωλῷ</span><span class="en">So they <u>recovered</u> the law out of the hand of the Gentiles, and out of the hand of kings, neither suffered they the sinner to triumph.</span></li>
+<li><strong><span class="l-nl" lang="nl">Micha 6:6</span><span class="l-en" lang="en">Mic 6:6</span></strong> <span class="gr">ἐν τίνι καταλάβω τὸν κύριον <strong>ἀντιλήμψομαι</strong> θεοῦ μου ὑψίστου εἰ καταλήμψομαι αὐτὸν ἐν ὁλοκαυτώμασιν ἐν μόσχοις ἐνιαυσίοις</span><span class="en">Wherewithal shall I reach the Lord, and <u>lay hold of</u> my God most high? shall I reach him by whole-burnt-offerings, by calves of a year old?</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 41:9</span><span class="l-en" lang="en">Isa 41:9</span></strong> <span class="gr">οὗ <strong>ἀντελαβόμην</strong> ἀπ᾿ ἄκρων τῆς γῆς καὶ ἐκ τῶν σκοπιῶν αὐτῆς ἐκάλεσά σε καὶ εἶπά σοι παῖς μου εἶ ἐξελεξάμην σε καὶ οὐκ ἐγκατέλιπόν σε</span><span class="en">whom I have <u>taken hold of</u> from the ends of the earth, and from the high places of it I have called thee, and said to thee, Thou art my servant; I have chosen thee, and I have not forsaken thee.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 51:18</span><span class="l-en" lang="en">Isa 51:18</span></strong> <span class="gr">καὶ οὐκ ἦν ὁ παρακαλῶν σε ἀπὸ πάντων τῶν τέκνων σου ὧν ἔτεκες καὶ οὐκ ἦν ὁ <strong>ἀντιλαμβανόμενος</strong> τῆς χειρός σου οὐδὲ ἀπὸ πάντων τῶν υἱῶν σου ὧν ὕψωσας</span><span class="en">and there was none to comfort thee of all the children whom thou borest; and there was none to <u>take hold of</u> thine hand, not even of all the children whom thou hast reared.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 64:6</span><span class="l-en" lang="en">Isa 64:6</span></strong> <span class="gr">καὶ οὐκ ἔστιν ὁ ἐπικαλούμενος τὸ ὄνομά σου καὶ ὁ μνησθεὶς <strong>ἀντιλαβέσθαι</strong> σου ὅτι ἀπέστρεψας τὸ πρόσωπόν σου ἀφ᾿ ἡμῶν καὶ παρέδωκας ἡμᾶς διὰ τὰς ἁμαρτίας ἡμῶν</span><span class="en">And there is none that calls upon thy name, or that remembers to <u>take hold on</u> thee: for thou hast turned thy face away from us, and hast delivered us up because of our sins.</span></li>
+<li><strong>Bar 3:21</strong> <span class="gr">οὐδὲ συνῆκαν τρίβους αὐτῆς οὐδὲ <strong>ἀντελάβοντο</strong> αὐτῆς οἱ υἱοὶ αὐτῶν ἀπὸ τῆς ὁδοῦ αὐτῶν πόρρω ἐγενήθησαν</span><span class="en">nor understood the paths thereof, nor <u>laid hold of</u> it: their children were far off from that way.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Helpen, bijstaan, ondersteunen (vooral God die helpt; ook mensen onder elkaar)</span><span class="l-en" lang="en">B. Helping, supporting (above all God who helps; also people helping each other)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>helpen · bijstaan · ondersteunen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>help · support · uphold</b></p>
+<ul>
+<li><strong>Lev 25:35</strong> <span class="gr">ἐὰν δὲ πένηται ὁ ἀδελφός σου καὶ ἀδυνατήσῃ ταῖς χερσὶν παρὰ σοί <strong>ἀντιλήμψῃ</strong> αὐτοῦ ὡς προσηλύτου καὶ παροίκου καὶ ζήσεται ὁ ἀδελφός σου μετὰ σοῦ</span><span class="en">And if thy brother who is with thee become poor, and he fail in resources with thee, thou shalt <u>help</u> him as a stranger and a sojourner, and thy brother shall live with thee.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Kon(1 Kon) 9:11</span><span class="l-en" lang="en">3 Kgdms (1 Kgs) 9:11</span></strong> <span class="gr">Χιραμ βασιλεὺς Τύρου <strong>ἀντελάβετο</strong> τοῦ Σαλωμων ἐν ξύλοις κεδρίνοις καὶ ἐν ξύλοις πευκίνοις καὶ ἐν χρυσίῳ καὶ ἐν παντὶ θελήματι αὐτοῦ τότε ἔδωκεν ὁ βασιλεὺς τῷ Χιραμ εἴκοσι πόλεις ἐν τῇ γῇ τῇ Γαλιλαίᾳ</span><span class="en">Chiram king of Tyre <u>helped</u> Solomon with cedar wood, and fir wood, and with gold, and all that he wished for: then the king gave Chiram twenty cities in the land of Galilee.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 22:17</span><span class="l-en" lang="en">1 Chr 22:17</span></strong> <span class="gr">καὶ ἐνετείλατο Δαυιδ τοῖς πᾶσιν ἄρχουσιν Ισραηλ <strong>ἀντιλαβέσθαι</strong> τῷ Σαλωμων υἱῷ αὐτοῦ</span><span class="en">And David charged all the chief men of Israel to <u>help</u> Solomon his son, saying,</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 28:15</span><span class="l-en" lang="en">2 Chr 28:15</span></strong> <span class="gr">καὶ ἀνέστησαν ἄνδρες οἳ ἐπεκλήθησαν ἐν ὀνόματι καὶ <strong>ἀντελάβοντο</strong> τῆς αἰχμαλωσίας καὶ πάντας τοὺς γυμνοὺς περιέβαλον ἀπὸ τῶν σκύλων καὶ ἐνέδυσαν αὐτοὺς καὶ ὑπέδησαν αὐτοὺς καὶ ἔδωκαν φαγεῖν καὶ ἀλείψασθαι καὶ <strong>ἀντελάβοντο</strong> ἐν ὑποζυγίοις παντὸς ἀσθενοῦντος καὶ κατέστησαν αὐτοὺς εἰς Ιεριχω πόλιν φοινίκων πρὸς τοὺς ἀδελφοὺς αὐτῶν καὶ ἐπέστρεψαν εἰς Σαμάρειαν</span><span class="en">And the men who were called by name rose up, and <u>took hold of</u> the prisoners, and clothed all the naked from the spoils, and gave them garments and shoes, and gave them food to eat, and oil to anoint themselves with, and they <u>helped</u> also every one that was weak with asses, and placed them in Jericho, the city of palm-trees, with their brethren; and they returned to Samaria.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 28:23</span><span class="l-en" lang="en">2 Chr 28:23</span></strong> <span class="gr">ἐκζητήσω τοὺς θεοὺς Δαμασκοῦ τοὺς τύπτοντάς με καὶ εἶπεν ὅτι θεοὶ βασιλέως Συρίας αὐτοὶ κατισχύσουσιν αὐτούς αὐτοῖς τοίνυν θύσω καὶ <strong>ἀντιλήμψονταί</strong> μου καὶ αὐτοὶ ἐγένοντο αὐτῷ εἰς σκῶλον καὶ παντὶ Ισραηλ</span><span class="en">I will seek after the gods of Damascus that smite me. And he said, Forasmuch as the gods of the king of Syria themselves strengthen them, therefore will I sacrifice to them, and they will <u>help</u> me. But they became a stumbling-block to him, and to all Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 29:34</span><span class="l-en" lang="en">2 Chr 29:34</span></strong> <span class="gr">ἀλλ᾿ ἢ οἱ ἱερεῖς ὀλίγοι ἦσαν καὶ οὐκ ἐδύναντο δεῖραι τὴν ὁλοκαύτωσιν καὶ <strong>ἀντελάβοντο</strong> αὐτῶν οἱ ἀδελφοὶ αὐτῶν οἱ Λευῖται ἕως οὗ συνετελέσθη τὸ ἔργον καὶ ἕως οὗ ἡγνίσθησαν οἱ ἱερεῖς ὅτι οἱ Λευῖται προθύμως ἡγνίσθησαν παρὰ τοὺς ἱερεῖς</span><span class="en">But the priests were few, and could not flay the whole-burnt-offering, so their brethren the Levites <u>helped</u> them, until the work was finished, and until the priests had purified themselves: for the Levites more zealously purified themselves than the priests.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 13:5</span><span class="l-en" lang="en">Jdt 13:5</span></strong> <span class="gr">ὅτι νῦν καιρὸς <strong>ἀντιλαβέσθαι</strong> τῆς κληρονομίας σου καὶ ποιῆσαι τὸ ἐπιτήδευμά μου εἰς θραῦσμα ἐχθρῶν οἳ ἐπανέστησαν ἡμῖν</span><span class="en">For now is the time to <u>help</u> thine inheritance, and to execute my enterprise to the destruction of the enemies which are risen against us.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 14:15</span><span class="l-en" lang="en">2 Macc 14:15</span></strong> <span class="gr">ἀκούσαντες δὲ τὴν τοῦ Νικάνορος ἔφοδον καὶ τὴν ἐπίθεσιν τῶν ἐθνῶν καταπασάμενοι γῆν ἐλιτάνευον τὸν ἄχρι αἰῶνος συστήσαντα τὸν αὑτοῦ λαόν ἀεὶ δὲ μετ᾿ ἐπιφανείας <strong>ἀντιλαμβανόμενον</strong> τῆς ἑαυτοῦ μερίδος</span><span class="en">Now when the Jews heard of Nicanor's coming, and that the heathen were up against them, they cast earth upon their heads, and made supplication to him that had established his people for ever, and who always <u>helpeth</u> his portion with manifestation of his presence.</span></li>
+<li><strong>Ps 3:6</strong> <span class="gr">ἐγὼ ἐκοιμήθην καὶ ὕπνωσα ἐξηγέρθην ὅτι κύριος <strong>ἀντιλήμψεταί</strong> μου</span><span class="en">I lay down and slept; I awaked; for the Lord will <u>help</u> me.</span></li>
+<li><strong>Ps 17:36</strong> <span class="gr">καὶ ἔδωκάς μοι ὑπερασπισμὸν σωτηρίας μου καὶ ἡ δεξιά σου <strong>ἀντελάβετό</strong> μου καὶ ἡ παιδεία σου ἀνώρθωσέν με εἰς τέλος καὶ ἡ παιδεία σου αὐτή με διδάξει</span><span class="en">And thou hast made me secure in my salvation: and thy right hand has <u>helped</u> me, and thy correction has upheld me to the end; yea, thy correction itself shall instruct me.</span></li>
+<li><strong>Ps 19:3</strong> <span class="gr">ἐξαποστείλαι σοι βοήθειαν ἐξ ἁγίου καὶ ἐκ Σιων <strong>ἀντιλάβοιτό</strong> σου</span><span class="en">Send thee help from the sanctuary, and <u>aid</u> thee out of Sion.</span></li>
+<li><strong>Ps 39:12</strong> <span class="gr">σὺ δέ κύριε μὴ μακρύνης τοὺς οἰκτιρμούς σου ἀπ᾿ ἐμοῦ τὸ ἔλεός σου καὶ ἡ ἀλήθειά σου διὰ παντὸς <strong>ἀντελάβοντό</strong> μου</span><span class="en">But thou, Lord, remove not thy compassion far from me; thy mercy and thy truth have <u>helped</u> me continually.</span></li>
+<li><strong>Ps 40:13</strong> <span class="gr">ἐμοῦ δὲ διὰ τὴν ἀκακίαν <strong>ἀντελάβου</strong> καὶ ἐβεβαίωσάς με ἐνώπιόν σου εἰς τὸν αἰῶνα</span><span class="en">But thou didst <u>help</u> me because of mine innocence, and hast established me before thee for ever.</span></li>
+<li><strong>Ps 47:4</strong> <span class="gr">ὁ θεὸς ἐν ταῖς βάρεσιν αὐτῆς γινώσκεται ὅταν <strong>ἀντιλαμβάνηται</strong> αὐτῆς</span><span class="en">God is known in her palaces, when he <u>undertakes to help</u> her.</span></li>
+<li><strong>Ps 62:9</strong> <span class="gr">ἐκολλήθη ἡ ψυχή μου ὀπίσω σου ἐμοῦ <strong>ἀντελάβετο</strong> ἡ δεξιά σου</span><span class="en">My soul has kept very close behind thee: thy right hand has <u>upheld</u> me.</span></li>
+<li><strong>Ps 68:30</strong> <span class="gr">πτωχὸς καὶ ἀλγῶν εἰμι ἐγώ καὶ ἡ σωτηρία τοῦ προσώπου σου ὁ θεός <strong>ἀντελάβετό</strong> μου</span><span class="en">I am poor and sorrowful; but the salvation of thy countenance has <u>helped</u> me.</span></li>
+<li><strong>Ps 88:44</strong> <span class="gr">ἀπέστρεψας τὴν βοήθειαν τῆς ῥομφαίας αὐτοῦ καὶ οὐκ <strong>ἀντελάβου</strong> αὐτοῦ ἐν τῷ πολέμῳ</span><span class="en">Thou hast turned back the help of his sword, and hast not <u>helped</u> him in the battle.</span></li>
+<li><strong>Ps 106:17</strong> <span class="gr"><strong>ἀντελάβετο</strong> αὐτῶν ἐξ ὁδοῦ ἀνομίας αὐτῶν διὰ γὰρ τὰς ἀνομίας αὐτῶν ἐταπεινώθησαν</span><span class="en">He <u>helped</u> them out of the way of their iniquity; for they were brought low because of their iniquities.</span></li>
+<li><strong>Ps 117:13</strong> <span class="gr">ὠσθεὶς ἀνετράπην τοῦ πεσεῖν καὶ ὁ κύριος <strong>ἀντελάβετό</strong> μου</span><span class="en">I was thrust, and sorely shaken, that I might fall: but the Lord <u>helped</u> me.</span></li>
+<li><strong>Ps 118:116</strong> <span class="gr"><strong>ἀντιλαβοῦ</strong> μου κατὰ τὸ λόγιόν σου καὶ ζήσομαι καὶ μὴ καταισχύνῃς με ἀπὸ τῆς προσδοκίας μου</span><span class="en"><u>Uphold</u> me according to thy word, and quicken me; and make me not ashamed of my expectation.</span></li>
+<li><strong>Ps 138:13</strong> <span class="gr">ὅτι σὺ ἐκτήσω τοὺς νεφρούς μου κύριε <strong>ἀντελάβου</strong> μου ἐκ γαστρὸς μητρός μου</span><span class="en">For thou, O Lord, hast possessed my reins; thou hast <u>helped</u> me from my mother's womb.</span></li>
+<li><strong><span class="l-nl" lang="nl">Oden 9:54</span><span class="l-en" lang="en">Odes 9:54</span></strong> <span class="gr"><strong>ἀντελάβετο</strong> Ισραηλ παιδὸς αὐτοῦ μνησθῆναι ἐλέους</span><span class="en">He hath <u>holpen</u> his servant Israel, in remembrance of his mercy; <em>(KJV)</em></span><span class="nb l-nl" lang="nl">Ode 9 = Lk 1:46–55, 68–79; Engels: KJV.</span><span class="nb l-en" lang="en">Ode 9 = Luke 1:46–55, 68–79; English: KJV.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 11:28</span><span class="l-en" lang="en">Prov 11:28</span></strong> <span class="gr">ὁ πεποιθὼς ἐπὶ πλούτῳ οὗτος πεσεῖται ὁ δὲ <strong>ἀντιλαμβανόμενος</strong> δικαίων οὗτος ἀνατελεῖ</span><span class="en">He that trusts in wealth shall fall; but he that <u>helps</u> righteous men shall rise.</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 2:18</span><span class="l-en" lang="en">Wis 2:18</span></strong> <span class="gr">εἰ γάρ ἐστιν ὁ δίκαιος υἱὸς θεοῦ <strong>ἀντιλήμψεται</strong> αὐτοῦ καὶ ῥύσεται αὐτὸν ἐκ χειρὸς ἀνθεστηκότων</span><span class="en">For if the just man be the son of God, he will <u>help</u> him, and deliver him from the hand of his enemies.</span></li>
+<li><strong>Sir 2:6</strong> <span class="gr">πίστευσον αὐτῷ καὶ <strong>ἀντιλήμψεταί</strong> σου εὔθυνον τὰς ὁδούς σου καὶ ἔλπισον ἐπ᾿ αὐτόν</span><span class="en">Believe in him, and he will <u>help</u> thee; order thy way aright, and trust in him.</span></li>
+<li><strong>Sir 3:12</strong> <span class="gr">τέκνον <strong>ἀντιλαβοῦ</strong> ἐν γήρᾳ πατρός σου καὶ μὴ λυπήσῃς αὐτὸν ἐν τῇ ζωῇ αὐτοῦ</span><span class="en">My son, <u>help</u> thy father in his age, and grieve him not as long as he liveth.</span></li>
+<li><strong>Sir 12:4</strong> <span class="gr">δὸς τῷ εὐσεβεῖ καὶ μὴ <strong>ἀντιλάβῃ</strong> τοῦ ἁμαρτωλοῦ</span><span class="en">Give to the godly man, and <u>help</u> not a sinner.</span></li>
+<li><strong>Sir 12:7</strong> <span class="gr">δὸς τῷ ἀγαθῷ καὶ μὴ <strong>ἀντιλάβῃ</strong> τοῦ ἁμαρτωλοῦ</span><span class="en">Give unto the good, and <u>help</u> not the sinner.</span></li>
+<li><strong>Sir 29:9</strong> <span class="gr">χάριν ἐντολῆς <strong>ἀντιλαβοῦ</strong> πένητος καὶ κατὰ τὴν ἔνδειαν αὐτοῦ μὴ ἀποστρέψῃς αὐτὸν κενόν</span><span class="en"><u>Help</u> the poor for the commandment's sake, and turn him not away because of his poverty.</span></li>
+<li><strong>Sir 29:20</strong> <span class="gr"><strong>ἀντιλαβοῦ</strong> τοῦ πλησίον κατὰ δύναμίν σου καὶ πρόσεχε σεαυτῷ μὴ ἐμπέσῃς</span><span class="en"><u>Help</u> thy neighbour according to thy power, and beware that thou thyself fall not into the same.</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 16:3</span><span class="l-en" lang="en">Pss. Sol. 16:3</span></strong> <span class="gr">ἐν τῷ διενεχθῆναι ψυχήν μου ἀπὸ κυρίου θεοῦ Ισραηλ εἰ μὴ ὁ κύριος <strong>ἀντελάβετό</strong> μου τῷ ἐλέει αὐτοῦ εἰς τὸν αἰῶνα</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 16:5</span><span class="l-en" lang="en">Pss. Sol. 16:5</span></strong> <span class="gr">ἐξομολογήσομαί σοι ὁ θεός ὅτι <strong>ἀντελάβου</strong> μου εἰς σωτηρίαν καὶ οὐκ ἐλογίσω με μετὰ τῶν ἁμαρτωλῶν εἰς ἀπώλειαν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 9:6</span><span class="l-en" lang="en">Isa 9:6</span></strong> <span class="gr">μεγάλη ἡ ἀρχὴ αὐτοῦ καὶ τῆς εἰρήνης αὐτοῦ οὐκ ἔστιν ὅριον ἐπὶ τὸν θρόνον Δαυιδ καὶ τὴν βασιλείαν αὐτοῦ κατορθῶσαι αὐτὴν καὶ <strong>ἀντιλαβέσθαι</strong> αὐτῆς ἐν δικαιοσύνῃ καὶ ἐν κρίματι ἀπὸ τοῦ νῦν καὶ εἰς τὸν αἰῶνα χρόνον ὁ ζῆλος κυρίου σαβαωθ ποιήσει ταῦτα</span><span class="en">His government shall be great, and of his peace there is no end: it shall be upon the throne of David, and upon his kingdom, to establish it, and to <u>support</u> it with judgment and with righteousness, from henceforth and for ever. The zeal of the Lord of hosts shall perform this.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 26:3</span><span class="l-en" lang="en">Isa 26:3</span></strong> <span class="gr"><strong>ἀντιλαμβανόμενος</strong> ἀληθείας καὶ φυλάσσων εἰρήνην ὅτι ἐπὶ σοὶ</span><span class="en"><u>supporting</u> truth, and keeping peace: for on thee, O Lord,</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 42:1</span><span class="l-en" lang="en">Isa 42:1</span></strong> <span class="gr">Ιακωβ ὁ παῖς μου <strong>ἀντιλήμψομαι</strong> αὐτοῦ Ισραηλ ὁ ἐκλεκτός μου προσεδέξατο αὐτὸν ἡ ψυχή μου ἔδωκα τὸ πνεῦμά μου ἐπ᾿ αὐτόν κρίσιν τοῖς ἔθνεσιν ἐξοίσει</span><span class="en">Jacob is my servant, I will <u>help</u> him: Israel is my chosen, my soul has accepted him; I have put my Spirit upon him; he shall bring forth judgment to the Gentiles.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 49:26</span><span class="l-en" lang="en">Isa 49:26</span></strong> <span class="gr">καὶ φάγονται οἱ θλίψαντές σε τὰς σάρκας αὐτῶν καὶ πίονται ὡς οἶνον νέον τὸ αἷμα αὐτῶν καὶ μεθυσθήσονται καὶ αἰσθανθήσεται πᾶσα σὰρξ ὅτι ἐγὼ κύριος ὁ ῥυσάμενός σε καὶ <strong>ἀντιλαμβανόμενος</strong> ἰσχύος Ιακωβ</span><span class="en">And they that afflicted thee shall eat their own flesh; and they shall drink their own blood as new wine, and shall be drunken: and all flesh shall perceive that I am the Lord that delivers thee, and that <u>upholds</u> the strength of Jacob.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 59:16</span><span class="l-en" lang="en">Isa 59:16</span></strong> <span class="gr">καὶ εἶδεν καὶ οὐκ ἦν ἀνήρ καὶ κατενόησεν καὶ οὐκ ἦν ὁ <strong>ἀντιλημψόμενος</strong> καὶ ἠμύνατο αὐτοὺς τῷ βραχίονι αὐτοῦ καὶ τῇ ἐλεημοσύνῃ ἐστηρίσατο</span><span class="en">And he looked, and there was no man, and he observed, and there was none to <u>help</u>: so he defended them with his arm, and stablished them with his mercy.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 63:5</span><span class="l-en" lang="en">Isa 63:5</span></strong> <span class="gr">καὶ ἐπέβλεψα καὶ οὐδεὶς βοηθός καὶ προσενόησα καὶ οὐθεὶς <strong>ἀντελαμβάνετο</strong> καὶ ἐρρύσατο αὐτοὺς ὁ βραχίων μου καὶ ὁ θυμός μου ἐπέστη</span><span class="en">And I looked, and there was no helper; and I observed, and none <u>upheld</u>: therefore my arm delivered them, and mine anger drew nigh.</span></li>
+<li><strong>Jer 23:14</strong> <span class="gr">καὶ ἐν τοῖς προφήταις Ιερουσαλημ ἑώρακα φρικτά μοιχωμένους καὶ πορευομένους ἐν ψεύδεσι καὶ <strong>ἀντιλαμβανομένους</strong> χειρῶν πονηρῶν τοῦ μὴ ἀποστραφῆναι ἕκαστον ἀπὸ τῆς ὁδοῦ αὐτοῦ τῆς πονηρᾶς ἐγενήθησάν μοι πάντες ὡς Σοδομα καὶ οἱ κατοικοῦντες αὐτὴν ὥσπερ Γομορρα</span><span class="en">Also in the prophets of Jerusalem I have seen horrible things: as they committed adultery, and walked in lies, and <u>strengthened</u> the hands of many, that they should not return each from his evil way: they are all become to me as Sodoma, and the inhabitants thereof as Gomorrha.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 12:14</span><span class="l-en" lang="en">Ezek 12:14</span></strong> <span class="gr">καὶ πάντας τοὺς κύκλῳ αὐτοῦ τοὺς βοηθοὺς αὐτοῦ καὶ πάντας τοὺς <strong>ἀντιλαμβανομένους</strong> αὐτοῦ διασπερῶ εἰς πάντα ἄνεμον καὶ ῥομφαίαν ἐκκενώσω ὀπίσω αὐτῶν</span><span class="en">And I will scatter to every wind all his assistants round about him, and all that <u>help</u> him; and I will draw out a sword after them.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 16:49</span><span class="l-en" lang="en">Ezek 16:49</span></strong> <span class="gr">πλὴν τοῦτο τὸ ἀνόμημα Σοδομων τῆς ἀδελφῆς σου ὑπερηφανία ἐν πλησμονῇ ἄρτων καὶ ἐν εὐθηνίᾳ οἴνου ἐσπατάλων αὐτὴ καὶ αἱ θυγατέρες αὐτῆς τοῦτο ὑπῆρχεν αὐτῇ καὶ ταῖς θυγατράσιν αὐτῆς καὶ χεῖρα πτωχοῦ καὶ πένητος οὐκ <strong>ἀντελαμβάνοντο</strong></span><span class="en">Moreover this was the sin of thy sister Sodom, pride: she and her daughters lived in pleasure, in fulness of bread and in abundance: this belonged to her and her daughters, and they <u>helped</u> not the hand of the poor and needy.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 20:5</span><span class="l-en" lang="en">Ezek 20:5</span></strong> <span class="gr">καὶ ἐρεῖς πρὸς αὐτούς τάδε λέγει κύριος ἀφ᾿ ἧς ἡμέρας ᾑρέτισα τὸν οἶκον Ισραηλ καὶ ἐγνωρίσθην τῷ σπέρματι οἴκου Ιακωβ καὶ ἐγνώσθην αὐτοῖς ἐν γῇ Αἰγύπτου καὶ <strong>ἀντελαβόμην</strong> τῇ χειρί μου αὐτῶν λέγων ἐγὼ κύριος ὁ θεὸς ὑμῶν</span><span class="en">and thou shalt say to them, Thus saith the Lord; From the day that I chose the house of Israel, and became known to the seed of the house of Jacob, and was known to them in the land of Egypt, and <u>helped</u> them with my hand, saying, I am the Lord your God;</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 20:6</span><span class="l-en" lang="en">Ezek 20:6</span></strong> <span class="gr">ἐν ἐκείνῃ τῇ ἡμέρᾳ <strong>ἀντελαβόμην</strong> τῇ χειρί μου αὐτῶν τοῦ ἐξαγαγεῖν αὐτοὺς ἐκ γῆς Αἰγύπτου εἰς τὴν γῆν ἣν ἡτοίμασα αὐτοῖς γῆν ῥέουσαν γάλα καὶ μέλι κηρίον ἐστὶν παρὰ πᾶσαν τὴν γῆν</span><span class="en">in that day I <u>helped</u> them with my hand, to bring them out of the land of Egypt into the land which I prepared for them, a land flowing with milk and honey, it is abundant beyond every land.</span></li>
+<li><strong>Dan 6:28</strong> <span class="gr"><strong>ἀντιλαμβάνεται</strong> καὶ ῥύεται καὶ ποιεῖ σημεῖα καὶ τέρατα ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς ὅστις ἐξείλατο τὸν Δανιηλ ἐκ χειρὸς τῶν λεόντων</span><span class="en">He <u>helps</u> and delivers, and works signs and wonders in the heaven and on the earth, who has rescued Daniel from the power of the lions.</span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 1:54</span><span class="l-en" lang="en">Luke 1:54</span></strong> <span class="gr"><strong>ἀντελάβετο</strong> Ἰσραὴλ παιδὸς αὐτοῦ, μνησθῆναι ἐλέους,</span><span class="en">He hath <u>holpen</u> his servant Israel, in remembrance of his mercy; <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 20:35</span><span class="l-en" lang="en">Acts 20:35</span></strong> <span class="gr">πάντα ὑπέδειξα ὑμῖν, ὅτι οὕτως κοπιῶντας δεῖ <strong>ἀντιλαμβάνεσθαι</strong> τῶν ἀσθενούντων, μνημονεύειν τε τῶν λόγων τοῦ Κυρίου Ἰησοῦ, ὅτι αὐτὸς εἶπεν Μακάριόν ἐστιν μᾶλλον διδόναι ἢ λαμβάνειν.</span><span class="en">I have shewed you all things, how that so labouring ye ought to <u>support</u> the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Henoch 1:8</span><span class="l-en" lang="en">1 Enoch 1:8</span></strong> <span class="gr">καὶ μετὰ τῶν δικαίων τὴν εἰρήνην ποιήσει, καὶ ἐπὶ τοὺς ἐκλεκτοὺς ἔσται συντήρησις καὶ εἰρήνη, καὶ ἐπʼ αὐτοὺς γενήσεται ἔλεος, καὶ ἔσονται πάντες τοῦ θεοῦ, καὶ τὴν εὐδοκίαν δώσει αὐτοῖς καὶ πάντας εὐλογήσει καὶ πάντων <strong>ἀντιλήμψεται</strong> καὶ βοηθήσει ἡμῖν, καὶ φανήσεται αὐτοῖς φῶς καὶ ποιήσει ἐπʼ αὐτοὺς εἰρήνην.</span><span class="en">—</span><span class="nb l-nl" lang="nl">Geen Engelse vertaling van de Griekse tekst beschikbaar (Charles vertaalde uit het Ethiopisch).</span><span class="nb l-en" lang="en">No English translation of the Greek text available (Charles translated from the Ethiopic).</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Deel hebben aan, genieten van</span><span class="l-en" lang="en">C. Partaking of, benefiting from</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>deel hebben aan · genieten van · ontvangen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>partake of · benefit from · receive</b></p>
+<ul>
+<li><strong>1 Tim 6:2</strong> <span class="gr">οἱ δὲ πιστοὺς ἔχοντες δεσπότας μὴ καταφρονείτωσαν, ὅτι ἀδελφοί εἰσιν, ἀλλὰ μᾶλλον δουλευέτωσαν, ὅτι πιστοί εἰσιν καὶ ἀγαπητοὶ οἱ τῆς εὐεργεσίας <strong>ἀντιλαμβανόμενοι</strong>. Ταῦτα δίδασκε καὶ παρακάλει.</span><span class="en">And they that have believing masters, let them not despise them, because they are brethren; but rather do them service, because they are faithful and beloved, <u>partakers</u> of the benefit. These things teach and exhort. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>ἀντιλαμβάνω, receive instead of […]; receive in turn, Thgn. 108 […]; seize in return, get instead, Th. 1.143 […]. II. mostly in Med. […]: c. gen., lay hold of, σαπροῦ πείσματος ἀντελάβου Thgn. 1362; ἄκρου τοῦ στύρακος ἀ. Pl. La. 184a […]. b. metaph. c. gen., lay hold of, τῆς σωτηρίας, τῆς ἐλευθερίας, τοῦ ἀσφαλοῦς, Id. 2.61, 62, 3.22 […]. 2. help, take part with, assist, οὐκ ἀντιλήψεσθ᾿; E. Tr. 464; of persons, ἀ. Ἑλλήνων to take their part, D.S. 11.13; ἀ. τῶν ἀσθενούντων Act.Ap. 20.35, etc. […]. 3. take part or share in a thing, take in hand, τῶν πραγμάτων X. Cyr. 2.3.6 […]. 4. take hold of for the purpose of finding fault, reprehend, attack […]. 5. take fast hold of, i.e. captivate […]. 7. grasp with the mind, perceive, apprehend, Pl. Ax. 370a […]. III. in Med. also, hold back, ἵππου τῷ χαλινῷ X. Eq. 10.15 […].</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>ἀντιλαμβάνω […] to take instead of or in turn. Mid., c. gen., to take hold of; of persons, to help (v. MM, VGT, s.v.): Lk 1:54, Ac 20:35; of things, to partake of: I Ti 6:2 (v. Field, Notes, 210; Cremer, 386; and cf. συν-αντιλαμβάνω).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

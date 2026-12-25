@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Testversies van de Nederlandse site met een andere naamgeving (Marco 24 dec. 2026).
 
-  python3 tools/naamgeving.py a b     -> docs/versie-a/ en docs/versie-b/
+  python3 tools/naamgeving.py a b c d     -> docs/versie-a/ ... docs/versie-d/  (D = huidige namen zonder accenten)
 
 Per versie: een tijdelijke kopie van de repo, daarin de namen vervangen (tools/naamgeving/namen.txt), build.py draaien
 (dus ook lettergrepen, klemtoon en pointering opnieuw) en alleen de Nederlandse site terugzetten. tekst/ en de gewone
@@ -35,21 +35,38 @@ PROZA_CONC = {"Nehemia": "Nehemias", "Josia": "Josias", "Judit": "Judith", "Heno
 
 def namen(versie):
     """-> ({oude naam: nieuwe naam}, [klemtoonregels])"""
-    k = {"a": 0, "b": 1}[versie]
+    k = "abcd".index(versie)
     tabel, klem = {}, []
     for regel in open(LIJST, encoding="utf-8"):
         regel = regel.strip()
         if not regel or regel.startswith("#"):
             continue
-        v = [x.strip() for x in regel.split("|")] + ["", "", ""]
+        v = [x.strip() for x in regel.split("|")] + [""] * 6
+        if versie == "d":
+            zonder_accent(v[0], tabel, klem)
+            continue
         if not v[1 + k]:
             raise SystemExit(f"{LIJST}: geen naam voor versie {versie.upper()}: {regel}")
         tabel[NFC(v[0])] = v[1 + k]
-        if v[3 + k]:
-            klem.append(v[3 + k])
-            if v[3 + k].replace("-", "").lower() != v[1 + k].lower():
-                raise SystemExit(f"{LIJST}: lettergrepen passen niet bij {v[1 + k]}: {v[3 + k]}")
+        if v[4 + k]:
+            klem.append(v[4 + k])
+            if v[4 + k].replace("-", "").lower() != v[1 + k].lower():
+                raise SystemExit(f"{LIJST}: lettergrepen passen niet bij {v[1 + k]}: {v[4 + k]}")
     return tabel, klem
+
+
+def zonder_accent(naam, tabel, klem):
+    """Versie D: de huidige naam zonder klemtoonteken; lettergrepen en klemtoon blijven zoals nu (klemtoon.txt)."""
+    if ROOT not in sys.path:
+        sys.path.insert(0, ROOT)
+    import psalmpoint as pp
+    kaal = lambda s: NFC(unicodedata.normalize("NFD", s).replace("\u0301", ""))
+    if kaal(naam) == NFC(naam):                            # geen klemtoonteken (Routh, Korintiërs)
+        return
+    tabel[NFC(naam)] = kaal(naam)
+    sy = pp.grieks(naam)
+    if len(sy) > 1:
+        klem.append("-".join(kaal(x).upper() if "\u0301" in unicodedata.normalize("NFD", x) else kaal(x).lower() for x in sy))
 
 
 def vervanger(tabel):
@@ -84,14 +101,33 @@ def vervang_een(t, a, b):
     return t.replace(a, b)
 
 
+def zoek_zonder_h(t):
+    """Het zoekveld in de Bijbel vindt ook de spelling zonder h."""
+    extra = "".join(f'"{n} {x}": "{n} {x.replace('t', 'th', 1) if x[0] == 'K' else 'Th' + x[1:]}", '
+                    for n in "12" for x in ("Tessalonicenzen", "Korintiërs"))
+    return vervang_een(t, "ALIAS = {", "ALIAS = {" + extra)
+
+
+def conc(t):
+    t = vervang_een(t, "Psalmen van Salomo)", "Psalmen van Salomon)")
+    t = vervang_een(t, "tw(m.group(1), html.escape(ref_en(", "tw(ref_nl(m.group(1)), html.escape(ref_en(")
+    return vervang_een(t, "def ref_en(ref):", f"AFK_NL = {AFK_CONC!r}\n\n\ndef ref_nl(ref):\n    b, _, cv = ref.rpartition(' ')\n"
+                       "    return f'{AFK_NL.get(b, b)} {cv}' if b else ref\n\n\ndef ref_en(ref):")
+
+
+def cant(t):
+    for a, b in AFK_CANT.items():
+        t = vervang_een(t, a, b)
+    return t
+
+
 BALK = ('<style>.tv{{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);'
         'border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}}.tv a{{color:inherit}}</style>'
-        '<div class="tv"><b>Testversie {v}</b> · <a href="{ander}">versie {w}</a> · <a href="{nu}">huidige site</a></div>')
+        '<div class="tv"><b>Testversie {v}</b> · {ander} · <a href="{nu}">huidige site</a></div>')
 
 
 def nabewerken(docs, versie):
     """Links naar de Engelse site een map hoger, balk bovenaan, niet in zoekmachines."""
-    ander = "b" if versie == "a" else "a"
     for pad in glob.glob(os.path.join(docs, "**", "*.html"), recursive=True):
         rel = os.path.relpath(pad, docs).replace(os.sep, "/")
         op = "../" * (rel.count("/") + 1)
@@ -99,7 +135,8 @@ def nabewerken(docs, versie):
         t = re.sub(r"""(["'])((?:\.\./)*)en/(index\.html|psalms/|bible/)""", r"\1../\2en/\3", t)
         t = t.replace("<head>", '<head><meta name="robots" content="noindex">', 1)
         if "location.replace(" not in t[:900] or "<body><p><a" not in t:      # niet op de doorverwijzingen
-            balk = BALK.format(v=versie.upper(), w=ander.upper(), ander=f"{op}versie-{ander}/{rel}", nu=op + rel)
+            balk = BALK.format(v=versie.upper(), nu=op + rel, ander=" ".join(
+                f'<a href="{op}versie-{x}/{rel}">{x.upper()}</a>' for x in "abcd" if x != versie))
             t = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + balk, t, count=1)
         with open(pad, "w", encoding="utf-8") as f:
             f.write(t)
@@ -121,27 +158,16 @@ def maak(versie):
         for pad in glob.glob(os.path.join(w, "bronnen", "*.txt")) + glob.glob(os.path.join(w, "bronnen", "bijbel", "*.txt")):
             if os.path.basename(pad) != "modi.txt":
                 bewerk(pad, lambda t: re.sub(r"^# controle: .*\n", "", f(t), count=1, flags=re.M))
-        for pad in glob.glob(os.path.join(w, "concordantie", "*.md")):
-            bewerk(pad, concordantie_md)
         with open(os.path.join(w, "tools", "klemtoon.txt"), "a", encoding="utf-8") as fh:
             fh.write("\n" + "\n".join(klem) + "\n")
 
-        # het zoekveld vindt ook de spelling zonder h
-        bewerk(os.path.join(w, "bijbel.py"), lambda t: vervang_een(t, "ALIAS = {", 'ALIAS = {"1 Tessalonicenzen": "1 Thessalonicenzen", '
-                                                                   '"2 Tessalonicenzen": "2 Thessalonicenzen", '))
-
-        def conc(t):
-            t = vervang_een(t, "Psalmen van Salomo)", "Psalmen van Salomon)")
-            t = vervang_een(t, "tw(m.group(1), html.escape(ref_en(", "tw(ref_nl(m.group(1)), html.escape(ref_en(")
-            return vervang_een(t, "def ref_en(ref):", f"AFK_NL = {AFK_CONC!r}\n\n\ndef ref_nl(ref):\n    b, _, cv = ref.rpartition(' ')\n"
-                               "    return f'{AFK_NL.get(b, b)} {cv}' if b else ref\n\n\ndef ref_en(ref):")
-        bewerk(os.path.join(w, "concordantie.py"), conc)
-
-        def cant(t):
-            for a, b in AFK_CANT.items():
-                t = vervang_een(t, a, b)
-            return t
-        bewerk(os.path.join(w, "tools", "brenton_psalmen.py"), cant)
+        if versie != "d":
+            bewerk(os.path.join(w, "bijbel.py"), zoek_zonder_h)
+        if versie in "ab":                                # C en D: afkortingen en uitleg zoals op de huidige site
+            for pad in glob.glob(os.path.join(w, "concordantie", "*.md")):
+                bewerk(pad, concordantie_md)
+            bewerk(os.path.join(w, "concordantie.py"), conc)
+            bewerk(os.path.join(w, "tools", "brenton_psalmen.py"), cant)
         # zonder node en lualatex: geen notenbalk-SVG's en PDF's (die staan niet op de site gelinkt)
         env = dict(os.environ, NAAMGEVING=versie)
         env["PATH"] = os.pathsep.join(p for p in env["PATH"].split(os.pathsep)
@@ -160,7 +186,7 @@ def maak(versie):
 
 
 if __name__ == "__main__":
-    versies = [v.lower() for v in sys.argv[1:]] or ["a", "b"]
-    with concurrent.futures.ThreadPoolExecutor(2) as ex:
+    versies = [v.lower() for v in sys.argv[1:]] or list("abcd")
+    with concurrent.futures.ThreadPoolExecutor(4) as ex:
         for m in ex.map(maak, versies):
             print(m)

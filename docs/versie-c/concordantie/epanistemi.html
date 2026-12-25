@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ἐπανίστημι — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body><style>.tv{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:.4em 6.5em .4em 1em;color:var(--accent,#8c2b1f);border-bottom:1px solid rgba(var(--accent-rgb,140,43,31),.25)}.tv a{color:inherit}</style><div class="tv"><b>Testversie C</b> · <a href="../../versie-a/concordantie/epanistemi.html">A</a> <a href="../../versie-b/concordantie/epanistemi.html">B</a> <a href="../../versie-d/concordantie/epanistemi.html">D</a> · <a href="../../concordantie/epanistemi.html">huidige site</a></div>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>ἐπανίστημι</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord (intransitief: opstaan tegen)</span><span class="l-en" lang="en">verb (intransitive: rise up against)</span></span><span>LXX 36 · deutero 5 · NT 2</span><span><span class="l-nl" lang="nl">psalm 17: verzen 40, 49 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verses 40, 49 (Rahlfs)</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ἐπανίστημι vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἐπανίστημι weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89). In 1 Henoch komt ἐπανίστημι niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ἐπανίστημι in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ἐπανίστημι underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89). ἐπανίστημι does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">A. Vijanden die tegen iemand opstaan (vaak het deelwoord: "wie tegen mij opstaan")</span><span class="l-en" lang="en">A. Enemies rising up against someone (often the participle: "those who rise up against me")</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>wie tegen mij opstaan · belagers · tegenstanders</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>those who rise up against me · assailants · adversaries</b></p>
+<ul>
+<li><strong>Deut 33:11</strong> <span class="gr">εὐλόγησον κύριε τὴν ἰσχὺν αὐτοῦ καὶ τὰ ἔργα τῶν χειρῶν αὐτοῦ δέξαι κάταξον ὀσφὺν ἐχθρῶν <strong>ἐπανεστηκότων</strong> αὐτῷ καὶ οἱ μισοῦντες αὐτὸν μὴ ἀναστήτωσαν</span><span class="en">Bless, Lord, his strength, and accept the works of his hands; break the loins of his enemies that have <u>risen up against</u> him, and let not them that hate him rise up.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt 6:31</span><span class="l-en" lang="en">Judg 6:31</span></strong> <span class="gr">καὶ εἶπεν Ιωας τοῖς ἀνδράσιν πᾶσιν οἳ <strong>ἐπανέστησαν</strong> αὐτῷ μὴ ὑμεῖς νῦν δικάζεσθε ὑπὲρ τοῦ Βααλ ἢ ὑμεῖς σώσετε αὐτόν ὃς ἐὰν δικάσηται αὐτῷ θανατωθήτω ἕως πρωί εἰ θεός ἐστιν δικαζέσθω αὐτῷ ὅτι καθεῖλεν τὸ θυσιαστήριον αὐτοῦ</span><span class="en">And Gedeon the son of Joas said to all the men who <u>rose up against</u> him, Do ye now plead for Baal, or will ye save him? whoever will plead for him, let him be slain this morning: if he be a god let him plead for himself, because one has thrown down his altar.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 18:32</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 18:32</span></strong> <span class="gr">καὶ εἶπεν ὁ βασιλεὺς πρὸς τὸν Χουσι εἰ εἰρήνη τῷ παιδαρίῳ τῷ Αβεσσαλωμ καὶ εἶπεν ὁ Χουσι γένοιντο ὡς τὸ παιδάριον οἱ ἐχθροὶ τοῦ κυρίου μου τοῦ βασιλέως καὶ πάντες ὅσοι <strong>ἐπανέστησαν</strong> ἐπ᾿ αὐτὸν εἰς κακά</span><span class="en">And the king said to Chusi, Is it well with the young man Abessalom? and Chusi said, Let the enemies of my lord the king, and all whosoever have <u>risen up against</u> him for evil, be as that young man.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 22:40</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 22:40</span></strong> <span class="gr">καὶ ἐνισχύσεις με δυνάμει εἰς πόλεμον κάμψεις τοὺς <strong>ἐπανιστανομένους</strong> μοι ὑποκάτω μου</span><span class="en">And thou shalt strengthen me with power for the war; thou shalt cause them that <u>rise up against</u> me to bow down under me.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Kon(2 Kon) 16:7</span><span class="l-en" lang="en">4 Kgdms (2 Kgs) 16:7</span></strong> <span class="gr">καὶ ἀπέστειλεν Αχαζ ἀγγέλους πρὸς Θαγλαθφελλασαρ βασιλέα Ἀσσυρίων λέγων δοῦλός σου καὶ υἱός σου ἐγώ ἀνάβηθι καὶ σῶσόν με ἐκ χειρὸς βασιλέως Συρίας καὶ ἐκ χειρὸς βασιλέως Ισραηλ τῶν <strong>ἐπανισταμένων</strong> ἐπ᾿ ἐμέ</span><span class="en">And Achaz sent messengers to Thalgath-phellasar king of the Assyrians, saying, I am thy servant and thy son: come up, deliver me out of the hand of the king of Syria, and out of the hand of the king of Israel, who are <u>rising up against</u> me.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 5:11</span><span class="l-en" lang="en">Jdt 5:11</span></strong> <span class="gr">καὶ <strong>ἐπανέστη</strong> αὐτοῖς ὁ βασιλεὺς Αἰγύπτου καὶ κατεσοφίσατο αὐτοὺς ἐν πόνῳ καὶ πλίνθῳ ἐταπείνωσαν αὐτοὺς καὶ ἔθεντο αὐτοὺς εἰς δούλους</span><span class="en">Therefore the king of Egypt <u>rose up against</u> them, and dealt subtilly with them, and brought them low with labouring in brick, and made them slaves.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 13:5</span><span class="l-en" lang="en">Jdt 13:5</span></strong> <span class="gr">ὅτι νῦν καιρὸς ἀντιλαβέσθαι τῆς κληρονομίας σου καὶ ποιῆσαι τὸ ἐπιτήδευμά μου εἰς θραῦσμα ἐχθρῶν οἳ <strong>ἐπανέστησαν</strong> ἡμῖν</span><span class="en">For now is the time to help thine inheritance, and to execute my enterprise to the destruction of the enemies which are <u>risen against</u> us.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 16:17</span><span class="l-en" lang="en">Jdt 16:17</span></strong> <span class="gr">οὐαὶ ἔθνεσιν <strong>ἐπανιστανομένοις</strong> τῷ γένει μου κύριος παντοκράτωρ ἐκδικήσει αὐτοὺς ἐν ἡμέρᾳ κρίσεως δοῦναι πῦρ καὶ σκώληκας εἰς σάρκας αὐτῶν καὶ κλαύσονται ἐν αἰσθήσει ἕως αἰῶνος</span><span class="en">Woe to the nations that <u>rise up against</u> my kindred! the Lord Almighty will take vengeance of them in the day of judgment, in putting fire and worms in their flesh; and they shall feel them, and weep for ever.</span></li>
+<li><strong>Ps 3:2</strong> <span class="gr">κύριε τί ἐπληθύνθησαν οἱ θλίβοντές με πολλοὶ <strong>ἐπανίστανται</strong> ἐπ᾿ ἐμέ</span><span class="en">O Lord, why are they that afflict me multiplied? many <u>rise up against</u> me.</span></li>
+<li><strong>Ps 17:40</strong> <span class="gr">καὶ περιέζωσάς με δύναμιν εἰς πόλεμον συνεπόδισας πάντας τοὺς <strong>ἐπανιστανομένους</strong> ἐπ᾿ ἐμὲ ὑποκάτω μου</span><span class="en">For thou hast girded me with strength for war: thou hast beaten down under me all that <u>rose up against</u> me.</span></li>
+<li><strong>Ps 17:49</strong> <span class="gr">ὁ ῥύστης μου ἐξ ἐχθρῶν μου ὀργίλων ἀπὸ τῶν <strong>ἐπανιστανομένων</strong> ἐπ᾿ ἐμὲ ὑψώσεις με ἀπὸ ἀνδρὸς ἀδίκου ῥύσῃ με</span><span class="en">my deliverer from angry enemies: thou shalt set me on high above them that <u>rise up against</u> me: thou shalt deliver me from the unrighteous man.</span></li>
+<li><strong>Ps 26:3</strong> <span class="gr">ἐὰν παρατάξηται ἐπ᾿ ἐμὲ παρεμβολή οὐ φοβηθήσεται ἡ καρδία μου ἐὰν <strong>ἐπαναστῇ</strong> ἐπ᾿ ἐμὲ πόλεμος ἐν ταύτῃ ἐγὼ ἐλπίζω</span><span class="en">Though an army should set itself in array against me, my heart shall not be afraid: though war should <u>rise up against</u> me, in this am I confident.</span></li>
+<li><strong>Ps 26:12</strong> <span class="gr">μὴ παραδῷς με εἰς ψυχὰς θλιβόντων με ὅτι <strong>ἐπανέστησάν</strong> μοι μάρτυρες ἄδικοι καὶ ἐψεύσατο ἡ ἀδικία ἑαυτῇ</span><span class="en">Deliver me not over to the desire of them that afflict me; for unjust witnesses have <u>risen up against</u> me, and injustice has lied within herself.</span></li>
+<li><strong>Ps 43:6</strong> <span class="gr">ἐν σοὶ τοὺς ἐχθροὺς ἡμῶν κερατιοῦμεν καὶ ἐν τῷ ὀνόματί σου ἐξουθενώσομεν τοὺς <strong>ἐπανιστανομένους</strong> ἡμῖν</span><span class="en">In thee will we push down our enemies, and in thy name will we bring to nought them that <u>rise up against</u> us.</span></li>
+<li><strong>Ps 53:5</strong> <span class="gr">ὅτι ἀλλότριοι <strong>ἐπανέστησαν</strong> ἐπ᾿ ἐμέ καὶ κραταιοὶ ἐζήτησαν τὴν ψυχήν μου οὐ προέθεντο τὸν θεὸν ἐνώπιον αὐτῶν διάψαλμα</span><span class="en">For strangers have <u>risen up against</u> me, and mighty men have sought my life: they have not set God before them. Pause.</span></li>
+<li><strong>Ps 58:2</strong> <span class="gr">ἐξελοῦ με ἐκ τῶν ἐχθρῶν μου ὁ θεός καὶ ἐκ τῶν <strong>ἐπανιστανομένων</strong> ἐπ᾿ ἐμὲ λύτρωσαί με</span><span class="en">Deliver me from mine enemies, O God; and ransom me from those that <u>rise up against</u> me.</span></li>
+<li><strong>Ps 85:14</strong> <span class="gr">ὁ θεός παράνομοι <strong>ἐπανέστησαν</strong> ἐπ᾿ ἐμέ καὶ συναγωγὴ κραταιῶν ἐζήτησαν τὴν ψυχήν μου καὶ οὐ προέθεντό σε ἐνώπιον αὐτῶν</span><span class="en">O God, transgressors have <u>risen up against</u> me, and an assembly of violent men have sought my life; and have not set thee before them.</span></li>
+<li><strong>Ps 91:12</strong> <span class="gr">καὶ ἐπεῖδεν ὁ ὀφθαλμός μου ἐν τοῖς ἐχθροῖς μου καὶ ἐν τοῖς <strong>ἐπανιστανομένοις</strong> ἐπ᾿ ἐμὲ πονηρευομένοις ἀκούσεται τὸ οὖς μου</span><span class="en">And mine eye has seen mine enemies, and mine ear shall hear the wicked that <u>rise up against</u> me.</span></li>
+<li><strong>Ps 108:28</strong> <span class="gr">καταράσονται αὐτοί καὶ σὺ εὐλογήσεις οἱ <strong>ἐπανιστανόμενοί</strong> μοι αἰσχυνθήτωσαν ὁ δὲ δοῦλός σου εὐφρανθήσεται</span><span class="en">Let them curse, but thou shalt bless: let them that <u>rise up against</u> me be ashamed, but let thy servant rejoice.</span></li>
+<li><strong>Ps 123:2</strong> <span class="gr">εἰ μὴ ὅτι κύριος ἦν ἐν ἡμῖν ἐν τῷ <strong>ἐπαναστῆναι</strong> ἀνθρώπους ἐφ᾿ ἡμᾶς</span><span class="en">if it had not been that the Lord was among us, when men <u>rose up against</u> us;</span></li>
+<li><strong>Job 19:19</strong> <span class="gr">ἐβδελύξαντο δέ με οἱ εἰδότες με οὓς δὴ ἠγαπήκειν <strong>ἐπανέστησάν</strong> μοι</span><span class="en">They that saw me abhorred me: the very persons whom I had loved, <u>rose up against</u> me.</span></li>
+<li><strong>Job 27:7</strong> <span class="gr">οὐ μὴν δὲ ἀλλὰ εἴησαν οἱ ἐχθροί μου ὥσπερ ἡ καταστροφὴ τῶν ἀσεβῶν καὶ οἱ ἐπ᾿ ἐμὲ <strong>ἐπανιστανόμενοι</strong> ὥσπερ ἡ ἀπώλεια τῶν παρανόμων</span><span class="en">Nay rather, but let mine enemies be as the overthrow of the ungodly, and they that <u>rise up against</u> me, as the destruction of transgressors.</span></li>
+<li><strong>Job 30:5</strong> <span class="gr"><strong>ἐπανέστησάν</strong> μοι κλέπται</span><span class="en">Thieves have <u>risen up against</u> me,</span></li>
+<li><strong>Job 30:12</strong> <span class="gr">ἐπὶ δεξιῶν βλαστοῦ <strong>ἐπανέστησαν</strong> πόδα αὐτῶν ἐξέτειναν καὶ ὡδοποίησαν ἐπ᾿ ἐμὲ τρίβους ἀπωλείας αὐτῶν</span><span class="en">They have <u>risen up against</u> me on the right hand of their offspring; they have stretched out their foot, and directed against me the ways of their destruction.</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 17:5</span><span class="l-en" lang="en">Pss. Sol. 17:5</span></strong> <span class="gr">καὶ ἐν ταῖς ἁμαρτίαις ἡμῶν <strong>ἐπανέστησαν</strong> ἡμῖν ἁμαρτωλοί ἐπέθεντο ἡμῖν καὶ ἔξωσαν ἡμᾶς οἷς οὐκ ἐπηγγείλω μετὰ βίας ἀφείλαντο καὶ οὐκ ἐδόξασαν τὸ ὄνομά σου τὸ ἔντιμον</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">PsSal 17:7</span><span class="l-en" lang="en">Pss. Sol. 17:7</span></strong> <span class="gr">καὶ σύ ὁ θεός καταβαλεῖς αὐτοὺς καὶ ἀρεῖς τὸ σπέρμα αὐτῶν ἀπὸ τῆς γῆς ἐν τῷ <strong>ἐπαναστῆναι</strong> αὐτοῖς ἄνθρωπον ἀλλότριον γένους ἡμῶν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brenton.</span><span class="nb l-en" lang="en">Not in Brenton.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 9:10</span><span class="l-en" lang="en">Isa 9:10</span></strong> <span class="gr">καὶ ῥάξει ὁ θεὸς τοὺς <strong>ἐπανιστανομένους</strong> ἐπ᾿ ὄρος Σιων ἐπ᾿ αὐτοὺς καὶ τοὺς ἐχθροὺς αὐτῶν διασκεδάσει</span><span class="en">And God shall dash down them that <u>rise up against</u> him on mount Sion, and shall scatter his enemies;</span></li>
+<li><strong><span class="l-nl" lang="nl">Klaagl 3:62</span><span class="l-en" lang="en">Lam 3:62</span></strong> <span class="gr">χείλη <strong>ἐπανιστανομένων</strong> μοι καὶ μελέτας αὐτῶν κατ᾿ ἐμοῦ ὅλην τὴν ἡμέραν</span><span class="en">the lips of them that <u>rose up against</u> me, and their plots against me all the day;</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Een gewelddadige aanval op één persoon of dier</span><span class="l-en" lang="en">B. A violent attack on one person or animal</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>aanvallen · overvallen · zich werpen op</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>attack · assault · fall upon</b></p>
+<ul>
+<li><strong>Deut 19:11</strong> <span class="gr">ἐὰν δὲ γένηται ἄνθρωπος μισῶν τὸν πλησίον καὶ ἐνεδρεύσῃ αὐτὸν καὶ <strong>ἐπαναστῇ</strong> ἐπ᾿ αὐτὸν καὶ πατάξῃ αὐτοῦ ψυχήν καὶ ἀπεθάνῃ καὶ φύγῃ εἰς μίαν τῶν πόλεων τούτων</span><span class="en">But if there should be in thee a man hating his neighbour, and he should lay wait for him, and <u>rise up against</u> him, and smite him, that he die, and he should flee to one of these cities,</span></li>
+<li><strong>Deut 22:26</strong> <span class="gr">καὶ τῇ νεάνιδι οὐ ποιήσετε οὐδέν οὐκ ἔστιν τῇ νεάνιδι ἁμάρτημα θανάτου ὅτι ὡς εἴ τις <strong>ἐπαναστῇ</strong> ἄνθρωπος ἐπὶ τὸν πλησίον καὶ φονεύσῃ αὐτοῦ ψυχήν οὕτως τὸ πρᾶγμα τοῦτο</span><span class="en">And the damsel has not committed a sin worthy of death; as if a man should <u>rise up against</u> his neighbour, and slay him, so is this thing;</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 9:43</span><span class="l-en" lang="en">Judg(A) 9:43</span></strong> <span class="gr">καὶ παρέλαβεν τὸν λαὸν καὶ διεῖλεν αὐτὸν τρεῖς ἀρχὰς καὶ ἐνήδρευσεν ἐν αὐτῷ καὶ εἶδεν καὶ ἰδοὺ λαὸς ἐξῆλθεν ἐκ τῆς πόλεως καὶ <strong>ἐπανέστη</strong> αὐτοῖς καὶ ἐπάταξεν αὐτούς</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 17:35</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 17:35</span></strong> <span class="gr">καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ καὶ ἐπάταξα αὐτὸν καὶ ἐξέσπασα ἐκ τοῦ στόματος αὐτοῦ καὶ εἰ <strong>ἐπανίστατο</strong> ἐπ᾿ ἐμέ καὶ ἐκράτησα τοῦ φάρυγγος αὐτοῦ καὶ ἐπάταξα καὶ ἐθανάτωσα αὐτόν</span><span class="en">then I went forth after him, and smote him, and drew the spoil out of his mouth: and as he <u>rose up against</u> me, then I caught hold of his throat, and smote him, and slew him.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Opstand en verzet: in familie of volk, tussen koninkrijken; ook God, de rechtvaardige of de aarde die opstaat tegen de goddeloze</span><span class="l-en" lang="en">C. Revolt and resistance: within a family or people, between kingdoms; also God, the righteous or the earth rising up against the wicked</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>in opstand komen · zich keren tegen · opstaan tegen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>revolt · turn against · rise up against</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Richt 9:18</span><span class="l-en" lang="en">Judg 9:18</span></strong> <span class="gr">καὶ ὑμεῖς <strong>ἐπανέστητε</strong> ἐπὶ τὸν οἶκον τοῦ πατρός μου σήμερον καὶ ἀπεκτείνατε τοὺς υἱοὺς αὐτοῦ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα καὶ ἐβασιλεύσατε τὸν Αβιμελεχ υἱὸν παιδίσκης αὐτοῦ ἐπὶ τοὺς ἄνδρας Σικιμων ὅτι ἀδελφὸς ὑμῶν ἐστιν</span><span class="en">and ye are <u>risen up</u> this day against the house of my father, and have slain his sons, being seventy men, upon one stone, and have made Abimelech the son of his bondwoman king over the men of Sicima, because he is your brother:</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 9:18</span><span class="l-en" lang="en">Judg(A) 9:18</span></strong> <span class="gr">καὶ ὑμεῖς <strong>ἐπανέστητε</strong> ἐπὶ τὸν οἶκον τοῦ πατρός μου σήμερον καὶ ἀπεκτείνατε τοὺς υἱοὺς αὐτοῦ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα καὶ ἐβασιλεύσατε τὸν Αβιμελεχ υἱὸν τῆς παιδίσκης αὐτοῦ ἐπὶ τοὺς ἄνδρας Σικιμων ὅτι ἀδελφὸς ὑμῶν ἐστιν</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A text of Judges; Brenton translates the B text.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kon(2 Sam) 14:7</span><span class="l-en" lang="en">2 Kgdms (2 Sam) 14:7</span></strong> <span class="gr">καὶ ἰδοὺ <strong>ἐπανέστη</strong> ὅλη ἡ πατριὰ πρὸς τὴν δούλην σου καὶ εἶπαν δὸς τὸν παίσαντα τὸν ἀδελφὸν αὐτοῦ καὶ θανατώσομεν αὐτὸν ἀντὶ τῆς ψυχῆς τοῦ ἀδελφοῦ αὐτοῦ οὗ ἀπέκτεινεν καὶ ἐξαροῦμεν καί γε τὸν κληρονόμον ὑμῶν καὶ σβέσουσιν τὸν ἄνθρακά μου τὸν καταλειφθέντα ὥστε μὴ θέσθαι τῷ ἀνδρί μου κατάλειμμα καὶ ὄνομα ἐπὶ προσώπου τῆς γῆς</span><span class="en">And behold the whole family <u>rose up against</u> thine handmaid, and they said, Give up the one that smote his brother, and we will put him to death for the life of his brother, whom he slew, and we will take away even your heir: so they will quench my coal that is left, so as not to leave my husband remnant or name on the face of the earth.</span></li>
+<li><strong>Job 17:8</strong> <span class="gr">θαῦμα ἔσχεν ἀληθινοὺς ἐπὶ τούτῳ δίκαιος δὲ ἐπὶ παρανόμῳ <strong>ἐπανασταίη</strong></span><span class="en">Wonder has seized true men upon this; and let the just <u>rise up against</u> the transgressor.</span></li>
+<li><strong>Job 20:27</strong> <span class="gr">ἀνακαλύψαι δὲ αὐτοῦ ὁ οὐρανὸς τὰς ἀνομίας γῆ δὲ <strong>ἐπανασταίη</strong> αὐτῷ</span><span class="en">And let the heaven reveal his iniquities, and the earth <u>rise up against</u> him.</span></li>
+<li><strong><span class="l-nl" lang="nl">Micha 7:6</span><span class="l-en" lang="en">Mic 7:6</span></strong> <span class="gr">διότι υἱὸς ἀτιμάζει πατέρα θυγάτηρ <strong>ἐπαναστήσεται</strong> ἐπὶ τὴν μητέρα αὐτῆς νύμφη ἐπὶ τὴν πενθερὰν αὐτῆς ἐχθροὶ ἀνδρὸς πάντες οἱ ἄνδρες οἱ ἐν τῷ οἴκῳ αὐτοῦ</span><span class="en">For the son dishonours his father, the daughter will <u>rise up against</u> her mother, the daughter-in-law against her mother-in-law: those in his house shall be all a man's enemies.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 14:22</span><span class="l-en" lang="en">Isa 14:22</span></strong> <span class="gr">καὶ <strong>ἐπαναστήσομαι</strong> αὐτοῖς λέγει κύριος σαβαωθ καὶ ἀπολῶ αὐτῶν ὄνομα καὶ κατάλειμμα καὶ σπέρμα τάδε λέγει κύριος</span><span class="en">And I will <u>rise up against</u> them, saith the Lord of hosts, and I will destroy their name, and remnant, and seed: thus saith the Lord.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 31:2</span><span class="l-en" lang="en">Isa 31:2</span></strong> <span class="gr">καὶ αὐτὸς σοφὸς ἦγεν ἐπ᾿ αὐτοὺς κακά καὶ ὁ λόγος αὐτοῦ οὐ μὴ ἀθετηθῇ καὶ <strong>ἐπαναστήσεται</strong> ἐπ᾿ οἴκους ἀνθρώπων πονηρῶν καὶ ἐπὶ τὴν ἐλπίδα αὐτῶν τὴν ματαίαν</span><span class="en">Therefore he has wisely brought evils upon them, and his word shall not be frustrated; and he shall <u>rise up against</u> the houses of wicked men, and against their vain hope,</span></li>
+<li><strong>Dan(OG) 11:2</strong> <span class="gr">καὶ νῦν ἦλθον τὴν ἀλήθειαν ὑποδεῖξαί σοι ἰδοὺ τρεῖς βασιλεῖς ἀνθεστήκασιν ἐν τῇ Περσίδι καὶ ὁ τέταρτος πλουτήσει πλοῦτον μέγαν παρὰ πάντας καὶ ἐν τῷ κατισχῦσαι αὐτὸν ἐν τῷ πλούτῳ αὐτοῦ <strong>ἐπαναστήσεται</strong> παντὶ βασιλεῖ Ἑλλήνων</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion (zie Dan hieronder of hierboven).</span><span class="nb l-en" lang="en">Old Greek (OG); Brenton translates Theodotion (see Dan below or above).</span></li>
+<li><strong>Dan 11:2</strong> <span class="gr">καὶ νῦν ἀλήθειαν ἀναγγελῶ σοι ἰδοὺ ἔτι τρεῖς βασιλεῖς ἀναστήσονται ἐν τῇ Περσίδι καὶ ὁ τέταρτος πλουτήσει πλοῦτον μέγαν παρὰ πάντας καὶ μετὰ τὸ κρατῆσαι αὐτὸν τοῦ πλούτου αὐτοῦ <strong>ἐπαναστήσεται</strong> πάσαις βασιλείαις Ἑλλήνων</span><span class="en">And now I will tell thee the truth. Behold, there shall yet rise up three kings in Persia: and the fourth shall be very far richer than all: and after that he is master of his wealth, he shall <u>rise up against</u> all the kingdoms of the Greeks.</span></li>
+<li><strong>Dan 11:14</strong> <span class="gr">καὶ ἐν τοῖς καιροῖς ἐκείνοις πολλοὶ <strong>ἐπαναστήσονται</strong> ἐπὶ βασιλέα τοῦ νότου καὶ οἱ υἱοὶ τῶν λοιμῶν τοῦ λαοῦ σου ἐπαρθήσονται τοῦ στῆσαι ὅρασιν καὶ ἀσθενήσουσιν</span><span class="en">And in those times many shall <u>rise up against</u> the king of the south; and the children of the spoilers of thy people shall exalt themselves to establish the vision; and they shall fail.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mt 10:21</span><span class="l-en" lang="en">Matt 10:21</span></strong> <span class="gr">παραδώσει δὲ ἀδελφὸς ἀδελφὸν εἰς θάνατον καὶ πατὴρ τέκνον, καὶ <strong>ἐπαναστήσονται</strong> τέκνα ἐπὶ γονεῖς καὶ θανατώσουσιν αὐτούς.</span><span class="en">And the brother shall deliver up the brother to death, and the father the child: and the children shall <u>rise up against</u> their parents, and cause them to be put to death. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Mk 13:12</span><span class="l-en" lang="en">Mark 13:12</span></strong> <span class="gr">καὶ παραδώσει ἀδελφὸς ἀδελφὸν εἰς θάνατον καὶ πατὴρ τέκνον, καὶ <strong>ἐπαναστήσονται</strong> τέκνα ἐπὶ γονεῖς καὶ θανατώσουσιν αὐτούς·</span><span class="en">Now the brother shall betray the brother to death, and the father the son; and children shall <u>rise up against</u> their parents, and shall cause them to be put to death. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Ogen die star worden</span><span class="l-en" lang="en">D. Eyes becoming fixed</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>star worden · verstarren · blijven staan</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>become fixed · grow rigid · stand still</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">1 Kon(1 Sam) 4:15</span><span class="l-en" lang="en">1 Kgdms (1 Sam) 4:15</span></strong> <span class="gr">καὶ Ηλι υἱὸς ἐνενήκοντα ἐτῶν καὶ οἱ ὀφθαλμοὶ αὐτοῦ <strong>ἐπανέστησαν</strong> καὶ οὐκ ἔβλεπεν καὶ εἶπεν Ηλὶ τοῖς ἀνδράσιν τοῖς περιεστηκόσιν αὐτῷ τίς ἡ φωνὴ τοῦ ἤχους τούτου</span><span class="en">Now Heli was ninety years old, and his eyes <u>were fixed</u>, and he saw not.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>ἐπανίστημι, set up again, τὰ τείχη […]. 2. make to rise against, ἄνδρας ἐκ χαράδρας ἐ. τινί Plu. Sert. 13; raise in revolt against, Ἰβηρίαν Ῥωμαίοις App. Hisp. 101. 3. cause to arise […]. II. Pass., with fut. Med., aor. 2 and pf. Act., stand up after another or at his word, once in Hom., οἱ δ᾿ ἐπανέστησαν Il. 2.85. b. rise from bed, rise, Ar. Pl. 539 […]; rise to speak, Id. Smp. 4.2, D. 19.46 […]. 2. rise up against, rise in insurrection against, τινί Hdt. 1.89, 130, 3.62; τῷ δήμῳ Th. 1.115, etc. […]: abs., rise in insurrection […], Th. 3.39; οἱ ἐπανεστεῶτες the insurgents, Hdt. 3.63 […]. 3. Medic., of tumours, etc., rise, swell […].</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>ἐπανίστημι […] to raise up against; mid., to rise up against: seq. ἐπί, c. acc. pers., Mt 10:21, Mk 13:12.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>
