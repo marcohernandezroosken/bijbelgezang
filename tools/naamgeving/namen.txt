@@ -4,16 +4,18 @@
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
 #
+# Een Griekse theta wordt in beide versies altijd th (Marco 25 dec. 2026).
+#
 # naam nu | A | B | lettergrepen en klemtoon A | idem B     (klemtoon in HOOFDLETTERS; leeg = automatisch)
 # --- Nieuwe Testament: namen op -us (A) / -os (B)
-Matthaíos | Mattheüs | Matteös | mat-THE-üs | mat-TE-ös
+Matthaíos | Mattheüs | Mattheös | mat-THE-üs | mat-THE-ös
 Márkos | Markus | Markos
 Lóukas | Lukas | Lukas
 Ioánnes | Johannes | Joannes | jo-HAN-nes | jo-AN-nes
 Iákobos | Jakobus | Jakobos | ja-KO-bus | ja-KO-bos
 Pétros | Petrus | Petros
 Páulos | Paulus | Paulos
-Timótheos | Timotheüs | Timoteös | ti-MO-the-üs | ti-MO-te-ös
+Timótheos | Timotheüs | Timotheös | ti-MO-the-üs | ti-MO-the-ös
 Títos | Titus | Titos
 Filémon | Filemon | Filemon
 Ióudas | Judas | Judas
@@ -21,6 +23,7 @@ Iesóus | Jezus | Jezus | JE-zus | JE-zus
 Mariám | Maria | Mariam | ma-RI-a | MA-ri-am
 Sumeón | Simeon | Symeon | SI-me-on | SY-me-on
 Zacharías | Zacharias | Zacharias | za-cha-RI-as | za-cha-RI-as
+Tessalonicenzen | Thessalonicenzen | Thessalonicenzen
 # --- Oude Testament: personen
 Abraä́m | Abraham | Abraham | A-bra-ham | A-bra-ham
 Izaä́k | Izaäk | Izaäk | I-za-äk | I-za-äk

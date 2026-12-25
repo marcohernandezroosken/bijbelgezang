@@ -126,6 +126,10 @@ def maak(versie):
         with open(os.path.join(w, "tools", "klemtoon.txt"), "a", encoding="utf-8") as fh:
             fh.write("\n" + "\n".join(klem) + "\n")
 
+        # het zoekveld vindt ook de spelling zonder h
+        bewerk(os.path.join(w, "bijbel.py"), lambda t: vervang_een(t, "ALIAS = {", 'ALIAS = {"1 Tessalonicenzen": "1 Thessalonicenzen", '
+                                                                   '"2 Tessalonicenzen": "2 Thessalonicenzen", '))
+
         def conc(t):
             t = vervang_een(t, "Psalmen van Salomo)", "Psalmen van Salomon)")
             t = vervang_een(t, "tw(m.group(1), html.escape(ref_en(", "tw(ref_nl(m.group(1)), html.escape(ref_en(")
