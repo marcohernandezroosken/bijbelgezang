@@ -1,14 +1,15 @@
 """Testversie van het nieuwe leesrooster (Marco 25 dec. 2026). Het gewone jaarplan (tools/jaarplan.py) blijft zoals het is.
 
-  - Memoriseren (eerst Toewijding genoemd): één psalm per week, maandag tot en met zondag (MEMORISEREN, de psalmen met eigen vertaling);
+  - psalm van de week, om te memoriseren (MEMORISEREN, de psalmen met eigen vertaling): elke maandag de volgende; de eerste
+    loopt van vrijdag 1 tot en met zondag 10 januari 2027 (Marco 25 dec.). De browser rekent de week uit de datum uit;
   - elke dag eerst een oudtestamentisch lied (psalm of OT-canticle), dan een nieuwtestamentisch lied, dan één lezing;
   - de lezing komt uit één boek tegelijk (korte boeken samen, SAMEN_OT/SAMEN_NT), afwisselend Oude en Nieuwe Testament, elk in
     de volgorde van jaarplan.py;
   - Marco 25 dec. (avond): in één jaar het OT één keer en het NT twee keer, het NT iets langzamer dan het OT (NT_TEMPO), en
     geen psalmen in de lezingen (die worden gezongen);
-  - 364 dagen = 52 weken, zodat dag 1 en de psalm van de week altijd op maandag vallen;
-  - psalmen en OT-canticles elke 182 dagen één ronde (dus twee keer per jaar, zoals in het jaarplan); een canticle valt in
-    één van de twee rondes op de dag dat zijn hoofdstuk gelezen wordt (of kort erna, als die dag al een canticle heeft).
+  - 365 dagen, dag 1 = 1 januari (Marco 25 dec.); in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag;
+  - psalmen en OT-canticles twee rondes per jaar (dag 1-182 en 183-365), zoals in het jaarplan; een canticle valt in één van
+    de twee rondes op de dag dat zijn hoofdstuk gelezen wordt (of kort erna, als die dag al een canticle heeft).
 """
 import html
 import json
@@ -18,8 +19,9 @@ import shutil
 import jaarplan as jp
 import cantica
 
-DAGEN, RONDE = 364, 182
-START = "2027-01-04"            # maandag; dag 1
+DAGEN, RONDE = 365, 182
+START = "2027-01-01"            # eerste dag van het rooster
+MAANDAG = "2027-01-04"          # vanaf deze maandag tellen de weken; Psalm 1 krijgt de dagen ervoor erbij
 NT_TEMPO = 0.7                  # woorden per dag in het NT ten opzichte van het OT
 # vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
 MEMORISEREN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
@@ -92,35 +94,36 @@ def lezingen():
 
 
 def ot_liederen(lez):
-    """Per dag [['ps', ...], ...] of [['cant', slug]]: elke ronde van 182 dagen alle psalmen en alle OT-canticles."""
+    """Per dag [['ps', ...], ...] of [['cant', slug]]: in elke ronde alle psalmen en alle OT-canticles."""
     waar = {(s, str(c)): i for i, (_, dag) in enumerate(lez) for s, c, _ in dag}
-    cdag = {}
-    for slug, (boek, h) in jp.CANT_OT.items():
-        i = waar[(boek, str(h))] % RONDE
-        while i in cdag:
-            i = (i + 1) % RONDE
-        cdag[i] = slug
     pw = {int(c): w for c, w in jp.woorden("lxx", "psalmen")}
-    units = [[u] for u in jp.psalmen()]
-    while len(units) > RONDE - len(cdag):       # twee korte naburige psalmen op één dag
-        kand = [(sum(pw[x[0]] for x in units[k] + units[k + 1]), k) for k in range(len(units) - 1)
-                if len(units[k]) == len(units[k + 1]) == 1 and units[k][0][1] is None and units[k + 1][0][1] is None]
-        k = min(kand)[1]
-        units[k] += units.pop(k + 1)
-    ps = iter(units)
-    ronde = [[["cant", cdag[i]]] if i in cdag else [["ps", *u] for u in next(ps)] for i in range(RONDE)]
-    assert next(ps, None) is None
-    return ronde
+    uit = []
+    for lo, hi in ((0, RONDE), (RONDE, DAGEN)):
+        cdag = {}
+        for slug, (boek, h) in jp.CANT_OT.items():
+            i = waar[(boek, str(h))]
+            if not lo <= i < hi:                    # de andere ronde: een half jaar eerder of later
+                i = i + RONDE if i < lo else min(i - RONDE, hi - 1)
+            while i in cdag:
+                i = i + 1 if i + 1 < hi else lo
+            cdag[i] = slug
+        units = [[u] for u in jp.psalmen()]
+        while len(units) > hi - lo - len(cdag):     # twee korte naburige psalmen op één dag
+            kand = [(sum(pw[x[0]] for x in units[k] + units[k + 1]), k) for k in range(len(units) - 1)
+                    if len(units[k]) == len(units[k + 1]) == 1 and units[k][0][1] is None and units[k + 1][0][1] is None]
+            k = min(kand)[1]
+            units[k] += units.pop(k + 1)
+        ps = iter(units)
+        uit += [[["cant", cdag[i]]] if i in cdag else [["ps", *u] for u in next(ps)] for i in range(lo, hi)]
+        assert next(ps, None) is None
+    return uit
 
 
 def plan():
-    """-> 364 dagen: {'t': 'o'|'n', 'l': [[slug, h], ...], 'z': OT-lied, 'c': NT-lied, 'w': psalm van de week}"""
+    """-> 365 dagen: {'t': 'o'|'n', 'l': [[slug, h], ...], 'z': OT-lied, 'c': NT-lied}"""
     lez = lezingen()
-    ronde = ot_liederen(lez)
-    return [{"t": t, "l": [[s, c] for s, c, _ in dag], "z": ronde[i % RONDE],
-             "c": cantica.CYCLUS[i % len(cantica.CYCLUS)], "w": MEMORISEREN[i // 7 % len(MEMORISEREN)]}
-            for i, (t, dag) in enumerate(lez)]
-
+    return [{"t": t, "l": [[s, c] for s, c, _ in dag], "z": z, "c": cantica.CYCLUS[i % len(cantica.CYCLUS)]}
+            for i, ((t, dag), z) in enumerate(zip(lez, ot_liederen(lez)))]
 
 
 T = {
@@ -151,7 +154,7 @@ def maak(docs, out_dir, site, data, page, bar, taal_knop):
         for z in zang.values():         # psalm 118 vanaf vers 17 heeft geen pagina in brenton/: dan de Engelse pagina
             if not os.path.exists(os.path.join(docs, z["nl"][1])):
                 z["nl"][1] = z["en"][1]
-        uit = {"start": START, "boek": data["boek"], "zang": zang, "dagen": dagen}
+        uit = {"start": START, "maandag": MAANDAG, "week": MEMORISEREN, "boek": data["boek"], "zang": zang, "dagen": dagen}
         with open(os.path.join(doel, "rooster.js"), "w", encoding="utf-8") as f:
             f.write("window.BG_ROOSTER=" + json.dumps(uit, ensure_ascii=False, separators=(",", ":")) + ";\n")
         shutil.copy(os.path.join(jp.ROOT, "tools", "rooster_test.js"), os.path.join(doel, "rooster_test.js"))
