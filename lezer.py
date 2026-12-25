@@ -467,6 +467,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     plandata = jaarplan_json(lz_dir, boeken, nl, root_dir=os.path.dirname(lz_dir))
     if JAARPLAN_AAN:
         leesplan(out_dir, site, plandata, boeken, nl, root)
+        import rooster_test                    # testversie van het nieuwe leesrooster (Marco 25 dec.), tools/rooster_test.py
+        rooster_test.maak(os.path.dirname(lz_dir), out_dir, site, plandata, page, BAR, pp.taal_knop)
     seq = [(b, c) for b in boeken for c in b[4]]
     href = lambda b, c: f'{b[2]}-{c}.html'
     label = lambda b, c: b[1] if len(b[4]) == 1 else f'{b[1]} {c}'
