@@ -486,7 +486,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
     bron_nl = {c[0]: bron_kort(cantica.plaats(c[3], cantica.NAMEN_NL)) for c in cantica.NT + cantica.OT}
     sleutel = canon_sleutel()
     rijen = []                                    # (slug, li-klasse, href of None, naam, bron, engels)
-    # Ode van Moüses (Exodus 15) heeft nog geen Nederlandse pagina; het Engelse 'Song of Moüses at the sea' staat bij het OT
+    # Ode van Moüses (Exodus 15) heeft nog geen Nederlandse pagina; het Engelse 'Ode of Moüses at the sea' staat bij het OT
     for n, title, slug in ODES:
         if slug == "ode-mouses" and slug not in available:
             continue

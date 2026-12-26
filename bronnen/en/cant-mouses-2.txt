@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Song of Moüses II
+label:         Ode of Moüses II
 chapter:       
 heading:       Deuteronomy 32:22–43
 toon:          III.3

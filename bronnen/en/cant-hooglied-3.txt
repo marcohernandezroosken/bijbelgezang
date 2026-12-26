@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Who is this that comes up from the wilderness
+label:         Song of Songs III
 chapter:       
 heading:       Song of Songs 3:6–11; 4:1–16; 5:1
 toon:          VII.7

@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         I am the man that sees poverty
+label:         Lamentations III
 chapter:       
 heading:       Lamentations 3:1–66
 toon:          VI

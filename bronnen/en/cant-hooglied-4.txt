@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         I sleep, but my heart is awake
+label:         Song of Songs IV
 chapter:       
 heading:       Song of Songs 5:2–16; 6:1–3
 toon:          I.7

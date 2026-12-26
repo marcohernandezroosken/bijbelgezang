@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Thou art fair, my companion
+label:         Song of Songs V
 chapter:       
 heading:       Song of Songs 6:4–12; 7:1–14; 8:1–4
 toon:          III.7

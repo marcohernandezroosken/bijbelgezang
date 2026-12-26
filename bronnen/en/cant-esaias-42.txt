@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Sing a new hymn to the Lord
+label:         Ode of Esajas IV
 chapter:       
 heading:       Esajas 42:10–12
 toon:          V.1
