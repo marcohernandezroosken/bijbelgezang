@@ -5,8 +5,8 @@
   - elke dag eerst een oudtestamentisch lied (psalm of OT-canticle), dan een nieuwtestamentisch lied, dan één lezing;
   - de lezing komt uit één boek tegelijk (korte boeken samen, SAMEN_OT/SAMEN_NT), afwisselend Oude en Nieuwe Testament, elk in
     de volgorde van jaarplan.py;
-  - twee varianten naast elkaar (VARIANTEN, Marco 25 dec.): het OT één keer en het NT twee keer of één keer per jaar, het NT
-    aanzienlijk langzamer dan het OT; geen psalmen in de lezingen (die worden gezongen);
+  - drie varianten naast elkaar (VARIANTEN, Marco 25-26 dec.): het OT één keer en het NT twee keer of één keer per jaar, met het NT
+    aanzienlijk langzamer dan het OT, en beide één keer in hetzelfde tempo; geen psalmen in de lezingen (die worden gezongen);
   - 365 dagen, dag 1 = 1 januari (Marco 25 dec.); in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag;
   - psalmen en OT-canticles twee rondes per jaar (dag 1-182 en 183-365), zoals in het jaarplan; een canticle valt in één van
     de twee rondes op de dag dat zijn hoofdstuk gelezen wordt (of kort erna, als die dag al een canticle heeft).
@@ -23,7 +23,7 @@ DAGEN, RONDE = 365, 182
 START = "2027-01-01"            # eerste dag van het rooster
 MAANDAG = "2027-01-04"          # vanaf deze maandag tellen de weken; Psalm 1 krijgt de dagen ervoor erbij
 # map: (aantal keer NT per jaar, woorden per dag in het NT ten opzichte van het OT)
-VARIANTEN = {"rooster-test": (2, 0.45), "rooster-test-nt1": (1, 0.4)}
+VARIANTEN = {"rooster-test": (2, 0.45), "rooster-test-nt1": (1, 0.4), "rooster-test-gelijk": (1, 1.0)}
 # vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 # korte boeken die één leesblok vormen (achter elkaar in de volgorde van jaarplan.py)
@@ -131,12 +131,14 @@ T = {
     "nl": dict(titel="Leesrooster (testversie)", map="lezer/", dag="Lezing van de dag", bijbel="Bijbel",
                uitleg="Elke dag twee liederen en één lezing, en elke week een psalm. Dit is een testversie: "
                       "het gewone leesplan op de site is niet veranderd.",
-               variant={2: "Oude Testament één keer, Nieuwe Testament twee keer per jaar", 1: "Oude en Nieuwe Testament elk één keer per jaar"},
+               variant={"rooster-test": "OT 1x, NT 2x, NT rustiger", "rooster-test-nt1": "OT en NT 1x, NT rustiger",
+                        "rooster-test-gelijk": "OT en NT 1x, gelijk tempo"},
                boeken="De volgorde van de boeken", weken="Het rooster per week"),
     "en": dict(titel="Reading schedule (test version)", map="en/bible/", dag="Reading of the day", bijbel="Bible",
                uitleg="Two songs and one reading each day, and one psalm for each week. This is a test version: "
                       "the regular reading plan on the site has not changed.",
-               variant={2: "Old Testament once, New Testament twice a year", 1: "Old and New Testament once a year each"},
+               variant={"rooster-test": "OT once, NT twice, NT slower", "rooster-test-nt1": "OT and NT once, NT slower",
+                        "rooster-test-gelijk": "OT and NT once, same pace"},
                boeken="The order of the books", weken="The schedule week by week"),
 }
 
@@ -170,8 +172,8 @@ def _maak(variant, docs, out_dir, site, data, page, bar, taal_knop):
                f'<script src="{basis}{variant}/rooster_test.js" data-root="{root}" data-site="{site}"></script>')
     ander = root + T["en" if site == "nl" else "nl"]["map"] + variant + "/"
 
-    keuze = " · ".join(f"<b>{t['variant'][k]}</b>" if v == variant else f'<a href="../{v}/index.html">{t["variant"][k]}</a>'
-                       for v, (k, _) in VARIANTEN.items())
+    keuze = " · ".join(f"<b>{t['variant'][v]}</b>" if v == variant else f'<a href="../{v}/index.html">{t["variant"][v]}</a>'
+                       for v in VARIANTEN)
 
     def schrijf(naam, titel, body):
         knop = taal_knop(naam, ander + naam, "nl") if site == "nl" else taal_knop(ander + naam, naam, "en")
