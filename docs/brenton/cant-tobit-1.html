@@ -445,7 +445,13 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
  function freq(m){ return 440*Math.pow(2,(m+(+sel.value)-baseM-69)/12); } // live transpose
  var IC_PLAY='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>',
      IC_PAUSE='<svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1h2.2v8H2zM5.8 1H8v8H5.8z"/></svg>';
- function label(){ btn.innerHTML = playing ? IC_PAUSE+"Pauze" : IC_PLAY+(curIdx>0 ? "Verder" : "Zing mee");
+ function label(){
+  if(zbtn){ var za=playing&&ZANG, ia=playing&&!ZANG;          // twee knoppen: vaste namen, alleen het teken wisselt
+   btn.innerHTML=(ia?IC_PAUSE:IC_PLAY)+"Instrument"; zbtn.innerHTML=(za?IC_PAUSE:IC_PLAY)+"Zang";
+   btn.setAttribute("aria-pressed",ia); zbtn.setAttribute("aria-pressed",za);
+   btn.classList.toggle("playing",ia); zbtn.classList.toggle("playing",za);
+   if(sel) sel.disabled=za; return; }                         // de toonhoogte van de opname ligt vast
+  btn.innerHTML = playing ? IC_PAUSE+"Pauze" : IC_PLAY+(curIdx>0 ? "Verder" : "Zing mee");
   btn.classList.toggle("playing", playing); }
  function clearLit(){ if(lastEl>=0&&els[lastEl]) els[lastEl].classList.remove("lit"); }
  var userScroll=0;   // de gebruiker scrolt zelf: niet terugtrekken naar de oplichtende regel (8 s)
@@ -459,16 +465,13 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
   if(el>=0&&els[el]){ els[el].classList.add("lit"); ensureVisible(els[el]); } lastEl=el; }
  var isel=document.getElementById("instrSel"), INS="ney";       // klank: standaard ney (Marco 9 dec.); keuze in het instellingenmenu
  try{ var i0=localStorage.getItem("bg_instr"); if(i0 && BG_INSTR.has(i0)) INS=i0; }catch(e){}   // keuze voor iedereen (Marco 10 dec.)
- // eigen zangopname (Marco 26 dec.): extra keuze bij Klank, alleen op een pagina met een opname; onthouden in
- // bg_zang, los van bg_instr, zodat gezangen zonder opname gewoon hun instrument houden
- var ZANG=false, aud=null;
+ // eigen zangopname (Marco 26 dec.): eigen knop "Zang" naast "Instrument" (#zangBtn, alleen op een pagina
+ // met een opname); de andere knop indrukken wisselt op dezelfde plek in de tekst. ZANG = de laatst gebruikte knop
+ var ZANG=false, aud=null, zbtn=document.getElementById("zangBtn");
  if(OPN){ aud=new Audio(); aud.preload="none"; aud.src=OPN.src; aud.preservesPitch=true;
-  try{ ZANG=localStorage.getItem("bg_zang")==="1"; }catch(e){}
   aud.addEventListener("pause",function(){ if(ZANG && playing && aud.paused && !aud.ended) pause(); });   // koptelefoon, telefoontje
   aud.addEventListener("error",function(){ if(ZANG && playing) pause(); }); }
- function zangUI(){ if(isel) isel.value=ZANG?"zang":INS; if(sel) sel.disabled=ZANG; }   // de toonhoogte van een opname ligt vast
  function zangTempo(){ if(aud) aud.playbackRate=aud.defaultPlaybackRate=0.47*Math.pow(1.08,2)/slotLen(); }   // stap 4 = zoals gezongen
- zangUI();
  function tone(t,f,dur,vel){ BG_INSTR.play(ac,INS,t,f,dur,vel,voices); }
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
  function recompute(){ if(ZANG){ cum=OPN.t; total=OPN.d; durs=cum.map(function(t,k){ return (k+1<cum.length?cum[k+1]:total)-t; }); return; }
@@ -518,7 +521,8 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
   var pr=aud.play(); if(pr) pr.catch(function(){ if(ZANG && playing && aud.paused) pause(); }); }
  function pause(){ killVoices(); if(aud) aud.pause(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false;
   if(feed){ clearInterval(feed); feed=null; } label(); }
- btn.addEventListener("click", function(){ if(playing) pause(); else playFrom(curIdx); });
+ btn.addEventListener("click", function(){ if(playing && !ZANG) pause(); else { ZANG=false; playFrom(curIdx); } });
+ if(zbtn) zbtn.addEventListener("click", function(){ if(playing && ZANG) pause(); else { ZANG=true; playFrom(curIdx); } });
  var reTimer=null;                                           // live tempo change, coalesced
  if(tempo) tempo.addEventListener("input", function(){ showTempo(); save("bg_tempo",tempo.value);
    if(ZANG){ zangTempo(); return; }
@@ -526,9 +530,8 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
  if(sel) sel.addEventListener("change", function(){ save("bg_pitch", sel.selectedIndex-4);  // live pitch
    if(playing) playFrom(curIdx); });
  if(isel) isel.addEventListener("change", function(){   // live van klank wisselen
-   if(OPN){ ZANG=isel.value==="zang"; save("bg_zang", ZANG?"1":"0"); }
-   if(!ZANG){ INS=isel.value; save("bg_instr",INS); } zangUI();
-   if(playing) playFrom(curIdx); });
+   INS=isel.value; save("bg_instr",INS);
+   if(playing && !ZANG) playFrom(curIdx); });
  if(autoChk) autoChk.addEventListener("change", function(){ save("bg_autoplay", autoChk.checked ? "1" : "0"); });
  // --- autoplay: na het einde verder met het volgende gezang, op dezelfde pagina geladen
  // (zodat de browser het geluid niet blokkeert, zoals bij een nieuwe pagina wel gebeurt) ---
