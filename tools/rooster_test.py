@@ -1,18 +1,19 @@
-"""Testversie van het nieuwe leesrooster (Marco 25 dec. 2026). Het gewone jaarplan (tools/jaarplan.py) blijft zoals het is.
+"""Testversie van het nieuwe leesrooster (Marco 25 dec. 2026). Marco 26 dec.: het gewone jaarplan
+(tools/jaarplan.py) blijft op de site, met de indeling van dit voorstel; deze testversies blijven ernaast staan.
 
-  - psalm van de week, bovenaan (WEEKPSALMEN, de psalmen met eigen vertaling): elke maandag de volgende; de eerste
+  - psalm van de week, bovenaan (WEEKPSALMEN in jaarplan.py, de psalmen met eigen vertaling): elke maandag de volgende; de eerste
     loopt van vrijdag 1 tot en met zondag 10 januari 2027 (Marco 25 dec.). De browser rekent de week uit de datum uit;
   - elke dag eerst een oudtestamentisch lied (psalm of OT-canticle), dan een nieuwtestamentisch lied, dan één lezing;
   - de lezing komt uit één boek tegelijk (korte boeken samen, SAMEN_OT/SAMEN_NT), afwisselend Oude en Nieuwe Testament, elk in
     de volgorde van jaarplan.py;
-  - drie varianten naast elkaar (VARIANTEN, Marco 25-26 dec.): het OT één keer en het NT twee keer of één keer per jaar, met het NT
+  - vijf varianten naast elkaar (VARIANTEN, Marco 25-26 dec.): het OT één keer en het NT twee keer of één keer per jaar, met het NT
     aanzienlijk langzamer dan het OT, en beide één keer in hetzelfde tempo; geen psalmen in de lezingen (die worden gezongen);
   - vierde variant (Marco 26 dec.): twee jaar (730 dagen), het OT één keer en het NT twee keer (elk jaar één keer), in hetzelfde
     tempo, met een optionele tweede lezing: hetzelfde rooster, maar een half plan (365 dagen) verder. Wie beide volgt, leest elk
     kalenderjaar het OT één keer en het NT twee keer. Het eerste jaar eindigt met 4 Koninkrijken (HELFT), zodat de optionele
     lezing bij het begin van een boek begint (Efeziërs). Het NT begint in het tweede jaar halverwege (NT_HELFT), anders zouden
     beide lezingen tegelijk bij hetzelfde NT-boek zijn. De liederen zijn elk jaar gelijk;
-  - de OT-canticles worden gezongen aan het eind van elk van de vijf psalmboeken (Marco 26 dec.; PSALMBOEKEN), dus niet meer op
+  - de OT-canticles worden gezongen aan het eind van elk van de vijf psalmboeken (Marco 26 dec.; PSALMBOEKEN in jaarplan.py), dus niet meer op
     de dag dat hun hoofdstuk gelezen wordt; alle psalmen en OT-canticles komen twee keer per jaar langs.
 """
 import html
@@ -23,28 +24,13 @@ import shutil
 import jaarplan as jp
 import cantica
 
-DAGEN, RONDE = 365, 182
+DAGEN = jp.DAGEN
 START = "2027-01-01"            # eerste dag van het rooster
-MAANDAG = "2027-01-04"          # vanaf deze maandag tellen de weken; Psalm 1 krijgt de dagen ervoor erbij
 # map: (aantal keer NT, woorden per dag in het NT ten opzichte van het OT, aantal jaren); bij twee jaar hoort de optionele lezing
 VARIANTEN = {"rooster-test": (2, 0.45, 1), "rooster-test-nt1": (1, 0.4, 1), "rooster-test-gelijk": (1, 1.0, 1),
-             "rooster-test-2jaar": (2, 1.0, 2)}
+             "rooster-test-2jaar": (2, 1.0, 2), "rooster-test-dagelijks": None}
 HELFT = "2-koningen"            # laatste boek van het eerste jaar in het rooster van twee jaar
 NT_HELFT = "efeziers"           # eerste NT-boek van het tweede jaar
-# vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
-WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
-# De vijf psalmboeken in de Septuaginta-telling: (laatste psalm, canticles erna). De eerste vier boeken eindigen met een
-# lofprijzing (40:14, 71:18-19, 88:53, 105:48); het vijfde loopt tot en met Psalm 151. De canticles staan in canonieke volgorde, met
-# bij elkaar horende stukken in één groep (indeling Claude, 26 dec.).
-PSALMBOEKEN = [
-    (40, ["cant-mouses-zee", "cant-mouses-1", "cant-mouses-2", "cant-anna", "cant-david", "cant-ioudith", "cant-tobit-1",
-          "cant-tobit-2", "cant-manasses"]),
-    (71, [f"cant-hooglied-{i}" for i in range(1, 7)]),
-    (88, ["cant-wijsheid", "cant-sirach", "cant-ionas", "cant-ambakoum"]),
-    (105, ["cant-wijngaard", "cant-esaias-12", "cant-esaias-26a", "cant-esaias-26b", "cant-ezekias", "cant-esaias-42",
-           "cant-ieremias-14"]),
-    (151, [f"cant-klaagliederen-{i}" for i in range(1, 6)] + ["cant-azarias", "cant-gezegend", "cant-drie-jongemannen"]),
-]
 # korte boeken die één leesblok vormen (achter elkaar in de volgorde van jaarplan.py)
 SAMEN_OT = [("richteren", "ruth"), ("obadja", "joel", "jona"), ("nahum", "sefanja", "habakuk"),
             ("klaagliederen", "baruch", "brief-van-jeremia"), ("susanna", "daniel", "bel"),
@@ -142,60 +128,46 @@ def lezingen(keer, nt_tempo, jaren):
     return uit
 
 
-def ot_liederen():
-    """Per dag van het jaar [['ps', ...], ...] of [['cant', slug]]: in elke ronde (half jaar) alle psalmen op volgorde, met
-    de OT-canticles na het laatste lied van elk psalmboek (PSALMBOEKEN)."""
-    assert sorted(c for _, cs in PSALMBOEKEN for c in cs) == sorted(c[0] for c in cantica.OT)
-    pw = {int(c): w for c, w in jp.woorden("lxx", "psalmen")}
-    eind = {p: cs for p, cs in PSALMBOEKEN}
-    uit = []
-    for dagen in (RONDE, DAGEN - RONDE):
-        units = [[["ps", *u]] for u in jp.psalmen()]
-        while len(units) + len(cantica.OT) > dagen:                      # twee korte naburige psalmen op één dag, niet over een boekgrens heen
-            kand = [(pw[a[0][1]] + pw[b[0][1]], k) for k, (a, b) in enumerate(zip(units, units[1:]))
-                    if len(a) == len(b) == 1 and a[0][2] is None and b[0][2] is None and a[0][1] not in eind]
-            k = min(kand)[1]
-            units[k] += units.pop(k + 1)
-        ronde = []
-        for i, u in enumerate(units):
-            ronde.append(u)
-            p = u[-1][1]
-            if p in eind and (i + 1 == len(units) or units[i + 1][0][1] != p):      # ook na het laatste deel van een psalm
-                ronde += [[["cant", c]] for c in eind[p]]
-        assert len(ronde) == dagen, len(ronde)
-        uit += ronde
-    return uit
+def dagelijks():
+    """Vijfde variant (Marco 26 dec.): het gewone jaarplan, met het NT één keer in plaats van twee keer per jaar. Het NT heeft minder
+    hoofdstukken dan het jaar dagen: hoogstens één per dag (Openbaring 2-3 samen), gelijkmatig verdeeld, dus nooit twee dagen
+    na elkaar zonder NT."""
+    dagen = [{"t": "o", "l": list(d["o"]), "z": d["z"], "c": d["c"]} for d in jp.plan()]
+    nt = [c for s in jp.NT for c in jp.hoofdstukken((s,), "nt")]
+    los = jp.verdeel_samen(nt, len(nt) - len(jp.SAMEN))
+    for i, hs in enumerate(los):
+        dagen[i * DAGEN // len(los)]["l"] += [[s, c] for s, c, _ in hs]
+    return dagen
 
 
 def plan(variant):
     """-> 365 dagen per jaar: {'t': 'o'|'n', 'l': [[slug, h], ...], 'z': OT-lied, 'c': NT-lied}"""
+    if VARIANTEN[variant] is None:
+        return dagelijks()
     lez = lezingen(*VARIANTEN[variant])
-    lied = ot_liederen()
+    lied = jp.ot_liederen()
     return [{"t": t, "l": [[s, c] for s, c, _ in dag], "z": lied[i % DAGEN], "c": cantica.CYCLUS[i % len(cantica.CYCLUS)]}
             for i, (t, dag) in enumerate(lez)]
 
 
 T = {
     "nl": dict(titel="Leesrooster (testversie)", map="lezer/", dag="Lezing van de dag", bijbel="Bijbel",
-               uitleg="Elke dag twee liederen en één lezing, en elke week een psalm. Dit is een testversie: "
+               uitleg="Elke dag zingen en lezen, en elke week een psalm. Dit is een testversie: "
                       "het gewone leesplan op de site is niet veranderd.",
                variant={"rooster-test": "OT 1x, NT 2x, NT rustiger", "rooster-test-nt1": "OT en NT 1x, NT rustiger",
-                        "rooster-test-gelijk": "OT en NT 1x, gelijk tempo", "rooster-test-2jaar": "OT 1x, NT 2x in twee jaar, met optionele lezing"},
+                        "rooster-test-gelijk": "OT en NT 1x, gelijk tempo", "rooster-test-2jaar": "OT 1x, NT 2x in twee jaar, met optionele lezing",
+                        "rooster-test-dagelijks": "zoals het gewone leesplan, NT 1x"},
                optie="Wie elke dag ook de optionele lezing volgt, leest in één jaar het Oude Testament één keer en het Nieuwe Testament twee keer. Met alleen de gewone lezing duurt dat twee jaar.",
                boeken="De volgorde van de boeken", weken="Het rooster per week"),
     "en": dict(titel="Reading schedule (test version)", map="en/bible/", dag="Reading of the day", bijbel="Bible",
-               uitleg="Two songs and one reading each day, and one psalm for each week. This is a test version: "
+               uitleg="Singing and reading each day, and one psalm for each week. This is a test version: "
                       "the regular reading plan on the site has not changed.",
                variant={"rooster-test": "OT once, NT twice, NT slower", "rooster-test-nt1": "OT and NT once, NT slower",
-                        "rooster-test-gelijk": "OT and NT once, same pace", "rooster-test-2jaar": "OT once, NT twice in two years, with optional reading"},
+                        "rooster-test-gelijk": "OT and NT once, same pace", "rooster-test-2jaar": "OT once, NT twice in two years, with optional reading",
+                        "rooster-test-dagelijks": "like the regular plan, NT once"},
                optie="With the optional reading as well, you read the Old Testament once and the New Testament twice in one year. With the regular reading alone, that takes two years.",
                boeken="The order of the books", weken="The schedule week by week"),
 }
-
-
-# namen in het rooster (Marco 26 dec.): alleen de Septuaginta-naam, zonder de andere naam tussen haakjes
-NAMEN = {s: (f"{i} Koninkrijken", f"{i} Kingdoms")
-         for i, s in enumerate(("1-samuel", "2-samuel", "1-koningen", "2-koningen"), 1)}
 
 
 def maak(docs, out_dir, site, data, page, bar, taal_knop):
@@ -207,6 +179,7 @@ def maak(docs, out_dir, site, data, page, bar, taal_knop):
 
 def _maak(variant, docs, out_dir, site, data, page, bar, taal_knop):
     t = T[site]
+    jaren = (VARIANTEN[variant] or (1, 1, 1))[2]
     doel = os.path.join(out_dir, variant)
     os.makedirs(doel, exist_ok=True)
     root = os.path.relpath(docs, doel).replace(os.sep, "/") + "/"
@@ -215,11 +188,7 @@ def _maak(variant, docs, out_dir, site, data, page, bar, taal_knop):
         sleutel = lambda x: x[1] if x[0] == "cant" else f"ps{x[1]}" + (f":{x[2]}-{x[3]}" if x[2] else "")
         dagen = [{**d, "z": [sleutel(x) for x in d["z"]]} for d in plan(variant)]
         assert all(k in data["zang"] for d in dagen for k in d["z"] + [d["c"]])
-        zang = {k: {t: list(v) for t, v in x.items()} for k, x in data["zang"].items()}
-        for z in zang.values():         # psalm 118 vanaf vers 17 heeft geen pagina in brenton/: dan de Engelse pagina
-            if not os.path.exists(os.path.join(docs, z["nl"][1])):
-                z["nl"][1] = z["en"][1]
-        uit = {"start": START, "maandag": MAANDAG, "week": WEEKPSALMEN, "jaren": VARIANTEN[variant][2], "boek": {k: [*NAMEN.get(k, v[:2]), v[2]] for k, v in data["boek"].items()}, "zang": zang, "dagen": dagen}
+        uit = {"start": START, "maandag": jp.MAANDAG, "week": jp.WEEKPSALMEN, "jaren": jaren, "nt": jp.NT, "boek": data["boek"], "zang": data["zang"], "dagen": dagen}
         with open(os.path.join(doel, "rooster.js"), "w", encoding="utf-8") as f:
             f.write("window.BG_ROOSTER=" + json.dumps(uit, ensure_ascii=False, separators=(",", ":")) + ";\n")
         shutil.copy(os.path.join(jp.ROOT, "tools", "rooster_test.js"), os.path.join(doel, "rooster_test.js"))
@@ -238,7 +207,7 @@ def _maak(variant, docs, out_dir, site, data, page, bar, taal_knop):
     schrijf("index.html", t["titel"],
             f'<nav class="pnav"><a class="home" href="../index.html">{t["bijbel"]}</a></nav>'
             f'<h1 class="ch">{html.escape(t["titel"])}</h1><p class="uitleg">{html.escape(t["uitleg"])}</p>'
-            + (f'<p class="uitleg">{html.escape(t["optie"])}</p>' if VARIANTEN[variant][2] == 2 else "") +
+            + (f'<p class="uitleg">{html.escape(t["optie"])}</p>' if jaren == 2 else "") +
             f'<p class="rt-var">{keuze}</p><div id="rtKaart"></div>'
             f'<details class="rt-deel"><summary>{t["boeken"]}</summary><div id="rtBoeken"></div></details>'
             f'<details class="rt-deel"><summary>{t["weken"]}</summary><div id="rtWeken"></div></details>')
@@ -251,6 +220,8 @@ if __name__ == "__main__":
     from itertools import groupby
     import statistics as st
     for variant, v in VARIANTEN.items():
+        if v is None:
+            continue
         lez = lezingen(*v)
         print("==", variant, v)
         i = 1
