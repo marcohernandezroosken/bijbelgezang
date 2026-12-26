@@ -2089,7 +2089,9 @@ def zangtempo_nl(words, entries, rol):
     assert len(info) == len(entries), "zangtempo_nl: lettergrepen en stappen lopen niet gelijk"
     echt = [i for i, x in enumerate(info) if x]
     for i, (x, e) in enumerate(zip(info, entries)):
-        del e[4:]                                     # geen aparte rol (o/e) in de speler
+        if e[4:] == ["o"]:                            # eerste klemtoon van de regel: lang aangehouden, zodat men
+            continue                                  # kan instemmen (Marco 26 dec.; duur uit _html_line_lijn + 0,5 s)
+        del e[4:]                                     # geen aparte rol voor de slotnoten
         if x is None:
             sec = RUST_NL_KRUIS
         elif i == echt[-1]:
@@ -2738,7 +2740,7 @@ SING_JS = """(function(){
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
  function recompute(){ if(ZANG){ cum=OPN.t; total=OPN.d; durs=cum.map(function(t,k){ return (k+1<cum.length?cum[k+1]:total)-t; }); return; }
   var slot=slotLen(), acc=0, k; cum=[]; durs=[];
-  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Engels (Marco 19 dec.): eerste klemtoon + 0,5 s, slot 10%% sneller
+  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Marco 19 dec.: eerste klemtoon + 0,5 s, Engels: slot 10%% sneller
    cum.push(acc); durs.push(seq[k][2]*slot*(r==="e"?0.9:1)+(r==="o"?0.5:0)); acc+=durs[k]; } total=acc; }
  var nextIdx=0, AHEAD=window.__bgAhead||8, feed=null;                          // seconds of audio scheduled in advance
  var LEG=0.05;                                               // legato: a note overlaps the next a little
