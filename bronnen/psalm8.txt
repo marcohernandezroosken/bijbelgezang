@@ -1,4 +1,4 @@
-# controle: f0cc12ec35f57a02
+# controle: 6f5f371c33b98342
 # GEGENEREERD uit tekst/psalmen/psalm008.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm008.md, niet dit bestand
 label:         Psalm
 chapter:       8
@@ -27,13 +27,13 @@ transpose:     G
    U heeft alles onderworpen |on|der |Zijn |voe=ten:
 
 8. alle schapen en |os|sen,
-   en verder ook het |vee |in |de |wei=de;
+   en verder ook het vee |in |de |wei|de;
 
 9. de vogels in de hemel en de vissen in de |zee;
    de schepsels die voortgaan door de paden |van |de |zee|ën.
 
 10. O Heer, onze |Heer,
-   hoe wonderbaar is Uw |Naam |in |heel |het =land!
+   hoe wonderbaar is Uw Naam |in |heel |het |land!
 
 Op. 5:13 Aan Hem die op de troon zit en aan het |Lam
    zij de |ze|gen |en |de =eer

@@ -1,4 +1,4 @@
-# controle: ff68efc44b7213f6
+# controle: bc2703db61d0689a
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -10,7 +10,7 @@ transpose:     G
 
 ~ 1 Alf
 1. Ge/luk/zalig zijn de onbe|vlek|ten |van |weg,
-   die voortgaan in de |wet |van |de =Heer.
+   die voortgaan in de wet |van |de |Heer.
 
 2. Gelukzalig zijn zij, die Zijn getuige|nis|sen |na|speu=ren;
    met heel hun hart zullen zij |Hem |zoe|ken.
@@ -19,23 +19,23 @@ transpose:     G
    zijn niet voortgegaan in |Zijn |we|gen.
 
 4. U heeft |ons |be|vo|len
-   om Uw geboden nauwlettend in |acht |te |ne=men.
+   om Uw geboden nauwlettend in acht |te |ne|men.
 
 5. O, waren Mijn wegen |toch |recht |ge|maakt,
-   om Uw inzettingen in |acht |te |ne=men!
+   om Uw inzettingen in acht |te |ne|men!
 
 6. Dan zou Ik |nooit |be|schaamd |wor=den,
    terwijl Ik al Uw ge|bo|den |aan=schouw.
 
 7. Ik zal U openlijk belijden met op|recht|heid |van |hart,
-   wanneer Ik de oordelen van Uw rechtvaardigheid geleerd |zal |heb|ben.
+   wanneer Ik de oordelen van Uw rechtvaardigheid ge|leerd |zal |heb=ben.
 
 8. Uw inzettingen zal Ik |in |acht |ne|men;
    verlaat Mij toch niet ten |ui|ter|ste!
 ~ 2 Beth
 
 9. Waarmee zal een jongeman zijn |pad |recht |ma|ken?
-   Door Uw woorden in |acht |te |ne=men.
+   Door Uw woorden in acht |te |ne|men.
 
 10. Met heel Mijn hart heb |Ik |U |ge|zocht;
    verstoot Mij niet van |Uw |ge|bo=den.

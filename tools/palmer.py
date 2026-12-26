@@ -289,13 +289,17 @@ KOST_MELISME_WEG = 2.2          # één noot weg als die laatste noot een melism
 KOST_LEESTEKEN = 1.5                                    # formule begint vóór een leesteken
 
 
+KOST_ERBIJ_LANG_WOORD = 0.3     # lange formule, één noot erbij om op de klemtoon van een woord van meer lettergrepen te
+KOST_ERBIJ_KORT_WOORD = 1.6     # beginnen: graag; op een eenlettergrepig woord vóór een ander eenlettergrepig woord: niet
+                                # (Marco 26 dec.: 'oor |tot Mijn gebed', maar 'Zich|zelf heeft vernederd')
 KOST_GEEN_RECITATIE = 12.0      # de formule begint meteen op de eerste lettergreep: de reciteernoot vervalt. Marco 26 dec.:
                                 # alleen als het niet anders kan, liever een ingekort slot ('to |save |sin|ners')
 
 
-def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False, na_intonatie=False):
+def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False, na_intonatie=False, lang=None):
     """soort per lettergreep; woord = het woord (kleine letters) per lettergreep; leesteken =
-    True voor de laatste lettergreep van een woord met een leesteken erachter."""
+    True voor de laatste lettergreep van een woord met een leesteken erachter; lang = aantal lettergrepen
+    van het woord, per lettergreep."""
     L = len(soort)
     exact = L - n
     if exact < 0:                                # te kort: na één gereciteerde lettergreep, de laatste noten vallen weg
@@ -318,6 +322,11 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False, na_int
             c += KOST_HEEL_ZWAK if n > 2 else KOST_HEEL_ZWAK_KORT
         else:
             c += KOST_EERSTE_NOOT[soort[f]]
+        if d == -1 and n > 2 and lang and soort[f] == "klem":
+            if lang[f] > 1:
+                c = KOST_ERBIJ_LANG_WOORD
+            elif lang[exact] == 1:
+                c = max(c, KOST_ERBIJ_KORT_WOORD)
         if f == 0 and L > 2 and not na_intonatie:
             c += KOST_GEEN_RECITATIE
         if d < 0 and leesteken and any(leesteken[i] for i in range(f, exact)):
@@ -641,7 +650,8 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
         f = begin_versimpeld([x[2] for x in flat], n, [wd[x[0]][0] for x in flat],
                              [x[1] == len(wd[x[0]][1]) - 1 and any(c in wd[x[0]][2] for c in ",;:.!?“”\"")
                               for x in flat],
-                             formula.rstrip().endswith(")"), bool(intro_n))
+                             formula.rstrip().endswith(")"), bool(intro_n),
+                             [len(wd[x[0]][1]) for x in flat])
     if f is not None and not toon.endswith("-nk"):
         # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
         # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)

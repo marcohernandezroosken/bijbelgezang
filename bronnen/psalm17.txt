@@ -1,4 +1,4 @@
-# controle: 203c9b024cb98f6f
+# controle: 50cf48f8500ca8da
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -25,7 +25,7 @@ transpose:     G
    strikken van de |dood |ach|ter|haal=den =Mij,
 
 7. en in Mijn verdrukking riep Ik de |Heer |aan,
-   en Ik |riep |uit |tot |Mijn =God.
+   en Ik riep |uit |tot |Mijn |God.
    Hij luisterde naar Mijn stem vanuit Zijn heilig |hei|lig=dom,
    en Mijn uitroep voor Hem drong tot |in |Zijn |o|ren,
 

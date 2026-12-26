@@ -21,7 +21,7 @@ transpose:     G
 ~ Pause
 
 6. God is gone up with a |shout,
-   the Lord with a |sound |of |a |trum=pet.
+   the Lord with a sound |of |a |trum|pet.
 
 7. Sing praises to our God, sing |prai|ses:
    sing praises to our |King, |sing |prai|ses.

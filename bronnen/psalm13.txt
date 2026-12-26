@@ -1,4 +1,4 @@
-# controle: 8018008a11495766
+# controle: db34a4127cddcf4b
 # GEGENEREERD uit tekst/psalmen/psalm013.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm013.md, niet dit bestand
 label:         Psalm
 chapter:       13 (14)
@@ -24,7 +24,7 @@ transpose:     G
    met hun tong hebben zij be|dro=gen.
    addergif is |op |hun |lip|pen,
    zij, wiens mond vol is van vloeken en |bit=ter=heid.
-   Hun voeten zijn snel om |bloed |te |ver|gie=ten;
+   Hun voeten zijn snel om bloed |te |ver|gie|ten;
    verbrijzeling en ellende zijn op hun |we=gen,
    en de weg van de vrede hebben |zij |niet |ge|kend;
    er is geen vreze voor God vóór hun |o=gen.”

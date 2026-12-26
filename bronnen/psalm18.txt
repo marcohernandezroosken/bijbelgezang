@@ -1,4 +1,4 @@
-# controle: 0fdc614121134932
+# controle: 30c66887f3d54718
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -22,7 +22,7 @@ transpose:     G
    In de zon heeft Hij Zijn tabernakel gezet;
 
 6. en als een bruidegom voortgaande |uit |Zijn |ka|mer,
-   zal Hij Zich verheugen als een reus om Zijn |weg |te |ren=nen.
+   zal Hij Zich verheugen als een reus om Zijn weg |te |ren|nen.
 
 7. Zijn exodus is uit het hoogste van de hemel,
    en Zijn bestemming weer in het hoogste |van |de |he|mel.

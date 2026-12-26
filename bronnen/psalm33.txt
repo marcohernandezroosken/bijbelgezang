@@ -1,4 +1,4 @@
-# controle: 82625db32b12f72d
+# controle: 956226b5f8fad82e
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -56,7 +56,7 @@ transpose:     G
    en Zijn oren |tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
-   om hun gedachtenis van het |land |uit |te |roei=en.
+   om hun gedachtenis van het land |uit |te |roei|en.
 
 18. De rechtvaardigen riepen uit, en de Heer luisterde naar |hen,
    en verloste hen uit al |hun |ver|druk|kin=gen.

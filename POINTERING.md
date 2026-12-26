@@ -1,7 +1,7 @@
 # Pointering: gids voor Bijbelgezang
 
-**Marco's voorkeuren** voor pointing, regelverdeling en adempauzes staan bij elkaar in het pointingmanifest in de projectmap
-(`/mnt/project-files/pointering/pointingmanifest.md`). Dat gaat voor op dit bestand; hier staat de technische uitwerking.
+**Marco's voorkeuren** voor pointing, regelverdeling en adempauzes staan bij elkaar in
+[POINTINGMANIFEST.md](POINTINGMANIFEST.md). Dat gaat voor op dit bestand; hier staat de technische uitwerking.
 
 Hoe een halfregel op een psalmtoon wordt gezet. De regels komen uit Palmer,
 *The Psalms & Canticles … pointed to the eight Gregorian Tones* (Wantage 1916), p. ix–xxiii
@@ -377,6 +377,11 @@ het slot ingekort: `to |save |sin|ners`, `and |bless |the |Lord`. Uitzonderingen
 hooguit twee lettergrepen. Een Engels psalmvers dat te kort is voor mediatie én slot met elk een reciteernoot wordt met een
 buiging aan het vers erna verbonden (`te_kort` in tools/brenton_psalmen.py): `My soul, praise the Lord. †` (Ps 145:1), ook
 Ps 65:1. Regelverdeling met de hand voor de Engelse psalmen: `INDELING` in hetzelfde bestand.
+
+**Eén noot erbij (Marco 26 dec.), formules van meer dan twee noten:** één lettergreep eerder beginnen om op een klemtoon te
+vallen gaat voor als die klemtoon in een woord van meer lettergrepen ligt (`KOST_ERBIJ_LANG_WOORD` 0,3: `Zich|zelf |heeft |ver|ne=derd`),
+maar niet van het ene eenlettergrepige woord naar het andere (`KOST_ERBIJ_KORT_WOORD` 1,6: `Neig Uw oor |tot |Mijn |ge|bed`;
+dat vervangt het voorbeeld `|oor tot Mijn gebed` hierboven). Korte formules ongewijzigd.
 
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede

@@ -1,4 +1,4 @@
-# controle: bbeb446a6466f124
+# controle: 9eb6c51999849e70
 # GEGENEREERD uit tekst/psalmen/psalm016.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm016.md, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
@@ -11,7 +11,7 @@ transpose:     G
 
 1. Luis/ter, o Heer, naar |Mijn |recht|vaar|dig=heid;
    let op |Mijn |smeek|be|de.
-   Neig Uw |oor |tot |Mijn |ge=bed,
+   Neig Uw oor |tot |Mijn |ge|bed,
    dat niet uit be|drieg|lij|ke |lip=pen =komt.
 
 2. O, dat Mijn oordeel zou voortkomen van |Uw |aan|ge|zicht!
@@ -23,7 +23,7 @@ transpose:     G
 4. zodat Mijn mond niet zal spreken † van de werken |van |de |men|sen;
    vanwege de woorden van Uw lippen † heb Ik zware |we|gen |be|waakt.
 
-5. Rust Mijn voetsporen |toe |voor |Uw |pa=den,
+5. Rust Mijn voetsporen toe |voor |Uw |pa|den,
    zodat Mijn voetsporen niet tot wankelen ge|bracht |wor|den.
 
 6. Ik heb uitgeroepen, † omdat U Mij ver|hoord |heeft, |o |God;
