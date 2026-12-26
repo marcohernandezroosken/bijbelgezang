@@ -368,7 +368,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   OT-canticles (Marco 26 dec.): in blokken na de vijf psalmboeken, LXX-telling 40, 71, 88, 105, 151 (`PSALMBOEKEN`), niet op de leesdag.
   **Besluit 26 dec. (Marco):** het gewone jaarplan blijft live met zijn eigen lezingen (OT 1x, NT 2x, geen optionele lezing), maar met de
   indeling van het voorstel: Psalm van de week, Zingen, Lezen (OT, dan NT), geen ochtend/avond; op het kaartje, de dagpagina en de
-  eenvoudige weergave (`tools/vandaag.js`, `leesplan` in lezer.py). Psalm van de week en `PSALMBOEKEN` staan in tools/jaarplan.py.
+  eenvoudige weergave (`tools/vandaag.js`, `leesplan` in lezer.py). Psalm van de week en `PSALMBOEKEN` staan in tools/jaarplan.py; t/m maandag 4 jan. 2027 is het Psalm 24 (`EERST`, Marco 26 dec.), daarna Psalm 1.
   Vijfde testvariant rooster-test-dagelijks/: hetzelfde plan met het NT 1x (hoogstens één NT-hoofdstuk per dag, 106 dagen zonder NT).
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament

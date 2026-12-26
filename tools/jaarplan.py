@@ -36,10 +36,11 @@ NT = ["jakobus", "galaten", "matteus", "1-tessalonicenzen", "2-tessalonicenzen",
 
 DAGEN, RONDE = 365, 182          # dagen in het plan; de eerste ronde psalmen en OT-canticles (de tweede is een dag langer)
 
-# psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Vóór MAANDAG blijft het de eerste
-# (Psalm 1 loopt dus tot en met zondag 10 januari 2027); na de laatste begint de lijst opnieuw. De browser rekent de week uit
+# psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Tot en met de datum in EERST is het die psalm,
+# daarna Psalm 1 (tot en met zondag 10 januari 2027); na de laatste begint de lijst opnieuw. De browser rekent de week uit
 # de datum uit. Vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
 MAANDAG = "2027-01-04"
+EERST = (24, "2027-01-04")        # Marco 26 dec.: tot en met deze datum Psalm 24; daarna de gewone lijst (Psalm 1 vanaf dinsdag 5 januari)
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 
 # De vijf psalmboeken in de Septuaginta-telling: (laatste psalm, canticles erna). De eerste vier boeken eindigen met een

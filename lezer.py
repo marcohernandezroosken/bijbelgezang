@@ -683,7 +683,7 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
     for d in dagen:
         z = [ps_key(*x[1:]) if x[0] == 'ps' else c_key(x[1]) for x in d['z']]
         uit.append({'n': d['n'], 'o': d['o'], 'z': z, 'c': c_key(d['c'])})
-    data = {'boek': boek, 'zang': zang, 'maandag': jaarplan.MAANDAG, 'week': jaarplan.WEEKPSALMEN, 'dagen': uit}
+    data = {'boek': boek, 'zang': zang, 'maandag': jaarplan.MAANDAG, 'week': jaarplan.WEEKPSALMEN, 'eerst': jaarplan.EERST, 'dagen': uit}
     txt = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
     path = os.path.join(lz_dir, 'jaarplan.json')
     if not os.path.exists(path) or open(path, encoding='utf-8').read() != txt:
