@@ -2042,7 +2042,84 @@ def opstart_klemtoon(words):
     return None
 
 
+# Nederlands zangtempo (Marco 26 dec. 2026): gemeten in zijn eigen opname van Psalm 1 (157 gereciteerde en 63
+# formulelettergrepen). Tijden in seconden zoals gezongen; de speler is op tempostap 4 TEMPO_NL keer zo traag.
+TEMPO_NL = 1.1
+TEL_STAP4 = 0.47 * 1.08 ** 2                       # seconden per tel op stap 4 (slotLen in SING_JS)
+REC_NL = {"basis": 0.22, "klemtoon": 0.07, "zwak": -0.07, "medeklinker": 0.04, "formule": 0.09, "begin": 0.08}
+NOOT_NL = {"med": 0.36, "end": 0.41}               # per formulenoot
+SLOT_NL = {"med": 1.06, "end": 1.25}               # laatste lettergreep van de regel
+SLOT_NL_KRUIS, RUST_NL_KRUIS = 0.86, 0.5           # laatste lettergreep vóór een †, en het † zelf
+ADEM_NL = {"med": 2.3, "end": 2.6}                 # rust na de regel
+ADEM_NL_KRUIS = 0.78                               # ... na een † (samen met het † 1,28 s)
+
+
+def tel_nl(sec):
+    """Seconden zoals Marco zong -> tellen voor de speler."""
+    return round(sec * TEMPO_NL / TEL_STAP4, 3)
+
+
+def zangtempo_nl(words, entries, rol):
+    """Zet de duur van elke lettergreep van een Nederlandse regel naar Marco's eigen zangtempo: de recitatie
+    volgt de spraak (klemtoon, medeklinkers en de lettergreep vóór de formule langer, 'de'/'ge' korter)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+    import palmer
+    rol = rol or "med"
+    info = []                                         # per entry: None (†) of (lettergreep, klemtoon?, noten)
+    for w in words:
+        text = "".join(s for s, rn in w if s not in SYMS)
+        if text:
+            _, core, _ = palmer.kern(text)
+            sy = palmer.lettergrepen(core)
+            k = palmer.klemtoon(core, sy) if sy else None
+        n = [(x, len(rn) if rn is not None else 0) for s, rn in w if s not in SYMS
+             for x in ([s] if rn is not None else syllabify(s))]
+        if text and k is not None and len(n) != len(sy):   # andere lettergreepgrens: evenredig schatten
+            k = min(len(n) - 1, round(k * len(n) / len(sy)))
+        j = 0
+        for s, rn in w:
+            if s == MEDIANT:
+                continue
+            if s in SYMS:
+                info.append(None)
+                continue
+            for _ in ([s] if rn is not None else syllabify(s)):
+                info.append((n[j][0], j == k, n[j][1]))
+                j += 1
+    assert len(info) == len(entries), "zangtempo_nl: lettergrepen en stappen lopen niet gelijk"
+    echt = [i for i, x in enumerate(info) if x]
+    for i, (x, e) in enumerate(zip(info, entries)):
+        del e[4:]                                     # geen aparte rol (o/e) in de speler
+        if x is None:
+            sec = RUST_NL_KRUIS
+        elif i == echt[-1]:
+            kruis = i + 1 < len(info)
+            sec = (SLOT_NL_KRUIS if kruis else SLOT_NL[rol]) + NOOT_NL[rol] * max(0, x[2] - 1)
+        elif x[2]:
+            sec = NOOT_NL[rol] * x[2]
+        else:
+            low = "".join(c for c in x[0].lower() if c.isalpha())
+            sec = REC_NL["basis"] + REC_NL["medeklinker"] * min(4, max(0, sum(c not in SYL_VOWELS for c in low) - 1))
+            if x[1]:
+                sec += REC_NL["klemtoon"]
+            elif re.fullmatch(r"[^aeiouy]*e", low):   # de, ge-, be-, -de
+                sec += REC_NL["zwak"]
+            if i + 1 < len(info) and info[i + 1] and info[i + 1][2]:
+                sec += REC_NL["formule"]
+            if i == 0:
+                sec += REC_NL["begin"]
+        e[2] = tel_nl(sec)
+
+
 def html_line_sing(words, st, meta, ctr):
+    """-> (html, entries), zie _html_line_sing; een Nederlandse regel krijgt Marco's zangtempo."""
+    html, entries = _html_line_sing(words, st, meta, ctr)
+    if TEKST_TAAL != "en":
+        zangtempo_nl(words, entries, st.get("rol"))
+    return html, entries
+
+
+def _html_line_sing(words, st, meta, ctr):
     """-> (html, entries). Every syllable is a highlightable <span class="syl">; entries
     are [elementIndex, pitches_or_null, beats]. Reciting text is split into syllables
     automatically; the last syllable of the line (the cadence note) is held 2 beats.
@@ -2661,7 +2738,7 @@ SING_JS = """(function(){
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
  function recompute(){ if(ZANG){ cum=OPN.t; total=OPN.d; durs=cum.map(function(t,k){ return (k+1<cum.length?cum[k+1]:total)-t; }); return; }
   var slot=slotLen(), acc=0, k; cum=[]; durs=[];
-  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Marco 19 dec.: eerste klemtoon + 0,5 s, slot 10%% sneller
+  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Engels (Marco 19 dec.): eerste klemtoon + 0,5 s, slot 10%% sneller
    cum.push(acc); durs.push(seq[k][2]*slot*(r==="e"?0.9:1)+(r==="o"?0.5:0)); acc+=durs[k]; } total=acc; }
  var nextIdx=0, AHEAD=window.__bgAhead||8, feed=null;                          // seconds of audio scheduled in advance
  var LEG=0.05;                                               // legato: a note overlaps the next a little
@@ -2678,7 +2755,7 @@ SING_JS = """(function(){
            && seq[j+1][1][0]===p[0]) j++;                    // recitatie: één doorlopende toon
      tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])+tail(j), again?0.72:1); i=j+1; }   // recitatie: één aanslag, die uitsterft
    else { var nn=p.length, lead=slot, lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // podatus
-     if(lastDur<0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
+     if(lastDur<0.68*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
      for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead+LEG);   // legato inside the neume
      tone(startT+cum[i]+lastStart, freq(p[nn-1]), lastDur+tail(i)); i++; } }
   nextIdx=i; }
@@ -3007,7 +3084,10 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
             if st.get("lijn") and st.get("has_mel"):
                 cls += " mh"                       # a line with melody: room for its notes
             seq.extend(entries)
-            seq.append([-1, None, 2.2])            # a breath at the end of each line
+            adem = 2.2                             # a breath at the end of each line
+            if TEKST_TAAL != "en":                 # Nederlands: zoals Marco zingt (zangtempo_nl)
+                adem = tel_nl(ADEM_NL_KRUIS if entries and entries[-1][1] is None else ADEM_NL[st["rol"] or "med"])
+            seq.append([-1, None, adem])
             halves.append(f'<span class="{cls}"{sty}>{num}{html}</span>')
         vcls = "verse" + (" join" if joined else " glo" if v.get("alternate") else "")
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
