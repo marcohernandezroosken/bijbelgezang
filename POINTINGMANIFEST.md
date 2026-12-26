@@ -60,6 +60,9 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 | Regels niet samenvoegen als Marco dat niet zelf met een + heeft aangegeven. In `tekst/` is elke regel een halfregel. | Ps. 17:2–3 | 14 dec. |
 | **NT-canticles** hoeven niet strikt één melodie per vers te hebben: een vers van vier delen mag over twee melodieën. | 1 Tim. 3:16 (zes halfregels) | 19 dec. |
 
+**Tijdelijk (26 dec.):** Psalm 1:4 heeft `|zo niet!` met het accent op "zo", zodat de pointing gelijk is aan Marco's eigen opname.
+De regel volgens het algoritme is `zo |niet!`; haal de `|` in tekst/psalmen/psalm001.md weg zodra er een nieuwe opname is.
+
 ## 4. Adempauzes: † en *
 
 | Regel | Voorbeeld | Datum |

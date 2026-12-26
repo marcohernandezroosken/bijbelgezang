@@ -1,4 +1,4 @@
-# controle: 28949e9a7fb79187
+# controle: a93781b2d10ef2a2
 # GEGENEREERD uit tekst/psalmen/psalm001.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm001.md, niet dit bestand
 label:         Psalm
 chapter:       1
@@ -20,7 +20,7 @@ transpose:     G
    en Zijn bladeren zullen niet |af|val=len,
    en alles wat Hij doet |zal |voor|spoe|dig =zijn.
 
-4. Zo zijn de oneerbiedigen niet; zo |niet!
+4. Zo zijn de oneerbiedigen niet; |zo |niet!
    Maar zij zijn als het stof, dat de wind wegvaagt van het |aan|ge|zicht |van =het =land.
 
 5. Daarom zullen de oneerbiedigen niet opstaan in het |oor|deel,

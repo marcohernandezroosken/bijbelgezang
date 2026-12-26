@@ -15,7 +15,7 @@ transpose: G
     en Zijn bladeren zullen niet afvallen,
     en alles wat Hij doet zal voorspoedig zijn.
 
-[4] Zo zijn de oneerbiedigen niet; zo niet!
+[4] Zo zijn de oneerbiedigen niet; |zo niet!
     Maar zij zijn als het stof, dat de wind wegvaagt van het aangezicht van het land.
 
 [5] Daarom zullen de oneerbiedigen niet opstaan in het oordeel,
