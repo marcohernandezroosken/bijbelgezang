@@ -368,6 +368,13 @@ gaan voor, ook met een zwak woord onder de eerste noot (weer 1,5): `and |mine |u
 |a|way`, `Rejoiceth not |in |i|ni|qui=ty`. Inkortingen bij lange formules in het Engels: 547 -> 2. Korte formules
 (1-2 noten) ongewijzigd.
 
+**Reciteernoot (Marco 26 dec.):** de reciteernoot mag niet worden overgeslagen, tenzij het niet anders kan. Elke halfregel
+begint met minstens één gereciteerde lettergreep (`KOST_GEEN_RECITATIE`; ook na een buiging); is de tekst te kort, dan wordt
+het slot ingekort: `to |save |sin|ners`, `and |bless |the |Lord`. Uitzonderingen: na de intonatie, en een halfregel van
+hooguit twee lettergrepen. Een Engels psalmvers dat te kort is voor mediatie én slot met elk een reciteernoot wordt met een
+buiging aan het vers erna verbonden (`te_kort` in tools/brenton_psalmen.py): `My soul, praise the Lord. †` (Ps 145:1), ook
+Ps 65:1. Regelverdeling met de hand voor de Engelse psalmen: `INDELING` in hetzelfde bestand.
+
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
 `<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |

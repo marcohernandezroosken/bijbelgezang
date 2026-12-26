@@ -57,6 +57,12 @@ EIGEN.update({
     "immediately": ("im-me-di-ate-ly", 1), "continually": ("con-tin-u-al-ly", 1), "nevertheless": ("nev-er-the-less", 3),
     "whatsoever": ("what-so-ev-er", 2), "whomsoever": ("whom-so-ev-er", 2), "overseer": ("o-ver-se-er", 2),
     "preeminence": ("pre-em-i-nence", 1), "zacharias": ("Za-cha-ri-as", 2), "evening": ("eve-ning", 0),
+    # Marco 26 dec. (psalm 145-151 nagelopen)
+    "highest": ("high-est", 0), "assembly": ("as-sem-bly", 1), "looses": ("loos-es", 0), "perish": ("per-ish", 0),
+    "beheaded": ("be-head-ed", 1), "within": ("with-in", 1), "hungry": ("hun-gry", 0), "every": ("ev-ery", 0),
+    "upright": ("up-right", 0), "uprightly": ("up-right-ly", 0), "uprightness": ("up-right-ness", 0),
+    "beginning": ("be-gin-ning", 1),
+    "goliad": ("Go-li-ad", 1), "anointed": ("a-noint-ed", 1),
     "business": ("busi-ness", 0), "mesopotamia": ("Mes-o-po-ta-mi-a", 3), "irremediable": ("ir-re-me-di-a-ble", 2),
 })
 SAMEN = ("th", "ch", "sh", "ph", "wh", "gh", "ck", "qu", "dg")

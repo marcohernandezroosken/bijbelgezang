@@ -44,6 +44,24 @@ TOON_OVERRIDE = {113: "IX.1"}
 ALTERNATIEF = {113: "VIII.1"}
 
 
+# Regelverdeling met de hand (zoals cantica.INDELING): (psalm, vers) -> ' / ' = nieuwe halfregel, ' † ' = buiging.
+# Marco 26 dec.: de laatste psalmen van het jaar nagelopen (adempauze bij een duidelijk leesteken, vier parallellen =
+# vier halfregels, geen deling vlak vóór 'O Sion').
+INDELING = {
+    (145, "4"): "His breath shall go forth, † and he shall return to his earth; / in that day all his thoughts shall perish.",
+    (145, "8"): "the Lord gives wisdom to the blind: / The Lord sets up the broken down: / "
+                "the Lord loves the righteous: / the Lord preserves the strangers;",
+    (145, "10"): "The Lord shall reign for ever, / even thy God, O Sion, to all generations.",
+    (146, "1"): "Praise ye the Lord: † for psalmody is a good thing; / let praise be sweetly sung to our God.",
+    (146, "8"): "who covers the heaven with clouds, † who prepares rain for the earth, / "
+                "who causes grass to spring up on the mountains, † [and green herb for the service of men;]",
+    (150, "6"): "Let every thing / that has breath praise the Lord.",
+    (151, "1"): "I was small among my brethren, † and youngest in my father's house: / I tended my father's sheep.",
+    (151, "4"): "He sent forth his angel, † and took me from my father's sheep, / "
+                "and he anointed me with the oil of his anointing.",
+}
+
+
 def lees():
     ps = {}
     for line in open(SRC, encoding="utf-8"):
@@ -206,6 +224,18 @@ def hand(indeling):
     return regels, None
 
 
+def noten(toon):
+    """(aantal noten mediatie, aantal noten slot) van een toon uit modi.txt."""
+    import psalmpoint as pp
+    m = pp.load_modes(os.path.join(ROOT, "bronnen", "modi.txt"))[toon]
+    return palmer.formule(m["mediation"])[0], palmer.formule(m["ending"])[0]
+
+
+def te_kort(t, nm_ns):
+    """Past het vers niet op mediatie + slot met elk minstens één gereciteerde lettergreep (Marco 26 dec., Ps 145:1)?"""
+    return sum(lgr(w) for w in t.split()) < sum(nm_ns) + 2
+
+
 def verdeel(teksten, vast_plan=None, nt=False):
     """-> [(regels, regels of None)] per vers. Elk vers krijgt een even aantal halfregels (mediatie + slot), anders
     zingt de rest van het gezang op de verkeerde helft van de melodie (Marco 19 dec., Ps 138:1). Een kort vers van
@@ -291,7 +321,20 @@ def maak(n, verzen, mt, toon, alt=""):
     out += [f"toon:          {toon}"] + ([f"alternatief:   {alt}"] if alt else []) \
          + ["pointering:    palmer", "transpose:     G", ""]
     schoon = [re.sub(r"\s*\bPause[.:]\s*", " ", t).strip() for v, t in verzen]
-    plan, nr = verdeel([x for x in schoon if x]), 0
+    gez = [(v, x) for (v, _), x in zip(verzen, schoon) if x]
+    vast = {}
+    for i, (v, x) in enumerate(gez):
+        ind = INDELING.get((n, v))
+        if ind:
+            assert " ".join(ind.replace(" / ", " ").replace(" † ", " ").split()) == " ".join(x.split()), (n, v)
+            vast[i] = hand(ind)
+    teksten = [x for _, x in gez]
+    plan, nr = verdeel(teksten, vast), 0
+    kort = [i for i, x in enumerate(teksten[:-1])
+            if i not in vast and te_kort(x, noten(toon)) and _halfregels(*plan[i]) == 2]
+    if kort:                                       # te kort voor een eigen paar: met een buiging bij het vers erna
+        vast.update((i, ([teksten[i] + " †"], None)) for i in kort)
+        plan = verdeel(teksten, vast)
     for k, (v, t) in enumerate(verzen):
         pause = bool(re.search(r"\bPause[.:]", t))
         t = schoon[k]

@@ -1,4 +1,4 @@
-# controle: ab35c2139e89f0c2
+# controle: e23eacbd004e6912
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -46,7 +46,7 @@ transpose:     G
 12. Gezegend |bent |U, |o |Heer;
    leer Mij Uw |in|zet|tin=gen.
 
-13. |Met |Mijn |lip|pen
+13. Met |Mijn |lip|pen
    heb Ik al de oordelen van Uw |mond |ver|kon=digd.
 
 14. In de weg van Uw getuigenissen heb Ik een ge|noe|gen |ge|had,

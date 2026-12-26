@@ -289,13 +289,17 @@ KOST_MELISME_WEG = 2.2          # één noot weg als die laatste noot een melism
 KOST_LEESTEKEN = 1.5                                    # formule begint vóór een leesteken
 
 
-def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
+KOST_GEEN_RECITATIE = 12.0      # de formule begint meteen op de eerste lettergreep: de reciteernoot vervalt. Marco 26 dec.:
+                                # alleen als het niet anders kan, liever een ingekort slot ('to |save |sin|ners')
+
+
+def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False, na_intonatie=False):
     """soort per lettergreep; woord = het woord (kleine letters) per lettergreep; leesteken =
     True voor de laatste lettergreep van een woord met een leesteken erachter."""
     L = len(soort)
     exact = L - n
-    if exact < 0:                                # te kort: vanaf het begin, de laatste noten vallen weg
-        return 0
+    if exact < 0:                                # te kort: na één gereciteerde lettergreep, de laatste noten vallen weg
+        return 1 if L > 2 and not na_intonatie else 0
     best = None
     for d in (0, -1, 1, -2):
         f = exact + d
@@ -314,6 +318,8 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
             c += KOST_HEEL_ZWAK if n > 2 else KOST_HEEL_ZWAK_KORT
         else:
             c += KOST_EERSTE_NOOT[soort[f]]
+        if f == 0 and L > 2 and not na_intonatie:
+            c += KOST_GEEN_RECITATIE
         if d < 0 and leesteken and any(leesteken[i] for i in range(f, exact)):
             c += KOST_LEESTEKEN
         if best is None or c < best[0] - 1e-9:
@@ -635,7 +641,7 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
         f = begin_versimpeld([x[2] for x in flat], n, [wd[x[0]][0] for x in flat],
                              [x[1] == len(wd[x[0]][1]) - 1 and any(c in wd[x[0]][2] for c in ",;:.!?“”\"")
                               for x in flat],
-                             formula.rstrip().endswith(")"))
+                             formula.rstrip().endswith(")"), bool(intro_n))
     if f is not None and not toon.endswith("-nk"):
         # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
         # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)

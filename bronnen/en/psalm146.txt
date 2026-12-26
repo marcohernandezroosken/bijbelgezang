@@ -7,7 +7,8 @@ toon:          VIII.1
 pointering:    palmer
 transpose:     G
 
-1. Praise ye the Lord: for psalmody is a |good |thing;
+1. Praise ye the Lord: †
+   for psalmody is a |good |thing;
    let praise be sweetly |sung |to |our |God.
 
 2. The Lord builds up Je|ru|sa=lem;
@@ -28,7 +29,8 @@ transpose:     G
 7. Begin the song with thanksgiving to the |Lord;
    sing praises on the |harp |to |our |God:
 
-8. who covers the heaven with clouds, who prepares rain for the |earth,
+8. who covers the heaven with clouds, †
+   who prepares rain for the |earth,
    who causes grass to spring up on the mountains, †
    [and green herb for the |ser|vice |of |men;]
 
