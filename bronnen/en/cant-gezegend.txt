@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Blessing of the three young men
+label:         Hymn of the three young men I
 chapter:       
 heading:       Daniël 3:52–56
 toon:          VII.5

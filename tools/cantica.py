@@ -59,8 +59,8 @@ OT = [
     ("cant-esaias-42", "Hymne van Esajas", "Hymn of Esajas", [("lxx", "jesaja", 42, 10, 12)]),
     ("cant-ieremias-14", "Gebed van Jeremias", "Prayer of Jeremias", [("lxx", "jeremia", 14, 17, 21)]),
     ("cant-azarias", "Gebed van Azarias", "Prayer of Azarias", [("lxx", "daniel", 3, 26, 45)]),
-    ("cant-gezegend", "Zegening van de drie jongemannen", "Blessing of the three young men", [("lxx", "daniel", 3, 52, 56)]),
-    ("cant-drie-jongemannen", "Hymne van de drie jongemannen", "Hymn of the three young men", [("lxx", "daniel", 3, 57, 88)]),
+    ("cant-gezegend", "Hymne van de drie jongemannen I", "Hymn of the three young men I", [("lxx", "daniel", 3, 52, 56)]),
+    ("cant-drie-jongemannen", "Hymne van de drie jongemannen II", "Hymn of the three young men II", [("lxx", "daniel", 3, 57, 88)]),
     # Marco 21 dec.: heel Hooglied en Klaagliederen, in natuurlijke delen (Hooglied: tot elk refrein "I have charged you")
     ("cant-hooglied-1", "Hooglied I", "Song of Songs I",
      [("lxx", "hooglied", 1, 1, 17), ("lxx", "hooglied", 2, 1, 7)]),
