@@ -1,55 +1,14 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Odes from Revelation
+label:         Odes from Revelation II
 chapter:       
-heading:       Revelation 4:8, 11; 5:9–14; 7:9–12; 11:15, 17–18; 15:3–4; 19:1–8
+heading:       Revelation 11:15, 17–18; 15:3–4; 19:1–8
 toon:          VIII.5
 pointering:    palmer
 transpose:     G
 
-~ The four beasts:
-Op. 4:8 Ho/ly, holy, holy, LORD God Al|migh|ty,
-   which was, and is, |and |is |to |come.
-
-~ The four and twenty elders:
-11. Thou art worthy, |O |Lord,
-   to receive glory and |ho|nour |and |pow=er:
-   for thou hast created all |things,
-   and for thy pleasure they are and |were |cre|a|ted.
-
-~ The four beasts and the four and twenty elders:
-Op. 5:9 Thou art worthy to take the book, and to open the seals the|reof:
-   for thou wast slain, and hast redeemed us to |God |by |thy |blood
-   out of every kindred, and |tongue,
-   and |peo|ple, |and |na=tion;
-
-10. And hast made us unto our God kings and |priests:
-   and we shall |reign |on |the |earth.
-
-~ Many angels:
-12. Worthy is the Lamb that was |slain
-   to receive power, and |ri|ches, |and |wis=dom,
-   and strength, and |ho|nour,
-   and |glo|ry, |and |bless=ing.
-
-~ Every creature:
-13. Blessing, and honour, and glory, and |pow|er,
-   be unto him that sitteth |u|pon |the |throne,
-   and unto the |Lamb
-   for ever and |e|ver. |A|men.
-
-~ The great multitude:
-Op. 7:10 Salvation to our God which sitteth upon the |throne,
-   and unto |the |Lamb. |A|men.
-
-~ All the angels:
-12. Blessing, and glory, and wisdom, and thanks|giv|ing,
-   and honour, and |pow|er, |and |might,
-   be unto our |God
-   for ever and |e|ver. |A|men.
-
 ~ Great voices in heaven:
-Op. 11:15 The kingdoms of this world are become the kingdoms of our Lord, and of his |Christ;
+Op. 11:15 The king/doms of this world are become the kingdoms of our Lord, and of his |Christ;
    and he shall reign for |e|ver |and |e=ver.
 
 ~ The four and twenty elders:

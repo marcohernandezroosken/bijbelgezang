@@ -25,9 +25,12 @@ NT = [
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
     ("cant-petros", "Belijdenis uit 1 Petros", "Confession from 1 Petros", [("nt", "1-petrus", 2, 22, 24)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
-    ("cant-openbaring", "Oden uit Openbaring", "Odes from Revelation",   # Marco 21 dec.: beschrijvende titel; 23 dec.: "uit"
+    # (beschrijvende titel; 23 dec.: "uit"); 26 dec.: na 7:12 gesplitst in I en II
+    ("cant-openbaring-1", "Oden uit Openbaring I", "Odes from Revelation I",
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
-      ("nt", "openbaring", 7, 9, 12), ("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
+      ("nt", "openbaring", 7, 9, 12)]),
+    ("cant-openbaring-2", "Oden uit Openbaring II", "Odes from Revelation II",
+     [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
       ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Heilig, heilig, heilig", "Holy, holy, holy",   # Marco 23 dec.: naam ingekort
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
@@ -89,7 +92,7 @@ TONEN = {
     # NT-cyclus
     "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-liefde": "IV.4",
     "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-geloof": "I.5",   # toon voorgesteld door Claude 21 dec.
-    "cant-openbaring": "VIII.5",   # toon van het eerste deel (eerder cant-troon); overwinning was I.2, bruiloft VI
+    "cant-openbaring-1": "VIII.5", "cant-openbaring-2": "VIII.5",   # één toon voor beide delen
     # NT buiten de cyclus
     "cant-romeinen-11": "VIII.3",
     # OT
@@ -241,7 +244,8 @@ BESTAAND = {
 # de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
 CYCLUS = ["ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "zaligsprekingen", "cant-onzevader",
           "cant-liefde", "ode-filippenzen", "ode-kolossenzen", "cant-timotheos", "cant-petros",
-          "cant-openbaring"]   # keuze Marco 16 dec. (+ Lied van de engelen); Openbaring sinds 21 dec. één canticle;
+          "cant-openbaring-1", "cant-openbaring-2"]   # keuze Marco 16 dec. (+ Lied van de engelen);
+                               # Openbaring sinds 26 dec. in twee delen (I en II);
                                # Christus ons Pascha verwijderd (Marco 23 dec.)
 
 ALLE = NT + OT
@@ -250,7 +254,7 @@ ALLE = NT + OT
 # verzen die helemaal verhaal zijn vervallen. Geen kop per hoofdstuk: het eerste vers van elk hoofdstuk krijgt "h:v".
 # slug -> {(boek, "h:v"): wie zingt}
 ZANGERS = {
-    "cant-openbaring": {
+    "cant-openbaring-1": {
         ("openbaring", "4:8"): "The four beasts:",
         ("openbaring", "4:11"): "The four and twenty elders:",
         ("openbaring", "5:9"): "The four beasts and the four and twenty elders:",
@@ -258,6 +262,8 @@ ZANGERS = {
         ("openbaring", "5:13"): "Every creature:",
         ("openbaring", "7:10"): "The great multitude:",
         ("openbaring", "7:12"): "All the angels:",
+    },
+    "cant-openbaring-2": {
         ("openbaring", "11:15"): "Great voices in heaven:",
         ("openbaring", "11:17"): "The four and twenty elders:",
         ("openbaring", "15:3"): "They that had gotten the victory over the beast:",
