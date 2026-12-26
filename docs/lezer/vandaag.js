@@ -56,10 +56,11 @@
       return dagnr(dt) === n ? dt : new Date(y, 0, n + 1);
     }).sort(function (a, b) { return Math.abs(a - nu) - Math.abs(b - nu); })[0];
   }
-  function weekpsalm(d, dt) {        // elke maandag de volgende psalm; vóór de eerste maandag de eerste
+  function weekpsalm(d, dt) {        // elke maandag de volgende psalm; tot en met de datum in d.eerst die psalm
     var m = d.maandag.split('-');
     var dagen = Math.round((Date.UTC(dt.getFullYear(), dt.getMonth(), dt.getDate()) - Date.UTC(+m[0], m[1] - 1, +m[2])) / 864e5);
-    var p = d.week[Math.max(0, Math.floor(dagen / 7)) % d.week.length];
+    var p = d.week[Math.max(0, Math.floor(dagen / 7)) % d.week.length], e = d.eerst;
+    if (e) { var t = e[1].split('-'); if (dt < new Date(+t[0], t[1] - 1, +t[2] + 1)) p = e[0]; }
     return '<a href="' + esc(ROOT + T.ps + p + '.html') + '">Psalm ' + p + '</a>';
   }
   function lezingen(d, lijst) {      // hoofdstukken uit hetzelfde boek op één rij: 'Enoch 1–3, 5–6' (Marco 26 dec.)
