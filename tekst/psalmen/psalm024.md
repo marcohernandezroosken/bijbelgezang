@@ -12,9 +12,9 @@ transpose: G
     laat Mij niet beschaamd worden,
     noch Mijn vijanden spottend om Mij lachen.
 
-[3] Want allen die op U wachten
+[3] Want allen die op U wachten †
     zullen ook beslist niet beschaamd worden;
-    laat hen beschaamd worden,
+    laat hen beschaamd worden, †
     allen die wetteloosheid bedrijven zonder oorzaak.
 
 [4] O Heer, maak Mij Uw wegen bekend,
@@ -28,7 +28,7 @@ transpose: G
     want die zijn van eeuwigheid.
 
 [7] Gedenk de zonden van Mijn jeugd niet, noch Mijn onwetendheid;
-    gedenk Mij naar Uw genade,
+    gedenk Mij naar Uw genade, †
     omwille van Uw liefdadigheid, o Heer.
 
 [8] Liefdadig en oprecht is de Heer;
@@ -59,7 +59,7 @@ transpose: G
     omdat Hij Mijn voeten uit de valstrik zal trekken.
 
 [16] Aanzie Mij en toon Mij genade,
-    want Ik ben een eniggeboren Zoon en arm.
+    want Ik ben eniggeboren en arm.
 
 [17] De verdrukkingen van Mijn hart zijn vergroot;
     leid Mij uit Mijn nooddruft.
