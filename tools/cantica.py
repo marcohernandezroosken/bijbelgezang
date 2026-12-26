@@ -38,28 +38,29 @@ NT = [
 ]
 
 # Marco 26 dec.: eenvoudige namen: delen uit één boek met Romeinse cijfers (zoals Openbaring), 'ode' waar het Grieks dat heeft
-# (Ex. 15:1, Deut. 31:30), 'gebed' bij Salomon, Jesous Sirach, Ezekias (Jes. 38:9) en Jeremias
+# (Ex. 15:1, Deut. 31:30), anders de soort tekst volgens het Grieks: gebed (προσευχή), zegening (εὐλογῶ/εὐλογητός), hymne (ὕμνος),
+# lofprijzing (αἴνεσις), lied (ᾆσμα)
 OT = [
     ("cant-mouses-zee", "Ode van Moüses bij de zee", "Ode of Moüses at the sea", [("lxx", "exodus", 15, 1, 19)]),
     ("cant-mouses-1", "Ode van Moüses I", "Ode of Moüses I", [("lxx", "deuteronomium", 32, 1, 21)]),
     ("cant-mouses-2", "Ode van Moüses II", "Ode of Moüses II", [("lxx", "deuteronomium", 32, 22, 43)]),
-    ("cant-anna", "Lied van Anna", "Song of Anna", [("lxx", "1-samuel", 2, 1, 10)]),
-    ("cant-david", "Lofprijzing van David", "Blessing of David", [("lxx", "1-kronieken", 29, 10, 13)]),
-    ("cant-tobit-1", "Lofzang van Tobit I", "Song of Tobit I", [("lxx", "tobit", 13, 1, 8)]),
-    ("cant-tobit-2", "Lofzang van Tobit II", "Song of Tobit II", [("lxx", "tobit", 13, 9, 18)]),
-    ("cant-ioudith", "Lied van Joudith", "Song of Joudith", [("lxx", "judit", 16, 2, 17)]),
+    ("cant-anna", "Gebed van Anna", "Prayer of Anna", [("lxx", "1-samuel", 2, 1, 10)]),
+    ("cant-david", "Zegening van David", "Blessing of David", [("lxx", "1-kronieken", 29, 10, 13)]),
+    ("cant-tobit-1", "Gebed van Tobit I", "Prayer of Tobit I", [("lxx", "tobit", 13, 1, 8)]),
+    ("cant-tobit-2", "Gebed van Tobit II", "Prayer of Tobit II", [("lxx", "tobit", 13, 9, 18)]),
+    ("cant-ioudith", "Lofprijzing van Joudith", "Praise of Joudith", [("lxx", "judit", 16, 2, 17)]),
     ("cant-wijsheid", "Gebed van Salomon", "Prayer of Salomon", [("lxx", "wijsheid", 9, 1, 12)]),
     ("cant-sirach", "Gebed van Jesous Sirach", "Prayer of Jesous Sirach", [("lxx", "sirach", 33, 1, 11), ("lxx", "sirach", 36, 17, 22)]),
     ("cant-wijngaard", "Lied van de wijngaard", "Song of the vineyard", [("lxx", "jesaja", 5, 1, 7)]),
-    ("cant-esaias-12", "Ode van Esajas I", "Ode of Esajas I", [("lxx", "jesaja", 12, 1, 6)]),
-    ("cant-esaias-26a", "Ode van Esajas II", "Ode of Esajas II", [("lxx", "jesaja", 26, 1, 7)]),
-    ("cant-esaias-26b", "Ode van Esajas III", "Ode of Esajas III", [("lxx", "jesaja", 26, 8, 20)]),
+    ("cant-esaias-12", "Zegening van Esajas", "Blessing of Esajas", [("lxx", "jesaja", 12, 1, 6)]),
+    ("cant-esaias-26a", "Lied van de sterke stad", "Song of the strong city", [("lxx", "jesaja", 26, 1, 7)]),
+    ("cant-esaias-26b", "Gebed van Esajas", "Prayer of Esajas", [("lxx", "jesaja", 26, 8, 20)]),
     ("cant-ezekias", "Gebed van Ezekias", "Prayer of Ezekias", [("lxx", "jesaja", 38, 10, 20)]),
-    ("cant-esaias-42", "Ode van Esajas IV", "Ode of Esajas IV", [("lxx", "jesaja", 42, 10, 12)]),
+    ("cant-esaias-42", "Hymne van Esajas", "Hymn of Esajas", [("lxx", "jesaja", 42, 10, 12)]),
     ("cant-ieremias-14", "Gebed van Jeremias", "Prayer of Jeremias", [("lxx", "jeremia", 14, 17, 21)]),
     ("cant-azarias", "Gebed van Azarias", "Prayer of Azarias", [("lxx", "daniel", 3, 26, 45)]),
-    ("cant-gezegend", "Gezegend bent U", "Blessed art thou", [("lxx", "daniel", 3, 52, 56)]),
-    ("cant-drie-jongemannen", "Lied van de drie jongemannen", "Song of the three young men", [("lxx", "daniel", 3, 57, 88)]),
+    ("cant-gezegend", "Zegening van de drie jongemannen", "Blessing of the three young men", [("lxx", "daniel", 3, 52, 56)]),
+    ("cant-drie-jongemannen", "Hymne van de drie jongemannen", "Hymn of the three young men", [("lxx", "daniel", 3, 57, 88)]),
     # Marco 21 dec.: heel Hooglied en Klaagliederen, in natuurlijke delen (Hooglied: tot elk refrein "I have charged you")
     ("cant-hooglied-1", "Hooglied I", "Song of Songs I",
      [("lxx", "hooglied", 1, 1, 17), ("lxx", "hooglied", 2, 1, 7)]),

@@ -402,7 +402,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - Committen en pushen naar `main`; Pages werkt dan vanzelf bij.
 
 - **Bron- en licentieregels altijd onderaan** (Marco 19 dec.): in de lezer via `page(..., onder=...)` vlak boven de footer, onder de vorige/volgende-knoppen.
-- **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam; OT (Marco 26 dec.) eenvoudig: Romeinse cijfers per boek (Hooglied I–VI, Klaagliederen I–V, Ode van Esajas I–IV), Ode van Moüses, Gebed van Salomon / Jesous Sirach / Ezekias / Jeremias.
+- **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam; OT (Marco 26 dec.) eenvoudig: Romeinse cijfers per boek (Hooglied I–VI, Klaagliederen I–V), verder de soort tekst volgens het Grieks: ode, gebed, zegening, hymne, lofprijzing of lied (`OT` in tools/cantica.py).
 
 ## Naamgeving (Marco 25 dec. 2026: versie D gekozen)
 **1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
