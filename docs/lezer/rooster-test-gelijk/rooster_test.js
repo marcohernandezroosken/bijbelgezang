@@ -116,18 +116,19 @@
   if ($('rtKaart')) {
     kaart(BASIS);
     var J = BASIS.getFullYear() - ronde(BASIS.getFullYear()), blok = [], gezien = {};          // één regel per boek; korte boeken kunnen een dag delen
+    var NT = D.nt;
     D.dagen.forEach(function (x, i) {
       groepen(x.l).forEach(function (g) {
-        var v = blok[blok.length - 1];
+        var nt = NT.indexOf(g.b) >= 0, v = blok.filter(function (b) { return b.nt === nt; }).pop();       // OT en NT kunnen op dezelfde dag vallen
         if (v && v.b === g.b) { v.tot = i + 1; v.z = g.h[g.h.length - 1]; return; }
-        blok.push({ b: g.b, t: x.t, van: i + 1, tot: i + 1, a: g.h[0], z: g.h[g.h.length - 1], weer: x.t === 'n' && gezien[g.b] });
+        blok.push({ b: g.b, nt: nt, van: i + 1, tot: i + 1, a: g.h[0], z: g.h[g.h.length - 1], weer: nt && gezien[g.b] });
         gezien[g.b] = true;
       });
     });
     var KORT = { day: 'numeric', month: 'short', year: 'numeric' };
     $('rtBoeken').innerHTML = '<table>' + blok.map(function (b) {
       var deel = b.b === '1-koningen' ? ' ' + b.a + '–' + b.z : '', n = b.tot - b.van + 1, r = b.van > JAAR ? 1 : 0;
-      return '<tr><td class="t">' + (b.t === 'n' ? 'NT' : 'OT') + '</td><td><a href="' + dagurl(b.van, J + r) + '">' + esc(boek(b.b) + deel) + '</a>' +
+      return '<tr><td class="t">' + (b.nt ? 'NT' : 'OT') + '</td><td><a href="' + dagurl(b.van, J + r) + '">' + esc(boek(b.b) + deel) + '</a>' +
         (b.weer ? ' <small>(' + T.weer + ')</small>' : '') + '</td><td>' + esc(fmt(datum(b.van, J + r), TWEE ? KORT : { day: 'numeric', month: 'short' })) + (TWEE ? ' (' + T.optk + ' ' + (J + 1 - r) + ')' : '') + ' · ' + n + ' ' + (n === 1 ? T.one : T.days) + '</td></tr>';
     }).join('') + '</table>';
     var weken = [];                      // per psalm van de week, van 1 januari tot en met 31 december (van het tweede jaar)

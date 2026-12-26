@@ -152,7 +152,6 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .lz .pl-verv{text-align:center;color:var(--accent);font-size:1.3em;margin:1.2em 0 .4em;font-weight:600}
 .pldeel h2{font-size:1.3em;margin:1.8em 0 .6em;color:var(--accent);text-align:center}
 .pldeel h2 a{color:inherit;text-decoration:none}.pldeel h2 small{font-size:.6em;color:var(--mute);font-weight:400}
-.plzangblok{margin-top:2em}.plzangblok h2{font-size:1.2em;text-align:center;color:var(--accent)}
 .plzang{list-style:none;padding:0;text-align:center;line-height:1.9}.plzang a{color:var(--accent)}
 .par.one[data-t=n] .vr.ni::before{content:"";display:inline-block;width:1.6em}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
