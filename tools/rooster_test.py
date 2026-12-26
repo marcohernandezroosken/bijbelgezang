@@ -7,13 +7,12 @@
     de volgorde van jaarplan.py;
   - drie varianten naast elkaar (VARIANTEN, Marco 25-26 dec.): het OT één keer en het NT twee keer of één keer per jaar, met het NT
     aanzienlijk langzamer dan het OT, en beide één keer in hetzelfde tempo; geen psalmen in de lezingen (die worden gezongen);
-  - vierde variant (Marco 26 dec.): de Bijbel in twee jaar (730 dagen), OT en NT elk één keer in hetzelfde tempo, met een
-    optionele tweede lezing: hetzelfde rooster, maar een half plan (365 dagen) verder. Het eerste jaar eindigt met 4 Koninkrijken
-    (HELFT), zodat de optionele lezing bij het begin van een boek begint (Efeziërs; Marco 26 dec.). Wie beide volgt, leest elk kalenderjaar
-    alles precies één keer. De liederen zijn elk jaar gelijk, zodat een canticle bij de gewone of de optionele lezing past;
-  - 365 dagen, dag 1 = 1 januari (Marco 25 dec.); in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag;
-  - psalmen en OT-canticles twee rondes per jaar (dag 1-182 en 183-365), zoals in het jaarplan; een canticle valt in één van
-    de twee rondes op de dag dat zijn hoofdstuk gelezen wordt (of kort erna, als die dag al een canticle heeft).
+  - vierde variant (Marco 26 dec.): twee jaar (730 dagen), het OT één keer en het NT twee keer (elk jaar één keer), in hetzelfde
+    tempo, met een optionele tweede lezing: hetzelfde rooster, maar een half plan (365 dagen) verder. Wie beide volgt, leest elk
+    kalenderjaar het OT één keer en het NT twee keer. Het eerste jaar eindigt met 4 Koninkrijken (HELFT), zodat de optionele
+    lezing bij het begin van een boek begint (Efeziërs). Het NT begint in het tweede jaar halverwege (NT_HELFT), anders zouden
+    beide lezingen tegelijk bij hetzelfde NT-boek zijn. De liederen zijn elk jaar gelijk, zodat een canticle bij de gewone of
+    de optionele lezing past;
 """
 import html
 import json
@@ -28,8 +27,9 @@ START = "2027-01-01"            # eerste dag van het rooster
 MAANDAG = "2027-01-04"          # vanaf deze maandag tellen de weken; Psalm 1 krijgt de dagen ervoor erbij
 # map: (aantal keer NT, woorden per dag in het NT ten opzichte van het OT, aantal jaren); bij twee jaar hoort de optionele lezing
 VARIANTEN = {"rooster-test": (2, 0.45, 1), "rooster-test-nt1": (1, 0.4, 1), "rooster-test-gelijk": (1, 1.0, 1),
-             "rooster-test-2jaar": (1, 1.0, 2)}
+             "rooster-test-2jaar": (2, 1.0, 2)}
 HELFT = "2-koningen"            # laatste boek van het eerste jaar in het rooster van twee jaar
+NT_HELFT = "efeziers"           # eerste NT-boek van het tweede jaar
 # vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 # korte boeken die één leesblok vormen (achter elkaar in de volgorde van jaarplan.py)
@@ -86,15 +86,37 @@ def verdeel(blok, dagen):
     return kan
 
 
+def tweejaar(ot, nt):
+    """De leesblokken van het rooster van twee jaar: jaar 1 begint en eindigt met het OT, jaar 2 begint met het NT."""
+    waar = lambda blok, slug: next(i for i in reversed(range(len(blok))) if blok[i][0][0] == slug)
+    groep = lambda blok, n: [[blok[i] for i, *_ in g] for g in
+                             blokken([(i, None, sum(w for *_, w in b)) for i, b in enumerate(blok)], n)]
+    k, h = waar(ot, HELFT) + 1, waar(nt, NT_HELFT)
+    ot1, ot2, nt1, nt2 = ot[:k], ot[k:], nt, nt[h:] + nt[:h]
+    n = min(len(ot1), len(nt1) + 1)             # jaar 1: OT, NT, OT, ..., OT (soms twee korte NT-boeken na elkaar)
+    o, w = groep(ot1, n), groep(nt1, n - 1) + [[]]
+    een = [x for a, b in zip(o, w) for x in [("o", y) for y in a] + [("n", y) for y in b]]
+    n = min(len(ot2), len(nt2))                 # jaar 2: NT, OT, NT, ..., OT
+    twee = [x for a, b in zip(groep(nt2, n), groep(ot2, n)) for x in [("n", y) for y in a] + [("o", y) for y in b]]
+    uit = []
+    for jaar in (een, twee):
+        blok = [b for _, b in jaar]
+        dagen = [(t, dag) for (t, b), n in zip(jaar, verdeel(blok, DAGEN)) for dag in blokken(b, n)]
+        assert len(dagen) == DAGEN, len(dagen)
+        uit += dagen
+    return uit
+
+
 def lezingen(keer, nt_tempo, jaren):
     """-> [(testament, [(slug, hoofdstuk, woorden), ...]) per dag]"""
-    dagen = DAGEN * jaren
     ot = leesblokken([s for s in jp.OT if s[0] != "psalmen"], "lxx", SAMEN_OT)
     nt = leesblokken([(s,) for s in jp.NT], "nt", SAMEN_NT)
+    if jaren == 2:
+        return tweejaar(ot, nt)
     som = lambda b: sum(w for *_, w in b)
-    tempo = (sum(map(som, ot)) + keer * sum(map(som, nt)) / nt_tempo) / dagen       # OT-woorden per dag
+    tempo = (sum(map(som, ot)) + keer * sum(map(som, nt)) / nt_tempo) / DAGEN       # OT-woorden per dag
     ntd = [blokken(b, max(1, round(som(b) / (tempo * nt_tempo)))) for b in nt] * keer
-    rest = dagen - sum(map(len, ntd))
+    rest = DAGEN - sum(map(len, ntd))
     otd = [blokken(b, k) for b, k in zip(ot, verdeel(ot, rest))]
     # afwisselen: de OT-blokken in evenveel groepen als er NT-blokken zijn, zo gelijk mogelijk in dagen; na elke groep één
     # NT-blok, zodat het Nieuwe Testament nooit lang wegblijft. Openbaring sluit elke ronde af.
@@ -102,15 +124,8 @@ def lezingen(keer, nt_tempo, jaren):
     reeks = []                                  # de leesblokken op volgorde: (testament, dagen)
     for groep, nieuw in zip(groepen, ntd):
         reeks += [("o", otd[i]) for i, *_ in groep] + [("n", nieuw)]
-    if jaren == 2:                              # elk jaar precies 365 dagen: de blokken t/m HELFT en de blokken erna
-        k = 1 + max(i for i, (_, d) in enumerate(reeks) if d[0][0][0] == HELFT)
-        nieuw = []
-        for deel in (reeks[:k], reeks[k:]):
-            blok = [[h for dag in d for h in dag] for _, d in deel]
-            nieuw += [(t, blokken(b, n)) for (t, _), b, n in zip(deel, blok, verdeel(blok, DAGEN))]
-        reeks = nieuw
     uit = [(t, dag) for t, d in reeks for dag in d]
-    assert len(uit) == dagen, len(uit)
+    assert len(uit) == DAGEN, len(uit)
     return uit
 
 
@@ -154,15 +169,15 @@ T = {
                uitleg="Elke dag twee liederen en één lezing, en elke week een psalm. Dit is een testversie: "
                       "het gewone leesplan op de site is niet veranderd.",
                variant={"rooster-test": "OT 1x, NT 2x, NT rustiger", "rooster-test-nt1": "OT en NT 1x, NT rustiger",
-                        "rooster-test-gelijk": "OT en NT 1x, gelijk tempo", "rooster-test-2jaar": "in twee jaar, met optionele lezing"},
-               optie="Wie elke dag ook de optionele lezing volgt, leest de Bijbel in één jaar. Met alleen de gewone lezing duurt het twee jaar.",
+                        "rooster-test-gelijk": "OT en NT 1x, gelijk tempo", "rooster-test-2jaar": "OT 1x, NT 2x in twee jaar, met optionele lezing"},
+               optie="Wie elke dag ook de optionele lezing volgt, leest in één jaar het Oude Testament één keer en het Nieuwe Testament twee keer. Met alleen de gewone lezing duurt dat twee jaar.",
                boeken="De volgorde van de boeken", weken="Het rooster per week"),
     "en": dict(titel="Reading schedule (test version)", map="en/bible/", dag="Reading of the day", bijbel="Bible",
                uitleg="Two songs and one reading each day, and one psalm for each week. This is a test version: "
                       "the regular reading plan on the site has not changed.",
                variant={"rooster-test": "OT once, NT twice, NT slower", "rooster-test-nt1": "OT and NT once, NT slower",
-                        "rooster-test-gelijk": "OT and NT once, same pace", "rooster-test-2jaar": "in two years, with optional reading"},
-               optie="With the optional reading as well, you read the Bible in one year. With the regular reading alone, it takes two years.",
+                        "rooster-test-gelijk": "OT and NT once, same pace", "rooster-test-2jaar": "OT once, NT twice in two years, with optional reading"},
+               optie="With the optional reading as well, you read the Old Testament once and the New Testament twice in one year. With the regular reading alone, that takes two years.",
                boeken="The order of the books", weken="The schedule week by week"),
 }
 
