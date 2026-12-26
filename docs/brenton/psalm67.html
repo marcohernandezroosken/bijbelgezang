@@ -513,7 +513,7 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
  function recompute(){ if(ZANG){ cum=OPN.t; total=OPN.d; durs=cum.map(function(t,k){ return (k+1<cum.length?cum[k+1]:total)-t; }); return; }
   var slot=slotLen(), acc=0, k; cum=[]; durs=[];
-  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Marco 19 dec.: eerste klemtoon + 0,5 s, slot 10% sneller
+  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Engels (Marco 19 dec.): eerste klemtoon + 0,5 s, slot 10% sneller
    cum.push(acc); durs.push(seq[k][2]*slot*(r==="e"?0.9:1)+(r==="o"?0.5:0)); acc+=durs[k]; } total=acc; }
  var nextIdx=0, AHEAD=window.__bgAhead||8, feed=null;                          // seconds of audio scheduled in advance
  var LEG=0.05;                                               // legato: a note overlaps the next a little
@@ -530,7 +530,7 @@ if(window.ResizeObserver){var m=document.querySelector('main');if(m)new ResizeOb
            && seq[j+1][1][0]===p[0]) j++;                    // recitatie: één doorlopende toon
      tone(startT+cum[i], freq(p[0]), (cum[j]+durs[j]-cum[i])+tail(j), again?0.72:1); i=j+1; }   // recitatie: één aanslag, die uitsterft
    else { var nn=p.length, lead=slot, lastStart=(nn-1)*lead, lastDur=durs[i]-lastStart;   // podatus
-     if(lastDur<0.5*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
+     if(lastDur<0.68*slot){ lead=durs[i]/nn; lastStart=(nn-1)*lead; lastDur=lead; }
      for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead+LEG);   // legato inside the neume
      tone(startT+cum[i]+lastStart, freq(p[nn-1]), lastDur+tail(i)); i++; } }
   nextIdx=i; }
