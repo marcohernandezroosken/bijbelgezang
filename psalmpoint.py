@@ -2602,7 +2602,7 @@ INSTR_JS = r"""window.BG_INSTR=(function(){
 """
 
 SING_JS = """(function(){
- var seq=%s, baseM=%d;
+ var seq=%s, baseM=%d, OPN=%s;                       // OPN: eigen opname {src, t: begintijd per seq-stap, d: duur} of null
  var ac=null, playing=false, voices=[], raf=null, startT=0, lastEl=-1, curIdx=0;
  var cum=[], durs=[], total=0;
  var btn=document.getElementById("singBtn"), sel=document.getElementById("trSel"),
@@ -2638,10 +2638,20 @@ SING_JS = """(function(){
   if(el>=0&&els[el]){ els[el].classList.add("lit"); ensureVisible(els[el]); } lastEl=el; }
  var isel=document.getElementById("instrSel"), INS="ney";       // klank: standaard ney (Marco 9 dec.); keuze in het instellingenmenu
  try{ var i0=localStorage.getItem("bg_instr"); if(i0 && BG_INSTR.has(i0)) INS=i0; }catch(e){}   // keuze voor iedereen (Marco 10 dec.)
- if(isel) isel.value=INS;
+ // eigen zangopname (Marco 26 dec.): extra keuze bij Klank, alleen op een pagina met een opname; onthouden in
+ // bg_zang, los van bg_instr, zodat gezangen zonder opname gewoon hun instrument houden
+ var ZANG=false, aud=null;
+ if(OPN){ aud=new Audio(); aud.preload="none"; aud.src=OPN.src; aud.preservesPitch=true;
+  try{ ZANG=localStorage.getItem("bg_zang")==="1"; }catch(e){}
+  aud.addEventListener("pause",function(){ if(ZANG && playing && aud.paused && !aud.ended) pause(); });   // koptelefoon, telefoontje
+  aud.addEventListener("error",function(){ if(ZANG && playing) pause(); }); }
+ function zangUI(){ if(isel) isel.value=ZANG?"zang":INS; if(sel) sel.disabled=ZANG; }   // de toonhoogte van een opname ligt vast
+ function zangTempo(){ if(aud) aud.playbackRate=aud.defaultPlaybackRate=0.47*Math.pow(1.08,2)/slotLen(); }   // stap 4 = zoals gezongen
+ zangUI();
  function tone(t,f,dur,vel){ BG_INSTR.play(ac,INS,t,f,dur,vel,voices); }
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
- function recompute(){ var slot=slotLen(), acc=0, k; cum=[]; durs=[];
+ function recompute(){ if(ZANG){ cum=OPN.t; total=OPN.d; durs=cum.map(function(t,k){ return (k+1<cum.length?cum[k+1]:total)-t; }); return; }
+  var slot=slotLen(), acc=0, k; cum=[]; durs=[];
   for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Marco 19 dec.: eerste klemtoon + 0,5 s, slot 10%% sneller
    cum.push(acc); durs.push(seq[k][2]*slot*(r==="e"?0.9:1)+(r==="o"?0.5:0)); acc+=durs[k]; } total=acc; }
  var nextIdx=0, AHEAD=window.__bgAhead||8, feed=null;                          // seconds of audio scheduled in advance
@@ -2650,7 +2660,7 @@ SING_JS = """(function(){
  function tail(j){ var n=seq[j+1], c=seq[j][1]; if(!(n && n[1])) return -0.03;   // (crossfade), not before a breath
   return (n[1][0]===c[c.length-1] && (seq[j][3]||n[3])) ? -GAP : LEG; }   // herhaalde formulenoot: opnieuw aanzetten
  function schedule(from){ nextIdx=from; topUp(); }           // start scheduling at entry 'from'
- function topUp(){ var slot=slotLen(), i=nextIdx, k, limit=ac.currentTime-startT+AHEAD;
+ function topUp(){ if(ZANG) return; var slot=slotLen(), i=nextIdx, k, limit=ac.currentTime-startT+AHEAD;
   while(i<seq.length && cum[i]<limit){ var p=seq[i][1];     // only the next few seconds: a long
    if(p===null){ i++; continue; }                            // psalm would else start thousands of
    if(p.length===1){ var j=i, PL=BG_INSTR.pluck(INS);       // oscillators at once (mobile: silence)
@@ -2663,29 +2673,40 @@ SING_JS = """(function(){
      for(k=0;k<nn-1;k++) tone(startT+cum[i]+k*lead, freq(p[k]), lead+LEG);   // legato inside the neume
      tone(startT+cum[i]+lastStart, freq(p[nn-1]), lastDur+tail(i)); i++; } }
   nextIdx=i; }
- function stepUI(){ var e=ac.currentTime-startT, idx=-1, k;
+ function stepUI(){ var e=ZANG ? aud.currentTime : ac.currentTime-startT, idx=-1, k;
   for(k=0;k<seq.length;k++){ if(e>=cum[k] && e<cum[k]+durs[k]){ idx=k; break; } }
   if(idx>=0){ curIdx=idx; litNow(seq[idx][0]); }
   if(playing) topUp();
-  if(playing && e<total+0.3){ raf=requestAnimationFrame(stepUI); }
+  if(playing && (ZANG ? !aud.ended : e<total+0.3)){ raf=requestAnimationFrame(stepUI); }
   else if(playing){ playing=false; curIdx=0; killVoices();   // reached the end
     if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; label(); songEnd(); } }
- function playFrom(i){ var bar=document.querySelector(".sing"); if(bar) bar.classList.add("on"); if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
+ function playFrom(i){ var bar=document.querySelector(".sing"); if(bar) bar.classList.add("on");
+  if(ZANG){ zangFrom(i); return; } if(aud) aud.pause(); if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
   killVoices(); if(raf)cancelAnimationFrame(raf); recompute();
   if(i<0||i>=seq.length) i=0; curIdx=i;
   startT=ac.currentTime+0.12-cum[i]; schedule(i);            // so entry i sounds now
   if(feed) clearInterval(feed);                              // keeps feeding when the tab is hidden
   feed=setInterval(function(){ if(playing) topUp(); else { clearInterval(feed); feed=null; } },1000);
   playing=true; label(); raf=requestAnimationFrame(stepUI); }
- function pause(){ killVoices(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false;
+ function zangFrom(i){ killVoices(); if(raf)cancelAnimationFrame(raf); if(feed){ clearInterval(feed); feed=null; }
+  recompute(); if(i<0||i>=seq.length) i=0; curIdx=i; zangTempo();
+  var t=i ? cum[i] : 0;
+  if(aud.readyState>=1) aud.currentTime=t;                   // op iOS kan springen pas als de opname geladen is
+  else aud.addEventListener("loadedmetadata",function(){ aud.currentTime=t; },{once:true});
+  playing=true; label(); raf=requestAnimationFrame(stepUI);
+  var pr=aud.play(); if(pr) pr.catch(function(){ if(ZANG && playing && aud.paused) pause(); }); }
+ function pause(){ killVoices(); if(aud) aud.pause(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false;
   if(feed){ clearInterval(feed); feed=null; } label(); }
  btn.addEventListener("click", function(){ if(playing) pause(); else playFrom(curIdx); });
  var reTimer=null;                                           // live tempo change, coalesced
  if(tempo) tempo.addEventListener("input", function(){ showTempo(); save("bg_tempo",tempo.value);
+   if(ZANG){ zangTempo(); return; }
    if(playing){ if(reTimer)clearTimeout(reTimer); reTimer=setTimeout(function(){ if(playing) playFrom(curIdx); },60); } });
  if(sel) sel.addEventListener("change", function(){ save("bg_pitch", sel.selectedIndex-4);  // live pitch
    if(playing) playFrom(curIdx); });
- if(isel) isel.addEventListener("change", function(){ INS=isel.value; save("bg_instr",INS);   // live van klank wisselen
+ if(isel) isel.addEventListener("change", function(){   // live van klank wisselen
+   if(OPN){ ZANG=isel.value==="zang"; save("bg_zang", ZANG?"1":"0"); }
+   if(!ZANG){ INS=isel.value; save("bg_instr",INS); } zangUI();
    if(playing) playFrom(curIdx); });
  if(autoChk) autoChk.addEventListener("change", function(){ save("bg_autoplay", autoChk.checked ? "1" : "0"); });
  // --- autoplay: na het einde verder met het volgende gezang, op dezelfde pagina geladen
@@ -2807,6 +2828,29 @@ def json_dumps(x):
     return json.dumps(x).replace("</", "<\\/")
 
 
+def opname_js(opname, seq, lay):
+    """Eigen zangopname (Marco 26 dec.): opname = (pad van bronnen/opnamen/<naam>.json, URL van de mp3) of None.
+    De json heeft 'tekst' (de gezongen letters) en 'tijden' ([begin, eind] in s per lettergreep, null bij een †).
+    -> {"src", "t": begintijd per stap van seq, "d": duur}. Past de tekst of de lettergreepverdeling niet meer bij
+    de opname, dan None met een melding (de keuze verdwijnt dan van de pagina)."""
+    import json
+    if not opname:
+        return None
+    with open(opname[0], encoding="utf-8") as f:
+        o = json.load(f)
+    tekst = re.sub(r"[\W\d_]", "", "".join(s for disp, _, _ in lay for words in disp for w in words for s, _ in w)).lower()
+    n = sum(e[0] >= 0 for e in seq)
+    if tekst != o["tekst"] or n != len(o["tijden"]):
+        print(f"let op: {opname[0]} past niet meer bij de tekst; opname niet op de pagina gezet")
+        return None
+    t, eind = [], 0.0
+    for e in seq:                                    # adem en †: begint waar de lettergreep ervoor eindigt
+        x = o["tijden"][e[0]] if e[0] >= 0 else None
+        t.append(x[0] if x else eind)
+        eind = x[1] if x else eind
+    return {"src": opname[1], "t": t, "d": o["duur"]}
+
+
 def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=None):
     """A karaoke version: the chant plays at a steady pace per syllable while each
     syllable lights up; the reciting note sounds continuously over a run.
@@ -2891,6 +2935,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '</summary><div class="instel-in">'
                 f'<label class="trsel">Toonhoogte <select id="trSel">{options}</select></label>'
                 '<label class="trsel instr">Klank <select id="instrSel">'
+                + ('<option value="zang">Zang (opname)</option>' if (nav or {}).get("opname") else "") +
                 '<option value="ney">Ney (fluit)</option><option value="lier">Lier</option><option value="orgel">Orgel (zacht)</option><option value="piano">Piano</option>'
                 '<option value="koor">Koor (aah)</option>'
                 '<option value="kanun">Kanun</option><option value="oud">Oud</option></select></label>'
@@ -2948,7 +2993,10 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
         body.append(f'<div class="{vcls}">{"".join(halves)}</div>')
         for rb in v.get("rubrics", []):
             body.append(rubriek_html(rb))
-    script = INSTR_JS + SING_JS % (json.dumps(seq), base_m)
+    opn = opname_js((nav or {}).get("opname"), seq, lay)
+    if not opn:
+        body = [b.replace('<option value="zang">Zang (opname)</option>', "") for b in body]
+    script = INSTR_JS + SING_JS % (json.dumps(seq), base_m, json.dumps(opn))
     title = f"{meta['label']} {meta['chapter']}".strip() + (" — Septuagint Bible" if ui == "en" else " — Septuaginta Bijbel")
     rec = ' data-rec="fade"' if st.get("lijn") else ""   # recitatie zonder lijn: variant (fade/stip/stiplicht/vaag)
     tk = (nav or {}).get("taalknop", "")

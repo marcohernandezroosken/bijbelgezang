@@ -13,6 +13,7 @@ import glob
 import html as _html
 import os
 import re
+import shutil
 import sys
 
 import bijbel
@@ -204,6 +205,18 @@ def refresh_staffs(pages):
         print("let op: notenbalk/ niet ververst (Playwright?)")
 
 
+def opname(stem, rel):
+    """Eigen zangopname bij een gezang (Marco 26 dec.): bronnen/opnamen/<stem>.mp3 + .json (tijden per lettergreep)
+    -> de mp3 naast de pagina in opnamen/; alleen voor de standaardpagina (de gezongen toon en pointering)."""
+    mp3, tijden = (os.path.join(SRC, "opnamen", stem + e) for e in (".mp3", ".json"))
+    if not (os.path.exists(mp3) and os.path.exists(tijden)):
+        return None
+    d = os.path.join(OUT, os.path.dirname(rel), "opnamen")
+    os.makedirs(d, exist_ok=True)
+    shutil.copyfile(mp3, os.path.join(d, stem + ".mp3"))
+    return tijden, f"opnamen/{stem}.mp3"
+
+
 def build():
     # tekst/*.md is de bron van de vertaling: eerst de LaTeX (latex/boeken/) en de bronnen daaruit maken
     sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -272,6 +285,7 @@ def build():
             pal = pp.parse_file(pal_src)
         pal_rel = os.path.splitext(rel)[0] + "-palmer.html"
         stem = os.path.splitext(os.path.basename(rel))[0]
+        opn = opname(stem, rel)
         if len(mel) > 1:
             for r, _lab, m, v in mel:
                 nav["keuze"] = {"key": stem, "items": [(os.path.basename(r2), l2, r2 == r)
@@ -280,14 +294,15 @@ def build():
                              "ander": os.path.basename(pal_rel) if pal and r == rel else None}
                 if pp.yes(m["plechtig"]) or r.endswith("-eigen.html"):   # met de hand gepointeerd
                     nav["pt"] = None
-                pp.render_sing_html(m, v, os.path.join(OUT, r), a.size, a.step, a.style, a.versegap, nav)
+                pp.render_sing_html(m, v, os.path.join(OUT, r), a.size, a.step, a.style, a.versegap,
+                                    dict(nav, opname=opn if r == rel else None))
                 if r != rel:
                     print("gezet:", r)
         else:
             nav["keuze"] = None
             nav["pt"] = {"stijl": "versimpeld", "ander": os.path.basename(pal_rel) if pal else None}
             pp.render_sing_html(meta, verses, os.path.join(OUT, rel),
-                                a.size, a.step, a.style, a.versegap, nav)
+                                a.size, a.step, a.style, a.versegap, dict(nav, opname=opn))
         if pal:
             if nav.get("keuze"):                         # zelfde keuzeknop, geen ervan 'huidig'
                 nav["keuze"] = {"key": stem, "items": [(os.path.basename(r2), l2, False)
