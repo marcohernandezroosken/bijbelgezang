@@ -179,6 +179,7 @@ tenzij in § 5 anders staat.
 | παιδεία | tucht | niet *onderwijs* | Ps 2:12; Spr 1:2, 7 |
 | πειρασμός / πειράζω | beproeving / op de proef stellen | niet *uitdaging*, niet *verzoeking* | Jak 1:2, 12, 13; Ps 94:8–9; Mt 6:13 |
 | πένης | povere | | Ps 9:13, 19, 33, 38 |
+| πλατύνω | verbreden | niet *vergroten* (Marco 26 dec.) | Ps 4:2; 17:37; 24:17 |
 | πνεῦμα | geest | *ziel* = ψυχή | Jak 2:26; Lk 1:47 |
 | ψυχή | ziel | | Ps 3:3; 6:4 e.v. |
 | πόνος | zwoegen | ≠ κόπος | Ps 7:15, 17; 9:28, 35; 104:36 |

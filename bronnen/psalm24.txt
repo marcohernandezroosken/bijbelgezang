@@ -1,4 +1,4 @@
-# controle: 5dac0b1717d55d6f
+# controle: 8e68c57eff0fbcd8
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
@@ -24,7 +24,7 @@ transpose:     G
    en leer Mij |Uw |pa|den.
 
 5. Gids Mij in Uw waarheid, en leer Mij,
-   want U bent Mijn God en |Red|der,
+   want U bent God, Mijn |Red|der,
    en op U heb Ik de hele |dag |ge|wacht.
 
 6. Gedenk Uw ontfermingen, o Heer, en Uw ge|na|de,
@@ -38,14 +38,14 @@ transpose:     G
    daarom zal Hij de zondaars een wet stellen |voor |de |weg.
 
 9. Hij zal de zachtmoedigen gidsen in het |oor|deel;
-   Hij zal de zachtmoedigen Zijn |weg |le|ren.
+   Hij zal de zachtmoedigen Zijn |we|gen |le=ren.
 
 10. Alle wegen van de Heer zijn genade en |waar|heid,
    voor degenen die naar Zijn testament en Zijn getuige|nis|sen |zoe=ken.
 
 11. Omwille van Uw Naam, o Heer,
-   maak toch verzoening voor Mijn |zon|den,
-   want |die |zijn |groot.
+   maak toch verzoening voor Mijn |zon|de,
+   want |die |is |groot.
 
 12. Wie is de Man die de Heer vreest?
    Hij zal Hem een wet |stel|len
@@ -55,7 +55,7 @@ transpose:     G
    en Zijn zaad zal het |land |be|ër=ven.
 
 14. De Heer is een Kracht voor degenen die Hem vrezen, †
-   en Zijn Naam is voor degenen die Hem |vre|zen,
+   en de Naam van de Heer is voor degenen die Hem |vre|zen,
    en Zijn testament, om hen die be|kend |te |ma=ken.
 
 15. Mijn ogen zijn voortdurend op de |Heer,
@@ -64,8 +64,8 @@ transpose:     G
 16. Aanzie Mij en toon Mij ge|na|de,
    want Ik ben enigge|bo|ren |en =arm.
 
-17. De verdrukkingen van Mijn hart zijn ver|groot;
-   leid Mij uit |Mijn |nood|druft.
+17. De verdrukkingen van Mijn hart zijn ver|breed;
+   leid Mij uit |Mijn |no|den.
 
 18. Zie Mijn nederigheid en Mijn |moei|te,
    en vergeef al |Mijn |zon|den.
@@ -76,7 +76,7 @@ transpose:     G
 20. Bewaak Mijn ziel en ver|los |Mij;
    laat Mij niet beschaamd worden, want Ik heb op |U |ge|hoopt.
 
-21. De onschuldigen en oprechten sluiten zich bij |Mij |aan,
+21. De onschuldigen en oprechten hebben zich bij Mij aange|slo|ten,
    want Ik heb op U ge|wacht, |o |Heer.
 
 22. Koop Israël los, o |God,
