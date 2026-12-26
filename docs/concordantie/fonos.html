@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>φόνος — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>φόνος</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span><span class="l-nl" lang="nl">LXX 17 · deutero 7 · NT 9 · 1 Henoch 1 · alleen Brenton 1</span><span class="l-en" lang="en">LXX 17 · deutero 7 · NT 9 · 1 Enoch 1 · Brenton only 1</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (φόνος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat φόνος weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (φόνος in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders φόνος underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). Verses found only in Brenton's Greek text are marked.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: φόνος (moord), volgens Liddell–Scott–Jones bij θείνω (slaan).</span><span class="l-en" lang="en">Base word: φόνος (murder), according to Liddell–Scott–Jones from θείνω (strike).</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="foneuo.html">φονεύω</a> · werkwoord · moord plegen, doden · LXX 45 · deutero 6 · NT 12 · 1 Henoch 5 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="foneuo.html">φονεύω</a> · verb · murder, kill · LXX 45 · deutero 6 · NT 12 · 1 Enoch 5 · Brenton only 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="foneus.html">φονεύς</a> · zelfstandig naamwoord · moordenaar · deutero 1 · NT 7</span><span class="l-en" lang="en"><a href="foneus.html">φονεύς</a> · noun · murderer · deutero 1 · NT 7</span></li>
+<li><span class="l-nl" lang="nl"><a href="foneutes.html">φονευτής</a> · zelfstandig naamwoord · moordenaar, doodslager · LXX 17 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="foneutes.html">φονευτής</a> · noun · murderer, manslayer · LXX 17 · Brenton only 1</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">φονώδης · bijvoeglijk naamwoord · moorddadig · deutero 1 (4 Makk 10:17)</span><span class="l-en" lang="en">φονώδης · adjective · murderous · deutero 1 (4 Macc 10:17)</span></li>
+<li><span class="l-nl" lang="nl">φονοκτονέω · werkwoord · met bloedschuld bezoedelen · LXX 3 (Num 35:33, Ps 105:38)</span><span class="l-en" lang="en">φονοκτονέω · verb · defile with bloodshed · LXX 3 (Num 35:33, Ps 105:38)</span></li>
+<li><span class="l-nl" lang="nl">φονοκτονία · zelfstandig naamwoord · bloedvergieten · deutero 1 (1 Makk 1:24)</span><span class="l-en" lang="en">φονοκτονία · noun · bloodshed · deutero 1 (1 Macc 1:24)</span></li>
+<li><span class="l-nl" lang="nl">ἀνδροφόνος · zelfstandig naamwoord · doodslager · deutero 1 · NT 1 (2 Makk 9:28, 1 Tim 1:9)</span><span class="l-en" lang="en">ἀνδροφόνος · noun · manslayer · deutero 1 · NT 1 (2 Macc 9:28, 1 Tim 1:9)</span></li>
+<li><span class="l-nl" lang="nl">ἀνδροφονέω · werkwoord · mensen doden · deutero 1 (4 Makk 9:15)</span><span class="l-en" lang="en">ἀνδροφονέω · verb · kill people · deutero 1 (4 Macc 9:15)</span></li>
+<li><span class="l-nl" lang="nl">τεκνοφόνος · bijvoeglijk naamwoord · kinderen dodend · deutero 1 (Wijsh 14:23)</span><span class="l-en" lang="en">τεκνοφόνος · adjective · child-killing · deutero 1 (Wis 14:23)</span></li>
+<li><span class="l-nl" lang="nl">μιαιφόνος · bijvoeglijk naamwoord · met bloed bevlekt, moordzuchtig · deutero 2 (2 Makk 4:38, 2 Makk 12:6)</span><span class="l-en" lang="en">μιαιφόνος · adjective · blood-stained, murderous · deutero 2 (2 Macc 4:38, 2 Macc 12:6)</span></li>
+<li><span class="l-nl" lang="nl">μιαιφονία · zelfstandig naamwoord · bloeddorst, bloedschuld · deutero 2 (4 Makk 9:9, 4 Makk 10:11)</span><span class="l-en" lang="en">μιαιφονία · noun · bloodguilt, bloodthirstiness · deutero 2 (4 Macc 9:9, 4 Macc 10:11)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in deze woordfamilie: φονεύω.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in this word family: φονεύω.</span></p>
+<h2><span class="l-nl" lang="nl">A. Moord</span><span class="l-en" lang="en">A. Murder</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>moord · doodslag · bloedvergieten</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>murder · killing · bloodshed</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Makk 4:3</span><span class="l-en" lang="en">2 Macc 4:3</span></strong> <span class="gr">τῆς δὲ ἔχθρας ἐπὶ τοσοῦτον προβαινούσης ὥστε καὶ διά τινος τῶν ὑπὸ τοῦ Σιμωνος δεδοκιμασμένων <strong>φόνους</strong> συντελεῖσθαι</span><span class="en">But when their hatred went so far, that by one of Simon's faction <u>murders</u> were committed,</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 4:35</span><span class="l-en" lang="en">2 Macc 4:35</span></strong> <span class="gr">δι᾿ ἣν αἰτίαν οὐ μόνον Ιουδαῖοι πολλοὶ δὲ καὶ τῶν ἄλλων ἐθνῶν ἐδείναζον καὶ ἐδυσφόρουν ἐπὶ τῷ τοῦ ἀνδρὸς ἀδίκῳ <strong>φόνῳ</strong></span><span class="en">For the which cause not only the Jews, but many also of other nations, took great indignation, and were much grieved for the unjust <u>murder</u> of the man.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 1:18</span><span class="l-en" lang="en">Prov 1:18</span></strong> <span class="gr">αὐτοὶ γὰρ οἱ <strong>φόνου</strong> μετέχοντες θησαυρίζουσιν ἑαυτοῖς κακά ἡ δὲ καταστροφὴ ἀνδρῶν παρανόμων κακή</span><span class="en">For they that are concerned in <u>murder</u> store up evils for themselves; and the overthrow of transgressors is evil.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 28:17</span><span class="l-en" lang="en">Prov 28:17</span></strong> <span class="gr">ἄνδρα τὸν ἐν αἰτίᾳ <strong>φόνου</strong> ὁ ἐγγυώμενος φυγὰς ἔσται καὶ οὐκ ἐν ἀσφαλείᾳ</span><span class="en">He that becomes surety for a man charged with <u>murder</u> shall be an exile, and not in safety.</span></li>
+<li><strong>Job 21:22</strong> <span class="gr">πότερον οὐχὶ ὁ κύριός ἐστιν ὁ διδάσκων σύνεσιν καὶ ἐπιστήμην αὐτὸς δὲ <strong>φόνους</strong> διακρινεῖ</span><span class="en">Is it not the Lord who teaches understanding and knowledge? and does not he judge <u>murders</u>?</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 14:25</span><span class="l-en" lang="en">Wis 14:25</span></strong> <span class="gr">πάντα δ᾿ ἐπιμὶξ ἔχει αἷμα καὶ <strong>φόνος</strong> κλοπὴ καὶ δόλος φθορά ἀπιστία τάραχος ἐπιορκία</span><span class="en">So that there reigned in all men without exception, blood, <u>manslaughter</u>, theft, and dissimulation, corruption, unfaithfulness, tumults, perjury,</span></li>
+<li><strong>Hos 4:2</strong> <span class="gr">ἀρὰ καὶ ψεῦδος καὶ <strong>φόνος</strong> καὶ κλοπὴ καὶ μοιχεία κέχυται ἐπὶ τῆς γῆς καὶ αἵματα ἐφ᾿ αἵμασιν μίσγουσιν</span><span class="en">Cursing, and lying, and <u>murder</u>, and theft, and adultery abound in the land, and they mingle blood with blood.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 59:7</span><span class="l-en" lang="en">Isa 59:7</span></strong> <span class="gr">Οἱ δὲ πόδες αὐτῶν ἐπὶ πονηρίαν τρέχουσι, ταχινοὶ ἐκχέαι αἷμα, καὶ οἱ διαλογισμοὶ αὐτὼν, διαλογισμοὶ ἀπὸ <strong>φόνων</strong>· σύντριμμα καὶ ταλαιπωρία ἐν ταῖς ὁδοῖς αὐτῶν,</span><span class="en">And their feet run to wickedness, swift to shed blood; their thoughts also are thoughts of <u>murder</u>; destruction and misery are in their ways;</span><span class="nb l-nl" lang="nl">Alleen in de Griekse tekst van Brenton.</span><span class="nb l-en" lang="en">Only in Brenton's Greek text.</span></li>
+<li><strong>Jer 22:17</strong> <span class="gr">ἰδοὺ οὔκ εἰσιν οἱ ὀφθαλμοί σου οὐδὲ ἡ καρδία σου καλή ἀλλ᾿ εἰς τὴν πλεονεξίαν σου καὶ εἰς τὸ αἷμα τὸ ἀθῷον τοῦ ἐκχέειν αὐτὸ καὶ εἰς ἀδίκημα καὶ εἰς <strong>φόνον</strong> τοῦ ποιεῖν</span><span class="en">Behold, thine eyes are not good, nor thine heart, but they go after thy covetousness, and after the innocent <u>blood</u> to shed it, and after acts of injustice and slaughter, to commit them.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 43:7</span><span class="l-en" lang="en">Ezek 43:7</span></strong> <span class="gr">καὶ εἶπεν πρός με ἑώρακας υἱὲ ἀνθρώπου τὸν τόπον τοῦ θρόνου μου καὶ τὸν τόπον τοῦ ἴχνους τῶν ποδῶν μου ἐν οἷς κατασκηνώσει τὸ ὄνομά μου ἐν μέσῳ οἴκου Ισραηλ τὸν αἰῶνα καὶ οὐ βεβηλώσουσιν οὐκέτι οἶκος Ισραηλ τὸ ὄνομα τὸ ἅγιόν μου αὐτοὶ καὶ οἱ ἡγούμενοι αὐτῶν ἐν τῇ πορνείᾳ αὐτῶν καὶ ἐν τοῖς <strong>φόνοις</strong> τῶν ἡγουμένων ἐν μέσῳ αὐτῶν</span><span class="en">and he said to me, Son of man, thou hast seen the place of my throne, and the place of the soles of my feet, in which my name shall dwell in the midst of the house of Israel for ever; and the house of Israel shall no more profane my holy name, they and their princes, by their fornication, or by the <u>murders</u> of their princes in the midst of them;</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 43:9</span><span class="l-en" lang="en">Ezek 43:9</span></strong> <span class="gr">καὶ νῦν ἀπωσάσθωσαν τὴν πορνείαν αὐτῶν καὶ τοὺς <strong>φόνους</strong> τῶν ἡγουμένων αὐτῶν ἀπ᾿ ἐμοῦ καὶ κατασκηνώσω ἐν μέσῳ αὐτῶν τὸν αἰῶνα</span><span class="en">And now let them put away from me their fornication, and the <u>murders</u> of their princes, and I will dwell in the midst of them for ever.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mt 15:19</span><span class="l-en" lang="en">Matt 15:19</span></strong> <span class="gr">ἐκ γὰρ τῆς καρδίας ἐξέρχονται διαλογισμοὶ πονηροί, <strong>φόνοι</strong>, μοιχεῖαι, πορνεῖαι, κλοπαί, ψευδομαρτυρίαι, βλασφημίαι.</span><span class="en">For out of the heart proceed evil thoughts, <u>murders</u>, adulteries, fornications, thefts, false witness, blasphemies: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Mk 7:21</span><span class="l-en" lang="en">Mark 7:21</span></strong> <span class="gr">ἔσωθεν γὰρ ἐκ τῆς καρδίας τῶν ἀνθρώπων οἱ διαλογισμοὶ οἱ κακοὶ ἐκπορεύονται, πορνεῖαι, κλοπαί, <strong>φόνοι</strong>,</span><span class="en">For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, <u>murders</u>, <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Mk 15:7</span><span class="l-en" lang="en">Mark 15:7</span></strong> <span class="gr">ἦν δὲ ὁ λεγόμενος Βαραββᾶς μετὰ τῶν στασιαστῶν δεδεμένος, οἵτινες ἐν τῇ στάσει <strong>φόνον</strong> πεποιήκεισαν.</span><span class="en">And there was one named Barabbas, which lay bound with them that had made insurrection with him, who had committed <u>murder</u> in the insurrection. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 23:19</span><span class="l-en" lang="en">Luke 23:19</span></strong> <span class="gr">ὅστις ἦν διὰ στάσιν τινὰ γενομένην ἐν τῇ πόλει καὶ <strong>φόνον</strong> βληθεὶς ἐν τῇ φυλακῇ.</span><span class="en">(Who for a certain sedition made in the city, and for <u>murder</u>, was cast into prison.) <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 23:25</span><span class="l-en" lang="en">Luke 23:25</span></strong> <span class="gr">ἀπέλυσεν δὲ τὸν διὰ στάσιν καὶ <strong>φόνον</strong> βεβλημένον εἰς φυλακὴν, ὃν ᾐτοῦντο, τὸν δὲ Ἰησοῦν παρέδωκεν τῷ θελήματι αὐτῶν.</span><span class="en">And he released unto them him that for sedition and <u>murder</u> was cast into prison, whom they had desired; but he delivered Jesus to their will. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 9:1</span><span class="l-en" lang="en">Acts 9:1</span></strong> <span class="gr">Ὁ δὲ Σαῦλος ἔτι ἐμπνέων ἀπειλῆς καὶ <strong>φόνου</strong> εἰς τοὺς μαθητὰς τοῦ Κυρίου, προσελθὼν τῷ ἀρχιερεῖ</span><span class="en">And Saul, yet breathing out threatenings and <u>slaughter</u> against the disciples of the Lord, went unto the high priest, <em>(KJV)</em></span></li>
+<li><strong>Rom 1:29</strong> <span class="gr">πεπληρωμένους πάσῃ ἀδικίᾳ πονηρίᾳ πλεονεξίᾳ κακίᾳ, μεστοὺς φθόνου <strong>φόνου</strong> ἔριδος δόλου κακοηθείας, ψιθυριστάς,</span><span class="en">Being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, <u>murder</u>, debate, deceit, malignity; whisperers, <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Op 9:21</span><span class="l-en" lang="en">Rev 9:21</span></strong> <span class="gr">καὶ οὐ μετενόησαν ἐκ τῶν <strong>φόνων</strong> αὐτῶν οὔτε ἐκ τῶν φαρμακιῶν αὐτῶν οὔτε ἐκ τῆς πορνείας αὐτῶν οὔτε ἐκ τῶν κλεμμάτων αὐτῶν.</span><span class="en">Neither repented they of their <u>murders</u>, nor of their sorceries, nor of their fornication, nor of their thefts. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Slachting, dood door het zwaard</span><span class="l-en" lang="en">B. Slaughter, death by the sword</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>slachting · dood · bloedbad</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>slaughter · death · killing</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 5:3</span><span class="l-en" lang="en">Exod 5:3</span></strong> <span class="gr">καὶ λέγουσιν αὐτῷ ὁ θεὸς τῶν Εβραίων προσκέκληται ἡμᾶς πορευσόμεθα οὖν ὁδὸν τριῶν ἡμερῶν εἰς τὴν ἔρημον ὅπως θύσωμεν τῷ θεῷ ἡμῶν μήποτε συναντήσῃ ἡμῖν θάνατος ἢ <strong>φόνος</strong></span><span class="en">And they say to him, The God of the Hebrews has called us to him: we will go therefore a three days' journey into the wilderness, that we may sacrifice to the Lord our God, lest at any time death or <u>slaughter</u> happen to us.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 17:13</span><span class="l-en" lang="en">Exod 17:13</span></strong> <span class="gr">καὶ ἐτρέψατο Ἰησοῦς τὸν Αμαληκ καὶ πάντα τὸν λαὸν αὐτοῦ ἐν <strong>φόνῳ</strong> μαχαίρας</span><span class="en">And Joshua routed Amalec and all his people with the <u>slaughter</u> of the sword.</span></li>
+<li><strong>Lev 26:7</strong> <span class="gr">καὶ διώξεσθε τοὺς ἐχθροὺς ὑμῶν καὶ πεσοῦνται ἐναντίον ὑμῶν <strong>φόνῳ</strong></span><span class="en">and ye shall pursue your enemies, and they shall fall before you with <u>slaughter</u>.</span></li>
+<li><strong>Num 21:24</strong> <span class="gr">καὶ ἐπάταξεν αὐτὸν Ισραηλ <strong>φόνῳ</strong> μαχαίρης καὶ κατεκυρίευσαν τῆς γῆς αὐτοῦ ἀπὸ Αρνων ἕως Ιαβοκ ἕως υἱῶν Αμμαν ὅτι Ιαζηρ ὅρια υἱῶν Αμμων ἐστίν</span><span class="en">And Israel smote him with the <u>slaughter</u> of the sword, and they became possessors of his land, from Arnon to Jaboc, as far as the children of Amman, for Jazer is the borders of the children of Amman.</span></li>
+<li><strong>Deut 13:16</strong> <span class="gr">ἀναιρῶν ἀνελεῖς πάντας τοὺς κατοικοῦντας ἐν τῇ πόλει ἐκείνῃ ἐν <strong>φόνῳ</strong> μαχαίρας ἀναθέματι ἀναθεματιεῖτε αὐτὴν καὶ πάντα τὰ ἐν αὐτῇ</span><span class="en">thou shalt utterly destroy all the dwellers in that land with the <u>edge</u> of the sword; ye shall solemnly curse it, and all things in it.</span></li>
+<li><strong>Deut 20:13</strong> <span class="gr">καὶ παραδώσει αὐτὴν κύριος ὁ θεός σου εἰς τὰς χεῖράς σου καὶ πατάξεις πᾶν ἀρσενικὸν αὐτῆς ἐν <strong>φόνῳ</strong> μαχαίρας</span><span class="en">until the Lord thy God shall deliver it into thy hands, and thou shalt smite every male of it with the <u>edge</u> of the sword:</span></li>
+<li><strong>Deut 28:22</strong> <span class="gr">πατάξαι σε κύριος ἀπορίᾳ καὶ πυρετῷ καὶ ῥίγει καὶ ἐρεθισμῷ καὶ <strong>φόνῳ</strong> καὶ ἀνεμοφθορίᾳ καὶ τῇ ὤχρᾳ καὶ καταδιώξονταί σε ἕως ἂν ἀπολέσωσίν σε</span><span class="en">The Lord smite thee with distress, and fever, and cold, and inflammation, and blighting, and paleness, and they shall pursue thee until they have destroyed thee.</span><span class="nb l-nl" lang="nl">Het woord ontbreekt in Brentons Griekse tekst.</span><span class="nb l-en" lang="en">The word is missing in Brenton's Greek text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 2:11</span><span class="l-en" lang="en">Jdt 2:11</span></strong> <span class="gr">ἐπὶ δὲ τοὺς ἀπειθοῦντας οὐ φείσεται ὁ ὀφθαλμός σου τοῦ δοῦναι αὐτοὺς εἰς <strong>φόνον</strong> καὶ ἁρπαγὴν ἐν πάσῃ τῇ γῇ σου</span><span class="en">But concerning them that rebel, let not thine eye spare them; but put them to the <u>slaughter</u>, and spoil them wheresoever thou goest.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 8:22</span><span class="l-en" lang="en">Jdt 8:22</span></strong> <span class="gr">καὶ τὸν <strong>φόνον</strong> τῶν ἀδελφῶν ἡμῶν καὶ τὴν αἰχμαλωσίαν τῆς γῆς καὶ τὴν ἐρήμωσιν τῆς κληρονομίας ἡμῶν ἐπιστρέψει εἰς κεφαλὴν ἡμῶν ἐν τοῖς ἔθνεσιν οὗ ἐὰν δουλεύσωμεν ἐκεῖ καὶ ἐσόμεθα εἰς πρόσκομμα καὶ εἰς ὄνειδος ἐναντίον τῶν κτωμένων ἡμᾶς</span><span class="en">And the <u>slaughter</u> of our brethren, and the captivity of the country, and the desolation of our inheritance, will he turn upon our heads among the Gentiles, wheresoever we shall be in bondage; and we shall be an offence and a reproach to all them that possess us.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 9:3</span><span class="l-en" lang="en">Jdt 9:3</span></strong> <span class="gr">ἀνθ᾿ ὧν ἔδωκας ἄρχοντας αὐτῶν εἰς <strong>φόνον</strong> καὶ τὴν στρωμνὴν αὐτῶν ἣ ᾐδέσατο τὴν ἀπάτην αὐτῶν ἀπατηθεῖσαν εἰς αἷμα καὶ ἐπάταξας δούλους ἐπὶ δυνάσταις καὶ δυνάστας ἐπὶ θρόνους αὐτῶν</span><span class="en">wherefore thou gavest their rulers to be <u>slain</u>, so that they dyed their bed in blood, being deceived, and smotest the servants with their lords, and the lords upon their thrones;</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 3:25</span><span class="l-en" lang="en">3 Macc 3:25</span></strong> <span class="gr">προστετάχαμεν ἅμα τῷ προσπεσεῖν τὴν ἐπιστολὴν τήνδε αὐθωρὶ τοὺς ἐννεμομένους σὺν γυναιξὶ καὶ τέκνοις μετὰ ὕβρεων καὶ σκυλμῶν ἀποστεῖλαι πρὸς ἡμᾶς ἐν δεσμοῖς σιδηροῖς πάντοθεν κατακεκλεισμένους εἰς ἀνήκεστον καὶ δυσκλεῆ πρέποντα δυσμενέσι <strong>φόνον</strong></span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 43:8</span><span class="l-en" lang="en">Ezek 43:8</span></strong> <span class="gr">ἐν τῷ τιθέναι αὐτοὺς τὸ πρόθυρόν μου ἐν τοῖς προθύροις αὐτῶν καὶ τὰς φλιάς μου ἐχομένας τῶν φλιῶν αὐτῶν καὶ ἔδωκαν τὸν τοῖχόν μου ὡς συνεχόμενον ἐμοῦ καὶ αὐτῶν καὶ ἐβεβήλωσαν τὸ ὄνομα τὸ ἅγιόν μου ἐν ταῖς ἀνομίαις αὐτῶν αἷς ἐποίουν καὶ ἐξέτριψα αὐτοὺς ἐν θυμῷ μου καὶ ἐν <strong>φόνῳ</strong></span><span class="en">when they set my door-way by their door-way, and my thresholds near to their thresholds: and they made my wall as it were joining myself and them, and they profaned my holy name with their iniquities which they wrought: and I destroyed them in my wrath and with <u>slaughter</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 11:37</span><span class="l-en" lang="en">Heb 11:37</span></strong> <span class="gr">ἐλιθάσθησαν, ἐπειράσθησαν, ἐπρίσθησαν, ἐν <strong>φόνῳ</strong> μαχαίρης ἀπέθανον, περιῆλθον ἐν μηλωταῖς, ἐν αἰγείοις δέρμασιν, ὑστερούμενοι, θλιβόμενοι, κακουχούμενοι,</span><span class="en">They were stoned, they were sawn asunder, were tempted, were <u>slain</u> with the sword: they wandered about in sheepskins and goatskins; being destitute, afflicted, tormented; <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Henoch 12:6</span><span class="l-en" lang="en">1 Enoch 12:6</span></strong> <span class="gr">τὸν <strong>φόνον</strong> τῶν ἀγαπητῶν αὐτῶν ὄψονται, καὶ ἐπὶ τῇ ἀπωλείᾳ τῶν υἱῶν αὐτῶν στενάξουσιν καὶ δεηθήσονται εἰς τὸν αἰῶνα, καὶ οὐκ αὐτοῖς ἔσται εἰς ἔλεον καὶ εἰρήνην.</span><span class="en">they will see the <u>killing</u> of their loved ones, and over the destruction of their sons they will groan and plead forever, but grace and peace will not be theirs.’”</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Bloedschuld</span><span class="l-en" lang="en">C. Blood-guilt</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>bloedschuld · doodslag · moord</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>blood-guilt · manslaughter · murder</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 22:1</span><span class="l-en" lang="en">Exod 22:1</span></strong> <span class="gr">ἐὰν δὲ ἐν τῷ διορύγματι εὑρεθῇ ὁ κλέπτης καὶ πληγεὶς ἀποθάνῃ οὐκ ἔστιν αὐτῷ <strong>φόνος</strong></span><span class="en">And if the thief be found in the breach made by himself and be smitten and die, there shall not be <u>blood</u> shed for him.</span></li>
+<li><strong>Deut 22:8</strong> <span class="gr">ἐὰν δὲ οἰκοδομήσῃς οἰκίαν καινήν καὶ ποιήσεις στεφάνην τῷ δώματί σου καὶ οὐ ποιήσεις <strong>φόνον</strong> ἐν τῇ οἰκίᾳ σου ἐὰν πέσῃ ὁ πεσὼν ἀπ᾿ αὐτοῦ</span><span class="en">If thou shouldest build a new house, then shalt thou make a parapet to thy house; so thou shalt not bring <u>blood</u>-guiltiness upon thy house, if one should in any wise fall from it.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>φόνος, ὁ, (θείνω) murder, slaughter, τεύξασα πόσει φόνον Od. 11.430 […] φ. Ἑλληνικὸς μέγιστος slaughter of Greeks, Hdt. 7.170 […] 2. in law, murder, homicide […] 3. death as a punishment […] 4. blood when shed, gore […] II. of the agent or instrument of slaughter […] ἐν φόνῳ μαχαίρας LXX Ex. 17.13, De. 13.15(16), 20.13; without ἐν, Nu. 21.24 […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>φόνος, -ου, ὁ […] murder, slaughter: Mk 15:7, Lk 23:19, 25, Ac 9:1, Ro 1:29; φ. μαχαίρης (cf. Ex 17:13, al.), He 11:37; pl., Mt 15:19, Mk 7:21, Re 9:21.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

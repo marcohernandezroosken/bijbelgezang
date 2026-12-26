@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ἐπιθυμέω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>ἐπιθυμέω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span><span class="l-nl" lang="nl">LXX 41 · deutero 14 · NT 16 · 1 Henoch 2</span><span class="l-en" lang="en">LXX 41 · deutero 14 · NT 16 · 1 Enoch 2</span></span><span><span class="l-nl" lang="nl">Jakobos 4: vers 2</span><span class="l-en" lang="en">Jakobos 4: verse 2</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ἐπιθυμέω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἐπιθυμέω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ἐπιθυμέω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ἐπιθυμέω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Samengesteld uit ἐπί en θυμός (gemoed, drift): het hart op iets zetten.</span><span class="l-en" lang="en">Compound of ἐπί and θυμός (spirit, passion): to set the heart on something.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="epithumia.html">ἐπιθυμία</a> · zelfstandig naamwoord · begeerte, verlangen · LXX 40 · deutero 39 · NT 38</span><span class="l-en" lang="en"><a href="epithumia.html">ἐπιθυμία</a> · noun · desire, lust · LXX 40 · deutero 39 · NT 38</span></li>
+<li><span class="l-nl" lang="nl"><a href="epithumema.html">ἐπιθύμημα</a> · zelfstandig naamwoord · wat begeerd wordt · LXX 13 · deutero 2 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="epithumema.html">ἐπιθύμημα</a> · noun · object of desire · LXX 13 · deutero 2 · Brenton only 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="epithumetos.html">ἐπιθυμητός</a> · bijvoeglijk naamwoord · begeerlijk, kostbaar · LXX 15 · deutero 3</span><span class="l-en" lang="en"><a href="epithumetos.html">ἐπιθυμητός</a> · adjective · desirable, precious · LXX 15 · deutero 3</span></li>
+<li><span class="l-nl" lang="nl"><a href="epithumetes.html">ἐπιθυμητής</a> · zelfstandig naamwoord · iemand die begeert · LXX 2 · NT 1</span><span class="l-en" lang="en"><a href="epithumetes.html">ἐπιθυμητής</a> · noun · one who desires · LXX 2 · NT 1</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">κατεπίθυμος · bijvoeglijk naamwoord · vol begeerte · deutero 1 (Judit 12:16)</span><span class="l-en" lang="en">κατεπίθυμος · adjective · very desirous · deutero 1 (Jdt 12:16)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a>.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a>.</span></p>
+<h2><span class="l-nl" lang="nl">A. Verlangen, graag willen (eten, rust, wat het hart wenst)</span><span class="l-en" lang="en">A. To desire, want (food, rest, what the heart wishes)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>verlangen · wensen · begeren</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>desire · wish · want</b></p>
+<ul>
+<li><strong>Gen 31:30</strong> <span class="gr">νῦν οὖν πεπόρευσαι ἐπιθυμίᾳ γὰρ <strong>ἐπεθύμησας</strong> ἀπελθεῖν εἰς τὸν οἶκον τοῦ πατρός σου ἵνα τί ἔκλεψας τοὺς θεούς μου</span><span class="en">Now then go on thy way, for thou hast earnestly <u>desired</u> to depart to the house of thy father; wherefore hast thou stolen my gods?</span></li>
+<li><strong>Gen 49:14</strong> <span class="gr">Ισσαχαρ τὸ καλὸν <strong>ἐπεθύμησεν</strong> ἀναπαυόμενος ἀνὰ μέσον τῶν κλήρων</span><span class="en">Issachar has <u>desired</u> that which is good; resting between the inheritances.</span></li>
+<li><strong>Deut 12:20</strong> <span class="gr">ἐὰν δὲ ἐμπλατύνῃ κύριος ὁ θεός σου τὰ ὅριά σου καθάπερ ἐλάλησέν σοι καὶ ἐρεῖς φάγομαι κρέα ἐὰν <strong>ἐπιθυμήσῃ</strong> ἡ ψυχή σου ὥστε φαγεῖν κρέα ἐν πάσῃ ἐπιθυμίᾳ τῆς ψυχῆς σου φάγῃ κρέα</span><span class="en">And if the Lord thy God shall enlarge thy borders, as he said to thee, and thou shalt say, I will eat flesh; if thy soul should <u>desire</u> to eat flesh, thou shalt eat flesh according to all the desire of thy soul.</span></li>
+<li><strong>Deut 14:26</strong> <span class="gr">καὶ δώσεις τὸ ἀργύριον ἐπὶ παντός οὗ ἐὰν <strong>ἐπιθυμῇ</strong> ἡ ψυχή σου ἐπὶ βουσὶ ἢ ἐπὶ προβάτοις ἐπὶ οἴνῳ ἢ ἐπὶ σικερα ἢ ἐπὶ παντός οὗ ἐὰν <strong>ἐπιθυμῇ</strong> ἡ ψυχή σου καὶ φάγῃ ἐκεῖ ἐναντίον κυρίου τοῦ θεοῦ σου καὶ εὐφρανθήσῃ σὺ καὶ ὁ οἶκός σου</span><span class="en">And thou shalt give the money for whatsoever thy soul shall <u>desire</u>, for oxen or for sheep, or for wine, or thou shalt lay it out on strong drink, or on whatsoever thy soul may <u>desire</u>, and thou shalt eat there before the Lord thy God, and thou shalt rejoice and thy house,</span></li>
+<li><strong>Deut 18:6</strong> <span class="gr">ἐὰν δὲ παραγένηται ὁ Λευίτης ἐκ μιᾶς τῶν πόλεων ὑμῶν ἐκ πάντων τῶν υἱῶν Ισραηλ οὗ αὐτὸς παροικεῖ καθότι <strong>ἐπιθυμεῖ</strong> ἡ ψυχὴ αὐτοῦ εἰς τὸν τόπον ὃν ἂν ἐκλέξηται κύριος</span><span class="en">And if a Levite come from one of the cities of all the children of Israel, where he himself dwells, accordingly as his mind <u>desires</u>, to the place which he shall have chosen,</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 2:16</span><span class="l-en" lang="en">1 Kgdms 2:16</span></strong> <span class="gr">καὶ ἔλεγεν ὁ ἀνὴρ ὁ θύων θυμιαθήτω πρῶτον ὡς καθήκει τὸ στέαρ καὶ λαβὲ σεαυτῷ ἐκ πάντων ὧν <strong>ἐπιθυμεῖ</strong> ἡ ψυχή σου καὶ εἶπεν οὐχί ὅτι νῦν δώσεις καὶ ἐὰν μή λήμψομαι κραταιῶς</span><span class="en">And if the man that sacrificed said, First let the fat be burned, as it is fit, and take for thyself of all things which thy soul <u>desires</u>: then he would say, Nay, for thou shalt give it me now; and if not, I will take it by force.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 20:4</span><span class="l-en" lang="en">1 Kgdms 20:4</span></strong> <span class="gr">καὶ εἶπεν Ιωναθαν πρὸς Δαυιδ τί <strong>ἐπιθυμεῖ</strong> ἡ ψυχή σου καὶ τί ποιήσω σοι</span><span class="en">And Jonathan said to David, What does thy soul <u>desire</u>, and what shall I do for thee?</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Koninkr 3:21</span><span class="l-en" lang="en">2 Kgdms 3:21</span></strong> <span class="gr">καὶ εἶπεν Αβεννηρ πρὸς Δαυιδ ἀναστήσομαι δὴ καὶ πορεύσομαι καὶ συναθροίσω πρὸς κύριόν μου τὸν βασιλέα πάντα Ισραηλ καὶ διαθήσομαι μετὰ σοῦ διαθήκην καὶ βασιλεύσεις ἐπὶ πᾶσιν οἷς <strong>ἐπιθυμεῖ</strong> ἡ ψυχή σου καὶ ἀπέστειλεν Δαυιδ τὸν Αβεννηρ καὶ ἐπορεύθη ἐν εἰρήνῃ</span><span class="en">And Abenner said to David, I will arise now, and go, and gather to my lord the king all Israel; and I will make with him a covenant, and thou shalt reign over all whom thy soul <u>desires</u>. And David sent away Abenner, and he departed in peace.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Koninkr 23:15</span><span class="l-en" lang="en">2 Kgdms 23:15</span></strong> <span class="gr">καὶ <strong>ἐπεθύμησεν</strong> Δαυιδ καὶ εἶπεν τίς ποτιεῖ με ὕδωρ ἐκ τοῦ λάκκου τοῦ ἐν Βαιθλεεμ τοῦ ἐν τῇ πύλῃ τὸ δὲ σύστημα τῶν ἀλλοφύλων τότε ἐν Βαιθλεεμ</span><span class="en">And David <u>longed</u>, and said, Who will give me water to drink out of the well that is in Bethleem by the gate? now the band of the Philistines was then in Bethleem.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Koninkr 11:37</span><span class="l-en" lang="en">3 Kgdms 11:37</span></strong> <span class="gr">καὶ σὲ λήμψομαι καὶ βασιλεύσεις ἐν οἷς <strong>ἐπιθυμεῖ</strong> ἡ ψυχή σου καὶ σὺ ἔσῃ βασιλεὺς ἐπὶ τὸν Ισραηλ</span><span class="en">And I will take thee, and thou shalt reign as thy soul <u>desires</u>, and thou shalt be king over Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 11:17</span><span class="l-en" lang="en">1 Chr 11:17</span></strong> <span class="gr">καὶ <strong>ἐπεθύμησεν</strong> Δαυιδ καὶ εἶπεν τίς ποτιεῖ με ὕδωρ ἐκ τοῦ λάκκου Βαιθλεεμ τοῦ ἐν τῇ πύλῃ</span><span class="en">And David <u>longed</u>, and said, Who will give me water to drink of the well of Bethleem, that is in the gate?</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 8:6</span><span class="l-en" lang="en">2 Chr 8:6</span></strong> <span class="gr">καὶ τὴν Βααλαθ καὶ πάσας τὰς πόλεις τὰς ὀχυράς αἳ ἦσαν τῷ Σαλωμων καὶ πάσας τὰς πόλεις τῶν ἁρμάτων καὶ τὰς πόλεις τῶν ἱππέων καὶ ὅσα <strong>ἐπεθύμησεν</strong> Σαλωμων κατὰ τὴν ἐπιθυμίαν τοῦ οἰκοδομῆσαι ἐν Ιερουσαλημ καὶ ἐν τῷ Λιβάνῳ καὶ ἐν πάσῃ τῇ βασιλείᾳ αὐτοῦ</span><span class="en">and Balaath, and all the strong cities which Solomon had, and all his chariot cities, and cities of horsemen, and all things that Solomon <u>desired</u> according to his desire of building, in Jerusalem, and in Libanus, and in all his kingdom.</span></li>
+<li><strong>Ps 44:12</strong> <span class="gr">ὅτι <strong>ἐπεθύμησεν</strong> ὁ βασιλεὺς τοῦ κάλλους σου ὅτι αὐτός ἐστιν ὁ κύριός σου</span><span class="en">Because the king has <u>desired</u> thy beauty; for he is thy Lord.</span></li>
+<li><strong><span class="l-nl" lang="nl">Pred 6:2</span><span class="l-en" lang="en">Eccl 6:2</span></strong> <span class="gr">ἀνήρ ᾧ δώσει αὐτῷ ὁ θεὸς πλοῦτον καὶ ὑπάρχοντα καὶ δόξαν καὶ οὐκ ἔστιν ὑστερῶν τῇ ψυχῇ αὐτοῦ ἀπὸ πάντων ὧν <strong>ἐπιθυμήσει</strong> καὶ οὐκ ἐξουσιάσει αὐτῷ ὁ θεὸς τοῦ φαγεῖν ἀπ᾿ αὐτοῦ ὅτι ἀνὴρ ξένος φάγεται αὐτόν τοῦτο ματαιότης καὶ ἀρρωστία πονηρά ἐστιν</span><span class="en">a man to whom God shall give wealth, and substance, and honour, and he wants nothing for his soul of all things that he shall <u>desire</u>, yet God shall not give him power to eat of it, for a stranger shall devour it: this is vanity, and an evil infirmity.</span></li>
+<li><strong><span class="l-nl" lang="nl">Hgl 2:3</span><span class="l-en" lang="en">Song 2:3</span></strong> <span class="gr">ὡς μῆλον ἐν τοῖς ξύλοις τοῦ δρυμοῦ οὕτως ἀδελφιδός μου ἀνὰ μέσον τῶν υἱῶν ἐν τῇ σκιᾷ αὐτοῦ <strong>ἐπεθύμησα</strong> καὶ ἐκάθισα καὶ καρπὸς αὐτοῦ γλυκὺς ἐν λάρυγγί μου</span><span class="en">As the apple among the trees of the wood, so is my kinsman among the sons. I <u>desired</u> his shadow, and sat down, and his fruit was sweet in my throat.</span></li>
+<li><strong>Job 33:20</strong> <span class="gr">πᾶν δὲ βρωτὸν σίτου οὐ μὴ δύνηται προσδέξασθαι καὶ ἡ ψυχὴ αὐτοῦ βρῶσιν <strong>ἐπιθυμήσει</strong></span><span class="en">And he shall not be able to take any food, though his soul shall <u>desire</u> meat;</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 16:3</span><span class="l-en" lang="en">Wis 16:3</span></strong> <span class="gr">ἵνα ἐκεῖνοι μὲν <strong>ἐπιθυμοῦντες</strong> τροφὴν διὰ τὴν εἰδέχθειαν τῶν ἐπαπεσταλμένων καὶ τὴν ἀναγκαίαν ὄρεξιν ἀποστρέφωνται αὐτοὶ δὲ ἐπ᾿ ὀλίγον ἐνδεεῖς γενόμενοι καὶ ξένης μετάσχωσι γεύσεως</span><span class="en">to the end that they, <u>desiring</u> food, might for the ugly sight of the beasts sent among them lothe even that, which they must needs desire; but these, suffering penury for a short space, might be made partakers of a strange taste.</span></li>
+<li><strong>Sir 40:22</strong> <span class="gr">χάριν καὶ κάλλος <strong>ἐπιθυμήσει</strong> ὀφθαλμὸς καὶ ὑπὲρ ἀμφότερα χλόην σπόρου</span><span class="en">Thine eye <u>desireth</u> favour and beauty: but more than both the first sprouting of corn.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 43:24</span><span class="l-en" lang="en">Isa 43:24</span></strong> <span class="gr">οὐδὲ ἐκτήσω μοι ἀργυρίου θυμίαμα οὐδὲ τὸ στέαρ τῶν θυσιῶν σου <strong>ἐπεθύμησα</strong> ἀλλὰ ἐν ταῖς ἁμαρτίαις σου καὶ ἐν ταῖς ἀδικίαις σου προέστην σου</span><span class="en">Neither hast thou purchased for me victims for silver, neither have I <u>desired</u> the fat of thy sacrifices: but thou didst stand before me in thy sins, and in thine iniquities.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 58:11</span><span class="l-en" lang="en">Isa 58:11</span></strong> <span class="gr">καὶ ἔσται ὁ θεός σου μετὰ σοῦ διὰ παντός καὶ ἐμπλησθήσῃ καθάπερ <strong>ἐπιθυμεῖ</strong> ἡ ψυχή σου καὶ τὰ ὀστᾶ σου πιανθήσεται καὶ ἔσῃ ὡς κῆπος μεθύων καὶ ὡς πηγὴ ἣν μὴ ἐξέλιπεν ὕδωρ καὶ τὰ ὀστᾶ σου ὡς βοτάνη ἀνατελεῖ καὶ πιανθήσεται καὶ κληρονομήσουσι γενεὰς γενεῶν</span><span class="en">and thy God shall be with thee continually, and thou shalt be satisfied according as thy soul <u>desires</u>; and thy bones shall be made fat, and shall be as a well-watered garden, and as a fountain from which the water has not failed.</span></li>
+<li><strong>Jer 17:16</strong> <span class="gr">ἐγὼ δὲ οὐκ ἐκοπίασα κατακολουθῶν ὀπίσω σου καὶ ἡμέραν ἀνθρώπου οὐκ <strong>ἐπεθύμησα</strong> σὺ ἐπίστῃ τὰ ἐκπορευόμενα διὰ τῶν χειλέων μου πρὸ προσώπου σού ἐστιν</span><span class="en">But I have not been weary of following thee, nor have I <u>desired</u> the day of man; thou knowest; the words that proceed out of my lips are before thy face.</span></li>
+<li><strong>Sus 1:15</strong> <span class="gr">καὶ ἐγένετο ἐν τῷ παρατηρεῖν αὐτοὺς ἡμέραν εὔθετον εἰσῆλθέν ποτε καθὼς ἐχθὲς καὶ τρίτης ἡμέρας μετὰ δύο μόνων κορασίων καὶ <strong>ἐπεθύμησε</strong> λούσασθαι ἐν τῷ παραδείσῳ ὅτι καῦμα ἦν</span><span class="en">And it fell out, as they watched a fit time, she went in as before with two maids only, and she was <u>desirous</u> to wash herself in the garden: for it was hot.</span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 15:16</span><span class="l-en" lang="en">Luke 15:16</span></strong> <span class="gr">καὶ <strong>ἐπεθύμει</strong> γεμίσαι τὴν κοιλίαν αὐτοῦ ἐκ τῶν κερατίων ὧν ἤσθιον οἱ χοῖροι, καὶ οὐδεὶς ἐδίδου αὐτῷ.</span><span class="en">And he would <u>fain</u> have filled his belly with the husks that the swine did eat: and no man gave unto him. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 16:21</span><span class="l-en" lang="en">Luke 16:21</span></strong> <span class="gr">καὶ <strong>ἐπιθυμῶν</strong> χορτασθῆναι ἀπὸ τῶν πιπτόντων ἀπὸ τῆς τραπέζης τοῦ πλουσίου· ἀλλὰ καὶ οἱ κύνες ἐρχόμενοι ἐπέλειχον τὰ ἕλκη αὐτοῦ.</span><span class="en">And <u>desiring</u> to be fed with the crumbs which fell from the rich man’s table: moreover the dogs came and licked his sores. <em>(KJV)</em></span></li>
+<li><strong>1 Tim 3:1</strong> <span class="gr">Πιστὸς ὁ λόγος· εἴ τις ἐπισκοπῆς ὀρέγεται, καλοῦ ἔργου <strong>ἐπιθυμεῖ</strong>.</span><span class="en">This is a true saying, If a man desire the office of a bishop, he <u>desireth</u> a good work. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 6:11</span><span class="l-en" lang="en">Heb 6:11</span></strong> <span class="gr"><strong>ἐπιθυμοῦμεν</strong> δὲ ἕκαστον ὑμῶν τὴν αὐτὴν ἐνδείκνυσθαι σπουδὴν πρὸς τὴν πληροφορίαν τῆς ἐλπίδος ἄχρι τέλους,</span><span class="en">And we <u>desire</u> that every one of you do shew the same diligence to the full assurance of hope unto the end: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Op 9:6</span><span class="l-en" lang="en">Rev 9:6</span></strong> <span class="gr">καὶ ἐν ταῖς ἡμέραις ἐκείναις ζητήσουσιν οἱ ἄνθρωποι τὸν θάνατον καὶ οὐ μὴ εὑρήσουσιν αὐτόν, καὶ <strong>ἐπιθυμήσουσιν</strong> ἀποθανεῖν καὶ φεύγει ὁ θάνατος ἀπ’ αὐτῶν.</span><span class="en">And in those days shall men seek death, and shall not find it; and shall <u>desire</u> to die, and death shall flee from them. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Begeren wat verboden is of van een ander is</span><span class="l-en" lang="en">B. To covet what is forbidden or belongs to another</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>begeren · zijn zinnen zetten op · belust zijn op</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>covet · lust after · crave</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 20:17</span><span class="l-en" lang="en">Exod 20:17</span></strong> <span class="gr">οὐκ <strong>ἐπιθυμήσεις</strong> τὴν γυναῖκα τοῦ πλησίον σου οὐκ <strong>ἐπιθυμήσεις</strong> τὴν οἰκίαν τοῦ πλησίον σου οὔτε τὸν ἀγρὸν αὐτοῦ οὔτε τὸν παῖδα αὐτοῦ οὔτε τὴν παιδίσκην αὐτοῦ οὔτε τοῦ βοὸς αὐτοῦ οὔτε τοῦ ὑποζυγίου αὐτοῦ οὔτε παντὸς κτήνους αὐτοῦ οὔτε ὅσα τῷ πλησίον σού ἐστιν</span><span class="en">Thou shalt not <u>covet</u> thy neighbour's wife; thou shalt not <u>covet</u> thy neighbour's house; nor his field, nor his servant, nor his maid, nor his ox, nor his ass, nor any of his cattle, nor whatever belongs to thy neighbour.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ex 34:24</span><span class="l-en" lang="en">Exod 34:24</span></strong> <span class="gr">ὅταν γὰρ ἐκβάλω τὰ ἔθνη πρὸ προσώπου σου καὶ πλατύνω τὰ ὅριά σου οὐκ <strong>ἐπιθυμήσει</strong> οὐδεὶς τῆς γῆς σου ἡνίκα ἂν ἀναβαίνῃς ὀφθῆναι ἐναντίον κυρίου τοῦ θεοῦ σου τρεῖς καιροὺς τοῦ ἐνιαυτοῦ</span><span class="en">For when I shall have cast out the nations before thy face, and shall have enlarged thy coasts, no one shall <u>desire</u> thy land, whenever thou mayest go up to appear before the Lord thy God, three times in the year.</span></li>
+<li><strong>Num 11:4</strong> <span class="gr">καὶ ὁ ἐπίμικτος ὁ ἐν αὐτοῖς <strong>ἐπεθύμησαν</strong> ἐπιθυμίαν καὶ καθίσαντες ἔκλαιον καὶ οἱ υἱοὶ Ισραηλ καὶ εἶπαν τίς ἡμᾶς ψωμιεῖ κρέα</span><span class="en">And the mixed multitude among them <u>lusted</u> exceedingly; and they and the children of Israel sat down and wept and said, Who shall give us flesh to eat?</span></li>
+<li><strong>Deut 5:21</strong> <span class="gr">οὐκ <strong>ἐπιθυμήσεις</strong> τὴν γυναῖκα τοῦ πλησίον σου οὐκ <strong>ἐπιθυμήσεις</strong> τὴν οἰκίαν τοῦ πλησίον σου οὔτε τὸν ἀγρὸν αὐτοῦ οὔτε τὸν παῖδα αὐτοῦ οὔτε τὴν παιδίσκην αὐτοῦ οὔτε τοῦ βοὸς αὐτοῦ οὔτε τοῦ ὑποζυγίου αὐτοῦ οὔτε παντὸς κτήνους αὐτοῦ οὔτε ὅσα τῷ πλησίον σού ἐστιν</span><span class="en">Thou shalt not <u>covet</u> thy neighbour's wife; thou shalt not <u>covet</u> thy neighbour's house, nor his field, nor his man-servant, nor his maid, nor his ox, nor his ass, nor any beast of his, nor any thing that is thy neighbour's.</span></li>
+<li><strong>Deut 7:25</strong> <span class="gr">τὰ γλυπτὰ τῶν θεῶν αὐτῶν κατακαύσετε πυρί οὐκ <strong>ἐπιθυμήσεις</strong> ἀργύριον οὐδὲ χρυσίον ἀπ᾿ αὐτῶν καὶ οὐ λήμψῃ σεαυτῷ μὴ πταίσῃς δι᾿ αὐτό ὅτι βδέλυγμα κυρίῳ τῷ θεῷ σού ἐστιν</span><span class="en">Ye shall burn with fire the graven images of their gods: thou shalt not <u>covet</u> their silver, neither shalt thou take to thyself gold from them, lest thou shouldest offend thereby, because it is an abomination to the Lord thy God.</span></li>
+<li><strong><span class="l-nl" lang="nl">Est 4:17f</span><span class="l-en" lang="en">Esth 4:17f</span></strong> <span class="gr">καὶ νῦν κύριε ὁ θεὸς ὁ βασιλεὺς ὁ θεὸς Αβρααμ φεῖσαι τοῦ λαοῦ σου ὅτι ἐπιβλέπουσιν ἡμῖν εἰς καταφθορὰν καὶ <strong>ἐπεθύμησαν</strong> ἀπολέσαι τὴν ἐξ ἀρχῆς κληρονομίαν σου</span><span class="en">And now, O Lord God, the King, the God of Abraam, spare thy people, for our enemies are looking upon us to our destruction, and they have <u>desired</u> to destroy thine ancient inheritance.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 16:22</span><span class="l-en" lang="en">Jdt 16:22</span></strong> <span class="gr">καὶ πολλοὶ <strong>ἐπεθύμησαν</strong> αὐτήν καὶ οὐκ ἔγνω ἀνὴρ αὐτὴν πάσας τὰς ἡμέρας τῆς ζωῆς αὐτῆς ἀφ᾿ ἧς ἡμέρας ἀπέθανεν Μανασσης ὁ ἀνὴρ αὐτῆς καὶ προσετέθη πρὸς τὸν λαὸν αὐτοῦ</span><span class="en">And many <u>desired</u> her, but none knew her all the days of her life, after that Manasses her husband was dead, and was gathered to his people.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 4:17</span><span class="l-en" lang="en">1 Macc 4:17</span></strong> <span class="gr">καὶ εἶπεν πρὸς τὸν λαόν μὴ <strong>ἐπιθυμήσητε</strong> τῶν σκύλων ὅτι πόλεμος ἐξ ἐναντίας ἡμῶν</span><span class="en">and said to the people, Be not <u>greedy</u> of the spoils, inasmuch as there is a battle before us,</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 11:11</span><span class="l-en" lang="en">1 Macc 11:11</span></strong> <span class="gr">καὶ ἐψόγισεν αὐτὸν χάριν τοῦ <strong>ἐπιθυμῆσαι</strong> αὐτὸν τῆς βασιλείας αὐτοῦ</span><span class="en">Thus did he slander him, because he was <u>desirous</u> of his kingdom.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 1:34</span><span class="l-en" lang="en">4 Macc 1:34</span></strong> <span class="gr">τοιγαροῦν ἐνύδρων <strong>ἐπιθυμοῦντες</strong> καὶ ὀρνέων καὶ τετραπόδων καὶ παντοίων βρωμάτων τῶν ἀπηγορευμένων ἡμῖν κατὰ τὸν νόμον ἀπεχόμεθα διὰ τὴν τοῦ λογισμοῦ ἐπικράτειαν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 2:5</span><span class="l-en" lang="en">4 Macc 2:5</span></strong> <span class="gr">λέγει γοῦν ὁ νόμος οὐκ <strong>ἐπιθυμήσεις</strong> τὴν γυναῖκα τοῦ πλησίον σου οὐδὲ ὅσα τῷ πλησίον σού ἐστιν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 2:6</span><span class="l-en" lang="en">4 Macc 2:6</span></strong> <span class="gr">καίτοι ὅτε μὴ <strong>ἐπιθυμεῖν</strong> εἴρηκεν ἡμᾶς ὁ νόμος πολὺ πλέον πείσαιμ᾿ ἂν ὑμᾶς ὅτι τῶν ἐπιθυμιῶν κρατεῖν δύναται ὁ λογισμός ὥσπερ καὶ τῶν κωλυτικῶν τῆς δικαιοσύνης παθῶν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong>Ps 105:14</strong> <span class="gr">καὶ <strong>ἐπεθύμησαν</strong> ἐπιθυμίαν ἐν τῇ ἐρήμῳ καὶ ἐπείρασαν τὸν θεὸν ἐν ἀνύδρῳ</span><span class="en">And they <u>lusted</u> exceedingly in the wilderness, and tempted God in the dry land.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 21:26</span><span class="l-en" lang="en">Prov 21:26</span></strong> <span class="gr">ἀσεβὴς <strong>ἐπιθυμεῖ</strong> ὅλην τὴν ἡμέραν ἐπιθυμίας κακάς ὁ δὲ δίκαιος ἐλεᾷ καὶ οἰκτίρει ἀφειδῶς</span><span class="en">An ungodly man <u>entertains</u> evil desires all the day: but the righteous is unsparingly merciful and compassionate.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 23:3</span><span class="l-en" lang="en">Prov 23:3</span></strong> <span class="gr">εἰ δὲ ἀπληστότερος εἶ μὴ <strong>ἐπιθύμει</strong> τῶν ἐδεσμάτων αὐτοῦ ταῦτα γὰρ ἔχεται ζωῆς ψευδοῦς</span><span class="en"><u>desire</u> not his provisions; for these belong to a false life.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 23:6</span><span class="l-en" lang="en">Prov 23:6</span></strong> <span class="gr">μὴ συνδείπνει ἀνδρὶ βασκάνῳ μηδὲ <strong>ἐπιθύμει</strong> τῶν βρωμάτων αὐτοῦ</span><span class="en">Sup not with an envious man, neither <u>desire</u> thou his meats:</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 24:1</span><span class="l-en" lang="en">Prov 24:1</span></strong> <span class="gr">υἱέ μὴ ζηλώσῃς κακοὺς ἄνδρας μηδὲ <strong>ἐπιθυμήσῃς</strong> εἶναι μετ᾿ αὐτῶν</span><span class="en">My son, envy not bad men, nor <u>desire</u> to be with them.</span></li>
+<li><strong>Sir 16:1</strong> <span class="gr">μὴ <strong>ἐπιθύμει</strong> τέκνων πλῆθος ἀχρήστων μηδὲ εὐφραίνου ἐπὶ υἱοῖς ἀσεβέσιν</span><span class="en"><u>Desire</u> not a multitude of unprofitable children, neither delight in ungodly sons.</span></li>
+<li><strong><span class="l-nl" lang="nl">Micha 2:2</span><span class="l-en" lang="en">Mic 2:2</span></strong> <span class="gr">καὶ <strong>ἐπεθύμουν</strong> ἀγροὺς καὶ διήρπαζον ὀρφανοὺς καὶ οἴκους κατεδυνάστευον καὶ διήρπαζον ἄνδρα καὶ τὸν οἶκον αὐτοῦ ἄνδρα καὶ τὴν κληρονομίαν αὐτοῦ</span><span class="en">And they <u>desired</u> fields, and plundered orphans, and oppressed families, and spoiled a man and his house, even a man and his inheritance.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 1:29</span><span class="l-en" lang="en">Isa 1:29</span></strong> <span class="gr">διότι αἰσχυνθήσονται ἐπὶ τοῖς εἰδώλοις αὐτῶν ἃ αὐτοὶ ἠβούλοντο καὶ ἐπῃσχύνθησαν ἐπὶ τοῖς κήποις αὐτῶν ἃ <strong>ἐπεθύμησαν</strong></span><span class="en">For they shall be ashamed of their idols, which they <u>delighted</u> in, and they are made ashamed of the gardens which they coveted.</span></li>
+<li><strong>Sus(OG) 1:7/8</strong> <span class="gr">οὗτοι ἰδόντες γυναῖκα ἀστείαν τῷ εἴδει γυναῖκα ἀδελφοῦ αὐτῶν ἐκ τῶν υἱῶν Ισραηλ ὄνομα Σουσανναν θυγατέρα Χελκιου γυναῖκα Ιωακιμ περιπατοῦσαν ἐν τῷ παραδείσῳ τοῦ ἀνδρὸς αὐτῆς τὸ δειλινὸν καὶ <strong>ἐπιθυμήσαντες</strong> αὐτῆς</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.</span><span class="nb l-en" lang="en">Old Greek version (OG); Brenton translates Theodotion.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mt 5:28</span><span class="l-en" lang="en">Matt 5:28</span></strong> <span class="gr">ἐγὼ δὲ λέγω ὑμῖν ὅτι πᾶς ὁ βλέπων γυναῖκα πρὸς τὸ <strong>ἐπιθυμῆσαι</strong> αὐτὴν ἤδη ἐμοίχευσεν αὐτὴν ἐν τῇ καρδίᾳ αὐτοῦ.</span><span class="en">But I say unto you, That whosoever looketh on a woman to <u>lust</u> after her hath committed adultery with her already in his heart. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 20:33</span><span class="l-en" lang="en">Acts 20:33</span></strong> <span class="gr">ἀργυρίου ἢ χρυσίου ἢ ἱματισμοῦ οὐδενὸς <strong>ἐπεθύμησα·</strong></span><span class="en">I have <u>coveted</u> no man’s silver, or gold, or apparel. <em>(KJV)</em></span></li>
+<li><strong>Rom 7:7</strong> <span class="gr">Τί οὖν ἐροῦμεν; ὁ νόμος ἁμαρτία; μὴ γένοιτο· ἀλλὰ τὴν ἁμαρτίαν οὐκ ἔγνων εἰ μὴ διὰ νόμου· τήν τε γὰρ ἐπιθυμίαν οὐκ ᾔδειν εἰ μὴ ὁ νόμος ἔλεγεν Οὐκ <strong>ἐπιθυμήσεις·</strong></span><span class="en">What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not <u>covet</u>. <em>(KJV)</em></span></li>
+<li><strong>Rom 13:9</strong> <span class="gr">τὸ γάρ Οὐ μοιχεύσεις, Οὐ φονεύσεις, Οὐ κλέψεις, Οὐκ <strong>ἐπιθυμήσεις</strong>, καὶ εἴ τις ἑτέρα ἐντολή, ἐν τῷ λόγῳ τούτῳ ἀνακεφαλαιοῦται, ἐν τῷ Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν.</span><span class="en">For this, Thou shalt not commit adultery, Thou shalt not kill, Thou shalt not steal, Thou shalt not bear false witness, Thou shalt not <u>covet</u>; and if there be any other commandment, it is briefly comprehended in this saying, namely, Thou shalt love thy neighbour as thyself. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 10:6</span><span class="l-en" lang="en">1 Cor 10:6</span></strong> <span class="gr">Ταῦτα δὲ τύποι ἡμῶν ἐγενήθησαν, εἰς τὸ μὴ εἶναι ἡμᾶς ἐπιθυμητὰς κακῶν, καθὼς κἀκεῖνοι <strong>ἐπεθύμησαν</strong>.</span><span class="en">Now these things were our examples, to the intent we should not lust after evil things, as they also <u>lusted</u>. <em>(KJV)</em></span></li>
+<li><strong>Gal 5:17</strong> <span class="gr">ἡ γὰρ σὰρξ <strong>ἐπιθυμεῖ</strong> κατὰ τοῦ Πνεύματος, τὸ δὲ Πνεῦμα κατὰ τῆς σαρκός, ταῦτα γὰρ ἀλλήλοις ἀντίκειται, ἵνα μὴ ἃ ἐὰν θέλητε ταῦτα ποιῆτε.</span><span class="en">For the flesh <u>lusteth</u> against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Jak 4:2</span><span class="l-en" lang="en">Jas 4:2</span></strong> <span class="gr"><strong>ἐπιθυμεῖτε</strong>, καὶ οὐκ ἔχετε· φονεύετε καὶ ζηλοῦτε, καὶ οὐ δύνασθε ἐπιτυχεῖν· μάχεσθε καὶ πολεμεῖτε. οὐκ ἔχετε διὰ τὸ μὴ αἰτεῖσθαι ὑμᾶς·</span><span class="en">Ye <u>lust</u>, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Henoch 6:2</span><span class="l-en" lang="en">1 Enoch 6:2</span></strong> <span class="gr">καὶ ἐθεάσαντο αὐτὰς οἱ ἄγγελοι υἱοὶ οὐρανοῦ καὶ <strong>ἐπεθύμησαν</strong> αὐτάς , καὶ εἶπαν πρὸς ἀλλήλους· Δεῦτε ἐκλεξώμεθα ἑαυτοῖς γυναῖκας ἀπὸ τῶν ἀνθρώπων , καὶ γεννήσομεν ἑαυτοῖς τέκνα.</span><span class="en">And the messengers, sons of heaven, saw them and <u>desired</u> them. And they said to one another, “Come, let us choose wives for ourselves from among human beings, and we will beget children for ourselves.”</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Henoch 15:4</span><span class="l-en" lang="en">1 Enoch 15:4</span></strong> <span class="gr">καὶ ὑμεῖς ἦτε ἅγιοι καὶ πνεύματα ζῶντα αἰώνια ἐν τῷ αἵματι τῶν γυναικῶν ἐμιάνθητε, καὶ ἐν αἵματι σαρκὸς ἐγεννήσατε καὶ ἐν αἵματι ἀνθρώπων <strong>ἐπεθυμήσατε</strong>. καθὼς καὶ αὐτοὶ ποιοῦσιν σάρκα καὶ αἷμα, οἵτινες ἀποθνήσκουσιν καὶ ἀπόλλυνται.</span><span class="en">And you all were holy and <em>were</em> eternal living spirits. You all defiled yourselves in the blood of women, fathered <em>children</em> in the blood of flesh, and <u>lusted</u> in human blood, just as they too produce flesh and blood, those who die and perish.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Verlangen naar God, Zijn geboden, wijsheid of Zijn dag</span><span class="l-en" lang="en">C. To long for God, his commandments, wisdom or his day</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>verlangen · vurig verlangen · begeren</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>long for · desire · yearn</b></p>
+<ul>
+<li><strong>Ps 118:20</strong> <span class="gr">ἐπεπόθησεν ἡ ψυχή μου τοῦ <strong>ἐπιθυμῆσαι</strong> τὰ κρίματά σου ἐν παντὶ καιρῷ</span><span class="en">My soul has <u>longed</u> exceedingly for thy judgments at all times.</span></li>
+<li><strong>Ps 118:40</strong> <span class="gr">ἰδοὺ <strong>ἐπεθύμησα</strong> τὰς ἐντολάς σου ἐν τῇ δικαιοσύνῃ σου ζῆσόν με</span><span class="en">Behold, I have <u>desired</u> thy commandments: quicken me in thy righteousness.</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 6:11</span><span class="l-en" lang="en">Wis 6:11</span></strong> <span class="gr"><strong>ἐπιθυμήσατε</strong> οὖν τῶν λόγων μου ποθήσατε καὶ παιδευθήσεσθε</span><span class="en">Wherefore set your affection upon my words; <u>desire</u> them, and ye shall be instructed.</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 6:13</span><span class="l-en" lang="en">Wis 6:13</span></strong> <span class="gr">φθάνει τοὺς <strong>ἐπιθυμοῦντας</strong> προγνωσθῆναι</span><span class="en">She preventeth them that <u>desire</u> her, in making herself first known unto them.</span></li>
+<li><strong>Sir 1:26</strong> <span class="gr"><strong>ἐπιθυμήσας</strong> σοφίαν διατήρησον ἐντολάς καὶ κύριος χορηγήσει σοι αὐτήν</span><span class="en">If thou <u>desire</u> wisdom, keep the commandments, and the Lord shall give her unto thee.</span></li>
+<li><strong>Sir 24:19</strong> <span class="gr">προσέλθετε πρός με οἱ <strong>ἐπιθυμοῦντές</strong> μου καὶ ἀπὸ τῶν γενημάτων μου ἐμπλήσθητε</span><span class="en">Come unto me, all ye that be <u>desirous</u> of me, and fill yourselves with my fruits.</span></li>
+<li><strong>Amos 5:18</strong> <span class="gr">οὐαὶ οἱ <strong>ἐπιθυμοῦντες</strong> τὴν ἡμέραν κυρίου ἵνα τί αὕτη ὑμῖν ἡ ἡμέρα τοῦ κυρίου καὶ αὐτή ἐστιν σκότος καὶ οὐ φῶς</span><span class="en">Woe to you that <u>desire</u> the day of the Lord! what is this day of the Lord to you? whereas it is darkness, and not light.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 26:9</span><span class="l-en" lang="en">Isa 26:9</span></strong> <span class="gr">ᾗ <strong>ἐπιθυμεῖ</strong> ἡ ψυχὴ ἡμῶν ἐκ νυκτὸς ὀρθρίζει τὸ πνεῦμά μου πρὸς σέ ὁ θεός διότι φῶς τὰ προστάγματά σου ἐπὶ τῆς γῆς δικαιοσύνην μάθετε οἱ ἐνοικοῦντες ἐπὶ τῆς γῆς</span><span class="en">which our soul <u>longs</u> for: my spirit seeks thee very early in the morning, O God, for thy commandments are a light on the earth: learn righteousness, ye that dwell upon the earth.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 58:2</span><span class="l-en" lang="en">Isa 58:2</span></strong> <span class="gr">ἐμὲ ἡμέραν ἐξ ἡμέρας ζητοῦσιν καὶ γνῶναί μου τὰς ὁδοὺς <strong>ἐπιθυμοῦσιν</strong> ὡς λαὸς δικαιοσύνην πεποιηκὼς καὶ κρίσιν θεοῦ αὐτοῦ μὴ ἐγκαταλελοιπὼς αἰτοῦσίν με νῦν κρίσιν δικαίαν καὶ ἐγγίζειν θεῷ <strong>ἐπιθυμοῦσιν</strong></span><span class="en">They seek me day by day, and <u>desire</u> to know my ways, as a people that had done righteousness, and had not forsaken the judgment of their God: they now ask of me righteous judgment, and <u>desire</u> to draw nigh to God,</span></li>
+<li><strong><span class="l-nl" lang="nl">Mt 13:17</span><span class="l-en" lang="en">Matt 13:17</span></strong> <span class="gr">ἀμὴν γὰρ λέγω ὑμῖν ὅτι πολλοὶ προφῆται καὶ δίκαιοι <strong>ἐπεθύμησαν</strong> ἰδεῖν ἃ βλέπετε καὶ οὐκ εἶδαν, καὶ ἀκοῦσαι ἃ ἀκούετε καὶ οὐκ ἤκουσαν.</span><span class="en">For verily I say unto you, That many prophets and righteous men have <u>desired</u> to see those things which ye see, and have not seen them; and to hear those things which ye hear, and have not heard them. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 17:22</span><span class="l-en" lang="en">Luke 17:22</span></strong> <span class="gr">Εἶπεν δὲ πρὸς τοὺς μαθητάς Ἐλεύσονται ἡμέραι ὅτε <strong>ἐπιθυμήσετε</strong> μίαν τῶν ἡμερῶν τοῦ Υἱοῦ τοῦ ἀνθρώπου ἰδεῖν καὶ οὐκ ὄψεσθε.</span><span class="en">And he said unto the disciples, The days will come, when ye shall <u>desire</u> to see one of the days of the Son of man, and ye shall not see it. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 22:15</span><span class="l-en" lang="en">Luke 22:15</span></strong> <span class="gr">καὶ εἶπεν πρὸς αὐτούς Ἐπιθυμίᾳ <strong>ἐπεθύμησα</strong> τοῦτο τὸ πάσχα φαγεῖν μεθ’ ὑμῶν πρὸ τοῦ με παθεῖν·</span><span class="en">And he said unto them, With desire I have <u>desired</u> to eat this passover with you before I suffer: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Petr 1:12</span><span class="l-en" lang="en">1 Pet 1:12</span></strong> <span class="gr">οἷς ἀπεκαλύφθη ὅτι οὐχ ἑαυτοῖς ὑμῖν δὲ διηκόνουν αὐτά, ἃ νῦν ἀνηγγέλη ὑμῖν διὰ τῶν εὐαγγελισαμένων ὑμᾶς ἐν Πνεύματι Ἁγίῳ ἀποσταλέντι ἀπ’ οὐρανοῦ, εἰς ἃ <strong>ἐπιθυμοῦσιν</strong> ἄγγελοι παρακύψαι.</span><span class="en">Unto whom it was revealed, that not unto themselves, but unto us they did minister the things, which are now reported unto you by them that have preached the gospel unto you with the Holy Ghost sent down from heaven; which things the angels <u>desire</u> to look into. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>ἐπιθυμ-έω, set one's heart upon a thing, long for, covet, desire, c. gen. rei, Hdt. 2.66, A. Ag. 216, etc.: also c. gen. pers. […] c. inf., desire to do, πλῶσαι Hdt. 1.24 […] abs., desire, covet, Th. 6.92 […] Pass., to be desired […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>ἐπιθυμέω, -ῶ (&lt; θυμός), […] to set one's heart upon, desire, lust after, covet: absol., Ja 4:2, Ro 7:7 13:9 (LXX), I Co 10:6 (cf. IV Mac 2:6); seq. κατά (against, in opposition to), Ga 5:17; prop. (as in cl.) c. gen., Ac 20:33, I Ti 3:1; in late Gk. also c. acc (M, Pr., 65), Mt 5:28 (Rec. αὐτῆς; T omits; cf. Ex 20:17, Mi 2:2, Wi 16:3, al.); c. inf., Mt 13:17, Lk 15:16 16:21 17:22, I Pe 1:12, Re 9:6; c. acc et inf., He 6:11; […] ἐπιθυμία ἐπεθύμησα, Lk 22:15. SYN.: ὀρέγω (cf. Field, Notes, 204), θέλω (DCG. i, 453a)</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

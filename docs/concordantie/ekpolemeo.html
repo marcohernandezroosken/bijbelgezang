@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ἐκπολεμέω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>ἐκπολεμέω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 8 · deutero 4</span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ἐκπολεμέω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ἐκπολεμέω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). In 1 Henoch komt ἐκπολεμέω niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ἐκπολεμέω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ἐκπολεμέω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). ἐκπολεμέω does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά, στρατεύομαι) en “gevecht” (μάχη) horen bij andere stammen.</span><span class="l-en" lang="en">Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="polemos.html">πόλεμος</a> · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="polemos.html">πόλεμος</a> · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="polemeo.html">πολεμέω</a> · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2</span><span class="l-en" lang="en"><a href="polemeo.html">πολεμέω</a> · verb · make war, fight · LXX 134 · deutero 62 · NT 7 · Brenton only 2</span></li>
+<li><span class="l-nl" lang="nl"><a href="polemistes.html">πολεμιστής</a> · zelfstandig naamwoord · krijgsman, strijder · LXX 41 · deutero 9</span><span class="l-en" lang="en"><a href="polemistes.html">πολεμιστής</a> · noun · warrior, fighter · LXX 41 · deutero 9</span></li>
+<li><span class="l-nl" lang="nl"><a href="polemios.html">πολέμιος</a> · bijvoeglijk naamwoord · vijandig; vijand · LXX 4 · deutero 37 · alleen Brenton 2</span><span class="l-en" lang="en"><a href="polemios.html">πολέμιος</a> · adjective · hostile; enemy · LXX 4 · deutero 37 · Brenton only 2</span></li>
+<li><span class="l-nl" lang="nl"><a href="polemikos.html">πολεμικός</a> · bijvoeglijk naamwoord · oorlogs-, voor de oorlog · LXX 10 · deutero 5</span><span class="l-en" lang="en"><a href="polemikos.html">πολεμικός</a> · adjective · of war, for war · LXX 10 · deutero 5</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">συμπολεμέω · werkwoord · samen oorlog voeren · LXX 2 (Joz 10:14, Joz 10:42)</span><span class="l-en" lang="en">συμπολεμέω · verb · fight alongside · LXX 2 (Josh 10:14, Josh 10:42)</span></li>
+<li><span class="l-nl" lang="nl">συνεκπολεμέω · werkwoord · mee uitvechten · LXX 2 · deutero 1 (Deut 1:30, Deut 20:4, Wijsh 5:20)</span><span class="l-en" lang="en">συνεκπολεμέω · verb · fight on the side of · LXX 2 · deutero 1 (Deut 1:30, Deut 20:4, Wis 5:20)</span></li>
+<li><span class="l-nl" lang="nl">καταπολεμέω · werkwoord · in de oorlog verslaan, bestrijden · LXX 1 (Joz 10:25)</span><span class="l-en" lang="en">καταπολεμέω · verb · war down, attack · LXX 1 (Josh 10:25)</span></li>
+<li><span class="l-nl" lang="nl">ἀντιπολεμέω · werkwoord · oorlog voeren tegen · LXX 1 (Jes 41:12)</span><span class="l-en" lang="en">ἀντιπολεμέω · verb · make war against · LXX 1 (Isa 41:12)</span></li>
+<li><span class="l-nl" lang="nl">πολεμόω · werkwoord · tot vijand maken · deutero 1 (4 Makk 4:21)</span><span class="l-en" lang="en">πολεμόω · verb · make an enemy of · deutero 1 (4 Macc 4:21)</span></li>
+<li><span class="l-nl" lang="nl">πολεμοτροφέω · werkwoord · de oorlog gaande houden · deutero 3 (2 Makk 10:14, 2 Makk 10:15, 2 Makk 14:6)</span><span class="l-en" lang="en">πολεμοτροφέω · verb · keep up the war · deutero 3 (2 Macc 10:14, 2 Macc 10:15, 2 Macc 14:6)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in deze woordfamilie: πόλεμος, πολεμέω.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in this word family: πόλεμος, πολεμέω.</span></p>
+<h2><span class="l-nl" lang="nl">A. Met oorlog aanvallen of innemen</span><span class="l-en" lang="en">A. To attack or capture by war</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>beoorlogen · aanvallen · innemen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>make war on · attack · capture</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 1:10</span><span class="l-en" lang="en">Exod 1:10</span></strong> <span class="gr">δεῦτε οὖν κατασοφισώμεθα αὐτούς μήποτε πληθυνθῇ καί ἡνίκα ἂν συμβῇ ἡμῖν πόλεμος προστεθήσονται καὶ οὗτοι πρὸς τοὺς ὑπεναντίους καὶ <strong>ἐκπολεμήσαντες</strong> ἡμᾶς ἐξελεύσονται ἐκ τῆς γῆς</span><span class="en">come then, let us deal craftily with them, lest at any time they be increased, and whensoever <u>war</u> shall happen to us, these also shall be added to our enemies, and having prevailed against us in war, they will depart out of the land.</span></li>
+<li><strong>Deut 20:10</strong> <span class="gr">ἐὰν δὲ προσέλθῃς πρὸς πόλιν <strong>ἐκπολεμῆσαι</strong> αὐτήν καὶ ἐκκαλέσῃ αὐτοὺς μετ᾿ εἰρήνης</span><span class="en">And if thou shalt draw nigh to a city to <u>overcome them by war</u>, then call them out peaceably.</span></li>
+<li><strong>Deut 20:19</strong> <span class="gr">ἐὰν δὲ περικαθίσῃς περὶ πόλιν ἡμέρας πλείους <strong>ἐκπολεμῆσαι</strong> αὐτὴν εἰς κατάλημψιν αὐτῆς οὐχὶ ἐξολεθρεύσεις τὰ δένδρα αὐτῆς ἐπιβαλεῖν ἐπ᾿ αὐτὰ σίδηρον ἀλλ᾿ ἢ ἀπ᾿ αὐτοῦ φάγῃ αὐτὸ δὲ οὐκ ἐκκόψεις μὴ ἄνθρωπος τὸ ξύλον τὸ ἐν τῷ ἀγρῷ εἰσελθεῖν ἀπὸ προσώπου σου εἰς τὸν χάρακα</span><span class="en">And if thou shouldest <u>besiege</u> a city many days to prevail against it by war to take it, thou shalt not destroy its trees, by applying an iron tool to them, but thou shalt eat of it, and shalt not cut it down: Is the tree that is in the field a man, to enter before thee into the work of the siege?</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 9:2</span><span class="l-en" lang="en">Josh 9:2</span></strong> <span class="gr">συνήλθοσαν ἐπὶ τὸ αὐτὸ <strong>ἐκπολεμῆσαι</strong> Ἰησοῦν καὶ Ισραηλ ἅμα πάντες</span><span class="en">they came all together at the same time to <u>make war</u> against Joshua and Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 10:4</span><span class="l-en" lang="en">Josh 10:4</span></strong> <span class="gr">δεῦτε ἀνάβητε πρός με καὶ βοηθήσατέ μοι καὶ <strong>ἐκπολεμήσωμεν</strong> Γαβαων αὐτομόλησαν γὰρ πρὸς Ἰησοῦν καὶ πρὸς τοὺς υἱοὺς Ισραηλ</span><span class="en">Come up hither to me, and help me, and let us <u>take</u> Gabaon; for the Gabaonites have gone over to Joshua and to the children of Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 22:12</span><span class="l-en" lang="en">Josh 22:12</span></strong> <span class="gr">καὶ συνηθροίσθησαν πάντες οἱ υἱοὶ Ισραηλ εἰς Σηλω ὥστε ἀναβάντες <strong>ἐκπολεμῆσαι</strong> αὐτούς</span><span class="en">And all the children of Israel gathered together to Selo, so as to go up and <u>fight</u> against them.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 9:52</span><span class="l-en" lang="en">Judg(A) 9:52</span></strong> <span class="gr">καὶ ἦλθεν Αβιμελεχ ἕως τοῦ πύργου καὶ <strong>ἐξεπολέμησαν</strong> αὐτόν καὶ ἤγγισεν Αβιμελεχ ἕως τῆς θύρας τοῦ πύργου ἐμπρῆσαι αὐτὸν ἐν πυρί</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A-text of Judges; Brenton translates the B-text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 10:9</span><span class="l-en" lang="en">Judg(A) 10:9</span></strong> <span class="gr">καὶ διέβησαν οἱ υἱοὶ Αμμων τὸν Ιορδάνην <strong>ἐκπολεμῆσαι</strong> καὶ ἐν τῷ Ιουδα καὶ Βενιαμιν καὶ ἐν τῷ οἴκῳ Εφραιμ καὶ ἐθλίβησαν οἱ υἱοὶ Ισραηλ σφόδρα</span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A-text of Judges; Brenton translates the B-text.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 5:20</span><span class="l-en" lang="en">Jdt 5:20</span></strong> <span class="gr">καὶ νῦν δέσποτα κύριε εἰ μὲν ἔστιν ἀγνόημα ἐν τῷ λαῷ τούτῳ καὶ ἁμαρτάνουσιν εἰς τὸν θεὸν αὐτῶν καὶ ἐπισκεψόμεθα ὅτι ἔστιν ἐν αὐτοῖς σκάνδαλον τοῦτο καὶ ἀναβησόμεθα καὶ <strong>ἐκπολεμήσομεν</strong> αὐτούς</span><span class="en">Now therefore, my lord and governor, if there be any error in this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall <u>overcome</u> them.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 4:28</span><span class="l-en" lang="en">1 Macc 4:28</span></strong> <span class="gr">καὶ ἐν τῷ ἐρχομένῳ ἐνιαυτῷ συνελόχησεν ἀνδρῶν ἐπιλέκτων ἑξήκοντα χιλιάδας καὶ πεντακισχιλίαν ἵππον ὥστε <strong>ἐκπολεμῆσαι</strong> αὐτούς</span><span class="en">In the following year therefore, Lysias gathered together threescore thousand choice men of foot, and five thousand horsemen, that he might <u>subdue</u> them.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 11:20</span><span class="l-en" lang="en">1 Macc 11:20</span></strong> <span class="gr">ἐν ταῖς ἡμέραις ἐκείναις συνήγαγεν Ιωναθαν τοὺς ἐκ τῆς Ιουδαίας τοῦ <strong>ἐκπολεμῆσαι</strong> τὴν ἄκραν τὴν ἐν Ιερουσαλημ καὶ ἐποίησεν ἐπ᾿ αὐτὴν μηχανὰς πολλάς</span><span class="en">At the same time Jonathan gathered together them that were in Judea, to take the tower that was in Jerusalem: and he made many engines of <u>war</u> against it.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 15:31</span><span class="l-en" lang="en">1 Macc 15:31</span></strong> <span class="gr">εἰ δὲ μή δότε ἀντ᾿ αὐτῶν πεντακόσια τάλαντα ἀργυρίου καὶ τῆς καταφθορᾶς ἧς κατεφθάρκατε καὶ τῶν φόρων τῶν πόλεων ἄλλα τάλαντα πεντακόσια εἰ δὲ μή παραγενόμενοι <strong>ἐκπολεμήσομεν</strong> ὑμᾶς</span><span class="en">or else give me for them five hundred talents of silver; and for the harm that ye have done, and the tributes of the cities, other five hundred talents: if not, we will come and <u>fight</u> against you.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. God strijdt voor zijn volk</span><span class="l-en" lang="en">B. God fights for his people</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>strijden voor · oorlog voeren voor · uitvechten</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>fight for · make war for · fight out</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Joz 23:3</span><span class="l-en" lang="en">Josh 23:3</span></strong> <span class="gr">ὑμεῖς δὲ ἑωράκατε ὅσα ἐποίησεν κύριος ὁ θεὸς ὑμῶν πᾶσιν τοῖς ἔθνεσιν τούτοις ἀπὸ προσώπου ὑμῶν ὅτι κύριος ὁ θεὸς ὑμῶν ὁ <strong>ἐκπολεμήσας</strong> ὑμῖν</span><span class="en">And ye have seen all that the Lord our God has done to all these nations before us; for it is the Lord our God who has <u>fought</u> for you.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 23:10</span><span class="l-en" lang="en">Josh 23:10</span></strong> <span class="gr">εἷς ὑμῶν ἐδίωξεν χιλίους ὅτι κύριος ὁ θεὸς ὑμῶν <strong>ἐξεπολέμει</strong> ὑμῖν καθάπερ εἶπεν ὑμῖν</span><span class="en">One of you has chased a thousand, for the Lord our God, he <u>fought</u> for you, as he said to you.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>ἐκπολεμ-έω, provoke to war, ἵν' ἐκπολεμήσειε τοὺς Ἀθηναίους πρὸς τοὺς Λακεδαιμονίους X. HG 5.4.20 (codd. and Harp.), cf. Th. 6.91:— Pass., ἐκπεπολεμῆσθαι πρὸς τὸν ἑαυτοῦ οἶκον Philostr. VA 5.35. II. go to war with, LXX De. 20.10, al.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

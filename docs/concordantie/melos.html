@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>μέλος — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>μέλος</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span>LXX 11 · deutero 16 · NT 34</span><span><span class="l-nl" lang="nl">Jakobos 4: vers 1</span><span class="l-en" lang="en">Jakobos 4: verse 1</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (μέλος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat μέλος weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). In 1 Henoch komt μέλος niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (μέλος in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders μέλος underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). μέλος does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">μέλος is zowel “lichaamsdeel” als “lied, melodie”. μελίζω (in stukken verdelen) hoort bij het eerste, εὐμελής en παμμελής bij het tweede.</span><span class="l-en" lang="en">μέλος is both “limb” and “song, melody”. μελίζω (cut in pieces) belongs to the first, εὐμελής and παμμελής to the second.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="melizo.html">μελίζω</a> · werkwoord · in stukken verdelen · LXX 7</span><span class="l-en" lang="en"><a href="melizo.html">μελίζω</a> · verb · cut in pieces · LXX 7</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">ἐκμελίζω · werkwoord · verlammen, ontwrichten · deutero 3 (4 Makk 10:5, 4 Makk 10:8, 4 Makk 11:10)</span><span class="l-en" lang="en">ἐκμελίζω · verb · disable, dislocate · deutero 3 (4 Macc 10:5, 4 Macc 10:8, 4 Macc 11:10)</span></li>
+<li><span class="l-nl" lang="nl">παμμελής · bijvoeglijk naamwoord · in allerlei liederen · deutero 1 (3 Makk 7:16)</span><span class="l-en" lang="en">παμμελής · adjective · in all kinds of melodies · deutero 1 (3 Macc 7:16)</span></li>
+<li><span class="l-nl" lang="nl">εὐμελής · bijvoeglijk naamwoord · welluidend · deutero 1 (Wijsh 17:17)</span><span class="l-en" lang="en">εὐμελής · adjective · melodious · deutero 1 (Wis 17:17)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a>.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a>.</span></p>
+<h2><span class="l-nl" lang="nl">A. Deel van het lichaam of stuk van een offerdier</span><span class="l-en" lang="en">A. Part of the body or piece of a sacrificial animal</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>lichaamsdeel · lid · stuk</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>limb · member · piece</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Ex 29:17</span><span class="l-en" lang="en">Exod 29:17</span></strong> <span class="gr">καὶ τὸν κριὸν διχοτομήσεις κατὰ <strong>μέλη</strong> καὶ πλυνεῖς τὰ ἐνδόσθια καὶ τοὺς πόδας ὕδατι καὶ ἐπιθήσεις ἐπὶ τὰ διχοτομήματα σὺν τῇ κεφαλῇ</span><span class="en">And thou shalt divide the ram by his several <u>limbs</u>, and thou shalt wash the inward parts and the feet with water, and thou shalt put them on the divided parts with the head.</span></li>
+<li><strong>Lev 1:6</strong> <span class="gr">καὶ ἐκδείραντες τὸ ὁλοκαύτωμα μελιοῦσιν αὐτὸ κατὰ <strong>μέλη</strong></span><span class="en">And having flayed the whole burnt-offering, they shall divide it by its <u>limbs</u>.</span></li>
+<li><strong>Lev 1:12</strong> <span class="gr">καὶ διελοῦσιν αὐτὸ κατὰ <strong>μέλη</strong> καὶ τὴν κεφαλὴν καὶ τὸ στέαρ καὶ ἐπιστοιβάσουσιν αὐτὰ οἱ ἱερεῖς ἐπὶ τὰ ξύλα τὰ ἐπὶ τοῦ πυρὸς τὰ ἐπὶ τοῦ θυσιαστηρίου</span><span class="en">And they shall divide it by its <u>limbs</u>, and its head and its fat, and the priests shall pile them up on the wood which is on the fire, on the altar.</span></li>
+<li><strong>Lev 8:20</strong> <span class="gr">καὶ τὸν κριὸν ἐκρεανόμησεν κατὰ <strong>μέλη</strong> καὶ ἀνήνεγκεν Μωυσῆς τὴν κεφαλὴν καὶ τὰ <strong>μέλη</strong> καὶ τὸ στέαρ</span><span class="en">And he divided the ram by its <u>limbs</u>, and Moses offered the head, and the <u>limbs</u>, and the fat; and he washed the belly and the feet with water.</span><span class="nb l-nl" lang="nl">Bij Brenton 8:19.</span><span class="nb l-en" lang="en">Brenton: 8:19.</span></li>
+<li><strong>Lev 9:13</strong> <span class="gr">καὶ τὸ ὁλοκαύτωμα προσήνεγκαν αὐτῷ κατὰ <strong>μέλη</strong> αὐτὰ καὶ τὴν κεφαλήν καὶ ἐπέθηκεν ἐπὶ τὸ θυσιαστήριον</span><span class="en">And they brought the whole-burnt-offering, according to its <u>pieces</u>; them and the head he put upon the altar.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt 19:29</span><span class="l-en" lang="en">Judg 19:29</span></strong> <span class="gr">καὶ ἔλαβεν τὴν ῥομφαίαν καὶ ἐκράτησεν τὴν παλλακὴν αὐτοῦ καὶ ἐμέλισεν αὐτὴν εἰς δώδεκα <strong>μέλη</strong> καὶ ἀπέστειλεν αὐτὰ ἐν παντὶ ὁρίῳ Ισραηλ</span><span class="en">And he took his sword, and laid hold of his concubine, and divided her into twelve <u>parts</u>, and sent them to every coast of Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 1:16</span><span class="l-en" lang="en">2 Macc 1:16</span></strong> <span class="gr">ἀνοίξαντες τὴν τοῦ φατνώματος κρυπτὴν θύραν βάλλοντες πέτρους συνεκεραύνωσαν τὸν ἡγεμόνα καὶ <strong>μέλη</strong> ποιήσαντες καὶ τὰς κεφαλὰς ἀφελόντες τοῖς ἔξω παρέρριψαν</span><span class="en">and opening a privy door of the roof, they threw stones like thunderbolts, and struck down the captain, hewed them in <u>pieces</u>, smote off their heads, and cast them to those that were without.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 7:7</span><span class="l-en" lang="en">2 Macc 7:7</span></strong> <span class="gr">μεταλλάξαντος δὲ τοῦ πρώτου τὸν τρόπον τοῦτον τὸν δεύτερον ἦγον ἐπὶ τὸν ἐμπαιγμὸν καὶ τὸ τῆς κεφαλῆς δέρμα σὺν ταῖς θριξὶν περισύραντες ἐπηρώτων εἰ φάγεσαι πρὸ τοῦ τιμωρηθῆναι τὸ σῶμα κατὰ <strong>μέλος</strong></span><span class="en">So when the first was dead after this manner, they brought the second to make him a mocking stock: and when they had pulled off the skin of his head with the hair, they asked him, Wilt thou eat, before thou be punished throughout every <u>member</u> of thy body?</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 8:24</span><span class="l-en" lang="en">2 Macc 8:24</span></strong> <span class="gr">γενομένου δὲ αὐτοῖς τοῦ παντοκράτορος συμμάχου κατέσφαξαν τῶν πολεμίων ὑπὲρ τοὺς ἐνακισχιλίους τραυματίας δὲ καὶ τοῖς <strong>μέλεσιν</strong> ἀναπείρους τὸ πλεῖον μέρος τῆς τοῦ Νικάνορος στρατιᾶς ἐποίησαν πάντας δὲ φυγεῖν ἠνάγκασαν</span><span class="en">And by the help of the Almighty they slew above nine thousand of their enemies, and wounded and <u>maimed</u> the most part of Nicanor's host, and so put all to flight;</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 9:7</span><span class="l-en" lang="en">2 Macc 9:7</span></strong> <span class="gr">ὁ δ᾿ οὐδαμῶς τῆς ἀγερωχίας ἔληγεν ἔτι δὲ καὶ τῆς ὑπερηφανίας ἐπεπλήρωτο πῦρ πνέων τοῖς θυμοῖς ἐπὶ τοὺς Ιουδαίους καὶ κελεύων ἐποξύνειν τὴν πορείαν συνέβη δὲ καὶ πεσεῖν αὐτὸν ἀπὸ τοῦ ἅρματος φερομένου ῥοίζῳ καὶ δυσχερεῖ πτώματι περιπεσόντα πάντα τὰ <strong>μέλη</strong> τοῦ σώματος ἀποστρεβλοῦσθαι</span><span class="en">Howbeit he nothing at all ceased from his bragging, but still was filled with pride, breathing out fire in his rage against the Jews, and commanding to haste the journey: but it came to pass that he fell down from his chariot, carried violently; so that having a sore fall, all the <u>members</u> of his body were much pained.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 2:22</span><span class="l-en" lang="en">3 Macc 2:22</span></strong> <span class="gr">ἔνθεν καὶ ἔνθεν κραδάνας αὐτὸν ὡς κάλαμον ὑπὸ ἀνέμου ὥστε κατ᾿ ἐδάφους ἄπρακτον ἔτι καὶ τοῖς <strong>μέλεσιν</strong> παραλελυμένον μηδὲ φωνῆσαι δύνασθαι δικαίᾳ περιπεπληγμένον κρίσει</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 9:14</span><span class="l-en" lang="en">4 Macc 9:14</span></strong> <span class="gr">καὶ κατὰ πᾶν <strong>μέλος</strong> κλώμενος ἐκακηγόρει λέγων</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 9:17</span><span class="l-en" lang="en">4 Macc 9:17</span></strong> <span class="gr">ὁ δὲ εἶπεν οὐχ οὕτως ἰσχυρὸς ὑμῶν ἐστιν ὁ τροχός ὦ μιαροὶ διάκονοι ὥστε μου τὸν λογισμὸν ἄγξαι τέμνετέ μου τὰ <strong>μέλη</strong> καὶ πυροῦτέ μου τὰς σάρκας καὶ στρεβλοῦτε τὰ ἄρθρα</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 10:20</span><span class="l-en" lang="en">4 Macc 10:20</span></strong> <span class="gr">ἡδέως ὑπὲρ τοῦ θεοῦ τὰ τοῦ σώματος <strong>μέλη</strong> ἀκρωτηριαζόμεθα</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong>Job 9:28</strong> <span class="gr">σείομαι πᾶσιν τοῖς <strong>μέλεσιν</strong> οἶδα γὰρ ὅτι οὐκ ἀθῷόν με ἐάσεις</span><span class="en">I quake in all my <u>limbs</u>, for I know that thou wilt not leave me alone as innocent.</span></li>
+<li><strong>Sir 50:12</strong> <span class="gr">ἐν δὲ τῷ δέχεσθαι <strong>μέλη</strong> ἐκ χειρῶν ἱερέων καὶ αὐτὸς ἑστὼς παρ᾿ ἐσχάρᾳ βωμοῦ κυκλόθεν αὐτοῦ στέφανος ἀδελφῶν ὡς βλάστημα κέδρων ἐν τῷ Λιβάνῳ καὶ ἐκύκλωσαν αὐτὸν ὡς στελέχη φοινίκων</span><span class="en">When he took the <u>portions</u> out of the priests' hands, he himself stood by the hearth of the altar, compassed with his brethren round about, as a young cedar in Libanus; and as palm trees compassed they him round about.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 24:6</span><span class="l-en" lang="en">Ezek 24:6</span></strong> <span class="gr">διὰ τοῦτο τάδε λέγει κύριος ὦ πόλις αἱμάτων λέβης ἐν ᾧ ἐστιν ἰὸς ἐν αὐτῷ καὶ ὁ ἰὸς οὐκ ἐξῆλθεν ἐξ αὐτῆς κατὰ <strong>μέλος</strong> αὐτῆς ἐξήνεγκεν οὐκ ἔπεσεν ἐπ᾿ αὐτὴν κλῆρος</span><span class="en">Therefore thus saith the Lord; O bloody city, the caldron in which there is scum, and the scum has not gone out of, she has brought it forth <u>piece by piece</u>, no lot has fallen upon it.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. De lichaamsdelen als werktuig of strijdperk van zonde en gerechtigheid</span><span class="l-en" lang="en">B. The members as instrument or battlefield of sin and righteousness</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>lichaamsdelen · leden · ledematen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>members · limbs · parts of the body</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Mt 5:29</span><span class="l-en" lang="en">Matt 5:29</span></strong> <span class="gr">εἰ δὲ ὁ ὀφθαλμός σου ὁ δεξιὸς σκανδαλίζει σε, ἔξελε αὐτὸν καὶ βάλε ἀπὸ σοῦ· συμφέρει γάρ σοι ἵνα ἀπόληται ἓν τῶν <strong>μελῶν</strong> σου καὶ μὴ ὅλον τὸ σῶμά σου βληθῇ εἰς γέενναν.</span><span class="en">And if thy right eye offend thee, pluck it out, and cast it from thee: for it is profitable for thee that one of thy <u>members</u> should perish, and not that thy whole body should be cast into hell. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Mt 5:30</span><span class="l-en" lang="en">Matt 5:30</span></strong> <span class="gr">καὶ εἰ ἡ δεξιά σου χεὶρ σκανδαλίζει σε, ἔκκοψον αὐτὴν καὶ βάλε ἀπὸ σοῦ· συμφέρει γάρ σοι ἵνα ἀπόληται ἓν τῶν <strong>μελῶν</strong> σου καὶ μὴ ὅλον τὸ σῶμά σου εἰς γέενναν ἀπέλθῃ.</span><span class="en">And if thy right hand offend thee, cut it off, and cast it from thee: for it is profitable for thee that one of thy <u>members</u> should perish, and not that thy whole body should be cast into hell. <em>(KJV)</em></span></li>
+<li><strong>Rom 6:13</strong> <span class="gr">μηδὲ παριστάνετε τὰ <strong>μέλη</strong> ὑμῶν ὅπλα ἀδικίας τῇ ἁμαρτίᾳ, ἀλλὰ παραστήσατε ἑαυτοὺς τῷ Θεῷ ὡσεὶ ἐκ νεκρῶν ζῶντας καὶ τὰ <strong>μέλη</strong> ὑμῶν ὅπλα δικαιοσύνης τῷ Θεῷ,</span><span class="en">Neither yield ye your <u>members</u> as instruments of unrighteousness unto sin: but yield yourselves unto God, as those that are alive from the dead, and your <u>members</u> as instruments of righteousness unto God. <em>(KJV)</em></span></li>
+<li><strong>Rom 6:19</strong> <span class="gr">ἀνθρώπινον λέγω διὰ τὴν ἀσθένειαν τῆς σαρκὸς ὑμῶν. ὥσπερ γὰρ παρεστήσατε τὰ <strong>μέλη</strong> ὑμῶν δοῦλα τῇ ἀκαθαρσίᾳ καὶ τῇ ἀνομίᾳ εἰς τὴν ἀνομίαν, οὕτως νῦν παραστήσατε τὰ <strong>μέλη</strong> ὑμῶν δοῦλα τῇ δικαιοσύνῃ εἰς ἁγιασμόν.</span><span class="en">I speak after the manner of men because of the infirmity of your flesh: for as ye have yielded your <u>members</u> servants to uncleanness and to iniquity unto iniquity; even so now yield your <u>members</u> servants to righteousness unto holiness. <em>(KJV)</em></span></li>
+<li><strong>Rom 7:5</strong> <span class="gr">ὅτε γὰρ ἦμεν ἐν τῇ σαρκί, τὰ παθήματα τῶν ἁμαρτιῶν τὰ διὰ τοῦ νόμου ἐνηργεῖτο ἐν τοῖς <strong>μέλεσιν</strong> ἡμῶν εἰς τὸ καρποφορῆσαι τῷ θανάτῳ·</span><span class="en">For when we were in the flesh, the motions of sins, which were by the law, did work in our <u>members</u> to bring forth fruit unto death. <em>(KJV)</em></span></li>
+<li><strong>Rom 7:23</strong> <span class="gr">βλέπω δὲ ἕτερον νόμον ἐν τοῖς <strong>μέλεσίν</strong> μου ἀντιστρατευόμενον τῷ νόμῳ τοῦ νοός μου καὶ αἰχμαλωτίζοντά με ἐν τῷ νόμῳ τῆς ἁμαρτίας τῷ ὄντι ἐν τοῖς <strong>μέλεσίν</strong> μου.</span><span class="en">But I see another law in my <u>members</u>, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my <u>members</u>. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Kol 3:5</span><span class="l-en" lang="en">Col 3:5</span></strong> <span class="gr">Νεκρώσατε οὖν τὰ <strong>μέλη</strong> τὰ ἐπὶ τῆς γῆς, πορνείαν, ἀκαθαρσίαν, πάθος, ἐπιθυμίαν κακήν, καὶ τὴν πλεονεξίαν ἥτις ἐστὶν εἰδωλολατρεία,</span><span class="en">Mortify therefore your <u>members</u> which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Jak 3:5</span><span class="l-en" lang="en">Jas 3:5</span></strong> <span class="gr">οὕτως καὶ ἡ γλῶσσα μικρὸν <strong>μέλος</strong> ἐστὶν καὶ μεγάλα αὐχεῖ. ἰδοὺ ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει·</span><span class="en">Even so the tongue is a little <u>member</u>, and boasteth great things. Behold, how great a matter a little fire kindleth! <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Jak 3:6</span><span class="l-en" lang="en">Jas 3:6</span></strong> <span class="gr">καὶ ἡ γλῶσσα πῦρ, ὁ κόσμος τῆς ἀδικίας, ἡ γλῶσσα καθίσταται ἐν τοῖς <strong>μέλεσιν</strong> ἡμῶν, ἡ σπιλοῦσα ὅλον τὸ σῶμα καὶ φλογίζουσα τὸν τροχὸν τῆς γενέσεως καὶ φλογιζομένη ὑπὸ τῆς γεέννης.</span><span class="en">And the tongue is a fire, a world of iniquity: so is the tongue among our <u>members</u>, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Jak 4:1</span><span class="l-en" lang="en">Jas 4:1</span></strong> <span class="gr">Πόθεν πόλεμοι καὶ πόθεν μάχαι ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς <strong>μέλεσιν</strong> ὑμῶν;</span><span class="en">From whence come wars and fightings among you? come they not hence, even of your lusts that war in your <u>members</u>? <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Leden van het lichaam van de Gezalfde</span><span class="l-en" lang="en">C. Members of the body of the Anointed</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>lid · leden · lichaamsdelen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>member · members · limbs</b></p>
+<ul>
+<li><strong>Rom 12:4</strong> <span class="gr">καθάπερ γὰρ ἐν ἑνὶ σώματι πολλὰ <strong>μέλη</strong> ἔχομεν, τὰ δὲ <strong>μέλη</strong> πάντα οὐ τὴν αὐτὴν ἔχει πρᾶξιν,</span><span class="en">For as we have many <u>members</u> in one body, and all <u>members</u> have not the same office: <em>(KJV)</em></span></li>
+<li><strong>Rom 12:5</strong> <span class="gr">οὕτως οἱ πολλοὶ ἓν σῶμά ἐσμεν ἐν Χριστῷ, τὸ δὲ καθ’ εἷς ἀλλήλων <strong>μέλη</strong>.</span><span class="en">So we, being many, are one body in Christ, and every one <u>members</u> one of another. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 6:15</span><span class="l-en" lang="en">1 Cor 6:15</span></strong> <span class="gr">οὐκ οἴδατε ὅτι τὰ σώματα ὑμῶν <strong>μέλη</strong> Χριστοῦ ἐστιν; ἄρας οὖν τὰ <strong>μέλη</strong> τοῦ Χριστοῦ ποιήσω πόρνης <strong>μέλη;</strong> μὴ γένοιτο.</span><span class="en">Know ye not that your bodies are the <u>members</u> of Christ? shall I then take the <u>members</u> of Christ, and make them the <u>members</u> of an harlot? God forbid. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:12</span><span class="l-en" lang="en">1 Cor 12:12</span></strong> <span class="gr">Καθάπερ γὰρ τὸ σῶμα ἕν ἐστιν καὶ <strong>μέλη</strong> πολλὰ ἔχει, πάντα δὲ τὰ <strong>μέλη</strong> τοῦ σώματος πολλὰ ὄντα ἕν ἐστιν σῶμα, οὕτως καὶ ὁ Χριστός·</span><span class="en">For as the body is one, and hath many <u>members</u>, and all the <u>members</u> of that one body, being many, are one body: so also is Christ. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:14</span><span class="l-en" lang="en">1 Cor 12:14</span></strong> <span class="gr">καὶ γὰρ τὸ σῶμα οὐκ ἔστιν ἓν <strong>μέλος</strong> ἀλλὰ πολλά.</span><span class="en">For the body is not one <u>member</u>, but many. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:18</span><span class="l-en" lang="en">1 Cor 12:18</span></strong> <span class="gr">νῦν δὲ ὁ Θεὸς ἔθετο τὰ <strong>μέλη</strong>, ἓν ἕκαστον αὐτῶν ἐν τῷ σώματι καθὼς ἠθέλησεν.</span><span class="en">But now hath God set the <u>members</u> every one of them in the body, as it hath pleased him. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:19</span><span class="l-en" lang="en">1 Cor 12:19</span></strong> <span class="gr">εἰ δὲ ἦν τὰ πάντα ἓν <strong>μέλος</strong>, ποῦ τὸ σῶμα;</span><span class="en">And if they were all one <u>member</u>, where were the body? <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:20</span><span class="l-en" lang="en">1 Cor 12:20</span></strong> <span class="gr">νῦν δὲ πολλὰ μὲν <strong>μέλη</strong>, ἓν δὲ σῶμα.</span><span class="en">But now are they many <u>members</u>, yet but one body. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:22</span><span class="l-en" lang="en">1 Cor 12:22</span></strong> <span class="gr">ἀλλὰ πολλῷ μᾶλλον τὰ δοκοῦντα <strong>μέλη</strong> τοῦ σώματος ἀσθενέστερα ὑπάρχειν ἀναγκαῖά ἐστιν,</span><span class="en">Nay, much more those <u>members</u> of the body, which seem to be more feeble, are necessary: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:25</span><span class="l-en" lang="en">1 Cor 12:25</span></strong> <span class="gr">ἵνα μὴ ᾖ σχίσμα ἐν τῷ σώματι, ἀλλὰ τὸ αὐτὸ ὑπὲρ ἀλλήλων μεριμνῶσιν τὰ <strong>μέλη</strong>.</span><span class="en">That there should be no schism in the body; but that the <u>members</u> should have the same care one for another. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:26</span><span class="l-en" lang="en">1 Cor 12:26</span></strong> <span class="gr">καὶ εἴτε πάσχει ἓν <strong>μέλος</strong>, συνπάσχει πάντα τὰ <strong>μέλη·</strong> εἴτε δοξάζεται <strong>μέλος</strong>, συνχαίρει πάντα τὰ <strong>μέλη</strong>.</span><span class="en">And whether one <u>member</u> suffer, all the <u>members</u> suffer with it; or one <u>member</u> be honoured, all the <u>members</u> rejoice with it. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:27</span><span class="l-en" lang="en">1 Cor 12:27</span></strong> <span class="gr">ὑμεῖς δέ ἐστε σῶμα Χριστοῦ καὶ <strong>μέλη</strong> ἐκ μέρους.</span><span class="en">Now ye are the body of Christ, and <u>members</u> in particular. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Ef 4:25</span><span class="l-en" lang="en">Eph 4:25</span></strong> <span class="gr">Διὸ ἀποθέμενοι τὸ ψεῦδος λαλεῖτε ἀλήθειαν ἕκαστος μετὰ τοῦ πλησίον αὐτοῦ, ὅτι ἐσμὲν ἀλλήλων <strong>μέλη</strong>.</span><span class="en">Wherefore putting away lying, speak every man truth with his neighbour: for we are <u>members</u> one of another. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Ef 5:30</span><span class="l-en" lang="en">Eph 5:30</span></strong> <span class="gr">ὅτι <strong>μέλη</strong> ἐσμὲν τοῦ σώματος αὐτοῦ.</span><span class="en">For we are <u>members</u> of his body, of his flesh, and of his bones. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Lied, melodie (ander gebruik van hetzelfde woord)</span><span class="l-en" lang="en">D. Song, melody (another use of the same word)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>lied · melodie · wijs</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>song · melody · tune</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">3 Makk 5:25</span><span class="l-en" lang="en">3 Macc 5:25</span></strong> <span class="gr">οἱ δὲ Ιουδαῖοι κατὰ τὸν ἀμερῆ ψυχουλκούμενοι χρόνον πολύδακρυν ἱκετείαν ἐν <strong>μέλεσιν</strong> γοεροῖς τείνοντες τὰς χεῖρας εἰς τὸν οὐρανὸν ἐδέοντο τοῦ μεγίστου θεοῦ πάλιν αὐτοῖς βοηθῆσαι συντόμως</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 6:32</span><span class="l-en" lang="en">3 Macc 6:32</span></strong> <span class="gr">καταλήξαντες δὲ θρήνων πανόδυρτον <strong>μέλος</strong> ἀνέλαβον ᾠδὴν πάτριον τὸν σωτῆρα καὶ τερατοποιὸν αἰνοῦντες θεόν οἰμωγήν τε πᾶσαν καὶ κωκυτὸν ἀπωσάμενοι χοροὺς συνίσταντο εὐφροσύνης εἰρηνικῆς σημεῖον</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong>Sir 32:6</strong> <span class="gr">ἐν κατασκευάσματι χρυσῷ σφραγὶς σμαράγδου <strong>μέλος</strong> μουσικῶν ἐφ᾿ ἡδεῖ οἴνῳ</span><span class="en">As a signet of an emerald set in a work of gold, so is the <u>melody</u> of music with pleasant wine.</span><span class="nb l-nl" lang="nl">Bij Brenton 35:6.</span><span class="nb l-en" lang="en">Brenton: 35:6.</span></li>
+<li><strong>Sir 40:21</strong> <span class="gr">αὐλὸς καὶ ψαλτήριον ἡδύνουσιν <strong>μέλη</strong> καὶ ὑπὲρ ἀμφότερα γλῶσσα ἡδεῖα</span><span class="en">The pipe and the psaltery make sweet <u>melody</u>: but a pleasant tongue is above them both.</span><span class="nb l-nl" lang="nl">Brentons Griekse tekst leest hier μέλι.</span><span class="nb l-en" lang="en">Brenton's Greek text reads μέλι here.</span></li>
+<li><strong>Sir 44:5</strong> <span class="gr">ἐκζητοῦντες <strong>μέλη</strong> μουσικῶν καὶ διηγούμενοι ἔπη ἐν γραφῇ</span><span class="en">such as found out musical <u>tunes</u>, and recited verses in writing:</span></li>
+<li><strong>Sir 47:9</strong> <span class="gr">καὶ ἔστησεν ψαλτῳδοὺς κατέναντι τοῦ θυσιαστηρίου καὶ ἐξ ἠχοῦς αὐτῶν γλυκαίνειν <strong>μέλη</strong></span><span class="en">He set singers also before the altar, that by their voices they might make sweet <u>melody</u>, and daily sing praises in their songs.</span></li>
+<li><strong>Sir 50:18</strong> <span class="gr">καὶ ᾔνεσαν οἱ ψαλτῳδοὶ ἐν φωναῖς αὐτῶν ἐν πλείστῳ ἤχῳ ἐγλυκάνθη <strong>μέλος</strong></span><span class="en">The singers also sang praises with their voices, with great variety of sounds was there made sweet <u>melody</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">Micha 2:4</span><span class="l-en" lang="en">Mic 2:4</span></strong> <span class="gr">ἐν τῇ ἡμέρᾳ ἐκείνῃ λημφθήσεται ἐφ᾿ ὑμᾶς παραβολή καὶ θρηνηθήσεται θρῆνος ἐν <strong>μέλει</strong> λέγων ταλαιπωρίᾳ ἐταλαιπωρήσαμεν μερὶς λαοῦ μου κατεμετρήθη ἐν σχοινίῳ καὶ οὐκ ἦν ὁ κωλύσων αὐτὸν τοῦ ἀποστρέψαι οἱ ἀγροὶ ἡμῶν διεμερίσθησαν</span><span class="en">In that day shall a parable be taken up against you, and a <u>plaintive</u> lamentation shall be uttered, saying, We are thoroughly miserable: the portion of my people has been measured out with a line, and there was none to hinder him so as to turn him back; your fields have been divided.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 2:10</span><span class="l-en" lang="en">Ezek 2:10</span></strong> <span class="gr">καὶ ἀνείλησεν αὐτὴν ἐνώπιον ἐμοῦ καὶ ἐν αὐτῇ γεγραμμένα ἦν τὰ ὄπισθεν καὶ τὰ ἔμπροσθεν καὶ ἐγέγραπτο εἰς αὐτὴν θρῆνος καὶ <strong>μέλος</strong> καὶ οὐαί</span><span class="en">And he unrolled it before me: and in it the front and the back were written upon: and there was written in it Lamentation, and mournful <u>song</u>, and woe.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>μέλος, εος, τό, limb, in early writers always in pl., Il. 7.131, Pi. N. 1.47, etc. […] τὰ τοῦ σώματος μέλη καὶ μέρη Pl. Lg. 795e; μέλη ποιεῖν dismember, LXX 2 Ma. 1.16 […] 2. metaph., ἐσμὲν . . ἀλλήλων μέλη Ep.Rom. 12.5, cf. 1 Ep.Cor. 6.15 […] B. esp. musical member, phrase: hence, song, strain […] μέλη, τά, lyric poetry, choral songs […] 2. music to which a song is set, tune, Arist. Po. 1450a14 […] 3. melody of an instrument […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>μέλος, -ους, τό, […] a member, limb of the body: I Co 12:14, 19, 26, Eph 4:16 (WH, mg.), Ja 3:5; pl. (as always in cl.), τὰ μ.: Mt 5:29, 30, Ro 6:13, 19 7:5, 23 12:4, I Co 12:12 ff. Col 3:5, Ja 3:6 4:1. Metaph., πόρνης, I Co 6:15; of Christians, μ. ἀλλήλων, Ro 12:5, Eph 4:25; Χριστοῦ, I Co 6:15; σώματος Χριστοῦ, I Co 12:27, Eph 5:30.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

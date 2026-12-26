@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ζηλόω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>ζηλόω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 32 · deutero 15 · NT 11</span><span><span class="l-nl" lang="nl">Jakobos 4: vers 2</span><span class="l-en" lang="en">Jakobos 4: verse 2</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (ζηλόω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat ζηλόω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). In 1 Henoch komt ζηλόω niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (ζηλόω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders ζηλόω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). ζηλόω does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: ζῆλος, dat zowel “ijver” als “jaloezie” kan zijn; het werkwoord heeft dezelfde twee kanten.</span><span class="l-en" lang="en">Base word: ζῆλος, which can be both “zeal” and “jealousy”; the verb has the same two sides.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="zelos.html">ζῆλος</a> · zelfstandig naamwoord · ijver, jaloezie · LXX 29 · deutero 10 · NT 16</span><span class="l-en" lang="en"><a href="zelos.html">ζῆλος</a> · noun · zeal, jealousy · LXX 29 · deutero 10 · NT 16</span></li>
+<li><span class="l-nl" lang="nl"><a href="zelotes.html">ζηλωτής</a> · zelfstandig naamwoord · ijveraar; jaloers · LXX 6 · NT 8</span><span class="l-en" lang="en"><a href="zelotes.html">ζηλωτής</a> · noun · zealot; jealous · LXX 6 · NT 8</span></li>
+<li><span class="l-nl" lang="nl"><a href="parazeloo.html">παραζηλόω</a> · werkwoord · tot jaloersheid wekken · LXX 7 · deutero 1 · NT 4</span><span class="l-en" lang="en"><a href="parazeloo.html">παραζηλόω</a> · verb · provoke to jealousy · LXX 7 · deutero 1 · NT 4</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">ζηλεύω · werkwoord · ijverig zijn · NT 1 (Op 3:19)</span><span class="l-en" lang="en">ζηλεύω · verb · be zealous · NT 1 (Rev 3:19)</span></li>
+<li><span class="l-nl" lang="nl">ζηλωτός · bijvoeglijk naamwoord · benijdenswaardig; naijverig · LXX 2 · deutero 2 (Gen 49:22, Ex 34:14, 2 Makk 4:2, 4 Makk 18:12)</span><span class="l-en" lang="en">ζηλωτός · adjective · enviable; jealous · LXX 2 · deutero 2 (Gen 49:22, Exod 34:14, 2 Macc 4:2, 4 Macc 18:12)</span></li>
+<li><span class="l-nl" lang="nl">ζήλωσις · zelfstandig naamwoord · jaloezie, naijver · LXX 3 · deutero 1 (Num 5:14, Num 5:30, Wijsh 1:10)</span><span class="l-en" lang="en">ζήλωσις · noun · jealousy · LXX 3 · deutero 1 (Num 5:14, Num 5:30, Wis 1:10)</span></li>
+<li><span class="l-nl" lang="nl">ζηλοτυπία · zelfstandig naamwoord · jaloezie (in het huwelijk) · LXX 4 (Num 5:15, Num 5:18, Num 5:25, Num 5:29)</span><span class="l-en" lang="en">ζηλοτυπία · noun · jealousy (in marriage) · LXX 4 (Num 5:15, Num 5:18, Num 5:25, Num 5:29)</span></li>
+<li><span class="l-nl" lang="nl">ἀντίζηλος · bijvoeglijk naamwoord · mededingend; medeminnares · LXX 1 · deutero 2 (Lev 18:18, Sir 26:6, Sir 37:11)</span><span class="l-en" lang="en">ἀντίζηλος · adjective · rival; rival wife · LXX 1 · deutero 2 (Lev 18:18, Sir 26:6, Sir 37:11)</span></li>
+<li><span class="l-nl" lang="nl">ὁμοζηλία · zelfstandig naamwoord · gelijke ijver · deutero 1 (4 Makk 13:25)</span><span class="l-en" lang="en">ὁμοζηλία · noun · shared zeal · deutero 1 (4 Macc 13:25)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a>.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a>.</span></p>
+<h2><span class="l-nl" lang="nl">A. Jaloers of afgunstig zijn</span><span class="l-en" lang="en">A. To be jealous or envious</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>jaloers zijn · benijden · afgunstig zijn</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>be jealous · envy · be envious</b></p>
+<ul>
+<li><strong>Gen 26:14</strong> <span class="gr">ἐγένετο δὲ αὐτῷ κτήνη προβάτων καὶ κτήνη βοῶν καὶ γεώργια πολλά <strong>ἐζήλωσαν</strong> δὲ αὐτὸν οἱ Φυλιστιιμ</span><span class="en">And he had cattle of sheep, and cattle of oxen, and many tilled lands, and the Phylistines <u>envied</u> him.</span></li>
+<li><strong>Gen 30:1</strong> <span class="gr">ἰδοῦσα δὲ Ραχηλ ὅτι οὐ τέτοκεν τῷ Ιακωβ καὶ <strong>ἐζήλωσεν</strong> Ραχηλ τὴν ἀδελφὴν αὐτῆς καὶ εἶπεν τῷ Ιακωβ δός μοι τέκνα εἰ δὲ μή τελευτήσω ἐγώ</span><span class="en">And Rachel having perceived that she bore Jacob no children, was <u>jealous</u> of her sister; and said to Jacob, Give me children; and if not, I shall die.</span></li>
+<li><strong>Gen 37:11</strong> <span class="gr"><strong>ἐζήλωσαν</strong> δὲ αὐτὸν οἱ ἀδελφοὶ αὐτοῦ ὁ δὲ πατὴρ αὐτοῦ διετήρησεν τὸ ῥῆμα</span><span class="en">And his brethren <u>envied</u> him; but his father observed the saying.</span></li>
+<li><strong>Num 5:14</strong> <span class="gr">καὶ ἐπέλθῃ αὐτῷ πνεῦμα ζηλώσεως καὶ <strong>ζηλώσῃ</strong> τὴν γυναῖκα αὐτοῦ αὐτὴ δὲ μεμίανται ἢ ἐπέλθῃ αὐτῷ πνεῦμα ζηλώσεως καὶ <strong>ζηλώσῃ</strong> τὴν γυναῖκα αὐτοῦ αὐτὴ δὲ μὴ ᾖ μεμιαμμένη</span><span class="en">and there should come upon him a spirit of jealousy, and he should be <u>jealous</u> of his wife, and she be defiled; or there should come upon him a spirit of jealousy, and he should be <u>jealous</u> of his wife, and she should not be defiled;</span></li>
+<li><strong>Num 5:30</strong> <span class="gr">ἢ ἄνθρωπος ᾧ ἐὰν ἐπέλθῃ ἐπ᾿ αὐτὸν πνεῦμα ζηλώσεως καὶ <strong>ζηλώσῃ</strong> τὴν γυναῖκα αὐτοῦ καὶ στήσει τὴν γυναῖκα αὐτοῦ ἔναντι κυρίου καὶ ποιήσει αὐτῇ ὁ ἱερεὺς πάντα τὸν νόμον τοῦτον</span><span class="en">or in the case of a man on whomsoever the spirit of jealousy should come, and he should be <u>jealous</u> of his wife, and he should place his wife before the Lord, and the priest shall execute towards her all this law.</span></li>
+<li><strong>Ps 36:1</strong> <span class="gr">τοῦ Δαυιδ μὴ παραζήλου ἐν πονηρευομένοις μηδὲ <strong>ζήλου</strong> τοὺς ποιοῦντας τὴν ἀνομίαν</span><span class="en">A Psalm of David. Fret not thyself because of evil-doers, neither be <u>envious</u> of them that do iniquity.</span></li>
+<li><strong>Ps 72:3</strong> <span class="gr">ὅτι <strong>ἐζήλωσα</strong> ἐπὶ τοῖς ἀνόμοις εἰρήνην ἁμαρτωλῶν θεωρῶν</span><span class="en">For I was <u>jealous</u> of the transgressors, beholding the tranquillity of sinners.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 3:31</span><span class="l-en" lang="en">Prov 3:31</span></strong> <span class="gr">μὴ κτήσῃ κακῶν ἀνδρῶν ὀνείδη μηδὲ <strong>ζηλώσῃς</strong> τὰς ὁδοὺς αὐτῶν</span><span class="en">Procure not the reproaches of bad men, neither do thou <u>covet</u> their ways.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 4:14</span><span class="l-en" lang="en">Prov 4:14</span></strong> <span class="gr">ὁδοὺς ἀσεβῶν μὴ ἐπέλθῃς μηδὲ <strong>ζηλώσῃς</strong> ὁδοὺς παρανόμων</span><span class="en">Go not in the ways of the ungodly, neither <u>covet</u> the ways of transgressors.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 23:17</span><span class="l-en" lang="en">Prov 23:17</span></strong> <span class="gr">μὴ <strong>ζηλούτω</strong> ἡ καρδία σου ἁμαρτωλούς ἀλλὰ ἐν φόβῳ κυρίου ἴσθι ὅλην τὴν ἡμέραν</span><span class="en">Let not thine heart <u>envy</u> sinners: but be thou in the fear of the Lord all the day.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 24:1</span><span class="l-en" lang="en">Prov 24:1</span></strong> <span class="gr">υἱέ μὴ <strong>ζηλώσῃς</strong> κακοὺς ἄνδρας μηδὲ ἐπιθυμήσῃς εἶναι μετ᾿ αὐτῶν</span><span class="en">My son, <u>envy</u> not bad men, nor desire to be with them.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 24:19</span><span class="l-en" lang="en">Prov 24:19</span></strong> <span class="gr">μὴ χαῖρε ἐπὶ κακοποιοῖς μηδὲ <strong>ζήλου</strong> ἁμαρτωλούς</span><span class="en">Rejoice not in evil-doers, neither be <u>envious</u> of sinners.</span></li>
+<li><strong>Sir 9:1</strong> <span class="gr">μὴ <strong>ζήλου</strong> γυναῖκα τοῦ κόλπου σου μηδὲ διδάξῃς ἐπὶ σεαυτὸν παιδείαν πονηράν</span><span class="en">Be not <u>jealous</u> over the wife of thy bosom, and teach her not an evil lesson against thyself.</span></li>
+<li><strong>Sir 9:11</strong> <span class="gr">μὴ <strong>ζηλώσῃς</strong> δόξαν ἁμαρτωλοῦ οὐ γὰρ οἶδας τί ἔσται ἡ καταστροφὴ αὐτοῦ</span><span class="en"><u>Envy</u> not the glory of a sinner: for thou knowest not what shall be his end.</span></li>
+<li><strong>Sir 37:10</strong> <span class="gr">μὴ βουλεύου μετὰ τοῦ ὑποβλεπομένου σε καὶ ἀπὸ τῶν <strong>ζηλούντων</strong> σε κρύψον βουλήν</span><span class="en">Consult not with one that suspecteth thee: and hide thy counsel from such as <u>envy</u> thee.</span></li>
+<li><strong>Sir 45:18</strong> <span class="gr">ἐπισυνέστησαν αὐτῷ ἀλλότριοι καὶ <strong>ἐζήλωσαν</strong> αὐτὸν ἐν τῇ ἐρήμῳ ἄνδρες οἱ περὶ Δαθαν καὶ Αβιρων καὶ ἡ συναγωγὴ Κορε ἐν θυμῷ καὶ ὀργῇ</span><span class="en">Strangers conspired together against him, and <u>maligned</u> him in the wilderness, even the men that were of Dathan's and Abiron's side, and the congregation of Core, with fury and wrath.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 11:13</span><span class="l-en" lang="en">Isa 11:13</span></strong> <span class="gr">καὶ ἀφαιρεθήσεται ὁ ζῆλος Εφραιμ καὶ οἱ ἐχθροὶ Ιουδα ἀπολοῦνται Εφραιμ οὐ <strong>ζηλώσει</strong> Ιουδαν καὶ Ιουδας οὐ θλίψει Εφραιμ</span><span class="en">And the envy of Ephraim shall be taken away, and the enemies of Juda shall perish: Ephraim shall not <u>envy</u> Juda, and Juda shall not afflict Ephraim.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 31:9</span><span class="l-en" lang="en">Ezek 31:9</span></strong> <span class="gr">διὰ τὸ πλῆθος τῶν κλάδων αὐτοῦ καὶ <strong>ἐζήλωσεν</strong> αὐτὸν τὰ ξύλα τοῦ παραδείσου τῆς τρυφῆς τοῦ θεοῦ</span><span class="en">because of the multitude of his branches: and the trees of God's paradise of delight <u>envied</u> him.</span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 7:9</span><span class="l-en" lang="en">Acts 7:9</span></strong> <span class="gr">Καὶ οἱ πατριάρχαι <strong>ζηλώσαντες</strong> τὸν Ἰωσὴφ ἀπέδοντο εἰς Αἴγυπτον· καὶ ἦν ὁ Θεὸς μετ’ αὐτοῦ,</span><span class="en">And the patriarchs, moved with <u>envy</u>, sold Joseph into Egypt: but God was with him, <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 17:5</span><span class="l-en" lang="en">Acts 17:5</span></strong> <span class="gr"><strong>Ζηλώσαντες</strong> δὲ οἱ Ἰουδαῖοι καὶ προσλαβόμενοι τῶν ἀγοραίων ἄνδρας τινὰς πονηροὺς καὶ ὀχλοποιήσαντες ἐθορύβουν τὴν πόλιν, καὶ ἐπιστάντες τῇ οἰκίᾳ Ἰάσονος ἐζήτουν αὐτοὺς προαγαγεῖν εἰς τὸν δῆμον·</span><span class="en">But the Jews which believed not, moved with <u>envy</u>, took unto them certain lewd fellows of the baser sort, and gathered a company, and set all the city on an uproar, and assaulted the house of Jason, and sought to bring them out to the people. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 13:4</span><span class="l-en" lang="en">1 Cor 13:4</span></strong> <span class="gr">Ἡ ἀγάπη μακροθυμεῖ, χρηστεύεται ἡ ἀγάπη, οὐ <strong>ζηλοῖ</strong>, ἡ ἀγάπη οὐ περπερεύεται, οὐ φυσιοῦται,</span><span class="en">Charity suffereth long, and is kind; charity <u>envieth</u> not; charity vaunteth not itself, is not puffed up, <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Jak 4:2</span><span class="l-en" lang="en">Jas 4:2</span></strong> <span class="gr">ἐπιθυμεῖτε, καὶ οὐκ ἔχετε· φονεύετε καὶ <strong>ζηλοῦτε</strong>, καὶ οὐ δύνασθε ἐπιτυχεῖν· μάχεσθε καὶ πολεμεῖτε. οὐκ ἔχετε διὰ τὸ μὴ αἰτεῖσθαι ὑμᾶς·</span><span class="en">Ye lust, and have not: ye kill, and <u>desire to have</u>, and cannot obtain: ye fight and war, yet ye have not, because ye ask not. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. IJveren voor God, de wet of het volk</span><span class="l-en" lang="en">B. To be zealous for God, the law or the people</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>ijveren · ijverig zijn · zich inzetten</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>be zealous · show zeal · be jealous for</b></p>
+<ul>
+<li><strong>Num 11:29</strong> <span class="gr">καὶ εἶπεν αὐτῷ Μωυσῆς μὴ <strong>ζηλοῖς</strong> σύ μοι καὶ τίς δῴη πάντα τὸν λαὸν κυρίου προφήτας ὅταν δῷ κύριος τὸ πνεῦμα αὐτοῦ ἐπ᾿ αὐτούς</span><span class="en">And Moses said to him, Art thou <u>jealous</u> on my account? and would that all the Lord's people were prophets; whenever the Lord shall put his spirit upon them.</span></li>
+<li><strong>Num 25:11</strong> <span class="gr">Φινεες υἱὸς Ελεαζαρ υἱοῦ Ααρων τοῦ ἱερέως κατέπαυσεν τὸν θυμόν μου ἀπὸ υἱῶν Ισραηλ ἐν τῷ <strong>ζηλῶσαί</strong> μου τὸν ζῆλον ἐν αὐτοῖς καὶ οὐκ ἐξανήλωσα τοὺς υἱοὺς Ισραηλ ἐν τῷ ζήλῳ μου</span><span class="en">Phinees the son of Eleazar the son of Aaron the priest has caused my wrath to cease from the children of Israel, when I was exceedingly <u>jealous</u> among them, and I did not consume the children of Israel in my jealousy.</span></li>
+<li><strong>Num 25:13</strong> <span class="gr">καὶ ἔσται αὐτῷ καὶ τῷ σπέρματι αὐτοῦ μετ᾿ αὐτὸν διαθήκη ἱερατείας αἰωνία ἀνθ᾿ ὧν <strong>ἐζήλωσεν</strong> τῷ θεῷ αὐτοῦ καὶ ἐξιλάσατο περὶ τῶν υἱῶν Ισραηλ</span><span class="en">and he and his seed after him shall have a perpetual covenant of priesthood, because he was <u>zealous</u> for his God, and made atonement for the children of Israel.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Koninkr 21:2</span><span class="l-en" lang="en">2 Kgdms 21:2</span></strong> <span class="gr">καὶ ἐκάλεσεν ὁ βασιλεὺς Δαυιδ τοὺς Γαβαωνίτας καὶ εἶπεν πρὸς αὐτούς καὶ οἱ Γαβαωνῖται οὐχ υἱοὶ Ισραηλ εἰσίν ὅτι ἀλλ᾿ ἢ ἐκ τοῦ λείμματος τοῦ Αμορραίου καὶ οἱ υἱοὶ Ισραηλ ὤμοσαν αὐτοῖς καὶ ἐζήτησεν Σαουλ πατάξαι αὐτοὺς ἐν τῷ <strong>ζηλῶσαι</strong> αὐτὸν τοὺς υἱοὺς Ισραηλ καὶ Ιουδα</span><span class="en">And king David called the Gabaonites, and said to them;—(now the Gabaonites are not the children of Israel, but are of the remnant of the Amorite, and the children of Israel had sworn to them: but Saul sought to smite them in his <u>zeal</u> for the children of Israel and Juda.)</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Koninkr 19:10</span><span class="l-en" lang="en">3 Kgdms 19:10</span></strong> <span class="gr">καὶ εἶπεν Ηλιου ζηλῶν <strong>ἐζήλωκα</strong> τῷ κυρίῳ παντοκράτορι ὅτι ἐγκατέλιπόν σε οἱ υἱοὶ Ισραηλ τὰ θυσιαστήριά σου κατέσκαψαν καὶ τοὺς προφήτας σου ἀπέκτειναν ἐν ῥομφαίᾳ καὶ ὑπολέλειμμαι ἐγὼ μονώτατος καὶ ζητοῦσι τὴν ψυχήν μου λαβεῖν αὐτήν</span><span class="en">And Eliu said, I have been very <u>jealous</u> for the Lord Almighty, because the children of Israel have forsaken thee: they have digged down thine altars, and have slain thy prophets with the sword; and I only am left alone, and they seek my life to take it.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Koninkr 19:14</span><span class="l-en" lang="en">3 Kgdms 19:14</span></strong> <span class="gr">καὶ εἶπεν Ηλιου <strong>ζηλῶν</strong> <strong>ἐζήλωκα</strong> τῷ κυρίῳ παντοκράτορι ὅτι ἐγκατέλιπον τὴν διαθήκην σου οἱ υἱοὶ Ισραηλ τὰ θυσιαστήριά σου καθεῖλαν καὶ τοὺς προφήτας σου ἀπέκτειναν ἐν ῥομφαίᾳ καὶ ὑπολέλειμμαι ἐγὼ μονώτατος καὶ ζητοῦσι τὴν ψυχήν μου λαβεῖν αὐτήν</span><span class="en">And Eliu said, I have been very <u>jealous</u> for the Lord Almighty; for the children of Israel have forsaken thy covenant, and they have overthrown thine altars, and have slain thy prophets with the sword! and I am left entirely alone, and they seek my life to take it.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Koninkr 10:16</span><span class="l-en" lang="en">4 Kgdms 10:16</span></strong> <span class="gr">καὶ εἶπεν πρὸς αὐτόν δεῦρο μετ᾿ ἐμοῦ καὶ ἰδὲ ἐν τῷ <strong>ζηλῶσαί</strong> με τῷ κυρίῳ Σαβαωθ καὶ ἐπεκάθισεν αὐτὸν ἐν τῷ ἅρματι αὐτοῦ</span><span class="en">And he said to him, Come with me, and see me <u>zealous</u> for the Lord. And he caused him to sit in his chariot.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 9:4</span><span class="l-en" lang="en">Jdt 9:4</span></strong> <span class="gr">καὶ ἔδωκας γυναῖκας αὐτῶν εἰς προνομὴν καὶ θυγατέρας αὐτῶν εἰς αἰχμαλωσίαν καὶ πάντα τὰ σκῦλα αὐτῶν εἰς διαίρεσιν υἱῶν ἠγαπημένων ὑπὸ σοῦ οἳ καὶ <strong>ἐζήλωσαν</strong> τὸν ζῆλόν σου καὶ ἐβδελύξαντο μίασμα αἵματος αὐτῶν καὶ ἐπεκαλέσαντό σε εἰς βοηθόν ὁ θεὸς ὁ θεὸς ὁ ἐμός καὶ εἰσάκουσον ἐμοῦ τῆς χήρας</span><span class="en">and hast given their wives for a prey, and their daughters to be captives, and all their spoils to be divided among thy dear children; which were <u>moved</u> with thy zeal, and abhorred the pollution of their blood, and called upon thee for aid: O God, O my God, hear me also a widow.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 2:24</span><span class="l-en" lang="en">1 Macc 2:24</span></strong> <span class="gr">καὶ εἶδεν Ματταθιας καὶ <strong>ἐζήλωσεν</strong> καὶ ἐτρόμησαν οἱ νεφροὶ αὐτοῦ καὶ ἀνήνεγκεν θυμὸν κατὰ τὸ κρίμα καὶ δραμὼν ἔσφαξεν αὐτὸν ἐπὶ τὸν βωμόν</span><span class="en">Which thing when Mattathias saw, he was inflamed with <u>zeal</u>, and his reins trembled, neither could he forbear to shew his anger according to judgment: wherefore he ran, and slew him upon the altar.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 2:26</span><span class="l-en" lang="en">1 Macc 2:26</span></strong> <span class="gr">καὶ <strong>ἐζήλωσεν</strong> τῷ νόμῳ καθὼς ἐποίησεν Φινεες τῷ Ζαμβρι υἱῷ Σαλωμ</span><span class="en">Thus dealt he <u>zealously</u> for the law of God, like as Phinees did unto Zambri the son of Salom.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 2:27</span><span class="l-en" lang="en">1 Macc 2:27</span></strong> <span class="gr">καὶ ἀνέκραξεν Ματταθιας ἐν τῇ πόλει φωνῇ μεγάλῃ λέγων πᾶς ὁ <strong>ζηλῶν</strong> τῷ νόμῳ καὶ ἱστῶν διαθήκην ἐξελθέτω ὀπίσω μου</span><span class="en">And Mattathias cried throughout the city with a loud voice, saying, Whosoever is <u>zealous</u> of the law, and maintaineth the covenant, let him follow me.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 2:50</span><span class="l-en" lang="en">1 Macc 2:50</span></strong> <span class="gr">νῦν τέκνα <strong>ζηλώσατε</strong> τῷ νόμῳ καὶ δότε τὰς ψυχὰς ὑμῶν ὑπὲρ διαθήκης πατέρων ἡμῶν</span><span class="en">now therefore, my sons, be ye <u>zealous</u> for the law, and give your lives for the covenant of your fathers.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 2:54</span><span class="l-en" lang="en">1 Macc 2:54</span></strong> <span class="gr">Φινεες ὁ πατὴρ ἡμῶν ἐν τῷ <strong>ζηλῶσαι</strong> ζῆλον ἔλαβεν διαθήκην ἱερωσύνης αἰωνίας</span><span class="en">Phinees our father in being <u>zealous</u> and fervent obtained the covenant of an everlasting priesthood.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 2:58</span><span class="l-en" lang="en">1 Macc 2:58</span></strong> <span class="gr">Ηλιας ἐν τῷ <strong>ζηλῶσαι</strong> ζῆλον νόμου ἀνελήμφθη εἰς τὸν οὐρανόν</span><span class="en">Elias for being <u>zealous</u> and fervent for the law was taken up into heaven.</span></li>
+<li><strong>Sir 45:23</strong> <span class="gr">καὶ Φινεες υἱὸς Ελεαζαρ τρίτος εἰς δόξαν ἐν τῷ <strong>ζηλῶσαι</strong> αὐτὸν ἐν φόβῳ κυρίου καὶ στῆναι αὐτὸν ἐν τροπῇ λαοῦ ἐν ἀγαθότητι προθυμίας ψυχῆς αὐτοῦ καὶ ἐξιλάσατο περὶ τοῦ Ισραηλ</span><span class="en">The third in glory is Phinees the son of Eleazar, because he had <u>zeal</u> in the fear of the Lord, and stood up with good courage of heart when the people were turned back, and made reconciliation for Israel.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. God ijvert voor Zijn volk, of wordt in Zijn liefde gekrenkt</span><span class="l-en" lang="en">C. God is jealous for his people, or wounded in his love</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>ijveren · jaloers zijn · naijverig zijn</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>be jealous · be zealous · be provoked</b></p>
+<ul>
+<li><strong>Deut 32:19</strong> <span class="gr">καὶ εἶδεν κύριος καὶ <strong>ἐζήλωσεν</strong> καὶ παρωξύνθη δι᾿ ὀργὴν υἱῶν αὐτοῦ καὶ θυγατέρων</span><span class="en">And the Lord saw, and was <u>jealous</u>; and was provoked by the anger of his sons and daughters,</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 24:19</span><span class="l-en" lang="en">Josh 24:19</span></strong> <span class="gr">καὶ εἶπεν Ἰησοῦς πρὸς τὸν λαόν οὐ μὴ δύνησθε λατρεύειν κυρίῳ ὅτι θεὸς ἅγιός ἐστιν καὶ <strong>ζηλώσας</strong> οὗτος οὐκ ἀνήσει ὑμῶν τὰ ἁμαρτήματα καὶ τὰ ἀνομήματα ὑμῶν</span><span class="en">And Joshua said to the people, Indeed ye will not be able to serve the Lord, for God is holy; and he being <u>jealous</u> will not forgive your sins and your transgressions.</span></li>
+<li><strong><span class="l-nl" lang="nl">Oden 2:19</span><span class="l-en" lang="en">Odes 2:19</span></strong> <span class="gr">καὶ εἶδεν κύριος καὶ <strong>ἐζήλωσεν</strong> καὶ παρωξύνθη δι᾿ ὀργὴν υἱῶν αὐτοῦ καὶ θυγατέρων</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oden herhaalt hier Deut 32:19; zie daar voor Brentons Engels.</span><span class="nb l-en" lang="en">The Odes repeat Deut 32:19 here; see there for Brenton's English.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joël 2:18</span><span class="l-en" lang="en">Joel 2:18</span></strong> <span class="gr">καὶ <strong>ἐζήλωσεν</strong> κύριος τὴν γῆν αὐτοῦ καὶ ἐφείσατο τοῦ λαοῦ αὐτοῦ</span><span class="en">But the Lord was <u>jealous</u> of his land, and spared his people.</span></li>
+<li><strong><span class="l-nl" lang="nl">Zach 1:14</span><span class="l-en" lang="en">Zech 1:14</span></strong> <span class="gr">καὶ εἶπεν πρός με ὁ ἄγγελος ὁ λαλῶν ἐν ἐμοί ἀνάκραγε λέγων τάδε λέγει κύριος παντοκράτωρ <strong>ἐζήλωκα</strong> τὴν Ιερουσαλημ καὶ τὴν Σιων ζῆλον μέγαν</span><span class="en">And the angel that spoke with me said to me, Cry out and say, Thus saith the Lord Almighty; I have been <u>jealous</u> for Jerusalem and Sion with great jealousy.</span></li>
+<li><strong><span class="l-nl" lang="nl">Zach 8:2</span><span class="l-en" lang="en">Zech 8:2</span></strong> <span class="gr">τάδε λέγει κύριος παντοκράτωρ <strong>ἐζήλωσα</strong> τὴν Ιερουσαλημ καὶ τὴν Σιων ζῆλον μέγαν καὶ θυμῷ μεγάλῳ <strong>ἐζήλωσα</strong> αὐτήν</span><span class="en">Thus saith the Lord Almighty; I have been <u>jealous</u> for Jerusalem and for Sion with great jealousy, and I have been <u>jealous</u> for her with great fury.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 11:11</span><span class="l-en" lang="en">Isa 11:11</span></strong> <span class="gr">καὶ ἔσται τῇ ἡμέρᾳ ἐκείνῃ προσθήσει κύριος τοῦ δεῖξαι τὴν χεῖρα αὐτοῦ τοῦ <strong>ζηλῶσαι</strong> τὸ καταλειφθὲν ὑπόλοιπον τοῦ λαοῦ ὃ ἂν καταλειφθῇ ἀπὸ τῶν Ἀσσυρίων καὶ ἀπὸ Αἰγύπτου καὶ Βαβυλωνίας καὶ Αἰθιοπίας καὶ ἀπὸ Αιλαμιτῶν καὶ ἀπὸ ἡλίου ἀνατολῶν καὶ ἐξ Ἀραβίας</span><span class="en">And it shall be in that day, that the Lord shall again shew his hand, to be <u>zealous</u> for the remnant that is left of the people, which shall be left by the Assyrians, and that from Egypt, and from the country of Babylon, and from Ethiopia, and from the Elamites, and from the rising of the sun, and out of Arabia.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 39:25</span><span class="l-en" lang="en">Ezek 39:25</span></strong> <span class="gr">διὰ τοῦτο τάδε λέγει κύριος κύριος νῦν ἀποστρέψω τὴν αἰχμαλωσίαν Ιακωβ καὶ ἐλεήσω τὸν οἶκον Ισραηλ καὶ <strong>ζηλώσω</strong> διὰ τὸ ὄνομα τὸ ἅγιόν μου</span><span class="en">Therefore thus saith the Lord God, Now will I turn back captivity in Jacob, and will have mercy on the house of Israel, and will be <u>jealous</u> for the sake of my holy name.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kor 11:2</span><span class="l-en" lang="en">2 Cor 11:2</span></strong> <span class="gr"><strong>ζηλῶ</strong> γὰρ ὑμᾶς Θεοῦ ζήλῳ, ἡρμοσάμην γὰρ ὑμᾶς ἑνὶ ἀνδρὶ παρθένον ἁγνὴν παραστῆσαι τῷ Χριστῷ·</span><span class="en">For I am <u>jealous</u> over you with godly jealousy: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Nastreven, navolgen</span><span class="l-en" lang="en">D. To strive after, emulate</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>streven naar · najagen · navolgen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>strive for · seek eagerly · emulate</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Makk 4:16</span><span class="l-en" lang="en">2 Macc 4:16</span></strong> <span class="gr">ὧν καὶ χάριν περιέσχεν αὐτοὺς χαλεπὴ περίστασις καὶ ὧν <strong>ἐζήλουν</strong> τὰς ἀγωγὰς καὶ καθ᾿ ἅπαν ἤθελον ἐξομοιοῦσθαι τούτους πολεμίους καὶ τιμωρητὰς ἔσχον</span><span class="en">By reason whereof sore calamity came upon them: for they had them to be their enemies and avengers, whose custom they followed so <u>earnestly</u>, and unto whom they desired to be like in all things.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 6:6</span><span class="l-en" lang="en">Prov 6:6</span></strong> <span class="gr">ἴθι πρὸς τὸν μύρμηκα ὦ ὀκνηρέ καὶ <strong>ζήλωσον</strong> ἰδὼν τὰς ὁδοὺς αὐτοῦ καὶ γενοῦ ἐκείνου σοφώτερος</span><span class="en">Go to the ant, O sluggard; and see, and <u>emulate</u> his ways, and become wiser than he.</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 1:12</span><span class="l-en" lang="en">Wis 1:12</span></strong> <span class="gr">μὴ <strong>ζηλοῦτε</strong> θάνατον ἐν πλάνῃ ζωῆς ὑμῶν μηδὲ ἐπισπᾶσθε ὄλεθρον ἐν ἔργοις χειρῶν ὑμῶν</span><span class="en"><u>Seek</u> not death in the error of your life: and pull not upon yourselves destruction with the works of your hands.</span></li>
+<li><strong>Sir 51:18</strong> <span class="gr">διενοήθην γὰρ τοῦ ποιῆσαι αὐτὴν καὶ <strong>ἐζήλωσα</strong> τὸ ἀγαθὸν καὶ οὐ μὴ αἰσχυνθῶ</span><span class="en">For I purposed to do after her, and <u>earnestly</u> I followed that which is good; so shall I not be confounded.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 12:31</span><span class="l-en" lang="en">1 Cor 12:31</span></strong> <span class="gr"><strong>ζηλοῦτε</strong> δὲ τὰ χαρίσματα τὰ μείζονα. Καὶ ἔτι καθ’ ὑπερβολὴν ὁδὸν ὑμῖν δείκνυμι.</span><span class="en">But <u>covet earnestly</u> the best gifts: and yet shew I unto you a more excellent way. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 14:1</span><span class="l-en" lang="en">1 Cor 14:1</span></strong> <span class="gr">Διώκετε τὴν ἀγάπην, <strong>ζηλοῦτε</strong> δὲ τὰ πνευματικά, μᾶλλον δὲ ἵνα προφητεύητε.</span><span class="en">Follow after charity, and <u>desire</u> spiritual gifts, but rather that ye may prophesy. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 14:39</span><span class="l-en" lang="en">1 Cor 14:39</span></strong> <span class="gr">Ὥστε, ἀδελφοί μου, <strong>ζηλοῦτε</strong> τὸ προφητεύειν, καὶ τὸ λαλεῖν μὴ κωλύετε γλώσσαις·</span><span class="en">Wherefore, brethren, <u>covet</u> to prophesy, and forbid not to speak with tongues. <em>(KJV)</em></span></li>
+<li><strong>Gal 4:17</strong> <span class="gr"><strong>ζηλοῦσιν</strong> ὑμᾶς οὐ καλῶς, ἀλλὰ ἐκκλεῖσαι ὑμᾶς θέλουσιν, ἵνα αὐτοὺς <strong>ζηλοῦτε</strong>.</span><span class="en">They <u>zealously affect</u> you, but not well; yea, they would exclude you, that ye might <u>affect</u> them. <em>(KJV)</em></span></li>
+<li><strong>Gal 4:18</strong> <span class="gr">καλὸν δὲ <strong>ζηλοῦσθαι</strong> ἐν καλῷ πάντοτε, καὶ μὴ μόνον ἐν τῷ παρεῖναί με πρὸς ὑμᾶς,</span><span class="en">But it is good to be <u>zealously</u> affected always in a good thing, and not only when I am present with you. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>ζηλ-όω, (ζῆλος): I. c. acc. pers., vie with, emulate, τινα Th. 2.37, Pl. R. 553a […] in bad sense, to be jealous of, envy, ζηλοῖ δέ τε γείτονα γείτων Hes. Op. 23 […] τὴν αὑτοῦ γυναῖκα LXX Si. 9.1: abs., to be jealous, 1 Ep.Cor. 13.4; ζηλώσαντες through jealousy, Act.Ap. 7.9. b. c. acc. pers., to be jealous for, LXX Nu. 11.29. 2. esteem or pronounce happy, admire, praise […] II. c. acc.rei, desire emulously, strive after, affect, ὁ μὲν δόξης ἐπιθυμεῖ καὶ τοῦτ' ἐζήλωκε D. 2.15; ἀρετήν Id. 20.141 […] III. also of persons, pay zealous court to, Ep.Gal. 4.17 […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>ζηλόω, -ῶ, […] to burn with envy or jealousy, to be jealous: absol., Ac 7:9 17:5, I Co 13:4, Ja 4:2 (R, mg., cf. Mayor, in l.). to seek or desire eagerly: c. acc. rei, I Co 12:31 14:1, 39 (cf. Si 50:18, Wi 1:12); c. acc. pers., II Co 11:2, Ga 4:17; pass., Ga 4:18.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

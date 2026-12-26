@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>μάχιμος — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>μάχιμος</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">bijvoeglijk naamwoord</span><span class="l-en" lang="en">adjective</span></span><span>LXX 7</span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (μάχιμος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat μάχιμος weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). In 1 Henoch komt μάχιμος niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (μάχιμος in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders μάχιμος underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). μάχιμος does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: μάχομαι (vechten). Of μάχαιρα (zwaard, mes) hierbij hoort, is onzeker; dat woord is daarom niet opgenomen.</span><span class="l-en" lang="en">Base word: μάχομαι (fight). Whether μάχαιρα (sword, knife) belongs here is uncertain, so it is not included.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="mache.html">μάχη</a> · zelfstandig naamwoord · gevecht, twist · LXX 17 · deutero 15 · NT 4</span><span class="l-en" lang="en"><a href="mache.html">μάχη</a> · noun · fight, strife · LXX 17 · deutero 15 · NT 4</span></li>
+<li><span class="l-nl" lang="nl"><a href="machomai.html">μάχομαι</a> · werkwoord · vechten, twisten · LXX 20 · deutero 2 · NT 4</span><span class="l-en" lang="en"><a href="machomai.html">μάχομαι</a> · verb · fight, quarrel · LXX 20 · deutero 2 · NT 4</span></li>
+<li><span class="l-nl" lang="nl"><a href="machetes.html">μαχητής</a> · zelfstandig naamwoord · strijder · LXX 22</span><span class="l-en" lang="en"><a href="machetes.html">μαχητής</a> · noun · fighter · LXX 22</span></li>
+<li><span class="l-nl" lang="nl"><a href="summachos.html">σύμμαχος</a> · bijvoeglijk naamwoord · bondgenoot, medestrijder · deutero 13</span><span class="l-en" lang="en"><a href="summachos.html">σύμμαχος</a> · adjective used as a noun · ally, fellow fighter · deutero 13</span></li>
+<li><span class="l-nl" lang="nl"><a href="summachia.html">συμμαχία</a> · zelfstandig naamwoord · bondgenootschap, hulp in de strijd · LXX 1 · deutero 15</span><span class="l-en" lang="en"><a href="summachia.html">συμμαχία</a> · noun · alliance, help in battle · LXX 1 · deutero 15</span></li>
+<li><span class="l-nl" lang="nl"><a href="summacheo.html">συμμαχέω</a> · werkwoord · meestrijden, bijstaan · LXX 2 · deutero 10</span><span class="l-en" lang="en"><a href="summacheo.html">συμμαχέω</a> · verb · fight alongside, support · LXX 2 · deutero 10</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">ἄμαχος · bijvoeglijk naamwoord · niet twistziek, vredelievend · NT 2 (1 Tim 3:3, Tit 3:2)</span><span class="l-en" lang="en">ἄμαχος · adjective · not quarrelsome, peaceable · NT 2 (1 Tim 3:3, Titus 3:2)</span></li>
+<li><span class="l-nl" lang="nl">διαμάχομαι · werkwoord · heftig strijden, redetwisten · deutero 4 · NT 1</span><span class="l-en" lang="en">διαμάχομαι · verb · contend, dispute hard · deutero 4 · NT 1</span></li>
+<li><span class="l-nl" lang="nl">ἀπομάχομαι · werkwoord · zich verweren · deutero 1 (2 Makk 12:27)</span><span class="l-en" lang="en">ἀπομάχομαι · verb · fight off · deutero 1 (2 Macc 12:27)</span></li>
+<li><span class="l-nl" lang="nl">ὑπέρμαχος · zelfstandig naamwoord · voorvechter, verdediger · deutero 4 (2 Makk 8:36, 2 Makk 14:34, Wijsh 10:20, Wijsh 16:17)</span><span class="l-en" lang="en">ὑπέρμαχος · noun · champion, defender · deutero 4 (2 Macc 8:36, 2 Macc 14:34, Wis 10:20, Wis 16:17)</span></li>
+<li><span class="l-nl" lang="nl">ὑπερμαχέω · werkwoord · strijden voor · deutero 1 (1 Makk 16:3)</span><span class="l-en" lang="en">ὑπερμαχέω · verb · fight for · deutero 1 (1 Macc 16:3)</span></li>
+<li><span class="l-nl" lang="nl">προμαχέω · werkwoord · vooraan strijden, verdedigen · deutero 1 (Wijsh 18:21)</span><span class="l-en" lang="en">προμαχέω · verb · fight in front, defend · deutero 1 (Wis 18:21)</span></li>
+<li><span class="l-nl" lang="nl">μονομαχέω · werkwoord · een tweegevecht houden · LXX 2 (1 Koninkr 17:10, Ps 151:1)</span><span class="l-en" lang="en">μονομαχέω · verb · fight in single combat · LXX 2 (1 Kgdms 17:10, Ps 151:1)</span></li>
+<li><span class="l-nl" lang="nl">λογομαχέω · werkwoord · over woorden twisten · NT 1 (2 Tim 2:14)</span><span class="l-en" lang="en">λογομαχέω · verb · quarrel about words · NT 1 (2 Tim 2:14)</span></li>
+<li><span class="l-nl" lang="nl">λογομαχία · zelfstandig naamwoord · woordenstrijd · NT 1 (1 Tim 6:4)</span><span class="l-en" lang="en">λογομαχία · noun · dispute about words · NT 1 (1 Tim 6:4)</span></li>
+<li><span class="l-nl" lang="nl">θεομάχος · bijvoeglijk naamwoord · tegen God strijdend · NT 1 (Hand 5:39)</span><span class="l-en" lang="en">θεομάχος · adjective · fighting against God · NT 1 (Acts 5:39)</span></li>
+<li><span class="l-nl" lang="nl">θεομαχέω · werkwoord · tegen God strijden · deutero 1 (2 Makk 7:19)</span><span class="l-en" lang="en">θεομαχέω · verb · fight against God · deutero 1 (2 Macc 7:19)</span></li>
+<li><span class="l-nl" lang="nl">θηριομαχέω · werkwoord · met wilde dieren vechten · NT 1 (1 Kor 15:32)</span><span class="l-en" lang="en">θηριομαχέω · verb · fight with wild beasts · NT 1 (1 Cor 15:32)</span></li>
+<li><span class="l-nl" lang="nl">θυμομαχέω · werkwoord · heftig vertoornd zijn · NT 1 (Hand 12:20)</span><span class="l-en" lang="en">θυμομαχέω · verb · be very angry · NT 1 (Acts 12:20)</span></li>
+<li><span class="l-nl" lang="nl">ὁπλομάχος · zelfstandig naamwoord · gewapende strijder · LXX 2 (Jes 13:4, Jes 13:5)</span><span class="l-en" lang="en">ὁπλομάχος · noun · armed fighter · LXX 2 (Isa 13:4, Isa 13:5)</span></li>
+<li><span class="l-nl" lang="nl">πεζομαχία · zelfstandig naamwoord · landslag, gevecht te voet · deutero 1 (4 Makk 17:24)</span><span class="l-en" lang="en">πεζομαχία · noun · land battle, fight on foot · deutero 1 (4 Macc 17:24)</span></li>
+<li><span class="l-nl" lang="nl">ἀκαταμάχητος · bijvoeglijk naamwoord · onoverwinnelijk · deutero 1 (Wijsh 5:19)</span><span class="l-en" lang="en">ἀκαταμάχητος · adjective · invincible · deutero 1 (Wis 5:19)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in deze woordfamilie: μάχη, μάχομαι.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in this word family: μάχη, μάχομαι.</span></p>
+<h2><span class="l-nl" lang="nl">A. Strijdbaar, weerbaar (van mannen en legers)</span><span class="l-en" lang="en">A. Fit to fight (of men and armies)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>strijdbaar · weerbaar · gewapend</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>fighting · fit for battle · warlike</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Joz 5:6</span><span class="l-en" lang="en">Josh 5:6</span></strong> <span class="gr">τεσσαράκοντα γὰρ καὶ δύο ἔτη ἀνέστραπται Ισραηλ ἐν τῇ ἐρήμῳ τῇ Μαδβαρίτιδι διὸ ἀπερίτμητοι ἦσαν οἱ πλεῖστοι αὐτῶν τῶν <strong>μαχίμων</strong> τῶν ἐξεληλυθότων ἐκ γῆς Αἰγύπτου οἱ ἀπειθήσαντες τῶν ἐντολῶν τοῦ θεοῦ οἷς καὶ διώρισεν μὴ ἰδεῖν αὐτοὺς τὴν γῆν ἣν ὤμοσεν κύριος τοῖς πατράσιν αὐτῶν δοῦναι ἡμῖν γῆν ῥέουσαν γάλα καὶ μέλι</span><span class="en">Wherefore most of the <u>fighting</u> men that came out of the land of Egypt, were uncircumcised, who disobeyed the commands of God; concerning whom also he determined that they should not see the land, which the Lord sware to give to their fathers, even a land flowing with milk and honey.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 6:3</span><span class="l-en" lang="en">Josh 6:3</span></strong> <span class="gr">σὺ δὲ περίστησον αὐτῇ τοὺς <strong>μαχίμους</strong> κύκλῳ</span><span class="en">And do thou set the <u>men of war</u> round about it.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 6:7</span><span class="l-en" lang="en">Josh 6:7</span></strong> <span class="gr">καὶ εἶπεν αὐτοῖς λέγων παραγγείλατε τῷ λαῷ περιελθεῖν καὶ κυκλῶσαι τὴν πόλιν καὶ οἱ <strong>μάχιμοι</strong> παραπορευέσθωσαν ἐνωπλισμένοι ἐναντίον κυρίου</span><span class="en">and spoke to them, saying, Charge the people to go round, and encompass the city; and let your <u>men of war</u> pass on armed before the Lord.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 6:9</span><span class="l-en" lang="en">Josh 6:9</span></strong> <span class="gr">οἱ δὲ <strong>μάχιμοι</strong> ἔμπροσθεν παραπορευέσθωσαν καὶ οἱ ἱερεῖς οἱ οὐραγοῦντες ὀπίσω τῆς κιβωτοῦ τῆς διαθήκης κυρίου πορευόμενοι καὶ σαλπίζοντες</span><span class="en">And let the <u>men of war</u> proceed before, and the priests bringing up the rear behind the ark of the covenant of the Lord proceed sounding the trumpets.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 6:13</span><span class="l-en" lang="en">Josh 6:13</span></strong> <span class="gr">καὶ οἱ ἑπτὰ ἱερεῖς οἱ φέροντες τὰς σάλπιγγας τὰς ἑπτὰ προεπορεύοντο ἐναντίον κυρίου καὶ μετὰ ταῦτα εἰσεπορεύοντο οἱ <strong>μάχιμοι</strong> καὶ ὁ λοιπὸς ὄχλος ὄπισθε τῆς κιβωτοῦ τῆς διαθήκης κυρίου καὶ οἱ ἱερεῖς ἐσάλπισαν ταῖς σάλπιγξι καὶ ὁ λοιπὸς ὄχλος ἅπας περιεκύκλωσε τὴν πόλιν ἐγγύθεν</span><span class="en">And the seven priests bearing the seven trumpets went on before the Lord; and afterwards the <u>men of war</u> went on, and the remainder of the multitude went after the ark of the covenant of the Lord, and the priests sounded with the trumpets.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Koninkr 19:25</span><span class="l-en" lang="en">4 Kgdms 19:25</span></strong> <span class="gr">ἔπλασα αὐτήν νῦν ἤγαγον αὐτήν καὶ ἐγενήθη εἰς ἐπάρσεις ἀποικεσιῶν <strong>μαχίμων</strong> πόλεις ὀχυράς</span><span class="en">I have brought about the matter, I have brought it to a conclusion; and it is come to the destruction of the bands of <u>warlike</u> prisoners, even of strong cities.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Ruziezoekend</span><span class="l-en" lang="en">B. Quarrelsome</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>ruzieachtig · twistziek · strijdlustig</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>quarrelsome · contentious · combative</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Spr 21:19</span><span class="l-en" lang="en">Prov 21:19</span></strong> <span class="gr">κρεῖσσον οἰκεῖν ἐν γῇ ἐρήμῳ ἢ μετὰ γυναικὸς <strong>μαχίμου</strong> καὶ γλωσσώδους καὶ ὀργίλου</span><span class="en">It is better to dwell in a wilderness than with a <u>quarrelsome</u> and talkative and passionate woman.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>μάχιμ-ος, η, ον, also ος, ον Hdt. 7.185: (μάχη):— fit for battle, warlike, ἐπειδὴ μ. εἶ since you're a fighting man, Ar. Av. 1368 […] τὸ μ. the effective force, Th. 6.23 […] esp. in Egypt, οἱ μ. τῶν Αἰγυπτίων the warrior caste, Hdt. 2.141 […] II. disputable, S.E. M. 8.45.</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

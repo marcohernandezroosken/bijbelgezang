@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>στρατηγός — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>στρατηγός</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span><span class="l-nl" lang="nl">LXX 22 · deutero 32 · NT 10 · alleen Brenton 1</span><span class="l-en" lang="en">LXX 22 · deutero 32 · NT 10 · Brenton only 1</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (στρατηγός vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat στρατηγός weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). In 1 Henoch komt στρατηγός niet voor. Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (στρατηγός in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders στρατηγός underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). στρατηγός does not occur in 1 Enoch. Verses found only in Brenton's Greek text are marked.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: στρατός (leger). στρατεύομαι is dus letterlijk “als leger of soldaat optrekken”. Het is niet verwant aan πόλεμος (oorlog); het naamwoord bij dit werkwoord is στρατεία (veldtocht, krijgsdienst).</span><span class="l-en" lang="en">Base word: στρατός (army). So στρατεύομαι is literally “to march out as an army or soldier”. It is not related to πόλεμος (war); the noun that goes with this verb is στρατεία (campaign, military service).</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="strateuo.html">στρατεύω</a> · werkwoord · te velde trekken, als soldaat dienen · LXX 3 · deutero 4 · NT 7 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="strateuo.html">στρατεύω</a> · verb · go on campaign, serve as a soldier · LXX 3 · deutero 4 · NT 7 · Brenton only 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="strateia.html">στρατεία</a> · zelfstandig naamwoord · veldtocht, krijgsdienst · deutero 1 · NT 2 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="strateia.html">στρατεία</a> · noun · campaign, warfare · deutero 1 · NT 2 · Brenton only 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="stratia.html">στρατιά</a> · zelfstandig naamwoord · leger, hemelse legermacht · LXX 28 · deutero 13 · NT 2</span><span class="l-en" lang="en"><a href="stratia.html">στρατιά</a> · noun · army, heavenly host · LXX 28 · deutero 13 · NT 2</span></li>
+<li><span class="l-nl" lang="nl"><a href="strateuma.html">στράτευμα</a> · zelfstandig naamwoord · leger, troepen · deutero 7 · NT 8</span><span class="l-en" lang="en"><a href="strateuma.html">στράτευμα</a> · noun · army, troops · deutero 7 · NT 8</span></li>
+<li><span class="l-nl" lang="nl"><a href="stratiotes.html">στρατιώτης</a> · zelfstandig naamwoord · soldaat · deutero 6 · NT 26 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="stratiotes.html">στρατιώτης</a> · noun · soldier · deutero 6 · NT 26 · Brenton only 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="stratopedon.html">στρατόπεδον</a> · zelfstandig naamwoord · legerkamp, leger · LXX 2 · deutero 5 · NT 1</span><span class="l-en" lang="en"><a href="stratopedon.html">στρατόπεδον</a> · noun · army camp, army · LXX 2 · deutero 5 · NT 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="stratopedeuo.html">στρατοπεδεύω</a> · werkwoord · zich legeren · LXX 8 · deutero 2 · alleen Brenton 2</span><span class="l-en" lang="en"><a href="stratopedeuo.html">στρατοπεδεύω</a> · verb · encamp · LXX 8 · deutero 2 · Brenton only 2</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">στρατός · zelfstandig naamwoord · leger (grondwoord) · deutero 4 (2 Makk 8:35, 4 Makk 3:8, 4 Makk 4:5, 4 Makk 4:11)</span><span class="l-en" lang="en">στρατός · noun · army (base word) · deutero 4 (2 Macc 8:35, 4 Macc 3:8, 4 Macc 4:5, 4 Macc 4:11)</span></li>
+<li><span class="l-nl" lang="nl">ἀρχιστράτηγος · zelfstandig naamwoord · opperbevelhebber · LXX 17 · deutero 6</span><span class="l-en" lang="en">ἀρχιστράτηγος · noun · commander-in-chief · LXX 17 · deutero 6</span></li>
+<li><span class="l-nl" lang="nl">στρατηγέω · werkwoord · aanvoerder zijn · deutero 2 (2 Makk 10:32, 2 Makk 14:31)</span><span class="l-en" lang="en">στρατηγέω · verb · be commander · deutero 2 (2 Macc 10:32, 2 Macc 14:31)</span></li>
+<li><span class="l-nl" lang="nl">στρατηγία · zelfstandig naamwoord · opperbevel · LXX 1 (3 Koninkr 2:35)</span><span class="l-en" lang="en">στρατηγία · noun · command of the army · LXX 1 (3 Kgdms 2:35)</span></li>
+<li><span class="l-nl" lang="nl">στρατήγημα · zelfstandig naamwoord · krijgslist · deutero 1 (2 Makk 14:29)</span><span class="l-en" lang="en">στρατήγημα · noun · stratagem · deutero 1 (2 Macc 14:29)</span></li>
+<li><span class="l-nl" lang="nl">ἐπιστράτηγος · zelfstandig naamwoord · opperbevelhebber van een gebied · deutero 1 (1 Makk 15:38)</span><span class="l-en" lang="en">ἐπιστράτηγος · noun · commander of a region · deutero 1 (1 Macc 15:38)</span></li>
+<li><span class="l-nl" lang="nl">ἐπιστρατεύω · werkwoord · te velde trekken tegen · deutero 2 · LXX 4</span><span class="l-en" lang="en">ἐπιστρατεύω · verb · march against · deutero 2 · LXX 4</span></li>
+<li><span class="l-nl" lang="nl">ἐπιστρατεία · zelfstandig naamwoord · veldtocht tegen iemand · deutero 1 (3 Makk 3:14)</span><span class="l-en" lang="en">ἐπιστρατεία · noun · campaign against · deutero 1 (3 Macc 3:14)</span></li>
+<li><span class="l-nl" lang="nl">ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Spr 30:27)</span><span class="l-en" lang="en">ἐκστρατεύω · verb · march out · LXX 1 (Prov 30:27)</span></li>
+<li><span class="l-nl" lang="nl">ἀντιστρατεύω · werkwoord · strijd voeren tegen (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)</span><span class="l-en" lang="en">ἀντιστρατεύω · verb · war against (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)</span></li>
+<li><span class="l-nl" lang="nl">στρατολογέω · werkwoord · soldaten werven · NT 1 (2 Tim 2:4)</span><span class="l-en" lang="en">στρατολογέω · verb · enlist soldiers · NT 1 (2 Tim 2:4)</span></li>
+<li><span class="l-nl" lang="nl">συστρατιώτης · zelfstandig naamwoord · medesoldaat · NT 2 (Fil 2:25, Filem 1:2)</span><span class="l-en" lang="en">συστρατιώτης · noun · fellow soldier · NT 2 (Phil 2:25, Phlm 1:2)</span></li>
+<li><span class="l-nl" lang="nl">στρατιῶτις · zelfstandig naamwoord · vrouwelijke soldaat, strijdster · deutero 1 (4 Makk 16:14)</span><span class="l-en" lang="en">στρατιῶτις · noun · female soldier · deutero 1 (4 Macc 16:14)</span></li>
+<li><span class="l-nl" lang="nl">στρατοπεδεία · zelfstandig naamwoord · legerkamp · LXX 1 · deutero 1 (Joz 4:3, 2 Makk 13:14)</span><span class="l-en" lang="en">στρατοπεδεία · noun · encampment · LXX 1 · deutero 1 (Josh 4:3, 2 Macc 13:14)</span></li>
+<li><span class="l-nl" lang="nl">καταστρατοπεδεύω · werkwoord · zich legeren · LXX 1 · deutero 3 (Joz 4:19, Judit 3:10, Judit 7:18, 2 Makk 4:22)</span><span class="l-en" lang="en">καταστρατοπεδεύω · verb · encamp · LXX 1 · deutero 3 (Josh 4:19, Jdt 3:10, Jdt 7:18, 2 Macc 4:22)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in deze woordfamilie: στρατεύω.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in this word family: στρατεύω.</span></p>
+<h2><span class="l-nl" lang="nl">A. Legeraanvoerder</span><span class="l-en" lang="en">A. Commander of an army</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>aanvoerder · bevelhebber · generaal</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>commander · general · captain</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 29:3</span><span class="l-en" lang="en">1 Kgdms 29:3</span></strong> <span class="gr">καὶ εἶπον οἱ σατράπαι τῶν ἀλλοφύλων τίνες οἱ διαπορευόμενοι οὗτοι καὶ εἶπεν Αγχους πρὸς τοὺς <strong>στρατηγοὺς</strong> τῶν ἀλλοφύλων οὐχ οὗτος Δαυιδ ὁ δοῦλος Σαουλ βασιλέως Ισραηλ γέγονεν μεθ᾿ ἡμῶν ἡμέρας τοῦτο δεύτερον ἔτος καὶ οὐχ εὕρηκα ἐν αὐτῷ οὐθὲν ἀφ᾿ ἧς ἡμέρας ἐνέπεσεν πρός με καὶ ἕως τῆς ἡμέρας ταύτης</span><span class="en">And the lords of the Philistines said, Who are these that pass by? And Anchus said to the <u>captains</u> of the Philistines, Is not this David the servant of Saul king of Israel? he has been with us some time, even this second year, and I have not found any fault in him from the day that he attached himself to me even until this day.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 29:4</span><span class="l-en" lang="en">1 Kgdms 29:4</span></strong> <span class="gr">καὶ ἐλυπήθησαν ἐπ᾿ αὐτῷ οἱ <strong>στρατηγοὶ</strong> τῶν ἀλλοφύλων καὶ λέγουσιν αὐτῷ ἀπόστρεψον τὸν ἄνδρα εἰς τὸν τόπον αὐτοῦ οὗ κατέστησας αὐτὸν ἐκεῖ καὶ μὴ ἐρχέσθω μεθ᾿ ἡμῶν εἰς τὸν πόλεμον καὶ μὴ γινέσθω ἐπίβουλος τῆς παρεμβολῆς καὶ ἐν τίνι διαλλαγήσεται οὗτος τῷ κυρίῳ αὐτοῦ οὐχὶ ἐν ταῖς κεφαλαῖς τῶν ἀνδρῶν ἐκείνων</span><span class="en">And the <u>captains</u> of the Philistines were displeased at him, and they say to him, Send the man away, and let him return to his place, where thou didst set him; and let him not come with us to the war, and let him not be a traitor in the camp: and wherewith will he be reconciled to his master? will it not be with the heads of those men?</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 11:6</span><span class="l-en" lang="en">1 Chr 11:6</span></strong> <span class="gr">καὶ εἶπεν Δαυιδ πᾶς τύπτων Ιεβουσαῖον ἐν πρώτοις καὶ ἔσται εἰς ἄρχοντα καὶ εἰς <strong>στρατηγόν</strong> καὶ ἀνέβη ἐπ᾿ αὐτὴν ἐν πρώτοις Ιωαβ υἱὸς Σαρουια καὶ ἐγένετο εἰς ἄρχοντα</span><span class="en">And David said, Whoever first smites the Jebusite, even he shall be chief and <u>captain</u>. And Joab the son of Saruia went up first, and became chief.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 12:20</span><span class="l-en" lang="en">1 Chr 12:20</span></strong> <span class="gr">καὶ ἀπὸ Μανασση προσεχώρησαν πρὸς Δαυιδ ἐν τῷ ἐλθεῖν τοὺς ἀλλοφύλους ἐπὶ Σαουλ εἰς πόλεμον καὶ οὐκ ἐβοήθησεν αὐτοῖς ὅτι ἐν βουλῇ ἐγένετο παρὰ τῶν <strong>στρατηγῶν</strong> τῶν ἀλλοφύλων λεγόντων ἐν ταῖς κεφαλαῖς τῶν ἀνδρῶν ἐκείνων ἐπιστρέψει πρὸς τὸν κύριον αὐτοῦ Σαουλ</span><span class="en">And some came to David from Manasse, when the Philistines came against Saul to war: and he helped them not, because the <u>captains</u> of the Philistines took counsel, saying, With the heads of those men will he return to his master Saul.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 32:21</span><span class="l-en" lang="en">2 Chr 32:21</span></strong> <span class="gr">καὶ ἀπέστειλεν κύριος ἄγγελον καὶ ἐξέτριψεν πᾶν δυνατὸν πολεμιστὴν καὶ ἄρχοντα καὶ <strong>στρατηγὸν</strong> ἐν τῇ παρεμβολῇ βασιλέως Ασσουρ καὶ ἀπέστρεψεν μετὰ αἰσχύνης προσώπου εἰς τὴν γῆν αὐτοῦ καὶ ἦλθεν εἰς οἶκον τοῦ θεοῦ αὐτοῦ καὶ τῶν ἐξελθόντων ἐκ κοιλίας αὐτοῦ κατέβαλον αὐτὸν ἐν ῥομφαίᾳ</span><span class="en">And the Lord sent an angel, and he destroyed every mighty man and warrior, and leader and <u>captain</u> in the camp of the king of Assyria: and he returned with shame of face to his own land and came into the house of his god: and some of them that came out of his bowels slew him with the sword.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 2:14</span><span class="l-en" lang="en">Jdt 2:14</span></strong> <span class="gr">καὶ ἐξῆλθεν Ολοφέρνης ἀπὸ προσώπου τοῦ κυρίου αὐτοῦ καὶ ἐκάλεσεν πάντας τοὺς δυνάστας καὶ τοὺς <strong>στρατηγοὺς</strong> καὶ ἐπιστάτας τῆς δυνάμεως Ασσουρ</span><span class="en">Then Holofernes went forth from the presence of his lord, and called all the governors and <u>captains</u>, and the officers of the army of Assur;</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 5:2</span><span class="l-en" lang="en">Jdt 5:2</span></strong> <span class="gr">καὶ ὠργίσθη θυμῷ σφόδρα καὶ ἐκάλεσεν πάντας τοὺς ἄρχοντας Μωαβ καὶ τοὺς <strong>στρατηγοὺς</strong> Αμμων καὶ πάντας σατράπας τῆς παραλίας</span><span class="en">wherewith he was very angry, and called all the princes of Moab, and the <u>captains</u> of Ammon, and all the governors of the sea coast,</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 7:8</span><span class="l-en" lang="en">Jdt 7:8</span></strong> <span class="gr">καὶ προσελθόντες αὐτῷ πάντες ἄρχοντες υἱῶν Ησαυ καὶ πάντες οἱ ἡγούμενοι τοῦ λαοῦ Μωαβ καὶ οἱ <strong>στρατηγοὶ</strong> τῆς παραλίας εἶπαν</span><span class="en">Then came unto him all the chief of the children of Esau, and all the governors of the people of Moab, and the <u>captains</u> of the sea coast, and said,</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 14:3</span><span class="l-en" lang="en">Jdt 14:3</span></strong> <span class="gr">καὶ ἀναλαβόντες οὗτοι τὰς πανοπλίας αὐτῶν πορεύσονται εἰς τὴν παρεμβολὴν αὐτῶν καὶ ἐγεροῦσι τοὺς <strong>στρατηγοὺς</strong> τῆς δυνάμεως Ασσουρ καὶ συνδραμοῦνται ἐπὶ τὴν σκηνὴν Ολοφέρνου καὶ οὐχ εὑρήσουσιν αὐτόν καὶ ἐπιπεσεῖται ἐπ᾿ αὐτοὺς φόβος καὶ φεύξονται ἀπὸ προσώπου ὑμῶν</span><span class="en">Then they shall take their armour, and shall go into their camp, and raise up the <u>captains</u> of the army of Assur, and they shall run to the tent of Holofernes, but shall not find him: then fear shall fall upon them, and they shall flee before your face.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 14:12</span><span class="l-en" lang="en">Jdt 14:12</span></strong> <span class="gr">οἱ δὲ υἱοὶ Ασσουρ ὡς εἶδον αὐτούς διέπεμψαν ἐπὶ τοὺς ἡγουμένους αὐτῶν οἱ δὲ ἦλθον ἐπὶ τοὺς <strong>στρατηγοὺς</strong> καὶ χιλιάρχους καὶ ἐπὶ πάντα ἄρχοντα αὐτῶν</span><span class="en">But when the Assyrians saw them, they sent to their leaders, which came to their <u>captains</u> and tribunes, and to every one of their rulers.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 8:10</span><span class="l-en" lang="en">1 Macc 8:10</span></strong> <span class="gr">καὶ ἐγνώσθη ὁ λόγος αὐτοῖς καὶ ἀπέστειλαν ἐπ᾿ αὐτοὺς <strong>στρατηγὸν</strong> ἕνα καὶ ἐπολέμησαν πρὸς αὐτούς καὶ ἔπεσον ἐξ αὐτῶν τραυματίαι πολλοί καὶ ᾐχμαλώτισαν τὰς γυναῖκας αὐτῶν καὶ τὰ τέκνα αὐτῶν καὶ ἐπρονόμευσαν αὐτοὺς καὶ κατεκράτησαν τῆς γῆς καὶ καθεῖλον τὰ ὀχυρώματα αὐτῶν καὶ κατεδουλώσαντο αὐτοὺς ἕως τῆς ἡμέρας ταύτης</span><span class="en">and that they, having knowledge thereof, sent against them a certain <u>captain</u>, and fighting with them slew many of them, and carried away captives their wives and their children, and spoiled them, and took possession of their lands, and pulled down their strong holds, and brought them to be their servants unto this day.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 11:59</span><span class="l-en" lang="en">1 Macc 11:59</span></strong> <span class="gr">καὶ Σιμωνα τὸν ἀδελφὸν αὐτοῦ κατέστησεν <strong>στρατηγὸν</strong> ἀπὸ τῆς κλίμακος Τύρου ἕως τῶν ὁρίων Αἰγύπτου</span><span class="en">His brother Simon also he made <u>captain</u> from the place called The ladder of Tyrus unto the borders of Egypt.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 15:38</span><span class="l-en" lang="en">1 Macc 15:38</span></strong> <span class="gr">Καὶ κατέστησεν ὁ βασιλεὺς τὸν Κενδεβαῖον <strong>στρατηγὸν</strong> τῆς παραλίας, καὶ δυνάμεις πεζικὰς καὶ ἱππικὰς ἔδωκεν αὐτῷ.</span><span class="en">Then the king made Cendebeus <u>captain</u> of the sea coast, and gave him an host of footmen and horsemen,</span><span class="nb l-nl" lang="nl">Alleen in de Griekse tekst van Brenton; Rahlfs ἐπιστράτηγον.</span><span class="nb l-en" lang="en">Only in Brenton's Greek text; Rahlfs ἐπιστράτηγον.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 8:9</span><span class="l-en" lang="en">2 Macc 8:9</span></strong> <span class="gr">ὁ δὲ ταχέως προχειρισάμενος Νικάνορα τὸν τοῦ Πατρόκλου τῶν πρώτων φίλων ἀπέστειλεν ὑποτάξας παμφύλων ἔθνη οὐκ ἐλάττους τῶν δισμυρίων τὸ σύμπαν τῆς Ιουδαίας ἐξᾶραι γένος συνέστησεν δὲ αὐτῷ καὶ Γοργίαν ἄνδρα <strong>στρατηγὸν</strong> καὶ ἐν πολεμικαῖς χρείαις πεῖραν ἔχοντα</span><span class="en">Then forthwith choosing Nicanor the son of Patroclus, one of his special friends, he sent him with no fewer than twenty thousand of all nations under him, to root out the whole generation of the Jews; and with him he joined also Gorgias a <u>captain</u>, who in matters of war had great experience.</span></li>
+<li><strong>Job 15:24</strong> <span class="gr">ἀνάγκη δὲ καὶ θλῖψις αὐτὸν καθέξει ὥσπερ <strong>στρατηγὸς</strong> πρωτοστάτης πίπτων</span><span class="en">Distress also and anguish shall come upon him: he shall fall as a <u>captain</u> in the first rank.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 32:30</span><span class="l-en" lang="en">Ezek 32:30</span></strong> <span class="gr">ἐκεῖ οἱ ἄρχοντες τοῦ βορρᾶ πάντες <strong>στρατηγοὶ</strong> Ασσουρ οἱ καταβαίνοντες τραυματίαι σὺν τῷ φόβῳ αὐτῶν καὶ τῇ ἰσχύι αὐτῶν ἐκοιμήθησαν ἀπερίτμητοι μετὰ τραυματιῶν μαχαίρας καὶ ἀπήνεγκαν τὴν βάσανον αὐτῶν μετὰ τῶν καταβαινόντων εἰς βόθρον</span><span class="en">There are the <u>princes</u> of the north, even all the captains of Assur, who go down slain to Hades: they lie uncircumcised among the slain with the sword together with their terror and their strength, and they have received their punishment with them that go down to the pit.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Bestuurder van een gebied of stad</span><span class="l-en" lang="en">B. Governor of a region or city</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>stadhouder · gouverneur · bestuurder</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>governor · magistrate · official</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">1 Esdr 3:2</span><span class="l-en" lang="en">1 Esd 3:2</span></strong> <span class="gr">καὶ πᾶσιν τοῖς σατράπαις καὶ <strong>στρατηγοῖς</strong> καὶ τοπάρχαις τοῖς ὑπ᾿ αὐτὸν ἀπὸ τῆς Ἰνδικῆς μέχρι τῆς Αἰθιοπίας ἐν ταῖς ἑκατὸν εἴκοσι ἑπτὰ σατραπείαις</span><span class="en">and to all the governors and <u>captains</u> and lieutenants that were under him, from India unto Ethiopia, in the hundred twenty and seven provinces.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Esdr 3:14</span><span class="l-en" lang="en">1 Esd 3:14</span></strong> <span class="gr">καὶ ἐξαποστείλας ἐκάλεσεν πάντας τοὺς μεγιστᾶνας τῆς Περσίδος καὶ τῆς Μηδίας καὶ σατράπας καὶ <strong>στρατηγοὺς</strong> καὶ τοπάρχας καὶ ὑπάτους καὶ ἐκάθισεν ἐν τῷ χρηματιστηρίῳ καὶ ἀνεγνώσθη τὸ γράμμα ἐνώπιον αὐτῶν</span><span class="en">and sending forth he called all the princes of Persia and Media, and the governors, and the <u>captains</u>, and the lieutenants, and the chief officers;</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Esdr 4:47</span><span class="l-en" lang="en">1 Esd 4:47</span></strong> <span class="gr">τότε ἀναστὰς Δαρεῖος ὁ βασιλεὺς κατεφίλησεν αὐτὸν καὶ ἔγραψεν αὐτῷ τὰς ἐπιστολὰς πρὸς πάντας τοὺς οἰκονόμους καὶ τοπάρχας καὶ <strong>στρατηγοὺς</strong> καὶ σατράπας ἵνα προπέμψωσιν αὐτὸν καὶ τοὺς μετ᾿ αὐτοῦ πάντας ἀναβαίνοντας οἰκοδομῆσαι τὴν Ιερουσαλημ</span><span class="en">Then Darius the king stood up, and kissed him, and wrote letters for him unto all the treasurers and lieutenants and <u>captains</u> and governors, that they should safely convey on their way both him, and all those that go up with him to build Jerusalem.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 12:16</span><span class="l-en" lang="en">2 Esd 12:16</span></strong> <span class="gr">καὶ οἱ φυλάσσοντες οὐκ ἔγνωσαν τί ἐπορεύθην καὶ τί ἐγὼ ποιῶ καὶ τοῖς Ιουδαίοις καὶ τοῖς ἱερεῦσιν καὶ τοῖς ἐντίμοις καὶ τοῖς <strong>στρατηγοῖς</strong> καὶ τοῖς καταλοίποις τοῖς ποιοῦσιν τὰ ἔργα ἕως τότε οὐκ ἀπήγγειλα</span><span class="en">And the sentinels knew not why I went, nor what I was doing; and until that time I told it not to the Jews, or to the priests, or to the nobles, or to the <u>captains</u>, or to the rest of the men who wrought the works.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 14:8</span><span class="l-en" lang="en">2 Esd 14:8</span></strong> <span class="gr">καὶ εἶδον καὶ ἀνέστην καὶ εἶπα πρὸς τοὺς ἐντίμους καὶ πρὸς τοὺς <strong>στρατηγοὺς</strong> καὶ πρὸς τοὺς καταλοίπους τοῦ λαοῦ μὴ φοβηθῆτε ἀπὸ προσώπου αὐτῶν μνήσθητε τοῦ θεοῦ ἡμῶν τοῦ μεγάλου καὶ φοβεροῦ καὶ παρατάξασθε περὶ τῶν ἀδελφῶν ὑμῶν υἱῶν ὑμῶν καὶ θυγατέρων ὑμῶν γυναικῶν ὑμῶν καὶ οἴκων ὑμῶν</span><span class="en">And I looked, and arose, and said to the nobles, and to the <u>captains</u>, and to the rest of the people, Be not afraid of them: remember our great and terrible God, and fight for your brethren, your sons, your daughters, your wives, and your houses.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 22:40</span><span class="l-en" lang="en">2 Esd 22:40</span></strong> <span class="gr">καὶ ἔστησαν αἱ δύο τῆς αἰνέσεως ἐν οἴκῳ τοῦ θεοῦ καὶ ἐγὼ καὶ τὸ ἥμισυ τῶν <strong>στρατηγῶν</strong> μετ᾿ ἐμοῦ</span><span class="en">And they brought up the <u>princes</u> of Juda on the wall, and they appointed two great companies for thanksgiving, and they passed on the right hand on the wall of the dung-gate.</span><span class="nb l-nl" lang="nl">Bij Brenton 22:31.</span><span class="nb l-en" lang="en">Brenton: 22:31.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Esdr 23:11</span><span class="l-en" lang="en">2 Esd 23:11</span></strong> <span class="gr">καὶ ἐμαχεσάμην τοῖς <strong>στρατηγοῖς</strong> καὶ εἶπα διὰ τί ἐγκατελείφθη ὁ οἶκος τοῦ θεοῦ καὶ συνήγαγον αὐτοὺς καὶ ἔστησα αὐτοὺς ἐπὶ τῇ στάσει αὐτῶν</span><span class="en">And I strove with the <u>commanders</u>, and said, Wherefore has the house of God been abandoned? and I assembled them, and set them in their place.</span></li>
+<li><strong><span class="l-nl" lang="nl">Est 3:12</span><span class="l-en" lang="en">Esth 3:12</span></strong> <span class="gr">καὶ ἐκλήθησαν οἱ γραμματεῖς τοῦ βασιλέως μηνὶ πρώτῳ τῇ τρισκαιδεκάτῃ καὶ ἔγραψαν ὡς ἐπέταξεν Αμαν τοῖς <strong>στρατηγοῖς</strong> καὶ τοῖς ἄρχουσιν κατὰ πᾶσαν χώραν ἀπὸ Ἰνδικῆς ἕως τῆς Αἰθιοπίας ταῖς ἑκατὸν εἴκοσι ἑπτὰ χώραις τοῖς τε ἄρχουσι τῶν ἐθνῶν κατὰ τὴν αὐτῶν λέξιν δι᾿ Ἀρταξέρξου τοῦ βασιλέως</span><span class="en">So the king's recorders were called in the first month, on the thirteenth day, and they wrote as Aman commanded to the <u>captains</u> and governors in every province, from India even to Ethiopia, to a hundred and twenty-seven provinces; and to the rulers of the nations according to their several languages, in the name of king Artaxerxes.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 10:65</span><span class="l-en" lang="en">1 Macc 10:65</span></strong> <span class="gr">καὶ ἐδόξασεν αὐτὸν ὁ βασιλεὺς καὶ ἔγραψεν αὐτὸν τῶν πρώτων φίλων καὶ ἔθετο αὐτὸν <strong>στρατηγὸν</strong> καὶ μεριδάρχην</span><span class="en">So the king honoured him, and wrote him among his chief friends, and made him a <u>duke</u>, and partaker of his dominion.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 13:42</span><span class="l-en" lang="en">1 Macc 13:42</span></strong> <span class="gr">καὶ ἤρξατο ὁ λαὸς γράφειν ἐν ταῖς συγγραφαῖς καὶ συναλλάγμασιν ἔτους πρώτου ἐπὶ Σιμωνος ἀρχιερέως μεγάλου καὶ <strong>στρατηγοῦ</strong> καὶ ἡγουμένου Ιουδαίων</span><span class="en">Then the people of Israel began to write in their instruments and contracts, In the first year of Simon the high priest, the <u>governor</u> and leader of the Jews.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 14:42</span><span class="l-en" lang="en">1 Macc 14:42</span></strong> <span class="gr">καὶ τοῦ εἶναι ἐπ᾿ αὐτῶν <strong>στρατηγόν</strong> καὶ ὅπως μέλῃ αὐτῷ περὶ τῶν ἁγίων καθιστάναι δι᾿ αὐτοῦ ἐπὶ τῶν ἔργων αὐτῶν καὶ ἐπὶ τῆς χώρας καὶ ἐπὶ τῶν ὅπλων καὶ ἐπὶ τῶν ὀχυρωμάτων</span><span class="en">moreover that he should be their <u>captain</u>, and should take charge of the sanctuary, to set them over their works, and over the country, and over the armour, and over the fortresses, that, I say, he should take charge of the sanctuary;</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 14:47</span><span class="l-en" lang="en">1 Macc 14:47</span></strong> <span class="gr">καὶ ἐπεδέξατο Σιμων καὶ εὐδόκησεν ἀρχιερατεύειν καὶ εἶναι <strong>στρατηγὸς</strong> καὶ ἐθνάρχης τῶν Ιουδαίων καὶ ἱερέων καὶ τοῦ προστατῆσαι πάντων</span><span class="en">Then Simon accepted hereof, and was well pleased to be high priest, and <u>captain</u> and governor of the Jews and priests, and to defend them all.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 16:11</span><span class="l-en" lang="en">1 Macc 16:11</span></strong> <span class="gr">καὶ Πτολεμαῖος ὁ τοῦ Ἀβούβου ἦν καθεσταμένος <strong>στρατηγὸς</strong> εἰς τὸ πεδίον Ιεριχω καὶ ἔσχεν ἀργύριον καὶ χρυσίον πολύ</span><span class="en">Moreover in the plain of Jericho was Ptolemeus the son of Abubus made <u>captain</u>, and he had abundance of silver and gold:</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 3:5</span><span class="l-en" lang="en">2 Macc 3:5</span></strong> <span class="gr">καὶ νικῆσαι τὸν Ονιαν μὴ δυνάμενος ἦλθεν πρὸς Ἀπολλώνιον Θαρσεου τὸν κατ᾿ ἐκεῖνον τὸν καιρὸν Κοίλης Συρίας καὶ Φοινίκης <strong>στρατηγὸν</strong></span><span class="en">And when he could not overcome Onias, he gat him to Apollonius the son of Thraseas, who then was <u>governor</u> of Celosyria and Phenice,</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 4:4</span><span class="l-en" lang="en">2 Macc 4:4</span></strong> <span class="gr">συνορῶν ὁ Ονιας τὸ χαλεπὸν τῆς φιλονεικίας καὶ Ἀπολλώνιον Μενεσθέως τὸν Κοίλης Συρίας καὶ Φοινίκης <strong>στρατηγὸν</strong> συναύξοντα τὴν κακίαν τοῦ Σιμωνος</span><span class="en">Onias seeing the danger of this contention, and that Apollonius, as being the <u>governor</u> of Celosyria and Phenice, did rage, and increase Simon's malice,</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 8:8</span><span class="l-en" lang="en">2 Macc 8:8</span></strong> <span class="gr">συνορῶν δὲ ὁ Φίλιππος κατὰ μικρὸν εἰς προκοπὴν ἐρχόμενον τὸν ἄνδρα πυκνότερον δὲ ἐν ταῖς εὐημερίαις προβαίνοντα πρὸς Πτολεμαῖον τὸν Κοίλης Συρίας καὶ Φοινίκης <strong>στρατηγὸν</strong> ἔγραψεν ἐπιβοηθεῖν τοῖς τοῦ βασιλέως πράγμασιν</span><span class="en">So when Philip saw that this man increased by little and little, and that things prospered with him still more and more, he wrote unto Ptolemeus, the <u>governor</u> of Celosyria and Phenice, to yield more aid to the king's affairs.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 9:19</span><span class="l-en" lang="en">2 Macc 9:19</span></strong> <span class="gr">τοῖς χρηστοῖς Ιουδαίοις τοῖς πολίταις πολλὰ χαίρειν καὶ ὑγιαίνειν καὶ εὖ πράττειν βασιλεὺς καὶ <strong>στρατηγὸς</strong> Ἀντίοχος</span><span class="en">Antiochus, king and <u>governor</u>, to the good Jews his citizens wisheth much joy, health, and prosperity:</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 10:11</span><span class="l-en" lang="en">2 Macc 10:11</span></strong> <span class="gr">οὗτος γὰρ παραλαβὼν τὴν βασιλείαν ἀνέδειξεν ἐπὶ τῶν πραγμάτων Λυσίαν τινά Κοίλης δὲ Συρίας καὶ Φοινίκης <strong>στρατηγὸν</strong> πρώταρχον</span><span class="en">So when he was come to the crown, he set one Lysias over the affairs of his realm, and appointed him chief <u>governor</u> of Celosyria and Phenice.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 10:14</span><span class="l-en" lang="en">2 Macc 10:14</span></strong> <span class="gr">Γοργίας δὲ γενόμενος <strong>στρατηγὸς</strong> τῶν τόπων ἐξενοτρόφει καὶ παρ᾿ ἕκαστα πρὸς τοὺς Ιουδαίους ἐπολεμοτρόφει</span><span class="en">But when Gorgias was <u>governor</u> of the holds, he hired soldiers, and nourished war continually with the Jews;</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 12:2</span><span class="l-en" lang="en">2 Macc 12:2</span></strong> <span class="gr">τῶν δὲ κατὰ τόπον <strong>στρατηγῶν</strong> Τιμόθεος καὶ Ἀπολλώνιος ὁ τοῦ Γενναίου ἔτι δὲ Ἱερώνυμος καὶ Δημοφών πρὸς δὲ τούτοις Νικάνωρ ὁ Κυπριάρχης οὐκ εἴων αὐτοὺς εὐσταθεῖν καὶ τὰ τῆς ἡσυχίας ἄγειν</span><span class="en">But of the <u>governors</u> of several places, Timotheus, and Apollonius the son of Genneus, also Hieronymus, and Demophon, and beside them Nicanor the governor of Cyprus, would not suffer them to be quiet, and live in peace.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 12:32</span><span class="l-en" lang="en">2 Macc 12:32</span></strong> <span class="gr">μετὰ δὲ τὴν λεγομένην πεντηκοστὴν ὥρμησαν ἐπὶ Γοργίαν τὸν τῆς Ιδουμαίας <strong>στρατηγόν</strong></span><span class="en">And after the feast, called Pentecost, they went forth against Gorgias the <u>governor</u> of Idumea,</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 13:24</span><span class="l-en" lang="en">2 Macc 13:24</span></strong> <span class="gr">καὶ τὸν Μακκαβαῖον ἀπεδέξατο κατέλιπεν <strong>στρατηγὸν</strong> ἀπὸ Πτολεμαίδος ἕως τῶν Γερρηνῶν ἡγεμονίδην</span><span class="en">and accepted well of Maccabeus, made him principal <u>governor</u> from Ptolemais unto the Gerrhenians;</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 14:12</span><span class="l-en" lang="en">2 Macc 14:12</span></strong> <span class="gr">προχειρισάμενος δὲ εὐθέως Νικάνορα τὸν γενόμενον ἐλεφαντάρχην καὶ <strong>στρατηγὸν</strong> ἀναδείξας τῆς Ιουδαίας ἐξαπέστειλεν</span><span class="en">And forthwith calling Nicanor, who had been master of the elephants, and making him <u>governor</u> over Judea, he sent him forth,</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 3:12</span><span class="l-en" lang="en">3 Macc 3:12</span></strong> <span class="gr">βασιλεὺς Πτολεμαῖος Φιλοπάτωρ τοῖς κατ᾿ Αἴγυπτον καὶ κατὰ τόπον <strong>στρατηγοῖς</strong> καὶ στρατιώταις χαίρειν καὶ ἐρρῶσθαι</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 4:4</span><span class="l-en" lang="en">3 Macc 4:4</span></strong> <span class="gr">οὕτως γὰρ μετὰ πικρίας ἀνοίκτου ψυχῆς ὑπὸ τῶν κατὰ πόλιν <strong>στρατηγῶν</strong> ὁμοθυμαδὸν ἐξαπεστέλλοντο ὥστε ἐπὶ ταῖς ἐξάλλοις τιμωρίαις καί τινας τῶν ἐχθρῶν λαμβάνοντας πρὸ τῶν ὀφθαλμῶν τὸν κοινὸν ἔλεον καὶ λογιζομένους τὴν ἄδηλον τοῦ βίου καταστροφὴν δακρύειν αὐτῶν τὴν δυσάθλιον ἐξαποστολήν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 4:18</span><span class="l-en" lang="en">3 Macc 4:18</span></strong> <span class="gr">καίπερ ὄντων ἔτι κατὰ τὴν χώραν τῶν πλειόνων τῶν μὲν κατὰ τὰς οἰκίας ἔτι συνεστηκότων τῶν δὲ καὶ κατὰ τόπον ὡς ἀδυνάτου καθεστῶτος πᾶσιν τοῖς ἐπ᾿ Αἴγυπτον <strong>στρατηγοῖς</strong></span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 6:41</span><span class="l-en" lang="en">3 Macc 6:41</span></strong> <span class="gr">συναινέσας δὲ αὐτοῖς ὁ βασιλεὺς ἔγραψεν αὐτοῖς τὴν ὑπογεγραμμένην ἐπιστολὴν πρὸς τοὺς κατὰ πόλιν <strong>στρατηγοὺς</strong> μεγαλοψύχως τὴν ἐκτενίαν ἔχουσαν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 7:1</span><span class="l-en" lang="en">3 Macc 7:1</span></strong> <span class="gr">βασιλεὺς Πτολεμαῖος Φιλοπάτωρ τοῖς κατ᾿ Αἴγυπτον <strong>στρατηγοῖς</strong> καὶ πᾶσιν τοῖς τεταγμένοις ἐπὶ πραγμάτων χαίρειν καὶ ἐρρῶσθαι</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 4:2</span><span class="l-en" lang="en">4 Macc 4:2</span></strong> <span class="gr">ὅθεν ἥκων πρὸς Ἀπολλώνιον τὸν Συρίας τε καὶ Φοινίκης καὶ Κιλικίας <strong>στρατηγὸν</strong> ἔλεγεν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong>Jer 28:23</strong> <span class="gr">καὶ διασκορπιῶ ἐν σοὶ ποιμένα καὶ τὸ ποίμνιον αὐτοῦ καὶ διασκορπιῶ ἐν σοὶ γεωργὸν καὶ τὸ γεώργιον αὐτοῦ καὶ διασκορπιῶ ἐν σοὶ ἡγεμόνας καὶ <strong>στρατηγούς</strong> σου</span><span class="en">And by thee I will scatter the shepherd and his flock; and by thee I will scatter the husbandman and his husbandry; and by thee I will scatter leaders and the <u>captains</u>.</span></li>
+<li><strong>Jer 28:28</strong> <span class="gr">ἁγιάσατε ἐπ᾿ αὐτὴν ἔθνη τὸν βασιλέα τῶν Μήδων καὶ πάσης τῆς γῆς τοὺς ἡγουμένους αὐτοῦ καὶ πάντας τοὺς <strong>στρατηγοὺς</strong> αὐτοῦ</span><span class="en">Bring up nations against her, even the king of the Medes and of the whole earth, his rulers, and all his <u>captains</u>.</span></li>
+<li><strong>Jer 28:57</strong> <span class="gr">καὶ μεθύσει μέθῃ τοὺς ἡγεμόνας αὐτῆς καὶ τοὺς σοφοὺς αὐτῆς καὶ τοὺς <strong>στρατηγοὺς</strong> αὐτῆς λέγει ὁ βασιλεύς κύριος παντοκράτωρ ὄνομα αὐτῷ</span><span class="en">The Lord recompenses, and will make her leaders and her wise men and her <u>captains</u> completely drunk, saith the King, the Lord Almighty is his name.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 23:6</span><span class="l-en" lang="en">Ezek 23:6</span></strong> <span class="gr">ἐνδεδυκότας ὑακίνθινα ἡγουμένους καὶ <strong>στρατηγούς</strong> νεανίσκοι ἐπίλεκτοι πάντες ἱππεῖς ἱππαζόμενοι ἐφ᾿ ἵππων</span><span class="en">clothed with purple, princes and <u>captains</u>; they were young men and choice, all horsemen riding on horses.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 23:12</span><span class="l-en" lang="en">Ezek 23:12</span></strong> <span class="gr">ἐπὶ τοὺς υἱοὺς τῶν Ἀσσυρίων ἐπέθετο ἡγουμένους καὶ <strong>στρατηγοὺς</strong> τοὺς ἐγγὺς αὐτῆς ἐνδεδυκότας εὐπάρυφα ἱππεῖς ἱππαζομένους ἐφ᾿ ἵππων νεανίσκοι ἐπίλεκτοι πάντες</span><span class="en">She doted upon the sons of the Assyrians, princes and <u>captains</u>, her neighbours, clothed with fine linen, horsemen riding on horses; they were all choice young men.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 23:23</span><span class="l-en" lang="en">Ezek 23:23</span></strong> <span class="gr">υἱοὺς Βαβυλῶνος καὶ πάντας τοὺς Χαλδαίους Φακουδ καὶ Σουε καὶ Κουε καὶ πάντας υἱοὺς Ἀσσυρίων μετ᾿ αὐτῶν νεανίσκους ἐπιλέκτους ἡγεμόνας καὶ <strong>στρατηγοὺς</strong> πάντας τρισσοὺς καὶ ὀνομαστοὺς ἱππεύοντας ἐφ᾿ ἵππων</span><span class="en">the children of Babylon, and all the Chaldeans, Phacuc, and Sue, and Hychue, and all the sons of the Assyrians with them; choice young men, governors and <u>captains</u>, all princes and renowned, riding on horses.</span></li>
+<li><strong>Dan(OG) 3:2</strong> <span class="gr">καὶ Ναβουχοδονοσορ βασιλεὺς βασιλέων καὶ κυριεύων τῆς οἰκουμένης ὅλης ἀπέστειλεν ἐπισυναγαγεῖν πάντα τὰ ἔθνη καὶ φυλὰς καὶ γλώσσας σατράπας <strong>στρατηγούς</strong> τοπάρχας καὶ ὑπάτους διοικητὰς καὶ τοὺς ἐπ᾿ ἐξουσιῶν κατὰ χώραν καὶ πάντας τοὺς κατὰ τὴν οἰκουμένην ἐλθεῖν εἰς τὸν ἐγκαινισμὸν τῆς εἰκόνος τῆς χρυσῆς ἣν ἔστησε Ναβουχοδονοσορ ὁ βασιλεύς</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.</span><span class="nb l-en" lang="en">Old Greek version (OG); Brenton translates Theodotion.</span></li>
+<li><strong>Dan 3:2</strong> <span class="gr">καὶ ἀπέστειλεν συναγαγεῖν τοὺς ὑπάτους καὶ τοὺς <strong>στρατηγοὺς</strong> καὶ τοὺς τοπάρχας ἡγουμένους καὶ τυράννους καὶ τοὺς ἐπ᾿ ἐξουσιῶν καὶ πάντας τοὺς ἄρχοντας τῶν χωρῶν ἐλθεῖν εἰς τὰ ἐγκαίνια τῆς εἰκόνος ἧς ἔστησεν Ναβουχοδονοσορ ὁ βασιλεύς</span><span class="en">And he sent forth to gather the governors, and the <u>captains</u>, and the heads of provinces, chiefs, and princes, and those who were in authority, and all the rulers of districts, to come to the dedication of the image.</span></li>
+<li><strong>Dan 3:3</strong> <span class="gr">καὶ συνήχθησαν οἱ τοπάρχαι ὕπατοι <strong>στρατηγοί</strong> ἡγούμενοι τύραννοι μεγάλοι οἱ ἐπ᾿ ἐξουσιῶν καὶ πάντες οἱ ἄρχοντες τῶν χωρῶν εἰς τὸν ἐγκαινισμὸν τῆς εἰκόνος ἧς ἔστησεν Ναβουχοδονοσορ ὁ βασιλεύς καὶ εἱστήκεισαν ἐνώπιον τῆς εἰκόνος ἧς ἔστησεν Ναβουχοδονοσορ</span><span class="en">So the heads of provinces, the governors, the <u>captains</u>, the chiefs, the great princes, those who were in authority, and all the rulers of districts, were gathered to the dedication of the image which king Nabuchodonosor had set up; and they stood before the image.</span></li>
+<li><strong>Dan 3:94</strong> <span class="gr">καὶ συνάγονται οἱ σατράπαι καὶ οἱ <strong>στρατηγοὶ</strong> καὶ οἱ τοπάρχαι καὶ οἱ δυνάσται τοῦ βασιλέως καὶ ἐθεώρουν τοὺς ἄνδρας ὅτι οὐκ ἐκυρίευσεν τὸ πῦρ τοῦ σώματος αὐτῶν καὶ ἡ θρὶξ τῆς κεφαλῆς αὐτῶν οὐκ ἐφλογίσθη καὶ τὰ σαράβαρα αὐτῶν οὐκ ἠλλοιώθη καὶ ὀσμὴ πυρὸς οὐκ ἦν ἐν αὐτοῖς</span><span class="en">Then were assembled the satraps, and <u>captains</u>, and heads of provinces, and the royal princes; and they saw the men, and perceived that the fire had not had power against their bodies, and the hair of their head was not burnt, and their coats were not scorched, nor was the smell of fire upon them.</span></li>
+<li><strong>Dan 6:8</strong> <span class="gr">συνεβουλεύσαντο πάντες οἱ ἐπὶ τῆς βασιλείας σου <strong>στρατηγοὶ</strong> καὶ σατράπαι ὕπατοι καὶ τοπάρχαι τοῦ στῆσαι στάσει βασιλικῇ καὶ ἐνισχῦσαι ὁρισμόν ὅπως ὃς ἂν αἰτήσῃ αἴτημα παρὰ παντὸς θεοῦ καὶ ἀνθρώπου ἕως ἡμερῶν τριάκοντα ἀλλ᾿ ἢ παρὰ σοῦ βασιλεῦ ἐμβληθήσεται εἰς τὸν λάκκον τῶν λεόντων</span><span class="en">All who preside over thy kingdom, <u>captains</u> and satraps, chiefs and local governors, have taken counsel together, to establish by a royal statute and to confirm a decree, that whosoever shall ask a petition of any god or man for thirty days, save of thee, O king, shall be cast into the den of lions.</span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 16:20</span><span class="l-en" lang="en">Acts 16:20</span></strong> <span class="gr">καὶ προσαγαγόντες αὐτοὺς τοῖς <strong>στρατηγοῖς</strong> εἶπαν Οὗτοι οἱ ἄνθρωποι ἐκταράσσουσιν ἡμῶν τὴν πόλιν, Ἰουδαῖοι ὑπάρχοντες,</span><span class="en">And brought them to the <u>magistrates</u>, saying, These men, being Jews, do exceedingly trouble our city, <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 16:22</span><span class="l-en" lang="en">Acts 16:22</span></strong> <span class="gr">καὶ συνεπέστη ὁ ὄχλος κατ’ αὐτῶν, καὶ οἱ <strong>στρατηγοὶ</strong> περιρήξαντες αὐτῶν τὰ ἱμάτια ἐκέλευον ῥαβδίζειν,</span><span class="en">And the multitude rose up together against them: and the <u>magistrates</u> rent off their clothes, and commanded to beat them. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 16:35</span><span class="l-en" lang="en">Acts 16:35</span></strong> <span class="gr">Ἡμέρας δὲ γενομένης ἀπέστειλαν οἱ <strong>στρατηγοὶ</strong> τοὺς ῥαβδούχους λέγοντες Ἀπόλυσον τοὺς ἀνθρώπους ἐκείνους.</span><span class="en">And when it was day, the <u>magistrates</u> sent the serjeants, saying, Let those men go. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 16:36</span><span class="l-en" lang="en">Acts 16:36</span></strong> <span class="gr">ἀπήγγειλεν δὲ ὁ δεσμοφύλαξ τοὺς λόγους τούτους πρὸς τὸν Παῦλον, ὅτι Ἀπέσταλκαν οἱ <strong>στρατηγοὶ</strong> ἵνα ἀπολυθῆτε. νῦν οὖν ἐξελθόντες πορεύεσθε ἐν εἰρήνῃ.</span><span class="en">And the keeper of the prison told this saying to Paul, The <u>magistrates</u> have sent to let you go: now therefore depart, and go in peace. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 16:38</span><span class="l-en" lang="en">Acts 16:38</span></strong> <span class="gr">ἀπήγγειλαν δὲ τοῖς <strong>στρατηγοῖς</strong> οἱ ῥαβδοῦχοι τὰ ῥήματα ταῦτα. ἐφοβήθησαν δὲ ἀκούσαντες ὅτι Ῥωμαῖοί εἰσιν,</span><span class="en">And the serjeants told these words unto the <u>magistrates</u>: and they feared, when they heard that they were Romans. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Hoofdman van de tempelwacht</span><span class="l-en" lang="en">C. Captain of the temple guard</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>hoofdman · tempeloverste · commandant</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>captain · temple commander · officer</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Lk 22:4</span><span class="l-en" lang="en">Luke 22:4</span></strong> <span class="gr">καὶ ἀπελθὼν συνελάλησεν τοῖς ἀρχιερεῦσιν καὶ <strong>στρατηγοῖς</strong> τὸ πῶς αὐτοῖς παραδῷ αὐτόν.</span><span class="en">And he went his way, and communed with the chief priests and <u>captains</u>, how he might betray him unto them. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 22:52</span><span class="l-en" lang="en">Luke 22:52</span></strong> <span class="gr">Εἶπεν δὲ Ἰησοῦς πρὸς τοὺς παραγενομένους ἐπ’ αὐτὸν ἀρχιερεῖς καὶ <strong>στρατηγοὺς</strong> τοῦ ἱεροῦ καὶ πρεσβυτέρους Ὡς ἐπὶ λῃστὴν ἐξήλθατε μετὰ μαχαιρῶν καὶ ξύλων;</span><span class="en">Then Jesus said unto the chief priests, and <u>captains</u> of the temple, and the elders, which were come to him, Be ye come out, as against a thief, with swords and staves? <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 4:1</span><span class="l-en" lang="en">Acts 4:1</span></strong> <span class="gr">Λαλούντων δὲ αὐτῶν πρὸς τὸν λαὸν, ἐπέστησαν αὐτοῖς οἱ ἱερεῖς καὶ ὁ <strong>στρατηγὸς</strong> τοῦ ἱεροῦ καὶ οἱ Σαδδουκαῖοι,</span><span class="en">And as they spake unto the people, the priests, and the <u>captain</u> of the temple, and the Sadducees, came upon them, <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 5:24</span><span class="l-en" lang="en">Acts 5:24</span></strong> <span class="gr">ὡς δὲ ἤκουσαν τοὺς λόγους τούτους ὅ τε <strong>στρατηγὸς</strong> τοῦ ἱεροῦ καὶ οἱ ἀρχιερεῖς, διηπόρουν περὶ αὐτῶν τί ἂν γένοιτο τοῦτο.</span><span class="en">Now when the high priest and the <u>captain</u> of the temple and the chief priests heard these things, they doubted of them whereunto this would grow. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 5:26</span><span class="l-en" lang="en">Acts 5:26</span></strong> <span class="gr">Τότε ἀπελθὼν ὁ <strong>στρατηγὸς</strong> σὺν τοῖς ὑπηρέταις ἦγεν αὐτούς, οὐ μετὰ βίας, ἐφοβοῦντο γὰρ τὸν λαόν, μὴ λιθασθῶσιν·</span><span class="en">Then went the <u>captain</u> with the officers, and brought them without violence: for they feared the people, lest they should have been stoned. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">D. Hemelse vorst van een volk</span><span class="l-en" lang="en">D. Heavenly prince of a nation</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>aanvoerder · vorst · bevelhebber</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>commander · prince · captain</b></p>
+<ul>
+<li><strong>Dan(OG) 10:13</strong> <span class="gr">καὶ ὁ <strong>στρατηγὸς</strong> βασιλέως Περσῶν ἀνθειστήκει ἐναντίον μου εἴκοσι καὶ μίαν ἡμέραν καὶ ἰδοὺ Μιχαηλ εἷς τῶν ἀρχόντων τῶν πρώτων ἐπῆλθε βοηθῆσαί μοι καὶ αὐτὸν ἐκεῖ κατέλιπον μετὰ τοῦ <strong>στρατηγοῦ</strong> τοῦ βασιλέως Περσῶν</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.</span><span class="nb l-en" lang="en">Old Greek version (OG); Brenton translates Theodotion.</span></li>
+<li><strong>Dan(OG) 10:20</strong> <span class="gr">καὶ εἶπεν πρός με γινώσκεις τί ἦλθον πρὸς σέ καὶ νῦν ἐπιστρέψω διαμάχεσθαι μετὰ τοῦ <strong>στρατηγοῦ</strong> βασιλέως τῶν Περσῶν καὶ ἐγὼ ἐξεπορευόμην καὶ ἰδοὺ <strong>στρατηγὸς</strong> Ἑλλήνων εἰσεπορεύετο</span><span class="en">—</span><span class="nb l-nl" lang="nl">Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.</span><span class="nb l-en" lang="en">Old Greek version (OG); Brenton translates Theodotion.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>στρατηγ-ός, ὁ […] leader or commander of an army, general, Archil. 58.1 […] 2. generally, commander, governor […] II. at Athens, the title of 10 officers elected by yearly vote to command the army and navy, and conduct the war-department at home, commanders in chief and ministers of war […] 2. also of chief magistrates of the cities of Asia Minor, Hdt. 5.38 […] 3. in Ptolemaic and Roman Egypt, military and civil governor of a nome […] also of the duumviri or chief magistrates of Roman colonies, as of Philippi, Act.Ap. 16.20 […] 5. an officer who had the custody of the Temple at Jerusalem […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>στρατηγός, -οῦ, ὁ (&lt; στρατός, ἄγω), […] a military commander, a general (Hdt., al.). A civic commander, a governor, magistrate (Hdt., Xen., al.): Ac 16:20, 22, 35, 36, 38. The commander of the Levitical guard of the Temple, ὁ σ. τ. ἱεροῦ (EV, captain of the Temple): Ac 4:1 5:24, 26; pl., Lk 22:4, 52. SYN.: ἄρχων (cf. EGT on Ac 16:20; Ramsay, St. Paul, 217).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

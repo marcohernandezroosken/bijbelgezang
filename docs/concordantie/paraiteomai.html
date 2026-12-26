@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>παραιτέομαι — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>παραιτέομαι</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span><span class="l-nl" lang="nl">LXX 5 · deutero 3 · NT 12 · 1 Henoch 1</span><span class="l-en" lang="en">LXX 5 · deutero 3 · NT 12 · 1 Enoch 1</span></span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (παραιτέομαι vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat παραιτέομαι weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).</p>
+<p class="l-en" lang="en">For each verse: the Greek text (παραιτέομαι in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders παραιτέομαι underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: αἰτέω (vragen). αἰτία (oorzaak, aanklacht) en αἴτιος (schuldig) hebben een andere betekenis en zijn niet opgenomen.</span><span class="l-en" lang="en">Base word: αἰτέω (ask). αἰτία (cause, charge) and αἴτιος (guilty) have a different meaning and are not included.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="aiteo.html">αἰτέω</a> · werkwoord · vragen, verzoeken · LXX 74 · deutero 13 · NT 70</span><span class="l-en" lang="en"><a href="aiteo.html">αἰτέω</a> · verb · ask, request · LXX 74 · deutero 13 · NT 70</span></li>
+<li><span class="l-nl" lang="nl"><a href="aitema.html">αἴτημα</a> · zelfstandig naamwoord · verzoek, wat gevraagd wordt · LXX 14 · deutero 1 · NT 3</span><span class="l-en" lang="en"><a href="aitema.html">αἴτημα</a> · noun · request, thing asked · LXX 14 · deutero 1 · NT 3</span></li>
+<li><span class="l-nl" lang="nl"><a href="aitesis.html">αἴτησις</a> · zelfstandig naamwoord · verzoek, vraag · LXX 3</span><span class="l-en" lang="en"><a href="aitesis.html">αἴτησις</a> · noun · request, petition · LXX 3</span></li>
+<li><span class="l-nl" lang="nl"><a href="apaiteo.html">ἀπαιτέω</a> · werkwoord · terugvragen, opeisen · LXX 9 · deutero 2 · NT 2</span><span class="l-en" lang="en"><a href="apaiteo.html">ἀπαιτέω</a> · verb · ask back, demand · LXX 9 · deutero 2 · NT 2</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">ἀπαίτησις · zelfstandig naamwoord · het opeisen, vordering · LXX 3 · deutero 2</span><span class="l-en" lang="en">ἀπαίτησις · noun · demand, exaction · LXX 3 · deutero 2</span></li>
+<li><span class="l-nl" lang="nl">ἀπαραίτητος · bijvoeglijk naamwoord · onverbiddelijk, onvermijdelijk · deutero 2 (Wijsh 16:4, Wijsh 16:16)</span><span class="l-en" lang="en">ἀπαραίτητος · adjective · inexorable, unavoidable · deutero 2 (Wis 16:4, Wis 16:16)</span></li>
+<li><span class="l-nl" lang="nl">ἐξαιτέω · werkwoord · opeisen (ἐξαιτέομαι) · NT 1 (Lk 22:31)</span><span class="l-en" lang="en">ἐξαιτέω · verb · demand (ἐξαιτέομαι) · NT 1 (Luke 22:31)</span></li>
+<li><span class="l-nl" lang="nl">ἐπαιτέω · werkwoord · bedelen · LXX 1 · deutero 1 · NT 2 (Ps 108:10, Sir 40:28, Lk 16:3, Lk 18:35)</span><span class="l-en" lang="en">ἐπαιτέω · verb · beg · LXX 1 · deutero 1 · NT 2 (Ps 108:10, Sir 40:28, Luke 16:3, Luke 18:35)</span></li>
+<li><span class="l-nl" lang="nl">ἐπαίτησις · zelfstandig naamwoord · het bedelen · deutero 2 (Sir 40:28, Sir 40:30)</span><span class="l-en" lang="en">ἐπαίτησις · noun · begging · deutero 2 (Sir 40:28, Sir 40:30)</span></li>
+<li><span class="l-nl" lang="nl">προσαιτέω · werkwoord · bedelen · LXX 1 · NT 1 (Job 27:14, Joh 9:8)</span><span class="l-en" lang="en">προσαιτέω · verb · beg · LXX 1 · NT 1 (Job 27:14, John 9:8)</span></li>
+<li><span class="l-nl" lang="nl">προσαίτης · zelfstandig naamwoord · bedelaar · NT 2 (Mk 10:46, Joh 9:8)</span><span class="l-en" lang="en">προσαίτης · noun · beggar · NT 2 (Mark 10:46, John 9:8)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in deze woordfamilie: αἰτέω.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in this word family: αἰτέω.</span></p>
+<h2><span class="l-nl" lang="nl">A. Verzoeken, iemand vrij vragen, om toestemming of genade vragen</span><span class="l-en" lang="en">A. To request, beg someone off, ask leave or mercy</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>verzoeken · smeken · toestemming vragen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>request · beg · ask leave</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 20:6</span><span class="l-en" lang="en">1 Kgdms 20:6</span></strong> <span class="gr">ἐὰν ἐπισκεπτόμενος ἐπισκέψηταί με ὁ πατήρ σου καὶ ἐρεῖς <strong>παραιτούμενος</strong> <strong>παρῃτήσατο</strong> ἀπ᾿ ἐμοῦ Δαυιδ δραμεῖν ἕως εἰς Βηθλεεμ τὴν πόλιν αὐτοῦ ὅτι θυσία τῶν ἡμερῶν ἐκεῖ ὅλῃ τῇ φυλῇ</span><span class="en">And if thy father do in anywise enquire for me, then shalt thou say, David earnestly <u>asked</u> <u>leave</u> of me to run to Bethleem his city, for there is there a yearly sacrifice for all the family.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 20:28</span><span class="l-en" lang="en">1 Kgdms 20:28</span></strong> <span class="gr">καὶ ἀπεκρίθη Ιωναθαν τῷ Σαουλ καὶ εἶπεν αὐτῷ <strong>παρῄτηται</strong> Δαυιδ παρ᾿ ἐμοῦ ἕως εἰς Βηθλεεμ τὴν πόλιν αὐτοῦ πορευθῆναι</span><span class="en">And Jonathan answered Saul, and said to him, David <u>asked</u> leave of me to go as far as Bethleem his city;</span></li>
+<li><strong><span class="l-nl" lang="nl">Est 4:8</span><span class="l-en" lang="en">Esth 4:8</span></strong> <span class="gr">καὶ τὸ ἀντίγραφον τὸ ἐν Σούσοις ἐκτεθὲν ὑπὲρ τοῦ ἀπολέσθαι αὐτοὺς ἔδωκεν αὐτῷ δεῖξαι τῇ Εσθηρ καὶ εἶπεν αὐτῷ ἐντείλασθαι αὐτῇ εἰσελθούσῃ <strong>παραιτήσασθαι</strong> τὸν βασιλέα καὶ ἀξιῶσαι αὐτὸν περὶ τοῦ λαοῦ μνησθεῖσα ἡμερῶν ταπεινώσεώς σου ὡς ἐτράφης ἐν χειρί μου διότι Αμαν ὁ δευτερεύων τῷ βασιλεῖ ἐλάλησεν καθ᾿ ἡμῶν εἰς θάνατον ἐπικάλεσαι τὸν κύριον καὶ λάλησον τῷ βασιλεῖ περὶ ἡμῶν καὶ ῥῦσαι ἡμᾶς ἐκ θανάτου</span><span class="en">And he gave him the copy of the writing that was published in Susa concerning their destruction, to shew to Esther; and told him to charge her to go in and intreat the king, and to <u>beg</u> him for the people, remembering, said he, the days of thy low estate, how thou wert nursed by my hand: because Aman who holds the next place to the king has spoken against us for death. Do thou call upon the Lord, and speak to the king concerning us, to deliver us from death.</span></li>
+<li><strong><span class="l-nl" lang="nl">Est 7:7</span><span class="l-en" lang="en">Esth 7:7</span></strong> <span class="gr">ὁ δὲ βασιλεὺς ἐξανέστη ἐκ τοῦ συμποσίου εἰς τὸν κῆπον ὁ δὲ Αμαν <strong>παρῃτεῖτο</strong> τὴν βασίλισσαν ἑώρα γὰρ ἑαυτὸν ἐν κακοῖς ὄντα</span><span class="en">And the king rose up from the banquet to go into the garden: and Aman began to <u>intreat</u> the queen; for he saw that he was in an evil case.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 6:27</span><span class="l-en" lang="en">3 Macc 6:27</span></strong> <span class="gr">λύσατε ἐκλύσατε ἄδικα δεσμά εἰς τὰ ἴδια μετ᾿ εἰρήνης ἐξαποστείλατε τὰ προπεπραγμένα <strong>παραιτησάμενοι</strong></span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">Mk 15:6</span><span class="l-en" lang="en">Mark 15:6</span></strong> <span class="gr">Κατὰ δὲ ἑορτὴν ἀπέλυεν αὐτοῖς ἕνα δέσμιον ὃν <strong>παρῃτοῦντο</strong>.</span><span class="en">Now at that feast he released unto them one prisoner, whomsoever they <u>desired</u>. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 12:19</span><span class="l-en" lang="en">Heb 12:19</span></strong> <span class="gr">καὶ σάλπιγγος ἤχῳ καὶ φωνῇ ῥημάτων, ἧς οἱ ἀκούσαντες <strong>παρῃτήσαντο</strong> μὴ προστεθῆναι αὐτοῖς λόγον·</span><span class="en">And the sound of a trumpet, and the voice of words; which voice they that heard <u>intreated</u> that the word should not be spoken to them any more: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Henoch 106:7</span><span class="l-en" lang="en">1 Enoch 106:7</span></strong> <span class="gr">καὶ <strong>παραιτοῦμαι</strong>, π[άτερ, καὶ] δέομαι, βάδισον πρὸς Ἑνὼ[χ τὸν πατέρα ἡμῶν καὶ ἐρώτησον] . . .</span><span class="en">And I <u>ask</u> <em>you</em>, ⟦father, and⟧ I beg <em>you</em>: go to Eno⟦ch, our father, and ask⟧ […]”</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Afwijzen, vermijden, zich verontschuldigen</span><span class="l-en" lang="en">B. To refuse, avoid, excuse oneself</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>afwijzen · weigeren · zich verontschuldigen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>refuse · avoid · make excuse</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">2 Makk 2:31</span><span class="l-en" lang="en">2 Macc 2:31</span></strong> <span class="gr">τὸ δὲ σύντομον τῆς λέξεως μεταδιώκειν καὶ τὸ ἐξεργαστικὸν τῆς πραγματείας <strong>παραιτεῖσθαι</strong> τῷ τὴν μετάφρασιν ποιουμένῳ συγχωρητέον</span><span class="en">but to use brevity, and <u>avoid</u> much labouring of the work, is to be granted to him that will make an abridgement.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Makk 11:2</span><span class="l-en" lang="en">4 Macc 11:2</span></strong> <span class="gr">οὐ μέλλω τύραννε πρὸς τὸν ὑπὲρ τῆς ἀρετῆς βασανισμὸν <strong>παραιτεῖσθαι</strong></span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 14:18</span><span class="l-en" lang="en">Luke 14:18</span></strong> <span class="gr">καὶ ἤρξαντο ἀπὸ μιᾶς πάντες <strong>παραιτεῖσθαι</strong>. ὁ πρῶτος εἶπεν αὐτῷ Ἀγρὸν ἠγόρασα, καὶ ἔχω ἀνάγκην ἐξελθὼν ἰδεῖν αὐτόν· ἐρωτῶ σε, ἔχε με <strong>παρῃτημένον</strong>.</span><span class="en">And they all with one consent began to <u>make excuse</u>. The first said unto him, I have bought a piece of ground, and I must needs go and see it: I pray thee have me <u>excused</u>. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 14:19</span><span class="l-en" lang="en">Luke 14:19</span></strong> <span class="gr">καὶ ἕτερος εἶπεν Ζεύγη βοῶν ἠγόρασα πέντε, καὶ πορεύομαι δοκιμάσαι αὐτά· ἐρωτῶ σε, ἔχε με <strong>παρῃτημένον</strong>.</span><span class="en">And another said, I have bought five yoke of oxen, and I go to prove them: I pray thee have me <u>excused</u>. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 25:11</span><span class="l-en" lang="en">Acts 25:11</span></strong> <span class="gr">εἰ μὲν οὖν ἀδικῶ καὶ ἄξιον θανάτου πέπραχά τι, οὐ <strong>παραιτοῦμαι</strong> τὸ ἀποθανεῖν· εἰ δὲ οὐδέν ἐστιν ὧν οὗτοι κατηγοροῦσίν μου, οὐδείς με δύναται αὐτοῖς χαρίσασθαι· Καίσαρα ἐπικαλοῦμαι.</span><span class="en">For if I be an offender, or have committed any thing worthy of death, I <u>refuse</u> not to die: but if there be none of these things whereof these accuse me, no man may deliver me unto them. I appeal unto Caesar. <em>(KJV)</em></span></li>
+<li><strong>1 Tim 4:7</strong> <span class="gr">τοὺς δὲ βεβήλους καὶ γραώδεις μύθους <strong>παραιτοῦ</strong>. γύμναζε δὲ σεαυτὸν πρὸς εὐσέβειαν.</span><span class="en">But <u>refuse</u> profane and old wives’ fables, and exercise thyself rather unto godliness. <em>(KJV)</em></span></li>
+<li><strong>1 Tim 5:11</strong> <span class="gr">νεωτέρας δὲ χήρας <strong>παραιτοῦ·</strong> ὅταν γὰρ καταστρηνιάσωσιν τοῦ Χριστοῦ, γαμεῖν θέλουσιν,</span><span class="en">But the younger widows <u>refuse</u>: for when they have begun to wax wanton against Christ, they will marry; <em>(KJV)</em></span></li>
+<li><strong>2 Tim 2:23</strong> <span class="gr">τὰς δὲ μωρὰς καὶ ἀπαιδεύτους ζητήσεις <strong>παραιτοῦ</strong>, εἰδὼς ὅτι γεννῶσιν μάχας·</span><span class="en">But foolish and unlearned questions <u>avoid</u>, knowing that they do gender strifes. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Tit 3:10</span><span class="l-en" lang="en">Titus 3:10</span></strong> <span class="gr">αἱρετικὸν ἄνθρωπον μετὰ μίαν καὶ δευτέραν νουθεσίαν <strong>παραιτοῦ</strong>,</span><span class="en">A man that is an heretick after the first and second admonition <u>reject</u>; <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 12:25</span><span class="l-en" lang="en">Heb 12:25</span></strong> <span class="gr">Βλέπετε μὴ <strong>παραιτήσησθε</strong> τὸν λαλοῦντα· εἰ γὰρ ἐκεῖνοι οὐκ ἐξέφυγον ἐπὶ γῆς <strong>παραιτησάμενοι</strong> τὸν χρηματίζοντα, πολὺ μᾶλλον ἡμεῖς οἱ τὸν ἀπ’ οὐρανῶν ἀποστρεφόμενοι·</span><span class="en">See that ye <u>refuse</u> not him that speaketh. For if they escaped not who <u>refused</u> him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven: <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>παραιτ-έομαι, beg of or from another, ask as a favour of him, τινά τι Pl. Ap. 27b, etc.; τι Hdt. 1.24 […] having obtained the king's leave, Hdt. 6.24 […] 3. c. acc. et inf., entreat one to.., Hdt. 1.90 […] II. c. acc. rei, avert by entreaty, deprecate, τὴν ὀργήν Aeschin. 3.198 […] τὸ ἀποθανεῖν Act.Ap. 25.11 […] 2. decline, deprecate […] 1 Ep.Ti. 4.7 […] reject the use of, avoid […] 3. c. acc. pers., ask him to excuse one, decline his invitation […] abs., Ev.Luc. 14.18 […] III. c. acc. pers., intercede for, beg off, esp. from punishment […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>παρ-αιτέομαι, -οῦμαι, […] to beg of or from another: Mk 15:6 (Rec. ὅνπερ ᾐτοῦντο, v. Field, Notes, 43). to deprecate; prop., c. neg., to entreat that not (Thuc., al.): He 12:19; to refuse, decline, avoid: c. acc., I Ti 4:7 5:11, II Ti 2:23, Tit 3:10, He 12:25 (EV; but v. Field, Notes, 234). to beg off, ask to be excused, excuse (Polyb., al.): Lk 14:18, 19 (He 12:25, Field, Notes, 234).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

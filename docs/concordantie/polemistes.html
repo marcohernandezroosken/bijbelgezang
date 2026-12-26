@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>πολεμιστής — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>πολεμιστής</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span>LXX 41 · deutero 9</span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (πολεμιστής vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat πολεμιστής weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). In 1 Henoch komt πολεμιστής niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (πολεμιστής in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders πολεμιστής underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). πολεμιστής does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά, στρατεύομαι) en “gevecht” (μάχη) horen bij andere stammen.</span><span class="l-en" lang="en">Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="polemos.html">πόλεμος</a> · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1</span><span class="l-en" lang="en"><a href="polemos.html">πόλεμος</a> · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1</span></li>
+<li><span class="l-nl" lang="nl"><a href="polemeo.html">πολεμέω</a> · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2</span><span class="l-en" lang="en"><a href="polemeo.html">πολεμέω</a> · verb · make war, fight · LXX 134 · deutero 62 · NT 7 · Brenton only 2</span></li>
+<li><span class="l-nl" lang="nl"><a href="ekpolemeo.html">ἐκπολεμέω</a> · werkwoord · beoorlogen, uitvechten · LXX 8 · deutero 4</span><span class="l-en" lang="en"><a href="ekpolemeo.html">ἐκπολεμέω</a> · verb · make war on, fight out · LXX 8 · deutero 4</span></li>
+<li><span class="l-nl" lang="nl"><a href="polemios.html">πολέμιος</a> · bijvoeglijk naamwoord · vijandig; vijand · LXX 4 · deutero 37 · alleen Brenton 2</span><span class="l-en" lang="en"><a href="polemios.html">πολέμιος</a> · adjective · hostile; enemy · LXX 4 · deutero 37 · Brenton only 2</span></li>
+<li><span class="l-nl" lang="nl"><a href="polemikos.html">πολεμικός</a> · bijvoeglijk naamwoord · oorlogs-, voor de oorlog · LXX 10 · deutero 5</span><span class="l-en" lang="en"><a href="polemikos.html">πολεμικός</a> · adjective · of war, for war · LXX 10 · deutero 5</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">συμπολεμέω · werkwoord · samen oorlog voeren · LXX 2 (Joz 10:14, Joz 10:42)</span><span class="l-en" lang="en">συμπολεμέω · verb · fight alongside · LXX 2 (Josh 10:14, Josh 10:42)</span></li>
+<li><span class="l-nl" lang="nl">συνεκπολεμέω · werkwoord · mee uitvechten · LXX 2 · deutero 1 (Deut 1:30, Deut 20:4, Wijsh 5:20)</span><span class="l-en" lang="en">συνεκπολεμέω · verb · fight on the side of · LXX 2 · deutero 1 (Deut 1:30, Deut 20:4, Wis 5:20)</span></li>
+<li><span class="l-nl" lang="nl">καταπολεμέω · werkwoord · in de oorlog verslaan, bestrijden · LXX 1 (Joz 10:25)</span><span class="l-en" lang="en">καταπολεμέω · verb · war down, attack · LXX 1 (Josh 10:25)</span></li>
+<li><span class="l-nl" lang="nl">ἀντιπολεμέω · werkwoord · oorlog voeren tegen · LXX 1 (Jes 41:12)</span><span class="l-en" lang="en">ἀντιπολεμέω · verb · make war against · LXX 1 (Isa 41:12)</span></li>
+<li><span class="l-nl" lang="nl">πολεμόω · werkwoord · tot vijand maken · deutero 1 (4 Makk 4:21)</span><span class="l-en" lang="en">πολεμόω · verb · make an enemy of · deutero 1 (4 Macc 4:21)</span></li>
+<li><span class="l-nl" lang="nl">πολεμοτροφέω · werkwoord · de oorlog gaande houden · deutero 3 (2 Makk 10:14, 2 Makk 10:15, 2 Makk 14:6)</span><span class="l-en" lang="en">πολεμοτροφέω · verb · keep up the war · deutero 3 (2 Macc 10:14, 2 Macc 10:15, 2 Macc 14:6)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in deze woordfamilie: πόλεμος, πολεμέω.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in this word family: πόλεμος, πολεμέω.</span></p>
+<h2><span class="l-nl" lang="nl">A. Krijgsman, soldaat</span><span class="l-en" lang="en">A. Man of war, soldier</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>krijgsman · strijder · soldaat</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>warrior · fighter · soldier</b></p>
+<ul>
+<li><strong>Num 31:27</strong> <span class="gr">καὶ διελεῖτε τὰ σκῦλα ἀνὰ μέσον τῶν <strong>πολεμιστῶν</strong> τῶν ἐκπορευομένων εἰς τὴν παράταξιν καὶ ἀνὰ μέσον πάσης συναγωγῆς</span><span class="en">And ye shall divide the spoils between the <u>warriors</u> that went out to battle, and the whole congregation.</span></li>
+<li><strong>Num 31:28</strong> <span class="gr">καὶ ἀφελεῖτε τέλος κυρίῳ παρὰ τῶν ἀνθρώπων τῶν <strong>πολεμιστῶν</strong> τῶν ἐκπεπορευμένων εἰς τὴν παράταξιν μίαν ψυχὴν ἀπὸ πεντακοσίων ἀπὸ τῶν ἀνθρώπων καὶ ἀπὸ τῶν κτηνῶν καὶ ἀπὸ τῶν βοῶν καὶ ἀπὸ τῶν προβάτων καὶ ἀπὸ τῶν αἰγῶν</span><span class="en">And ye shall take a tribute for the Lord from the <u>warriors</u> that went out to battle; one soul out of five hundred, from the men, and from the cattle, even from the oxen, and from the sheep, and from the asses; and ye shall take from their half.</span></li>
+<li><strong>Num 31:32</strong> <span class="gr">καὶ ἐγενήθη τὸ πλεόνασμα τῆς προνομῆς ὃ ἐπρονόμευσαν οἱ ἄνδρες οἱ <strong>πολεμισταί</strong> ἀπὸ τῶν προβάτων ἑξακόσιαι χιλιάδες καὶ ἑβδομήκοντα καὶ πέντε χιλιάδες</span><span class="en">And that which remained of the spoil which the <u>warriors</u> took, was—of the sheep, six hundred and seventy-five thousand:</span></li>
+<li><strong>Num 31:42</strong> <span class="gr">ἀπὸ τοῦ ἡμισεύματος τῶν υἱῶν Ισραηλ οὓς διεῖλεν Μωυσῆς ἀπὸ τῶν ἀνδρῶν τῶν <strong>πολεμιστῶν</strong></span><span class="en">from the half belonging to the children of Israel, whom Moses separated from the <u>men of war</u>.</span></li>
+<li><strong>Num 31:49</strong> <span class="gr">καὶ εἶπαν πρὸς Μωυσῆν οἱ παῖδές σου εἰλήφασιν τὸ κεφάλαιον τῶν ἀνδρῶν τῶν <strong>πολεμιστῶν</strong> τῶν παρ᾿ ἡμῶν καὶ οὐ διαπεφώνηκεν ἀπ᾿ αὐτῶν οὐδὲ εἷς</span><span class="en">Thy servants have taken the sum of the <u>men of war</u> with us, and not one is missing.</span></li>
+<li><strong>Num 31:53</strong> <span class="gr">καὶ οἱ ἄνδρες οἱ <strong>πολεμισταὶ</strong> ἐπρονόμευσαν ἕκαστος ἑαυτῷ</span><span class="en">For the <u>men of war</u> took plunder every one for himself.</span></li>
+<li><strong>Deut 2:14</strong> <span class="gr">καὶ αἱ ἡμέραι ἃς παρεπορεύθημεν ἀπὸ Καδης Βαρνη ἕως οὗ παρήλθομεν τὴν φάραγγα Ζαρετ τριάκοντα καὶ ὀκτὼ ἔτη ἕως οὗ διέπεσεν πᾶσα γενεὰ ἀνδρῶν <strong>πολεμιστῶν</strong> ἀποθνῄσκοντες ἐκ τῆς παρεμβολῆς καθότι ὤμοσεν αὐτοῖς ὁ θεός</span><span class="en">And the days in which we travelled from Cades Barne till we crossed the valley of Zaret, were thirty and eight years, until the whole generation of the <u>men of war</u> failed, dying out of the camp, as the Lord God sware to them.</span></li>
+<li><strong>Deut 2:16</strong> <span class="gr">καὶ ἐγενήθη ἐπεὶ διέπεσαν πάντες οἱ ἄνδρες οἱ <strong>πολεμισταὶ</strong> ἀποθνῄσκοντες ἐκ μέσου τοῦ λαοῦ</span><span class="en">And it came to pass when all the <u>men of war</u> dying out of the midst of the people had fallen,</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 8:1</span><span class="l-en" lang="en">Josh 8:1</span></strong> <span class="gr">καὶ εἶπεν κύριος πρὸς Ἰησοῦν μὴ φοβηθῇς μηδὲ δειλιάσῃς λαβὲ μετὰ σοῦ τοὺς ἄνδρας πάντας τοὺς <strong>πολεμιστὰς</strong> καὶ ἀναστὰς ἀνάβηθι εἰς Γαι ἰδοὺ δέδωκα εἰς τὰς χεῖράς σου τὸν βασιλέα Γαι καὶ τὴν γῆν αὐτοῦ</span><span class="en">And the Lord said to Joshua, Fear not, nor be timorous: take with thee all the <u>men of war</u>, and arise, go up to Gai; behold, I have given into thy hands the king of Gai, and his land.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 8:3</span><span class="l-en" lang="en">Josh 8:3</span></strong> <span class="gr">καὶ ἀνέστη Ἰησοῦς καὶ πᾶς ὁ λαὸς ὁ <strong>πολεμιστὴς</strong> ὥστε ἀναβῆναι εἰς Γαι ἐπέλεξεν δὲ Ἰησοῦς τριάκοντα χιλιάδας ἀνδρῶν δυνατοὺς ἐν ἰσχύι καὶ ἀπέστειλεν αὐτοὺς νυκτός</span><span class="en">And Joshua and all the <u>men of war</u> rose to go up to Gai; and Joshua chose out thirty thousand mighty men, and he sent them away by night.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 8:11</span><span class="l-en" lang="en">Josh 8:11</span></strong> <span class="gr">καὶ πᾶς ὁ λαὸς ὁ <strong>πολεμιστὴς</strong> μετ᾿ αὐτοῦ ἀνέβησαν καὶ πορευόμενοι ἦλθον ἐξ ἐναντίας τῆς πόλεως ἀπ᾿ ἀνατολῶν</span><span class="en">And all the <u>men of war</u> went up with him, and they went forward and came over against the city eastward.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 10:7</span><span class="l-en" lang="en">Josh 10:7</span></strong> <span class="gr">καὶ ἀνέβη Ἰησοῦς ἐκ Γαλγαλων αὐτὸς καὶ πᾶς ὁ λαὸς ὁ <strong>πολεμιστὴς</strong> μετ᾿ αὐτοῦ πᾶς δυνατὸς ἐν ἰσχύι</span><span class="en">And Joshua went up from Galgala, he and all the people of <u>war</u> with him, every one mighty in strength.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 11:7</span><span class="l-en" lang="en">Josh 11:7</span></strong> <span class="gr">καὶ ἦλθεν Ἰησοῦς καὶ πᾶς ὁ λαὸς ὁ <strong>πολεμιστὴς</strong> ἐπ᾿ αὐτοὺς ἐπὶ τὸ ὕδωρ Μαρρων ἐξάπινα καὶ ἐπέπεσαν ἐπ᾿ αὐτοὺς ἐν τῇ ὀρεινῇ</span><span class="en">And Joshua and all the <u>men of war</u> came upon them at the water of Maron suddenly; and they attacked them in the hill country.</span></li>
+<li><strong><span class="l-nl" lang="nl">Joz 17:1</span><span class="l-en" lang="en">Josh 17:1</span></strong> <span class="gr">καὶ ἐγένετο τὰ ὅρια φυλῆς υἱῶν Μανασση ὅτι οὗτος πρωτότοκος τῷ Ιωσηφ τῷ Μαχιρ πρωτοτόκῳ Μανασση πατρὶ Γαλααδ ἀνὴρ γὰρ <strong>πολεμιστὴς</strong> ἦν ἐν τῇ Γαλααδίτιδι καὶ ἐν τῇ Βασανίτιδι</span><span class="en">And the borders of the tribe of the children of Manasse, (for he was the first-born of Joseph,) assigned to Machir the first-born of Manasse the father of Galaad, for he was a <u>warrior</u>, were in the land of Galaad and of Basan.</span></li>
+<li><strong><span class="l-nl" lang="nl">Richt(A) 20:17</span><span class="l-en" lang="en">Judg(A) 20:17</span></strong> <span class="gr">καὶ πᾶς ἀνὴρ Ισραηλ ἐπεσκέπησαν χωρὶς τῶν υἱῶν Βενιαμιν τετρακόσιαι χιλιάδες ἀνδρῶν σπωμένων ῥομφαίαν πάντες οὗτοι ἄνδρες <strong>πολεμισταί</strong></span><span class="en">—</span><span class="nb l-nl" lang="nl">A-tekst van Richteren; Brenton vertaalt de B-tekst.</span><span class="nb l-en" lang="en">A-text of Judges; Brenton translates the B-text.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 13:15</span><span class="l-en" lang="en">1 Kgdms 13:15</span></strong> <span class="gr">καὶ ἀνέστη Σαμουηλ καὶ ἀπῆλθεν ἐκ Γαλγαλων εἰς ὁδὸν αὐτοῦ καὶ τὸ κατάλειμμα τοῦ λαοῦ ἀνέβη ὀπίσω Σαουλ εἰς ἀπάντησιν ὀπίσω τοῦ λαοῦ τοῦ <strong>πολεμιστοῦ</strong> αὐτῶν παραγενομένων ἐκ Γαλγαλων εἰς Γαβαα Βενιαμιν καὶ ἐπεσκέψατο Σαουλ τὸν λαὸν τὸν εὑρεθέντα μετ᾿ αὐτοῦ ὡς ἑξακοσίους ἄνδρας</span><span class="en">And Samuel arose, and departed from Galgala, and the remnant of the people went after Saul to meet him after the <u>men of war</u>, when they had come out of Galgala to Gabaa of Benjamin. And Saul numbered the people that were found with him, about six hundred men.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 16:18</span><span class="l-en" lang="en">1 Kgdms 16:18</span></strong> <span class="gr">καὶ ἀπεκρίθη εἷς τῶν παιδαρίων αὐτοῦ καὶ εἶπεν ἰδοὺ ἑόρακα υἱὸν τῷ Ιεσσαι Βηθλεεμίτην καὶ αὐτὸν εἰδότα ψαλμόν καὶ ὁ ἀνὴρ συνετός καὶ ὁ ἀνὴρ <strong>πολεμιστὴς</strong> καὶ σοφὸς λόγῳ καὶ ἀνὴρ ἀγαθὸς τῷ εἴδει καὶ κύριος μετ᾿ αὐτοῦ</span><span class="en">And one of his servants answered and said, Behold, I have seen a son of Jessæ the Bethleemite, and he understands playing on the harp, and the man is prudent, and a <u>warrior</u>, and wise in speech, and the man is handsome, and the Lord is with him.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 17:33</span><span class="l-en" lang="en">1 Kgdms 17:33</span></strong> <span class="gr">καὶ εἶπεν Σαουλ πρὸς Δαυιδ οὐ μὴ δυνήσῃ πορευθῆναι πρὸς τὸν ἀλλόφυλον τοῦ πολεμεῖν μετ᾿ αὐτοῦ ὅτι παιδάριον εἶ σύ καὶ αὐτὸς ἀνὴρ <strong>πολεμιστὴς</strong> ἐκ νεότητος αὐτοῦ</span><span class="en">And Saul said to David, Thou wilt not in anywise be able to go against this Philistine to fight with him, for thou art a mere youth, and he a <u>man of war</u> from his youth.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Koninkr 30:22</span><span class="l-en" lang="en">1 Kgdms 30:22</span></strong> <span class="gr">καὶ ἀπεκρίθη πᾶς ἀνὴρ λοιμὸς καὶ πονηρὸς τῶν ἀνδρῶν τῶν <strong>πολεμιστῶν</strong> τῶν πορευθέντων μετὰ Δαυιδ καὶ εἶπαν ὅτι οὐ κατεδίωξαν μεθ᾿ ἡμῶν οὐ δώσομεν αὐτοῖς ἐκ τῶν σκύλων ὧν ἐξειλάμεθα ὅτι ἀλλ᾿ ἢ ἕκαστος τὴν γυναῖκα αὐτοῦ καὶ τὰ τέκνα αὐτοῦ ἀπαγέσθωσαν καὶ ἀποστρεφέτωσαν</span><span class="en">Then every ill-disposed and bad man of the <u>soldiers</u> who had gone with David, answered and said, Because they did not pursue together with us, we will not give them of the spoils which we have recovered, only let each one lead away with him his wife and his children, and let them return.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Koninkr 17:8</span><span class="l-en" lang="en">2 Kgdms 17:8</span></strong> <span class="gr">καὶ εἶπεν Χουσι σὺ οἶδας τὸν πατέρα σου καὶ τοὺς ἄνδρας αὐτοῦ ὅτι δυνατοί εἰσιν σφόδρα καὶ κατάπικροι τῇ ψυχῇ αὐτῶν ὡς ἄρκος ἠτεκνωμένη ἐν ἀγρῷ καὶ ὡς ὗς τραχεῖα ἐν τῷ πεδίῳ καὶ ὁ πατήρ σου ἀνὴρ <strong>πολεμιστὴς</strong> καὶ οὐ μὴ καταλύσῃ τὸν λαόν</span><span class="en">And Chusi said, Thou knowest thy father and his men, that they are very mighty, and bitter in their spirit, as a bereaved bear in the field, [and as a wild boar in the plain]: and thy father is a <u>man of war</u>, and will not give the people rest.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Koninkr 10:22c</span><span class="l-en" lang="en">3 Kgdms 10:22c</span></strong> <span class="gr">καὶ ἐκ τῶν υἱῶν Ισραηλ οὐκ ἔδωκε Σαλωμων εἰς πρᾶγμα ὅτι αὐτοὶ ἦσαν ἄνδρες οἱ <strong>πολεμισταὶ</strong> καὶ παῖδες αὐτοῦ καὶ ἄρχοντες τῶν ἁρμάτων αὐτοῦ καὶ ἱππεῖς αὐτοῦ</span><span class="en">But of the children of Israel Solomon made nothing; for they were the <u>warriors</u>, and his servants and rulers, and captains of the third order, and the captains of his chariots, and his horsemen.</span></li>
+<li><strong><span class="l-nl" lang="nl">4 Koninkr 25:19</span><span class="l-en" lang="en">4 Kgdms 25:19</span></strong> <span class="gr">καὶ ἐκ τῆς πόλεως ἔλαβεν εὐνοῦχον ἕνα ὃς ἦν ἐπιστάτης ἐπὶ τῶν ἀνδρῶν τῶν <strong>πολεμιστῶν</strong> καὶ πέντε ἄνδρας τῶν ὁρώντων τὸ πρόσωπον τοῦ βασιλέως τοὺς εὑρεθέντας ἐν τῇ πόλει καὶ τὸν γραμματέα τοῦ ἄρχοντος τῆς δυνάμεως τὸν ἐκτάσσοντα τὸν λαὸν τῆς γῆς καὶ ἑξήκοντα ἄνδρας τοῦ λαοῦ τῆς γῆς τοὺς εὑρεθέντας ἐν τῇ πόλει</span><span class="en">And they took out of the city one eunuch who was commander of the <u>men of war</u>, and five men that saw the face of the king, that were found in the city, and the secretary of the commander-in-chief, who took account of the people of the land, and sixty men of the people of the land that were found in the city.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 12:39</span><span class="l-en" lang="en">1 Chr 12:39</span></strong> <span class="gr">πάντες οὗτοι ἄνδρες <strong>πολεμισταὶ</strong> παρατασσόμενοι παράταξιν ἐν ψυχῇ εἰρηνικῇ καὶ ἦλθον εἰς Χεβρων τοῦ βασιλεῦσαι τὸν Δαυιδ ἐπὶ πάντα Ισραηλ καὶ ὁ κατάλοιπος Ισραηλ ψυχὴ μία τοῦ βασιλεῦσαι τὸν Δαυιδ</span><span class="en">All these were <u>men of war</u>, setting the army in battle array, with a peaceful mind towards him, and they came to Chebron to make David king over all Israel: and the rest of Israel were of one mind to make David king.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kron 28:3</span><span class="l-en" lang="en">1 Chr 28:3</span></strong> <span class="gr">καὶ ὁ θεὸς εἶπεν οὐκ οἰκοδομήσεις ἐμοὶ οἶκον τοῦ ἐπονομάσαι τὸ ὄνομά μου ἐπ᾿ αὐτῷ ὅτι ἄνθρωπος <strong>πολεμιστὴς</strong> εἶ σὺ καὶ αἵματα ἐξέχεας</span><span class="en">but God said, Thou shalt not build me a house to call my name upon it, for thou art a <u>man of war</u>, and hast shed blood.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 8:9</span><span class="l-en" lang="en">2 Chr 8:9</span></strong> <span class="gr">καὶ ἐκ τῶν υἱῶν Ισραηλ οὐκ ἔδωκεν Σαλωμων εἰς παῖδας τῇ βασιλείᾳ αὐτοῦ ὅτι αὐτοὶ ἄνδρες <strong>πολεμισταὶ</strong> καὶ ἄρχοντες καὶ δυνατοὶ καὶ ἄρχοντες ἁρμάτων καὶ ἱππέων</span><span class="en">But Solomon did not make any of the children of Israel servants in his kingdom; for, behold, they were <u>warriors</u> and rulers, and mighty men, and captains of chariots and horsemen.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 13:3</span><span class="l-en" lang="en">2 Chr 13:3</span></strong> <span class="gr">καὶ παρετάξατο Αβια τὸν πόλεμον ἐν δυνάμει <strong>πολεμισταῖς</strong> δυνάμεως τετρακοσίαις χιλιάσιν ἀνδρῶν δυνατῶν καὶ Ιεροβοαμ παρετάξατο πρὸς αὐτὸν πόλεμον ἐν ὀκτακοσίαις χιλιάσιν δυνατοὶ <strong>πολεμισταὶ</strong> δυνάμεως</span><span class="en">And Abia set the battle in array with an army, with mighty <u>men of war</u>, even four hundred thousand mighty men: and Jeroboam set the battle in array against him with eight hundred thousand, they were mighty <u>warriors</u> of the host.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 14:7</span><span class="l-en" lang="en">2 Chr 14:7</span></strong> <span class="gr">καὶ ἐγένετο τῷ Ασα δύναμις ὁπλοφόρων αἰρόντων θυρεοὺς καὶ δόρατα ἐν γῇ Ιουδα τριακόσιαι χιλιάδες καὶ ἐν γῇ Βενιαμιν πελτασταὶ καὶ τοξόται διακόσιαι καὶ πεντήκοντα χιλιάδες πάντες οὗτοι <strong>πολεμισταὶ</strong> δυνάμεως</span><span class="en">And Asa had a force of armed men bearing shields and spears in the land of Juda, even three hundred thousand, and in the land of Benjamin two hundred and eighty thousand targeteers and archers: all these were mighty <u>warriors</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 17:13</span><span class="l-en" lang="en">2 Chr 17:13</span></strong> <span class="gr">καὶ ἔργα πολλὰ ἐγένετο αὐτῷ ἐν τῇ Ιουδαίᾳ καὶ ἄνδρες <strong>πολεμισταὶ</strong> δυνατοὶ ἰσχύοντες ἐν Ιερουσαλημ</span><span class="en">And he had many works in Judea: and the mighty <u>men of war</u>, the men of strength, were in Jerusalem.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 28:14</span><span class="l-en" lang="en">2 Chr 28:14</span></strong> <span class="gr">καὶ ἀφῆκαν οἱ <strong>πολεμισταὶ</strong> τὴν αἰχμαλωσίαν καὶ τὰ σκῦλα ἐναντίον τῶν ἀρχόντων καὶ πάσης τῆς ἐκκλησίας</span><span class="en">So the <u>warriors</u> left the prisoners and the spoils before the princes and all the congregation.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Kron 32:21</span><span class="l-en" lang="en">2 Chr 32:21</span></strong> <span class="gr">καὶ ἀπέστειλεν κύριος ἄγγελον καὶ ἐξέτριψεν πᾶν δυνατὸν <strong>πολεμιστὴν</strong> καὶ ἄρχοντα καὶ στρατηγὸν ἐν τῇ παρεμβολῇ βασιλέως Ασσουρ καὶ ἀπέστρεψεν μετὰ αἰσχύνης προσώπου εἰς τὴν γῆν αὐτοῦ καὶ ἦλθεν εἰς οἶκον τοῦ θεοῦ αὐτοῦ καὶ τῶν ἐξελθόντων ἐκ κοιλίας αὐτοῦ κατέβαλον αὐτὸν ἐν ῥομφαίᾳ</span><span class="en">And the Lord sent an angel, and he destroyed every mighty man and <u>warrior</u>, and leader and captain in the camp of the king of Assyria: and he returned with shame of face to his own land and came into the house of his god: and some of them that came out of his bowels slew him with the sword.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 1:16</span><span class="l-en" lang="en">Jdt 1:16</span></strong> <span class="gr">καὶ ἀνέστρεψεν μετ᾿ αὐτῶν αὐτὸς καὶ πᾶς ὁ σύμμικτος αὐτοῦ πλῆθος ἀνδρῶν <strong>πολεμιστῶν</strong> πολὺ σφόδρα καὶ ἦν ἐκεῖ ῥᾳθυμῶν καὶ εὐωχούμενος αὐτὸς καὶ ἡ δύναμις αὐτοῦ ἐφ᾿ ἡμέρας ἑκατὸν εἴκοσι</span><span class="en">So he returned afterward to Nineve, both he and all his company of sundry nations, being a very great multitude of <u>men of war</u>, and there he took his ease, and banqueted, both he and his army, an hundred and twenty days.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 7:2</span><span class="l-en" lang="en">Jdt 7:2</span></strong> <span class="gr">καὶ ἀνέζευξεν ἐν τῇ ἡμέρᾳ ἐκείνῃ πᾶς ἀνὴρ δυνατὸς αὐτῶν καὶ ἡ δύναμις αὐτῶν ἀνδρῶν <strong>πολεμιστῶν</strong> χιλιάδες πεζῶν ἑκατὸν ἑβδομήκοντα καὶ ἱππέων χιλιάδες δέκα δύο χωρὶς τῆς ἀποσκευῆς καὶ τῶν ἀνδρῶν οἳ ἦσαν πεζοὶ ἐν αὐτοῖς πλῆθος πολὺ σφόδρα</span><span class="en">Then their strong men removed their camps in that day, and the army of the <u>men of war</u> was an hundred and seventy thousand footmen, and twelve thousand horsemen, beside the baggage, and other men that were afoot among them, a very great multitude.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 7:7</span><span class="l-en" lang="en">Jdt 7:7</span></strong> <span class="gr">καὶ ἐπεσκέψατο τὰς ἀναβάσεις τῆς πόλεως αὐτῶν καὶ τὰς πηγὰς τῶν ὑδάτων ἐφώδευσεν καὶ προκατελάβετο αὐτὰς καὶ ἐπέστησεν αὐταῖς παρεμβολὰς ἀνδρῶν <strong>πολεμιστῶν</strong> καὶ αὐτὸς ἀνέζευξεν εἰς τὸν λαὸν αὐτοῦ</span><span class="en">and viewed the passages up to the city, and came to the fountains of their waters, and took them, and set garrisons of <u>men of war</u> over them, and he himself removed toward his people.</span></li>
+<li><strong><span class="l-nl" lang="nl">Judit 15:3</span><span class="l-en" lang="en">Jdt 15:3</span></strong> <span class="gr">καὶ οἱ παρεμβεβληκότες ἐν τῇ ὀρεινῇ κύκλῳ Βαιτυλουα καὶ ἐτράπησαν εἰς φυγήν καὶ τότε οἱ υἱοὶ Ισραηλ πᾶς ἀνὴρ <strong>πολεμιστὴς</strong> ἐξ αὐτῶν ἐξεχύθησαν ἐπ᾿ αὐτούς</span><span class="en">They also that had camped in the mountains round about Bethulia fled away. Then the children of Israel, every one that was a <u>warrior</u> among them, rushed out upon them.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 13:10</span><span class="l-en" lang="en">1 Macc 13:10</span></strong> <span class="gr">καὶ συνήγαγεν πάντας τοὺς ἄνδρας τοὺς <strong>πολεμιστὰς</strong> καὶ ἐτάχυνεν τοῦ τελέσαι τὰ τείχη Ιερουσαλημ καὶ ὠχύρωσεν αὐτὴν κυκλόθεν</span><span class="en">So then he gathered together all the <u>men of war</u>, and made haste to finish the walls of Jerusalem, and he fortified it round about.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 15:13</span><span class="l-en" lang="en">1 Macc 15:13</span></strong> <span class="gr">καὶ παρενέβαλεν Ἀντίοχος ἐπὶ Δωρα καὶ σὺν αὐτῷ δώδεκα μυριάδες ἀνδρῶν <strong>πολεμιστῶν</strong> καὶ ὀκτακισχιλία ἵππος</span><span class="en">Then camped Antiochus against Dora, having with him an hundred and twenty thousand <u>men of war</u>, and eight thousand horsemen.</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 16:4</span><span class="l-en" lang="en">1 Macc 16:4</span></strong> <span class="gr">καὶ ἐπέλεξεν ἐκ τῆς χώρας εἴκοσι χιλιάδας ἀνδρῶν <strong>πολεμιστῶν</strong> καὶ ἱππεῖς καὶ ἐπορεύθησαν ἐπὶ τὸν Κενδεβαῖον καὶ ἐκοιμήθησαν ἐν Μωδεϊν</span><span class="en">So he chose out of the country twenty thousand <u>men of war</u> with horsemen, who went out against Cendebeus, and rested that night at Modin.</span></li>
+<li><strong>Sir 26:28</strong> <span class="gr">ἐπὶ δυσὶ λελύπηται ἡ καρδία μου καὶ ἐπὶ τῷ τρίτῳ θυμός μοι ἐπῆλθεν ἀνὴρ <strong>πολεμιστὴς</strong> ὑστερῶν δι᾿ ἔνδειαν καὶ ἄνδρες συνετοὶ ἐὰν σκυβαλισθῶσιν ἐπανάγων ἀπὸ δικαιοσύνης ἐπὶ ἁμαρτίαν ὁ κύριος ἑτοιμάσει εἰς ῥομφαίαν αὐτόν</span><span class="en">There be two things that grieve my heart; and the third maketh me angry: a <u>man of war</u> that suffereth poverty; and men of understanding that are not set by: and one that returneth from righteousness to sin; the Lord prepareth such an one for the sword.</span></li>
+<li><strong><span class="l-nl" lang="nl">Jes 3:2</span><span class="l-en" lang="en">Isa 3:2</span></strong> <span class="gr">γίγαντα καὶ ἰσχύοντα καὶ ἄνθρωπον <strong>πολεμιστὴν</strong> καὶ δικαστὴν καὶ προφήτην καὶ στοχαστὴν καὶ πρεσβύτερον</span><span class="en">the great and mighty man, the <u>warrior</u> and the judge, and the prophet, and the counsellor, and the elder,</span></li>
+<li><strong>Jer 27:30</strong> <span class="gr">διὰ τοῦτο πεσοῦνται οἱ νεανίσκοι αὐτῆς ἐν ταῖς πλατείαις αὐτῆς καὶ πάντες οἱ ἄνδρες οἱ <strong>πολεμισταὶ</strong> αὐτῆς ῥιφήσονται εἶπεν κύριος</span><span class="en">Therefore shall her young men fall in the streets, and all her <u>warriors</u> shall be cast down, saith the Lord.</span></li>
+<li><strong>Jer 28:32</strong> <span class="gr">ἀπ᾿ ἐσχάτου τῶν διαβάσεων αὐτοῦ ἐλήμφθησαν καὶ τὰ συστέματα αὐτῶν ἐνέπρησαν ἐν πυρί καὶ ἄνδρες αὐτοῦ οἱ <strong>πολεμισταὶ</strong> ἐξέρχονται</span><span class="en">At the end of his passages they were taken, and his cisterns they have burnt with fire, and his <u>warriors</u> are going forth.</span></li>
+<li><strong>Jer 30:32</strong> <span class="gr">διὰ τοῦτο πεσοῦνται νεανίσκοι ἐν πλατείαις σου καὶ πάντες οἱ ἄνδρες οἱ <strong>πολεμισταί</strong> σου πεσοῦνται φησὶν κύριος</span><span class="en">Therefore shall the young men fall in thy streets, and all thy <u>warriors</u> shall fall, saith the Lord.</span></li>
+<li><strong>Jer 52:7</strong> <span class="gr">καὶ διεκόπη ἡ πόλις καὶ πάντες οἱ ἄνδρες οἱ <strong>πολεμισταὶ</strong> ἐξῆλθον νυκτὸς κατὰ τὴν ὁδὸν τῆς πύλης ἀνὰ μέσον τοῦ τείχους καὶ τοῦ προτειχίσματος ὃ ἦν κατὰ τὸν κῆπον τοῦ βασιλέως καὶ οἱ Χαλδαῖοι ἐπὶ τῆς πόλεως κύκλῳ καὶ ἐπορεύθησαν ὁδὸν τὴν εἰς Αραβα</span><span class="en">And the city was broken up, and all the <u>men of war</u> went out by night by the way of the gate, between the wall and the outworks, which were by the king's garden; and the Chaldeans were by the city round about; and they went by the way leading to the wilderness.</span></li>
+<li><strong>Jer 52:25</strong> <span class="gr">καὶ εὐνοῦχον ἕνα ὃς ἦν ἐπιστάτης τῶν ἀνδρῶν τῶν <strong>πολεμιστῶν</strong> καὶ ἑπτὰ ἄνδρας ὀνομαστοὺς τοὺς ἐν προσώπῳ τοῦ βασιλέως τοὺς εὑρεθέντας ἐν τῇ πόλει καὶ τὸν γραμματέα τῶν δυνάμεων τὸν γραμματεύοντα τῷ λαῷ τῆς γῆς καὶ ἑξήκοντα ἀνθρώπους ἐκ τοῦ λαοῦ τῆς γῆς τοὺς εὑρεθέντας ἐν μέσῳ τῆς πόλεως</span><span class="en">and one eunuch, who was over the <u>men of war</u>, and seven men of renown, who were in the king's presence, that were found in the city; and the scribe of the forces, who did the part of a scribe to the people of the land; and sixty men of the people of the land, who were found in the midst of the city.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 27:10</span><span class="l-en" lang="en">Ezek 27:10</span></strong> <span class="gr">Πέρσαι καὶ Λυδοὶ καὶ Λίβυες ἦσαν ἐν τῇ δυνάμει σου ἄνδρες <strong>πολεμισταί</strong> σου πέλτας καὶ περικεφαλαίας ἐκρέμασαν ἐν σοί οὗτοι ἔδωκαν τὴν δόξαν σου</span><span class="en">Persians and Lydians and Libyans were in thine army: thy <u>warriors</u> hung in thee shields and helmets; these gave thee thy glory.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 27:27</span><span class="l-en" lang="en">Ezek 27:27</span></strong> <span class="gr">ἦσαν δυνάμεις σου καὶ ὁ μισθός σου καὶ τῶν συμμίκτων σου καὶ οἱ κωπηλάται σου καὶ οἱ κυβερνῆταί σου καὶ οἱ σύμβουλοί σου καὶ οἱ σύμμικτοί σου ἐκ τῶν συμμίκτων σου καὶ πάντες οἱ ἄνδρες οἱ <strong>πολεμισταί</strong> σου οἱ ἐν σοὶ καὶ πᾶσα ἡ συναγωγή σου ἐν μέσῳ σου πεσοῦνται ἐν καρδίᾳ θαλάσσης ἐν τῇ ἡμέρᾳ τῆς πτώσεώς σου</span><span class="en">Thy forces, and thy gain, and that of thy traders, and thy rowers, and thy pilots, and thy counsellors, and they that traffic with thee, and all thy <u>warriors</u> that are in thee: and all thy company in the midst of thee shall perish in the heart of the sea, in the day of thy fall.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. In beeldspraak en profetische oproepen</span><span class="l-en" lang="en">B. In imagery and prophetic summons</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>krijgsman · strijder · krijger</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>warrior · fighter · man of war</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">Wijsh 18:15</span><span class="l-en" lang="en">Wis 18:15</span></strong> <span class="gr">ὁ παντοδύναμός σου λόγος ἀπ᾿ οὐρανῶν ἐκ θρόνων βασιλείων ἀπότομος <strong>πολεμιστὴς</strong> εἰς μέσον τῆς ὀλεθρίας ἥλατο γῆς ξίφος ὀξὺ τὴν ἀνυπόκριτον ἐπιταγήν σου φέρων</span><span class="en">thine Almighty word leaped from heaven out of thy royal throne, as a fierce <u>man of war</u> into the midst of a land of destruction,</span></li>
+<li><strong><span class="l-nl" lang="nl">Joël 2:7</span><span class="l-en" lang="en">Joel 2:7</span></strong> <span class="gr">ὡς μαχηταὶ δραμοῦνται καὶ ὡς ἄνδρες <strong>πολεμισταὶ</strong> ἀναβήσονται ἐπὶ τὰ τείχη καὶ ἕκαστος ἐν τῇ ὁδῷ αὐτοῦ πορεύσεται καὶ οὐ μὴ ἐκκλίνωσιν τὰς τρίβους αὐτῶν</span><span class="en">As <u>warriors</u> shall they run, and as men of war shall they mount on the walls; and each shall move in his right path, and they shall not turn aside from their tracks:</span></li>
+<li><strong><span class="l-nl" lang="nl">Joël 4:9</span><span class="l-en" lang="en">Joel 4:9</span></strong> <span class="gr">κηρύξατε ταῦτα ἐν τοῖς ἔθνεσιν ἁγιάσατε πόλεμον ἐξεγείρατε τοὺς μαχητάς προσαγάγετε καὶ ἀναβαίνετε πάντες ἄνδρες <strong>πολεμισταί</strong></span><span class="en">Proclaim these things among the Gentiles; declare war, arouse the warriors, draw near and go up, all ye <u>men of war</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">Ezech 39:20</span><span class="l-en" lang="en">Ezek 39:20</span></strong> <span class="gr">καὶ ἐμπλησθήσεσθε ἐπὶ τῆς τραπέζης μου ἵππον καὶ ἀναβάτην γίγαντα καὶ πάντα ἄνδρα <strong>πολεμιστήν</strong> λέγει κύριος</span><span class="en">And ye shall be filled at my table, eating horse, and rider, and mighty man, and every <u>warrior</u>, saith the Lord.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>πολεμ-ιστής, οῦ, ὁ, Ep. πτολ- Il. 22.132:— warrior, ib. 5.602, al., Pi. N. 4.27, etc.: freq. in later Prose, LXX De. 2.14, Str. 11.2.4, J. BJ 6.2.5, Gal. 14.283. II. π. ἵππος war-horse, charger […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>

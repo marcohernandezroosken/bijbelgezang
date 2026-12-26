@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>τυγχάνω — Concordantie</title>
+<script>(function(){var d=document.documentElement,R=Math.PI/180;
+function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
+J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
+M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
+sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
+cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
+if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
+return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
+if(!tz||/^Europe\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
+var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+return[48,o/4];}
+function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
+return nu>=s.onder-36e5||nu<s.op;}
+function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
+function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
+d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
+window.bgThema={pas:pas,zet:function(m){try{localStorage.setItem("bg_thema",m);}catch(e){}pas();}};
+pas();setInterval(pas,60000);addEventListener("pageshow",pas);
+addEventListener("storage",function(e){if(e.key==="bg_thema")pas();});})();</script><script>(function(){try{var q=/[?&](dev|keuze)=(aan|uit)/.exec(location.search);if(q)localStorage.setItem('bg_keuze_aan',q[2]==='aan'?'1':'0');if(localStorage.getItem('bg_keuze_aan')!=='1')return;document.documentElement.classList.add('dev');document.addEventListener('DOMContentLoaded',function(){var a=document.createElement('a');a.href='?dev=uit';a.className='devbadge';a.title='Devmodus uitzetten';a.textContent='dev \u00d7';document.body.appendChild(a);});}catch(e){}})();</script>
+<script>(function(){var t=localStorage.getItem('bg_taal')==='en'?'en':'nl';
+document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;})();</script>
+<style>
+:root{--ink:#26231f;--paper:#fefefb;--accent:#8c2b1f;--line:#e4ddcf;--mute:#6b645a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Crimson Text","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+ font-size:clamp(16px,1.3vw+11px,20px);line-height:1.6}
+@media (orientation:landscape) and (max-height:500px){body{font-size:clamp(15px,1vw + 8px,17px)}}
+.wrap{max-width:40em;margin:0 auto;padding:2.4em max(1em,env(safe-area-inset-left)) 4em}
+.wide{max-width:52em}
+header.site{text-align:center;margin:0 0 1.8em;line-height:1.5}
+header.site h1{font-size:2.1em;margin:0;color:var(--accent);letter-spacing:.04em}
+.toplink{text-align:center;margin:.45em 0 0;font-size:.95em}
+.toplink a{color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
+.toplink a:hover{opacity:.7}
+h2{font-size:1.25em;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
+ border-bottom:1px solid var(--line);padding-bottom:.3em;margin:2em 0 .9em}
+.pnav{display:flex;justify-content:space-between;align-items:center;gap:.6em;margin:0 0 1.2em;font-size:.9em}
+.pnav.bottom{margin:2.4em 0 0}
+.pnav a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:999px;
+ padding:.3em 1em;white-space:nowrap}
+.pnav a:hover{background:var(--accent);color:#fff}
+.pnav a.home{border-color:transparent}
+.pnav a.home:hover{background:transparent;color:var(--accent);text-decoration:underline}
+.pnav .prev,.pnav .next{min-width:2.7em;box-sizing:border-box;text-align:center;font-size:1.3em;line-height:1.2;padding:.1em .7em}
+.pnav.stack{flex-wrap:wrap;row-gap:.5em}
+.pnav.stack .home{order:-1;flex-basis:100%;text-align:center}
+.book{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 .7em}
+.book summary{cursor:pointer;padding:.6em .9em;display:flex;align-items:baseline;gap:.6em;list-style:none}
+.book summary::-webkit-details-marker{display:none}
+.book summary::before{content:"›";color:var(--accent);display:inline-block;transition:transform .15s;width:.6em}
+.book[open] summary::before{transform:rotate(90deg)}
+.book .t{font-weight:700}
+.book .cnt{color:var(--mute);font-size:.85em;margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.5em,1fr));gap:.35em;padding:0 .9em .9em}
+.cell{display:flex;align-items:center;justify-content:center;height:2.3em;
+ border:1px solid var(--line);border-radius:7px;font-size:.92em;text-decoration:none;
+ color:var(--ink);background:#fff;transition:background .15s,color .15s,border-color .15s}
+a.cell{border-color:var(--accent);color:var(--accent);font-weight:700}
+a.cell:hover,.cell.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cell.off{color:#c3bcae;background:#faf8f2}
+.filter{display:flex;justify-content:center;margin:0 0 1.2em}
+.filter input{font:inherit;font-size:.95em;padding:.4em .9em;border:1px solid var(--line);
+ border-radius:999px;width:min(22em,100%);background:#fff}
+.filter input:focus{outline:none;border-color:var(--accent)}
+.empty{color:var(--mute);font-style:italic;text-align:center}
+.legend{color:var(--mute);font-size:.85em;text-align:center;margin:-.6em 0 1.4em}
+.strip{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 1.6em}
+.strip .cell{width:2.3em;height:2.1em;font-size:.8em}
+h1.ch{text-align:center;color:var(--accent);font-size:1.9em;margin:.2em 0 .1em;letter-spacing:.03em}
+.range{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1.6em}
+.text p{margin:0 0 .9em}
+.text p.poem{margin:0 0 1em}
+.text .ln{display:block}
+.text .ln.in{padding-left:1.6em}
+.text p.poem .ln{padding-left:1.6em;text-indent:-1.6em}
+.text p.poem .ln.in{padding-left:3.2em}
+sup.v{color:var(--accent);font-size:.62em;font-weight:700;margin:0 .2em 0 .1em;
+ font-family:system-ui,-apple-system,"Segoe UI",sans-serif;scroll-margin-top:2em}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
+.cit{font-variant:small-caps;letter-spacing:.02em}
+.sing{text-align:center;margin:-.8em 0 1.4em}
+.sing a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.parallel{margin:-.9em 0 1.2em;font-size:.9em}
+.listen{text-align:center;margin:-.6em 0 1.6em}
+.listen audio{width:min(26em,100%)}
+.listen .auto{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.8em;color:#6f675b;margin:.4em 0 0;cursor:pointer}
+.listen .cred{color:#9a9284;font-size:.72em;margin:.2em 0 0}
+.gap{text-align:center;color:#b9b1a2;margin:0 0 .9em}
+.notes{border-top:1px solid var(--line);margin-top:2.2em;padding-top:.8em;font-size:.85em;color:#4a453e}
+.notes ol{padding-left:1.6em;margin:0}
+.notes li{margin:.25em 0}
+.notes .kind{color:var(--mute);font-style:italic}
+.notes a.back{color:var(--accent);text-decoration:none;margin-left:.3em}
+.site-foot{margin-top:3em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
+.site-foot p{margin:.3em 0}
+.site-foot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-foot a:hover{color:var(--accent)}
+
+.conc h1{text-align:center;color:var(--accent);font-size:2em;margin:.2em 0 .2em;font-weight:600}
+.conc .meta{text-align:center;color:var(--mute);font-size:.88em;margin:0 0 1.4em}
+.conc .meta>span+span::before{content:" · "}
+.conc h2{color:var(--accent);font-size:1.15em;text-transform:none;letter-spacing:0;margin:1.8em 0 .4em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.conc h3{font-size:1em;margin:1.2em 0 .3em}
+.conc p{margin:0 0 .8em}
+.conc p.vert{color:var(--mute);font-size:.92em}
+.conc p.vert b{color:var(--ink)}
+.conc ul{list-style:none;padding:0;margin:0 0 1em}
+.conc li{margin:0 0 .65em;line-height:1.45}
+.conc li strong{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ white-space:nowrap}
+.conc li .gr{font-size:1.02em}
+.conc li .gr strong{color:var(--accent);font-family:inherit;font-size:1em;white-space:normal}
+.conc li .en{display:block;color:var(--mute);font-size:.92em;margin-top:.15em}
+.conc li .en u{color:var(--ink)}
+.conc li em{color:var(--mute);font-size:.9em}
+.conc li .nb{display:block;color:var(--mute);font-size:.85em;font-style:italic;margin-top:.1em}
+html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:none}
+.conc .taal{display:flex;justify-content:center;gap:.3em;margin:0 0 1em}
+.conc .taal button{font:inherit;font-size:.8em;padding:.2em .75em;border:1px solid var(--line);border-radius:999px;
+ background:none;color:var(--mute);cursor:pointer}
+.conc .taal button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.conc u{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;
+ text-underline-offset:3px}
+.conc blockquote{margin:.4em 0 .6em;padding:.5em .9em;border-left:3px solid var(--accent);font-size:.92em;
+ line-height:1.5}
+.conc .bron{color:var(--mute);font-size:.82em}
+.conc .terug{text-align:center;margin:0 0 1em;font-size:.9em}
+.conc .terug a,.conc .woorden a{color:var(--accent)}
+.conc .woorden{list-style:none;padding:0}
+.conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
+.conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
+.conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
+.conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
+
+html{--mute:#6b645a}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
+ --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
+html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur,html[data-theme=dark] .pnav a:hover,
+html[data-theme=dark] .tools a:hover,html[data-theme=dark] .seg button:hover,html[data-theme=dark] .keuze a:hover,html[data-theme=dark] .keuze a.on{color:var(--paper)}
+html[data-theme=dark] a.cell:hover,html[data-theme=dark] .cell.cur{background:var(--accent)}
+html[data-theme=dark] .odes .ref,html[data-theme=dark] .listen .auto,html[data-theme=dark] .notes{color:var(--mute)}
+html[data-theme=dark] .site-foot,html[data-theme=dark] .listen .cred,html[data-theme=dark] .gap{color:var(--zacht)}
+html[data-theme=dark] .toggle input:not(:checked)+.sw{background:#4a453e}
+html[data-theme=dark] .sing.on{box-shadow:0 3px 12px -7px rgba(0,0,0,.9)}
+html[data-theme=dark] #tone-staff svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] #tone-staff svg [stroke="#49494b"]{stroke:var(--note)}
+.thema{margin:1.2em 0 .3em}
+.seg{display:inline-flex;border:1px solid currentColor;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;color:inherit;background:transparent;border:0;padding:.3em .75em;cursor:pointer;line-height:0}
+.seg button svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.seg button svg .vol{fill:currentColor;stroke:none}
+.seg button+button{border-left:1px solid currentColor}
+.seg button:hover{background:var(--accent);color:#fff}
+html:not([data-thema]) .seg [data-m=auto],html[data-thema=auto] .seg [data-m=auto],
+html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=donker]{background:var(--mute);color:var(--paper)}
+@media print{.thema{display:none}}
+
+.taalknop{position:absolute;top:.75em;right:max(.8em,env(safe-area-inset-right));z-index:30;display:inline-flex;
+ border:1px solid var(--accent,#8c2b1f);border-radius:999px;overflow:hidden;
+ font:600 .74rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.06em}
+.taalknop a{padding:.42em .75em;color:var(--accent,#8c2b1f);text-decoration:none;background:var(--paper,#fefefb)}
+.taalknop a+a{border-left:1px solid var(--accent,#8c2b1f)}
+.taalknop a.on{background:var(--accent,#8c2b1f);color:var(--paper,#fefefb)}
+.taalknop a:not(.on):hover{background:rgba(var(--accent-rgb,140,43,31),.12)}
+@media (max-width:760px){body:has(>.taalknop){padding-top:2.3em}.taalknop{top:.55em}}
+@media print{.taalknop{display:none}}
+
+.pnav a.home{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="wrap conc">
+<p class="terug"><a href="index.html"><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a> · <a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a></p>
+<div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
+<h1>τυγχάνω</h1>
+<p class="meta"><span><span class="l-nl" lang="nl">werkwoord</span><span class="l-en" lang="en">verb</span></span><span>LXX 6 · deutero 18 · NT 12</span></p>
+<p class="l-nl" lang="nl">Per vers: de Griekse tekst (τυγχάνω vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat τυγχάνω weergeeft onderstreept.</p>
+<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). In 1 Henoch komt τυγχάνω niet voor.</p>
+<p class="l-en" lang="en">For each verse: the Greek text (τυγχάνω in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders τυγχάνω underlined.</p>
+<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). τυγχάνω does not occur in 1 Enoch.</p>
+<h2><span class="l-nl" lang="nl">Verwante woorden</span><span class="l-en" lang="en">Related words</span></h2>
+<p><span class="l-nl" lang="nl">Grondwoord: τυγχάνω (treffen, raken); ἐπιτυγχάνω is letterlijk “het doel treffen”.</span><span class="l-en" lang="en">Base word: τυγχάνω (hit, meet with); ἐπιτυγχάνω is literally “to hit the mark”.</span></p>
+<ul>
+<li><span class="l-nl" lang="nl"><a href="epitunchano.html">ἐπιτυγχάνω</a> · werkwoord · verkrijgen, slagen · LXX 2 · NT 5</span><span class="l-en" lang="en"><a href="epitunchano.html">ἐπιτυγχάνω</a> · verb · obtain, succeed · LXX 2 · NT 5</span></li>
+<li><span class="l-nl" lang="nl"><a href="entunchano.html">ἐντυγχάνω</a> · werkwoord · zich tot iemand wenden, pleiten, aanklagen; lezen · deutero 12 · NT 5 · 1 Henoch 9</span><span class="l-en" lang="en"><a href="entunchano.html">ἐντυγχάνω</a> · verb · appeal to, plead, accuse; read · deutero 12 · NT 5 · 1 Enoch 9</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Ook verwant, maar zeldzaam (geen eigen pagina):</span><span class="l-en" lang="en">Also related, but rare (no page of their own):</span></p>
+<ul>
+<li><span class="l-nl" lang="nl">ἐπιτυχία · zelfstandig naamwoord · het slagen, succes · deutero 1 (Wijsh 13:19)</span><span class="l-en" lang="en">ἐπιτυχία · noun · success · deutero 1 (Wis 13:19)</span></li>
+<li><span class="l-nl" lang="nl">ὑπερεντυγχάνω · werkwoord · pleiten ten behoeve van · NT 1 (Rom 8:26)</span><span class="l-en" lang="en">ὑπερεντυγχάνω · verb · plead on behalf of · NT 1 (Rom 8:26)</span></li>
+<li><span class="l-nl" lang="nl">ἔντευξις · zelfstandig naamwoord · verzoek, voorbede; ontmoeting · deutero 1 · NT 2 · 1 Henoch 2</span><span class="l-en" lang="en">ἔντευξις · noun · petition, intercession; meeting · deutero 1 · NT 2 · 1 Enoch 2</span></li>
+<li><span class="l-nl" lang="nl">ἐντυχία · zelfstandig naamwoord · verzoek · deutero 1 (3 Makk 6:40)</span><span class="l-en" lang="en">ἐντυχία · noun · petition · deutero 1 (3 Macc 6:40)</span></li>
+<li><span class="l-nl" lang="nl">συντυγχάνω · werkwoord · ontmoeten, bereiken · deutero 1 · NT 1 (2 Makk 8:14, Lk 8:19)</span><span class="l-en" lang="en">συντυγχάνω · verb · meet with · deutero 1 · NT 1 (2 Macc 8:14, Luke 8:19)</span></li>
+<li><span class="l-nl" lang="nl">παρατυγχάνω · werkwoord · toevallig aanwezig zijn · NT 1 (Hand 17:17)</span><span class="l-en" lang="en">παρατυγχάνω · verb · happen to be present · NT 1 (Acts 17:17)</span></li>
+<li><span class="l-nl" lang="nl">κατατυγχάνω · werkwoord · bereiken, verkrijgen · LXX 1 (Job 3:22)</span><span class="l-en" lang="en">κατατυγχάνω · verb · reach, obtain · LXX 1 (Job 3:22)</span></li>
+<li><span class="l-nl" lang="nl">ἀποτυγχάνω · werkwoord · missen, niet verkrijgen · LXX 1 (Job 31:16)</span><span class="l-en" lang="en">ἀποτυγχάνω · verb · miss, fail to obtain · LXX 1 (Job 31:16)</span></li>
+<li><span class="l-nl" lang="nl">τύχη · zelfstandig naamwoord · lot, geluk · LXX 3 · deutero 1</span><span class="l-en" lang="en">τύχη · noun · fortune, luck · LXX 3 · deutero 1</span></li>
+<li><span class="l-nl" lang="nl">ἀτυχέω · werkwoord · niet slagen, ongeluk hebben · LXX 1 (Spr 27:10)</span><span class="l-en" lang="en">ἀτυχέω · verb · fail, be unfortunate · LXX 1 (Prov 27:10)</span></li>
+<li><span class="l-nl" lang="nl">ἀτυχία · zelfstandig naamwoord · ongeluk, tegenslag · deutero 2 (2 Makk 12:30, 2 Makk 14:14)</span><span class="l-en" lang="en">ἀτυχία · noun · misfortune · deutero 2 (2 Macc 12:30, 2 Macc 14:14)</span></li>
+</ul>
+<p><span class="l-nl" lang="nl">Woord uit <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in deze woordfamilie: ἐπιτυγχάνω.</span><span class="l-en" lang="en">Word from <a href="jakobos-4-1-2.html">Jakobos 4:1–2</a> in this word family: ἐπιτυγχάνω.</span></p>
+<h2><span class="l-nl" lang="nl">A. Verkrijgen, deel krijgen aan (met genitief)</span><span class="l-en" lang="en">A. To obtain, get a share in (with genitive)</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>verkrijgen · ten deel vallen · ontvangen</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>obtain · receive · meet with</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">1 Esdr 8:53</span><span class="l-en" lang="en">1 Esd 8:53</span></strong> <span class="gr">καὶ πάλιν ἐδεήθημεν τοῦ κυρίου ἡμῶν κατὰ ταῦτα καὶ εὐιλάτου <strong>ἐτύχομεν</strong></span><span class="en">And again we besought our Lord as touching these things, and <u>found</u> him favourable unto us.</span></li>
+<li><strong><span class="l-nl" lang="nl">Est 3:13e</span><span class="l-en" lang="en">Esth 3:13e</span></strong> <span class="gr">διειληφότες οὖν τόδε τὸ ἔθνος μονώτατον ἐν ἀντιπαραγωγῇ παντὶ διὰ παντὸς ἀνθρώπῳ κείμενον διαγωγὴν νόμων ξενίζουσαν παραλλάσσον καὶ δυσνοοῦν τοῖς ἡμετέροις πράγμασιν τὰ χείριστα συντελοῦν κακὰ καὶ πρὸς τὸ μὴ τὴν βασιλείαν εὐσταθείας <strong>τυγχάνειν</strong></span><span class="en">Having then conceived that this nation alone of all others is continually set in opposition to every man, introducing as a change a foreign code of laws, and injuriously plotting to accomplish the worst of evils against our interests, and against the happy establishment of the monarchy;</span><span class="nb l-nl" lang="nl">Brenton geeft het woord niet afzonderlijk weer.</span><span class="nb l-en" lang="en">Brenton does not render the word separately.</span></li>
+<li><strong><span class="l-nl" lang="nl">Est 8:12l</span><span class="l-en" lang="en">Esth 8:12l</span></strong> <span class="gr"><strong>ἔτυχεν</strong> ἧς ἔχομεν πρὸς πᾶν ἔθνος φιλανθρωπίας ἐπὶ τοσοῦτον ὥστε ἀναγορεύεσθαι ἡμῶν πατέρα καὶ προσκυνούμενον ὑπὸ πάντων τὸ δεύτερον τοῦ βασιλικοῦ θρόνου πρόσωπον διατελεῖν</span><span class="en"><u>obtained</u> so large a share of our universal kindness, as to be called our father, and to continue the person next to the royal throne, reverenced of all;</span></li>
+<li><strong><span class="l-nl" lang="nl">1 Makk 11:42</span><span class="l-en" lang="en">1 Macc 11:42</span></strong> <span class="gr">καὶ ἀπέστειλεν Δημήτριος πρὸς Ιωναθαν λέγων οὐ ταῦτα μόνον ποιήσω σοι καὶ τῷ ἔθνει σου ἀλλὰ δόξῃ δοξάσω σε καὶ τὸ ἔθνος σου ἐὰν εὐκαιρίας <strong>τύχω</strong></span><span class="en">So Demetrius sent unto Jonathan, saying, I will not only do this for thee and thy people, but I will greatly honour thee and thy nation, if opportunity <u>serve</u>.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 4:6</span><span class="l-en" lang="en">2 Macc 4:6</span></strong> <span class="gr">ἑώρα γὰρ ἄνευ βασιλικῆς προνοίας ἀδύνατον εἶναι <strong>τυχεῖν</strong> εἰρήνης ἔτι τὰ πράγματα καὶ τὸν Σιμωνα παῦλαν οὐ λημψόμενον τῆς ἀνοίας</span><span class="en">for he saw that it was impossible that the state should <u>continue</u> quiet, and Simon leave his folly, unless the king did look thereunto.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 5:8</span><span class="l-en" lang="en">2 Macc 5:8</span></strong> <span class="gr">πέρας οὖν κακῆς καταστροφῆς <strong>ἔτυχεν</strong> ἐγκληθεὶς πρὸς Ἀρέταν τὸν τῶν Ἀράβων τύραννον πόλιν ἐκ πόλεως φεύγων διωκόμενος ὑπὸ πάντων στυγούμενος ὡς τῶν νόμων ἀποστάτης καὶ βδελυσσόμενος ὡς πατρίδος καὶ πολιτῶν δήμιος εἰς Αἴγυπτον ἐξεβράσθη</span><span class="en">In the end therefore he <u>had</u> an unhappy return, being accused before Aretas the king of the Arabians, fleeing from city to city, pursued of all men, hated as a forsaker of the laws, and being had in abomination as an open enemy of his country and countrymen, he was cast out into Egypt.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 5:9</span><span class="l-en" lang="en">2 Macc 5:9</span></strong> <span class="gr">καὶ ὁ συχνοὺς τῆς πατρίδος ἀποξενώσας ἐπὶ ξένης ἀπώλετο πρὸς Λακεδαιμονίους ἀναχθεὶς ὡς διὰ τὴν συγγένειαν <strong>τευξόμενος</strong> σκέπης</span><span class="en">Thus he that had driven many out of their country perished in a strange land, retiring to the Lacedemonians, and thinking there to <u>find</u> succour by reason of his kindred:</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 13:7</span><span class="l-en" lang="en">2 Macc 13:7</span></strong> <span class="gr">τοιούτῳ μόρῳ τὸν παράνομον συνέβη θανεῖν μηδὲ τῆς γῆς <strong>τυχόντα</strong> Μενέλαον</span><span class="en">Such a death it happened that wicked man to die, not <u>having</u> so much as burial in the earth; and that most justly:</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 14:6</span><span class="l-en" lang="en">2 Macc 14:6</span></strong> <span class="gr">οἱ λεγόμενοι τῶν Ιουδαίων Ασιδαῖοι ὧν ἀφηγεῖται Ιουδας ὁ Μακκαβαῖος πολεμοτροφοῦσιν καὶ στασιάζουσιν οὐκ ἐῶντες τὴν βασιλείαν εὐσταθείας <strong>τυχεῖν</strong></span><span class="en">Those of the Jews that <u>be</u> called Assideans, whose captain is Judas Maccabeus, nourish war, and are seditious, and will not let the realm be in peace.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 14:10</span><span class="l-en" lang="en">2 Macc 14:10</span></strong> <span class="gr">ἄχρι γὰρ Ιουδας περίεστιν ἀδύνατον εἰρήνης <strong>τυχεῖν</strong> τὰ πράγματα</span><span class="en">For as long as Judas liveth, it is not possible that the state should <u>be</u> quiet.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 15:7</span><span class="l-en" lang="en">2 Macc 15:7</span></strong> <span class="gr">ὁ δὲ Μακκαβαῖος ἦν ἀδιαλείπτως πεποιθὼς μετὰ πάσης ἐλπίδος ἀντιλήμψεως <strong>τεύξασθαι</strong> παρὰ τοῦ κυρίου</span><span class="en">But Maccabeus had ever sure confidence that the Lord would help him:</span><span class="nb l-nl" lang="nl">Brenton geeft het woord niet afzonderlijk weer.</span><span class="nb l-en" lang="en">Brenton does not render the word separately.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 5:35</span><span class="l-en" lang="en">3 Macc 5:35</span></strong> <span class="gr">οἵ τε Ιουδαῖοι τὰ παρὰ τοῦ βασιλέως ἀκούσαντες τὸν ἐπιφανῆ θεὸν κύριον βασιλέα τῶν βασιλέων ᾔνουν καὶ τῆσδε τῆς βοηθείας αὐτοῦ <strong>τετευχότες</strong></span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">3 Makk 7:10</span><span class="l-en" lang="en">3 Macc 7:10</span></strong> <span class="gr">λαβόντες δὲ τὴν ἐπιστολὴν ταύτην οὐκ ἐσπούδασαν εὐθέως γενέσθαι περὶ τὴν ἄφοδον ἀλλὰ τὸν βασιλέα προσηξίωσαν τοὺς ἐκ τοῦ γένους τῶν Ιουδαίων τὸν ἅγιον θεὸν αὐθαιρέτως παραβεβηκότας καὶ τοῦ θεοῦ τὸν νόμον <strong>τυχεῖν</strong> δι᾿ αὐτῶν τῆς ὀφειλομένης κολάσεως</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">Spr 30:23</span><span class="l-en" lang="en">Prov 30:23</span></strong> <span class="gr">καὶ οἰκέτις ἐὰν ἐκβάλῃ τὴν ἑαυτῆς κυρίαν καὶ μισητὴ γυνὴ ἐὰν <strong>τύχῃ</strong> ἀνδρὸς ἀγαθοῦ</span><span class="en">or if a maid-servant should cast out her own mistress; and if a hateful woman should <u>marry</u> a good man.</span><span class="nb l-nl" lang="nl">Bij Brenton 24:43.</span><span class="nb l-en" lang="en">Brenton: 24:43.</span></li>
+<li><strong>Job 3:21</strong> <span class="gr">οἳ ὁμείρονται τοῦ θανάτου καὶ οὐ <strong>τυγχάνουσιν</strong> ἀνορύσσοντες ὥσπερ θησαυρούς</span><span class="en">who desire death, and <u>obtain</u> it not, digging for it as for treasures;</span></li>
+<li><strong>Job 7:2</strong> <span class="gr">ἢ ὥσπερ θεράπων δεδοικὼς τὸν κύριον αὐτοῦ καὶ <strong>τετευχὼς</strong> σκιᾶς ἢ ὥσπερ μισθωτὸς ἀναμένων τὸν μισθὸν αὐτοῦ</span><span class="en">Or as a servant that fears his master, and one who has <u>grasped</u> a shadow? or as a hireling waiting for his pay?</span></li>
+<li><strong>Job 17:1</strong> <span class="gr">ὀλέκομαι πνεύματι φερόμενος δέομαι δὲ ταφῆς καὶ οὐ <strong>τυγχάνω</strong></span><span class="en">I perish, carried away by the wind, and I seek for burial, and <u>obtain</u> it not.</span></li>
+<li><strong><span class="l-nl" lang="nl">Lk 20:35</span><span class="l-en" lang="en">Luke 20:35</span></strong> <span class="gr">οἱ δὲ καταξιωθέντες τοῦ αἰῶνος ἐκείνου <strong>τυχεῖν</strong> καὶ τῆς ἀναστάσεως τῆς ἐκ νεκρῶν οὔτε γαμοῦσιν οὔτε γαμίζονται·</span><span class="en">But they which shall be accounted worthy to <u>obtain</u> that world, and the resurrection from the dead, neither marry, nor are given in marriage: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 24:2</span><span class="l-en" lang="en">Acts 24:2</span></strong> <span class="gr">κληθέντος δὲ αὐτοῦ ἤρξατο κατηγορεῖν ὁ Τέρτυλλος λέγων Πολλῆς εἰρήνης <strong>τυγχάνοντες</strong> διὰ σοῦ καὶ διορθωμάτων γινομένων τῷ ἔθνει τούτῳ διὰ τῆς σῆς προνοίας,</span><span class="en">And when he was called forth, Tertullus began to accuse him, saying, Seeing that by thee we <u>enjoy</u> great quietness, and that very worthy deeds are done unto this nation by thy providence, <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 26:22</span><span class="l-en" lang="en">Acts 26:22</span></strong> <span class="gr">ἐπικουρίας οὖν <strong>τυχὼν</strong> τῆς ἀπὸ τοῦ Θεοῦ ἄχρι τῆς ἡμέρας ταύτης ἕστηκα μαρτυρόμενος μικρῷ τε καὶ μεγάλῳ, οὐδὲν ἐκτὸς λέγων ὧν τε οἱ προφῆται ἐλάλησαν μελλόντων γίνεσθαι καὶ Μωϋσῆς,</span><span class="en">Having therefore <u>obtained</u> help of God, I continue unto this day, witnessing both to small and great, saying none other things than those which the prophets and Moses did say should come: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 27:3</span><span class="l-en" lang="en">Acts 27:3</span></strong> <span class="gr">τῇ τε ἑτέρᾳ κατήχθημεν εἰς Σιδῶνα, φιλανθρώπως τε ὁ Ἰούλιος τῷ Παύλῳ χρησάμενος ἐπέτρεψεν πρὸς τοὺς φίλους πορευθέντι ἐπιμελείας <strong>τυχεῖν</strong>.</span><span class="en">And the next day we touched at Sidon. And Julius courteously entreated Paul, and gave him liberty to go unto his friends to <u>refresh himself</u>. <em>(KJV)</em></span></li>
+<li><strong>2 Tim 2:10</strong> <span class="gr">διὰ τοῦτο πάντα ὑπομένω διὰ τοὺς ἐκλεκτούς, ἵνα καὶ αὐτοὶ σωτηρίας <strong>τύχωσιν</strong> τῆς ἐν Χριστῷ Ἰησοῦ μετὰ δόξης αἰωνίου.</span><span class="en">Therefore I endure all things for the elect’s sakes, that they may also <u>obtain</u> the salvation which is in Christ Jesus with eternal glory. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 8:6</span><span class="l-en" lang="en">Heb 8:6</span></strong> <span class="gr">νῦν δὲ διαφορωτέρας <strong>τέτυχεν</strong> λειτουργίας, ὅσῳ καὶ κρείττονός ἐστιν διαθήκης μεσίτης, ἥτις ἐπὶ κρείττοσιν ἐπαγγελίαις νενομοθέτηται.</span><span class="en">But now hath he <u>obtained</u> a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hebr 11:35</span><span class="l-en" lang="en">Heb 11:35</span></strong> <span class="gr">ἔλαβον γυναῖκες ἐξ ἀναστάσεως τοὺς νεκροὺς αὐτῶν· ἄλλοι δὲ ἐτυμπανίσθησαν, οὐ προσδεξάμενοι τὴν ἀπολύτρωσιν, ἵνα κρείττονος ἀναστάσεως <strong>τύχωσιν·</strong></span><span class="en">Women received their dead raised to life again: and others were tortured, not accepting deliverance; that they might <u>obtain</u> a better resurrection: <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">B. Zich (juist) bevinden, juist zijn of gebeuren</span><span class="l-en" lang="en">B. To happen to be, to occur</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>juist zijn · zich bevinden · toevallig zijn</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>happen to be · chance · be just then</b></p>
+<ul>
+<li><strong>Tob 5:14</strong> <span class="gr">καὶ εἶπεν αὐτῷ ὑγιαίνων ἔλθοις ἄδελφε καὶ μή μοι ὀργισθῇς ὅτι ἐζήτησα τὴν φυλήν σου καὶ τὴν πατριάν σου ἐπιγνῶναι καὶ σὺ <strong>τυγχάνεις</strong> ἀδελφός μου ἐκ τῆς καλῆς καὶ ἀγαθῆς γενεᾶς ἐπεγίνωσκον γὰρ ἐγὼ Ανανιαν καὶ Ιαθαν τοὺς υἱοὺς Σεμειου τοῦ μεγάλου ὡς ἐπορευόμεθα κοινῶς εἰς Ιεροσόλυμα προσκυνεῖν ἀναφέροντες τὰ πρωτότοκα καὶ τὰς δεκάτας τῶν γενημάτων καὶ οὐκ ἐπλανήθησαν ἐν τῇ πλάνῃ τῶν ἀδελφῶν ἡμῶν ἐκ ῥίζης καλῆς εἶ ἄδελφε</span><span class="en">Then Tobit said, Thou art welcome, brother; be not now angry with me, because I have enquired to know thy tribe and thy family; for thou art my brother, of an honest and good stock: for I know Ananias and Jonathas, sons of that great Samaias, as we went together to Jerusalem to worship, and offered the firstborn, and the tenths of the fruits; and they were not seduced with the error of our brethren: my brother, thou art of a good stock.</span><span class="nb l-nl" lang="nl">Bij Brenton 5:13. Brenton geeft het woord niet afzonderlijk weer.</span><span class="nb l-en" lang="en">Brenton: 5:13. Brenton does not render the word separately.</span></li>
+<li><strong>Tob(S) 5:14</strong> <span class="gr">καὶ εἶπεν αὐτῷ ὑγιαίνων ἔλθοις καὶ σῳζόμενος ἄδελφε καὶ μή μοι πικρανθῇς ἄδελφε ὅτι τὴν ἀλήθειαν ἐβουλόμην γνῶναι καὶ τὴν πατριάν σου καὶ σὺ <strong>τυγχάνεις</strong> ἀδελφὸς ὤν καὶ ἐκ γενεᾶς καλῆς καὶ ἀγαθῆς εἶ σύ ἐγίνωσκον Ανανιαν καὶ Ναθαν τοὺς δύο υἱοὺς Σεμελιου τοῦ μεγάλου καὶ αὐτοὶ συνεπορεύοντό μοι εἰς Ιερουσαλημ καὶ προσεκύνουν μετ᾿ ἐμοῦ ἐκεῖ καὶ οὐκ ἐπλανήθησαν οἱ ἀδελφοί σου ἄνθρωποι ἀγαθοί ἐκ ῥίζης ἀγαθῆς εἶ σύ καὶ χαίρων ἔλθοις</span><span class="en">—</span><span class="nb l-nl" lang="nl">Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.</span><span class="nb l-en" lang="en">Text of Codex Sinaiticus; Brenton translates the shorter text.</span></li>
+<li><strong>Tob(S) 6:1</strong> <span class="gr">καὶ ἐξῆλθεν τὸ παιδίον καὶ ὁ ἄγγελος μετ᾿ αὐτοῦ καὶ ὁ κύων ἐξῆλθεν μετ᾿ αὐτοῦ καὶ ἐπορεύθη μετ᾿ αὐτῶν καὶ ἐπορεύθησαν ἀμφότεροι καὶ <strong>ἔτυχεν</strong> αὐτοῖς νὺξ μία καὶ ηὐλίσθησαν ἐπὶ τοῦ Τίγριδος ποταμοῦ</span><span class="en">—</span><span class="nb l-nl" lang="nl">Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.</span><span class="nb l-en" lang="en">Text of Codex Sinaiticus; Brenton translates the shorter text.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 3:9</span><span class="l-en" lang="en">2 Macc 3:9</span></strong> <span class="gr">παραγενηθεὶς δὲ εἰς Ιεροσόλυμα καὶ φιλοφρόνως ὑπὸ τοῦ ἀρχιερέως τῆς πόλεως ἀποδεχθεὶς ἀνέθετο περὶ τοῦ γεγονότος ἐμφανισμοῦ καὶ τίνος ἕνεκεν πάρεστιν διεσάφησεν ἐπυνθάνετο δὲ εἰ ταῖς ἀληθείαις ταῦτα οὕτως ἔχοντα <strong>τυγχάνει</strong></span><span class="en">And when he was come to Jerusalem, and had been courteously received of the high priest of the city, he told him what intelligence was given of the money, and declared wherefore he came, and asked if these things <u>were</u> so indeed.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 4:32</span><span class="l-en" lang="en">2 Macc 4:32</span></strong> <span class="gr">νομίσας δὲ ὁ Μενέλαος εἰληφέναι καιρὸν εὐφυῆ χρυσώματά τινα τῶν τοῦ ἱεροῦ νοσφισάμενος ἐχαρίσατο τῷ Ἀνδρονίκῳ καὶ ἕτερα <strong>ἐτύγχανεν</strong> πεπρακὼς εἴς τε Τύρον καὶ τὰς κύκλῳ πόλεις</span><span class="en">Now Menelaus, supposing that he had gotten a convenient time, stole certain vessels of gold out of the temple, and gave some of them to Andronicus, and some he sold into Tyrus and the cities round about.</span><span class="nb l-nl" lang="nl">Brenton geeft het woord niet afzonderlijk weer.</span><span class="nb l-en" lang="en">Brenton does not render the word separately.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 6:2</span><span class="l-en" lang="en">2 Macc 6:2</span></strong> <span class="gr">μολῦναι δὲ καὶ τὸν ἐν Ιεροσολύμοις νεὼ καὶ προσονομάσαι Διὸς Ὀλυμπίου καὶ τὸν ἐν Γαριζιν καθὼς <strong>ἐτύγχανον</strong> οἱ τὸν τόπον οἰκοῦντες Διὸς Ξενίου</span><span class="en">and to pollute also the temple in Jerusalem, and to call it the temple of Jupiter Olympius; and that in Garizim, of Jupiter the defender of strangers, as they did desire that dwelt in the place.</span><span class="nb l-nl" lang="nl">Brenton geeft het woord niet afzonderlijk weer.</span><span class="nb l-en" lang="en">Brenton does not render the word separately.</span></li>
+<li><strong><span class="l-nl" lang="nl">2 Makk 9:1</span><span class="l-en" lang="en">2 Macc 9:1</span></strong> <span class="gr">περὶ δὲ τὸν καιρὸν ἐκεῖνον <strong>ἐτύγχανεν</strong> Ἀντίοχος ἀναλελυκὼς ἀκόσμως ἐκ τῶν περὶ τὴν Περσίδα τόπων</span><span class="en">About that time came Antiochus with dishonour out of the country of Persia.</span><span class="nb l-nl" lang="nl">Brenton geeft het woord niet afzonderlijk weer.</span><span class="nb l-en" lang="en">Brenton does not render the word separately.</span></li>
+<li><strong><span class="l-nl" lang="nl">Wijsh 15:19</span><span class="l-en" lang="en">Wis 15:19</span></strong> <span class="gr">οὐδ᾿ ὅσον ἐπιποθῆσαι ὡς ἐν ζῴων ὄψει καλὰ <strong>τυγχάνει</strong> ἐκπέφευγεν δὲ καὶ τὸν τοῦ θεοῦ ἔπαινον καὶ τὴν εὐλογίαν αὐτοῦ</span><span class="en">Neither <u>are</u> they beautiful, so much as to be desired in respect of beasts: but they went without the praise of God and his blessing.</span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">C. Als vaste uitdrukking: “gewoon”, “misschien”, “bijvoorbeeld”</span><span class="l-en" lang="en">C. As a set phrase: “ordinary”, “perhaps”, “for example”</span></h2>
+<p class="vert l-nl" lang="nl">Mogelijke vertalingen: <b>gewoon · misschien · bijvoorbeeld</b></p>
+<p class="vert l-en" lang="en">Possible translations: <b>ordinary · perhaps · for example</b></p>
+<ul>
+<li><strong><span class="l-nl" lang="nl">3 Makk 3:7</span><span class="l-en" lang="en">3 Macc 3:7</span></strong> <span class="gr">τὴν δὲ περὶ τῶν προσκυνήσεων καὶ τροφῶν διάστασιν ἐθρύλουν φάσκοντες μήτε τῷ βασιλεῖ μήτε ταῖς δυνάμεσιν ὁμοσπόνδους τοὺς ἀνθρώπους γίνεσθαι δυσμενεῖς δὲ εἶναι καὶ μέγα τι τοῖς πράγμασιν ἐναντιουμένους καὶ οὐ τῷ <strong>τυχόντι</strong> περιῆψαν ψόγῳ</span><span class="en">—</span><span class="nb l-nl" lang="nl">Niet in Brentons Engelse vertaling.</span><span class="nb l-en" lang="en">Not in Brenton's English translation.</span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 19:11</span><span class="l-en" lang="en">Acts 19:11</span></strong> <span class="gr">Δυνάμεις τε οὐ τὰς <strong>τυχούσας</strong> ὁ Θεὸς ἐποίει διὰ τῶν χειρῶν Παύλου,</span><span class="en">And God wrought <u>special</u> miracles by the hands of Paul: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">Hand 28:2</span><span class="l-en" lang="en">Acts 28:2</span></strong> <span class="gr">οἵ τε βάρβαροι παρεῖχαν οὐ τὴν <strong>τυχοῦσαν</strong> φιλανθρωπίαν ἡμῖν· ἅψαντες γὰρ πυρὰν προσελάβοντο πάντας ἡμᾶς διὰ τὸν ὑετὸν τὸν ἐφεστῶτα καὶ διὰ τὸ ψῦχος.</span><span class="en">And the barbarous people shewed us <u>no little</u> kindness: for they kindled a fire, and received us every one, because of the present rain, and because of the cold. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 14:10</span><span class="l-en" lang="en">1 Cor 14:10</span></strong> <span class="gr">τοσαῦτα εἰ <strong>τύχοι</strong> γένη φωνῶν εἰσιν ἐν κόσμῳ, καὶ οὐδὲν ἄφωνον·</span><span class="en">There are, <u>it may be</u>, so many kinds of voices in the world, and none of them is without signification. <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 15:37</span><span class="l-en" lang="en">1 Cor 15:37</span></strong> <span class="gr">καὶ ὃ σπείρεις, οὐ τὸ σῶμα τὸ γενησόμενον σπείρεις, ἀλλὰ γυμνὸν κόκκον εἰ <strong>τύχοι</strong> σίτου ἤ τινος τῶν λοιπῶν·</span><span class="en">And that which thou sowest, thou sowest not that body that shall be, but bare grain, <u>it may chance</u> of wheat, or of some other grain: <em>(KJV)</em></span></li>
+<li><strong><span class="l-nl" lang="nl">1 Kor 16:6</span><span class="l-en" lang="en">1 Cor 16:6</span></strong> <span class="gr">πρὸς ὑμᾶς δὲ <strong>τυχὸν</strong> καταμενῶ ἢ καὶ παραχειμάσω, ἵνα ὑμεῖς με προπέμψητε οὗ ἐὰν πορεύωμαι.</span><span class="en">And <u>it may be</u> that I will abide, yea, and winter with you, that ye may bring me on my journey whithersoever I go. <em>(KJV)</em></span></li>
+</ul>
+<h2><span class="l-nl" lang="nl">Analyse uit lexicons</span><span class="l-en" lang="en">Analysis from lexicons</span></h2>
+<h3>Liddell–Scott–Jones</h3>
+<blockquote>τυγχάνω, Thgn. 253 […] happen to be at a place […] 2. of events, and things generally, happen to one, befall one, come to one's lot […] ὁ τυχών, the first one meets, any chance person, Hes. Th. 973 […] οἱ τ. everyday men, the vulgar […] ἂν τύχῃ, εἰ τύχοι, it may be, Pl. Cra. 430e […] b. as Adv., perchance, perhaps, Isoc. 4.171 […] 1 Ep.Cor. 16.6 […] II. joined with the part. of another Verb to express a coincidence […]</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9e druk, 1940), digitale tekst van het Perseus Project (CC BY-SA). Ingekort; weglatingen met […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: Liddell, Scott &amp; Jones, A Greek-English Lexicon (9th ed., 1940), digital text of the Perseus Project (CC BY-SA). Abridged; omissions marked […].</em></p>
+<h3>Abbott-Smith</h3>
+<blockquote>τυγχάνω [in LXX: De 19:5 …, Jb 3:21 7:2 17:1, Pr 24:58 (30:23) …, Wi 15:19, I Mac 11:42, III Mac 3:7, al.] Trans. to hit (opp. to ἁμαρτάνω, to miss the mark: Hom., Xen., al.). to hit upon, light upon; of persons, to meet with, fall in with: absol., ptcp., ὁ τυχών, a chance person, anyone (Lat. quivis), οὐ τυχών, not common or ordinary, Ac 19:11 28:2; of things, to reach, get, obtain: c. gen. rei. Lk 20:35, Ac 24:3 26:22 27:3, II Ti 2:10 He 8:6 11:35. Intrans., to happen; of things, to happen, chance, befall: impers., εἰ τύχοι, it may be, perhaps, I Co 14:10 15:37; so ptcp., τυχόν (old acc. absol.; v. M, Pr., 74), I Co 16:6 (cf. ἐν-, ὑπερ-εν-, ἐπι-, παρα-, συν-τυγχάνω).</blockquote>
+<p class="bron l-nl" lang="nl"><em>Bron: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digitale tekst van translatable-exegetical-tools (publiek domein). Verwijzingen naar het Hebreeuws weggelaten […].</em></p>
+<p class="bron l-en" lang="en"><em>Source: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), digital text of translatable-exegetical-tools (public domain). References to the Hebrew omitted […].</em></p>
+<footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
+</div>
+<script>(function(){var bs=document.querySelectorAll('.taal button');
+function zet(t){document.documentElement.setAttribute('data-taal',t);document.documentElement.lang=t;
+try{localStorage.setItem('bg_taal',t)}catch(e){}
+bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});}
+bs.forEach(function(b){b.addEventListener('click',function(){zet(b.dataset.t)})});
+zet(document.documentElement.getAttribute('data-taal')||'nl');})();</script>
+</body>
+</html>
