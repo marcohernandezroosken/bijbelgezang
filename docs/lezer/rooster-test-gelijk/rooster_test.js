@@ -71,15 +71,20 @@
   function psalm(d) { return D.week[week(d) % D.week.length]; }
   function fmt(d, o) { return d.toLocaleDateString(EN ? 'en-GB' : 'nl-NL', o); }
   function boek(b) { return D.boek[b][EN ? 1 : 0]; }
-  function groepen(l) {                 // opeenvolgende hoofdstukken als één geheel (Marco 21 dec.)
+  function groepen(l) {                 // hoofdstukken uit hetzelfde boek als één geheel, ook met een gat ertussen (Marco 26 dec.)
     var uit = [];
     l.forEach(function (c) {
       var v = uit[uit.length - 1];
-      if (v && v[0] === c[0] && +c[1] === +v[2] + 1) v[2] = c[1]; else uit.push([c[0], c[1], c[1]]);
+      if (v && v.b === c[0]) v.h.push(c[1]); else uit.push({ b: c[0], h: [c[1]] });
     });
     return uit;
   }
-  function naam(g) { return boek(g[0]) + (D.boek[g[0]][2] === 1 ? '' : ' ' + g[1] + (g[2] !== g[1] ? '–' + g[2] : '')); }
+  function reeks(h) {                   // 1, 2, 3, 5, 6 -> 1–3, 5–6
+    var uit = [];
+    h.forEach(function (c) { var v = uit[uit.length - 1]; if (v && +c === +v[1] + 1) v[1] = c; else uit.push([c, c]); });
+    return uit.map(function (v) { return v[0] === v[1] ? v[0] : v[0] + '–' + v[1]; }).join(', ');
+  }
+  function naam(g) { return boek(g.b) + (D.boek[g.b][2] === 1 ? '' : ' ' + reeks(g.h)); }
   function lezing(x) { return groepen(x.l).map(naam).join('; '); }
   function lied(k) {
     var z = D.zang[k][EN ? 'en' : 'nl'];
@@ -92,7 +97,7 @@
   }
   function zingen(x) { return vak(NOOT, T.sing, x.z.concat([x.c]).map(lied), ' vd-zing'); }
   function lezen(x, kop) {
-    return vak(BOEK, kop || T.read, groepen(x.l).map(function (g) { return '<a href="' + ROOT + T.bible + g[0] + '-' + g[1] + '.html">' + esc(naam(g)) + '</a>'; }));
+    return vak(BOEK, kop || T.read, groepen(x.l).map(function (g) { return '<a href="' + ROOT + T.bible + g.b + '-' + g.h[0] + '.html">' + esc(naam(g)) + '</a>'; }));
   }
   function weekvak(d, cls) { return vak(WEEK, T.week, ['<a href="' + ROOT + T.ps + psalm(d) + '.html">Psalm ' + psalm(d) + '</a>'], cls); }
 
@@ -114,9 +119,9 @@
     D.dagen.forEach(function (x, i) {
       groepen(x.l).forEach(function (g) {
         var v = blok[blok.length - 1];
-        if (v && v.b === g[0]) { v.tot = i + 1; v.z = g[2]; return; }
-        blok.push({ b: g[0], t: x.t, van: i + 1, tot: i + 1, a: g[1], z: g[2], weer: x.t === 'n' && gezien[g[0]] });
-        gezien[g[0]] = true;
+        if (v && v.b === g.b) { v.tot = i + 1; v.z = g.h[g.h.length - 1]; return; }
+        blok.push({ b: g.b, t: x.t, van: i + 1, tot: i + 1, a: g.h[0], z: g.h[g.h.length - 1], weer: x.t === 'n' && gezien[g.b] });
+        gezien[g.b] = true;
       });
     });
     var KORT = { day: 'numeric', month: 'short', year: 'numeric' };
@@ -147,8 +152,7 @@
     var x = D.dagen[n - 1], dt = datum(n, j), chs = [];
     var zet = function (l) {
       groepen(l).forEach(function (g) {
-        var van = l.findIndex(function (c) { return c[0] === g[0] && c[1] === g[1]; });
-        l.slice(van, van + (g[2] - g[1]) + 1).forEach(function (c, i) { chs.push([c[0] + '-' + c[1], i ? '' : naam(g)]); });
+        g.h.forEach(function (h, i) { chs.push([g.b + '-' + h, i ? '' : naam(g)]); });
       });
     };
     zet(x.l);

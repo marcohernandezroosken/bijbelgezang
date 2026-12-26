@@ -8,7 +8,8 @@
   - drie varianten naast elkaar (VARIANTEN, Marco 25-26 dec.): het OT één keer en het NT twee keer of één keer per jaar, met het NT
     aanzienlijk langzamer dan het OT, en beide één keer in hetzelfde tempo; geen psalmen in de lezingen (die worden gezongen);
   - vierde variant (Marco 26 dec.): de Bijbel in twee jaar (730 dagen), OT en NT elk één keer in hetzelfde tempo, met een
-    optionele tweede lezing: hetzelfde rooster, maar een half plan (365 dagen) verder. Wie beide volgt, leest elk kalenderjaar
+    optionele tweede lezing: hetzelfde rooster, maar een half plan (365 dagen) verder. Het eerste jaar eindigt met 4 Koninkrijken
+    (HELFT), zodat de optionele lezing bij het begin van een boek begint (Efeziërs; Marco 26 dec.). Wie beide volgt, leest elk kalenderjaar
     alles precies één keer. De liederen zijn elk jaar gelijk, zodat een canticle bij de gewone of de optionele lezing past;
   - 365 dagen, dag 1 = 1 januari (Marco 25 dec.); in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag;
   - psalmen en OT-canticles twee rondes per jaar (dag 1-182 en 183-365), zoals in het jaarplan; een canticle valt in één van
@@ -28,6 +29,7 @@ MAANDAG = "2027-01-04"          # vanaf deze maandag tellen de weken; Psalm 1 kr
 # map: (aantal keer NT, woorden per dag in het NT ten opzichte van het OT, aantal jaren); bij twee jaar hoort de optionele lezing
 VARIANTEN = {"rooster-test": (2, 0.45, 1), "rooster-test-nt1": (1, 0.4, 1), "rooster-test-gelijk": (1, 1.0, 1),
              "rooster-test-2jaar": (1, 1.0, 2)}
+HELFT = "2-koningen"            # laatste boek van het eerste jaar in het rooster van twee jaar
 # vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 # korte boeken die één leesblok vormen (achter elkaar in de volgorde van jaarplan.py)
@@ -70,6 +72,20 @@ def leesblokken(boeken, deel, samen):
     return uit
 
 
+def verdeel(blok, dagen):
+    """Het aantal dagen per leesblok: naar verhouding van de woorden, afgerond zodat het totaal precies klopt."""
+    som = [sum(w for *_, w in b) for b in blok]
+    kan = [max(1, min(len(b), round(s * dagen / sum(som)))) for b, s in zip(blok, som)]
+    while sum(kan) != dagen:
+        if sum(kan) < dagen:
+            i = max((i for i in range(len(blok)) if kan[i] < len(blok[i])), key=lambda i: som[i] / kan[i])
+            kan[i] += 1
+        else:
+            i = min((i for i in range(len(blok)) if kan[i] > 1), key=lambda i: som[i] / (kan[i] - 1))
+            kan[i] -= 1
+    return kan
+
+
 def lezingen(keer, nt_tempo, jaren):
     """-> [(testament, [(slug, hoofdstuk, woorden), ...]) per dag]"""
     dagen = DAGEN * jaren
@@ -79,22 +95,21 @@ def lezingen(keer, nt_tempo, jaren):
     tempo = (sum(map(som, ot)) + keer * sum(map(som, nt)) / nt_tempo) / dagen       # OT-woorden per dag
     ntd = [blokken(b, max(1, round(som(b) / (tempo * nt_tempo)))) for b in nt] * keer
     rest = dagen - sum(map(len, ntd))
-    # het aantal dagen per OT-blok: naar verhouding, afgerond zodat het totaal precies klopt
-    kan = [max(1, min(len(b), round(som(b) * rest / sum(map(som, ot))))) for b in ot]
-    while sum(kan) != rest:
-        if sum(kan) < rest:
-            i = max((i for i in range(len(ot)) if kan[i] < len(ot[i])), key=lambda i: som(ot[i]) / kan[i])
-            kan[i] += 1
-        else:
-            i = min((i for i in range(len(ot)) if kan[i] > 1), key=lambda i: som(ot[i]) / (kan[i] - 1))
-            kan[i] -= 1
-    otd = [blokken(b, k) for b, k in zip(ot, kan)]
+    otd = [blokken(b, k) for b, k in zip(ot, verdeel(ot, rest))]
     # afwisselen: de OT-blokken in evenveel groepen als er NT-blokken zijn, zo gelijk mogelijk in dagen; na elke groep één
     # NT-blok, zodat het Nieuwe Testament nooit lang wegblijft. Openbaring sluit elke ronde af.
     groepen = blokken([(i, None, len(d)) for i, d in enumerate(otd)], len(ntd))
-    uit = []
+    reeks = []                                  # de leesblokken op volgorde: (testament, dagen)
     for groep, nieuw in zip(groepen, ntd):
-        uit += [("o", dag) for i, *_ in groep for dag in otd[i]] + [("n", dag) for dag in nieuw]
+        reeks += [("o", otd[i]) for i, *_ in groep] + [("n", nieuw)]
+    if jaren == 2:                              # elk jaar precies 365 dagen: de blokken t/m HELFT en de blokken erna
+        k = 1 + max(i for i, (_, d) in enumerate(reeks) if d[0][0][0] == HELFT)
+        nieuw = []
+        for deel in (reeks[:k], reeks[k:]):
+            blok = [[h for dag in d for h in dag] for _, d in deel]
+            nieuw += [(t, blokken(b, n)) for (t, _), b, n in zip(deel, blok, verdeel(blok, DAGEN))]
+        reeks = nieuw
+    uit = [(t, dag) for t, d in reeks for dag in d]
     assert len(uit) == dagen, len(uit)
     return uit
 
@@ -152,6 +167,11 @@ T = {
 }
 
 
+# namen in het rooster (Marco 26 dec.): alleen de Septuaginta-naam, zonder de andere naam tussen haakjes
+NAMEN = {s: (f"{i} Koninkrijken", f"{i} Kingdoms")
+         for i, s in enumerate(("1-samuel", "2-samuel", "1-koningen", "2-koningen"), 1)}
+
+
 def maak(docs, out_dir, site, data, page, bar, taal_knop):
     """Schrijft per variant <out_dir>/<variant>/index.html en dag.html (dag.html?n=<dag>); aangeroepen door lezer.py.
     data = de gegevens van docs/lezer/jaarplan.json (boeknamen en links van de liederen)."""
@@ -173,7 +193,7 @@ def _maak(variant, docs, out_dir, site, data, page, bar, taal_knop):
         for z in zang.values():         # psalm 118 vanaf vers 17 heeft geen pagina in brenton/: dan de Engelse pagina
             if not os.path.exists(os.path.join(docs, z["nl"][1])):
                 z["nl"][1] = z["en"][1]
-        uit = {"start": START, "maandag": MAANDAG, "week": WEEKPSALMEN, "jaren": VARIANTEN[variant][2], "boek": data["boek"], "zang": zang, "dagen": dagen}
+        uit = {"start": START, "maandag": MAANDAG, "week": WEEKPSALMEN, "jaren": VARIANTEN[variant][2], "boek": {k: [*NAMEN.get(k, v[:2]), v[2]] for k, v in data["boek"].items()}, "zang": zang, "dagen": dagen}
         with open(os.path.join(doel, "rooster.js"), "w", encoding="utf-8") as f:
             f.write("window.BG_ROOSTER=" + json.dumps(uit, ensure_ascii=False, separators=(",", ":")) + ";\n")
         shutil.copy(os.path.join(jp.ROOT, "tools", "rooster_test.js"), os.path.join(doel, "rooster_test.js"))
