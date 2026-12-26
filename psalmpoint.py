@@ -2439,6 +2439,12 @@ html.keuze-aan .keuze{display:flex}html.keuze-aan .tone.k{display:none}
 .instel summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;width:2.3em;height:2.3em;
  border-radius:50%;color:var(--accent);border:1px solid rgba(var(--accent-rgb),.45);user-select:none;-webkit-tap-highlight-color:transparent}
 .instel summary::-webkit-details-marker{display:none}
+.loopbtn{font:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;width:2.3em;height:2.3em;padding:0;
+ border-radius:50%;color:var(--accent);background:transparent;border:1px solid rgba(var(--accent-rgb),.45);-webkit-tap-highlight-color:transparent}
+.loopbtn svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.loopbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.loopbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:22em){.sing{gap:.45em}}
 .instel summary svg{width:1.25em;height:1.25em;fill:currentColor;transition:transform .25s}
 .instel[open] summary{background:rgba(var(--accent-rgb),.12)}
 .instel[open] summary svg{transform:rotate(60deg)}
@@ -2681,15 +2687,25 @@ SING_JS = """(function(){
   if(idx>=0){ curIdx=idx; litNow(seq[idx][0]); }
   if(playing) topUp();
   if(playing && (ZANG ? !aud.ended : e<total+0.3)){ raf=requestAnimationFrame(stepUI); }
-  else if(playing){ playing=false; curIdx=0; killVoices();   // reached the end
-    if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1; label(); songEnd(); } }
+  else finish(); }
+ function finish(){ if(!playing) return;                      // reached the end
+  playing=false; curIdx=0; killVoices();
+  if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1;
+  if(LOOP){ playFrom(0); return; }                           // herhalen gaat voor Autoplay
+  label(); songEnd(); }
+ // herhaalknop (Marco 26 dec.): het hele gezang steeds opnieuw, instrument en zang; onthouden in bg_loop
+ var LOOP=false, lbtn=document.getElementById("loopBtn");
+ try{ LOOP=localStorage.getItem("bg_loop")==="1"; }catch(e){}
+ if(lbtn){ lbtn.setAttribute("aria-pressed",LOOP);
+  lbtn.addEventListener("click",function(){ LOOP=!LOOP; lbtn.setAttribute("aria-pressed",LOOP); save("bg_loop",LOOP?"1":"0"); }); }
+ if(aud) aud.addEventListener("ended",function(){ if(ZANG) finish(); });   // ook als het scherm uit is (dan geen stepUI)
  function playFrom(i){ var bar=document.querySelector(".sing"); if(bar) bar.classList.add("on");
   if(ZANG){ zangFrom(i); return; } if(aud) aud.pause(); if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
   killVoices(); if(raf)cancelAnimationFrame(raf); recompute();
   if(i<0||i>=seq.length) i=0; curIdx=i;
   startT=ac.currentTime+0.12-cum[i]; schedule(i);            // so entry i sounds now
   if(feed) clearInterval(feed);                              // keeps feeding when the tab is hidden
-  feed=setInterval(function(){ if(playing) topUp(); else { clearInterval(feed); feed=null; } },1000);
+  feed=setInterval(function(){ if(playing){ topUp(); if(!ZANG && ac.currentTime-startT>=total+0.3) finish(); } else { clearInterval(feed); feed=null; } },1000);
   playing=true; label(); raf=requestAnimationFrame(stepUI); }
  function zangFrom(i){ killVoices(); if(raf)cancelAnimationFrame(raf); if(feed){ clearInterval(feed); feed=null; }
   recompute(); if(i<0||i>=seq.length) i=0; curIdx=i; zangTempo();
@@ -2932,6 +2948,8 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                       "location.href=o.getAttribute('data-href')+location.hash;});})();</script>")
     body.append('<div class="sing">'
                 '<button id="singBtn" class="playbtn"><svg class="ic" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z"/></svg>Zing mee</button>'
+                '<button id="loopBtn" class="loopbtn" type="button" aria-pressed="false" aria-label="Herhalen" title="Herhalen">'
+                '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/></svg></button>'
                 # alle instellingen in een menu achter het tandwiel, alleen de speelknop in beeld (Marco 10 dec.)
                 '<details class="instel"><summary aria-label="Instellingen" title="Instellingen">'
                 '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>'
@@ -3022,6 +3040,7 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
 UI_EN = [
     ('"Zing mee"', '"Sing along"'), ('"Pauze"', '"Pause"'), ('"Verder"', '"Resume"'), ('"Volgende: "', '"Next: "'),
     ('</svg>Zing mee</button>', '</svg>Sing along</button>'),
+    ('aria-label="Herhalen" title="Herhalen"', 'aria-label="Repeat" title="Repeat"'),
     ('aria-label="Instellingen" title="Instellingen"', 'aria-label="Settings" title="Settings"'),
     ('<label class="trsel">Toonhoogte <', '<label class="trsel">Pitch <'),
     ('<label class="trsel instr">Klank <', '<label class="trsel instr">Sound <'),

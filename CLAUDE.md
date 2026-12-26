@@ -235,6 +235,8 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
   uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren
   (autoplay-beleid). AudioContext wordt gedeeld via `window.__bgAC`. Terug-knop = herladen.
+- **Herhaalknop** (`#loopBtn`, `bg_loop`, standaard uit; Marco 26 dec.): rond knopje naast de afspeelknop(pen), op elk gezang (NL en EN),
+  herhaalt het hele gezang, ook bij de zangopname; gaat voor Autoplay (`finish` in SING_JS).
 - **Vorige/volgende**: boven en onder elke pagina knoppen met alleen een pijl (‹ / ›, Marco 8 dec.: rustiger;
   ook in de Voorleesbijbel), de naam van het vorige/volgende gezang staat in `title`/`aria-label`
   (autoplay leest `title`), en in het midden een link naar de beginpagina
