@@ -370,6 +370,7 @@ def brenton(a, available):
         os.makedirs(nl_dir, exist_ok=True)
         alleen_en = {it[1] for it in items if not it[3]}
         naam_nl = {c[0]: c[1] for c in cantica.ALLE}      # Nederlandse namen van de canticles (Marco 21 dec.)
+        plaats_nl = {c[0]: cantica.plaats(c[3], cantica.NAMEN_NL) for c in cantica.ALLE}
         for f in glob.glob(os.path.join(nl_dir, "*.html")):
             if os.path.basename(f)[:-5] not in alleen_en:
                 os.remove(f)
@@ -381,6 +382,11 @@ def brenton(a, available):
                 meta, verses = pp.parse_file(os.path.join(BRENTON_SRC, stem + ".txt"))
                 if ui == "nl" and stem in naam_nl:
                     meta["label"] = naam_nl[stem]
+                if ui == "nl" and stem in plaats_nl:         # Marco 26 dec.: boekverwijzing in het Nederlands, ook boven Engelse tekst
+                    meta["heading"] = plaats_nl[stem]
+                if ui == "nl":
+                    for v in verses:
+                        v["number"] = re.sub(r"^Rev\. ", "Op. ", v["number"] or "") or v["number"]      # de doxologie
                 pr = items[k - 1] if k else None
                 nx = items[k + 1] if k + 1 < len(items) else None
                 if ui == "nl":                   # buren met een Nederlandse pagina: daarheen

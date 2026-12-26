@@ -77,7 +77,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
   Abessalom, Zacharias, Sumeon, Raäb, Chanaän, Chousi, Jemeni.
   Spiritus asper wordt weggelaten (Esajas, Oseë, Enoch).
 - Boeknamen: Matthaios, Markos, Loukas, Joannes, Jakobos, Petros, Joudas, Timotheos, Titos, Filemon;
-  Jesous Nauë, Routh, Samouël (Koninkrijken), Esdras, Esther, Joudith, Tobit, Job, Salomon, Sirach,
+  Jesous Nauë, Routh, Samouël; de boeken heten 1–4 Koninkrijken en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Joudith, Tobit, Job, Salomon, Sirach,
   Oseë, Amos, Michaias, Joël, Abdiou, Jonas, Naoum, Ambakoum, Sofonias, Aggaios, Zacharias, Malachias,
   Esajas, Jeremias, Barouch, Jezekiël, Sousanna, Daniël, Manasses.
   Niet-persoonsnamen blijven Nederlands: Korintiërs, Filippenzen, Kolossenzen, Spreuken, Psalmen,

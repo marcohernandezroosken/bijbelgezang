@@ -14,7 +14,7 @@ EN: Literal steps or gait; feet that (almost) slip
 Mogelijke vertalingen: schreden · voetstappen · gang
 Possible translations: steps · footsteps · gait
 
-- **2 Kon(2 Sam) 22:37** εἰς πλατυσμὸν εἰς τὰ **διαβήματά** μου ὑποκάτω μου καὶ οὐκ ἐσαλεύθησαν τὰ σκέλη μου
+- **2 Koninkr 22:37** εἰς πλατυσμὸν εἰς τὰ **διαβήματά** μου ὑποκάτω μου καὶ οὐκ ἐσαλεύθησαν τὰ σκέλη μου
   so as to make room under me for my <u>going</u>, and my legs did not totter.
 - **Ps 17:37** ἐπλάτυνας τὰ **διαβήματά** μου ὑποκάτω μου καὶ οὐκ ἠσθένησαν τὰ ἴχνη μου
   Thou hast made room for my <u>goings</u> under me, and my footsteps did not fail.

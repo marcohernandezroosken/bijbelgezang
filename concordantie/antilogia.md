@@ -24,7 +24,7 @@ Possible translations: dispute · controversy · lawsuit
   And the priests the Levites shall come, because the Lord God has chosen them to stand by him, and to bless in his name, and by their word shall every <u>controversy</u> and every stroke be decided.
 - **Deut 25:1** ἐὰν δὲ γένηται **ἀντιλογία** ἀνὰ μέσον ἀνθρώπων καὶ προσέλθωσιν εἰς κρίσιν καὶ κρίνωσιν καὶ δικαιώσωσιν τὸν δίκαιον καὶ καταγνῶσιν τοῦ ἀσεβοῦς
   And if there should be a <u>dispute</u> between men, and they should come forward to judgment, and the judges judge, and justify the righteous, and condemn the wicked:
-- **2 Kon(2 Sam) 15:4** καὶ εἶπεν Αβεσσαλωμ τίς με καταστήσει κριτὴν ἐν τῇ γῇ καὶ ἐπ᾿ ἐμὲ ἐλεύσεται πᾶς ἀνήρ ᾧ ἐὰν ᾖ **ἀντιλογία** καὶ κρίσις καὶ δικαιώσω αὐτόν
+- **2 Koninkr 15:4** καὶ εἶπεν Αβεσσαλωμ τίς με καταστήσει κριτὴν ἐν τῇ γῇ καὶ ἐπ᾿ ἐμὲ ἐλεύσεται πᾶς ἀνήρ ᾧ ἐὰν ᾖ **ἀντιλογία** καὶ κρίσις καὶ δικαιώσω αὐτόν
   And Abessalom said, O that one would make me a judge in the land; then every man who had a <u>dispute</u> or a cause would come to me, and I would judge him!
 - **Spr 18:18** **ἀντιλογίας** παύει κλῆρος ἐν δὲ δυνάσταις ὁρίζει
   A silent man quells <u>strifes</u>, and determines between great powers.

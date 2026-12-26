@@ -22,9 +22,9 @@ Possible translations: hart · hind · deer
   the <u>stag</u>, and doe, and pygarg, and wild goat, and camelopard.
 - **Deut 15:22** ἐν ταῖς πόλεσίν σου φάγῃ αὐτό ὁ ἀκάθαρτος ἐν σοὶ καὶ ὁ καθαρὸς ὡσαύτως ἔδεται ὡς δορκάδα ἢ **ἔλαφον**
   Thou shalt eat it in thy cities; the unclean in thee and the clean shall eat it in like manner, as the doe or the <u>stag</u>.
-- **3 Kon(1 Kon) 2:46e** καὶ τοῦτο τὸ ἄριστον τῷ Σαλωμων τριάκοντα κόροι σεμιδάλεως καὶ ἑξήκοντα κόροι ἀλεύρου κεκοπανισμένου δέκα μόσχοι ἐκλεκτοὶ καὶ εἴκοσι βόες νομάδες καὶ ἑκατὸν πρόβατα ἐκτὸς **ἐλάφων** καὶ δορκάδων καὶ ὀρνίθων ἐκλεκτῶν νομάδων
+- **3 Koninkr 2:46e** καὶ τοῦτο τὸ ἄριστον τῷ Σαλωμων τριάκοντα κόροι σεμιδάλεως καὶ ἑξήκοντα κόροι ἀλεύρου κεκοπανισμένου δέκα μόσχοι ἐκλεκτοὶ καὶ εἴκοσι βόες νομάδες καὶ ἑκατὸν πρόβατα ἐκτὸς **ἐλάφων** καὶ δορκάδων καὶ ὀρνίθων ἐκλεκτῶν νομάδων
   And this was the daily provision of Solomon, thirty measures of fine flour, and sixty measures of ground meal, ten choice calves, and twenty oxen from the pastures, and a hundred sheep, besides <u>stags</u>, and does, and choice fed birds.
-- **3 Kon(1 Kon) 5:3** καὶ δέκα μόσχοι ἐκλεκτοὶ καὶ εἴκοσι βόες νομάδες καὶ ἑκατὸν πρόβατα ἐκτὸς **ἐλάφων** καὶ δορκάδων καὶ ὀρνίθων ἐκλεκτῶν σιτευτά
+- **3 Koninkr 5:3** καὶ δέκα μόσχοι ἐκλεκτοὶ καὶ εἴκοσι βόες νομάδες καὶ ἑκατὸν πρόβατα ἐκτὸς **ἐλάφων** καὶ δορκάδων καὶ ὀρνίθων ἐκλεκτῶν σιτευτά
   and ten choice calves, and twenty pastured oxen, and a hundred sheep, besides <u>stags</u>, and choice fatted does.
 - **Ps 28:9** φωνὴ κυρίου καταρτιζομένου **ἐλάφους** καὶ ἀποκαλύψει δρυμούς καὶ ἐν τῷ ναῷ αὐτοῦ πᾶς τις λέγει δόξαν
   The voice of the Lord strengthens the <u>hinds</u>, and will uncover the thickets: and in his temple every one speaks of his glory.
@@ -43,7 +43,7 @@ EN: Image of speed and sure feet (also the beloved in the Song)
 Mogelijke vertalingen: hert · hinde · gems
 Possible translations: hart · hind · gazelle
 
-- **2 Kon(2 Sam) 22:34** τιθεὶς τοὺς πόδας μου ὡς **ἐλάφων** καὶ ἐπὶ τὰ ὕψη ἱστῶν με
+- **2 Koninkr 22:34** τιθεὶς τοὺς πόδας μου ὡς **ἐλάφων** καὶ ἐπὶ τὰ ὕψη ἱστῶν με
   He makes my feet like <u>harts</u>' feet, and sets me upon the high places.
 - **Ps 17:34** ὁ καταρτιζόμενος τοὺς πόδας μου ὡς **ἐλάφου** καὶ ἐπὶ τὰ ὑψηλὰ ἱστῶν με
   who strengthens my feet as <u>hart</u>'s feet, and sets me upon high places.

@@ -14,9 +14,9 @@ EN: Grinding idols, altars and groves to powder (the reforms of Josiah and other
 Mogelijke vertalingen: verpulveren · fijnmalen · vergruizen
 Possible translations: grind to powder · pulverise · crush
 
-- **4 Kon(2 Kon) 23:6** καὶ ἐξήνεγκεν τὸ ἄλσος ἐξ οἴκου κυρίου ἔξωθεν Ιερουσαλημ εἰς τὸν χειμάρρουν Κεδρων καὶ κατέκαυσεν αὐτὸν ἐν τῷ χειμάρρῳ Κεδρων καὶ **ἐλέπτυνεν** εἰς χοῦν καὶ ἔρριψεν τὸν χοῦν αὐτοῦ εἰς τὸν τάφον τῶν υἱῶν τοῦ λαοῦ
+- **4 Koninkr 23:6** καὶ ἐξήνεγκεν τὸ ἄλσος ἐξ οἴκου κυρίου ἔξωθεν Ιερουσαλημ εἰς τὸν χειμάρρουν Κεδρων καὶ κατέκαυσεν αὐτὸν ἐν τῷ χειμάρρῳ Κεδρων καὶ **ἐλέπτυνεν** εἰς χοῦν καὶ ἔρριψεν τὸν χοῦν αὐτοῦ εἰς τὸν τάφον τῶν υἱῶν τοῦ λαοῦ
   And he carried out the grove from the house of the Lord to the brook Kedron, and burned it at the brook Kedron, and <u>reduced it to powder</u>, and cast its powder on the sepulchres of the sons of the people.
-- **4 Kon(2 Kon) 23:15** καί γε τὸ θυσιαστήριον τὸ ἐν Βαιθηλ τὸ ὑψηλόν ὃ ἐποίησεν Ιεροβοαμ υἱὸς Ναβατ ὃς ἐξήμαρτεν τὸν Ισραηλ καί γε τὸ θυσιαστήριον ἐκεῖνο καὶ τὸ ὑψηλὸν κατέσπασεν καὶ συνέτριψεν τοὺς λίθους αὐτοῦ καὶ **ἐλέπτυνεν** εἰς χοῦν καὶ κατέκαυσεν τὸ ἄλσος
+- **4 Koninkr 23:15** καί γε τὸ θυσιαστήριον τὸ ἐν Βαιθηλ τὸ ὑψηλόν ὃ ἐποίησεν Ιεροβοαμ υἱὸς Ναβατ ὃς ἐξήμαρτεν τὸν Ισραηλ καί γε τὸ θυσιαστήριον ἐκεῖνο καὶ τὸ ὑψηλὸν κατέσπασεν καὶ συνέτριψεν τοὺς λίθους αὐτοῦ καὶ **ἐλέπτυνεν** εἰς χοῦν καὶ κατέκαυσεν τὸ ἄλσος
   Also the high altar in Bæthel, which Jeroboam the son of Nabat, who made Israel to sin, had made, even that high altar he tore down, and broke in pieces the stones of it, and <u>reduced it to powder</u>, and burnt the grove.
 - **2 Kron 23:17** καὶ εἰσῆλθεν πᾶς ὁ λαὸς τῆς γῆς εἰς οἶκον Βααλ καὶ κατέσπασαν αὐτὸν καὶ τὰ θυσιαστήρια καὶ τὰ εἴδωλα αὐτοῦ **ἐλέπτυναν** καὶ τὸν Ματθαν ἱερέα τῆς Βααλ ἐθανάτωσαν ἐναντίον τῶν θυσιαστηρίων αὐτοῦ
   And all the people of the land went into the house of Baal, and tore down it and its altars, and they <u>ground</u> his images to powder, and they slew Matthan the priest of Baal before his altars.
@@ -29,7 +29,7 @@ EN: Crushing enemies, nations and kingdoms (also in Daniel)
 Mogelijke vertalingen: vermorzelen · vergruizen · fijnwrijven
 Possible translations: crush · beat small · shatter
 
-- **2 Kon(2 Sam) 22:43** καὶ ἐλέανα αὐτοὺς ὡς χοῦν γῆς ὡς πηλὸν ἐξόδων **ἐλέπτυνα** αὐτούς
+- **2 Koninkr 22:43** καὶ ἐλέανα αὐτοὺς ὡς χοῦν γῆς ὡς πηλὸν ἐξόδων **ἐλέπτυνα** αὐτούς
   And I <u>ground</u> them as the dust of the earth, I beat them small as the mire of the streets.
 - **Ps 17:43** καὶ **λεπτυνῶ** αὐτοὺς ὡς χοῦν κατὰ πρόσωπον ἀνέμου ὡς πηλὸν πλατειῶν λεανῶ αὐτούς
   I will grind them as the mud of the streets: and I will <u>beat them small</u> as dust before the wind.

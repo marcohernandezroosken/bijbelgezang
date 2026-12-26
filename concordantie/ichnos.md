@@ -24,17 +24,17 @@ Possible translations: sole · foot · palm
   Every spot on which ye shall tread I will give it you, as I said to Moses.
   NB: Brenton vertaalt τῷ ἴχνει τῶν ποδῶν niet apart ("tread").
   Note: Brenton does not translate τῷ ἴχνει τῶν ποδῶν separately ("tread").
-- **1 Kon(1 Sam) 5:4** καὶ ἐγένετο ὅτε ὤρθρισαν τὸ πρωί καὶ ἰδοὺ Δαγων πεπτωκὼς ἐπὶ πρόσωπον αὐτοῦ ἐνώπιον κιβωτοῦ διαθήκης κυρίου καὶ ἡ κεφαλὴ Δαγων καὶ ἀμφότερα τὰ **ἴχνη** χειρῶν αὐτοῦ ἀφῃρημένα ἐπὶ τὰ ἐμπρόσθια αμαφεθ ἕκαστον καὶ ἀμφότεροι οἱ καρποὶ τῶν χειρῶν αὐτοῦ πεπτωκότες ἐπὶ τὸ πρόθυρον πλὴν ἡ ῥάχις Δαγων ὑπελείφθη
+- **1 Koninkr 5:4** καὶ ἐγένετο ὅτε ὤρθρισαν τὸ πρωί καὶ ἰδοὺ Δαγων πεπτωκὼς ἐπὶ πρόσωπον αὐτοῦ ἐνώπιον κιβωτοῦ διαθήκης κυρίου καὶ ἡ κεφαλὴ Δαγων καὶ ἀμφότερα τὰ **ἴχνη** χειρῶν αὐτοῦ ἀφῃρημένα ἐπὶ τὰ ἐμπρόσθια αμαφεθ ἕκαστον καὶ ἀμφότεροι οἱ καρποὶ τῶν χειρῶν αὐτοῦ πεπτωκότες ἐπὶ τὸ πρόθυρον πλὴν ἡ ῥάχις Δαγων ὑπελείφθη
   And it came to pass when they rose early in the morning, behold, Dagon had fallen on his face before the ark of the covenant of the Lord; and the head of Dagon and both the <u>palms</u> of his hands were cut off each before the threshold, and both the wrists of his hands had fallen on the floor of the porch; only the stump of Dagon was left.
-- **2 Kon(2 Sam) 14:25** καὶ ὡς Αβεσσαλωμ οὐκ ἦν ἀνὴρ ἐν παντὶ Ισραηλ αἰνετὸς σφόδρα ἀπὸ **ἴχνους** ποδὸς αὐτοῦ καὶ ἕως κορυφῆς αὐτοῦ οὐκ ἦν ἐν αὐτῷ μῶμος
+- **2 Koninkr 14:25** καὶ ὡς Αβεσσαλωμ οὐκ ἦν ἀνὴρ ἐν παντὶ Ισραηλ αἰνετὸς σφόδρα ἀπὸ **ἴχνους** ποδὸς αὐτοῦ καὶ ἕως κορυφῆς αὐτοῦ οὐκ ἦν ἐν αὐτῷ μῶμος
   And there was not a man in Israel so very comely as Abessalom: from the <u>sole</u> of his foot even to the crown of his head there was no blemish in him.
-- **3 Kon(1 Kon) 5:17** σὺ οἶδας Δαυιδ τὸν πατέρα μου ὅτι οὐκ ἐδύνατο οἰκοδομῆσαι οἶκον τῷ ὀνόματι κυρίου θεοῦ μου ἀπὸ προσώπου τῶν πολέμων τῶν κυκλωσάντων αὐτὸν ἕως τοῦ δοῦναι κύριον αὐτοὺς ὑπὸ τὰ **ἴχνη** τῶν ποδῶν αὐτοῦ
+- **3 Koninkr 5:17** σὺ οἶδας Δαυιδ τὸν πατέρα μου ὅτι οὐκ ἐδύνατο οἰκοδομῆσαι οἶκον τῷ ὀνόματι κυρίου θεοῦ μου ἀπὸ προσώπου τῶν πολέμων τῶν κυκλωσάντων αὐτὸν ἕως τοῦ δοῦναι κύριον αὐτοὺς ὑπὸ τὰ **ἴχνη** τῶν ποδῶν αὐτοῦ
   Thou knewest my father David, that he could not build a house to the name of the Lord my God because of the wars that compassed him about, until the Lord put them under the <u>soles</u> of his feet.
-- **3 Kon(1 Kon) 18:44** καὶ ἐγένετο ἐν τῷ ἑβδόμῳ καὶ ἰδοὺ νεφέλη μικρὰ ὡς **ἴχνος** ἀνδρὸς ἀνάγουσα ὕδωρ καὶ εἶπεν ἀνάβηθι καὶ εἰπὸν τῷ Αχααβ ζεῦξον τὸ ἅρμα σου καὶ κατάβηθι μὴ καταλάβῃ σε ὁ ὑετός
+- **3 Koninkr 18:44** καὶ ἐγένετο ἐν τῷ ἑβδόμῳ καὶ ἰδοὺ νεφέλη μικρὰ ὡς **ἴχνος** ἀνδρὸς ἀνάγουσα ὕδωρ καὶ εἶπεν ἀνάβηθι καὶ εἰπὸν τῷ Αχααβ ζεῦξον τὸ ἅρμα σου καὶ κατάβηθι μὴ καταλάβῃ σε ὁ ὑετός
   And the servant went again seven times: and it came to pass at the seventh time, that, behold, a little cloud like the <u>sole</u> of a man's foot brought water; and he said, Go up, and say to Achaab, Make ready thy chariot, and go down, lest the rain overtake thee.
-- **4 Kon(2 Kon) 9:35** καὶ ἐπορεύθησαν θάψαι αὐτὴν καὶ οὐχ εὗρον ἐν αὐτῇ ἄλλο τι ἢ τὸ κρανίον καὶ οἱ πόδες καὶ τὰ **ἴχνη** τῶν χειρῶν
+- **4 Koninkr 9:35** καὶ ἐπορεύθησαν θάψαι αὐτὴν καὶ οὐχ εὗρον ἐν αὐτῇ ἄλλο τι ἢ τὸ κρανίον καὶ οἱ πόδες καὶ τὰ **ἴχνη** τῶν χειρῶν
   And they went to bury her; but they found nothing of her but the skull, and the feet, and the <u>palms</u> of her hands.
-- **4 Kon(2 Kon) 19:24** ἐγὼ ἔψυξα καὶ ἔπιον ὕδατα ἀλλότρια καὶ ἐξηρήμωσα τῷ **ἴχνει** τοῦ ποδός μου πάντας ποταμοὺς περιοχῆς
+- **4 Koninkr 19:24** ἐγὼ ἔψυξα καὶ ἔπιον ὕδατα ἀλλότρια καὶ ἐξηρήμωσα τῷ **ἴχνει** τοῦ ποδός μου πάντας ποταμοὺς περιοχῆς
   I have refreshed myself, and have drunk strange waters, and I have dried up with the <u>sole</u> of my foot all the rivers of fortified places.
 - **Judit 6:4** κατακαύσομεν γὰρ αὐτοὺς ἐν αὐτοῖς καὶ τὰ ὄρη αὐτῶν μεθυσθήσεται ἐν τῷ αἵματι αὐτῶν καὶ τὰ πεδία αὐτῶν πληρωθήσεται τῶν νεκρῶν αὐτῶν καὶ οὐκ ἀντιστήσεται τὸ **ἴχνος** τῶν ποδῶν αὐτῶν κατὰ πρόσωπον ἡμῶν ἀλλὰ ἀπωλείᾳ ἀπολοῦνται λέγει ὁ βασιλεὺς Ναβουχοδονοσορ ὁ κύριος πάσης τῆς γῆς εἶπεν γάρ οὐ ματαιωθήσεται τὰ ῥήματα τῶν λόγων αὐτοῦ
   For with them we will tread them under foot, and their mountains shall be drunken with their blood, and their fields shall be filled with their dead bodies, and their <u>footsteps</u> shall not be able to stand before us, for they shall utterly perish, saith king Nabuchodonosor, lord of all the earth: for he said, None of my words shall be in vain.

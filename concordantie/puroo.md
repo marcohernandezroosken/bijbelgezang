@@ -14,7 +14,7 @@ EN: Refined in the fire: silver or gold, and God's words that are tested and pur
 Mogelijke vertalingen: gelouterd · gezuiverd · beproefd
 Possible translations: refined · purified · tried in the fire
 
-- **2 Kon(2 Sam) 22:31** ὁ ἰσχυρός ἄμωμος ἡ ὁδὸς αὐτοῦ τὸ ῥῆμα κυρίου κραταιόν **πεπυρωμένον** ὑπερασπιστής ἐστιν πᾶσιν τοῖς πεποιθόσιν ἐπ᾿ αὐτῷ
+- **2 Koninkr 22:31** ὁ ἰσχυρός ἄμωμος ἡ ὁδὸς αὐτοῦ τὸ ῥῆμα κυρίου κραταιόν **πεπυρωμένον** ὑπερασπιστής ἐστιν πᾶσιν τοῖς πεποιθόσιν ἐπ᾿ αὐτῷ
   As for the Mighty One, his way is blameless: the word of the Lord is strong and <u>tried in the fire</u>: he is a protector to all that put their trust in him.
 - **Ps 11:7** τὰ λόγια κυρίου λόγια ἁγνά ἀργύριον **πεπυρωμένον** δοκίμιον τῇ γῇ κεκαθαρισμένον ἑπταπλασίως
   The oracles of the Lord are pure oracles; as silver <u>tried in the fire</u>, proved in a furnace of earth, purified seven times.

@@ -42,10 +42,6 @@ DAGEN, RONDE = 365, 182          # dagen in het plan; de eerste ronde psalmen en
 MAANDAG = "2027-01-04"
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 
-# namen in het rooster (Marco 26 dec.): alleen de Septuaginta-naam, zonder de andere naam tussen haakjes
-NAMEN = {s: (f"{i} Koninkrijken", f"{i} Kingdoms")
-         for i, s in enumerate(("1-samuel", "2-samuel", "1-koningen", "2-koningen"), 1)}
-
 # De vijf psalmboeken in de Septuaginta-telling: (laatste psalm, canticles erna). De eerste vier boeken eindigen met een
 # lofprijzing (40:14, 71:18-19, 88:53, 105:48); het vijfde loopt tot en met Psalm 151. De canticles staan in canonieke volgorde, met
 # bij elkaar horende stukken in één groep (indeling Claude, 26 dec.).

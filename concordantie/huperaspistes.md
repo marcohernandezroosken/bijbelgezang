@@ -14,9 +14,9 @@ EN: God as protector or shield of those who trust in him
 Mogelijke vertalingen: beschermer · schild · verdediger
 Possible translations: protector · shield · defender
 
-- **2 Kon(2 Sam) 22:3** ὁ θεός μου φύλαξ ἔσται μου πεποιθὼς ἔσομαι ἐπ᾿ αὐτῷ **ὑπερασπιστής** μου καὶ κέρας σωτηρίας μου ἀντιλήμπτωρ μου καὶ καταφυγή μου σωτηρίας μου ἐξ ἀδίκου σώσεις με
+- **2 Koninkr 22:3** ὁ θεός μου φύλαξ ἔσται μου πεποιθὼς ἔσομαι ἐπ᾿ αὐτῷ **ὑπερασπιστής** μου καὶ κέρας σωτηρίας μου ἀντιλήμπτωρ μου καὶ καταφυγή μου σωτηρίας μου ἐξ ἀδίκου σώσεις με
   my God; he shall be to me my guard, I will trust in him: he is my <u>protector</u>, and the horn of my salvation, my helper, and my sure refuge; thou shalt save me from the unjust man.
-- **2 Kon(2 Sam) 22:31** ὁ ἰσχυρός ἄμωμος ἡ ὁδὸς αὐτοῦ τὸ ῥῆμα κυρίου κραταιόν πεπυρωμένον **ὑπερασπιστής** ἐστιν πᾶσιν τοῖς πεποιθόσιν ἐπ᾿ αὐτῷ
+- **2 Koninkr 22:31** ὁ ἰσχυρός ἄμωμος ἡ ὁδὸς αὐτοῦ τὸ ῥῆμα κυρίου κραταιόν πεπυρωμένον **ὑπερασπιστής** ἐστιν πᾶσιν τοῖς πεποιθόσιν ἐπ᾿ αὐτῷ
   As for the Mighty One, his way is blameless: the word of the Lord is strong and tried in the fire: he is a <u>protector</u> to all that put their trust in him.
 - **Ps 17:3** κύριος στερέωμά μου καὶ καταφυγή μου καὶ ῥύστης μου ὁ θεός μου βοηθός μου καὶ ἐλπιῶ ἐπ᾿ αὐτόν **ὑπερασπιστής** μου καὶ κέρας σωτηρίας μου ἀντιλήμπτωρ μου
   The Lord is my firm support, and my refuge, and my deliverer; my God is my helper, I will hope in him; he is my <u>defender</u>, and the horn of my salvation, and my helper.

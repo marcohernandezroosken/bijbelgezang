@@ -68,45 +68,45 @@ Possible translations: brazen · bronze · of bronze
   and to Eleazar the son of Aaron the priest, Take up the <u>brazen</u> censers out of the midst of the men that have been burnt, and scatter the strange fire yonder, for they have sanctified the censers
 - **Num 17:4** καὶ ἔλαβεν Ελεαζαρ υἱὸς Ααρων τοῦ ἱερέως τὰ πυρεῖα τὰ **χαλκᾶ** ὅσα προσήνεγκαν οἱ κατακεκαυμένοι καὶ προσέθηκαν αὐτὰ περίθεμα τῷ θυσιαστηρίῳ
   And Eleazar the son of Aaron the priest took the <u>brazen</u> censers, which the men who had been burnt brought near, and they put them as a covering on the altar:
-- **2 Kon(2 Sam) 8:8** καὶ ἐκ τῆς Μασβακ ἐκ τῶν ἐκλεκτῶν πόλεων τοῦ Αδρααζαρ ἔλαβεν ὁ βασιλεὺς Δαυιδ χαλκὸν πολὺν σφόδρα ἐν αὐτῷ ἐποίησεν Σαλωμων τὴν θάλασσαν τὴν **χαλκῆν** καὶ τοὺς στύλους καὶ τοὺς λουτῆρας καὶ πάντα τὰ σκεύη
+- **2 Koninkr 8:8** καὶ ἐκ τῆς Μασβακ ἐκ τῶν ἐκλεκτῶν πόλεων τοῦ Αδρααζαρ ἔλαβεν ὁ βασιλεὺς Δαυιδ χαλκὸν πολὺν σφόδρα ἐν αὐτῷ ἐποίησεν Σαλωμων τὴν θάλασσαν τὴν **χαλκῆν** καὶ τοὺς στύλους καὶ τοὺς λουτῆρας καὶ πάντα τὰ σκεύη
   And king David took from Metebac, and from the choice cities of Adraazar, very much brass: with that Solomon made the <u>brazen</u> sea, and the pillars, and the lavers, and all the furniture.
-- **3 Kon(1 Kon) 2:35e** καὶ ἐποίησεν Σαλωμων τὴν θάλασσαν καὶ τὰ ὑποστηρίγματα καὶ τοὺς λουτῆρας τοὺς μεγάλους καὶ τοὺς στύλους καὶ τὴν κρήνην τῆς αὐλῆς καὶ τὴν θάλασσαν τὴν **χαλκῆν**
+- **3 Koninkr 2:35e** καὶ ἐποίησεν Σαλωμων τὴν θάλασσαν καὶ τὰ ὑποστηρίγματα καὶ τοὺς λουτῆρας τοὺς μεγάλους καὶ τοὺς στύλους καὶ τὴν κρήνην τῆς αὐλῆς καὶ τὴν θάλασσαν τὴν **χαλκῆν**
   and Solomon made the sea, and the bases, and the great lavers, and the pillars, and the fountain of the court, and the <u>brazen</u> sea— and he built the citadel as a defence above it, he made a breach in the wall of the city of David;
-- **3 Kon(1 Kon) 7:2** υἱὸν γυναικὸς χήρας καὶ οὗτος ἀπὸ τῆς φυλῆς Νεφθαλι καὶ ὁ πατὴρ αὐτοῦ ἀνὴρ Τύριος τέκτων **χαλκοῦ** καὶ πεπληρωμένος τῆς τέχνης καὶ συνέσεως καὶ ἐπιγνώσεως τοῦ ποιεῖν πᾶν ἔργον ἐν **χαλκῷ** καὶ εἰσήχθη πρὸς τὸν βασιλέα Σαλωμων καὶ ἐποίησεν πάντα τὰ ἔργα
+- **3 Koninkr 7:2** υἱὸν γυναικὸς χήρας καὶ οὗτος ἀπὸ τῆς φυλῆς Νεφθαλι καὶ ὁ πατὴρ αὐτοῦ ἀνὴρ Τύριος τέκτων **χαλκοῦ** καὶ πεπληρωμένος τῆς τέχνης καὶ συνέσεως καὶ ἐπιγνώσεως τοῦ ποιεῖν πᾶν ἔργον ἐν **χαλκῷ** καὶ εἰσήχθη πρὸς τὸν βασιλέα Σαλωμων καὶ ἐποίησεν πάντα τὰ ἔργα
   the son of a widow woman; and he was of the tribe of Nephthalim, and his father was a Tyrian; a worker in <u>brass</u>, and accomplished in art and skill and knowledge to work every work in brass: and he was brought in to king Solomon, and he wrought all the works.
-- **3 Kon(1 Kon) 7:4** καὶ δύο ἐπιθέματα ἐποίησεν δοῦναι ἐπὶ τὰς κεφαλὰς τῶν στύλων χωνευτὰ **χαλκᾶ** πέντε πήχεις τὸ ὕψος τοῦ ἐπιθέματος τοῦ ἑνός καὶ πέντε πήχεις τὸ ὕψος τοῦ ἐπιθέματος τοῦ δευτέρου
+- **3 Koninkr 7:4** καὶ δύο ἐπιθέματα ἐποίησεν δοῦναι ἐπὶ τὰς κεφαλὰς τῶν στύλων χωνευτὰ **χαλκᾶ** πέντε πήχεις τὸ ὕψος τοῦ ἐπιθέματος τοῦ ἑνός καὶ πέντε πήχεις τὸ ὕψος τοῦ ἐπιθέματος τοῦ δευτέρου
   And he made two molten chapiters to put on the heads of the pillars: five cubits was the height of one chapiter, and five cubits was the height of the other chapiter.
   NB: Brenton vertaalt χαλκᾶ niet apart.
   Note: Brenton does not translate χαλκᾶ separately.
-- **3 Kon(1 Kon) 7:6** καὶ ἔργον κρεμαστόν δύο στίχοι ῥοῶν **χαλκῶν** δεδικτυωμένοι ἔργον κρεμαστόν στίχος ἐπὶ στίχον καὶ οὕτως ἐποίησεν τῷ ἐπιθέματι τῷ δευτέρῳ
+- **3 Koninkr 7:6** καὶ ἔργον κρεμαστόν δύο στίχοι ῥοῶν **χαλκῶν** δεδικτυωμένοι ἔργον κρεμαστόν στίχος ἐπὶ στίχον καὶ οὕτως ἐποίησεν τῷ ἐπιθέματι τῷ δευτέρῳ
   And hanging work, two rows of <u>brazen</u> pomegranates, formed with net-work, hanging work, row upon row: and thus he framed the ornaments for the second chapiter.
-- **3 Kon(1 Kon) 7:14** καὶ ἐποίησεν δέκα μεχωνωθ **χαλκᾶς** πέντε πήχεις μῆκος τῆς μεχωνωθ τῆς μιᾶς καὶ τέσσαρες πήχεις πλάτος αὐτῆς καὶ ἓξ ἐν πήχει ὕψος αὐτῆς
+- **3 Koninkr 7:14** καὶ ἐποίησεν δέκα μεχωνωθ **χαλκᾶς** πέντε πήχεις μῆκος τῆς μεχωνωθ τῆς μιᾶς καὶ τέσσαρες πήχεις πλάτος αὐτῆς καὶ ἓξ ἐν πήχει ὕψος αὐτῆς
   And he made ten <u>brazen</u> bases: five cubits was the length of one base, and four cubits the breadth of it, and its height was six cubits.
-- **3 Kon(1 Kon) 7:17** καὶ τέσσαρες τροχοὶ **χαλκοῖ** τῇ μεχωνωθ τῇ μιᾷ καὶ τὰ προσέχοντα **χαλκᾶ** καὶ τέσσαρα μέρη αὐτῶν ὠμίαι ὑποκάτω τῶν λουτήρων
+- **3 Koninkr 7:17** καὶ τέσσαρες τροχοὶ **χαλκοῖ** τῇ μεχωνωθ τῇ μιᾷ καὶ τὰ προσέχοντα **χαλκᾶ** καὶ τέσσαρα μέρη αὐτῶν ὠμίαι ὑποκάτω τῶν λουτήρων
   And there were four <u>brazen</u> wheels to one base; and there were brazen bases, and their four sides answering to them, side pieces under the bases.
-- **3 Kon(1 Kon) 7:24** καὶ ἐποίησεν δέκα χυτροκαύλους **χαλκοῦς** τεσσαράκοντα χοεῖς χωροῦντα τὸν χυτρόκαυλον τὸν ἕνα μετρήσει ὁ χυτρόκαυλος ὁ εἷς ἐπὶ τῆς μεχωνωθ τῆς μιᾶς ταῖς δέκα μεχωνωθ
+- **3 Koninkr 7:24** καὶ ἐποίησεν δέκα χυτροκαύλους **χαλκοῦς** τεσσαράκοντα χοεῖς χωροῦντα τὸν χυτρόκαυλον τὸν ἕνα μετρήσει ὁ χυτρόκαυλος ὁ εἷς ἐπὶ τῆς μεχωνωθ τῆς μιᾶς ταῖς δέκα μεχωνωθ
   And he made ten <u>brazen</u> lavers, each laver containing forty baths, and measuring four cubits, each laver placed on a several base throughout the ten bases.
-- **3 Kon(1 Kon) 7:31** καὶ τοὺς λέβητας καὶ τὰς θερμάστρεις καὶ τὰς φιάλας καὶ πάντα τὰ σκεύη ἃ ἐποίησεν Χιραμ τῷ βασιλεῖ Σαλωμων τῷ οἴκῳ κυρίου καὶ οἱ στῦλοι τεσσαράκοντα καὶ ὀκτὼ τοῦ οἴκου τοῦ βασιλέως καὶ τοῦ οἴκου κυρίου πάντα τὰ ἔργα τοῦ βασιλέως ἃ ἐποίησεν Χιραμ **χαλκᾶ** ἄρδην
+- **3 Koninkr 7:31** καὶ τοὺς λέβητας καὶ τὰς θερμάστρεις καὶ τὰς φιάλας καὶ πάντα τὰ σκεύη ἃ ἐποίησεν Χιραμ τῷ βασιλεῖ Σαλωμων τῷ οἴκῳ κυρίου καὶ οἱ στῦλοι τεσσαράκοντα καὶ ὀκτὼ τοῦ οἴκου τοῦ βασιλέως καὶ τοῦ οἴκου κυρίου πάντα τὰ ἔργα τοῦ βασιλέως ἃ ἐποίησεν Χιραμ **χαλκᾶ** ἄρδην
   And the caldrons, and pans, and bowls, and all the furniture, which Chiram made for king Solomon for the house of the Lord: and there were eight and forty pillars of the house of the king and of the house of the Lord: all the works of the king which Chiram made were entirely of <u>brass</u>.
-- **3 Kon(1 Kon) 7:32** οὐκ ἦν σταθμὸς τοῦ **χαλκοῦ** οὗ ἐποίησεν πάντα τὰ ἔργα ταῦτα ἐκ πλήθους σφόδρα οὐκ ἦν τέρμα τῷ σταθμῷ τοῦ **χαλκοῦ**
+- **3 Koninkr 7:32** οὐκ ἦν σταθμὸς τοῦ **χαλκοῦ** οὗ ἐποίησεν πάντα τὰ ἔργα ταῦτα ἐκ πλήθους σφόδρα οὐκ ἦν τέρμα τῷ σταθμῷ τοῦ **χαλκοῦ**
   There was no reckoning of the <u>brass</u> of which he made all these works, from the very great abundance, there was no end of the weight of the brass.
-- **3 Kon(1 Kon) 8:64** τῇ ἡμέρᾳ ἐκείνῃ ἡγίασεν ὁ βασιλεὺς τὸ μέσον τῆς αὐλῆς τὸ κατὰ πρόσωπον τοῦ οἴκου κυρίου ὅτι ἐποίησεν ἐκεῖ τὴν ὁλοκαύτωσιν καὶ τὰς θυσίας καὶ τὰ στέατα τῶν εἰρηνικῶν ὅτι τὸ θυσιαστήριον τὸ **χαλκοῦν** τὸ ἐνώπιον κυρίου μικρὸν τοῦ μὴ δύνασθαι τὴν ὁλοκαύτωσιν καὶ τὰς θυσίας τῶν εἰρηνικῶν ὑπενεγκεῖν
+- **3 Koninkr 8:64** τῇ ἡμέρᾳ ἐκείνῃ ἡγίασεν ὁ βασιλεὺς τὸ μέσον τῆς αὐλῆς τὸ κατὰ πρόσωπον τοῦ οἴκου κυρίου ὅτι ἐποίησεν ἐκεῖ τὴν ὁλοκαύτωσιν καὶ τὰς θυσίας καὶ τὰ στέατα τῶν εἰρηνικῶν ὅτι τὸ θυσιαστήριον τὸ **χαλκοῦν** τὸ ἐνώπιον κυρίου μικρὸν τοῦ μὴ δύνασθαι τὴν ὁλοκαύτωσιν καὶ τὰς θυσίας τῶν εἰρηνικῶν ὑπενεγκεῖν
   In that day the king consecrated the middle of the court in the front of the house of the Lord; for there he offered the whole-burnt-offering, and the sacrifices, and the fat of the peace-offerings, because the <u>brazen</u> altar which was before the Lord was too little to bear the whole-burnt-offering and the sacrifices of peace-offerings.
-- **4 Kon(2 Kon) 16:14** καὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** τὸ ἀπέναντι κυρίου καὶ προσήγαγεν ἀπὸ προσώπου τοῦ οἴκου κυρίου ἀπὸ τοῦ ἀνὰ μέσον τοῦ θυσιαστηρίου καὶ ἀπὸ τοῦ ἀνὰ μέσον τοῦ οἴκου κυρίου καὶ ἔδωκεν αὐτὸ ἐπὶ μηρὸν τοῦ θυσιαστηρίου κατὰ βορρᾶν
+- **4 Koninkr 16:14** καὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** τὸ ἀπέναντι κυρίου καὶ προσήγαγεν ἀπὸ προσώπου τοῦ οἴκου κυρίου ἀπὸ τοῦ ἀνὰ μέσον τοῦ θυσιαστηρίου καὶ ἀπὸ τοῦ ἀνὰ μέσον τοῦ οἴκου κυρίου καὶ ἔδωκεν αὐτὸ ἐπὶ μηρὸν τοῦ θυσιαστηρίου κατὰ βορρᾶν
   And he brought forward <u>the one</u> before the house of the Lord from between the altar and the house of the Lord, and he set it openly by the side of the altar northwards.
   NB: Brenton: "the one" (het koperen altaar).
   Note: Brenton: "the one" (the bronze altar).
-- **4 Kon(2 Kon) 16:15** καὶ ἐνετείλατο ὁ βασιλεὺς Αχαζ τῷ Ουρια τῷ ἱερεῖ λέγων ἐπὶ τὸ θυσιαστήριον τὸ μέγα πρόσφερε τὴν ὁλοκαύτωσιν τὴν πρωινὴν καὶ τὴν θυσίαν τὴν ἑσπερινὴν καὶ τὴν ὁλοκαύτωσιν τοῦ βασιλέως καὶ τὴν θυσίαν αὐτοῦ καὶ τὴν ὁλοκαύτωσιν παντὸς τοῦ λαοῦ καὶ τὴν θυσίαν αὐτῶν καὶ τὴν σπονδὴν αὐτῶν καὶ πᾶν αἷμα ὁλοκαυτώσεως καὶ πᾶν αἷμα θυσίας ἐπ᾿ αὐτὸ προσχεεῖς καὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** ἔσται μοι εἰς τὸ πρωί
+- **4 Koninkr 16:15** καὶ ἐνετείλατο ὁ βασιλεὺς Αχαζ τῷ Ουρια τῷ ἱερεῖ λέγων ἐπὶ τὸ θυσιαστήριον τὸ μέγα πρόσφερε τὴν ὁλοκαύτωσιν τὴν πρωινὴν καὶ τὴν θυσίαν τὴν ἑσπερινὴν καὶ τὴν ὁλοκαύτωσιν τοῦ βασιλέως καὶ τὴν θυσίαν αὐτοῦ καὶ τὴν ὁλοκαύτωσιν παντὸς τοῦ λαοῦ καὶ τὴν θυσίαν αὐτῶν καὶ τὴν σπονδὴν αὐτῶν καὶ πᾶν αἷμα ὁλοκαυτώσεως καὶ πᾶν αἷμα θυσίας ἐπ᾿ αὐτὸ προσχεεῖς καὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** ἔσται μοι εἰς τὸ πρωί
   And king Achaz charged Urias the priest, saying, Offer upon the great altar the whole-burnt-offering in the morning and the meat-offering in the evening, and the whole-burnt-offering of the king, and his meat-offering, and the whole-burnt-offering of all the people, and their meat-offering, and their drink-offering; and thou shalt pour all the blood of the whole-burnt-offering, and all the blood of any other sacrifice upon it: and the <u>brazen</u> altar shall be for me in the morning.
-- **4 Kon(2 Kon) 16:17** καὶ συνέκοψεν ὁ βασιλεὺς Αχαζ τὰ συγκλείσματα τῶν μεχωνωθ καὶ μετῆρεν ἀπ᾿ αὐτῶν τὸν λουτῆρα καὶ τὴν θάλασσαν καθεῖλεν ἀπὸ τῶν βοῶν τῶν **χαλκῶν** τῶν ὑποκάτω αὐτῆς καὶ ἔδωκεν αὐτὴν ἐπὶ βάσιν λιθίνην
+- **4 Koninkr 16:17** καὶ συνέκοψεν ὁ βασιλεὺς Αχαζ τὰ συγκλείσματα τῶν μεχωνωθ καὶ μετῆρεν ἀπ᾿ αὐτῶν τὸν λουτῆρα καὶ τὴν θάλασσαν καθεῖλεν ἀπὸ τῶν βοῶν τῶν **χαλκῶν** τῶν ὑποκάτω αὐτῆς καὶ ἔδωκεν αὐτὴν ἐπὶ βάσιν λιθίνην
   And king Achaz cut off the borders of the bases, and removed the laver from off them, and took down the sea from the <u>brazen</u> oxen that were under it, and set it upon a base of stone.
-- **4 Kon(2 Kon) 25:13** καὶ τοὺς στύλους τοὺς χαλκοῦς τοὺς ἐν οἴκῳ κυρίου καὶ τὰς μεχωνωθ καὶ τὴν θάλασσαν τὴν **χαλκῆν** τὴν ἐν οἴκῳ κυρίου συνέτριψαν οἱ Χαλδαῖοι καὶ ἦραν τὸν χαλκὸν αὐτῶν εἰς Βαβυλῶνα
+- **4 Koninkr 25:13** καὶ τοὺς στύλους τοὺς χαλκοῦς τοὺς ἐν οἴκῳ κυρίου καὶ τὰς μεχωνωθ καὶ τὴν θάλασσαν τὴν **χαλκῆν** τὴν ἐν οἴκῳ κυρίου συνέτριψαν οἱ Χαλδαῖοι καὶ ἦραν τὸν χαλκὸν αὐτῶν εἰς Βαβυλῶνα
   And the Chaldeans broke to pieces the <u>brazen</u> pillars that were in the house of the Lord, and the bases, and the brazen sea that was in the house of the Lord, and carried their brass to Babylon.
-- **4 Kon(2 Kon) 25:14** καὶ τοὺς λέβητας καὶ τὰ ιαμιν καὶ τὰς φιάλας καὶ τὰς θυίσκας καὶ πάντα τὰ σκεύη τὰ **χαλκᾶ** ἐν οἷς λειτουργοῦσιν ἐν αὐτοῖς ἔλαβεν
+- **4 Koninkr 25:14** καὶ τοὺς λέβητας καὶ τὰ ιαμιν καὶ τὰς φιάλας καὶ τὰς θυίσκας καὶ πάντα τὰ σκεύη τὰ **χαλκᾶ** ἐν οἷς λειτουργοῦσιν ἐν αὐτοῖς ἔλαβεν
   And the caldrons, and the shovels, and the bowls, and the censers, and all the <u>brazen</u> vessels with which they minister, he took.
-- **4 Kon(2 Kon) 25:16** στύλους δύο ἡ θάλασσα ἡ μία καὶ τὰ μεχωνωθ ἃ ἐποίησεν Σαλωμων τῷ οἴκῳ κυρίου οὐκ ἦν σταθμὸς τοῦ **χαλκοῦ** πάντων τῶν σκευῶν
+- **4 Koninkr 25:16** στύλους δύο ἡ θάλασσα ἡ μία καὶ τὰ μεχωνωθ ἃ ἐποίησεν Σαλωμων τῷ οἴκῳ κυρίου οὐκ ἦν σταθμὸς τοῦ **χαλκοῦ** πάντων τῶν σκευῶν
   Two pillars, and one sea, and the bases which Solomon made for the house of the Lord: there was no weight of the <u>brass</u> of all the vessels.
-- **4 Kon(2 Kon) 25:17** ὀκτωκαίδεκα πήχεων ὕψος τοῦ στύλου τοῦ ἑνός καὶ τὸ χωθαρ ἐπ᾿ αὐτοῦ τὸ **χαλκοῦν** καὶ τὸ ὕψος τοῦ χωθαρ τριῶν πήχεων σαβαχα καὶ ῥοαὶ ἐπὶ τοῦ χωθαρ κύκλῳ τὰ πάντα **χαλκᾶ** καὶ κατὰ τὰ αὐτὰ τῷ στύλῳ τῷ δευτέρῳ ἐπὶ τῷ σαβαχα
+- **4 Koninkr 25:17** ὀκτωκαίδεκα πήχεων ὕψος τοῦ στύλου τοῦ ἑνός καὶ τὸ χωθαρ ἐπ᾿ αὐτοῦ τὸ **χαλκοῦν** καὶ τὸ ὕψος τοῦ χωθαρ τριῶν πήχεων σαβαχα καὶ ῥοαὶ ἐπὶ τοῦ χωθαρ κύκλῳ τὰ πάντα **χαλκᾶ** καὶ κατὰ τὰ αὐτὰ τῷ στύλῳ τῷ δευτέρῳ ἐπὶ τῷ σαβαχα
   The height of one pillar was eighteen cubits, and the chapiter upon it was of <u>brass</u>: and the height of the chapiter was three cubits: the border, and the pomegranates on the chapiter round about were all of brass: and so it was with the second pillar with its border.
 - **1 Kron 15:19** καὶ οἱ ψαλτῳδοί Αιμαν Ασαφ καὶ Αιθαν ἐν κυμβάλοις **χαλκοῖς** τοῦ ἀκουσθῆναι ποιῆσαι
   And the singers, Æman, Asaph, and Æthan, with <u>brazen</u> cymbals to make a sound to be heard.
@@ -169,19 +169,19 @@ Possible translations: bronze · brazen · of bronze
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A text of Judges; Brenton translates the B text.
-- **1 Kon(1 Sam) 17:5** καὶ περικεφαλαία ἐπὶ τῆς κεφαλῆς αὐτοῦ καὶ θώρακα ἁλυσιδωτὸν αὐτὸς ἐνδεδυκώς καὶ ὁ σταθμὸς τοῦ θώρακος αὐτοῦ πέντε χιλιάδες σίκλων **χαλκοῦ** καὶ σιδήρου
+- **1 Koninkr 17:5** καὶ περικεφαλαία ἐπὶ τῆς κεφαλῆς αὐτοῦ καὶ θώρακα ἁλυσιδωτὸν αὐτὸς ἐνδεδυκώς καὶ ὁ σταθμὸς τοῦ θώρακος αὐτοῦ πέντε χιλιάδες σίκλων **χαλκοῦ** καὶ σιδήρου
   And he had a helmet upon his head, and he wore a breastplate of chain armour; and the weight of his breastplate was five thousand shekels of <u>brass</u> and iron.
-- **1 Kon(1 Sam) 17:6** καὶ κνημῖδες **χαλκαῖ** ἐπάνω τῶν σκελῶν αὐτοῦ καὶ ἀσπὶς **χαλκῆ** ἀνὰ μέσον τῶν ὤμων αὐτοῦ
+- **1 Koninkr 17:6** καὶ κνημῖδες **χαλκαῖ** ἐπάνω τῶν σκελῶν αὐτοῦ καὶ ἀσπὶς **χαλκῆ** ἀνὰ μέσον τῶν ὤμων αὐτοῦ
   And greaves of <u>brass</u> were upon his legs, and a <u>brazen</u> target was between his shoulders.
-- **1 Kon(1 Sam) 17:38** καὶ ἐνέδυσεν Σαουλ τὸν Δαυιδ μανδύαν καὶ περικεφαλαίαν **χαλκῆν** περὶ τὴν κεφαλὴν αὐτοῦ
+- **1 Koninkr 17:38** καὶ ἐνέδυσεν Σαουλ τὸν Δαυιδ μανδύαν καὶ περικεφαλαίαν **χαλκῆν** περὶ τὴν κεφαλὴν αὐτοῦ
   And Saul clothed David with a military coat, and put his <u>brazen</u> helmet on his head.
-- **2 Kon(2 Sam) 21:16** καὶ Ιεσβι ὃς ἦν ἐν τοῖς ἐκγόνοις τοῦ Ραφα καὶ ὁ σταθμὸς τοῦ δόρατος αὐτοῦ τριακοσίων σίκλων ὁλκὴ **χαλκοῦ** καὶ αὐτὸς περιεζωσμένος κορύνην καὶ διενοεῖτο πατάξαι τὸν Δαυιδ
+- **2 Koninkr 21:16** καὶ Ιεσβι ὃς ἦν ἐν τοῖς ἐκγόνοις τοῦ Ραφα καὶ ὁ σταθμὸς τοῦ δόρατος αὐτοῦ τριακοσίων σίκλων ὁλκὴ **χαλκοῦ** καὶ αὐτὸς περιεζωσμένος κορύνην καὶ διενοεῖτο πατάξαι τὸν Δαυιδ
   And Jesbi, who was of the progeny of Rapha, and the head of whose spear was three hundred shekels of <u>brass</u> in weight, who also was girt with a club, even he thought to smite David.
-- **2 Kon(2 Sam) 22:35** διδάσκων χεῖράς μου εἰς πόλεμον καὶ κατάξας τόξον **χαλκοῦν** ἐν βραχίονί μου
+- **2 Koninkr 22:35** διδάσκων χεῖράς μου εἰς πόλεμον καὶ κατάξας τόξον **χαλκοῦν** ἐν βραχίονί μου
   He teaches my hands to war, and has broken a <u>brazen</u> bow by my arm.
-- **3 Kon(1 Kon) 4:13** υἱὸς Γαβερ ἐν Ρεμαθ Γαλααδ τούτῳ σχοίνισμα Ερεγαβα ἣ ἐν τῇ Βασαν ἑξήκοντα πόλεις μεγάλαι τειχήρεις καὶ μοχλοὶ **χαλκοῖ** εἷς
+- **3 Koninkr 4:13** υἱὸς Γαβερ ἐν Ρεμαθ Γαλααδ τούτῳ σχοίνισμα Ερεγαβα ἣ ἐν τῇ Βασαν ἑξήκοντα πόλεις μεγάλαι τειχήρεις καὶ μοχλοὶ **χαλκοῖ** εἷς
   The son of Naber in Raboth Galaad, to him fell the lot of Ergab in Basan, sixty great cities with walls, and <u>brazen</u> bars, one.
-- **3 Kon(1 Kon) 14:27** καὶ ἐποίησεν Ροβοαμ ὁ βασιλεὺς ὅπλα **χαλκᾶ** ἀντ᾿ αὐτῶν καὶ ἐπέθεντο ἐπ᾿ αὐτὸν οἱ ἡγούμενοι τῶν παρατρεχόντων οἱ φυλάσσοντες τὸν πυλῶνα οἴκου τοῦ βασιλέως
+- **3 Koninkr 14:27** καὶ ἐποίησεν Ροβοαμ ὁ βασιλεὺς ὅπλα **χαλκᾶ** ἀντ᾿ αὐτῶν καὶ ἐπέθεντο ἐπ᾿ αὐτὸν οἱ ἡγούμενοι τῶν παρατρεχόντων οἱ φυλάσσοντες τὸν πυλῶνα οἴκου τοῦ βασιλέως
   And king Roboam made <u>brazen</u> shields instead of them; and the chiefs of the body guard, who kept the gate of the house of the king, were placed in charge over them.
 - **2 Kron 12:10** καὶ ἐποίησεν Ροβοαμ θυρεοὺς **χαλκοῦς** ἀντ᾿ αὐτῶν καὶ κατέστησεν ἐπ᾿ αὐτὸν Σουσακιμ ἄρχοντας παρατρεχόντων τοὺς φυλάσσοντας τὸν πυλῶνα τοῦ βασιλέως
   And king Roboam made <u>brazen</u> shields instead of them. And Susakim set over him captains of footmen, as keepers of the gate of the king.
@@ -273,9 +273,9 @@ Possible translations: brazen · bronze · of bronze
 
 - **Num 21:9** καὶ ἐποίησεν Μωυσῆς ὄφιν **χαλκοῦν** καὶ ἔστησεν αὐτὸν ἐπὶ σημείου καὶ ἐγένετο ὅταν ἔδακνεν ὄφις ἄνθρωπον καὶ ἐπέβλεψεν ἐπὶ τὸν ὄφιν τὸν **χαλκοῦν** καὶ ἔζη
   And Moses made a serpent of <u>brass</u>, and put it upon a signal-staff: and it came to pass that whenever a serpent bit a man, and he looked on the <u>brazen</u> serpent, he lived.
-- **2 Kon(2 Sam) 8:10** καὶ ἀπέστειλεν Θοου Ιεδδουραν τὸν υἱὸν αὐτοῦ πρὸς βασιλέα Δαυιδ ἐρωτῆσαι αὐτὸν τὰ εἰς εἰρήνην καὶ εὐλογῆσαι αὐτὸν ὑπὲρ οὗ ἐπολέμησεν τὸν Αδρααζαρ καὶ ἐπάταξεν αὐτόν ὅτι ἀντικείμενος ἦν τῷ Αδρααζαρ καὶ ἐν ταῖς χερσὶν αὐτοῦ ἦσαν σκεύη ἀργυρᾶ καὶ σκεύη χρυσᾶ καὶ σκεύη **χαλκᾶ**
+- **2 Koninkr 8:10** καὶ ἀπέστειλεν Θοου Ιεδδουραν τὸν υἱὸν αὐτοῦ πρὸς βασιλέα Δαυιδ ἐρωτῆσαι αὐτὸν τὰ εἰς εἰρήνην καὶ εὐλογῆσαι αὐτὸν ὑπὲρ οὗ ἐπολέμησεν τὸν Αδρααζαρ καὶ ἐπάταξεν αὐτόν ὅτι ἀντικείμενος ἦν τῷ Αδρααζαρ καὶ ἐν ταῖς χερσὶν αὐτοῦ ἦσαν σκεύη ἀργυρᾶ καὶ σκεύη χρυσᾶ καὶ σκεύη **χαλκᾶ**
   And Thoü sent Jedduram his son to king David, to ask him of his welfare, and to congratulate him on his fighting against Adraazar and smiting him, for he was an enemy to Adraazar: and in his hands were vessels of silver, and vessels of gold, and vessels of <u>brass</u>.
-- **4 Kon(2 Kon) 18:4** αὐτὸς ἐξῆρεν τὰ ὑψηλὰ καὶ συνέτριψεν πάσας τὰς στήλας καὶ ἐξωλέθρευσεν τὰ ἄλση καὶ τὸν ὄφιν τὸν **χαλκοῦν** ὃν ἐποίησεν Μωυσῆς ὅτι ἕως τῶν ἡμερῶν ἐκείνων ἦσαν οἱ υἱοὶ Ισραηλ θυμιῶντες αὐτῷ καὶ ἐκάλεσεν αὐτὸν Νεεσθαν
+- **4 Koninkr 18:4** αὐτὸς ἐξῆρεν τὰ ὑψηλὰ καὶ συνέτριψεν πάσας τὰς στήλας καὶ ἐξωλέθρευσεν τὰ ἄλση καὶ τὸν ὄφιν τὸν **χαλκοῦν** ὃν ἐποίησεν Μωυσῆς ὅτι ἕως τῶν ἡμερῶν ἐκείνων ἦσαν οἱ υἱοὶ Ισραηλ θυμιῶντες αὐτῷ καὶ ἐκάλεσεν αὐτὸν Νεεσθαν
   He removed the high places, and broke in pieces the pillars, and utterly destroyed the groves, and the <u>brazen</u> serpent which Moses made: because until those days the children of Israel burnt incense to it: and he called it Neesthan.
 - **1 Makk 8:22** καὶ τοῦτο τὸ ἀντίγραφον τῆς ἐπιστολῆς ἧς ἀντέγραψαν ἐπὶ δέλτοις **χαλκαῖς** καὶ ἀπέστειλαν εἰς Ιερουσαλημ εἶναι παρ᾿ αὐτοῖς ἐκεῖ μνημόσυνον εἰρήνης καὶ συμμαχίας
   And this is the copy of the epistle which the senate wrote back again in tables of <u>brass</u>, and sent to Jerusalem, that there they might have by them a memorial of peace and confederacy:

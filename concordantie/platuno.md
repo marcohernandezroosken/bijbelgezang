@@ -47,7 +47,7 @@ EN: Opening wide the heart, mouth or desire (joy, mockery, greed)
 Mogelijke vertalingen: wijd opendoen · verruimen · opensperren
 Possible translations: open wide · enlarge · widen
 
-- **1 Kon(1 Sam) 2:1** καὶ εἶπεν ἐστερεώθη ἡ καρδία μου ἐν κυρίῳ ὑψώθη κέρας μου ἐν θεῷ μου **ἐπλατύνθη** ἐπὶ ἐχθροὺς τὸ στόμα μου εὐφράνθην ἐν σωτηρίᾳ σου
+- **1 Koninkr 2:1** καὶ εἶπεν ἐστερεώθη ἡ καρδία μου ἐν κυρίῳ ὑψώθη κέρας μου ἐν θεῷ μου **ἐπλατύνθη** ἐπὶ ἐχθροὺς τὸ στόμα μου εὐφράνθην ἐν σωτηρίᾳ σου
   My heart is established in the Lord, my horn is exalted in my God; my mouth is <u>enlarged</u> over my enemies, I have rejoiced in thy salvation.
 - **Ps 34:21** καὶ **ἐπλάτυναν** ἐπ᾿ ἐμὲ τὸ στόμα αὐτῶν εἶπαν εὖγε εὖγε εἶδαν οἱ ὀφθαλμοὶ ἡμῶν
   And they <u>opened wide</u> their mouth upon me; they said, Aha, aha, our eyes have seen it.
@@ -57,7 +57,7 @@ Possible translations: open wide · enlarge · widen
   I ran the way of thy commandments, when thou didst <u>enlarge</u> my heart.
 - **Oden 3:1** ἐστερεώθη ἡ καρδία μου ἐν κυρίῳ ὑψώθη κέρας μου ἐν θεῷ μου **ἐπλατύνθη** ἐπ᾿ ἐχθρούς μου τὸ στόμα μου ηὐφράνθην ἐν σωτηρίᾳ σου
   My heart is established in the Lord, my horn is exalted in my God; my mouth is <u>enlarged</u> over my enemies, I have rejoiced in thy salvation.
-  NB: Ode 3 = 1 Kon(1 Sam) 2:1–10.
+  NB: Ode 3 = 1 Koninkr 2:1–10.
   Note: Ode 3 = 1 Kgdms (1 Sam) 2:1–10.
 - **Spr 24:28** μὴ ἴσθι ψευδὴς μάρτυς ἐπὶ σὸν πολίτην μηδὲ **πλατύνου** σοῖς χείλεσιν
   Be not a false witness against thy fellow citizen, neither <u>exaggerate</u> with thy lips.

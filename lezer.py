@@ -54,9 +54,10 @@ NT = [(n, s) for n, s, _ in bijbel.NT]
 # Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Joudith"),
 # op de Nederlandse en de Engelse site. (Nederlandse naam, Engelse naam)
 NAAM = {'jozua': ('Jesous Nauë', 'Jesous Nauë'), 'ruth': ('Routh', 'Routh'),
-        '1-samuel': ('1 Samouël (1 Koninkrijken)', '1 Samouël (1 Kingdoms)'),
-        '2-samuel': ('2 Samouël (2 Koninkrijken)', '2 Samouël (2 Kingdoms)'),
-        '1-esdras': ('1 Esdras', '1 Esdras'), '2-esdras': ('2 Esdras (Esdras en Neëmias)', '2 Esdras (Esdras and Neëmias)'),
+        # Marco 26 dec.: overal 1-4 Koninkrijken en 2 Esdras, zonder andere naam tussen haakjes (het zoekveld kent de oude namen nog)
+        '1-samuel': ('1 Koninkrijken', '1 Kingdoms'), '2-samuel': ('2 Koninkrijken', '2 Kingdoms'),
+        '1-koningen': ('3 Koninkrijken', '3 Kingdoms'), '2-koningen': ('4 Koninkrijken', '4 Kingdoms'),
+        '1-esdras': ('1 Esdras', '1 Esdras'), '2-esdras': ('2 Esdras', '2 Esdras'),
         'esther': ('Esther', 'Esther'), 'judit': ('Joudith', 'Joudith'), 'tobit': ('Tobit', 'Tobit'),
         'gebed-van-manasse': ('Gebed van Manasses', 'Prayer of Manasses'), 'job': ('Job', 'Job'),
         'wijsheid': ('Wijsheid van Salomon', 'Wisdom of Salomon'), 'sirach': ('Sirach', 'Sirach'),
@@ -644,7 +645,7 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
     import cantica
     import brenton_psalmen
     dagen = jaarplan.plan()
-    boek = {b[2]: [*jaarplan.NAMEN.get(b[2], (b[1], b[6])), len(b[4])] for b in boeken}
+    boek = {b[2]: [b[1], b[6], len(b[4])] for b in boeken}
     plaats_oud = {o[0]: o[8] for o in brenton_psalmen.ODEN}
     bestaat = lambda rel: os.path.exists(os.path.join(root_dir, rel))
     zang = {}
@@ -667,8 +668,9 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
             if slug in cantica.BESTAAND:
                 nlnaam, ennaam = cantica.BESTAAND[slug]
                 pl = plaats_oud.get(slug, '')
+                pl_nl = pl.replace('Philippians', 'Filippenzen').replace('Colossians', 'Kolossenzen')
                 ned = bestaat(f'oden/{slug}.html')
-                zang[slug] = {'nl': [f'{nlnaam} ({pl})', f'oden/{slug}.html' if ned else f'brenton/{slug}.html', 0 if ned else 1],
+                zang[slug] = {'nl': [f'{nlnaam} ({pl_nl})', f'oden/{slug}.html' if ned else f'brenton/{slug}.html', 0 if ned else 1],
                               'en': [f'{ennaam} ({pl})', f'en/psalms/{slug}.html', 0]}
             else:
                 c = next(x for x in cantica.ALLE if x[0] == slug)

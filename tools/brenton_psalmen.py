@@ -417,7 +417,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
 
 
 # Afgekorte boeknamen bij elk hoofdstuk:vers-label in een canticle uit meer hoofdstukken (Marco 23 dec.: bv. "Op. 4:8").
-AFK = {"1-korintiers": "1 Kor.", "1-kronieken": "1 Kron.", "1-petrus": "1 Petr.", "1-samuel": "1 Sam.",
+AFK = {"1-korintiers": "1 Kor.", "1-kronieken": "1 Kron.", "1-petrus": "1 Petr.", "1-samuel": "1 Koninkr.",
        "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.", "daniel": "Dan.", "deuteronomium": "Deut.",
        "efeziers": "Ef.", "exodus": "Ex.", "gebed-van-manasse": "Geb. v. Man.", "habakuk": "Hab.",
        "hebreeen": "Hebr.", "hooglied": "Hoogl.", "jeremia": "Jer.", "jesaja": "Jes.", "jona": "Jona",

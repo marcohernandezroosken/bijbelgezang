@@ -32,13 +32,13 @@ Possible translations: gird · put on · strap on
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A text of Judges; Brenton translates the B text.
-- **1 Kon(1 Sam) 2:18** καὶ Σαμουηλ ἦν λειτουργῶν ἐνώπιον κυρίου παιδάριον **περιεζωσμένον** εφουδ βαρ
+- **1 Koninkr 2:18** καὶ Σαμουηλ ἦν λειτουργῶν ἐνώπιον κυρίου παιδάριον **περιεζωσμένον** εφουδ βαρ
   And Samuel ministered before the Lord, a child <u>girt</u> with a linen ephod.
-- **2 Kon(2 Sam) 20:8** καὶ αὐτοὶ παρὰ τῷ λίθῳ τῷ μεγάλῳ τῷ ἐν Γαβαων καὶ Αμεσσαϊ εἰσῆλθεν ἔμπροσθεν αὐτῶν καὶ Ιωαβ **περιεζωσμένος** μανδύαν τὸ ἔνδυμα αὐτοῦ καὶ ἐπ᾿ αὐτῷ **περιεζωσμένος** μάχαιραν ἐζευγμένην ἐπὶ τῆς ὀσφύος αὐτοῦ ἐν κολεῷ αὐτῆς καὶ ἡ μάχαιρα ἐξῆλθεν καὶ ἔπεσεν
+- **2 Koninkr 20:8** καὶ αὐτοὶ παρὰ τῷ λίθῳ τῷ μεγάλῳ τῷ ἐν Γαβαων καὶ Αμεσσαϊ εἰσῆλθεν ἔμπροσθεν αὐτῶν καὶ Ιωαβ **περιεζωσμένος** μανδύαν τὸ ἔνδυμα αὐτοῦ καὶ ἐπ᾿ αὐτῷ **περιεζωσμένος** μάχαιραν ἐζευγμένην ἐπὶ τῆς ὀσφύος αὐτοῦ ἐν κολεῷ αὐτῆς καὶ ἡ μάχαιρα ἐξῆλθεν καὶ ἔπεσεν
   And they were by the great stone that is in Gabaon: and Amessai went in before them: and Joab <u>had upon him</u> a military cloak over his apparel, and over it he was <u>girded</u> with a dagger fastened upon his loins in its scabbard: and the dagger came out, it even came out and fell.
-- **2 Kon(2 Sam) 21:16** καὶ Ιεσβι ὃς ἦν ἐν τοῖς ἐκγόνοις τοῦ Ραφα καὶ ὁ σταθμὸς τοῦ δόρατος αὐτοῦ τριακοσίων σίκλων ὁλκὴ χαλκοῦ καὶ αὐτὸς **περιεζωσμένος** κορύνην καὶ διενοεῖτο πατάξαι τὸν Δαυιδ
+- **2 Koninkr 21:16** καὶ Ιεσβι ὃς ἦν ἐν τοῖς ἐκγόνοις τοῦ Ραφα καὶ ὁ σταθμὸς τοῦ δόρατος αὐτοῦ τριακοσίων σίκλων ὁλκὴ χαλκοῦ καὶ αὐτὸς **περιεζωσμένος** κορύνην καὶ διενοεῖτο πατάξαι τὸν Δαυιδ
   And Jesbi, who was of the progeny of Rapha, and the head of whose spear was three hundred shekels of brass in weight, who also was <u>girt</u> with a club, even he thought to smite David.
-- **4 Kon(2 Kon) 1:8** καὶ εἶπον πρὸς αὐτόν ἀνὴρ δασὺς καὶ ζώνην δερματίνην **περιεζωσμένος** τὴν ὀσφὺν αὐτοῦ καὶ εἶπεν Ηλιου ὁ Θεσβίτης οὗτός ἐστιν
+- **4 Koninkr 1:8** καὶ εἶπον πρὸς αὐτόν ἀνὴρ δασὺς καὶ ζώνην δερματίνην **περιεζωσμένος** τὴν ὀσφὺν αὐτοῦ καὶ εἶπεν Ηλιου ὁ Θεσβίτης οὗτός ἐστιν
   And they said to him, He was a hairy man, and <u>girt</u> with a leathern girdle about his loins. And he said, This is Eliu the Thesbite.
 - **1 Kron 15:27** καὶ Δαυιδ **περιεζωσμένος** ἐν στολῇ βυσσίνῃ καὶ πάντες οἱ Λευῖται αἴροντες τὴν κιβωτὸν διαθήκης κυρίου καὶ οἱ ψαλτῳδοὶ καὶ Χωνενιας ὁ ἄρχων τῶν ᾠδῶν τῶν ᾀδόντων καὶ ἐπὶ Δαυιδ στολὴ βυσσίνη
   And David was <u>girt</u> with a fine linen robe, and all the Levites who were bearing the ark of the covenant of the Lord, and the singers, and Chonenias the master of the band of singers; also upon David there was a robe of fine linen.
@@ -65,9 +65,9 @@ EN: Putting on sackcloth in mourning or penitence
 Mogelijke vertalingen: zich in een zak hullen · een rouwkleed aandoen · zich omgorden met een zak
 Possible translations: gird oneself with sackcloth · put on sackcloth · wear sackcloth
 
-- **2 Kon(2 Sam) 3:31** καὶ εἶπεν Δαυιδ πρὸς Ιωαβ καὶ πρὸς πάντα τὸν λαὸν τὸν μετ᾿ αὐτοῦ διαρρήξατε τὰ ἱμάτια ὑμῶν καὶ **περιζώσασθε** σάκκους καὶ κόπτεσθε ἔμπροσθεν Αβεννηρ καὶ ὁ βασιλεὺς Δαυιδ ἐπορεύετο ὀπίσω τῆς κλίνης
+- **2 Koninkr 3:31** καὶ εἶπεν Δαυιδ πρὸς Ιωαβ καὶ πρὸς πάντα τὸν λαὸν τὸν μετ᾿ αὐτοῦ διαρρήξατε τὰ ἱμάτια ὑμῶν καὶ **περιζώσασθε** σάκκους καὶ κόπτεσθε ἔμπροσθεν Αβεννηρ καὶ ὁ βασιλεὺς Δαυιδ ἐπορεύετο ὀπίσω τῆς κλίνης
   And David said to Joab and to all the people with him, Rend your garments, and <u>gird</u> yourselves with sackcloth, and lament before Abenner. And king David followed the bier.
-- **3 Kon(1 Kon) 21:32** καὶ **περιεζώσαντο** σάκκους ἐπὶ τὰς ὀσφύας αὐτῶν καὶ ἔθεσαν σχοινία ἐπὶ τὰς κεφαλὰς αὐτῶν καὶ εἶπον τῷ βασιλεῖ Ισραηλ δοῦλός σου υἱὸς Αδερ λέγει ζησάτω δὴ ἡ ψυχή μου καὶ εἶπεν εἰ ἔτι ζῇ ἀδελφός μού ἐστιν
+- **3 Koninkr 21:32** καὶ **περιεζώσαντο** σάκκους ἐπὶ τὰς ὀσφύας αὐτῶν καὶ ἔθεσαν σχοινία ἐπὶ τὰς κεφαλὰς αὐτῶν καὶ εἶπον τῷ βασιλεῖ Ισραηλ δοῦλός σου υἱὸς Αδερ λέγει ζησάτω δὴ ἡ ψυχή μου καὶ εἶπεν εἰ ἔτι ζῇ ἀδελφός μού ἐστιν
   So they <u>girt</u> sackcloth upon their loins, and put ropes upon their heads, and said to the king of Israel, Thy servant the son of Ader says, Let our souls live, I pray thee. And he said, Does he yet live? He is my brother.
 - **Judit 4:14** καὶ Ιωακιμ ὁ ἱερεὺς ὁ μέγας καὶ πάντες οἱ παρεστηκότες ἐνώπιον κυρίου ἱερεῖς καὶ οἱ λειτουργοῦντες κυρίῳ σάκκους **περιεζωσμένοι** τὰς ὀσφύας αὐτῶν προσέφερον τὴν ὁλοκαύτωσιν τοῦ ἐνδελεχισμοῦ καὶ τὰς εὐχὰς καὶ τὰ ἑκούσια δόματα τοῦ λαοῦ
   And Joacim the high priest, and all the priests that stood before the Lord, and they which ministered unto the Lord, had their loins <u>girt</u> with sackcloth, and offered the daily burnt offerings, with the vows and free gifts of the people,
@@ -104,7 +104,7 @@ Possible translations: gird up the loins · get ready · arm oneself
 
 - **Ex 12:11** οὕτως δὲ φάγεσθε αὐτό αἱ ὀσφύες ὑμῶν **περιεζωσμέναι** καὶ τὰ ὑποδήματα ἐν τοῖς ποσὶν ὑμῶν καὶ αἱ βακτηρίαι ἐν ταῖς χερσὶν ὑμῶν καὶ ἔδεσθε αὐτὸ μετὰ σπουδῆς πασχα ἐστὶν κυρίῳ
   And thus shall ye eat it: your loins <u>girded</u>, and your sandals on your feet, and your staves in your hands, and ye shall eat it in haste. It is a passover to the Lord.
-- **4 Kon(2 Kon) 3:21** καὶ πᾶσα Μωαβ ἤκουσαν ὅτι ἀνέβησαν οἱ βασιλεῖς πολεμεῖν αὐτούς καὶ ἀνεβόησαν ἐκ παντὸς **περιεζωσμένου** ζώνην καὶ ἐπάνω καὶ ἔστησαν ἐπὶ τοῦ ὁρίου
+- **4 Koninkr 3:21** καὶ πᾶσα Μωαβ ἤκουσαν ὅτι ἀνέβησαν οἱ βασιλεῖς πολεμεῖν αὐτούς καὶ ἀνεβόησαν ἐκ παντὸς **περιεζωσμένου** ζώνην καὶ ἐπάνω καὶ ἔστησαν ἐπὶ τοῦ ὁρίου
   And all Moab heard that the three kings were come up to fight against them; and they cried out on every side, even all that were <u>girt</u> with a girdle, and they said, Ho! and stood upon the border.
 - **1 Makk 3:58** καὶ εἶπεν Ιουδας **περιζώσασθε** καὶ γίνεσθε εἰς υἱοὺς δυνατοὺς καὶ γίνεσθε ἕτοιμοι εἰς πρωὶ τοῦ πολεμῆσαι ἐν τοῖς ἔθνεσιν τούτοις τοῖς ἐπισυνηγμένοις ἐφ᾿ ἡμᾶς ἐξᾶραι ἡμᾶς καὶ τὰ ἅγια ἡμῶν
   And Judas said, <u>Arm yourselves</u>, and be valiant men, and see that ye be in readiness against the morning, that ye may fight with these nations, that are assembled together against us to destroy us and our sanctuary:
@@ -125,7 +125,7 @@ EN: Figurative: girded with strength, joy, power or honour (also with a curse as
 Mogelijke vertalingen: omgorden · toerusten · bekleden
 Possible translations: gird · equip · clothe
 
-- **1 Kon(1 Sam) 2:4** τόξον δυνατῶν ἠσθένησεν καὶ ἀσθενοῦντες **περιεζώσαντο** δύναμιν
+- **1 Koninkr 2:4** τόξον δυνατῶν ἠσθένησεν καὶ ἀσθενοῦντες **περιεζώσαντο** δύναμιν
   The bow of the mighty has waxed feeble, and the weak have <u>girded</u> themselves with strength.
 - **Ps 17:33** ὁ θεὸς ὁ **περιζωννύων** με δύναμιν καὶ ἔθετο ἄμωμον τὴν ὁδόν μου
   It is God that <u>girds</u> me with strength, and has made my way blameless:
@@ -143,7 +143,7 @@ Possible translations: gird · equip · clothe
   Let it be to him as a garment which he puts on, and as a girdle with which he <u>girds</u> himself continually.
 - **Oden 3:4** τόξον δυνατῶν ἠσθένησεν καὶ ἀσθενοῦντες **περιεζώσαντο** δύναμιν
   The bow of the mighty has waxed feeble, and the weak have <u>girded</u> themselves with strength.
-  NB: Ode 3 = 1 Kon(1 Sam) 2:1–10.
+  NB: Ode 3 = 1 Koninkr 2:1–10.
   Note: Ode 3 = 1 Kgdms (1 Sam) 2:1–10.
 
 ## Analyse uit lexicons

@@ -14,9 +14,9 @@ EN: Setting up and making firm (for good) a throne, a house or the earth
 Mogelijke vertalingen: oprichten · bevestigen · vestigen
 Possible translations: set up · establish · make firm
 
-- **2 Kon(2 Sam) 7:13** αὐτὸς οἰκοδομήσει μοι οἶκον τῷ ὀνόματί μου καὶ **ἀνορθώσω** τὸν θρόνον αὐτοῦ ἕως εἰς τὸν αἰῶνα
+- **2 Koninkr 7:13** αὐτὸς οἰκοδομήσει μοι οἶκον τῷ ὀνόματί μου καὶ **ἀνορθώσω** τὸν θρόνον αὐτοῦ ἕως εἰς τὸν αἰῶνα
   He shall build for me a house to my name, and I will <u>set up</u> his throne even for ever.
-- **2 Kon(2 Sam) 7:16** καὶ πιστωθήσεται ὁ οἶκος αὐτοῦ καὶ ἡ βασιλεία αὐτοῦ ἕως αἰῶνος ἐνώπιον ἐμοῦ καὶ ὁ θρόνος αὐτοῦ ἔσται **ἀνωρθωμένος** εἰς τὸν αἰῶνα
+- **2 Koninkr 7:16** καὶ πιστωθήσεται ὁ οἶκος αὐτοῦ καὶ ἡ βασιλεία αὐτοῦ ἕως αἰῶνος ἐνώπιον ἐμοῦ καὶ ὁ θρόνος αὐτοῦ ἔσται **ἀνωρθωμένος** εἰς τὸν αἰῶνα
   And his house shall be made sure, and his kingdom for ever before me, and his throne shall be <u>set up</u> for ever.
 - **1 Kron 17:12** αὐτὸς οἰκοδομήσει μοι οἶκον καὶ **ἀνορθώσω** τὸν θρόνον αὐτοῦ ἕως αἰῶνος
   He shall build me a house, and I will <u>set up</u> his throne for ever.

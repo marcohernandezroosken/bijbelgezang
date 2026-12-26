@@ -358,11 +358,11 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   varianten (`VARIANTEN`): rooster-test/ (OT 1x, NT 2x) en rooster-test-nt1/ (beide 1x), met het NT langzamer, en rooster-test-gelijk/ (beide 1x, gelijk tempo).
   Vierde variant rooster-test-2jaar/ (Marco 26 dec.): OT 1x en NT 2x in twee jaar (730 dagen), gelijk tempo, met een vak "Lezen (optioneel)" =
   hetzelfde rooster 365 dagen verder; samen is dat elk kalenderjaar OT 1x en NT 2x. In jaar 2 begint het NT halverwege (`NT_HELFT`), zodat beide lezingen nooit in hetzelfde NT-boek zitten. Het eerste jaar eindigt met 4 Koninkrijken (`HELFT`), zodat de
-  optionele lezing bij Efeziërs begint; namen 1-4 Koninkrijken zonder haakjes (`NAMEN`); hoofdstukken uit hetzelfde boek op één rij ("Enoch 1–3, 5–6").
+  optionele lezing bij Efeziërs begint; hoofdstukken uit hetzelfde boek op één rij ("Enoch 1–3, 5–6").
   OT-canticles (Marco 26 dec.): in blokken na de vijf psalmboeken, LXX-telling 40, 71, 88, 105, 151 (`PSALMBOEKEN`), niet op de leesdag.
   **Besluit 26 dec. (Marco):** het gewone jaarplan blijft live met zijn eigen lezingen (OT 1x, NT 2x, geen optionele lezing), maar met de
   indeling van het voorstel: Psalm van de week, Zingen, Lezen (OT, dan NT), geen ochtend/avond; op het kaartje, de dagpagina en de
-  eenvoudige weergave (`tools/vandaag.js`, `leesplan` in lezer.py). Psalm van de week, `PSALMBOEKEN` en `NAMEN` staan in tools/jaarplan.py.
+  eenvoudige weergave (`tools/vandaag.js`, `leesplan` in lezer.py). Psalm van de week en `PSALMBOEKEN` staan in tools/jaarplan.py.
   Vijfde testvariant rooster-test-dagelijks/: hetzelfde plan met het NT 1x (hoogstens één NT-hoofdstuk per dag, 106 dagen zonder NT).
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament
@@ -405,6 +405,8 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam, anders de eerste deelzin van de tekst (geen bedachte namen).
 
 ## Naamgeving (Marco 25 dec. 2026: versie D gekozen)
+**1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
+zoekveld kent de oude namen). Op de Nederlandse site staat de boekverwijzing boven een Engelse canticle in het Nederlands (`plaats_nl` in build.py).
 Alle namen op de site (NL en EN), in tekst/ en in de code: de Griekse transliteratie ZONDER klemtoonteken. Regels:
 - trema waar een e na een klinker een lettergreep opent (Daniël, Joël, Oseë, Neëmias) en waar het al stond (Abraäm, Moüses);
 - een i die vóór een klinker een lettergreep opent wordt j (Jesous, Jakob, Joannes, Esajas, Allelouja), niet vóór een

@@ -32,8 +32,8 @@ import psalmpoint as pp
 OT = [
     ("Genesis", "genesis", 50), ("Exodus", "exodus", 40), ("Leviticus", "leviticus", 27),
     ("Numeri", "numeri", 36), ("Deuteronomium", "deuteronomium", 34), ("Jozua", "jozua", 24),
-    ("Richteren", "richteren", 21), ("Ruth", "ruth", 4), ("1 Samuël", "1-samuel", 31),
-    ("2 Samuël", "2-samuel", 24), ("1 Koningen", "1-koningen", 22), ("2 Koningen", "2-koningen", 25),
+    ("Richteren", "richteren", 21), ("Ruth", "ruth", 4), ("1 Koninkrijken", "1-samuel", 31),
+    ("2 Koninkrijken", "2-samuel", 24), ("3 Koninkrijken", "1-koningen", 22), ("4 Koninkrijken", "2-koningen", 25),
     ("1 Kronieken", "1-kronieken", 29), ("2 Kronieken", "2-kronieken", 36), ("Ezra", "ezra", 10),
     ("Nehemia", "nehemia", 13), ("Esther", "esther", 10), ("Job", "job", 42),
     ("Psalmen", "psalmen", 151), ("Spreuken", "spreuken", 31), ("Prediker", "prediker", 12),
@@ -87,6 +87,7 @@ ALIAS = {"Lukas": "Loukas", "Lucas": "Loukas", "Matteüs": "Matthaios", "Matthe�
          "Jakobus": "Jakobos", "Jacobus": "Jakobos", "Iakobos": "Jakobos",
          "Petrus": "Petros", "Judas": "Joudas", "Timoteüs": "Timotheos", "Timotheüs": "Timotheos",
          "Titus": "Titos",
+         "1 Samuël": "1 Koninkrijken", "2 Samuël": "2 Koninkrijken", "1 Koningen": "3 Koninkrijken", "2 Koningen": "4 Koninkrijken",
          # de namen met klemtoonteken (tot 25 dec. 2026) blijven werken in tekst/
          "Matthaíos": "Matthaios", "Márkos": "Markos", "Lóukas": "Loukas", "Ioánnes": "Joannes", "Iákobos": "Jakobos", "Pétros": "Petros", "Ióudas": "Joudas", "Timótheos": "Timotheos", "Títos": "Titos", "Filémon": "Filemon"}
 for _k, _v in list(ALIAS.items()):

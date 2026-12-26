@@ -39,7 +39,7 @@ Possible translations: oppress · hem in · afflict
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A text of Judges; Brenton translates the B text.
-- **4 Kon(2 Kon) 13:22** καὶ Αζαηλ **ἐξέθλιψεν** τὸν Ισραηλ πάσας τὰς ἡμέρας Ιωαχας
+- **4 Koninkr 13:22** καὶ Αζαηλ **ἐξέθλιψεν** τὸν Ισραηλ πάσας τὰς ἡμέρας Ιωαχας
   And Azael <u>greatly afflicted</u> Israel all the days of Joachaz.
 - **Ps 34:5** γενηθήτωσαν ὡσεὶ χνοῦς κατὰ πρόσωπον ἀνέμου καὶ ἄγγελος κυρίου **ἐκθλίβων** αὐτούς
   Let them be as dust before the wind, and an angel of the Lord <u>afflicting</u> them.

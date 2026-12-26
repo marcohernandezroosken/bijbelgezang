@@ -18,11 +18,11 @@ Possible translations: those who rise up against me · assailants · adversaries
   Bless, Lord, his strength, and accept the works of his hands; break the loins of his enemies that have <u>risen up against</u> him, and let not them that hate him rise up.
 - **Richt 6:31** καὶ εἶπεν Ιωας τοῖς ἀνδράσιν πᾶσιν οἳ **ἐπανέστησαν** αὐτῷ μὴ ὑμεῖς νῦν δικάζεσθε ὑπὲρ τοῦ Βααλ ἢ ὑμεῖς σώσετε αὐτόν ὃς ἐὰν δικάσηται αὐτῷ θανατωθήτω ἕως πρωί εἰ θεός ἐστιν δικαζέσθω αὐτῷ ὅτι καθεῖλεν τὸ θυσιαστήριον αὐτοῦ
   And Gedeon the son of Joas said to all the men who <u>rose up against</u> him, Do ye now plead for Baal, or will ye save him? whoever will plead for him, let him be slain this morning: if he be a god let him plead for himself, because one has thrown down his altar.
-- **2 Kon(2 Sam) 18:32** καὶ εἶπεν ὁ βασιλεὺς πρὸς τὸν Χουσι εἰ εἰρήνη τῷ παιδαρίῳ τῷ Αβεσσαλωμ καὶ εἶπεν ὁ Χουσι γένοιντο ὡς τὸ παιδάριον οἱ ἐχθροὶ τοῦ κυρίου μου τοῦ βασιλέως καὶ πάντες ὅσοι **ἐπανέστησαν** ἐπ᾿ αὐτὸν εἰς κακά
+- **2 Koninkr 18:32** καὶ εἶπεν ὁ βασιλεὺς πρὸς τὸν Χουσι εἰ εἰρήνη τῷ παιδαρίῳ τῷ Αβεσσαλωμ καὶ εἶπεν ὁ Χουσι γένοιντο ὡς τὸ παιδάριον οἱ ἐχθροὶ τοῦ κυρίου μου τοῦ βασιλέως καὶ πάντες ὅσοι **ἐπανέστησαν** ἐπ᾿ αὐτὸν εἰς κακά
   And the king said to Chusi, Is it well with the young man Abessalom? and Chusi said, Let the enemies of my lord the king, and all whosoever have <u>risen up against</u> him for evil, be as that young man.
-- **2 Kon(2 Sam) 22:40** καὶ ἐνισχύσεις με δυνάμει εἰς πόλεμον κάμψεις τοὺς **ἐπανιστανομένους** μοι ὑποκάτω μου
+- **2 Koninkr 22:40** καὶ ἐνισχύσεις με δυνάμει εἰς πόλεμον κάμψεις τοὺς **ἐπανιστανομένους** μοι ὑποκάτω μου
   And thou shalt strengthen me with power for the war; thou shalt cause them that <u>rise up against</u> me to bow down under me.
-- **4 Kon(2 Kon) 16:7** καὶ ἀπέστειλεν Αχαζ ἀγγέλους πρὸς Θαγλαθφελλασαρ βασιλέα Ἀσσυρίων λέγων δοῦλός σου καὶ υἱός σου ἐγώ ἀνάβηθι καὶ σῶσόν με ἐκ χειρὸς βασιλέως Συρίας καὶ ἐκ χειρὸς βασιλέως Ισραηλ τῶν **ἐπανισταμένων** ἐπ᾿ ἐμέ
+- **4 Koninkr 16:7** καὶ ἀπέστειλεν Αχαζ ἀγγέλους πρὸς Θαγλαθφελλασαρ βασιλέα Ἀσσυρίων λέγων δοῦλός σου καὶ υἱός σου ἐγώ ἀνάβηθι καὶ σῶσόν με ἐκ χειρὸς βασιλέως Συρίας καὶ ἐκ χειρὸς βασιλέως Ισραηλ τῶν **ἐπανισταμένων** ἐπ᾿ ἐμέ
   And Achaz sent messengers to Thalgath-phellasar king of the Assyrians, saying, I am thy servant and thy son: come up, deliver me out of the hand of the king of Syria, and out of the hand of the king of Israel, who are <u>rising up against</u> me.
 - **Judit 5:11** καὶ **ἐπανέστη** αὐτοῖς ὁ βασιλεὺς Αἰγύπτου καὶ κατεσοφίσατο αὐτοὺς ἐν πόνῳ καὶ πλίνθῳ ἐταπείνωσαν αὐτοὺς καὶ ἔθεντο αὐτοὺς εἰς δούλους
   Therefore the king of Egypt <u>rose up against</u> them, and dealt subtilly with them, and brought them low with labouring in brick, and made them slaves.
@@ -89,7 +89,7 @@ Possible translations: attack · assault · fall upon
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A text of Judges; Brenton translates the B text.
-- **1 Kon(1 Sam) 17:35** καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ καὶ ἐπάταξα αὐτὸν καὶ ἐξέσπασα ἐκ τοῦ στόματος αὐτοῦ καὶ εἰ **ἐπανίστατο** ἐπ᾿ ἐμέ καὶ ἐκράτησα τοῦ φάρυγγος αὐτοῦ καὶ ἐπάταξα καὶ ἐθανάτωσα αὐτόν
+- **1 Koninkr 17:35** καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ καὶ ἐπάταξα αὐτὸν καὶ ἐξέσπασα ἐκ τοῦ στόματος αὐτοῦ καὶ εἰ **ἐπανίστατο** ἐπ᾿ ἐμέ καὶ ἐκράτησα τοῦ φάρυγγος αὐτοῦ καὶ ἐπάταξα καὶ ἐθανάτωσα αὐτόν
   then I went forth after him, and smote him, and drew the spoil out of his mouth: and as he <u>rose up against</u> me, then I caught hold of his throat, and smote him, and slew him.
 
 ## C. Opstand en verzet: in familie of volk, tussen koninkrijken; ook God, de rechtvaardige of de aarde die opstaat tegen de goddeloze
@@ -104,7 +104,7 @@ Possible translations: revolt · turn against · rise up against
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A text of Judges; Brenton translates the B text.
-- **2 Kon(2 Sam) 14:7** καὶ ἰδοὺ **ἐπανέστη** ὅλη ἡ πατριὰ πρὸς τὴν δούλην σου καὶ εἶπαν δὸς τὸν παίσαντα τὸν ἀδελφὸν αὐτοῦ καὶ θανατώσομεν αὐτὸν ἀντὶ τῆς ψυχῆς τοῦ ἀδελφοῦ αὐτοῦ οὗ ἀπέκτεινεν καὶ ἐξαροῦμεν καί γε τὸν κληρονόμον ὑμῶν καὶ σβέσουσιν τὸν ἄνθρακά μου τὸν καταλειφθέντα ὥστε μὴ θέσθαι τῷ ἀνδρί μου κατάλειμμα καὶ ὄνομα ἐπὶ προσώπου τῆς γῆς
+- **2 Koninkr 14:7** καὶ ἰδοὺ **ἐπανέστη** ὅλη ἡ πατριὰ πρὸς τὴν δούλην σου καὶ εἶπαν δὸς τὸν παίσαντα τὸν ἀδελφὸν αὐτοῦ καὶ θανατώσομεν αὐτὸν ἀντὶ τῆς ψυχῆς τοῦ ἀδελφοῦ αὐτοῦ οὗ ἀπέκτεινεν καὶ ἐξαροῦμεν καί γε τὸν κληρονόμον ὑμῶν καὶ σβέσουσιν τὸν ἄνθρακά μου τὸν καταλειφθέντα ὥστε μὴ θέσθαι τῷ ἀνδρί μου κατάλειμμα καὶ ὄνομα ἐπὶ προσώπου τῆς γῆς
   And behold the whole family <u>rose up against</u> thine handmaid, and they said, Give up the one that smote his brother, and we will put him to death for the life of his brother, whom he slew, and we will take away even your heir: so they will quench my coal that is left, so as not to leave my husband remnant or name on the face of the earth.
 - **Job 17:8** θαῦμα ἔσχεν ἀληθινοὺς ἐπὶ τούτῳ δίκαιος δὲ ἐπὶ παρανόμῳ **ἐπανασταίη**
   Wonder has seized true men upon this; and let the just <u>rise up against</u> the transgressor.
@@ -135,7 +135,7 @@ EN: Eyes becoming fixed
 Mogelijke vertalingen: star worden · verstarren · blijven staan
 Possible translations: become fixed · grow rigid · stand still
 
-- **1 Kon(1 Sam) 4:15** καὶ Ηλι υἱὸς ἐνενήκοντα ἐτῶν καὶ οἱ ὀφθαλμοὶ αὐτοῦ **ἐπανέστησαν** καὶ οὐκ ἔβλεπεν καὶ εἶπεν Ηλὶ τοῖς ἀνδράσιν τοῖς περιεστηκόσιν αὐτῷ τίς ἡ φωνὴ τοῦ ἤχους τούτου
+- **1 Koninkr 4:15** καὶ Ηλι υἱὸς ἐνενήκοντα ἐτῶν καὶ οἱ ὀφθαλμοὶ αὐτοῦ **ἐπανέστησαν** καὶ οὐκ ἔβλεπεν καὶ εἶπεν Ηλὶ τοῖς ἀνδράσιν τοῖς περιεστηκόσιν αὐτῷ τίς ἡ φωνὴ τοῦ ἤχους τούτου
   Now Heli was ninety years old, and his eyes <u>were fixed</u>, and he saw not.
 
 ## Analyse uit lexicons

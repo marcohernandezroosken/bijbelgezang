@@ -14,7 +14,7 @@ EN: Protection, shield (God as protector)
 Mogelijke vertalingen: bescherming · schild · beschutting
 Possible translations: protection · shield · defence
 
-- **2 Kon(2 Sam) 22:36** καὶ ἔδωκάς μοι **ὑπερασπισμὸν** σωτηρίας μου καὶ ἡ ὑπακοή σου ἐπλήθυνέν με
+- **2 Koninkr 22:36** καὶ ἔδωκάς μοι **ὑπερασπισμὸν** σωτηρίας μου καὶ ἡ ὑπακοή σου ἐπλήθυνέν με
   And thou hast given me the <u>shield</u> of my salvation, and thy propitious dealing has increased me,
 - **Ps 17:36** καὶ ἔδωκάς μοι **ὑπερασπισμὸν** σωτηρίας μου καὶ ἡ δεξιά σου ἀντελάβετό μου καὶ ἡ παιδεία σου ἀνώρθωσέν με εἰς τέλος καὶ ἡ παιδεία σου αὐτή με διδάξει
   And thou hast <u>made me secure</u> in my salvation: and thy right hand has helped me, and thy correction has upheld me to the end; yea, thy correction itself shall instruct me.

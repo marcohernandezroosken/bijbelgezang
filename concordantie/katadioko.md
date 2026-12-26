@@ -74,31 +74,31 @@ Possible translations: pursue · chase · follow after
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A text of Judges; Brenton translates the B text.
-- **1 Kon(1 Sam) 7:11** καὶ ἐξῆλθαν ἄνδρες Ισραηλ ἐκ Μασσηφαθ καὶ **κατεδίωξαν** τοὺς ἀλλοφύλους καὶ ἐπάταξαν αὐτοὺς ἕως ὑποκάτω τοῦ Βαιθχορ
+- **1 Koninkr 7:11** καὶ ἐξῆλθαν ἄνδρες Ισραηλ ἐκ Μασσηφαθ καὶ **κατεδίωξαν** τοὺς ἀλλοφύλους καὶ ἐπάταξαν αὐτοὺς ἕως ὑποκάτω τοῦ Βαιθχορ
   And the men of Israel went forth out of Massephath, and <u>pursued</u> the Philistines, and smote them to the parts under Bæthchor.
-- **1 Kon(1 Sam) 17:52** καὶ ἀνίστανται ἄνδρες Ισραηλ καὶ Ιουδα καὶ ἠλάλαξαν καὶ **κατεδίωξαν** ὀπίσω αὐτῶν ἕως εἰσόδου Γεθ καὶ ἕως τῆς πύλης Ἀσκαλῶνος καὶ ἔπεσαν τραυματίαι τῶν ἀλλοφύλων ἐν τῇ ὁδῷ τῶν πυλῶν καὶ ἕως Γεθ καὶ ἕως Ακκαρων
+- **1 Koninkr 17:52** καὶ ἀνίστανται ἄνδρες Ισραηλ καὶ Ιουδα καὶ ἠλάλαξαν καὶ **κατεδίωξαν** ὀπίσω αὐτῶν ἕως εἰσόδου Γεθ καὶ ἕως τῆς πύλης Ἀσκαλῶνος καὶ ἔπεσαν τραυματίαι τῶν ἀλλοφύλων ἐν τῇ ὁδῷ τῶν πυλῶν καὶ ἕως Γεθ καὶ ἕως Ακκαρων
   And the men of Israel and Juda arose, and shouted and <u>pursued</u> them as far as the entrance to Geth, and as far as the gate of Ascalon: and the slain men of the Philistines fell in the way of the gates, both to Geth, and to Accaron.
-- **1 Kon(1 Sam) 23:25** καὶ ἐπορεύθη Σαουλ καὶ οἱ ἄνδρες αὐτοῦ ζητεῖν αὐτόν καὶ ἀπήγγειλαν τῷ Δαυιδ καὶ κατέβη εἰς τὴν πέτραν τὴν ἐν τῇ ἐρήμῳ Μααν καὶ ἤκουσεν Σαουλ καὶ **κατεδίωξεν** ὀπίσω Δαυιδ εἰς τὴν ἔρημον Μααν
+- **1 Koninkr 23:25** καὶ ἐπορεύθη Σαουλ καὶ οἱ ἄνδρες αὐτοῦ ζητεῖν αὐτόν καὶ ἀπήγγειλαν τῷ Δαυιδ καὶ κατέβη εἰς τὴν πέτραν τὴν ἐν τῇ ἐρήμῳ Μααν καὶ ἤκουσεν Σαουλ καὶ **κατεδίωξεν** ὀπίσω Δαυιδ εἰς τὴν ἔρημον Μααν
   And Saul and his men went to seek him: and they brought word to David, and he went down to the rock that was in the wilderness of Maon: and Saul heard, and <u>followed after</u> David to the wilderness of Maon.
-- **1 Kon(1 Sam) 23:28** καὶ ἀνέστρεψεν Σαουλ μὴ **καταδιώκειν** ὀπίσω Δαυιδ καὶ ἐπορεύθη εἰς συνάντησιν τῶν ἀλλοφύλων διὰ τοῦτο ἐπεκλήθη ὁ τόπος ἐκεῖνος Πέτρα ἡ μερισθεῖσα
+- **1 Koninkr 23:28** καὶ ἀνέστρεψεν Σαουλ μὴ **καταδιώκειν** ὀπίσω Δαυιδ καὶ ἐπορεύθη εἰς συνάντησιν τῶν ἀλλοφύλων διὰ τοῦτο ἐπεκλήθη ὁ τόπος ἐκεῖνος Πέτρα ἡ μερισθεῖσα
   So Saul returned from <u>following after</u> David, and went to meet the Philistines: therefore that place was called The divided Rock.
-- **1 Kon(1 Sam) 30:8** καὶ ἐπηρώτησεν Δαυιδ διὰ τοῦ κυρίου λέγων εἰ **καταδιώξω** ὀπίσω τοῦ γεδδουρ τούτου εἰ καταλήμψομαι αὐτούς καὶ εἶπεν αὐτῷ **καταδίωκε** ὅτι καταλαμβάνων καταλήμψῃ καὶ ἐξαιρούμενος ἐξελῇ
+- **1 Koninkr 30:8** καὶ ἐπηρώτησεν Δαυιδ διὰ τοῦ κυρίου λέγων εἰ **καταδιώξω** ὀπίσω τοῦ γεδδουρ τούτου εἰ καταλήμψομαι αὐτούς καὶ εἶπεν αὐτῷ **καταδίωκε** ὅτι καταλαμβάνων καταλήμψῃ καὶ ἐξαιρούμενος ἐξελῇ
   And David enquired of the Lord, saying, Shall I <u>pursue after</u> this troop? shall I overtake them? and he said to him, <u>Pursue</u>, for thou shalt surely overtake them, and thou shalt surely rescue the captives.
-- **1 Kon(1 Sam) 30:10** καὶ **κατεδίωξεν** ἐν τετρακοσίοις ἀνδράσιν ὑπέστησαν δὲ διακόσιοι ἄνδρες οἵτινες ἐκάθισαν πέραν τοῦ χειμάρρου τοῦ Βοσορ
+- **1 Koninkr 30:10** καὶ **κατεδίωξεν** ἐν τετρακοσίοις ἀνδράσιν ὑπέστησαν δὲ διακόσιοι ἄνδρες οἵτινες ἐκάθισαν πέραν τοῦ χειμάρρου τοῦ Βοσορ
   And he <u>pursued</u> them with four hundred men; and there remained behind two hundred men, who tarried on the other side of the brook Bosor.
-- **1 Kon(1 Sam) 30:22** καὶ ἀπεκρίθη πᾶς ἀνὴρ λοιμὸς καὶ πονηρὸς τῶν ἀνδρῶν τῶν πολεμιστῶν τῶν πορευθέντων μετὰ Δαυιδ καὶ εἶπαν ὅτι οὐ **κατεδίωξαν** μεθ᾿ ἡμῶν οὐ δώσομεν αὐτοῖς ἐκ τῶν σκύλων ὧν ἐξειλάμεθα ὅτι ἀλλ᾿ ἢ ἕκαστος τὴν γυναῖκα αὐτοῦ καὶ τὰ τέκνα αὐτοῦ ἀπαγέσθωσαν καὶ ἀποστρεφέτωσαν
+- **1 Koninkr 30:22** καὶ ἀπεκρίθη πᾶς ἀνὴρ λοιμὸς καὶ πονηρὸς τῶν ἀνδρῶν τῶν πολεμιστῶν τῶν πορευθέντων μετὰ Δαυιδ καὶ εἶπαν ὅτι οὐ **κατεδίωξαν** μεθ᾿ ἡμῶν οὐ δώσομεν αὐτοῖς ἐκ τῶν σκύλων ὧν ἐξειλάμεθα ὅτι ἀλλ᾿ ἢ ἕκαστος τὴν γυναῖκα αὐτοῦ καὶ τὰ τέκνα αὐτοῦ ἀπαγέσθωσαν καὶ ἀποστρεφέτωσαν
   Then every ill-disposed and bad man of the soldiers who had gone with David, answered and said, Because they did not <u>pursue</u> together with us, we will not give them of the spoils which we have recovered, only let each one lead away with him his wife and his children, and let them return.
-- **2 Kon(2 Sam) 2:19** καὶ **κατεδίωξεν** Ασαηλ ὀπίσω Αβεννηρ καὶ οὐκ ἐξέκλινεν τοῦ πορεύεσθαι εἰς δεξιὰ οὐδὲ εἰς ἀριστερὰ κατόπισθεν Αβεννηρ
+- **2 Koninkr 2:19** καὶ **κατεδίωξεν** Ασαηλ ὀπίσω Αβεννηρ καὶ οὐκ ἐξέκλινεν τοῦ πορεύεσθαι εἰς δεξιὰ οὐδὲ εἰς ἀριστερὰ κατόπισθεν Αβεννηρ
   And Asael <u>followed after</u> Abenner, and turned not to go to the right hand or to the left from following Abenner.
-- **2 Kon(2 Sam) 2:24** καὶ **κατεδίωξεν** Ιωαβ καὶ Αβεσσα ὀπίσω Αβεννηρ καὶ ὁ ἥλιος ἔδυνεν καὶ αὐτοὶ εἰσῆλθον ἕως τοῦ βουνοῦ Αμμαν ὅ ἐστιν ἐπὶ προσώπου γαι ὁδὸν ἔρημον Γαβαων
+- **2 Koninkr 2:24** καὶ **κατεδίωξεν** Ιωαβ καὶ Αβεσσα ὀπίσω Αβεννηρ καὶ ὁ ἥλιος ἔδυνεν καὶ αὐτοὶ εἰσῆλθον ἕως τοῦ βουνοῦ Αμμαν ὅ ἐστιν ἐπὶ προσώπου γαι ὁδὸν ἔρημον Γαβαων
   And Joab and Abessa <u>pursued after</u> Abenner, and the sun went down: and they went as far as the hill of Amman, which is in the front of Gai, by the desert way of Gabaon.
-- **2 Kon(2 Sam) 2:28** καὶ ἐσάλπισεν Ιωαβ τῇ σάλπιγγι καὶ ἀπέστησαν πᾶς ὁ λαὸς καὶ οὐ **κατεδίωξαν** ὀπίσω τοῦ Ισραηλ καὶ οὐ προσέθεντο ἔτι τοῦ πολεμεῖν
+- **2 Koninkr 2:28** καὶ ἐσάλπισεν Ιωαβ τῇ σάλπιγγι καὶ ἀπέστησαν πᾶς ὁ λαὸς καὶ οὐ **κατεδίωξαν** ὀπίσω τοῦ Ισραηλ καὶ οὐ προσέθεντο ἔτι τοῦ πολεμεῖν
   And Joab sounded the trumpet, and all the people departed, and did not <u>pursue after</u> Israel, and did not fight any longer.
-- **2 Kon(2 Sam) 17:1** καὶ εἶπεν Αχιτοφελ πρὸς Αβεσσαλωμ ἐπιλέξω δὴ ἐμαυτῷ δώδεκα χιλιάδας ἀνδρῶν καὶ ἀναστήσομαι καὶ **καταδιώξω** ὀπίσω Δαυιδ τὴν νύκτα
+- **2 Koninkr 17:1** καὶ εἶπεν Αχιτοφελ πρὸς Αβεσσαλωμ ἐπιλέξω δὴ ἐμαυτῷ δώδεκα χιλιάδας ἀνδρῶν καὶ ἀναστήσομαι καὶ **καταδιώξω** ὀπίσω Δαυιδ τὴν νύκτα
   And Achitophel said to Abessalom, Let me now choose out for myself twelve thousand men, and I will arise and <u>follow after</u> David this night:
-- **2 Kon(2 Sam) 20:6** καὶ εἶπεν Δαυιδ πρὸς Αβεσσα νῦν κακοποιήσει ἡμᾶς Σαβεε υἱὸς Βοχορι ὑπὲρ Αβεσσαλωμ καὶ νῦν σὺ λαβὲ μετὰ σεαυτοῦ τοὺς παῖδας τοῦ κυρίου σου καὶ **καταδίωξον** ὀπίσω αὐτοῦ μήποτε ἑαυτῷ εὕρῃ πόλεις ὀχυρὰς καὶ σκιάσει τοὺς ὀφθαλμοὺς ἡμῶν
+- **2 Koninkr 20:6** καὶ εἶπεν Δαυιδ πρὸς Αβεσσα νῦν κακοποιήσει ἡμᾶς Σαβεε υἱὸς Βοχορι ὑπὲρ Αβεσσαλωμ καὶ νῦν σὺ λαβὲ μετὰ σεαυτοῦ τοὺς παῖδας τοῦ κυρίου σου καὶ **καταδίωξον** ὀπίσω αὐτοῦ μήποτε ἑαυτῷ εὕρῃ πόλεις ὀχυρὰς καὶ σκιάσει τοὺς ὀφθαλμοὺς ἡμῶν
   And David said to Amessai, Now shall Sabee the son of Bochori do us more harm than Abessalom: now then take thou with thee the servants of thy lord, and <u>follow after</u> him, lest he find for himself strong cities, so will he blind our eyes.
-- **3 Kon(1 Kon) 21:20** ἐπάταξεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἐδευτέρωσεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἔφυγεν Συρία καὶ **κατεδίωξεν** αὐτοὺς Ισραηλ καὶ σῴζεται υἱὸς Αδερ βασιλεὺς Συρίας ἐφ᾿ ἵππου ἱππέως
+- **3 Koninkr 21:20** ἐπάταξεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἐδευτέρωσεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἔφυγεν Συρία καὶ **κατεδίωξεν** αὐτοὺς Ισραηλ καὶ σῴζεται υἱὸς Αδερ βασιλεὺς Συρίας ἐφ᾿ ἵππου ἱππέως
   smote each one the man next to him; and each one a second time smote the man next to him: and Syria fled, and Israel <u>pursued</u> them; and the son of Ader, even the king of Syria, escapes on the horse of a horseman.
 - **1 Kron 10:2** καὶ **κατεδίωξαν** ἀλλόφυλοι ὀπίσω Σαουλ καὶ ὀπίσω υἱῶν αὐτοῦ καὶ ἐπάταξαν ἀλλόφυλοι τὸν Ιωναθαν καὶ τὸν Αμιναδαβ καὶ τὸν Μελχισουε υἱοὺς Σαουλ
   And the Philistines <u>pursued after</u> Saul, and after his sons; and the Philistines smote Jonathan, and Aminadab, and Melchisue, sons of Saul.
@@ -137,13 +137,13 @@ EN: Persecuting the righteous, the poor or the one who prays (above all in the P
 Mogelijke vertalingen: vervolgen · belagen · opjagen
 Possible translations: persecute · hunt down · harass
 
-- **1 Kon(1 Sam) 24:15** καὶ νῦν ὀπίσω τίνος σὺ ἐκπορεύῃ βασιλεῦ Ισραηλ ὀπίσω τίνος **καταδιώκεις** σύ ὀπίσω κυνὸς τεθνηκότος καὶ ὀπίσω ψύλλου ἑνός
+- **1 Koninkr 24:15** καὶ νῦν ὀπίσω τίνος σὺ ἐκπορεύῃ βασιλεῦ Ισραηλ ὀπίσω τίνος **καταδιώκεις** σύ ὀπίσω κυνὸς τεθνηκότος καὶ ὀπίσω ψύλλου ἑνός
   And now after whom dost thou come forth, O king of Israel? after whom dost thou <u>pursue</u>? after a dead dog, and after a flea?
-- **1 Kon(1 Sam) 25:29** καὶ ἀναστήσεται ἄνθρωπος **καταδιώκων** σε καὶ ζητῶν τὴν ψυχήν σου καὶ ἔσται ἡ ψυχὴ κυρίου μου ἐνδεδεμένη ἐν δεσμῷ τῆς ζωῆς παρὰ κυρίῳ τῷ θεῷ καὶ ψυχὴν ἐχθρῶν σου σφενδονήσεις ἐν μέσῳ τῆς σφενδόνης
+- **1 Koninkr 25:29** καὶ ἀναστήσεται ἄνθρωπος **καταδιώκων** σε καὶ ζητῶν τὴν ψυχήν σου καὶ ἔσται ἡ ψυχὴ κυρίου μου ἐνδεδεμένη ἐν δεσμῷ τῆς ζωῆς παρὰ κυρίῳ τῷ θεῷ καὶ ψυχὴν ἐχθρῶν σου σφενδονήσεις ἐν μέσῳ τῆς σφενδόνης
   And if a man shall rise up <u>persecuting</u> thee and seeking thy life, yet shall the life of my lord be bound up in the bundle of life with the Lord God, and thou shalt whirl the life of thine enemies as in the midst of a sling.
-- **1 Kon(1 Sam) 26:18** καὶ εἶπεν ἵνα τί τοῦτο **καταδιώκει** ὁ κύριός μου ὀπίσω τοῦ δούλου αὐτοῦ ὅτι τί ἡμάρτηκα καὶ τί εὑρέθη ἐν ἐμοὶ ἀδίκημα
+- **1 Koninkr 26:18** καὶ εἶπεν ἵνα τί τοῦτο **καταδιώκει** ὁ κύριός μου ὀπίσω τοῦ δούλου αὐτοῦ ὅτι τί ἡμάρτηκα καὶ τί εὑρέθη ἐν ἐμοὶ ἀδίκημα
   And he said, Why does my lord thus <u>pursue after</u> his servant? for in what have I sinned? and what unrighteousness has been found in me?
-- **1 Kon(1 Sam) 26:20** καὶ νῦν μὴ πέσοι τὸ αἷμά μου ἐπὶ τὴν γῆν ἐξ ἐναντίας προσώπου κυρίου ὅτι ἐξελήλυθεν ὁ βασιλεὺς Ισραηλ ζητεῖν τὴν ψυχήν μου καθὼς **καταδιώκει** ὁ νυκτικόραξ ἐν τοῖς ὄρεσιν
+- **1 Koninkr 26:20** καὶ νῦν μὴ πέσοι τὸ αἷμά μου ἐπὶ τὴν γῆν ἐξ ἐναντίας προσώπου κυρίου ὅτι ἐξελήλυθεν ὁ βασιλεὺς Ισραηλ ζητεῖν τὴν ψυχήν μου καθὼς **καταδιώκει** ὁ νυκτικόραξ ἐν τοῖς ὄρεσιν
   And now let not my blood fall to the ground before the Lord, for the king of Israel has come forth to seek thy life, as the night hawk <u>pursues</u> its prey in the mountains.
 - **Judit 16:2** ὅτι θεὸς συντρίβων πολέμους κύριος ὅτι εἰς παρεμβολὰς αὐτοῦ ἐν μέσῳ λαοῦ ἐξείλατό με ἐκ χειρὸς **καταδιωκόντων** με
   For God breaketh the battles: for among the camps in the midst of the people he hath delivered me out of the hands of them that <u>persecuted</u> me.

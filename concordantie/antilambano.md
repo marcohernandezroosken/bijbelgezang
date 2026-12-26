@@ -16,7 +16,7 @@ Possible translations: take hold of · grasp · cling to
 
 - **Gen 48:17** ἰδὼν δὲ Ιωσηφ ὅτι ἐπέβαλεν ὁ πατὴρ τὴν δεξιὰν αὐτοῦ ἐπὶ τὴν κεφαλὴν Εφραιμ βαρὺ αὐτῷ κατεφάνη καὶ **ἀντελάβετο** Ιωσηφ τῆς χειρὸς τοῦ πατρὸς αὐτοῦ ἀφελεῖν αὐτὴν ἀπὸ τῆς κεφαλῆς Εφραιμ ἐπὶ τὴν κεφαλὴν Μανασση
   And Joseph having seen that his father put his right hand on the head of Ephraim—it seemed grievous to him; and Joseph <u>took hold of</u> the hand of his father, to remove it from the head of Ephraim to the head of Manasse.
-- **3 Kon(1 Kon) 9:9** καὶ ἐροῦσιν ἀνθ᾿ ὧν ἐγκατέλιπον κύριον θεὸν αὐτῶν ὃς ἐξήγαγεν τοὺς πατέρας αὐτῶν ἐξ Αἰγύπτου ἐξ οἴκου δουλείας καὶ **ἀντελάβοντο** θεῶν ἀλλοτρίων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν κύριος ἐπ᾿ αὐτοὺς τὴν κακίαν ταύτην
+- **3 Koninkr 9:9** καὶ ἐροῦσιν ἀνθ᾿ ὧν ἐγκατέλιπον κύριον θεὸν αὐτῶν ὃς ἐξήγαγεν τοὺς πατέρας αὐτῶν ἐξ Αἰγύπτου ἐξ οἴκου δουλείας καὶ **ἀντελάβοντο** θεῶν ἀλλοτρίων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν κύριος ἐπ᾿ αὐτοὺς τὴν κακίαν ταύτην
   And men shall say, Because they forsook the Lord their God, who brought out their fathers from Egypt, out of the house of bondage, and they <u>attached themselves</u> to strange gods, and worshipped them, and served them: therefore the Lord has brought this evil upon them.
 - **2 Kron 7:22** καὶ ἐροῦσιν διότι ἐγκατέλιπον κύριον τὸν θεὸν τῶν πατέρων αὐτῶν τὸν ἐξαγαγόντα αὐτοὺς ἐκ γῆς Αἰγύπτου καὶ **ἀντελάβοντο** θεῶν ἑτέρων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν ἐπ᾿ αὐτοὺς πᾶσαν τὴν κακίαν ταύτην
   And men shall say, Because they forsook the Lord God of their fathers, who brought them out of the land of Egypt, and they <u>attached themselves</u> to other gods, and worshipped them, and served them: and therefore he has brought upon them all this evil.
@@ -41,7 +41,7 @@ Possible translations: help · support · uphold
 
 - **Lev 25:35** ἐὰν δὲ πένηται ὁ ἀδελφός σου καὶ ἀδυνατήσῃ ταῖς χερσὶν παρὰ σοί **ἀντιλήμψῃ** αὐτοῦ ὡς προσηλύτου καὶ παροίκου καὶ ζήσεται ὁ ἀδελφός σου μετὰ σοῦ
   And if thy brother who is with thee become poor, and he fail in resources with thee, thou shalt <u>help</u> him as a stranger and a sojourner, and thy brother shall live with thee.
-- **3 Kon(1 Kon) 9:11** Χιραμ βασιλεὺς Τύρου **ἀντελάβετο** τοῦ Σαλωμων ἐν ξύλοις κεδρίνοις καὶ ἐν ξύλοις πευκίνοις καὶ ἐν χρυσίῳ καὶ ἐν παντὶ θελήματι αὐτοῦ τότε ἔδωκεν ὁ βασιλεὺς τῷ Χιραμ εἴκοσι πόλεις ἐν τῇ γῇ τῇ Γαλιλαίᾳ
+- **3 Koninkr 9:11** Χιραμ βασιλεὺς Τύρου **ἀντελάβετο** τοῦ Σαλωμων ἐν ξύλοις κεδρίνοις καὶ ἐν ξύλοις πευκίνοις καὶ ἐν χρυσίῳ καὶ ἐν παντὶ θελήματι αὐτοῦ τότε ἔδωκεν ὁ βασιλεὺς τῷ Χιραμ εἴκοσι πόλεις ἐν τῇ γῇ τῇ Γαλιλαίᾳ
   Chiram king of Tyre <u>helped</u> Solomon with cedar wood, and fir wood, and with gold, and all that he wished for: then the king gave Chiram twenty cities in the land of Galilee.
 - **1 Kron 22:17** καὶ ἐνετείλατο Δαυιδ τοῖς πᾶσιν ἄρχουσιν Ισραηλ **ἀντιλαβέσθαι** τῷ Σαλωμων υἱῷ αὐτοῦ
   And David charged all the chief men of Israel to <u>help</u> Solomon his son, saying,

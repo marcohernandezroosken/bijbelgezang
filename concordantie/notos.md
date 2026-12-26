@@ -16,7 +16,7 @@ Possible translations: back · shoulders · body
 
 - **Gen 9:23** καὶ λαβόντες Σημ καὶ Ιαφεθ τὸ ἱμάτιον ἐπέθεντο ἐπὶ τὰ δύο **νῶτα** αὐτῶν καὶ ἐπορεύθησαν ὀπισθοφανῶς καὶ συνεκάλυψαν τὴν γύμνωσιν τοῦ πατρὸς αὐτῶν καὶ τὸ πρόσωπον αὐτῶν ὀπισθοφανές καὶ τὴν γύμνωσιν τοῦ πατρὸς αὐτῶν οὐκ εἶδον
   And Sem and Japheth having taken a garment, put it on both their <u>backs</u> and went backwards, and covered the nakedness of their father; and their face was backward, and they saw not the nakedness of their father.
-- **1 Kon(1 Sam) 4:18** καὶ ἐγένετο ὡς ἐμνήσθη τῆς κιβωτοῦ τοῦ θεοῦ καὶ ἔπεσεν ἀπὸ τοῦ δίφρου ὀπισθίως ἐχόμενος τῆς πύλης καὶ συνετρίβη ὁ **νῶτος** αὐτοῦ καὶ ἀπέθανεν ὅτι πρεσβύτης ὁ ἄνθρωπος καὶ βαρύς καὶ αὐτὸς ἔκρινεν τὸν Ισραηλ εἴκοσι ἔτη
+- **1 Koninkr 4:18** καὶ ἐγένετο ὡς ἐμνήσθη τῆς κιβωτοῦ τοῦ θεοῦ καὶ ἔπεσεν ἀπὸ τοῦ δίφρου ὀπισθίως ἐχόμενος τῆς πύλης καὶ συνετρίβη ὁ **νῶτος** αὐτοῦ καὶ ἀπέθανεν ὅτι πρεσβύτης ὁ ἄνθρωπος καὶ βαρύς καὶ αὐτὸς ἔκρινεν τὸν Ισραηλ εἴκοσι ἔτη
   And it came to pass, when he mentioned the ark of God, that he fell from the seat backward near the gate, and his <u>back</u> was broken, and he died, for he was an old man and heavy: and he judged Israel twenty years.
 - **4 Makk 11:19** καὶ ὀβελίσκους ὀξεῖς πυρώσαντες τοῖς **νώτοις** προσέφερον καὶ τὰ πλευρὰ διαπείραντες αὐτοῦ τὰ σπλάγχνα διέκαιον
   —
@@ -53,7 +53,7 @@ Possible translations: turn the back · take to flight · turn away
 
 - **Gen 49:8** Ιουδα σὲ αἰνέσαισαν οἱ ἀδελφοί σου αἱ χεῖρές σου ἐπὶ **νώτου** τῶν ἐχθρῶν σου προσκυνήσουσίν σοι οἱ υἱοὶ τοῦ πατρός σου
   Juda, thy brethren have praised thee, and thy hands shall be on the <u>back</u> of thine enemies; thy father's sons shall do thee reverence.
-- **2 Kon(2 Sam) 22:41** καὶ τοὺς ἐχθρούς μου ἔδωκάς μοι **νῶτον** τοὺς μισοῦντάς με καὶ ἐθανάτωσας αὐτούς
+- **2 Koninkr 22:41** καὶ τοὺς ἐχθρούς μου ἔδωκάς μοι **νῶτον** τοὺς μισοῦντάς με καὶ ἐθανάτωσας αὐτούς
   And thou hast caused mine enemies <u>to flee</u> before me, even them that hated me, and thou hast slain them.
 - **2 Esdr 19:29** καὶ ἐπεμαρτύρω αὐτοῖς ἐπιστρέψαι αὐτοὺς εἰς τὸν νόμον σου καὶ οὐκ ἤκουσαν ἀλλὰ ἐν ταῖς ἐντολαῖς σου καὶ ἐν τοῖς κρίμασί σου ἡμάρτοσαν ἃ ποιήσας αὐτὰ ἄνθρωπος ζήσεται ἐν αὐτοῖς καὶ ἔδωκαν **νῶτον** ἀπειθοῦντα καὶ τράχηλον αὐτῶν ἐσκλήρυναν καὶ οὐκ ἤκουσαν
   And thou didst testify against them, to bring them back to thy law: but they hearkened not, but sinned against thy commandments and thy judgments, which if a man do, he shall live in them; and they <u>turned their back</u>, and hardened their neck, and heard not.
@@ -78,7 +78,7 @@ EN: A hardened back: stubbornness
 Mogelijke vertalingen: nek · harde rug · halsstarrigheid
 Possible translations: neck · stiff back · stubbornness
 
-- **4 Kon(2 Kon) 17:14** καὶ οὐκ ἤκουσαν καὶ ἐσκλήρυναν τὸν **νῶτον** αὐτῶν ὑπὲρ τὸν **νῶτον** τῶν πατέρων αὐτῶν
+- **4 Koninkr 17:14** καὶ οὐκ ἤκουσαν καὶ ἐσκλήρυναν τὸν **νῶτον** αὐτῶν ὑπὲρ τὸν **νῶτον** τῶν πατέρων αὐτῶν
   But they hearkened not, and made their <u>neck</u> harder than the <u>neck</u> of their fathers.
 - **Bar 2:33** καὶ ἀποστρέψουσιν ἀπὸ τοῦ **νώτου** αὐτῶν τοῦ σκληροῦ καὶ ἀπὸ πονηρῶν πραγμάτων αὐτῶν ὅτι μνησθήσονται τῆς ὁδοῦ πατέρων αὐτῶν τῶν ἁμαρτόντων ἔναντι κυρίου
   and return from their <u>stiff neck</u>, and from their wicked deeds: for they shall remember the way of their fathers, which sinned before the Lord.
@@ -115,7 +115,7 @@ Possible translations: behind · rear · rim
   and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over behind Bætharaba northward, and shall go down to the borders <u>behind</u> the sea northward.
   NB: Bij Brenton aan het eind van Joz 18:18.
   Note: Brenton: at the end of Josh 18:18.
-- **3 Kon(1 Kon) 7:19** καὶ τὸ ἔργον τῶν τροχῶν ἔργον τροχῶν ἅρματος αἱ χεῖρες αὐτῶν καὶ οἱ **νῶτοι** αὐτῶν καὶ ἡ πραγματεία αὐτῶν τὰ πάντα χωνευτά
+- **3 Koninkr 7:19** καὶ τὸ ἔργον τῶν τροχῶν ἔργον τροχῶν ἅρματος αἱ χεῖρες αὐτῶν καὶ οἱ **νῶτοι** αὐτῶν καὶ ἡ πραγματεία αὐτῶν τὰ πάντα χωνευτά
   And the work of the wheels was as the work of chariot wheels: their axles, and their <u>felloes</u>, and the rest of their work, were all molten.
 - **3 Makk 3:24** διὸ καὶ τεκμηρίοις καλῶς πεπεισμένοι τούτους κατὰ πάντα δυσνοεῖν ἡμῖν τρόπον καὶ προνοούμενοι μήποτε αἰφνιδίου μετέπειτα ταραχῆς ἐνστάσης ἡμῖν τοὺς δυσσεβεῖς τούτους κατὰ **νώτου** προδότας καὶ βαρβάρους ἔχωμεν πολεμίους
   —

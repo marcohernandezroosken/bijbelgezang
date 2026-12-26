@@ -14,7 +14,7 @@ EN: Grinding enemies like mire
 Mogelijke vertalingen: fijnstampen · vermalen · platwalsen
 Possible translations: grind · crush · tread flat
 
-- **2 Kon(2 Sam) 22:43** καὶ **ἐλέανα** αὐτοὺς ὡς χοῦν γῆς ὡς πηλὸν ἐξόδων ἐλέπτυνα αὐτούς
+- **2 Koninkr 22:43** καὶ **ἐλέανα** αὐτοὺς ὡς χοῦν γῆς ὡς πηλὸν ἐξόδων ἐλέπτυνα αὐτούς
   And I ground them as the dust of the earth, I <u>beat them small</u> as the mire of the streets.
 - **Ps 17:43** καὶ λεπτυνῶ αὐτοὺς ὡς χοῦν κατὰ πρόσωπον ἀνέμου ὡς πηλὸν πλατειῶν **λεανῶ** αὐτούς
   I will <u>grind</u> them as the mud of the streets: and I will beat them small as dust before the wind.
