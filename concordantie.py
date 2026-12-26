@@ -10,6 +10,7 @@ Opbouw van zo'n bestand:
     kind: noun
     voorkomens: LXX 20 · NT 4
     psalm 17: 44
+    jakobos 4: 1, 2
     ---
     # ἀντιλογία
     ## A. Omschrijving van de groep
@@ -20,6 +21,10 @@ Opbouw van zo'n bestand:
       For whenever there is a <u>dispute</u> among them ...
       NB: Nederlandse opmerking bij dit vers
       Note: English note on this verse
+    ## Verwante woorden
+    EN: Related words
+    - [ἀντιλέγω](antilego.md) · werkwoord · tegenspreken
+      EN: [ἀντιλέγω](antilego.md) · verb · speak against
     ## Analyse uit lexicons
     EN: Analysis from lexicons
     ### Liddell–Scott–Jones
@@ -32,10 +37,15 @@ schakelaar NL | EN bovenaan (`bg_taal` in localStorage) toont één van beide. E
 een kop of alinea is de Engelse versie daarvan; `Mogelijke vertalingen:`/`Possible translations:`,
 `*Bron:`/`*Source:` en bij een vers `NB:`/`Note:` zijn de twee talen naast elkaar. De standaardinleiding
 (werkwijze, doorzochte teksten) en de regel onder de titel komen uit de kop (`soort`, `kind`, `voorkomens`,
-`psalm 17`), niet uit de tekst. Griekse tekst en de Engelse bijbeltekst (Brenton/KJV) staan in beide talen.
+`psalm 17`, `jakobos 4`), niet uit de tekst. Griekse tekst en de Engelse bijbeltekst (Brenton/KJV) staan in beide talen.
+
+Overzichtspagina bij een bijbelgedeelte (bv. jakobos-4-1-2.md): in de kop `titel:` en `titel en:` in plaats van
+`lemma`. Zo'n pagina krijgt geen standaardinleiding en staat in de index boven de woorden.
+
+Links: `[tekst](naam.md)` naar een ander woord, `[tekst](../lezer/jakobus-4.html)` naar een andere pagina van de site.
 
 Ondersteund: `#`, `##`, `###`, `- ` (lijst; een ingesprongen regel eronder hoort bij hetzelfde vers en komt
-eronder te staan, bv. de Engelse tekst), `> ` (citaat), `**vet**`, `*cursief*`, `<u>onderstreept</u>`.
+eronder te staan, bv. de Engelse tekst; `EN: ...` is daar de Engelse versie van de regel), `> ` (citaat), `**vet**`, `*cursief*`, `<u>onderstreept</u>`.
 Alle andere HTML wordt als tekst getoond.
 """
 import glob
@@ -82,6 +92,7 @@ html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:
 .conc .woorden li{margin:0 0 .9em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
 .conc .woorden a{font-size:1.25em;text-decoration:none;font-weight:600}
 .conc .woorden .info{display:block;color:var(--mute);font-size:.85em}
+.conc p a,.conc li a{color:var(--accent);text-underline-offset:3px}
 .conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
 .conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
 """
@@ -123,7 +134,9 @@ def inline(s):
     s = s.replace('&lt;u&gt;', '<u>').replace('&lt;/u&gt;', '</u>')
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
     s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', s)
-    return s
+    # alleen links binnen de site: naam.md (ander woord) of ../map/pagina.html
+    return re.sub(r'\[([^\]]+)\]\((?:([\w-]+)\.md|(\.\./[\w./#-]+))\)',
+                  lambda m: f'<a href="{m.group(2) + ".html" if m.group(2) else m.group(3)}">{m.group(1)}</a>', s)
 
 
 def parse(path):
@@ -145,6 +158,9 @@ def to_html(text):
     for line in text.splitlines():
         s = line.strip()
         if lst and s and line[:1] in ' \t' and out and out[-1].endswith('</li>'):
+            if s.startswith('EN: '):
+                out[-1] = f'<li>{tw(out[-1][4:-5], inline(s[4:]))}</li>'
+                continue
             if s.startswith('NB: '):
                 add = f'<span class="nb l-nl" lang="nl">{inline(s[4:])}</span>'
             elif s.startswith('Note: '):
@@ -234,7 +250,6 @@ def page(title, body):
 """
 
 
-META_KEYS = ('soort', 'voorkomens', 'psalm 17')
 TEL_EN = {'Henoch': '1 Enoch', 'Brenton': 'Brenton only'}
 TEL_NL = {'Henoch': '1 Henoch', 'Brenton': 'alleen Brenton'}
 
@@ -250,6 +265,12 @@ def ps17(v):
     return (f'psalm 17: {"verzen" if meer else "vers"} {v} (Rahlfs)', f'Psalm 17: {"verses" if meer else "verse"} {v} (Rahlfs)')
 
 
+def jak4(v):
+    """'1' of '1, 2' -> (nl, en); de boeknaam is in beide talen Jakobos."""
+    meer = ',' in v
+    return (f'Jakobos 4: {"verzen" if meer else "vers"} {v}', f'Jakobos 4: {"verses" if meer else "verse"} {v}')
+
+
 def meta_delen(meta):
     """[(nl, en)] voor de regel onder de titel."""
     d = []
@@ -259,6 +280,8 @@ def meta_delen(meta):
         d.append((tel(meta['voorkomens'], TEL_NL), tel(meta['voorkomens'], TEL_EN)))
     if 'psalm 17' in meta:
         d.append(ps17(meta['psalm 17']))
+    if 'jakobos 4' in meta:
+        d.append(jak4(meta['jakobos 4']))
     return d
 
 
@@ -275,14 +298,14 @@ def inleiding(meta, text):
           f'(1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat {L} weergeeft '
           'onderstreept.</p>\n<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke '
           'boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), '
-          'de Griekse tekst van Brenton en het Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89).'
+          'de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).'
           + ('' if henoch else f' In 1 Henoch komt {L} niet voor.')
           + (' Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.' if brenton else '') + '</p>')
     en = (f'<p class="l-en" lang="en">For each verse: the Greek text ({L} in bold), below it the English text of Brenton '
           f'(1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders {L} '
           'underlined.</p>\n<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical '
           'books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), '
-          'Brenton\'s Greek text and the Greek 1 Enoch (Swete: chapters 1–32 and 89).'
+          'Brenton\'s Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).'
           + ('' if henoch else f' {L} does not occur in 1 Enoch.')
           + (' Verses found only in Brenton\'s Greek text are marked.' if brenton else '') + '</p>')
     return nl + '\n' + en
@@ -302,19 +325,28 @@ def build(src_dir, out_dir):
     if not files:
         return
     os.makedirs(out_dir, exist_ok=True)
-    entries = []
+    entries, gedeelten = [], []
     for f in files:
         slug = os.path.basename(f)[:-3]
         meta, text = parse(f)
         title, body = to_html(text)
+        top = nav(('index.html', 'Concordantie', 'Concordance'), LEZER, HOME)
+        if 'titel' in meta:                                      # overzicht bij een bijbelgedeelte, geen woord
+            open(os.path.join(out_dir, slug + '.html'), 'w', encoding='utf-8').write(
+                page(f'{meta["titel"]} — Concordantie', top + '\n' + body))
+            gedeelten.append((slug, meta))
+            continue
         title = meta.get('lemma', title or slug)
         body = body.replace('<!--META-->', meta_html(meta) + '\n' + inleiding(meta, text), 1)
-        top = nav(('index.html', 'Concordantie', 'Concordance'), LEZER, HOME)
         open(os.path.join(out_dir, slug + '.html'), 'w', encoding='utf-8').write(
             page(f'{title} — Concordantie', top + '\n' + body))
         entries.append((title, slug, meta))
     kaal = lambda t: ''.join(c for c in unicodedata.normalize('NFD', t) if not unicodedata.combining(c)).lower()
     entries.sort(key=lambda e: kaal(e[0]))
+    overzicht = [
+        f'<li><a href="{slug}.html">{tw(html.escape(m["titel"]), html.escape(m.get("titel en", m["titel"])))}</a>'
+        '<span class="info">' + tw(html.escape(m.get('soort', '')), html.escape(m.get('kind', ''))) + '</span></li>'
+        for slug, m in gedeelten]
     items = []
     for title, slug, meta in entries:
         d = meta_delen(meta)
@@ -330,12 +362,14 @@ def build(src_dir, out_dir):
                 'Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, '
                 '3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo) en het Nieuwe Testament (Nestle 1904), '
                 'gecontroleerd met een zoektocht op woordvorm in die teksten, in de Griekse tekst van Brenton en in het '
-                'Griekse 1 Henoch (Swete: hoofdstuk 1–32 en 89).',
+                'Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).',
                 'Searched by lemma in the lemmatised Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 '
                 'Maccabees, Psalm 151, the Odes and the Psalms of Solomon) and the New Testament (Nestle 1904), checked '
-                'by a search on word forms in those texts, in Brenton\'s Greek text and in the Greek 1 Enoch (Swete: '
-                'chapters 1–32 and 89).') + '</p>\n'
-            '<ul class="woorden">\n' + '\n'.join(items) + '\n</ul>')
+                'by a search on word forms in those texts, in Brenton\'s Greek text and in the Greek 1 Enoch '
+                '(chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).') + '</p>\n'
+            + ('<h2>' + tw('Per bijbelgedeelte', 'By passage') + '</h2>\n<ul class="woorden">\n' + '\n'.join(overzicht)
+               + '\n</ul>\n<h2>' + tw('Alle woorden', 'All words') + '</h2>\n' if overzicht else '')
+            + '<ul class="woorden">\n' + '\n'.join(items) + '\n</ul>')
     open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page('Concordantie', body))
     print(f'gezet: concordantie ({len(entries)} woorden)')
 

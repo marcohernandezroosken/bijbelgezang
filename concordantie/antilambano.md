@@ -2,7 +2,7 @@
 lemma: ἀντιλαμβάνω
 soort: werkwoord (meestal medium: ἀντιλαμβάνομαι)
 kind: verb (mostly middle: ἀντιλαμβάνομαι)
-voorkomens: LXX 40 · deutero 13 · NT 3 · Henoch 1
+voorkomens: LXX 40 · deutero 13 · NT 3 · Henoch 3
 psalm 17: 36
 ---
 
@@ -141,6 +141,10 @@ Possible translations: help · support · uphold
   —
   NB: Geen Engelse vertaling van de Griekse tekst beschikbaar (Charles vertaalde uit het Ethiopisch).
   Note: No English translation of the Greek text available (Charles translated from the Ethiopic).
+- **1 Henoch 100:8** οὐαὶ ὑμῖν σκληροκάρδιοι, ἀγρυπνοῦντες νοῆσαι τὸ κακόν· περιέχει ὑμᾶς φόβος, καὶ οὐκ ἔστιν ὁ **ἀντιλαμβανόμενος** ὑμῶν.
+  Woe to you all, hard of heart, who keep awake to devise evil. Fear surrounds you all, and there is no one who <u>stands by</u> you all.
+- **1 Henoch 103:15** καὶ οὐκ **ἀντελαμβάνοντο** ἡμῶν, οὐχ εὑρόντες κατὰ τῶν βιαζομένων καὶ κατεσθόντων ἡμᾶς, ἀλλὰ στερεοῦσιν αὐτοὺς ἐφ᾽ ἡμᾶς· ἀπέκτειναν ἡμᾶς καὶ εἰς ὀλίγους ἤγαγον. καὶ οὐχ ὑποδεικνύουσιν περὶ τῶν πεφονευμένων ἡμῶν, καὶ οὐκ ἀναμιμνήσκουσιν περὶ τῶν ἁμαρτωλῶν αὐτῶν τὰς ἁμαρτίας αὐτῶν.
+  And they did not <u>stand by</u> us, because they found nothing against those who treated us violently and devoured us. Instead, they strengthen them against us. They killed us and reduced us to a few. And they bring forward nothing about those of us who were murdered, and they do not call those sinners’ sins to remembrance.
 
 ## C. Deel hebben aan, genieten van
 EN: Partaking of, benefiting from

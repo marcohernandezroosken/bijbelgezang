@@ -2,7 +2,7 @@
 lemma: ἐκθλίβω
 soort: werkwoord
 kind: verb
-voorkomens: LXX 21 · deutero 1
+voorkomens: LXX 21 · deutero 1 · Henoch 1
 psalm 17: 39
 ---
 
@@ -63,6 +63,8 @@ Possible translations: oppress · hem in · afflict
   Lamed. The kings of the earth, even all that dwell in the world, believed not that an enemy and <u>oppressor</u> would enter through the gates of Jerusalem.
 - **Ezech 34:21** ἐπὶ ταῖς πλευραῖς καὶ τοῖς ὤμοις ὑμῶν διωθεῖσθε καὶ τοῖς κέρασιν ὑμῶν ἐκερατίζετε καὶ πᾶν τὸ ἐκλεῖπον **ἐξεθλίβετε**
   Ye did thrust with your sides and shoulders, and pushed with your horns, and ye <u>cruelly treated</u> all the sick.
+- **1 Henoch 100:7** οὐαὶ ὑμῖν οἱ ἄδικοι ὅταν **ἐκθλίβητε** τοὺς δικαίους ἐν ἡμέρᾳ ἀνάγκης στερεᾶς καὶ φυλάξητε αὐτοὺς ἐν πυρί, ὅτι κομιεῖσθε κατὰ τὰ ἔργα ὑμῶν.
+  Woe to you all, unrighteous ones, when you all <u>oppress</u> the righteous on a day of severe distress and guard them in fire, for you all will receive according to your works.
 
 ## C. Wegdringen, verdrijven, verpletteren
 EN: Thrusting away, driving out, crushing
