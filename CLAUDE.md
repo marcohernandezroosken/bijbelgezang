@@ -356,8 +356,10 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   `tools/rooster_test.js` -> docs/lezer/rooster-test/ en docs/en/bible/rooster-test/ (index.html, dag.html?n=), nergens gelinkt. Per dag:
   OT-lied, NT-lied, één lezing uit één boek (OT/NT om en om, zelfde volgorde als het jaarplan); per week (ma-zo) een
   psalm van de week (`WEEKPSALMEN`; Psalm 1 loopt t/m zondag 10 jan. 2027). Kaartje = de look van `tools/vandaag.js` vorm 1 met de
-  vakken Psalm van de week (bovenaan), Zingen, Lezen, zonder OT/NT erbij. 365 dagen vanaf 1 januari, geen psalmen in de lezingen, drie
+  vakken Psalm van de week (bovenaan), Zingen, Lezen, zonder OT/NT erbij. 365 dagen vanaf 1 januari, geen psalmen in de lezingen, vier
   varianten (`VARIANTEN`): rooster-test/ (OT 1x, NT 2x) en rooster-test-nt1/ (beide 1x), met het NT langzamer, en rooster-test-gelijk/ (beide 1x, gelijk tempo).
+  Vierde variant rooster-test-2jaar/ (Marco 26 dec.): beide 1x in twee jaar (730 dagen), gelijk tempo, met een vak "Lezen (optioneel)" =
+  hetzelfde rooster 365 dagen verder; samen is dat de Bijbel precies 1x per kalenderjaar.
   Welke variant live gaat in plaats van het jaarplan, kiest Marco nog.
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament
