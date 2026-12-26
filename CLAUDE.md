@@ -361,6 +361,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   Vierde variant rooster-test-2jaar/ (Marco 26 dec.): OT 1x en NT 2x in twee jaar (730 dagen), gelijk tempo, met een vak "Lezen (optioneel)" =
   hetzelfde rooster 365 dagen verder; samen is dat elk kalenderjaar OT 1x en NT 2x. In jaar 2 begint het NT halverwege (`NT_HELFT`), zodat beide lezingen nooit in hetzelfde NT-boek zitten. Het eerste jaar eindigt met 4 Koninkrijken (`HELFT`), zodat de
   optionele lezing bij Efeziërs begint; namen 1-4 Koninkrijken zonder haakjes (`NAMEN`); hoofdstukken uit hetzelfde boek op één rij ("Enoch 1–3, 5–6").
+  OT-canticles (Marco 26 dec.): in blokken na de vijf psalmboeken, LXX-telling 40, 71, 88, 105, 151 (`PSALMBOEKEN`), niet op de leesdag.
   Welke variant live gaat in plaats van het jaarplan, kiest Marco nog.
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament

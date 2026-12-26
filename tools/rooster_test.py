@@ -11,8 +11,9 @@
     tempo, met een optionele tweede lezing: hetzelfde rooster, maar een half plan (365 dagen) verder. Wie beide volgt, leest elk
     kalenderjaar het OT één keer en het NT twee keer. Het eerste jaar eindigt met 4 Koninkrijken (HELFT), zodat de optionele
     lezing bij het begin van een boek begint (Efeziërs). Het NT begint in het tweede jaar halverwege (NT_HELFT), anders zouden
-    beide lezingen tegelijk bij hetzelfde NT-boek zijn. De liederen zijn elk jaar gelijk, zodat een canticle bij de gewone of
-    de optionele lezing past;
+    beide lezingen tegelijk bij hetzelfde NT-boek zijn. De liederen zijn elk jaar gelijk;
+  - de OT-canticles worden gezongen aan het eind van elk van de vijf psalmboeken (Marco 26 dec.; PSALMBOEKEN), dus niet meer op
+    de dag dat hun hoofdstuk gelezen wordt; alle psalmen en OT-canticles komen twee keer per jaar langs.
 """
 import html
 import json
@@ -32,6 +33,18 @@ HELFT = "2-koningen"            # laatste boek van het eerste jaar in het rooste
 NT_HELFT = "efeziers"           # eerste NT-boek van het tweede jaar
 # vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
+# De vijf psalmboeken in de Septuaginta-telling: (laatste psalm, canticles erna). De eerste vier boeken eindigen met een
+# lofprijzing (40:14, 71:18-19, 88:53, 105:48); het vijfde loopt tot en met Psalm 151. De canticles staan in canonieke volgorde, met
+# bij elkaar horende stukken in één groep (indeling Claude, 26 dec.).
+PSALMBOEKEN = [
+    (40, ["cant-mouses-zee", "cant-mouses-1", "cant-mouses-2", "cant-anna", "cant-david", "cant-ioudith", "cant-tobit-1",
+          "cant-tobit-2", "cant-manasses"]),
+    (71, [f"cant-hooglied-{i}" for i in range(1, 7)]),
+    (88, ["cant-wijsheid", "cant-sirach", "cant-ionas", "cant-ambakoum"]),
+    (105, ["cant-wijngaard", "cant-esaias-12", "cant-esaias-26a", "cant-esaias-26b", "cant-ezekias", "cant-esaias-42",
+           "cant-ieremias-14"]),
+    (151, [f"cant-klaagliederen-{i}" for i in range(1, 6)] + ["cant-azarias", "cant-gezegend", "cant-drie-jongemannen"]),
+]
 # korte boeken die één leesblok vormen (achter elkaar in de volgorde van jaarplan.py)
 SAMEN_OT = [("richteren", "ruth"), ("obadja", "joel", "jona"), ("nahum", "sefanja", "habakuk"),
             ("klaagliederen", "baruch", "brief-van-jeremia"), ("susanna", "daniel", "bel"),
@@ -129,37 +142,35 @@ def lezingen(keer, nt_tempo, jaren):
     return uit
 
 
-def ot_liederen(lez):
-    """Per dag [['ps', ...], ...] of [['cant', slug]]: in elke ronde alle psalmen en alle OT-canticles.
-    Altijd één jaar; in een rooster van twee jaar telt de dag in het jaar waarop het hoofdstuk (gewoon of optioneel) valt."""
-    waar = {(s, str(c)): i % DAGEN for i, (_, dag) in enumerate(lez) for s, c, _ in dag}
+def ot_liederen():
+    """Per dag van het jaar [['ps', ...], ...] of [['cant', slug]]: in elke ronde (half jaar) alle psalmen op volgorde, met
+    de OT-canticles na het laatste lied van elk psalmboek (PSALMBOEKEN)."""
+    assert sorted(c for _, cs in PSALMBOEKEN for c in cs) == sorted(c[0] for c in cantica.OT)
     pw = {int(c): w for c, w in jp.woorden("lxx", "psalmen")}
+    eind = {p: cs for p, cs in PSALMBOEKEN}
     uit = []
-    for lo, hi in ((0, RONDE), (RONDE, DAGEN)):
-        cdag = {}
-        for slug, (boek, h) in jp.CANT_OT.items():
-            i = waar[(boek, str(h))]
-            if not lo <= i < hi:                    # de andere ronde: een half jaar eerder of later
-                i = i + RONDE if i < lo else min(i - RONDE, hi - 1)
-            while i in cdag:
-                i = i + 1 if i + 1 < hi else lo
-            cdag[i] = slug
-        units = [[u] for u in jp.psalmen()]
-        while len(units) > hi - lo - len(cdag):     # twee korte naburige psalmen op één dag
-            kand = [(sum(pw[x[0]] for x in units[k] + units[k + 1]), k) for k in range(len(units) - 1)
-                    if len(units[k]) == len(units[k + 1]) == 1 and units[k][0][1] is None and units[k + 1][0][1] is None]
+    for dagen in (RONDE, DAGEN - RONDE):
+        units = [[["ps", *u]] for u in jp.psalmen()]
+        while len(units) + len(cantica.OT) > dagen:                      # twee korte naburige psalmen op één dag, niet over een boekgrens heen
+            kand = [(pw[a[0][1]] + pw[b[0][1]], k) for k, (a, b) in enumerate(zip(units, units[1:]))
+                    if len(a) == len(b) == 1 and a[0][2] is None and b[0][2] is None and a[0][1] not in eind]
             k = min(kand)[1]
             units[k] += units.pop(k + 1)
-        ps = iter(units)
-        uit += [[["cant", cdag[i]]] if i in cdag else [["ps", *u] for u in next(ps)] for i in range(lo, hi)]
-        assert next(ps, None) is None
+        ronde = []
+        for i, u in enumerate(units):
+            ronde.append(u)
+            p = u[-1][1]
+            if p in eind and (i + 1 == len(units) or units[i + 1][0][1] != p):      # ook na het laatste deel van een psalm
+                ronde += [[["cant", c]] for c in eind[p]]
+        assert len(ronde) == dagen, len(ronde)
+        uit += ronde
     return uit
 
 
 def plan(variant):
     """-> 365 dagen per jaar: {'t': 'o'|'n', 'l': [[slug, h], ...], 'z': OT-lied, 'c': NT-lied}"""
     lez = lezingen(*VARIANTEN[variant])
-    lied = ot_liederen(lez)
+    lied = ot_liederen()
     return [{"t": t, "l": [[s, c] for s, c, _ in dag], "z": lied[i % DAGEN], "c": cantica.CYCLUS[i % len(cantica.CYCLUS)]}
             for i, (t, dag) in enumerate(lez)]
 
