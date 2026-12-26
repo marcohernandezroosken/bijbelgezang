@@ -8,7 +8,7 @@ transpose: G
     en in de weg van de zondaars niet gestaan heeft, † en op de zetel van de plagen niet gezeten heeft.
 
 [2] Maar Zijn behagen is in de wet van de Heer,
-    en aan Zijn wet wijdt Hij Zich dag en nacht toe,
+    en in Zijn wet oefent Hij Zich dag en nacht,
 
 [3] en Hij zal zijn als een boom, geplant aan de waterbeken,
     Die Zijn vrucht zal geven op Zijn tijd,

@@ -47,7 +47,7 @@ transpose: G
     zodat die niet heersen over Mij.
     Dan zal Ik onbevlekt zijn, en gereinigd van grote zonden,
 
-[15] [formule] en dan zullen de orakelen van Mijn mond en de toewijding van Mijn hart
+[15] [formule] en dan zullen de orakelen van Mijn mond en de oefening van Mijn hart
     voortdurend behaaglijk zijn voor Uw aangezicht,
     o Heer, Mijn Helper en Mijn Loskoper!
 

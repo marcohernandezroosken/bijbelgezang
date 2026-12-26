@@ -1,4 +1,4 @@
-# controle: a07c53b4d457866a
+# controle: 3aa965190b79b6e9
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -10,7 +10,7 @@ pointering:    palmer
 transpose:     G
 
 1. Waar/om hebben de |na|ti|ën |ge=briesd,
-   en hebben de volken zich toegewijd aan |ij|del|he=den?
+   en hebben de volken zich geoefend in |ij|del|he=den?
 
 2. De koningen van het land hebben |zich |op|ge|steld,
    en de oversten zijn bijeengekomen † tegen de Heer en tegen |Zijn |Ge|zalf=de:

@@ -1,5 +1,8 @@
 # Pointering: gids voor Bijbelgezang
 
+**Marco's voorkeuren** voor pointing, regelverdeling en adempauzes staan bij elkaar in het pointingmanifest in de projectmap
+(`/mnt/project-files/pointering/pointingmanifest.md`). Dat gaat voor op dit bestand; hier staat de technische uitwerking.
+
 Hoe een halfregel op een psalmtoon wordt gezet. De regels komen uit Palmer,
 *The Psalms & Canticles … pointed to the eight Gregorian Tones* (Wantage 1916), p. ix–xxiii
 en p. 276–278. Hieronder staan ze in onze eigen notatie en met Nederlandse voorbeelden.

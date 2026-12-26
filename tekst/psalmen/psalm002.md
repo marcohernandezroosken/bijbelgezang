@@ -5,7 +5,7 @@ pointering: palmer
 transpose: G
 
 [1] Waarom hebben de natiën gebriesd,
-    en hebben de volken zich toegewijd aan ijdelheden?
+    en hebben de volken zich geoefend in ijdelheden?
 
 [2] De koningen van het land hebben zich opgesteld,
     en de oversten zijn bijeengekomen † tegen de Heer en tegen Zijn Gezalfde:

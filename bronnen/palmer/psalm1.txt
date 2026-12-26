@@ -1,4 +1,4 @@
-# controle: 24ab4cea006aedde
+# controle: 18e9a6a34528a370
 # GEGENEREERD uit tekst/psalmen/psalm001.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm001.md, niet dit bestand
 label:         Psalm
 chapter:       1
@@ -13,7 +13,7 @@ transpose:     G
    en in de weg van de zondaars niet gestaan heeft, † en op de zetel van de plagen |niet |ge|ze|ten =heeft.
 
 2. Maar Zijn behagen is in de wet van |de |Heer,
-   en aan Zijn wet wijdt Hij Zich dag |en |nacht |toe,
+   en in Zijn wet oefent Hij Zich |dag |en |nacht,
 
 3. en Hij zal zijn als een boom, geplant aan de water|be|ken,
    Die Zijn vrucht zal geven |op |Zijn |tijd,

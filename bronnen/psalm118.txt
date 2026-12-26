@@ -1,4 +1,4 @@
-# controle: e23eacbd004e6912
+# controle: ff68efc44b7213f6
 # GEGENEREERD uit tekst/psalmen/psalm118.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm118.md, niet dit bestand
 label:         Psalm
 chapter:       118 (119)
@@ -55,7 +55,7 @@ transpose:     G
 15. Ik heb over Uw ge|bo|den |ge|spro=ken,
    en Ik heb Uw wegen |waar|ge|no=men.
 
-16. Aan Uw inzettingen heb Ik |Mij |toe|ge|wijd;
+16. In Uw inzettingen heb Ik |Mij |ge|oe|fend;
    Ik ben Uw woorden |niet |ver|ge=ten.
 ~ 3 Gimel
 
@@ -80,7 +80,7 @@ transpose:     G
 23. Ja, want oversten hebben gezeten en kwaad over |Mij |ge|spro|ken,
    maar Uw slaaf heeft een genoegen |in |Uw |wet.
 
-24. Ja, want Uw getuigenissen zijn |Mijn |toe|wij|ding,
+24. Ja, want Uw getuigenissen zijn |Mijn |oe|fe|ning,
    en Uw inzet|tin|gen |Mijn =raad.
 
 Op. 5:13 Aan Hem die op de troon zit |en |aan |het |Lam

@@ -52,7 +52,7 @@ transpose: G
 [15] Ik heb over Uw geboden gesproken,
     en Ik heb Uw wegen waargenomen.
 
-[16] Aan Uw inzettingen heb Ik Mij toegewijd;
+[16] In Uw inzettingen heb Ik Mij geoefend;
     Ik ben Uw woorden niet vergeten.
 ~ 3 Gimel
 
@@ -77,7 +77,7 @@ transpose: G
 [23] Ja, want oversten hebben gezeten en kwaad over Mij gesproken,
     maar Uw slaaf heeft een genoegen in Uw wet.
 
-[24] Ja, want Uw getuigenissen zijn Mijn toewijding,
+[24] Ja, want Uw getuigenissen zijn Mijn oefening,
     en Uw inzettingen Mijn raad.
 
 [doxologie]

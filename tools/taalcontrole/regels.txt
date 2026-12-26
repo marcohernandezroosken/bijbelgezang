@@ -17,6 +17,8 @@ mijd: \bopdat\b => zodat | 'zodat', niet 'opdat'
 mijd: \bHeere\b => Heer
 mijd: \b(ulieden|jullie|Jullie)\b => u allen
 kies: hoogten / hoogtes
+# μελετάω / μελέτη (Marco 26 dec. 2026)
+mijd: \b(toegewijd|toewijding\w*|toewijden)\b => zich oefenen in / oefening | μελετάω, μελέτη
 
 # --- namen (Griekse vorm)
 mijd: \bDavid\b => Dauid

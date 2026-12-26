@@ -1,4 +1,4 @@
-# controle: cd2afbd0991f53c9
+# controle: fd5948ea5071924b
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
@@ -50,7 +50,7 @@ transpose:     G
    zodat die niet heer|sen |o|ver =Mij.
    Dan zal Ik onbevlekt zijn, en gereinigd van |gro|te |zon|den,
 
-15. en dan zullen de orakelen van Mijn mond en de toewijding van |Mijn |hart
+15. en dan zullen de orakelen van Mijn mond en de oefening van |Mijn |hart
    voortdurend behaaglijk zijn |voor |Uw |aan|ge=zicht,
    o Heer, Mijn Helper en |Mijn |Los|ko=per!
 
