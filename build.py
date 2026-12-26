@@ -10,6 +10,7 @@ Usage:  python3 build.py            # alle extra psalmpoint-opties worden doorge
         python3 build.py --style numbers --size 12
 """
 import glob
+import hashlib
 import html as _html
 import os
 import re
@@ -214,7 +215,9 @@ def opname(stem, rel):
     d = os.path.join(OUT, os.path.dirname(rel), "opnamen")
     os.makedirs(d, exist_ok=True)
     shutil.copyfile(mp3, os.path.join(d, stem + ".mp3"))
-    return tijden, f"opnamen/{stem}.mp3"
+    with open(mp3, "rb") as f:                       # ?v=: een vervangen opname komt niet uit de browsercache
+        v = hashlib.sha256(f.read()).hexdigest()[:8]
+    return tijden, f"opnamen/{stem}.mp3?v={v}"
 
 
 def build():
