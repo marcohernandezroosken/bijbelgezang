@@ -236,6 +236,8 @@ def main(args):
     units = []
     if os.path.isdir(tb_.TEKST):
         for root, _, names in os.walk(tb_.TEKST):
+            if os.path.basename(root) == "vertaalnoten":      # geen Bijbeltekst, zie lezer.vertaalnoten
+                continue
             for n in sorted(names):
                 if not n.endswith(".md") or n == "LEESMIJ.md":
                     continue

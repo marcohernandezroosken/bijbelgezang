@@ -275,6 +275,8 @@
     document.addEventListener('click', function (ev) {
       var fn = ev.target.closest('.par .fn');
       if (fn && fn.nextElementSibling) fn.nextElementSibling.hidden = !fn.nextElementSibling.hidden;
+      var vn = ev.target.closest('.par .vnb');        // vertaalnoot (tekst/vertaalnoten/)
+      if (vn) { var open = vn.nextElementSibling.hidden; vn.nextElementSibling.hidden = !open; vn.setAttribute('aria-expanded', String(open)); }
     });
     var det = document.querySelector('.lzbar .instel');
     if (det) {

@@ -228,6 +228,8 @@ def song(u, body):
 def read_all():
     units = []
     for root, _, names in os.walk(TEKST):
+        if os.path.basename(root) == "vertaalnoten":      # geen Bijbeltekst, zie lezer.vertaalnoten
+            continue
         for n in sorted(names):
             if n.endswith(".md") and n != "LEESMIJ.md":
                 units += read(os.path.join(root, n))

@@ -47,6 +47,22 @@ Gegroet!
 | voetnoot | `[^Of *tevergeefs*]` |
 | verwijzing | `[@Gen. 1:16; Ps. 135:7]` |
 
+## Vertaalnoten
+
+Een vertaalnoot is geen voetnoot, maar de verdediging van een vertaalkeuze. Vertaalnoten staan apart, per boek, in
+`tekst/vertaalnoten/<boek>.md` (dezelfde bestandsnaam als het boek). Op de site staat achter het vers een klein grijs
+rondje dat de noot opent; in de PDF staan ze niet.
+
+```
+# Jakobos
+
+## 4:3 | uit te geven
+
+“Opeten in uw genoegens” is hier ook mogelijk. ...
+```
+
+`4:3` = hoofdstuk en vers; achter `|` (mag weg) de woorden waar de noot over gaat. Lege regel = nieuwe alinea, `*cursief*`.
+
 ## Psalm
 
 ```

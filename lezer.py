@@ -216,6 +216,14 @@ CSS = """
 .par .c[hidden]{display:none!important}
 .par .fn{color:var(--accent);cursor:pointer;font-size:.7em;padding:0 .15em}
 .par .fnt{font-size:.85em;color:var(--mute);font-style:italic}
+/* vertaalnoot (Marco 27 dec.): rustig grijs rondje achter het vers, opent de verdediging van een vertaalkeuze */
+.par .vnb{appearance:none;border:0;background:none;padding:.35em .4em;margin:-.35em 0 -.35em .05em;cursor:pointer;font-size:.8em;line-height:1;vertical-align:.12em}
+.par .vnb::before{content:"";display:block;width:.42em;height:.42em;border:1.5px solid var(--mute);border-radius:50%;opacity:.75}
+.par .vnb:hover::before,.par .vnb[aria-expanded=true]::before{border-color:var(--accent);background:var(--accent);opacity:1}
+.par .vnt{display:block;margin:.5em 0 .9em;padding:.1em 0 .1em .9em;border-left:2px solid var(--line);color:var(--mute);font-size:.85em;line-height:1.5}
+.par .vnt[hidden]{display:none}
+.par .vnt b{display:block;font-weight:600}
+.par .vnt span{display:block;margin:.3em 0 0}
 .par .zing{display:block;font-size:.85em;margin:.2em 0}
 .par .zing a{color:var(--accent)}
 .par .c.lit{background:rgba(var(--accent-rgb),.11);border-radius:5px;box-shadow:0 0 0 .2em rgba(var(--accent-rgb),.11)}
@@ -373,6 +381,26 @@ def nederlands(odes=None):
     return out
 
 
+def vertaalnoten():
+    """tekst/vertaalnoten/<slug>.md (Marco 27 dec. 2026) -> {(slug, hoofdstuk): {vers: html}}. Geen voetnoot maar een
+    verdediging van een keuze: '## 4:3 | woorden uit het vers', daaronder de tekst (lege regel = alinea, *cursief*)."""
+    uit = {}
+    for f in sorted(glob.glob(os.path.join(HERE, 'tekst', 'vertaalnoten', '*.md'))):
+        slug = os.path.basename(f)[:-3]
+        for stuk in re.split(r'^##\s+', open(f, encoding='utf-8').read(), flags=re.M)[1:]:
+            kop, _, tekst = stuk.partition('\n')
+            m = re.fullmatch(r'(\d+):(\d+)\s*(?:\|\s*(.*?))?\s*', kop)
+            if not m or not tekst.strip():
+                raise SystemExit(f"{os.path.relpath(f, HERE)}: een vertaalnoot is '## 4:3 | woorden' met tekst eronder (nu: '## {kop}')")
+            over = f' bij “{html.escape(m.group(3), quote=False)}”' if m.group(3) else ''
+            alineas = [bijbel.inline(' '.join(a.split()), []) for a in re.split(r'\n\s*\n', tekst.strip())]
+            verzen = uit.setdefault((slug, int(m.group(1))), {})
+            verzen[m.group(2)] = verzen.get(m.group(2), '') + (
+                f'<button type="button" class="vnb" aria-expanded="false" title="Vertaalnoot" aria-label="Vertaalnoot{over}"></button>'
+                f'<span class="vnt" hidden><b>Vertaalnoot{over}</b>' + ''.join(f'<span>{a}</span>' for a in alineas) + '</span>')
+    return uit
+
+
 def inline_nl(t):
     """Opmaak van de eigen vertaling (bijbel.inline), met voetnoten als klikbaar sterretje."""
     notes = []
@@ -433,6 +461,11 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
         open(os.path.join(out_dir, 'vandaag.js'), 'w', encoding='utf-8').write(
             open(os.path.join(HERE, 'tools', 'vandaag.js'), encoding='utf-8').read())
     nl = nederlands(odes)
+    noten = vertaalnoten()
+    for (s, h), vs in noten.items():
+        for v in vs:
+            if v not in nl.get((s, h), {'v': {}})['v']:
+                raise SystemExit(f'tekst/vertaalnoten/{s}.md: {h}:{v} heeft (nog) geen vertaling')
     # Marco 19 dec.: geen voorleesfunctie meer op de site (hij gebruikt een app zoals ElevenReader)
     audio, stem = {k: set() for k in KOL}, {k: '' for k in KOL}
     boeken = []           # (deel, naam, slug, griekse titel, [hoofdstukken], chs, engelse titel, engelse chs)
@@ -485,7 +518,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             if v in gr:
                 cel_g = html.escape(' '.join(gr[v].split()))
             cel_e = (inline_nl(en[v]) if slug in OPMAAK_EN else html.escape(en[v])) if v in en else ''
-            cel_n = nlv.get(v, '')
+            cel_n = nlv.get(v, '') + (noten.get((slug, int(c)), {}).get(v, '') if nlh else '')
             vn = '' if v == '0' else f'<span class="vn">{html.escape(v)}</span>'
             cel = lambda k, t, lang: (f'<div class="c {k}{"" if t else " leeg"}" lang="{lang}">{t}</div>')
             # alinea's (Marco 19 dec.): pg = Grieks/Engels (Brenton, Nestle 1904), pn = de eigen vertaling; lezer.js zet

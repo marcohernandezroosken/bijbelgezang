@@ -372,6 +372,10 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   overgezet; NIET de codes van CCAT (mogen niet vrij worden verspreid). Verandert een Griekse tekst: eerst concordantie_lemmas.py, dan parse_bron.py.
 - Boeknamen die persoonsnamen zijn: Griekse transliteratie (`NAAM` in lezer.py: Joudith, Tobit, Job, Esajas, ...).
 
+- **Vertaalnoten** (Marco 27 dec.: "niet een voetnoot maar een verdediging", apart opgeslagen, subtiel benaderbaar): `tekst/vertaalnoten/<slug>.md`
+  (`## 4:3 | woorden`, notatie in tekst/LEESMIJ.md) -> `vertaalnoten()` in lezer.py: grijs rondje (`.vnb`) achter het vers dat de noot (`.vnt`)
+  opent; niet in de PDF of de eenvoudige dagweergave. Tekst van Marco zelf: alleen spelling en grammatica verbeteren.
+
 ## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026)
 - `tools/jaarplan.py` = het plan (Marco's chronologische volgorde, met de aanpassingen uit het Claude-document "Jaarplan lezen en
   zingen (voorstel)"): OT (LXX, orthodoxe canon zonder 4 Makk, met Enoch vooraan) 1x, NT 2x (dag 1–183, 184–365), hele hoofdstukken

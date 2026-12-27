@@ -89,6 +89,8 @@ def lees(pad):
 def bestanden():
     paden = []
     for d, _, fs in os.walk(TEKST):
+        if os.path.basename(d) == "vertaalnoten":         # toelichting, geen vertaling
+            continue
         for f in fs:
             if f.endswith(".md") and f != "LEESMIJ.md":
                 paden.append(os.path.join(d, f))
