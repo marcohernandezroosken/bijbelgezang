@@ -20,6 +20,9 @@ kies: hoogten / hoogtes
 # μελετάω / μελέτη (Marco 26 dec. 2026)
 mijd: \b(toegewijd|toewijding\w*|toewijden)\b => zich oefenen in / oefening | μελετάω, μελέτη
 
+# μάχη = strijd (fysiek) of conflict (verbaal, persoonlijk); πόλεμος = oorlog (campagne) of strijd (een enkel gewapend conflict)
+# (Marco 27 dec. 2026). Hangt van de context af, daarom geen automatische controle; zie VERTAALMANIFEST.md § 4.
+
 # --- namen (Griekse vorm)
 mijd: \bDavid\b => Dauid
 mijd: \bSaül\b => Saoul

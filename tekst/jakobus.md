@@ -50,4 +50,4 @@ bron: jacobus.tex
 ## 4
 bron: jacobus.tex
 
-[1] Waar komen oorlogen vandaan, en waar komen gevechten vandaan onder u? Komen zij niet hiervandaan: uw genoegens die oorlog voeren in uw lichaamsdelen?
+[1] Waar komen oorlogen vandaan, en waar komen conflicten vandaan onder u? Komen zij niet hiervandaan: uw genoegens die oorlog voeren in uw lichaamsdelen?

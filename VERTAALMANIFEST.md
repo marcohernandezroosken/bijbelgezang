@@ -1,6 +1,6 @@
 ---
 titel: Vertaalmanifest — Septuaginta Bijbel (vertaling Marco Hernandez Roosken)
-stand: 26 december 2026
+stand: 27 december 2026
 doel: uitgangspunt voor iedere (AI-)medewerker die aan deze vertaling of aan de site werkt
 ---
 
@@ -174,6 +174,7 @@ tenzij in § 5 anders staat.
 | ῥύομαι | verlossen | | Ps 6:5; 7:2; 33:18, 20; Lk 1:74 |
 | σῴζω | redden (σωτήρ = Redder) | | Ps 3:8; 7:2; 33:7; Lk 1:47 |
 | μακάριος / μακαρίζω | gelukzalig / gelukzalig noemen | niet *zalig* | Ps 1:1; 2:12; 39:5; Jak 1:12, 25; Mt 5; Lk 1:48 |
+| μάχη | strijd (in gevecht, bij fysieke strijd) / conflict (bij verbale of persoonlijke onenigheid) | ≠ πόλεμος (Marco 27 dec.) | Jak 4:1 (conflicten) |
 | μελετάω / μελέτη | zich oefenen in / oefening | niet *zich toewijden*, *toewijding*, *zich toeleggen op*, *beoefening*, *peinzen*, *gedachten* (Marco 26 dec.) | Ps 1:2; 2:1; 18:15; 118:16, 24 |
 | ὁδηγέω | gidsen | *leiden/uitleiden* = ἐξάγω | Ps 5:9; 24:5, 9 |
 | παιδεία | tucht | niet *onderwijs* | Ps 2:12; Spr 1:2, 7 |
@@ -184,6 +185,7 @@ tenzij in § 5 anders staat.
 | ψυχή | ziel | | Ps 3:3; 6:4 e.v. |
 | πόνος | zwoegen | ≠ κόπος | Ps 7:15, 17; 9:28, 35; 104:36 |
 | κόπος | moeite | | Ps 9:28; 24:18 |
+| πόλεμος | oorlog (de hele campagne) / strijd (een enkel gewapend conflict) | kan metaforisch gebruikt worden, maar is sterk militair; ≠ μάχη (Marco 27 dec.) | Jak 4:1 (oorlogen); Ps 17:35 (strijden), 40 (strijd) |
 | πραΰς | zachtmoedig | | Ps 24:9; 33:3; Mt 5:5 |
 | πυρόω | met vuur beproeven | (zie § 5) | Ps 11:7; 16:3; 17:31; 104:19 |
 | σαλεύω | wankelen | niet *bewogen worden* | Ps 9:27; 12:5; 14:5; 15:8 |
