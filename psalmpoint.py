@@ -2378,25 +2378,25 @@ TAAL_CSS = """
 
 # --- Donkere modus (Marco 8 dec.) -------------------------------------------------------------
 # Keuze in localStorage 'bg_thema': 'licht' | 'donker' | 'auto' (standaard). Automatisch = donker
-# vanaf een uur voor zonsondergang tot zonsopkomst, berekend voor Nederland (Utrecht); buiten de
+# van zonsondergang tot zonsopkomst (Marco 27 dec.; was een uur eerder), berekend voor Nederland (Utrecht); buiten de
 # tijdzone Amsterdam/Brussel een ruwe schatting uit de tijdzone (geen locatievraag). Het script
 # staat in <head> zodat de pagina meteen in de goede kleuren verschijnt, en kijkt elke minuut opnieuw.
 # <html data-theme="dark|light"> = wat er nu getoond wordt, data-thema = de keuze.
 THEMA_HEAD = """<script>(function(){var d=document.documentElement,R=Math.PI/180;
 function sun(lat,lon){var n0=new Date(),t=new Date(n0.getFullYear(),n0.getMonth(),n0.getDate(),12).getTime(),
-J=t/864e5+2440587.5,n=Math.round(J-2451545.0009+lon/360),Js=2451545.0009-lon/360+n,
-M=(357.5291+0.98560028*(Js-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
-L=(M+C+282.9372)%360,Jt=Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),
-sd=Math.sin(L*R)*Math.sin(23.4397*R),cd=Math.cos(Math.asin(sd)),
-cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*cd);
-if(cw>1)return{pool:1};if(cw<-1)return{pool:0};var w=Math.acos(cw)/R/360;
-return{op:(Jt-w-2440587.5)*864e5,onder:(Jt+w-2440587.5)*864e5};}
+J=t/864e5+2440587.5,n=Math.round(J-2451545+lon/360),Js=2451545-lon/360+n;
+function stand(j){var M=(357.5291+0.98560028*(j-2451545))%360,C=1.9148*Math.sin(M*R)+0.02*Math.sin(2*M*R)+0.0003*Math.sin(3*M*R),
+L=(M+C+282.9372)%360,sd=Math.sin(L*R)*Math.sin(23.4397*R),cw=(Math.sin(-0.833*R)-Math.sin(lat*R)*sd)/(Math.cos(lat*R)*Math.cos(Math.asin(sd)));
+return{t:Js+0.0053*Math.sin(M*R)-0.0069*Math.sin(2*L*R),cw:cw,w:Math.acos(Math.max(-1,Math.min(1,cw)))/R/360};}
+var m=stand(Js);if(m.cw>1)return{pool:1};if(m.cw<-1)return{pool:0};
+var o=stand(m.t-m.w),z=stand(m.t+m.w);
+return{op:(o.t-o.w-2440587.5)*864e5,onder:(z.t+z.w-2440587.5)*864e5};}
 function plek(){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(e){}
 if(!tz||/^Europe\\/(Amsterdam|Brussels)$/.test(tz))return[52.09,5.12];
-var y=new Date().getFullYear(),o=-Math.min(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
+var y=new Date().getFullYear(),o=-Math.max(new Date(y,0,1).getTimezoneOffset(),new Date(y,6,1).getTimezoneOffset());
 return[48,o/4];}
 function donker(){var p=plek(),s=sun(p[0],p[1]),nu=Date.now();if(s.pool!==undefined)return s.pool===1;
-return nu>=s.onder-36e5||nu<s.op;}
+return nu>=s.onder||nu<s.op;}
 function keuze(){try{var m=localStorage.getItem("bg_thema");if(m==="licht"||m==="donker")return m;}catch(e){}return"auto";}
 function pas(){var m=keuze(),dk=m==="donker"||(m==="auto"&&donker());
 d.setAttribute("data-thema",m);d.setAttribute("data-theme",dk?"dark":"light");}
@@ -2413,7 +2413,7 @@ THEMA_HEAD = THEMA_HEAD + DEV_HEAD
 THEMA_KNOP = ('<p class="thema"><span class="seg" role="group" aria-label="Weergave">'
               '<button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button>'
               '<button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>'
-              '<button type="button" data-m="auto" title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst" '
+              '<button type="button" data-m="auto" title="Automatisch: donker van zonsondergang tot zonsopkomst" '
               'aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p>'
               '<script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;'
               'document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");'
@@ -2453,8 +2453,8 @@ THEMA_CSS = THEMA_CSS + TAAL_CSS + """
 THEMA_KNOP_EN = (THEMA_KNOP.replace('aria-label="Weergave"', 'aria-label="Display"')
                  .replace('title="Licht" aria-label="Licht"', 'title="Light" aria-label="Light"')
                  .replace('title="Donker" aria-label="Donker"', 'title="Dark" aria-label="Dark"')
-                 .replace('title="Automatisch: donker vanaf een uur voor zonsondergang tot zonsopkomst"',
-                          'title="Automatic: dark from an hour before sunset until sunrise"')
+                 .replace('title="Automatisch: donker van zonsondergang tot zonsopkomst"',
+                          'title="Automatic: dark from sunset until sunrise"')
                  .replace('aria-label="Automatisch"', 'aria-label="Automatic"'))
 
 
