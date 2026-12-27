@@ -378,10 +378,16 @@ hooguit twee lettergrepen. Een Engels psalmvers dat te kort is voor mediatie én
 buiging aan het vers erna verbonden (`te_kort` in tools/brenton_psalmen.py): `My soul, praise the Lord. †` (Ps 145:1), ook
 Ps 65:1. Regelverdeling met de hand voor de Engelse psalmen: `INDELING` in hetzelfde bestand.
 
-**Eén noot erbij (Marco 26 dec.), formules van meer dan twee noten:** één lettergreep eerder beginnen om op een klemtoon te
+**Eén noot erbij (Marco 26 dec.; herzien 27 dec., zie hieronder), formules van meer dan twee noten:** één lettergreep eerder beginnen om op een klemtoon te
 vallen gaat voor als die klemtoon in een woord van meer lettergrepen ligt (`KOST_ERBIJ_LANG_WOORD` 0,3: `Zich|zelf |heeft |ver|ne=derd`),
 maar niet van het ene eenlettergrepige woord naar het andere (`KOST_ERBIJ_KORT_WOORD` 1,6: `Neig Uw oor |tot |Mijn |ge|bed`;
 dat vervangt het voorbeeld `|oor tot Mijn gebed` hierboven). Korte formules ongewijzigd.
+
+**Eén noot erbij, herzien (Marco 27 dec.), formules van meer dan twee noten:** de beperking van 26 dec. tot langere woorden is
+vervallen. Eén lettergreep eerder beginnen om op een klemtoon te vallen kost nu altijd 0,3 (`KOST_ERBIJ_KLEMTOON`), dus minder dan
+een zwak woord onder de eerste noot (0,5 of 1,5): `Neig Uw |oor |tot |Mijn |ge=bed`, `in de |wet |van |de =Heer`. Past de formule
+al precies op een klemtoon (0), dan verschuift zij niet; beginnen vóór een leesteken kost nog steeds 1,5 extra. Mediatie en slot,
+Nederlands en Engels.
 
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede

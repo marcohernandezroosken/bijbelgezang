@@ -1,12 +1,12 @@
 ---
 titel: Pointingmanifest — Bijbelgezang
-stand: 26 december 2026
+stand: 27 december 2026
 doel: uw regels voor pointing, regelverdeling en adempauzes; uitgangspunt bij elke vraag om de pointing na te lopen of te verbeteren
 ---
 
 # Pointingmanifest
 
-Dit document bundelt wat Marco van 5 t/m 26 december 2026 over de pointing heeft gezegd. Lees het helemaal
+Dit document bundelt wat Marco van 5 t/m 27 december 2026 over de pointing heeft gezegd. Lees het helemaal
 voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 
 - **Rangorde bij verschil:** een nieuw bericht van Marco, dan dit manifest, dan `POINTERING.md` in de repository
@@ -21,8 +21,8 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 1. Elke halfregel begint met de **reciteernoot**. Overslaan mag alleen als het echt niet anders kan.
 2. Bij formules van **meer dan twee noten**: liever één of twee noten erbij dan een noot weg. **Twee noten weg
    is in principe geen optie.**
-   Eén noot erbij om op de klemtoon van een belangrijk woord te beginnen is alleen de moeite waard als dat woord
-   langer is dan één lettergreep.
+   Eén noot erbij heeft de **voorkeur** als de formule daardoor op een belangrijkere klemtoon begint, ook als dat
+   woord maar één lettergreep heeft.
 3. Bij **korte formules** (één of twee noten) mag er juist vaker één noot weg, zodat de eerste noot op de laatste
    klemtoon valt.
 4. Een psalmvers heeft **twee regels**, tenzij het vers zelf vier parallellen heeft. Nooit een half couplet.
@@ -38,8 +38,8 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 | Formules van meer dan twee noten: liever +2 dan −1. | `in de \|weg van de vrede` | 18 dec. |
 | −2 is in principe geen optie; alleen als niets anders bij een klemtoon past. | | 19 dec. |
 | De eerste noot mag bij lange formules op een onbelangrijk woord vallen, als dat −1 of +2 voorkomt. | `zegen \|en de eer`, `\|te gedenken` | 18 dec. |
-| Bij lange formules liever +1 om op de klemtoon van een belangrijk woord te beginnen, maar **alleen als dat woord meer dan één lettergreep heeft**. | `Zich\|zelf heeft vernederd`, `ge\|leerd zal hebben` | 26 dec. |
-| Zijn beide woorden eenlettergrepig, dan niet verschuiven: de formule begint waar zij precies past. | `Neig Uw oor \|tot Mijn gebed`, niet `\|oor tot Mijn gebed` | 26 dec. |
+| Bij lange formules liever +1 als de formule daardoor op een belangrijkere klemtoon begint, **ook bij een woord van één lettergreep**. | `Neig Uw \|oor tot Mijn gebed`, `Zich\|zelf heeft vernederd` | 27 dec. |
+| Past de formule al precies op een klemtoon, dan niet verschuiven; ook niet als zij daardoor vóór een leesteken zou beginnen (uitwerking). | | 27 dec. |
 | Korte formules (G… A G, G… F G): de eerste noot meestal op de laatste klemtoon van de zin, als die belangrijker is dan het woord ervoor. | `o \|Heer`, `Mijn \|God` | 18 dec. |
 | De formule begint niet een heel woord te vroeg als zij later kan beginnen. | `it shall \|va\|nish \|a\|way` | 19 dec. |
 | Nooit op een onbeklemtoonde lettergreep van een inhoudswoord, zoals een voorvoegsel of achtervoegsel (uitwerking). | `ge\|ven`: fout, `\|ge\|ven`: goed | 13 dec. |
@@ -107,5 +107,6 @@ De regel volgens het algoritme is `zo |niet!`; haal de `|` in tekst/psalmen/psal
 
 - Eén noot weg vóór twee noten erbij (13 dec.): omgekeerd sinds 18 dec. voor lange formules.
 - Een lidwoord of voorzetsel onder de eerste noot vrijwel nooit (15 dec.): bij lange formules versoepeld op 18 dec.
-- +1 om op een belangrijk eenlettergrepig woord te beginnen (`|oor tot Mijn gebed`, 18 dec.): vervallen op 26 dec.
+- +1 alleen bij woorden van meer dan één lettergreep (`oor |tot Mijn gebed`, 26 dec.): vervallen op 27 dec.; +1 geldt weer
+  voor elke belangrijkere klemtoon, en sterker dan op 18 dec.
 - Accent op elke stijgende noot (`-nk`, 10 dec.): alleen nog een proef in de devmodus.
