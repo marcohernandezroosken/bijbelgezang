@@ -1,4 +1,4 @@
-# controle: a04544563b42a268
+# controle: ad3e6849f8e24001
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
@@ -17,11 +17,10 @@ transpose:     G
 
 3. Want allen die op U wachten †
    zullen ook beslist niet beschaamd |wor|den;
-   laat hen beschaamd worden, †
-   allen die wetteloosheid bedrijven zonder |oor|zaak.
+   laat hen allen beschaamd worden, die wetteloosheid bedrijven zonder |oor|zaak.
 
 4. O Heer, maak Mij Uw wegen be|kend,
-   en leer Mij Uw |pa|den.
+   en leer |Mij |Uw |pa=den.
 
 5. Gids Mij in Uw waarheid, en leer Mij,
    want U bent God, Mijn |Red|der,
