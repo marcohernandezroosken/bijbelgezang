@@ -14,7 +14,7 @@ NT = [
     ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
     ("cant-romeinen-11", "Ode van Paulos", "Ode of Paulos", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
-    ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
+    ("cant-timotheos", "Het Mysterie van de Godvrucht", "The Mystery of Godliness",   # Marco 27 dec. (1 Tim. 3:16); was "De getrouwe woorden"
      # Marco 27 dec.: 1 Tim. 1:15 en 6:15-16 eruit
      # Marco 27 dec. (avond): Titos 3:3-8 er weer uit (stond er sinds 24 dec. bij; de regels voor titus hieronder in
      # WEGLATEN, INDELING, VERTELLING en RUBRIEK_KORT zijn nu ongebruikt)
