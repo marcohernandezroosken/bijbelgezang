@@ -31,11 +31,11 @@ transpose: G
 [10] Gelukzalig zijn zij die vervolgd worden omwille van de rechtvaardigheid,
     want van hen is het koninkrijk van de hemelen.
 
-[11] Gelukzalig zijn u allen, wanneer zij u allen verwijten en vervolgen
-    en allerlei kwaad tegen u allen spreken omwille van Mij.
+[11] Gelukzalig zijn ulieden, wanneer zij ulieden verwijten en vervolgen
+    en allerlei kwaad tegen ulieden spreken omwille van Mij.
 
 [12] Verblijd u en verheug u,
-    want zo hebben zij ook de profeten vervolgd † die er voor u allen waren.
+    want zo hebben zij ook de profeten vervolgd † die er voor ulieden waren.
 
 [doxologie]
 

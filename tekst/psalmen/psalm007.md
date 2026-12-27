@@ -39,7 +39,7 @@ transpose: G
 [12] De Heer is een rechtvaardige, sterke en geduldige Rechter,
     Die niet elke dag toorn bezoekt.
 
-[13] Als u allen niet terugkeren, zal Hij Zijn zwaard doen glimmen;
+[13] Als ulieden niet terugkeren, zal Hij Zijn zwaard doen glimmen;
     Hij heeft Zijn boog gespannen en hem voorbereid,
 
 [14] en heeft daarin de middelen van de dood voorbereid;

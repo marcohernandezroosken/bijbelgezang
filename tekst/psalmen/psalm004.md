@@ -8,8 +8,8 @@ transpose: G
 [2] Toen Ik Hem aanriep, luisterde de God van Mijn rechtvaardigheid naar Mij.
     In verdrukking heeft U Mij verbreed; † ontferm U over Mij en luister naar Mijn gebed.
 
-[3] O zonen van de mensen, hoe lang zullen u allen traag van hart zijn?
-    Waarom hebben u allen de ijdelheid lief, † en zoeken u allen de leugen?
+[3] O zonen van de mensen, hoe lang zullen ulieden traag van hart zijn?
+    Waarom hebben ulieden de ijdelheid lief, † en zoeken ulieden de leugen?
 ~ Diapsalma
 
 [4] Weet ook, dat de Heer Zijn Vrome wonderlijk gemaakt heeft;

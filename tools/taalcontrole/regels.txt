@@ -15,7 +15,7 @@
 # --- algemeen
 mijd: \bopdat\b => zodat | 'zodat', niet 'opdat'
 mijd: \bHeere\b => Heer
-mijd: \b(ulieden|jullie|Jullie)\b => u allen
+mijd: \b([Uu] allen|[Jj]ullie)\b => ulieden | tenzij het Grieks πάντες ὑμεῖς heeft (Enoch 5:6, 100:9)
 kies: hoogten / hoogtes
 # μελετάω / μελέτη (Marco 26 dec. 2026)
 mijd: \b(toegewijd|toewijding\w*|toewijden)\b => zich oefenen in / oefening | μελετάω, μελέτη

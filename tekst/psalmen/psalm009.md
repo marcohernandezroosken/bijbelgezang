@@ -118,7 +118,7 @@ transpose: G
     Zijn zonde zal gewroken worden, † en hij zal daarom nooit meer gevonden worden.
 
 [37] De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid van de eeuwigheid;
-    U allen zullen vergaan van Zijn land, o natiën!
+    Ulieden zullen vergaan van Zijn land, o natiën!
 
 [38] De Heer heeft geluisterd naar de begeerte van de poveren;
     Zijn oor was geneigd tot de bereidheid van hun harten,

@@ -24,7 +24,7 @@ transpose: G
 
 [7] want Hij is onze God en wij zijn het volk van Zijn weide,
     en de schapen van Zijn hand.
-    Vandaag, indien u allen Zijn stem horen: luister.
+    Vandaag, indien ulieden Zijn stem horen: luister.
 
 [8] Verhard uw harten niet zoals in de opstand,
     op de dag van de beproeving,

@@ -67,8 +67,9 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 
 ### Aanspreekvormen
 - God en mensen worden met **u / U** aangesproken (“U heeft geloof”).
-- Tweede persoon meervoud = **u allen** (nooit *jullie* of *ulieden*). Werkwoord in het meervoud:
-  “wanneer u allen in beproevingen terechtkomen”.
+- Tweede persoon meervoud = **ulieden** (Marco 27 dec.; was *u allen*; nooit *jullie*), als onderwerp en als
+  voorwerp, ook na een voorzetsel. Werkwoord in het meervoud: “wanneer ulieden in beproevingen terechtkomen”.
+  Het bezittelijk voornaamwoord blijft **uw**. *U allen* alleen waar het Grieks zelf πάντες ὑμεῖς (πᾶσιν ὑμῖν enz.) heeft.
 - κύριος = **Heer** (nooit *Heere*); aanroep “o Heer”.
 
 ### Namen
@@ -120,7 +121,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 - Vaste stijlkeuzes (ook in de automatische taalcontrole):
   - **zodat**, niet *opdat*;
   - **Heer**, niet *Heere*;
-  - **u allen**, niet *jullie/ulieden*;
+  - **ulieden**, niet *jullie/u allen*;
   - **hoogten**, niet *hoogtes*;
   - **Die/die**: hoofdletter als het naar God of de Gezalfde verwijst.
 

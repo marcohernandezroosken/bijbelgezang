@@ -6,7 +6,7 @@ transpose: G
 > Ten einde toe; een psalm van Dauid.
 
 [1] Op de Heer heb Ik Mijn vertrouwen gesteld,
-    hoe zullen u allen tot Mijn ziel zeggen: † “Vlucht naar de bergen als een musje”?
+    hoe zullen ulieden tot Mijn ziel zeggen: † “Vlucht naar de bergen als een musje”?
 
 [2] Want zie, de zondaars hebben de boog gespannen;
     zij hebben pijlen in de koker geplaatst, † om de oprechten van hart neer te schieten in de maanloze nacht.

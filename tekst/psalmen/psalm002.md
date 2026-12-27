@@ -39,7 +39,7 @@ transpose: G
     en verheug u met beving.
 
 [12] Grijp de tucht aan, zodat de Heer niet toornig wordt,
-    en u allen vergaan van de rechtvaardige weg, † wanneer Zijn woede weldra ontbrandt.
+    en ulieden vergaan van de rechtvaardige weg, † wanneer Zijn woede weldra ontbrandt.
     Gelukzalig zijn allen,
     die hun vertrouwen op Hem gesteld hebben!
 

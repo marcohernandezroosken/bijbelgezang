@@ -15,7 +15,7 @@
 ## 2
 
 [1] Let op alle werken in de hemel: hoe zij hun wegen niet hebben veranderd. Let op de lichten in de hemel: hoe alles opkomt en ondergaat, elk op de vastgestelde tijd op zijn plaats gesteld. Op hun feesttijden verschijnen ze en ze overtreden hun eigen orde niet.
-[2] Zie het land en denk na over de werken die daarop gebeuren, van het begin tot de voleinding: hoe vergankelijk ze zijn, hoe ze niet veranderen, niets van wat op het land is, maar hoe alle werken van God zich aan u allen vertonen.
+[2] Zie het land en denk na over de werken die daarop gebeuren, van het begin tot de voleinding: hoe vergankelijk ze zijn, hoe ze niet veranderen, niets van wat op het land is, maar hoe alle werken van God zich aan ulieden vertonen.
 [3] Zie de zomer en de winter […].
 
 ## 3
@@ -27,10 +27,10 @@
 [1] Hoe de bladeren eraan groen zijn en de bomen bedekken, en al hun vrucht tot eer en glorie is. Denk na en leer al Zijn werken kennen, en begrijp dat een levende God ze zo heeft gemaakt en dat Hij leeft in alle eeuwen.
 [2] Al Zijn werken die Hij heeft gemaakt, gebeuren van jaar tot jaar allemaal zo, tot in de eeuwen. De werken volbrengen alles voor Hem en veranderen hun werken niet, maar alles gebeurt als op bevel.
 [3] Zie hoe ook de zee en de rivieren *hun werken* volbrengen en ze niet veranderen in afwijking van Zijn woorden.
-[4] Maar u allen hebben niet volgehouden en niet naar Zijn geboden gehandeld. U allen zijn afvallig geworden en hebben met uw onreine mond grote en harde woorden tegen Zijn majesteit gesproken. Omdat u allen met uw leugens tegen *Hem* hebben gesproken, hardvochtigen, is er geen vrede voor u allen.
-[5] Daarom zullen u allen uw dagen vervloeken, ⟦en de jaren⟧ van uw leven zullen vergaan, en de jaren van uw ondergang zullen talrijk worden onder een vloek voor alle eeuwen. Er zal voor u allen geen genade en vrede zijn.
-[6] Dan zullen uw namen voor alle rechtvaardigen tot een eeuwige vloek zijn. Allen die vervloeken, zullen bij u allen vervloeken, en alle zondaars en goddelozen zullen bij u allen zweren. Alle ⟦zondelozen⟧ zullen zich verblijden. Voor hen zal er kwijtschelding van zonden zijn, alle genade, vrede en mildheid. Voor hen zal er redding en goed licht zijn, en zij zullen het land erven. Voor u allen die zondaars zijn, zal er geen redding zijn, maar op u allen komt ondergang, een vloek.
-[7] Voor de uitverkorenen zal er licht, gunst en vrede zijn, en zij zullen het land erven. Maar voor u allen, de goddelozen, zal er een vloek zijn.
+[4] Maar ulieden hebben niet volgehouden en niet naar Zijn geboden gehandeld. Ulieden zijn afvallig geworden en hebben met uw onreine mond grote en harde woorden tegen Zijn majesteit gesproken. Omdat ulieden met uw leugens tegen *Hem* hebben gesproken, hardvochtigen, is er geen vrede voor ulieden.
+[5] Daarom zullen ulieden uw dagen vervloeken, ⟦en de jaren⟧ van uw leven zullen vergaan, en de jaren van uw ondergang zullen talrijk worden onder een vloek voor alle eeuwen. Er zal voor ulieden geen genade en vrede zijn.
+[6] Dan zullen uw namen voor alle rechtvaardigen tot een eeuwige vloek zijn. Allen die vervloeken, zullen bij ulieden vervloeken, en alle zondaars en goddelozen zullen bij ulieden zweren. Alle ⟦zondelozen⟧ zullen zich verblijden. Voor hen zal er kwijtschelding van zonden zijn, alle genade, vrede en mildheid. Voor hen zal er redding en goed licht zijn, en zij zullen het land erven. Voor u allen die zondaars zijn, zal er geen redding zijn, maar op u allen komt ondergang, een vloek.
+[7] Voor de uitverkorenen zal er licht, gunst en vrede zijn, en zij zullen het land erven. Maar voor ulieden, de goddelozen, zal er een vloek zijn.
 [8] Dan zal aan de uitverkorenen licht en gunst gegeven worden, en zij zullen het land erven. Dan zal aan alle uitverkorenen wijsheid gegeven worden en zij zullen allen leven. Zij zullen beslist niet meer zondigen, noch in strijd met de waarheid[^Letterlijk: *niet naar waarheid* (οὐ κατ᾽ ἀλήθειαν). Mogelijk een schrijffout voor οὐ κατὰ λήθην: *noch uit vergetelheid*.], noch uit hoogmoed. In de verlichte mens zal licht zijn, en in de verstandige mens inzicht. Zij zullen geen misstap begaan,
 [9] noch zondigen, alle dagen van hun leven. Zij zullen beslist niet sterven in toornige woede, maar het getal van de dagen van hun leven volmaken. Hun leven zal toenemen in vrede en de jaren van hun vreugde zullen talrijk worden in gejuich en eeuwige vrede, alle dagen van hun leven.
 
@@ -38,7 +38,7 @@
 
 [1] En het gebeurde, toen de zonen van de mensen talrijk geworden waren, dat er in die dagen dochters geboren werden, mooi en sierlijk.
 [2] De boodschappers, zonen van de hemel, zagen hen en begeerden hen. Zij zeiden tegen elkaar: “Kom, laten wij voor onszelf vrouwen uit de mensen kiezen en voor onszelf kinderen verwekken.”
-[3] Semiazas, hun overste, zei tegen hen: “Ik vrees dat u allen dit niet zullen willen doen en dat ik alleen schuldig zal zijn aan een grote zonde.”
+[3] Semiazas, hun overste, zei tegen hen: “Ik vrees dat ulieden dit niet zullen willen doen en dat ik alleen schuldig zal zijn aan een grote zonde.”
 [4] Daarop antwoordden zij hem allen: “Laten wij allen een eed zweren en elkaar allen onder een vloek stellen om niet van dit voornemen af te keren totdat wij het hebben uitgevoerd en deze daad hebben gedaan.”
 [5] Toen zwoeren zij allen samen en stelden elkaar daarbij onder een vloek.
 [6] Het waren tweehonderd die in de dagen van Jared neerdaalden op de top van het gebergte Hermoniïm. Zij noemden de berg Hermom, omdat zij daarop hadden gezworen en elkaar onder een vloek hadden gesteld.
@@ -110,8 +110,8 @@
 [1] Vóór deze woorden werd Enoch weggenomen. Niemand van de mensen wist waarheen hij weggenomen was, waar hij was en wat er met hem gebeurd was.
 [2] En zijn werken waren bij de Wachters, en bij de heiligen waren zijn dagen.
 [3] En ik, Enoch, stond de Heer van de majesteit, de Koning van de eeuwen, te zegenen. En zie, de Wachters van de grote Heilige riepen mij:
-[4] “Enoch, schrijver van rechtvaardigheid, ga en zeg tegen de Wachters van de hemel, die de hoge hemel, het heiligdom van het eeuwige verblijf, hebben verlaten, zich met de vrouwen hebben verontreinigd, hetzelfde doen als de zonen van het land en zich vrouwen hebben genomen: ‘U allen hebben het land zwaar verwoest,
-[5] en voor u allen zal er geen vrede of vergeving zijn. Wat hun zonen betreft, over wie zij zich verblijden:
+[4] “Enoch, schrijver van rechtvaardigheid, ga en zeg tegen de Wachters van de hemel, die de hoge hemel, het heiligdom van het eeuwige verblijf, hebben verlaten, zich met de vrouwen hebben verontreinigd, hetzelfde doen als de zonen van het land en zich vrouwen hebben genomen: ‘Ulieden hebben het land zwaar verwoest,
+[5] en voor ulieden zal er geen vrede of vergeving zijn. Wat hun zonen betreft, over wie zij zich verblijden:
 [6] zij zullen zien hoe hun geliefden worden gedood. Over de ondergang van hun zonen zullen zij zuchten en voor eeuwig smeken, maar genade en vrede zullen zij niet krijgen.’”
 
 ## 13
@@ -132,10 +132,10 @@
 [1] Boek van woorden van rechtvaardigheid en van terechtwijzing van de Wachters van oudsher, naar het gebod van de grote Heilige in dit visioen.
 [2] Ik heb in mijn slaap gezien wat ik nu spreek met een tong van vlees, door de geest van mijn mond, die de Grote aan de mensen heeft gegeven om daarmee en met het inzicht van hun hart te spreken.
 [3] Hij heeft *hen* geschapen en heeft *hun* gegeven om de Wachters, de zonen van de hemel, terecht te wijzen.
-[4] Ik heb uw verzoek opgeschreven, u allen, boodschappers, en in mijn visioen werd dit getoond: uw verzoek is niet aangenomen,
-[5] zodat u allen in alle eeuwen niet meer naar de hemel zullen opstijgen. En er werd gezegd u allen in de boeien van het land te binden, alle generaties van de eeuw,
-[6] en dat u allen daarbij de ondergang zullen zien van uw geliefde zonen, en dat u allen van hen geen nut zullen hebben. Zij zullen echter voor uw aangezicht door het zwaard vallen.
-[7] En uw verzoek zal er niet zijn, niet voor hen en ook niet voor u allen. En u allen zullen wenen en smeken zonder een enkel woord te spreken uit het geschrift dat ik heb geschreven.
+[4] Ik heb uw verzoek opgeschreven, ulieden, boodschappers, en in mijn visioen werd dit getoond: uw verzoek is niet aangenomen,
+[5] zodat ulieden in alle eeuwen niet meer naar de hemel zullen opstijgen. En er werd gezegd ulieden in de boeien van het land te binden, alle generaties van de eeuw,
+[6] en dat ulieden daarbij de ondergang zullen zien van uw geliefde zonen, en dat ulieden van hen geen nut zullen hebben. Zij zullen echter voor uw aangezicht door het zwaard vallen.
+[7] En uw verzoek zal er niet zijn, niet voor hen en ook niet voor ulieden. En ulieden zullen wenen en smeken zonder een enkel woord te spreken uit het geschrift dat ik heb geschreven.
 [8] En dit werd mij aldus in een visioen getoond: zie, wolken riepen in het visioen, nevels riepen mij, de banen van de sterren en de bliksemflitsen joegen mij voort en brachten mij in verwarring, en winden deden mij in mijn visioen vliegen.
 [9] Zij hieven mij omhoog en brachten mij de hemel binnen. Ik ging naar binnen, totdat ik dicht bij een muur kwam, gebouwd van hagelstenen, met een tong van vuur om die stenen heen. En zij begonnen mij schrik aan te jagen.
 [10] En ik ging de vuurtongen binnen en kwam dicht bij een groot huis, gebouwd van hagelstenen. De wanden van het huis waren als stenen platen; zij waren alle van sneeuw en de vloeren waren sneeuwachtig.
@@ -144,7 +144,7 @@
 [13] Ik ging dat huis binnen, heet als vuur en koud als sneeuw, en er was geen voedsel van leven in. Vrees bedekte mij en siddering greep mij aan.
 [14] En ik schudde en beefde en viel neer. Ik keek in mijn visioen,
 [15] en zie, tegenover mij stond een andere deur open. Het huis was groter dan dit en geheel gebouwd van vuurtongen,
-[16] en het overtrof *dit* geheel in glorie, eer en majesteit, zodat ik u allen zijn glorie en majesteit niet kan beschrijven.
+[16] en het overtrof *dit* geheel in glorie, eer en majesteit, zodat ik ulieden zijn glorie en majesteit niet kan beschrijven.
 [17] Zijn vloer was van vuur. Daarboven waren bliksemflitsen en banen van sterren, en zijn dak was vlammend vuur.
 [18] En ik keek en zag een hoge troon. Zijn gestalte was als kristal, met een wiel als van de stralende zon en een berg van Cherubin.
 [19] En van onder de troon kwamen rivieren van vlammend vuur, en ik kon niet kijken.
@@ -158,12 +158,12 @@
 ## 15
 
 [1] En Hij antwoordde mij: “O ware mens, mens van de waarheid, schrijver.” En ik hoorde Zijn stem: “Wees niet bevreesd, Enoch, ware mens en schrijver van de waarheid. Kom hierheen en hoor Mijn stem.
-[2] Ga en zeg tegen hen die u hebben gezonden: ‘U allen hadden voor de mensen moeten vragen, niet de mensen voor u allen.
-[3] Waarom hebben u allen de hoge, heilige hemel van de eeuw verlaten, met de vrouwen geslapen, u met de dochters van de mensen verontreinigd en u vrouwen genomen? U allen hebben gedaan als de zonen van het land en u kinderen verwekt, zonen die reuzen zijn.
-[4] En u allen waren heilig en *waren* eeuwige, levende geesten. U allen hebben u verontreinigd in het bloed van de vrouwen, hebben verwekt in bloed van vlees en hebben begeerd in mensenbloed, zoals ook zij vlees en bloed voortbrengen, die sterven en omkomen.
+[2] Ga en zeg tegen hen die u hebben gezonden: ‘Ulieden hadden voor de mensen moeten vragen, niet de mensen voor ulieden.
+[3] Waarom hebben ulieden de hoge, heilige hemel van de eeuw verlaten, met de vrouwen geslapen, u met de dochters van de mensen verontreinigd en u vrouwen genomen? Ulieden hebben gedaan als de zonen van het land en u kinderen verwekt, zonen die reuzen zijn.
+[4] En ulieden waren heilig en *waren* eeuwige, levende geesten. Ulieden hebben u verontreinigd in het bloed van de vrouwen, hebben verwekt in bloed van vlees en hebben begeerd in mensenbloed, zoals ook zij vlees en bloed voortbrengen, die sterven en omkomen.
 [5] Daarom heb Ik hun vrouwen gegeven, zodat zij in hen zaad zouden zaaien en zo bij hen kinderen zouden krijgen, zodat geen werk van hen op het land zou ophouden.
-[6] Maar u allen waren eeuwige, levende geesten, die niet sterven in alle generaties van de eeuw.
-[7] En daarom heb Ik onder u allen geen vrouwen gemaakt. De geesten van de hemel: hun woning is in de hemel.
+[6] Maar ulieden waren eeuwige, levende geesten, die niet sterven in alle generaties van de eeuw.
+[7] En daarom heb Ik onder ulieden geen vrouwen gemaakt. De geesten van de hemel: hun woning is in de hemel.
 [8] En nu zijn de reuzen die uit geesten en vlees zijn voortgekomen, sterke geesten op het land, en op het land zal hun woning zijn.
 [9] Boze geesten zijn uit hun lichaam voortgekomen, omdat zij uit de hogeren zijn ontstaan. Uit de heilige Wachters komt het begin van hun schepping en het begin van hun grondslag. Boze geesten zullen zij genoemd worden.
 [10] De geesten van de hemel: hun woning zal in de hemel zijn. En de geesten die op het land geboren zijn: hun woning zal op het land zijn.
@@ -174,7 +174,7 @@
 
 [1] vanaf de dag van slachting, ondergang en dood. De geesten die uit de ziel van hun vlees voortkomen, zullen verwoesten zonder oordeel. Zo zullen zij verwoesten tot de dag van de voleinding, van het grote oordeel, waarop de grote eeuw zal worden voleindigd.’
 [2] En nu, *zeg dit* tot de Wachters die u hebben gezonden om voor hen te vragen, die in de hemel waren:
-[3] ‘U allen waren in de hemel. Geen enkel geheim was aan u allen onthuld, en *toch* hebben u allen een geheim leren kennen dat van God was uitgegaan. Dat hebben u allen in uw hardheid van hart aan de vrouwen meegedeeld, en door dit geheim vermenigvuldigen de vrouwen en de mannen het kwaad op het land.’
+[3] ‘Ulieden waren in de hemel. Geen enkel geheim was aan ulieden onthuld, en *toch* hebben ulieden een geheim leren kennen dat van God was uitgegaan. Dat hebben ulieden in uw hardheid van hart aan de vrouwen meegedeeld, en door dit geheim vermenigvuldigen de vrouwen en de mannen het kwaad op het land.’
 [4] Zeg hun dus: ‘Er is geen vrede.’”
 
 ## 17
@@ -343,50 +343,50 @@
 ## 97
 
 [1] Rechtvaardigen, geloof dat de zondaars te schande zullen worden en zullen omkomen op de dag van de onrechtvaardigheid.[^Vers 1–5 ontbreken in het Grieks (het handschrift begint midden in vers 6). Ze staan hier als inleiding, vertaald uit de Ethiopische tekst via de Engelse vertaling van R.H. Charles (1917, publiek domein); dit is dus geen vertaling uit het Grieks.]
-[2] Laat het u allen bekend zijn, zondaars, dat de Allerhoogste aan uw verderf gedenkt, en de engelen van de hemel verheugen zich over uw verderf.
-[3] Wat zullen u allen doen, zondaars, en waarheen zullen u allen vluchten op die dag van het oordeel, wanneer u allen de stem van het gebed van de rechtvaardigen horen?
-[4] Ja, het zal u allen vergaan zoals hen tegen wie dit woord een getuigenis zal zijn: “U allen zijn metgezellen van zondaars geweest.”
-[5] En in die dagen zal het gebed van de rechtvaardigen tot de Heer reiken, en voor u allen zullen de dagen van uw oordeel komen,
+[2] Laat het ulieden bekend zijn, zondaars, dat de Allerhoogste aan uw verderf gedenkt, en de engelen van de hemel verheugen zich over uw verderf.
+[3] Wat zullen ulieden doen, zondaars, en waarheen zullen ulieden vluchten op die dag van het oordeel, wanneer ulieden de stem van het gebed van de rechtvaardigen horen?
+[4] Ja, het zal ulieden vergaan zoals hen tegen wie dit woord een getuigenis zal zijn: “Ulieden zijn metgezellen van zondaars geweest.”
+[5] En in die dagen zal het gebed van de rechtvaardigen tot de Heer reiken, en voor ulieden zullen de dagen van uw oordeel komen,
 [6] […] En *alle* woorden van uw wetteloosheden *zullen worden voorgelezen* voor de grote Heilige, voor uw aangezicht. Dan zal *Hij* alle werken wegnemen die aan de wetteloosheid hebben deelgenomen.
-[7] Wee u allen, zondaars, die midden op de zee en op het droge zijn. Een kwade gedachtenis *is er* voor u allen.
-[8] Wee u allen, die goud en zilver verwerven zonder rechtvaardigheid. En u allen zullen zeggen: “Met rijkdom zijn wij rijk geworden, en bezittingen hebben wij verkregen en in bezit genomen,
+[7] Wee ulieden, zondaars, die midden op de zee en op het droge zijn. Een kwade gedachtenis *is er* voor ulieden.
+[8] Wee ulieden, die goud en zilver verwerven zonder rechtvaardigheid. En ulieden zullen zeggen: “Met rijkdom zijn wij rijk geworden, en bezittingen hebben wij verkregen en in bezit genomen,
 [9] en alles wat wij willen, zullen wij doen, want wij hebben zilver verzameld in onze schatkamers en veel goeds in onze huizen.”
-[10] En als water *is het uitgegoten*. U allen zijn afgedwaald, want uw rijkdom zal beslist niet blijven, maar spoedig *van u allen weggaan*, omdat u allen alles op onrechtvaardige wijze hebben verworven. En u allen zullen aan een grote vloek worden overgeleverd.
+[10] En als water *is het uitgegoten*. Ulieden zijn afgedwaald, want uw rijkdom zal beslist niet blijven, maar spoedig *van ulieden weggaan*, omdat ulieden alles op onrechtvaardige wijze hebben verworven. En ulieden zullen aan een grote vloek worden overgeleverd.
 
 ## 98
 
-[1] En nu zweer ik u allen, de verstandigen en niet de dwazen, dat u allen veel wetteloosheden op het land zullen zien.
+[1] En nu zweer ik ulieden, de verstandigen en niet de dwazen, dat ulieden veel wetteloosheden op het land zullen zien.
 [2] Want mannen zullen zich met schoonheid bekleden zoals vrouwen, *en* met een fraaie gelaatskleur, meer dan maagden, in koningschap en majesteit en in gezag. En zilver en goud zullen *bij* hen tot voedsel zijn, en zij zullen als water in hun huizen worden uitgegoten.
-[3] […] dat zij geen kennis en evenmin enig inzicht ⟦hebben⟧. Zo zullen u allen samen vergaan met al uw bezittingen ⟦en⟧ al uw glorie en eer, ⟦en⟧ tot oneer en verwoesting ⟦en grote slachting⟧ […] ⟦zullen uw geesten in de vuuroven worden geworpen⟧.
+[3] […] dat zij geen kennis en evenmin enig inzicht ⟦hebben⟧. Zo zullen ulieden samen vergaan met al uw bezittingen ⟦en⟧ al uw glorie en eer, ⟦en⟧ tot oneer en verwoesting ⟦en grote slachting⟧ […] ⟦zullen uw geesten in de vuuroven worden geworpen⟧.
 [4] […] naar het ⟦land werd zij niet gezonden, maar de⟧ mensen hebben *haar* uit zichzelf ⟦geschapen, en tot een⟧ grote ⟦vloek⟧ zullen zij komen die ⟦haar⟧ doen.
 [5] En slavernij werd aan een vrouw niet gegeven, maar *ontstond* door de werken van de handen. Want er werd niet bepaald dat een slavin een slavin zou zijn. Van boven is zij niet gegeven, maar uit onderdrukking is zij ontstaan. Evenzo werd ook wetteloosheid niet van boven gegeven, maar *ontstond zij* uit overtreding. Evenzo is ook geen vrouw onvruchtbaar geschapen, maar vanwege haar eigen onrechtvaardige daden werd zij met kinderloosheid bestraft, *en* kinderloos zal zij sterven.
-[6] Ik zweer u allen, zondaars, bij de grote Heilige, dat uw kwade werken in de hemel blootgelegd zullen zijn. Geen onrechtvaardig werk van u zal verborgen zijn.
-[7] Neem niet aan in uw ziel en neem evenmin aan in uw hart dat *zij* niet weten en niet zien, noch dat u allen uw onrechtvaardige daden aanschouwen, of dat die niet worden opgeschreven voor het aangezicht van de Allerhoogste.
+[6] Ik zweer ulieden, zondaars, bij de grote Heilige, dat uw kwade werken in de hemel blootgelegd zullen zijn. Geen onrechtvaardig werk van u zal verborgen zijn.
+[7] Neem niet aan in uw ziel en neem evenmin aan in uw hart dat *zij* niet weten en niet zien, noch dat ulieden uw onrechtvaardige daden aanschouwen, of dat die niet worden opgeschreven voor het aangezicht van de Allerhoogste.
 [8] Besef vanaf *nu* dat al uw onrechtvaardige daden dag aan *dag* worden opgeschreven, tot uw oordeel.
-[9] Wee u allen, dwazen, want u allen zullen vergaan door uw dwaasheid. Naar de ⟦verstandigen⟧ zullen u allen beslist niet luisteren. Het goede zal u niet tegemoetkomen, maar het kwade zal u ⟦omringen⟧.
-[10] En weet nu ⟦dat het is bereid⟧ voor u allen, voor een dag van ondergang. ⟦Hoop niet⟧ gered te worden, zondaars. ⟦Ga heen en⟧ sterf, wetend ⟦dat het is bereid⟧ voor een dag van ⟦groot⟧ oordeel ⟦en⟧ grotere benauwdheid ⟦voor uw geesten⟧.
-[11] Wee u allen, hardnekkigen van hart, die het kwaad doen en bloed eten. Waarvandaan zullen u ⟦goede dingen⟧ komen, ⟦zodat u allen eten⟧? […]
-[12] […] ⟦werken van⟧ de onrechtvaardigheid. Waarom ⟦koesteren u allen goede⟧ verwachtingen? Laat het u nu bekend zijn dat u allen in de ⟦handen⟧ van de rechtvaardigen zullen worden overgeleverd. En zij zullen u doden en u beslist niet sparen.
-[13] Wee u allen, die u verblijden over het kwaad van de rechtvaardigen. Uw ⟦graf⟧ zal beslist niet worden gegraven.
-[14] Wee u allen, die de woorden van de rechtvaardigen krachteloos willen maken. Er zal beslist geen hoop op redding voor u allen ontstaan.
-[15] Wee u allen, die leugenachtige woorden schrijven en woorden van dwaling. Zijzelf schrijven *ze* en zullen velen door hun leugens op een dwaalspoor brengen.
-[16] U allen dwalen zelf, en voor u allen is er geen verblijding; spoedig zullen u allen vergaan.
+[9] Wee ulieden, dwazen, want ulieden zullen vergaan door uw dwaasheid. Naar de ⟦verstandigen⟧ zullen ulieden beslist niet luisteren. Het goede zal u niet tegemoetkomen, maar het kwade zal u ⟦omringen⟧.
+[10] En weet nu ⟦dat het is bereid⟧ voor ulieden, voor een dag van ondergang. ⟦Hoop niet⟧ gered te worden, zondaars. ⟦Ga heen en⟧ sterf, wetend ⟦dat het is bereid⟧ voor een dag van ⟦groot⟧ oordeel ⟦en⟧ grotere benauwdheid ⟦voor uw geesten⟧.
+[11] Wee ulieden, hardnekkigen van hart, die het kwaad doen en bloed eten. Waarvandaan zullen u ⟦goede dingen⟧ komen, ⟦zodat ulieden eten⟧? […]
+[12] […] ⟦werken van⟧ de onrechtvaardigheid. Waarom ⟦koesteren ulieden goede⟧ verwachtingen? Laat het u nu bekend zijn dat ulieden in de ⟦handen⟧ van de rechtvaardigen zullen worden overgeleverd. En zij zullen u doden en u beslist niet sparen.
+[13] Wee ulieden, die u verblijden over het kwaad van de rechtvaardigen. Uw ⟦graf⟧ zal beslist niet worden gegraven.
+[14] Wee ulieden, die de woorden van de rechtvaardigen krachteloos willen maken. Er zal beslist geen hoop op redding voor ulieden ontstaan.
+[15] Wee ulieden, die leugenachtige woorden schrijven en woorden van dwaling. Zijzelf schrijven *ze* en zullen velen door hun leugens op een dwaalspoor brengen.
+[16] Ulieden dwalen zelf, en voor ulieden is er geen verblijding; spoedig zullen ulieden vergaan.
 
 ## 99
 
-[1] Wee u allen, die daden van dwaling doen en met leugenachtige werken eer en glorie ontvangen. U allen zijn verloren; er is voor u allen geen redding ten goede.
-[2] Wee u allen, die de ware woorden veranderen, het eeuwige testament verdraaien en zichzelf zonder zonde rekenen. In het land zullen zij worden verzwolgen.
+[1] Wee ulieden, die daden van dwaling doen en met leugenachtige werken eer en glorie ontvangen. Ulieden zijn verloren; er is voor ulieden geen redding ten goede.
+[2] Wee ulieden, die de ware woorden veranderen, het eeuwige testament verdraaien en zichzelf zonder zonde rekenen. In het land zullen zij worden verzwolgen.
 [3] Maak u dan gereed, rechtvaardigen, en breng uw verzoeken naar voren ter gedachtenis. Geef ze met plechtig getuigenis voor het aangezicht van de boodschappers, zodat zij de zonden van de onrechtvaardigen voor het aangezicht van de allerhoogste God brengen, ter gedachtenis.
 [4] En dan zullen zij verontrust worden op de ⟦dag⟧ van de ondergang van de onrechtvaardigheid.
 [5] Op datzelfde ⟦tijdstip⟧ zullen zij die baren *het kind* uitdrijven en wegrukken en het ⟦kleine⟧ kind achterlaten. En zij die zwanger ⟦zijn, zullen een miskraam krijgen⟧. En zij die zogen, ⟦zullen hun kinderen wegwerpen⟧. En zij zullen zich beslist niet ⟦omkeren⟧ naar hun kleintjes, ⟦noch naar de zuigelingen⟧, en zij zullen beslist niet sparen […]
 [7] […] die ⟦zilveren⟧ en gouden beelden snijden, houten, ⟦stenen⟧ en aardewerken, en die ⟦verschijningen⟧ en daimonen ⟦en gruwelen⟧ en kwade geesten ⟦en⟧ allerlei dwalingen dienen, niet naar ⟦kennis⟧. En beslist geen hulp zal ⟦van⟧ hen gevonden worden.
-[8] En zij zullen afdwalen in de dwaasheid van hun hart, en de gezichten van de dromen zullen u allen op een dwaalspoor brengen,
-[9] u allen en uw leugenachtige werken die u allen gedaan en verricht hebben. En in één *keer* zullen u allen vergaan.
+[8] En zij zullen afdwalen in de dwaasheid van hun hart, en de gezichten van de dromen zullen ulieden op een dwaalspoor brengen,
+[9] ulieden en uw leugenachtige werken die ulieden gedaan en verricht hebben. En in één *keer* zullen ulieden vergaan.
 [10] En dan gelukzalig allen die woorden van verstandigen gehoord hebben en ze zullen leren, om de geboden van de Allerhoogste te doen. En zij zullen gaan op de wegen van Zijn rechtvaardigheid en beslist niet afdwalen met hen die doen afdwalen, en zij zullen gered worden. […]
-[13] Wee u allen, die uw bouwwerken niet uit eigen moeite optrekken en die elk bouwwerk van stenen en bakstenen maken. Voor u allen is er geen ⟦gunst⟧.
-[14] Wee u allen, die het fundament en het erfdeel van uw vaderen van oudsher verachten, *want* een geest van dwaling zal u vervolgen. Voor u allen is er geen rust.
-[15] Wee u allen, die ⟦wetteloosheid⟧ doen en de ⟦onrechtvaardigheid⟧ te hulp komen, die hun naaste ⟦vermoorden tot aan de⟧ dag van het ⟦grote⟧ oordeel.
-[16] Want dan zal *Hij* uw glorie verbrijzelen en Zijn woede ⟦tegen⟧ u opwekken. Hij zal u allen met ⟦het zwaard⟧ te gronde richten. En alle rechtvaardigen zullen zich ⟦uw⟧ onrechtvaardigheden herinneren.
+[13] Wee ulieden, die uw bouwwerken niet uit eigen moeite optrekken en die elk bouwwerk van stenen en bakstenen maken. Voor ulieden is er geen ⟦gunst⟧.
+[14] Wee ulieden, die het fundament en het erfdeel van uw vaderen van oudsher verachten, *want* een geest van dwaling zal u vervolgen. Voor ulieden is er geen rust.
+[15] Wee ulieden, die ⟦wetteloosheid⟧ doen en de ⟦onrechtvaardigheid⟧ te hulp komen, die hun naaste ⟦vermoorden tot aan de⟧ dag van het ⟦grote⟧ oordeel.
+[16] Want dan zal *Hij* uw glorie verbrijzelen en Zijn woede ⟦tegen⟧ u opwekken. Hij zal ulieden met ⟦het zwaard⟧ te gronde richten. En alle rechtvaardigen zullen zich ⟦uw⟧ onrechtvaardigheden herinneren.
 
 ## 100
 
@@ -396,18 +396,18 @@
 [4] En op die dag zullen boodschappers neerdalen en de verborgen plaatsen binnengaan. En zij die de onrechtvaardigheid hielpen, zullen op één plaats samengebracht worden. En de Allerhoogste zal opstaan op een dag van oordeel om over allen een groot oordeel te vellen.
 [5] En over alle rechtvaardigen en heiligen zal Hij een wacht uit de heilige boodschappers stellen. En zij zullen bewaakt worden als de pupil van een oog, totdat het kwaad en de zonde ophouden. En vanaf dat *tijdstip* zullen de godsvruchtigen een zoete slaap slapen, en er zal niemand meer zijn die hun schrik aanjaagt.
 [6] Dan zullen de verstandigen onder de mensen zien, en de zonen van het land zullen acht slaan op deze woorden van deze brief. En *zij zullen* weten dat hun rijkdom hen niet kan redden bij de val van de onrechtvaardigheid.
-[7] Wee u allen, onrechtvaardigen, wanneer u allen de rechtvaardigen verdrukken op een dag van zware benauwdheid en hen in het vuur bewaken, want u allen zullen naar uw werken ontvangen.
-[8] Wee u allen, hard van hart, die waken om het kwade te bedenken. Vrees omringt u allen en er is niemand die u bijstaat.
-[9] Wee u allen, zondaars, vanwege de werken van uw mond. Wee u allen, zondaars, vanwege de woorden van uw mond en vanwege de ⟦werken⟧ van uw handen, omdat u allen van de heilige werken ⟦afgedwaald zijn⟧ […]
+[7] Wee ulieden, onrechtvaardigen, wanneer ulieden de rechtvaardigen verdrukken op een dag van zware benauwdheid en hen in het vuur bewaken, want ulieden zullen naar uw werken ontvangen.
+[8] Wee ulieden, hard van hart, die waken om het kwade te bedenken. Vrees omringt ulieden en er is niemand die u bijstaat.
+[9] Wee u allen, zondaars, vanwege de werken van uw mond. Wee u allen, zondaars, vanwege de woorden van uw mond en vanwege de ⟦werken⟧ van uw handen, omdat ulieden van de heilige werken ⟦afgedwaald zijn⟧ […]
 [11] […] Elke wolk en nevel en ⟦dauw⟧ en regenbui […] vanwege uw zonden.
 [12] Geef dan geschenken aan de regenbui, zodat hij niet ⟦verhinderd wordt⟧ voor u neer te dalen, en aan de dauw ⟦en de wolk⟧ en de nevel. Betaal goud, ⟦zodat zij neer⟧dalen.
-[13] Want als ⟦sneeuw⟧ en rijp en haar kou over u allen worden geworpen, en de winden en hun vorst en al hun gesels, kunnen u allen niet standhouden tegenover de kou en hun gesels.
+[13] Want als ⟦sneeuw⟧ en rijp en haar kou over ulieden worden geworpen, en de winden en hun vorst en al hun gesels, kunnen ulieden niet standhouden tegenover de kou en hun gesels.
 
 ## 101
 
 [1] Neem dan de werken van de Allerhoogste waar, zonen van de mensen, en vrees het kwade voor Zijn aangezicht te doen.
-[2] Als Hij de vensters van de hemel sluit en de dauw en de regenbui verhindert vanwege u neer te dalen, wat zullen u allen doen?
-[3] Als Hij Zijn woede over u allen en over uw werken zendt, zullen u allen Hem dan niet smeken? Waarom spreken u allen met uw mond grote en harde ⟦woorden⟧ tegen Zijn majesteit?
+[2] Als Hij de vensters van de hemel sluit en de dauw en de regenbui verhindert vanwege u neer te dalen, wat zullen ulieden doen?
+[3] Als Hij Zijn woede over ulieden en over uw werken zendt, zullen ulieden Hem dan niet smeken? Waarom spreken ulieden met uw mond grote en harde ⟦woorden⟧ tegen Zijn majesteit?
 [4] ⟦Zie⟧ de scheepslieden die de zee bevaren, wier schepen door de ⟦golfslag⟧ en de storm wankelen.
 [5] En door de storm geteisterd, vrezen zij allen. En zij werpen […] en hun bezittingen overboord in de zee, en ⟦vermoeden⟧ in hun hart dat de ⟦zee⟧ hen zal verzwelgen en dat zij in ⟦haar⟧ zullen ⟦vergaan⟧.
 [6] Zijn de hele zee en ⟦al haar⟧ wateren niet het werk van de Allerhoogste? En heeft Hijzelf niet hun ⟦einden⟧ bepaald en ⟦haar⟧ gebonden ⟦en haar⟧ met zand omheind?
@@ -417,28 +417,28 @@
 
 ## 102
 
-[1] En wanneer Hij over u de golfslag uitslingert van het vuur waarin u allen verbranden, waarheen zullen u allen vluchten en gered worden? En wanneer Hij Zijn stem tegen u verheft,
-[2] zullen u allen door een machtig geluid dooreengeschud worden en vrezen. En het hele land *zal* beven en sidderen en in verwarring raken,
-[3] en de boodschappers *zullen* volbrengen wat hun opgedragen is, en de hemel en de lichten *zullen* beven en sidderen, *en* alle zonen van het land *evenzo*. En voor u allen, zondaars, tot in de eeuwigheid vervloekten, is er geen verblijding.
+[1] En wanneer Hij over u de golfslag uitslingert van het vuur waarin ulieden verbranden, waarheen zullen ulieden vluchten en gered worden? En wanneer Hij Zijn stem tegen u verheft,
+[2] zullen ulieden door een machtig geluid dooreengeschud worden en vrezen. En het hele land *zal* beven en sidderen en in verwarring raken,
+[3] en de boodschappers *zullen* volbrengen wat hun opgedragen is, en de hemel en de lichten *zullen* beven en sidderen, *en* alle zonen van het land *evenzo*. En voor ulieden, zondaars, tot in de eeuwigheid vervloekten, is er geen verblijding.
 [4] Houd moed, zielen van de gestorven rechtvaardigen, van de rechtvaardigen en de godsvruchtigen.
-[5] En wees niet bedroefd dat uw zielen met droefheid zijn neergedaald naar Hades, en dat het lichaam van uw vlees in uw leven niet werd bejegend naar uw vroomheid. Want de dagen waarin u allen leefden, waren dagen van zondaars en vervloekten op het land.
-[6] Wanneer u allen sterven, zullen de zondaars zeggen: “Godsvruchtigen zijn overeenkomstig hun lot gestorven, en wat is hun ten deel gevallen vanwege hun werken?
+[5] En wees niet bedroefd dat uw zielen met droefheid zijn neergedaald naar Hades, en dat het lichaam van uw vlees in uw leven niet werd bejegend naar uw vroomheid. Want de dagen waarin ulieden leefden, waren dagen van zondaars en vervloekten op het land.
+[6] Wanneer ulieden sterven, zullen de zondaars zeggen: “Godsvruchtigen zijn overeenkomstig hun lot gestorven, en wat is hun ten deel gevallen vanwege hun werken?
 [7] Ook zij zijn net als wij gestorven. Zie dan hoe zij met droefheid en duisternis sterven. En wat is hun meer ten deel gevallen?
 [8] Laat hen van nu af opstaan en gered worden; dan zullen zij ons tot in de eeuwigheid zien eten en drinken.”
 [9] Dus *is het zaak* te roven en te zondigen en te plunderen en te verwerven en goede dagen ⟦te zien⟧.
-[10] Zie dan, u allen die *uzelf* rechtvaardigen, hoe hun ondergang geweest is, want geen rechtvaardigheid is in hen gevonden, totdat zij stierven en vergingen.
+[10] Zie dan, ulieden die *uzelf* rechtvaardigen, hoe hun ondergang geweest is, want geen rechtvaardigheid is in hen gevonden, totdat zij stierven en vergingen.
 [11] En zij werden alsof zij niet bestonden, en hun zielen daalden met smart neer naar Hades […]
 
 ## 103
 
-[1] Ik zweer u allen […]
+[1] Ik zweer ulieden […]
 [2] Ik ken dit geheimenis, want ik heb de tafelen van de hemel ⟦gelezen⟧ en ik heb het gezaghebbende geschrift gezien. Ik heb leren kennen wat daarop ⟦geschreven⟧ en ⟦over⟧ u ingekerfd is,
 [3] namelijk dat goede dingen en verblijding en ⟦eer⟧ bereid en opgeschreven zijn voor de ⟦zielen⟧ van de gestorven godsvruchtigen.
 [4] En zij zullen zich verblijden, en hun geesten zullen beslist niet vergaan, noch hun gedachtenis van voor het aangezicht van de Grote, tot in alle generaties van de eeuwen. Vrees dan hun smaad niet.
-[5] En u allen, de doden onder de zondaars, wanneer u allen sterven, zullen *anderen* over u zeggen: “Gelukzalig de zondaars, al hun dagen die zij in hun leven gezien hebben. En in glorie
+[5] En ulieden, de doden onder de zondaars, wanneer ulieden sterven, zullen *anderen* over u zeggen: “Gelukzalig de zondaars, al hun dagen die zij in hun leven gezien hebben. En in glorie
 [6] zijn zij gestorven, en in hun leven is er geen oordeel geweest.”
-[7] U allen weten zelf dat *zij* uw zielen naar Hades zullen neerbrengen,
-[8] en daar zullen zij zijn in grote benauwdheid en in duisternis en in een strik en in een brandende vlam. En uw zielen zullen binnengaan in een groot oordeel, in alle generaties van de eeuw. Wee u allen, voor u allen is er geen verblijding.
+[7] Ulieden weten zelf dat *zij* uw zielen naar Hades zullen neerbrengen,
+[8] en daar zullen zij zijn in grote benauwdheid en in duisternis en in een strik en in een brandende vlam. En uw zielen zullen binnengaan in een groot oordeel, in alle generaties van de eeuw. Wee ulieden, voor ulieden is er geen verblijding.
 [9] Want zeg niet, rechtvaardigen, die vroom zijn in *uw* leven: “In de dagen van de verdrukking hebben wij ons met moeite ingespannen, en wij zijn verteerd en zijn gering in aantal geworden, en een helper hebben wij niet gevonden.
 [10] Wij zijn verbrijzeld en vergaan, en wij hebben de hoop opgegeven nog redding te kennen, dag aan dag.
 [11] Wij hoopten het hoofd te worden; wij zijn de staart geworden. Wij hebben ons werkend ingespannen en wij hebben niet over onze lonen beschikt. Wij zijn voedsel geworden voor zondaars. ⟦De wettelozen⟧ hebben het juk op ons verzwaard.
@@ -449,11 +449,11 @@
 
 ## 104
 
-[1] Ik zweer u allen dat de boodschappers in de hemel ⟦u⟧ ten goede in gedachtenis brengen voor het aangezicht van de glorie van de Grote.
-[2] Houd dan moed, want u allen zijn oud geworden in het kwade en in verdrukkingen. Als lichten van de hemel zullen u allen oplichten en verschijnen. De vensters van de hemel zullen voor u allen geopend worden.
+[1] Ik zweer ulieden dat de boodschappers in de hemel ⟦u⟧ ten goede in gedachtenis brengen voor het aangezicht van de glorie van de Grote.
+[2] Houd dan moed, want ulieden zijn oud geworden in het kwade en in verdrukkingen. Als lichten van de hemel zullen ulieden oplichten en verschijnen. De vensters van de hemel zullen voor ulieden geopend worden.
 [3] En uw geroep zal gehoord worden, en het oordeel waarom u uitroept, zal zichtbaar worden tegen alles wat tegen u hulp zal bieden in uw verdrukking, en *het zal gevorderd worden* van allen die deel hadden aan hen die u met geweld behandelden en u verslonden. […]
-[5] ⟦Vrees⟧ het kwaad ⟦niet⟧ op de dag van het grote oordeel, en u allen zullen beslist niet gevonden worden zoals de zondaars. ⟦Maar u allen, zondaars⟧, zullen gekweld worden, en er zal een eeuwig oordeel over u zijn, tot in alle generaties van de eeuwen.
-[6] Vrees niet, rechtvaardigen, wanneer u allen de zondaars sterker zien worden en voorspoedig zien zijn. Word niet hun deelgenoten, maar houd u verre van al hun onrechtvaardige daden.
+[5] ⟦Vrees⟧ het kwaad ⟦niet⟧ op de dag van het grote oordeel, en ulieden zullen beslist niet gevonden worden zoals de zondaars. ⟦Maar ulieden, zondaars⟧, zullen gekweld worden, en er zal een eeuwig oordeel over u zijn, tot in alle generaties van de eeuwen.
+[6] Vrees niet, rechtvaardigen, wanneer ulieden de zondaars sterker zien worden en voorspoedig zien zijn. Word niet hun deelgenoten, maar houd u verre van al hun onrechtvaardige daden.
 [7] Want zeg niet, zondaars, *dat* uw zonden beslist niet gezocht zullen worden ⟦naar⟧ de dagen.
 [8] En nu toon ik u aan dat licht en duisternis, dag en nacht, al uw zonden gadeslaan.
 [9] Dwaal niet in uw hart en lieg niet en verander de woorden van de waarheid niet. Spreek geen leugens tegen de ⟦woorden van⟧ de Heilige en geef geen lof aan uw ⟦beelden⟧. Want ⟦alle leugens⟧ leiden niet tot een rechtvaardige bepaling, en alle ⟦dwaling⟧ […]
@@ -481,7 +481,7 @@
 [15] En er zal grote toorn over het land zijn, en een vloed, en er zal één jaar lang grote ondergang zijn.
 [16] En dit kind dat geboren is, zal worden overgelaten, en zijn drie kinderen zullen worden gered, wanneer wie op het land zijn, gestorven zijn.
 [17] En zij baren *kinderen* die niet op geesten lijken, maar vleselijk zijn. […] En Hij zal het land tot rust brengen, weg van het verderf dat erin is.
-[18] En zeg nu tegen Lamech dat het naar recht en vroom uw kind is. ⟦En⟧ noem zijn naam ⟦Noë⟧, want hij zal uw overblijfsel zijn, bij wie u allen tot rust zullen komen, evenals zijn zonen, weg van het verderf van het land, en weg van alle zondaars, en weg van alle voleindingen op het land […]
+[18] En zeg nu tegen Lamech dat het naar recht en vroom uw kind is. ⟦En⟧ noem zijn naam ⟦Noë⟧, want hij zal uw overblijfsel zijn, bij wie ulieden tot rust zullen komen, evenals zijn zonen, weg van het verderf van het land, en weg van alle zondaars, en weg van alle voleindingen op het land […]
 [19] […] Hij heeft mij *dit* getoond en ⟦bekendgemaakt, en op⟧ de tafelen van de hemel heb ik ⟦ze gelezen⟧.
 
 ## 107

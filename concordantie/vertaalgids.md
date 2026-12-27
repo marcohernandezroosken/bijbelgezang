@@ -50,8 +50,8 @@ EN: Christological reading of the Psalms
 EN: Forms of address
 - God en mensen worden met “u” aangesproken; voor God met een hoofdletter.
   EN: God and people are both addressed as “u”; for God it is capitalised.
-- De tweede persoon meervoud is “u allen”, niet *jullie* of *ulieden*.
-  EN: The second person plural is “u allen” (you all), not *jullie* or *ulieden*.
+- De tweede persoon meervoud is “ulieden”, niet *jullie* of *u allen*.
+  EN: The second person plural is “ulieden” (you, plural), not *jullie* or *u allen*.
 - De aanroep van κύριος is “o Heer”.
   EN: The vocative of κύριος is “o Heer” (o Lord).
 

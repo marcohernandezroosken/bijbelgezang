@@ -61,7 +61,7 @@ vorige/volgende, een hoofdstukstrook, voetnoten onderaan. Boeken en aantallen ho
 bijbel.py (Griekse boeknamen Matthaios, Markos, Loukas, Joannes, Jakobos, Petros, Joudas, Timotheos, Titos, Filemon, keuze Marco 7 dec.; slugs/URL's ongewijzigd; oude namen werken via `ALIAS` en in het zoekveld; Korintiërs enz. blijven) (psalmen in LXX-telling, `hoofdstuk: 116 (117)`). Formaat: elke bronregel = weergaveregel,
 lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` OT-citaat (kleinkapitaal),
 `[^..]` voetnoot, `[@..]` verwijzing. Dit formaat wordt nu gegenereerd uit latex/boeken/ (tools/latex2bron.py);
-het oude tools/tex2bijbel.py (vervangt 'ulieden'/'jullie' door 'u allen', Heere door Heer, Jezus door Jesous) is verouderd.
+het oude tools/tex2bijbel.py (vervangt 'ulieden'/'jullie' door 'u allen' (sinds 27 dec. juist 'ulieden'), Heere door Heer, Jezus door Jesous) is verouderd.
 Liturgie-fragmenten (Matt 6, Joh 6, 1 Kor 11, Num 6) staan er als losse hoofdstukken; Ps 116 (117) is een gezongen psalm
 (V.1, uit de liturgie). Alle gezongen psalmen staan ook als leestekst in de browser (`from_psalter`).
 De oden/cantica (`ODES` in build.py) staan ook op hun bijbelplaats (`from_ode`, plaats uit `heading:`,

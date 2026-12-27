@@ -38,7 +38,7 @@ transpose: G
 ~ Diapsalma
 
 [12] Kom, kinderen, luister naar Mij:
-    Ik zal u allen de vreze van de Heer leren.
+    Ik zal ulieden de vreze van de Heer leren.
 
 [13] Wie is de man, die wil leven,
     het liefhebbende om goede dagen te zien?
