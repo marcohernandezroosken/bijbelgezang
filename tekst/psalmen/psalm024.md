@@ -14,11 +14,10 @@ transpose: G
 
 [3] Want allen die op U wachten †
     zullen ook beslist niet beschaamd worden;
-    laat hen beschaamd worden, †
-    allen die wetteloosheid bedrijven zonder oorzaak.
+    laat hen allen beschaamd worden, die wetteloosheid bedrijven zonder oorzaak.
 
 [4] O Heer, maak Mij Uw wegen bekend,
-    en leer Mij Uw paden.
+    en leer |Mij Uw paden.
 
 [5] Gids Mij in Uw waarheid, en leer Mij,
     want U bent God, Mijn Redder,
