@@ -1,4 +1,4 @@
-# controle: 2367029349b19b6b
+# controle: 4550f89c21651c49
 # GEGENEREERD uit tekst/psalmen/psalm094.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm094.md, niet dit bestand
 label:         Psalm
 chapter:       94 (95)
@@ -29,7 +29,7 @@ transpose:     G
 
 7. want Hij is onze God en wij zijn het volk van Zijn weide,
    en de |scha|pen |van |Zijn =hand.
-   Vandaag, indien u allen Zijn stem |ho|ren: |luis=ter.
+   Vandaag, indien ulieden Zijn stem |ho|ren: |luis=ter.
 
 8. Verhard uw harten niet zoals |in |de |op|stand,
    op de dag van de be|proe|ving,

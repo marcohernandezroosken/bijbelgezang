@@ -1,4 +1,4 @@
-# controle: 3936fcd1253bb3dd
+# controle: c0aeac28b2525bd7
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -44,7 +44,7 @@ transpose:     G
    en verheug u |met |be|ving.
 
 12. Grijp de tucht aan, zodat de Heer |niet |toor|nig |wordt,
-   en u allen vergaan van de rechtvaardige weg, † wanneer Zijn woede |wel|dra |ont=brandt.
+   en ulieden vergaan van de rechtvaardige weg, † wanneer Zijn woede |wel|dra |ont=brandt.
    Geluk|za|lig |zijn |al=len,
    die hun vertrouwen op Hem ge|steld |heb|ben!
 

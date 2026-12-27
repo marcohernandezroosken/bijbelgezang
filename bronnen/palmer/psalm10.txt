@@ -1,4 +1,4 @@
-# controle: 1fe1128cbdcf3266
+# controle: bc9c291869b72ab3
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)
@@ -9,7 +9,7 @@ pointering:    palmer
 transpose:     G
 
 1. Op de Heer heb Ik Mijn ver|trou|wen =ge|steld,
-   hoe zullen u allen tot Mijn ziel zeggen: † “Vlucht naar de bergen |als |een |mus|je”?
+   hoe zullen ulieden tot Mijn ziel zeggen: † “Vlucht naar de bergen |als |een |mus|je”?
 
 2. Want zie, de zondaars hebben de |boog |ge|span|nen;
    zij hebben pijlen in de koker geplaatst, † om de oprechten van hart neer te schieten in de maan|lo|ze |nacht.

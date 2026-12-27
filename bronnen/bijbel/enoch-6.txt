@@ -1,11 +1,11 @@
-# controle: 76ce1b6bacbd7d37
+# controle: 2a2efa8b17d2a431
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 6
 
 [1] En het gebeurde, toen de zonen van de mensen talrijk geworden waren, dat er in die dagen dochters geboren werden, mooi en sierlijk.
 [2] De boodschappers, zonen van de hemel, zagen hen en begeerden hen. Zij zeiden tegen elkaar: “Kom, laten wij voor onszelf vrouwen uit de mensen kiezen en voor onszelf kinderen verwekken.”
-[3] Semiazas, hun overste, zei tegen hen: “Ik vrees dat u allen dit niet zullen willen doen en dat ik alleen schuldig zal zijn aan een grote zonde.”
+[3] Semiazas, hun overste, zei tegen hen: “Ik vrees dat ulieden dit niet zullen willen doen en dat ik alleen schuldig zal zijn aan een grote zonde.”
 [4] Daarop antwoordden zij hem allen: “Laten wij allen een eed zweren en elkaar allen onder een vloek stellen om niet van dit voornemen af te keren totdat wij het hebben uitgevoerd en deze daad hebben gedaan.”
 [5] Toen zwoeren zij allen samen en stelden elkaar daarbij onder een vloek.
 [6] Het waren tweehonderd die in de dagen van Jared neerdaalden op de top van het gebergte Hermoniïm. Zij noemden de berg Hermom, omdat zij daarop hadden gezworen en elkaar onder een vloek hadden gesteld.

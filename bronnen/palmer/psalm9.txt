@@ -1,4 +1,4 @@
-# controle: b90210c15b0f6fc5
+# controle: 8fef58201e98b2d9
 # GEGENEREERD uit tekst/psalmen/psalm009.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm009.md, niet dit bestand
 label:         Psalm
 chapter:       9 (9–10)
@@ -121,7 +121,7 @@ transpose:     G
    Zijn zonde zal gewroken worden, † en hij zal daarom nooit meer ge|von|den |wor|den.
 
 37. De Heer zal regeren tot in eeuwigheid, † ja, tot in de eeuwigheid |van |de |eeu=wig|heid;
-   U allen zullen vergaan van Zijn |land, |o |na=ti|ën!
+   Ulieden zullen vergaan van Zijn |land, |o |na=ti|ën!
 
 38. De Heer heeft geluisterd naar de begeerte |van |de |po=ve|ren;
    Zijn oor was geneigd tot de bereidheid |van |hun |har|ten,
