@@ -9,6 +9,7 @@ on:
     paths:
       - "tekst/**"
       - "concordantie/**"
+      - "VERTAALMANIFEST.md"
       - "bronnen/modi.txt"
       - "tools/**"
       - "*.py"

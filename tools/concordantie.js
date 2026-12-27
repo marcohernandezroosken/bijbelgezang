@@ -127,7 +127,7 @@ var open=verzen<=40,h='<p><button type="button" class="cv-terug">‹ '+tw('Alle 
 (L[i].charAt(0)==='='?' · '+tw('geen lemma gevonden: dit is de vorm in de tekst','no lemma found: this is the form in the text'):'')+
 (D.ook[i]?' · '+tw('ook','also')+': <span lang="grc">'+esc(D.ook[i].replace(/ /g,', '))+'</span>':'')+
 (D.studie[i]?' · <a href="'+D.studie[i]+'.html">'+tw('Woordstudie','Word study')+'</a>':'')+
-(L[i].charAt(0)==='='?'':' · <a href="https://logeion.uchicago.edu/'+encodeURIComponent(L[i])+'">'+tw('Woordenboek (Logeion)','Dictionary (Logeion)')+'</a>')+'</p>';
+(L[i].charAt(0)==='='?'':' · <a href="https://logeion.uchicago.edu/'+encodeURIComponent(L[i])+'">'+tw('Woordenboek (Logeion)','Dictionary (Logeion)')+'</a>')+'</p>'+(D.gids&&D.gids[i]||'');
 per.forEach(function(bs,d){if(!bs.length)return;
  h+='<details class="cv-deel"'+(open?' open':'')+'><summary>'+tw(D.delen[d][1],D.delen[d][2])+'<span class="n">'+get(DEEL[i][d])+'</span></summary>'+
  bs.map(function(x){return '<details class="cv-boek" data-b="'+x[0]+'"'+(open?' open':'')+'><summary>'+tw(esc(B[x[0]][1]),esc(B[x[0]][2]))+'<span class="n">'+get(x[1])+'</span></summary></details>';}).join('')+'</details>';});

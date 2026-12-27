@@ -280,6 +280,11 @@ NIET Rahlfs (licentie); plaatsen die alleen in Rahlfs staan, worden als versnumm
 bronnen en werkwijze; `SAMEN`, `VORM`, `HAND` = verbeteringen op de lemmalijst). Verandert een Griekse tekst, dan dat script opnieuw
 draaien, anders stopt de bouw. Een fout lemma verbeteren: in het script (het overschrijft de lemma-bestanden).
 
+**Vertaalgids** (Marco 27 dec. 2026): `docs/concordantie/vertaalgids.html`, gelinkt bovenaan de concordantie. Uitgangspunten (NL/EN) in
+`concordantie/vertaalgids.md`; de vaste weergaven en uitdrukkingen komen rechtstreeks uit § 4 van `VERTAALMANIFEST.md` (`concordantie_gids.py`) en
+staan ook als vak bij het woord in de volledige concordantie en op zijn woordstudie. Een nieuwe keuze dus alleen in het manifest zetten; verandert een
+uitgangspunt (§ 2), dan ook vertaalgids.md aanpassen. Werkafspraken, open punten (§ 5) en aantekeningen als "(Marco 26 dec.)" komen niet op de site.
+
 ## Griekse lezer (Marco 15 dec. 2026), parallel en met voorlezen
 **19 dec. (Marco): de voorleesfunctie is van de site gehaald; de "Voorleesbijbel" heet nu op de site "Bijbel" (EN "Bible").**
 **Alinea's** (Marco 19 dec.): de eigen vertaling houdt zijn alinea's en regels (`nederlands()`: per vers `a`/`l`/`i`, midden in een vers

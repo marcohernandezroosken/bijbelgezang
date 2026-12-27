@@ -42,6 +42,8 @@ een kop of alinea is de Engelse versie daarvan; `Mogelijke vertalingen:`/`Possib
 Overzichtspagina bij een bijbelgedeelte (bv. jakobos-4-1-2.md): in de kop `titel:` en `titel en:` in plaats van
 `lemma`. Zo'n pagina krijgt geen standaardinleiding en staat in de index boven de woorden.
 
+Vertaalgids: vertaalgids.md (uitgangspunten) + de tabellen uit VERTAALMANIFEST.md, zie concordantie_gids.py.
+
 Links: `[tekst](naam.md)` naar een ander woord, `[tekst](../lezer/jakobus-4.html)` naar een andere pagina van de site.
 
 Ondersteund: `#`, `##`, `###`, `- ` (lijst; een ingesprongen regel eronder hoort bij hetzelfde vers en komt
@@ -134,8 +136,8 @@ def inline(s):
     s = s.replace('&lt;u&gt;', '<u>').replace('&lt;/u&gt;', '</u>')
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
     s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<em>\1</em>', s)
-    # alleen links binnen de site: naam.md (ander woord) of ../map/pagina.html
-    return re.sub(r'\[([^\]]+)\]\((?:([\w-]+)\.md|(\.\./[\w./#-]+))\)',
+    # alleen links binnen de site: naam.md (ander woord), ../map/pagina.html of #kop op dezelfde pagina
+    return re.sub(r'\[([^\]]+)\]\((?:([\w-]+)\.md|(\.\./[\w./#-]+|#[\w-]+))\)',
                   lambda m: f'<a href="{m.group(2) + ".html" if m.group(2) else m.group(3)}">{m.group(1)}</a>', s)
 
 
@@ -325,21 +327,25 @@ def build(src_dir, out_dir):
     if not files:
         return
     os.makedirs(out_dir, exist_ok=True)
-    entries, gedeelten = [], []
+    import concordantie_gids as gids
+    entries, gedeelten, gids_body = [], [], None
     for f in files:
         slug = os.path.basename(f)[:-3]
         meta, text = parse(f)
         title, body = to_html(text)
         top = nav(('index.html', 'Concordantie', 'Concordance'), LEZER, HOME)
+        if slug == 'vertaalgids':                                # tabellen volgen uit VERTAALMANIFEST.md, zie onder
+            gids_body = top + '\n' + body
+            continue
         if 'titel' in meta:                                      # overzicht bij een bijbelgedeelte, geen woord
             open(os.path.join(out_dir, slug + '.html'), 'w', encoding='utf-8').write(
                 page(f'{meta["titel"]} — Concordantie', top + '\n' + body))
             gedeelten.append((slug, meta))
             continue
         title = meta.get('lemma', title or slug)
-        body = body.replace('<!--META-->', meta_html(meta) + '\n' + inleiding(meta, text), 1)
+        body = body.replace('<!--META-->', meta_html(meta) + '\n' + gids.bij_studie(title) + inleiding(meta, text), 1)
         open(os.path.join(out_dir, slug + '.html'), 'w', encoding='utf-8').write(
-            page(f'{title} — Concordantie', top + '\n' + body))
+            page(f'{title} — Concordantie', top + '\n' + body, gids.CSS))
         entries.append((title, slug, meta))
     kaal = lambda t: ''.join(c for c in unicodedata.normalize('NFD', t) if not unicodedata.combining(c)).lower()
     entries.sort(key=lambda e: kaal(e[0]))
@@ -353,8 +359,14 @@ def build(src_dir, out_dir):
         info = tw(html.escape(' · '.join(x[0] for x in d)), html.escape(' · '.join(x[1] for x in d)))
         items.append(f'<li><a href="{slug}.html">{html.escape(title)}</a><span class="info">{info}</span></li>')
     import concordantie_vol                      # de volledige concordantie: alle woorden op één pagina (Marco 27 dec.)
-    vol = concordantie_vol.build(out_dir, {unicodedata.normalize('NFC', t): s for t, s, _ in entries})
-    body = (nav(HOME, LEZER) + '\n<h1>' + tw('Concordantie', 'Concordance') + '</h1>\n' + vol
+    vol, zoek = concordantie_vol.build(out_dir, {unicodedata.normalize('NFC', t): s for t, s, _ in entries})
+    gidslink = ''
+    if gids_body:
+        open(os.path.join(out_dir, 'vertaalgids.html'), 'w', encoding='utf-8').write(
+            page('Vertaalgids — Concordantie', gids.pagina(gids_body, *zoek), gids.CSS))
+        gidslink = ('<p class="gidslink"><a href="vertaalgids.html">' + tw('Vertaalgids: uitgangspunten en vaste weergaven van deze vertaling',
+                    'Translation guide: principles and fixed renderings of this Dutch translation') + '</a></p>\n')
+    body = (nav(HOME, LEZER) + '\n<h1>' + tw('Concordantie', 'Concordance') + '</h1>\n' + gidslink + vol
             + '<details class="studies" id="woordstudies"><summary>' + tw('Woordstudies', 'Word studies') + f' ({len(entries)})</summary>\n'
             '<p class="uitleg">' + tw(
                 'Uitgewerkte pagina\'s van een kleiner aantal woorden, ingedeeld in groepen, met mogelijke vertalingen en lexicontekst.',
@@ -362,7 +374,7 @@ def build(src_dir, out_dir):
             + ('<h2>' + tw('Per bijbelgedeelte', 'By passage') + '</h2>\n<ul class="woorden">\n' + '\n'.join(overzicht)
                + '\n</ul>\n<h2>' + tw('Alle woordstudies', 'All word studies') + '</h2>\n' if overzicht else '')
             + '<ul class="woorden">\n' + '\n'.join(items) + '\n</ul></details>')
-    open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page('Concordantie', body, concordantie_vol.CSS))
+    open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page('Concordantie', body, concordantie_vol.CSS + gids.CSS))
     print(f'gezet: concordantie ({len(entries)} woorden)')
 
 

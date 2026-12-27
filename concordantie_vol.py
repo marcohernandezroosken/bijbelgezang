@@ -9,7 +9,7 @@ build() (aangeroepen door concordantie.py) schrijft
   data/<slug>.json   per boek de verzen [c:v, Grieks, Engels], pas opgehaald als een boek wordt opengeklapt
   ../lemma/<slug>.json  per boek {hoofdstuk: {vers: lemma's}}, voor de links vanuit de lezer (tools/lezer.js)
   concordantie.js    bron: tools/concordantie.js
-en geeft de HTML van het zoekgedeelte terug. Het n-de lemma van een vers hoort bij het n-de woord van de Griekse tekst.
+en geeft de HTML van het zoekgedeelte terug, met (nr, vormen, kaal) om een woord bij zijn lemma te zoeken (concordantie_gids.py). Het n-de lemma van een vers hoort bij het n-de woord van de Griekse tekst.
 """
 import collections
 import html
@@ -177,10 +177,13 @@ def build(out_dir, studies):
             studie[nr[x]] = slug
         else:
             print(f'  let op: woordstudie {lm} staat niet in de volledige concordantie')
+    import concordantie_gids
+    gids = concordantie_gids.koppel(nr, vormen, kaal)     # vertaalkeuzes uit VERTAALMANIFEST.md
     index = {'delen': [[k, nl, en] for k, nl, en, _ in DELEN],
              'boeken': [[s, nl, en, d, n] for s, nl, en, d, _, _, n in boeken],
              'rahlfs': [list(RAHLFS[k]) for k in los],
              'lemma': lemmas, 'oms': [oms.get(x, '') for x in lemmas], 'ook': ook, 'studie': studie,
+             'gids': {nr[x]: h for x, h in gids.items()},
              'alleen': {nr[x]: [[i, ' '.join(v)] for i, v in per.items()] for x, per in ra.items()},
              'tekst': ['\n'.join(' '.join('' if x == '-' else b36(nr[x]) for x in lm) for lm in b[5]) for b in boeken]}
     schrijf(os.path.join(data, 'index.json'), js(index))
@@ -191,7 +194,7 @@ def build(out_dir, studies):
     n = sum(tel.values())
     zonder = sum(1 for x in lemmas if x.startswith('='))
     print(f'gezet: volledige concordantie ({n} woorden, {len(lemmas) - zonder} lemma\'s, {zonder} vormen zonder lemma)')
-    return pagina(n, len(lemmas) - zonder)
+    return pagina(n, len(lemmas) - zonder), (nr, vormen, kaal)
 
 
 def pagina(n, n_lemma):
