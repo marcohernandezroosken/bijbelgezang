@@ -183,6 +183,14 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .par .c[hidden]{display:none!important}
 .par .fn{color:var(--accent);cursor:pointer;font-size:.7em;padding:0 .15em}
 .par .fnt{font-size:.85em;color:var(--mute);font-style:italic}
+/* vertaalnoot (Marco 27 dec.): rustig grijs rondje achter het vers, opent de verdediging van een vertaalkeuze */
+.par .vnb{appearance:none;border:0;background:none;padding:.35em .4em;margin:-.35em 0 -.35em .05em;cursor:pointer;font-size:.8em;line-height:1;vertical-align:.12em}
+.par .vnb::before{content:"";display:block;width:.42em;height:.42em;border:1.5px solid var(--mute);border-radius:50%;opacity:.75}
+.par .vnb:hover::before,.par .vnb[aria-expanded=true]::before{border-color:var(--accent);background:var(--accent);opacity:1}
+.par .vnt{display:block;margin:.5em 0 .9em;padding:.1em 0 .1em .9em;border-left:2px solid var(--line);color:var(--mute);font-size:.85em;line-height:1.5}
+.par .vnt[hidden]{display:none}
+.par .vnt b{display:block;font-weight:600}
+.par .vnt span{display:block;margin:.3em 0 0}
 .par .zing{display:block;font-size:.85em;margin:.2em 0}
 .par .zing a{color:var(--accent)}
 .par .c.lit{background:rgba(var(--accent-rgb),.11);border-radius:5px;box-shadow:0 0 0 .2em rgba(var(--accent-rgb),.11)}
