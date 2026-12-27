@@ -2,14 +2,10 @@
 # niet met de hand bewerken
 label:         The faithful sayings
 chapter:       
-heading:       1 Timotheos 1:15; 3:16; 6:15–16; 2 Timotheos 2:11–13; Titos 3:3–8
+heading:       1 Timotheos 3:16; 2 Timotheos 2:11–13; Titos 3:8, 3–7
 toon:          III.5
 pointering:    palmer
 transpose:     G
-
-~ 1 Tim. 1:15 This is a faithful saying, and worthy of all acceptation, that
-1 Tim. 1:15 Christ Je/sus |came |in|to |the =world
-   to |save |sin|ners.
 
 ~ 1 Tim. 3:16 And without controversy great is the mystery of godliness:
 1 Tim. 3:16 God was |ma|ni|fest |in =the =flesh,
@@ -18,15 +14,6 @@ transpose:     G
    preached unto |the |Gen|tiles,
    be|lieved |on |in |the =world,
    received |up |in|to =glo=ry.
-
-~ 1 Tim. 6:15 Which in his times he shall shew,
-1 Tim. 6:15 Who is the blessed and |on|ly |Po|ten=tate,
-   the King of kings, and |Lord |of |lords;
-
-16. Who only hath im|mor|ta|li|ty,
-   dwelling in the light which no man can ap|proach |un|to;
-   whom no man hath |seen, |nor |can |see:
-   to whom be honour and power ever|last|ing. |A=men.
 
 ~ 2 Tim. 2:11 It is a faithful saying:
 2 Tim. 2:11 For if we |be |dead |with |him,
@@ -38,7 +25,9 @@ transpose:     G
 13. If we believe not, yet he a|bi|deth |faith|ful:
    he cannot de|ny |him|self.
 
-Tit. 3:3 We ourselves also were sometimes foolish, disobedient, deceived, serving divers |lusts |and |plea|sures,
+~ Tit. 3:8 This is a faithful saying:
+
+3. We ourselves also were sometimes foolish, disobedient, deceived, serving divers |lusts |and |plea|sures,
    living in malice and envy, hateful, and hating |one |a|no=ther.
 
 4. But after that the |kind|ness |and |love
@@ -52,5 +41,3 @@ Tit. 3:3 We ourselves also were sometimes foolish, disobedient, deceived, servin
 
 7. That being |jus|ti|fied |by =his =grace,
    we should be made heirs according to the hope of e|ter|nal |life.
-
-~ 8 This is a faithful saying, and these things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.

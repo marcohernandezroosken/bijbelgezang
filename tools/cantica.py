@@ -15,12 +15,12 @@ NT = [
     ("cant-romeinen-11", "Ode van Paulos", "Ode of Paulos", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
-     [("nt", "1-timoteus", 1, 15, 15), ("nt", "1-timoteus", 3, 16, 16),
-      ("nt", "1-timoteus", 6, 15, 16), ("nt", "2-timoteus", 2, 11, 13),
+     # Marco 27 dec.: 1 Tim. 1:15 en 6:15-16 eruit
+     [("nt", "1-timoteus", 3, 16, 16), ("nt", "2-timoteus", 2, 11, 13),
       # Marco 24 dec.: Titos 3:3-7 hoort hier ook bij (3:8 noemt het een "faithful saying"), i.p.v. een
-      # eigen canticle; vanaf "we ourselves also" (3:3 begint met "For", weg); vers 8 (het postscript
-      # "This is a faithful saying...") erbij als rubriek, niet gezongen (VERTELLING).
-      ("nt", "titus", 3, 3, 8)]),
+      # eigen canticle; vanaf "we ourselves also" (3:3 begint met "For", weg). Marco 27 dec.: vers 8 staat
+      # vooraan, als rubriek en alleen "This is a faithful saying" (VERTELLING, RUBRIEK_KORT).
+      ("nt", "titus", 3, 8, 8), ("nt", "titus", 3, 3, 7)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
     ("cant-petros", "Belijdenis uit 1 Petros", "Confession from 1 Petros", [("nt", "1-petrus", 2, 22, 24)]),
@@ -119,11 +119,8 @@ TONEN = {
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
 WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
             ("openbaring", "19:4"): "*", ("titus", "3:3"): "For "}   # Marco 24 dec.: begint bij "we ourselves also"
-            # 1 Tim. 1:16 stond hier verborgen ("*"); nu 1:17 weg is (Marco 23 dec.) weer getoond, anders is de
-            # eerste regel van "De getrouwe woorden" te kort (alleen 1:15).
-# WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt (Marco 21 dec.: "of whom I am chief" weg)
-WEGLATEN_EIND = {("1-timoteus", "1:15"): "; of whom I am chief.",
-                  # Marco 23 dec.: Belijdenis van Petros eindigt bij "should live unto righteousness" (de rest spreekt
+# WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt
+WEGLATEN_EIND = {# Marco 23 dec.: Belijdenis van Petros eindigt bij "should live unto righteousness" (de rest spreekt
                   # de lezer("s) aan met "ye").
                   ("1-petrus", "2:24"): ": by whose stripes ye were healed."}
 AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
@@ -220,9 +217,6 @@ INDELING = {
     ("hebreeen", "11:34"): "Quenched the violence of fire, escaped the edge of the sword, / out of weakness were made strong, / waxed valiant in fight, / turned to flight the armies of the aliens.",
     ("hebreeen", "11:35"): "Women received their dead raised to life again: / and others were tortured, not accepting deliverance; / that they might obtain / a better resurrection:",
     ("hebreeen", "11:38"): "(Of whom the world was not worthy:) / they wandered in deserts, and in mountains, and in dens and caves of the earth.",
-    # Marco 24 dec.: eigen halfregel voor "to save sinners" i.p.v. een buiging binnen de mediatie
-    # (reciteernoot niet overslaan; de terminatie wordt vanzelf ingekort als er te weinig lettergrepen zijn).
-    ("1-timoteus", "1:15"): "Christ Jesus came into the world / to save sinners.",
     ("1-timoteus", "3:16"): "God was manifest in the flesh, / justified in the Spirit, / seen of angels, / "
                             "preached unto the Gentiles, / believed on in the world, / received up into glory.",
     # Marco 24 dec.: zeer korte opsommingen (4+ parallellen) samengevoegd tot een redelijke minimumlengte
@@ -293,10 +287,8 @@ HV = set(ZANGERS) | {f"cant-hooglied-{i}" for i in range(1, 7)}
 VERTELLING = {
     ("1-korintiers", "5:7"): ("Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even", ""),
     ("1-timoteus", "3:16"): ("And without controversy great is the mystery of godliness:", ""),
-    ("1-timoteus", "6:15"): ("Which in his times he shall shew,", ""),
     ("2-timoteus", "2:11"): ("It is a faithful saying:", ""),
-    ("titus", "3:8"): ("*", ""),   # Marco 24 dec.: het postscript, niet gezongen (toepassing: "I will that thou...")
-    ("1-timoteus", "1:15"): ("This is a faithful saying, and worthy of all acceptation, that", ""),
+    ("titus", "3:8"): ("*", ""),   # niet gezongen; ingekort in RUBRIEK_KORT
     ("hooglied", "1:1"): ("*", ""),
     ("jesaja", "6:3"): ("And one cried to the other, and they said,", ""),
     ("matteus", "21:9"): ("And the multitudes that went before, and that followed, cried, saying,", ""),
@@ -318,6 +310,10 @@ VERTELLING = {
     ("openbaring", "19:6"): ("And I heard as it were the voice of a great multitude, and as the voice of many waters, and as "
                             "the voice of mighty thunderings, saying,", ""),
 }
+
+# RUBRIEK_KORT: (boek, "h:v") -> kortere rubriek voor een vers dat in VERTELLING helemaal verhaal ("*") is
+# (Marco 27 dec.: van Titos 3:8 alleen "This is a faithful saying", vóór 3:3-7).
+RUBRIEK_KORT = {("titus", "3:8"): "This is a faithful saying:"}
 
 NAMEN_NL = {"johannes": "Joannes", "romeinen": "Romeinen", "1-korintiers": "1 Korintiërs", "efeziers": "Efeziërs",
             "1-timoteus": "1 Timotheos", "2-timoteus": "2 Timotheos", "titus": "Titos", "hebreeen": "Hebreeën",

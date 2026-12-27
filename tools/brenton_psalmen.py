@@ -468,7 +468,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
                     t = t[len(weg):].strip()
                 begin, eind = cantica.VERTELLING.get((boek, ref), ("", ""))
                 if begin == "*":
-                    voor, t = t, ""
+                    voor, t = cantica.RUBRIEK_KORT.get((boek, ref), t), ""
                 elif begin:
                     assert t.startswith(begin), (boek, ref, begin)
                     voor, t = begin, t[len(begin):].strip()
