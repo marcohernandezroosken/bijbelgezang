@@ -40,7 +40,7 @@ Possible translations: gird · put on · strap on
   And Jesbi, who was of the progeny of Rapha, and the head of whose spear was three hundred shekels of brass in weight, who also was <u>girt</u> with a club, even he thought to smite David.
 - **4 Koninkr 1:8** καὶ εἶπον πρὸς αὐτόν ἀνὴρ δασὺς καὶ ζώνην δερματίνην **περιεζωσμένος** τὴν ὀσφὺν αὐτοῦ καὶ εἶπεν Ηλιου ὁ Θεσβίτης οὗτός ἐστιν
   And they said to him, He was a hairy man, and <u>girt</u> with a leathern girdle about his loins. And he said, This is Eliu the Thesbite.
-- **1 Kron 15:27** καὶ Δαυιδ **περιεζωσμένος** ἐν στολῇ βυσσίνῃ καὶ πάντες οἱ Λευῖται αἴροντες τὴν κιβωτὸν διαθήκης κυρίου καὶ οἱ ψαλτῳδοὶ καὶ Χωνενιας ὁ ἄρχων τῶν ᾠδῶν τῶν ᾀδόντων καὶ ἐπὶ Δαυιδ στολὴ βυσσίνη
+- **1 Aanv 15:27** καὶ Δαυιδ **περιεζωσμένος** ἐν στολῇ βυσσίνῃ καὶ πάντες οἱ Λευῖται αἴροντες τὴν κιβωτὸν διαθήκης κυρίου καὶ οἱ ψαλτῳδοὶ καὶ Χωνενιας ὁ ἄρχων τῶν ᾠδῶν τῶν ᾀδόντων καὶ ἐπὶ Δαυιδ στολὴ βυσσίνη
   And David was <u>girt</u> with a fine linen robe, and all the Levites who were bearing the ark of the covenant of the Lord, and the singers, and Chonenias the master of the band of singers; also upon David there was a robe of fine linen.
 - **Ps 44:4** **περίζωσαι** τὴν ῥομφαίαν σου ἐπὶ τὸν μηρόν σου δυνατέ τῇ ὡραιότητί σου καὶ τῷ κάλλει σου
   <u>Gird</u> thy sword upon thy thigh, O Mighty One, in thy comeliness, and in thy beauty;

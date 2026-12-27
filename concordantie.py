@@ -104,7 +104,7 @@ BOEK_EN = {
     'Gen': 'Gen', 'Ex': 'Exod', 'Lev': 'Lev', 'Num': 'Num', 'Deut': 'Deut', 'Joz': 'Josh', 'Joz(A)': 'Josh(A)',
     'Richt': 'Judg', 'Richt(A)': 'Judg(A)', 'Ruth': 'Ruth', '1 Koninkr': '1 Kgdms',
     '2 Koninkr': '2 Kgdms', '3 Koninkr': '3 Kgdms', '4 Koninkr': '4 Kgdms',
-    '1 Kron': '1 Chr', '2 Kron': '2 Chr', '1 Esdr': '1 Esd', '2 Esdr': '2 Esd', 'Est': 'Esth', 'Judit': 'Jdt',
+    '1 Aanv': '1 Suppl', '2 Aanv': '2 Suppl', '1 Esdr': '1 Esd', '2 Esdr': '2 Esd', 'Est': 'Esth', 'Judit': 'Jdt',
     'Tob': 'Tob', 'Tob(S)': 'Tob(S)', '1 Makk': '1 Macc', '2 Makk': '2 Macc', '3 Makk': '3 Macc', '4 Makk': '4 Macc',
     'Ps': 'Ps', 'Oden': 'Odes', 'Spr': 'Prov', 'Pred': 'Eccl', 'Hgl': 'Song', 'Job': 'Job', 'Wijsh': 'Wis',
     'Sir': 'Sir', 'PsSal': 'Pss. Sol.', 'Hos': 'Hos', 'Micha': 'Mic', 'Amos': 'Amos', 'Joël': 'Joel', 'Jona': 'Jonah',

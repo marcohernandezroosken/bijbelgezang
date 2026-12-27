@@ -18,13 +18,13 @@ Possible translations: set up · establish · make firm
   He shall build for me a house to my name, and I will <u>set up</u> his throne even for ever.
 - **2 Koninkr 7:16** καὶ πιστωθήσεται ὁ οἶκος αὐτοῦ καὶ ἡ βασιλεία αὐτοῦ ἕως αἰῶνος ἐνώπιον ἐμοῦ καὶ ὁ θρόνος αὐτοῦ ἔσται **ἀνωρθωμένος** εἰς τὸν αἰῶνα
   And his house shall be made sure, and his kingdom for ever before me, and his throne shall be <u>set up</u> for ever.
-- **1 Kron 17:12** αὐτὸς οἰκοδομήσει μοι οἶκον καὶ **ἀνορθώσω** τὸν θρόνον αὐτοῦ ἕως αἰῶνος
+- **1 Aanv 17:12** αὐτὸς οἰκοδομήσει μοι οἶκον καὶ **ἀνορθώσω** τὸν θρόνον αὐτοῦ ἕως αἰῶνος
   He shall build me a house, and I will <u>set up</u> his throne for ever.
-- **1 Kron 17:14** καὶ πιστώσω αὐτὸν ἐν οἴκῳ μου καὶ ἐν βασιλείᾳ αὐτοῦ ἕως αἰῶνος καὶ ὁ θρόνος αὐτοῦ ἔσται **ἀνωρθωμένος** ἕως αἰῶνος
+- **1 Aanv 17:14** καὶ πιστώσω αὐτὸν ἐν οἴκῳ μου καὶ ἐν βασιλείᾳ αὐτοῦ ἕως αἰῶνος καὶ ὁ θρόνος αὐτοῦ ἔσται **ἀνωρθωμένος** ἕως αἰῶνος
   And I will establish him in my house and in his kingdom for ever; and his throne shall be <u>set up</u> for ever.
-- **1 Kron 17:24** λεγόντων κύριε κύριε παντοκράτωρ θεὸς Ισραηλ καὶ ὁ οἶκος Δαυιδ παιδός σου **ἀνωρθωμένος** ἐναντίον σου
+- **1 Aanv 17:24** λεγόντων κύριε κύριε παντοκράτωρ θεὸς Ισραηλ καὶ ὁ οἶκος Δαυιδ παιδός σου **ἀνωρθωμένος** ἐναντίον σου
   And let thy name be established and magnified for ever, men saying, Lord, Lord, Almighty God of Israel: and let the house of thy servant David be <u>established</u> before thee.
-- **1 Kron 22:10** οὗτος οἰκοδομήσει οἶκον τῷ ὀνόματί μου καὶ οὗτος ἔσται μοι εἰς υἱὸν κἀγὼ αὐτῷ εἰς πατέρα καὶ **ἀνορθώσω** θρόνον βασιλείας αὐτοῦ ἐν Ισραηλ ἕως αἰῶνος
+- **1 Aanv 22:10** οὗτος οἰκοδομήσει οἶκον τῷ ὀνόματί μου καὶ οὗτος ἔσται μοι εἰς υἱὸν κἀγὼ αὐτῷ εἰς πατέρα καὶ **ἀνορθώσω** θρόνον βασιλείας αὐτοῦ ἐν Ισραηλ ἕως αἰῶνος
   He shall build a house to my name; and he shall be a son to me, and I will be a father to him; and I will <u>establish</u> the throne of his kingdom in Israel for ever.
 - **Spr 24:3** μετὰ σοφίας οἰκοδομεῖται οἶκος καὶ μετὰ συνέσεως **ἀνορθοῦται**
   A house is built by wisdom, and is <u>set up</u> by understanding.

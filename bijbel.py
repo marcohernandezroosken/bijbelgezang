@@ -34,7 +34,7 @@ OT = [
     ("Numeri", "numeri", 36), ("Deuteronomium", "deuteronomium", 34), ("Jozua", "jozua", 24),
     ("Richteren", "richteren", 21), ("Ruth", "ruth", 4), ("1 Koninkrijken", "1-samuel", 31),
     ("2 Koninkrijken", "2-samuel", 24), ("3 Koninkrijken", "1-koningen", 22), ("4 Koninkrijken", "2-koningen", 25),
-    ("1 Kronieken", "1-kronieken", 29), ("2 Kronieken", "2-kronieken", 36), ("Ezra", "ezra", 10),
+    ("1 Aanvullingen", "1-kronieken", 29), ("2 Aanvullingen", "2-kronieken", 36), ("Ezra", "ezra", 10),
     ("Nehemia", "nehemia", 13), ("Esther", "esther", 10), ("Job", "job", 42),
     ("Psalmen", "psalmen", 151), ("Spreuken", "spreuken", 31), ("Prediker", "prediker", 12),
     ("Hooglied", "hooglied", 8), ("Jesaja", "jesaja", 66), ("Jeremia", "jeremia", 52),
@@ -88,6 +88,8 @@ ALIAS = {"Lukas": "Loukas", "Lucas": "Loukas", "Matteüs": "Matthaios", "Matthe�
          "Petrus": "Petros", "Judas": "Joudas", "Timoteüs": "Timotheos", "Timotheüs": "Timotheos",
          "Titus": "Titos",
          "1 Samuël": "1 Koninkrijken", "2 Samuël": "2 Koninkrijken", "1 Koningen": "3 Koninkrijken", "2 Koningen": "4 Koninkrijken",
+         "1 Kronieken": "1 Aanvullingen", "2 Kronieken": "2 Aanvullingen",
+         "1 Chronicles": "1 Supplements", "2 Chronicles": "2 Supplements",   # alleen voor het Engelse zoekveld
          # de namen met klemtoonteken (tot 25 dec. 2026) blijven werken in tekst/
          "Matthaíos": "Matthaios", "Márkos": "Markos", "Lóukas": "Loukas", "Ioánnes": "Joannes", "Iákobos": "Jakobos", "Pétros": "Petros", "Ióudas": "Joudas", "Timótheos": "Timotheos", "Títos": "Titos", "Filémon": "Filemon"}
 for _k, _v in list(ALIAS.items()):

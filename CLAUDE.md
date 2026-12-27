@@ -444,7 +444,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam; OT (Marco 26 dec.) eenvoudig: Romeinse cijfers per boek (Hooglied I–VI, Klaagliederen I–V), verder de soort tekst volgens het Grieks: ode, gebed, zegening, hymne, lofprijzing of lied (`OT` in tools/cantica.py).
 
 ## Naamgeving (Marco 25 dec. 2026: versie D gekozen)
-**1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
+**1–2 Aanvullingen** (EN Supplements; Paraleipomenon, was Kronieken; concordantie `1 Aanv`, EN `1 Suppl`; Marco 27 dec.), **1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
 zoekveld kent de oude namen). Op de Nederlandse site staat de boekverwijzing boven een Engelse canticle in het Nederlands (`plaats_nl` in build.py).
 Alle namen op de site (NL en EN), in tekst/ en in de code: de Griekse transliteratie ZONDER klemtoonteken. Regels:
 - trema waar een e na een klinker een lettergreep opent (Daniël, Joël, Oseë, Neëmias) en waar het al stond (Abraäm, Moüses);

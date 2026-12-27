@@ -288,57 +288,57 @@ Possible translations: make war · fight · attack
   So Rapsakes returned, and found the king of Assyria <u>warring</u> against Lobna: for he heard that he had departed from Lachis.
 - **4 Koninkr 19:9** καὶ ἤκουσεν περὶ Θαρακα βασιλέως Αἰθιόπων λέγων ἰδοὺ ἐξῆλθεν **πολεμεῖν** μετὰ σοῦ καὶ ἐπέστρεψεν καὶ ἀπέστειλεν ἀγγέλους πρὸς Εζεκιαν λέγων
   And he heard concerning Tharaca king of the Ethiopians, saying, Behold, he is come forth to <u>fight</u> with thee: and he returned, and sent messengers to Ezekias, saying,
-- **1 Kron 7:11** πάντες οὗτοι υἱοὶ Ιαδιηλ ἄρχοντες τῶν πατριῶν ἰσχυροὶ δυνάμει ἑπτακαίδεκα χιλιάδες καὶ διακόσιοι ἐκπορευόμενοι δυνάμει τοῦ **πολεμεῖν**
+- **1 Aanv 7:11** πάντες οὗτοι υἱοὶ Ιαδιηλ ἄρχοντες τῶν πατριῶν ἰσχυροὶ δυνάμει ἑπτακαίδεκα χιλιάδες καὶ διακόσιοι ἐκπορευόμενοι δυνάμει τοῦ **πολεμεῖν**
   All these were the sons of Jediel, chiefs of their families, men of might, seventeen thousand and two hundred, going forth to <u>war</u> with might.
-- **1 Kron 7:40** πάντες οὗτοι υἱοὶ Ασηρ πάντες ἄρχοντες πατριῶν ἐκλεκτοὶ ἰσχυροὶ δυνάμει ἄρχοντες ἡγούμενοι ἀριθμὸς αὐτῶν εἰς παράταξιν τοῦ **πολεμεῖν** ἀριθμὸς αὐτῶν ἄνδρες εἴκοσι ἓξ χιλιάδες
+- **1 Aanv 7:40** πάντες οὗτοι υἱοὶ Ασηρ πάντες ἄρχοντες πατριῶν ἐκλεκτοὶ ἰσχυροὶ δυνάμει ἄρχοντες ἡγούμενοι ἀριθμὸς αὐτῶν εἰς παράταξιν τοῦ **πολεμεῖν** ἀριθμὸς αὐτῶν ἄνδρες εἴκοσι ἓξ χιλιάδες
   All these were the sons of Aser, all heads of families, choice, mighty men, chief leaders: their number for <u>battle</u> array—their number was twenty-six thousand men.
-- **1 Kron 10:1** καὶ ἀλλόφυλοι **ἐπολέμησαν** πρὸς Ισραηλ καὶ ἔφυγον ἀπὸ προσώπου ἀλλοφύλων καὶ ἔπεσον τραυματίαι ἐν ὄρει Γελβουε
+- **1 Aanv 10:1** καὶ ἀλλόφυλοι **ἐπολέμησαν** πρὸς Ισραηλ καὶ ἔφυγον ἀπὸ προσώπου ἀλλοφύλων καὶ ἔπεσον τραυματίαι ἐν ὄρει Γελβουε
   Now the Philistines <u>warred</u> against Israel; and they fled from before the Philistines, and fell down slain in mount Gelbue.
-- **1 Kron 11:8** καὶ ᾠκοδόμησεν τὴν πόλιν κύκλῳ καὶ **ἐπολέμησεν** καὶ ἔλαβεν τὴν πόλιν
+- **1 Aanv 11:8** καὶ ᾠκοδόμησεν τὴν πόλιν κύκλῳ καὶ **ἐπολέμησεν** καὶ ἔλαβεν τὴν πόλιν
   And he fortified the city round about.
   NB: Deze woorden ontbreken in Brentons Griekse tekst.
   Note: These words are missing in Brenton's Greek text.
-- **1 Kron 18:10** καὶ ἀπέστειλεν τὸν Ιδουραμ υἱὸν αὐτοῦ πρὸς τὸν βασιλέα Δαυιδ τοῦ ἐρωτῆσαι αὐτὸν τὰ εἰς εἰρήνην καὶ τοῦ εὐλογῆσαι αὐτὸν ὑπὲρ οὗ **ἐπολέμησεν** τὸν Αδρααζαρ καὶ ἐπάταξεν αὐτόν ὅτι ἀνὴρ πολέμιος Θωα ἦν τῷ Αδρααζαρ καὶ πάντα τὰ σκεύη ἀργυρᾶ καὶ χρυσᾶ
+- **1 Aanv 18:10** καὶ ἀπέστειλεν τὸν Ιδουραμ υἱὸν αὐτοῦ πρὸς τὸν βασιλέα Δαυιδ τοῦ ἐρωτῆσαι αὐτὸν τὰ εἰς εἰρήνην καὶ τοῦ εὐλογῆσαι αὐτὸν ὑπὲρ οὗ **ἐπολέμησεν** τὸν Αδρααζαρ καὶ ἐπάταξεν αὐτόν ὅτι ἀνὴρ πολέμιος Θωα ἦν τῷ Αδρααζαρ καὶ πάντα τὰ σκεύη ἀργυρᾶ καὶ χρυσᾶ
   And he sent Aduram his son to king David to ask how he was, and to congratulate him because he had <u>fought</u> against Adraazar, and smitten him; for Thoa was the enemy of Adraazar.
-- **1 Kron 19:7** καὶ ἐμισθώσαντο ἑαυτοῖς δύο καὶ τριάκοντα χιλιάδας ἁρμάτων καὶ τὸν βασιλέα Μωχα καὶ τὸν λαὸν αὐτοῦ καὶ ἦλθον καὶ παρενέβαλον κατέναντι Μαιδαβα καὶ οἱ υἱοὶ Αμμων συνήχθησαν ἐκ τῶν πόλεων αὐτῶν καὶ ἦλθον εἰς τὸ **πολεμῆσαι**
+- **1 Aanv 19:7** καὶ ἐμισθώσαντο ἑαυτοῖς δύο καὶ τριάκοντα χιλιάδας ἁρμάτων καὶ τὸν βασιλέα Μωχα καὶ τὸν λαὸν αὐτοῦ καὶ ἦλθον καὶ παρενέβαλον κατέναντι Μαιδαβα καὶ οἱ υἱοὶ Αμμων συνήχθησαν ἐκ τῶν πόλεων αὐτῶν καὶ ἦλθον εἰς τὸ **πολεμῆσαι**
   And they hired for themselves two and thirty thousand chariots, and the king of Maacha and his people; and they came and encamped before Medaba: and the children of Ammon assembled out of their cities, and came to <u>fight</u>.
-- **1 Kron 19:10** καὶ εἶδεν Ιωαβ ὅτι γεγόνασιν ἀντιπρόσωποι τοῦ **πολεμεῖν** πρὸς αὐτὸν κατὰ πρόσωπον καὶ ἐξόπισθεν καὶ ἐξελέξατο ἐκ παντὸς νεανίου ἐξ Ισραηλ καὶ παρετάξαντο ἐναντίον τοῦ Σύρου
+- **1 Aanv 19:10** καὶ εἶδεν Ιωαβ ὅτι γεγόνασιν ἀντιπρόσωποι τοῦ **πολεμεῖν** πρὸς αὐτὸν κατὰ πρόσωπον καὶ ἐξόπισθεν καὶ ἐξελέξατο ἐκ παντὸς νεανίου ἐξ Ισραηλ καὶ παρετάξαντο ἐναντίον τοῦ Σύρου
   And Joab saw that they were fronting him to <u>fight</u> against him before and behind, and he chose some out of all the young men of Israel, and they set themselves in array against the Syrian.
-- **1 Kron 19:17** καὶ ἀπηγγέλη τῷ Δαυιδ καὶ συνήγαγεν τὸν πάντα Ισραηλ καὶ διέβη τὸν Ιορδάνην καὶ ἦλθεν ἐπ᾿ αὐτοὺς καὶ παρετάξατο ἐπ᾿ αὐτούς καὶ παρατάσσεται Σύρος ἐξ ἐναντίας Δαυιδ καὶ **ἐπολέμησαν** αὐτόν
+- **1 Aanv 19:17** καὶ ἀπηγγέλη τῷ Δαυιδ καὶ συνήγαγεν τὸν πάντα Ισραηλ καὶ διέβη τὸν Ιορδάνην καὶ ἦλθεν ἐπ᾿ αὐτοὺς καὶ παρετάξατο ἐπ᾿ αὐτούς καὶ παρατάσσεται Σύρος ἐξ ἐναντίας Δαυιδ καὶ **ἐπολέμησαν** αὐτόν
   And it was told David; and he gathered all Israel, and crossed over Jordan, and came upon them, and set the battle in array against them. So David set his army in array to <u>fight</u> against the Syrians, and they fought against him.
-- **2 Kron 11:1** καὶ ἦλθεν Ροβοαμ εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὸν Ιουδαν καὶ Βενιαμιν ἑκατὸν ὀγδοήκοντα χιλιάδας νεανίσκων ποιούντων πόλεμον καὶ **ἐπολέμει** πρὸς Ισραηλ τοῦ ἐπιστρέψαι τὴν βασιλείαν τῷ Ροβοαμ
+- **2 Aanv 11:1** καὶ ἦλθεν Ροβοαμ εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὸν Ιουδαν καὶ Βενιαμιν ἑκατὸν ὀγδοήκοντα χιλιάδας νεανίσκων ποιούντων πόλεμον καὶ **ἐπολέμει** πρὸς Ισραηλ τοῦ ἐπιστρέψαι τὴν βασιλείαν τῷ Ροβοαμ
   And Roboam came to Jerusalem; and he assembled Juda and Benjamin, a hundred and eighty thousand young men fit for war, and he <u>waged war</u> with Israel to recover the kingdom to Roboam.
-- **2 Kron 11:4** τάδε λέγει κύριος οὐκ ἀναβήσεσθε καὶ οὐ **πολεμήσετε** πρὸς τοὺς ἀδελφοὺς ὑμῶν ἀποστρέφετε ἕκαστος εἰς τὸν οἶκον αὐτοῦ ὅτι παρ᾿ ἐμοῦ ἐγένετο τὸ ῥῆμα τοῦτο καὶ ἐπήκουσαν τοῦ λόγου κυρίου καὶ ἀπεστράφησαν τοῦ μὴ πορευθῆναι ἐπὶ Ιεροβοαμ
+- **2 Aanv 11:4** τάδε λέγει κύριος οὐκ ἀναβήσεσθε καὶ οὐ **πολεμήσετε** πρὸς τοὺς ἀδελφοὺς ὑμῶν ἀποστρέφετε ἕκαστος εἰς τὸν οἶκον αὐτοῦ ὅτι παρ᾿ ἐμοῦ ἐγένετο τὸ ῥῆμα τοῦτο καὶ ἐπήκουσαν τοῦ λόγου κυρίου καὶ ἀπεστράφησαν τοῦ μὴ πορευθῆναι ἐπὶ Ιεροβοαμ
   Thus saith the Lord, Ye shall not go up, and ye shall not <u>war</u> against your brethren: return every one to his home; for this thing is of me. And they hearkened to the word of the Lord, and returned from going against Jeroboam.
-- **2 Kron 12:15** καὶ λόγοι Ροβοαμ οἱ πρῶτοι καὶ οἱ ἔσχατοι οὐκ ἰδοὺ γεγραμμένοι ἐν τοῖς λόγοις Σαμαια τοῦ προφήτου καὶ Αδδω τοῦ ὁρῶντος καὶ πράξεις αὐτοῦ καὶ **ἐπολέμει** Ροβοαμ τὸν Ιεροβοαμ πάσας τὰς ἡμέρας
+- **2 Aanv 12:15** καὶ λόγοι Ροβοαμ οἱ πρῶτοι καὶ οἱ ἔσχατοι οὐκ ἰδοὺ γεγραμμένοι ἐν τοῖς λόγοις Σαμαια τοῦ προφήτου καὶ Αδδω τοῦ ὁρῶντος καὶ πράξεις αὐτοῦ καὶ **ἐπολέμει** Ροβοαμ τὸν Ιεροβοαμ πάσας τὰς ἡμέρας
   And the acts of Roboam, the first and the last, behold, are they not written in the book of Samaia the prophet, and Addo the seer, with his achievements.
   NB: Deze woorden ontbreken in Brentons Griekse tekst.
   Note: These words are missing in Brenton's Greek text.
-- **2 Kron 13:12** καὶ ἰδοὺ μεθ᾿ ἡμῶν ἐν ἀρχῇ κύριος καὶ οἱ ἱερεῖς αὐτοῦ καὶ αἱ σάλπιγγες τῆς σημασίας τοῦ σημαίνειν ἐφ᾿ ὑμᾶς οἱ υἱοὶ τοῦ Ισραηλ **πολεμήσετε** πρὸς κύριον θεὸν τῶν πατέρων ἡμῶν ὅτι οὐκ εὐοδωθήσεται ὑμῖν
+- **2 Aanv 13:12** καὶ ἰδοὺ μεθ᾿ ἡμῶν ἐν ἀρχῇ κύριος καὶ οἱ ἱερεῖς αὐτοῦ καὶ αἱ σάλπιγγες τῆς σημασίας τοῦ σημαίνειν ἐφ᾿ ὑμᾶς οἱ υἱοὶ τοῦ Ισραηλ **πολεμήσετε** πρὸς κύριον θεὸν τῶν πατέρων ἡμῶν ὅτι οὐκ εὐοδωθήσεται ὑμῖν
   And, behold, the Lord and his priests are with us at our head, and the signal trumpets to sound an alarm over us. Children of Israel, <u>fight</u> not against the Lord God of our fathers; for ye shall not prosper.
-- **2 Kron 15:6** καὶ **πολεμήσει** ἔθνος πρὸς ἔθνος καὶ πόλις πρὸς πόλιν ὅτι ὁ θεὸς ἐξέστησεν αὐτοὺς ἐν πάσῃ θλίψει
+- **2 Aanv 15:6** καὶ **πολεμήσει** ἔθνος πρὸς ἔθνος καὶ πόλις πρὸς πόλιν ὅτι ὁ θεὸς ἐξέστησεν αὐτοὺς ἐν πάσῃ θλίψει
   And nation shall <u>fight</u> against nation, and city against city; for God has confounded them with every kind of affliction.
-- **2 Kron 17:10** καὶ ἐγένετο ἔκστασις κυρίου ἐπὶ πάσαις ταῖς βασιλείαις τῆς γῆς ταῖς κύκλῳ Ιουδα καὶ οὐκ **ἐπολέμουν** πρὸς Ιωσαφατ
+- **2 Aanv 17:10** καὶ ἐγένετο ἔκστασις κυρίου ἐπὶ πάσαις ταῖς βασιλείαις τῆς γῆς ταῖς κύκλῳ Ιουδα καὶ οὐκ **ἐπολέμουν** πρὸς Ιωσαφατ
   And a terror of the Lord was upon all the kingdoms of the land round about Juda, and they made no <u>war</u> against Josaphat.
-- **2 Kron 18:30** καὶ βασιλεὺς Συρίας ἐνετείλατο τοῖς ἄρχουσιν τῶν ἁρμάτων τοῖς μετ᾿ αὐτοῦ λέγων μὴ **πολεμεῖτε** τὸν μικρὸν καὶ τὸν μέγαν ἀλλ᾿ ἢ τὸν βασιλέα Ισραηλ μόνον
+- **2 Aanv 18:30** καὶ βασιλεὺς Συρίας ἐνετείλατο τοῖς ἄρχουσιν τῶν ἁρμάτων τοῖς μετ᾿ αὐτοῦ λέγων μὴ **πολεμεῖτε** τὸν μικρὸν καὶ τὸν μέγαν ἀλλ᾿ ἢ τὸν βασιλέα Ισραηλ μόνον
   Now the king of Syria had commanded the captains of the chariots that were with him, saying, <u>Fight</u> neither against small nor great, but only against the king of Israel.
-- **2 Kron 18:31** καὶ ἐγένετο ὡς εἶδον οἱ ἄρχοντες τῶν ἁρμάτων τὸν Ιωσαφατ καὶ αὐτοὶ εἶπαν Βασιλεὺς Ισραηλ ἐστίν καὶ ἐκύκλωσαν αὐτὸν τοῦ **πολεμεῖν** καὶ ἐβόησεν Ιωσαφατ καὶ κύριος ἔσωσεν αὐτόν καὶ ἀπέστρεψεν αὐτοὺς ὁ θεὸς ἀπ᾿ αὐτοῦ
+- **2 Aanv 18:31** καὶ ἐγένετο ὡς εἶδον οἱ ἄρχοντες τῶν ἁρμάτων τὸν Ιωσαφατ καὶ αὐτοὶ εἶπαν Βασιλεὺς Ισραηλ ἐστίν καὶ ἐκύκλωσαν αὐτὸν τοῦ **πολεμεῖν** καὶ ἐβόησεν Ιωσαφατ καὶ κύριος ἔσωσεν αὐτόν καὶ ἀπέστρεψεν αὐτοὺς ὁ θεὸς ἀπ᾿ αὐτοῦ
   And it came to pass, when the captains of the chariots saw Josaphat, that they said, It is the king of Israel: and they compassed him about to <u>fight</u> against him: and Josaphat cried out, and the Lord delivered him; and God turned them away from him.
-- **2 Kron 20:17** οὐχ ὑμῖν ἐστιν **πολεμῆσαι** ταῦτα σύνετε καὶ ἴδετε τὴν σωτηρίαν κυρίου μεθ᾿ ὑμῶν Ιουδα καὶ Ιερουσαλημ μὴ φοβεῖσθε μηδὲ πτοηθῆτε αὔριον ἐξελθεῖν εἰς ἀπάντησιν αὐτοῖς καὶ κύριος μεθ᾿ ὑμῶν
+- **2 Aanv 20:17** οὐχ ὑμῖν ἐστιν **πολεμῆσαι** ταῦτα σύνετε καὶ ἴδετε τὴν σωτηρίαν κυρίου μεθ᾿ ὑμῶν Ιουδα καὶ Ιερουσαλημ μὴ φοβεῖσθε μηδὲ πτοηθῆτε αὔριον ἐξελθεῖν εἰς ἀπάντησιν αὐτοῖς καὶ κύριος μεθ᾿ ὑμῶν
   It is not for you to <u>fight</u>: understand these things, and see the deliverance of the Lord with you, Juda and Jerusalem: fear not, neither be afraid to go forth to-morrow to meet them; and the Lord shall be with you.
-- **2 Kron 20:22** καὶ ἐν τῷ ἄρξασθαι τῆς αἰνέσεως αὐτοῦ τῆς ἐξομολογήσεως ἔδωκεν κύριος **πολεμεῖν** τοὺς υἱοὺς Αμμων ἐπὶ Μωαβ καὶ ὄρος Σηιρ τοὺς ἐξελθόντας ἐπὶ Ιουδαν καὶ ἐτροπώθησαν
+- **2 Aanv 20:22** καὶ ἐν τῷ ἄρξασθαι τῆς αἰνέσεως αὐτοῦ τῆς ἐξομολογήσεως ἔδωκεν κύριος **πολεμεῖν** τοὺς υἱοὺς Αμμων ἐπὶ Μωαβ καὶ ὄρος Σηιρ τοὺς ἐξελθόντας ἐπὶ Ιουδαν καὶ ἐτροπώθησαν
   And when they began the praise and thanksgiving, the Lord caused the children of Ammon to <u>fight</u> against Moab, and the inhabitants of mount Seir that came out against Juda; and they were routed.
-- **2 Kron 22:6** καὶ ἐπέστρεψεν Ιωραμ τοῦ ἰατρευθῆναι εἰς Ιεζραελ ἀπὸ τῶν πληγῶν ὧν ἐπάταξαν αὐτὸν οἱ Σύροι ἐν Ραμα ἐν τῷ **πολεμεῖν** αὐτὸν πρὸς Αζαηλ βασιλέα Συρίας καὶ Οχοζιας υἱὸς Ιωραμ βασιλεὺς Ιουδα κατέβη θεάσασθαι τὸν Ιωραμ υἱὸν Αχααβ εἰς Ιεζραελ ὅτι ἠρρώστει
+- **2 Aanv 22:6** καὶ ἐπέστρεψεν Ιωραμ τοῦ ἰατρευθῆναι εἰς Ιεζραελ ἀπὸ τῶν πληγῶν ὧν ἐπάταξαν αὐτὸν οἱ Σύροι ἐν Ραμα ἐν τῷ **πολεμεῖν** αὐτὸν πρὸς Αζαηλ βασιλέα Συρίας καὶ Οχοζιας υἱὸς Ιωραμ βασιλεὺς Ιουδα κατέβη θεάσασθαι τὸν Ιωραμ υἱὸν Αχααβ εἰς Ιεζραελ ὅτι ἠρρώστει
   And Joram returned to Jezrael to be healed of the wounds wherewith the Syrians smote him in Ramoth, when he <u>fought</u> against Azael king of Syria. And Ochozias son of Joram, king of Juda, went down to see Joram the son of Achaab at Jezrael because he was sick.
-- **2 Kron 26:6** καὶ ἐξῆλθεν καὶ **ἐπολέμησεν** πρὸς τοὺς ἀλλοφύλους καὶ κατέσπασεν τὰ τείχη Γεθ καὶ τὰ τείχη Ιαβνη καὶ τὰ τείχη Ἀζώτου καὶ ᾠκοδόμησεν πόλεις Ἀζώτου καὶ ἐν τοῖς ἀλλοφύλοις
+- **2 Aanv 26:6** καὶ ἐξῆλθεν καὶ **ἐπολέμησεν** πρὸς τοὺς ἀλλοφύλους καὶ κατέσπασεν τὰ τείχη Γεθ καὶ τὰ τείχη Ιαβνη καὶ τὰ τείχη Ἀζώτου καὶ ᾠκοδόμησεν πόλεις Ἀζώτου καὶ ἐν τοῖς ἀλλοφύλοις
   And he went out and <u>fought</u> against the Philistines, and pulled down the walls of Geth, and the walls of Jabner, and the walls of Azotus, and he built cities near Azotus, and among the Philistines.
-- **2 Kron 32:2** καὶ εἶδεν Εζεκιας ὅτι ἥκει Σενναχηριμ καὶ τὸ πρόσωπον αὐτοῦ τοῦ **πολεμῆσαι** ἐπὶ Ιερουσαλημ
+- **2 Aanv 32:2** καὶ εἶδεν Εζεκιας ὅτι ἥκει Σενναχηριμ καὶ τὸ πρόσωπον αὐτοῦ τοῦ **πολεμῆσαι** ἐπὶ Ιερουσαλημ
   And Ezekias saw that Sennacherim was come, and that his face was set to <u>fight</u> against Jerusalem.
-- **2 Kron 35:21** Καὶ ἀπέστειλε πρὸς αὐτὸν ἀγγέλους, λέγων, τί ἐμοὶ καὶ σοί βασιλεῦ Ἰούδα; οὐκ ἐπὶ σὲ ἥκω σήμερον πόλεμον **πολεμῆσαι**· καὶ ὁ Θεὸς εἶπε τοῦ κατασπεῦσαι με· πρόσεχε ἀπὸ τοῦ Θεοῦ τοῦ μετʼ ἐμοῦ, μὴ καταφθείρῃ σε.
+- **2 Aanv 35:21** Καὶ ἀπέστειλε πρὸς αὐτὸν ἀγγέλους, λέγων, τί ἐμοὶ καὶ σοί βασιλεῦ Ἰούδα; οὐκ ἐπὶ σὲ ἥκω σήμερον πόλεμον **πολεμῆσαι**· καὶ ὁ Θεὸς εἶπε τοῦ κατασπεῦσαι με· πρόσεχε ἀπὸ τοῦ Θεοῦ τοῦ μετʼ ἐμοῦ, μὴ καταφθείρῃ σε.
   And he sent messengers to him, saying, What have I to do with thee, O king of Juda? I am not come to-day to <u>war</u> against thee; and God has told me to hasten: beware of the God that is with me, lest he destroy thee.
   NB: Alleen in de Griekse tekst van Brenton.
   Note: Only in Brenton's Greek text.
-- **2 Kron 35:22** καὶ οὐκ ἀπέστρεψεν Ιωσιας τὸ πρόσωπον αὐτοῦ ἀπ᾿ αὐτοῦ ἀλλ᾿ ἢ **πολεμεῖν** αὐτὸν ἐκραταιώθη καὶ οὐκ ἤκουσεν τῶν λόγων Νεχαω διὰ στόματος θεοῦ καὶ ἦλθεν τοῦ **πολεμῆσαι** ἐν τῷ πεδίῳ Μαγεδων
+- **2 Aanv 35:22** καὶ οὐκ ἀπέστρεψεν Ιωσιας τὸ πρόσωπον αὐτοῦ ἀπ᾿ αὐτοῦ ἀλλ᾿ ἢ **πολεμεῖν** αὐτὸν ἐκραταιώθη καὶ οὐκ ἤκουσεν τῶν λόγων Νεχαω διὰ στόματος θεοῦ καὶ ἦλθεν τοῦ **πολεμῆσαι** ἐν τῷ πεδίῳ Μαγεδων
   However Josias turned not his face from him, but strengthened himself to <u>fight</u> against him, and hearkened not to the words of Nechao by the mouth of God, and he came to <u>fight</u> in the plain of Mageddo.
 - **1 Esdr 1:26** καὶ οὐκ ἀπέστρεψεν ἑαυτὸν Ιωσιας ἐπὶ τὸ ἅρμα αὐτοῦ ἀλλὰ **πολεμεῖν** αὐτὸν ἐπιχειρεῖ οὐ προσέχων ῥήμασιν Ιερεμιου προφήτου ἐκ στόματος κυρίου
   Howbeit Josias did not turn back his chariot from him, but undertook to <u>fight</u> with him, not regarding the words of the prophet Jeremy spoken by the mouth of the Lord:
@@ -531,9 +531,9 @@ Possible translations: fight · make war · contend
   Note: A-text of Judges; Brenton translates the B-text.
 - **1 Koninkr 25:28** ἆρον δὴ τὸ ἀνόμημα τῆς δούλης σου ὅτι ποιῶν ποιήσει κύριος τῷ κυρίῳ μου οἶκον πιστόν ὅτι πόλεμον κυρίου ὁ κύριός μου **πολεμεῖ** καὶ κακία οὐχ εὑρεθήσεται ἐν σοὶ πώποτε
   Remove, I pray thee, the trespass of thy servant; for the Lord will surely make for my lord a sure house, for the Lord <u>fights</u> the battles of my lord, and there shall no evil be ever found in thee.
-- **2 Kron 20:29** καὶ ἐγένετο ἔκστασις κυρίου ἐπὶ πάσας τὰς βασιλείας τῆς γῆς ἐν τῷ ἀκοῦσαι αὐτοὺς ὅτι **ἐπολέμησεν** κύριος πρὸς τοὺς ὑπεναντίους Ισραηλ
+- **2 Aanv 20:29** καὶ ἐγένετο ἔκστασις κυρίου ἐπὶ πάσας τὰς βασιλείας τῆς γῆς ἐν τῷ ἀκοῦσαι αὐτοὺς ὅτι **ἐπολέμησεν** κύριος πρὸς τοὺς ὑπεναντίους Ισραηλ
   And there was a terror of the Lord upon all the kingdoms of the land, when they heard that the Lord <u>fought</u> against the enemies of Israel.
-- **2 Kron 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ **πολεμεῖν** τὸν πόλεμον ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
+- **2 Aanv 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ **πολεμεῖν** τὸν πόλεμον ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
   With him are arms of flesh; but with us is the Lord our God to save us, and to <u>fight</u> our battle. And the people were encouraged at the words of Ezekias king of Juda.
 - **2 Esdr 14:14** ἐν τόπῳ οὗ ἐὰν ἀκούσητε τὴν φωνὴν τῆς κερατίνης ἐκεῖ συναχθήσεσθε πρὸς ἡμᾶς καὶ ὁ θεὸς ἡμῶν **πολεμήσει** περὶ ἡμῶν
   In whatsoever place ye shall hear the sound of the cornet, thither gather yourselves together to us; and our God shall <u>fight</u> for us.

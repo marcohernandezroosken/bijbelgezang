@@ -58,9 +58,9 @@ Possible translations: desire · wish · want
   And David <u>longed</u>, and said, Who will give me water to drink out of the well that is in Bethleem by the gate? now the band of the Philistines was then in Bethleem.
 - **3 Koninkr 11:37** καὶ σὲ λήμψομαι καὶ βασιλεύσεις ἐν οἷς **ἐπιθυμεῖ** ἡ ψυχή σου καὶ σὺ ἔσῃ βασιλεὺς ἐπὶ τὸν Ισραηλ
   And I will take thee, and thou shalt reign as thy soul <u>desires</u>, and thou shalt be king over Israel.
-- **1 Kron 11:17** καὶ **ἐπεθύμησεν** Δαυιδ καὶ εἶπεν τίς ποτιεῖ με ὕδωρ ἐκ τοῦ λάκκου Βαιθλεεμ τοῦ ἐν τῇ πύλῃ
+- **1 Aanv 11:17** καὶ **ἐπεθύμησεν** Δαυιδ καὶ εἶπεν τίς ποτιεῖ με ὕδωρ ἐκ τοῦ λάκκου Βαιθλεεμ τοῦ ἐν τῇ πύλῃ
   And David <u>longed</u>, and said, Who will give me water to drink of the well of Bethleem, that is in the gate?
-- **2 Kron 8:6** καὶ τὴν Βααλαθ καὶ πάσας τὰς πόλεις τὰς ὀχυράς αἳ ἦσαν τῷ Σαλωμων καὶ πάσας τὰς πόλεις τῶν ἁρμάτων καὶ τὰς πόλεις τῶν ἱππέων καὶ ὅσα **ἐπεθύμησεν** Σαλωμων κατὰ τὴν ἐπιθυμίαν τοῦ οἰκοδομῆσαι ἐν Ιερουσαλημ καὶ ἐν τῷ Λιβάνῳ καὶ ἐν πάσῃ τῇ βασιλείᾳ αὐτοῦ
+- **2 Aanv 8:6** καὶ τὴν Βααλαθ καὶ πάσας τὰς πόλεις τὰς ὀχυράς αἳ ἦσαν τῷ Σαλωμων καὶ πάσας τὰς πόλεις τῶν ἁρμάτων καὶ τὰς πόλεις τῶν ἱππέων καὶ ὅσα **ἐπεθύμησεν** Σαλωμων κατὰ τὴν ἐπιθυμίαν τοῦ οἰκοδομῆσαι ἐν Ιερουσαλημ καὶ ἐν τῷ Λιβάνῳ καὶ ἐν πάσῃ τῇ βασιλείᾳ αὐτοῦ
   and Balaath, and all the strong cities which Solomon had, and all his chariot cities, and cities of horsemen, and all things that Solomon <u>desired</u> according to his desire of building, in Jerusalem, and in Libanus, and in all his kingdom.
 - **Ps 44:12** ὅτι **ἐπεθύμησεν** ὁ βασιλεὺς τοῦ κάλλους σου ὅτι αὐτός ἐστιν ὁ κύριός σου
   Because the king has <u>desired</u> thy beauty; for he is thy Lord.

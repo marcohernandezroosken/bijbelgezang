@@ -67,9 +67,9 @@ Possible translations: of war · for war · military
   and his manner shall be to make them to himself captains of hundreds and captains of thousands; and to reap his harvest, and gather his vintage, and prepare his <u>instruments of war</u>, and the implements of his chariots.
 - **2 Koninkr 1:27** πῶς ἔπεσαν δυνατοὶ καὶ ἀπώλοντο σκεύη **πολεμικά**
   How are the mighty fallen, and the <u>weapons of war</u> perished!
-- **1 Kron 12:34** καὶ ἀπὸ Ζαβουλων ἐκπορευόμενοι εἰς παράταξιν πολέμου ἐν πᾶσιν σκεύεσιν **πολεμικοῖς** πεντήκοντα χιλιάδες βοηθῆσαι τῷ Δαυιδ οὐχ ἑτεροκλινῶς
+- **1 Aanv 12:34** καὶ ἀπὸ Ζαβουλων ἐκπορευόμενοι εἰς παράταξιν πολέμου ἐν πᾶσιν σκεύεσιν **πολεμικοῖς** πεντήκοντα χιλιάδες βοηθῆσαι τῷ Δαυιδ οὐχ ἑτεροκλινῶς
   And of Zabulon they that went out to battle, with all <u>weapons of war</u>, were fifty thousand to help David, not weak-handed.
-- **1 Kron 12:38** καὶ ἐκ πέραν τοῦ Ιορδάνου ἀπὸ Ρουβην καὶ Γαδδι καὶ ἀπὸ τοῦ ἡμίσους φυλῆς Μανασση ἐν πᾶσιν σκεύεσιν **πολεμικοῖς** ἑκατὸν εἴκοσι χιλιάδες
+- **1 Aanv 12:38** καὶ ἐκ πέραν τοῦ Ιορδάνου ἀπὸ Ρουβην καὶ Γαδδι καὶ ἀπὸ τοῦ ἡμίσους φυλῆς Μανασση ἐν πᾶσιν σκεύεσιν **πολεμικοῖς** ἑκατὸν εἴκοσι χιλιάδες
   And from the country beyond Jordan, from Ruben, and the Gadites, and from the half-tribe of Manasse, a hundred and twenty thousand, with all <u>weapons of war</u>.
 - **Judit 7:5** καὶ ἀναλαβόντες ἕκαστος τὰ σκεύη τὰ **πολεμικὰ** αὐτῶν καὶ ἀνακαύσαντες πυρὰς ἐπὶ τοὺς πύργους αὐτῶν ἔμενον φυλάσσοντες ὅλην τὴν νύκτα ἐκείνην
   Then every man took up his <u>weapons of war</u>, and when they had kindled fires upon their towers, they remained and watched all that night.
@@ -92,7 +92,7 @@ EN: Of people: skilled in war
 Mogelijke vertalingen: strijdbaar · krijgshaftig · in de oorlog ervaren
 Possible translations: warlike · fit for war · experienced in war
 
-- **2 Kron 26:13** καὶ μετ᾿ αὐτῶν δύναμις **πολεμικὴ** τριακόσιαι χιλιάδες καὶ ἑπτακισχίλιοι πεντακόσιοι οὗτοι οἱ ποιοῦντες πόλεμον ἐν δυνάμει ἰσχύος βοηθῆσαι τῷ βασιλεῖ ἐπὶ τοὺς ὑπεναντίους
+- **2 Aanv 26:13** καὶ μετ᾿ αὐτῶν δύναμις **πολεμικὴ** τριακόσιαι χιλιάδες καὶ ἑπτακισχίλιοι πεντακόσιοι οὗτοι οἱ ποιοῦντες πόλεμον ἐν δυνάμει ἰσχύος βοηθῆσαι τῷ βασιλεῖ ἐπὶ τοὺς ὑπεναντίους
   and with them was a <u>warrior</u> force, three hundred thousand and seven thousand and five hundred: these waged war mightily to help the king against his enemies.
 - **2 Makk 8:9** ὁ δὲ ταχέως προχειρισάμενος Νικάνορα τὸν τοῦ Πατρόκλου τῶν πρώτων φίλων ἀπέστειλεν ὑποτάξας παμφύλων ἔθνη οὐκ ἐλάττους τῶν δισμυρίων τὸ σύμπαν τῆς Ιουδαίας ἐξᾶραι γένος συνέστησεν δὲ αὐτῷ καὶ Γοργίαν ἄνδρα στρατηγὸν καὶ ἐν **πολεμικαῖς** χρείαις πεῖραν ἔχοντα
   Then forthwith choosing Nicanor the son of Patroclus, one of his special friends, he sent him with no fewer than twenty thousand of all nations under him, to root out the whole generation of the Jews; and with him he joined also Gorgias a captain, who in matters of <u>war</u> had great experience.

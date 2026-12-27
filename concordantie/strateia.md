@@ -71,7 +71,7 @@ EN: Campaign, military service; here figurative: the fight for faith
 Mogelijke vertalingen: strijd · veldtocht · krijgsdienst
 Possible translations: warfare · campaign · military service
 
-- **1 Kron 20:1** Καὶ ἐγένετο ἐν τῷ ἐπιόντι ἔτει ἐν τῇ ἐξόδῳ τῶν βασιλέων καὶ ἤγαγεν Ἰωὰβ πᾶσαν τὴν δὺναμιν τῆς **στρατείας**, καὶ ἔφθειραν τὴν χώραν υἱῶν Ἀμμών· καὶ ἦλθεν καὶ περιεκάθισεν τὴν Ῥάββαν. καὶ Δαυεὶδ ἐκάθητο ἐν Ἰερουσαλήμ· καὶ ἐπάταξεν τὴν Ῥαββὰ καὶ κατέσκαψεν αὐτήν.
+- **1 Aanv 20:1** Καὶ ἐγένετο ἐν τῷ ἐπιόντι ἔτει ἐν τῇ ἐξόδῳ τῶν βασιλέων καὶ ἤγαγεν Ἰωὰβ πᾶσαν τὴν δὺναμιν τῆς **στρατείας**, καὶ ἔφθειραν τὴν χώραν υἱῶν Ἀμμών· καὶ ἦλθεν καὶ περιεκάθισεν τὴν Ῥάββαν. καὶ Δαυεὶδ ἐκάθητο ἐν Ἰερουσαλήμ· καὶ ἐπάταξεν τὴν Ῥαββὰ καὶ κατέσκαψεν αὐτήν.
   And it came to pass at the return of the year, at the time of the going forth of kings to war, that Joab gathered the whole force of the <u>army</u>, and they ravaged the land of the children of Ammon; and he came and besieged Rabba. But David abode in Jerusalem. And Joab smote Rabba and destroyed it.
   NB: Alleen in de Griekse tekst van Brenton; Rahlfs στρατιᾶς.
   Note: Only in Brenton's Greek text; Rahlfs στρατιᾶς.

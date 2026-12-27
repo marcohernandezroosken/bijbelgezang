@@ -18,9 +18,9 @@ Possible translations: grind to powder · pulverise · crush
   And he carried out the grove from the house of the Lord to the brook Kedron, and burned it at the brook Kedron, and <u>reduced it to powder</u>, and cast its powder on the sepulchres of the sons of the people.
 - **4 Koninkr 23:15** καί γε τὸ θυσιαστήριον τὸ ἐν Βαιθηλ τὸ ὑψηλόν ὃ ἐποίησεν Ιεροβοαμ υἱὸς Ναβατ ὃς ἐξήμαρτεν τὸν Ισραηλ καί γε τὸ θυσιαστήριον ἐκεῖνο καὶ τὸ ὑψηλὸν κατέσπασεν καὶ συνέτριψεν τοὺς λίθους αὐτοῦ καὶ **ἐλέπτυνεν** εἰς χοῦν καὶ κατέκαυσεν τὸ ἄλσος
   Also the high altar in Bæthel, which Jeroboam the son of Nabat, who made Israel to sin, had made, even that high altar he tore down, and broke in pieces the stones of it, and <u>reduced it to powder</u>, and burnt the grove.
-- **2 Kron 23:17** καὶ εἰσῆλθεν πᾶς ὁ λαὸς τῆς γῆς εἰς οἶκον Βααλ καὶ κατέσπασαν αὐτὸν καὶ τὰ θυσιαστήρια καὶ τὰ εἴδωλα αὐτοῦ **ἐλέπτυναν** καὶ τὸν Ματθαν ἱερέα τῆς Βααλ ἐθανάτωσαν ἐναντίον τῶν θυσιαστηρίων αὐτοῦ
+- **2 Aanv 23:17** καὶ εἰσῆλθεν πᾶς ὁ λαὸς τῆς γῆς εἰς οἶκον Βααλ καὶ κατέσπασαν αὐτὸν καὶ τὰ θυσιαστήρια καὶ τὰ εἴδωλα αὐτοῦ **ἐλέπτυναν** καὶ τὸν Ματθαν ἱερέα τῆς Βααλ ἐθανάτωσαν ἐναντίον τῶν θυσιαστηρίων αὐτοῦ
   And all the people of the land went into the house of Baal, and tore down it and its altars, and they <u>ground</u> his images to powder, and they slew Matthan the priest of Baal before his altars.
-- **2 Kron 34:4** καὶ κατέσπασεν κατὰ πρόσωπον αὐτοῦ τὰ θυσιαστήρια τῶν Βααλιμ καὶ τὰ ὑψηλὰ τὰ ἐπ᾿ αὐτῶν καὶ ἔκοψεν τὰ ἄλση καὶ τὰ γλυπτὰ καὶ τὰ χωνευτὰ συνέτριψεν καὶ **ἐλέπτυνεν** καὶ ἔρριψεν ἐπὶ πρόσωπον τῶν μνημάτων τῶν θυσιαζόντων αὐτοῖς
+- **2 Aanv 34:4** καὶ κατέσπασεν κατὰ πρόσωπον αὐτοῦ τὰ θυσιαστήρια τῶν Βααλιμ καὶ τὰ ὑψηλὰ τὰ ἐπ᾿ αὐτῶν καὶ ἔκοψεν τὰ ἄλση καὶ τὰ γλυπτὰ καὶ τὰ χωνευτὰ συνέτριψεν καὶ **ἐλέπτυνεν** καὶ ἔρριψεν ἐπὶ πρόσωπον τῶν μνημάτων τῶν θυσιαζόντων αὐτοῖς
   And he pulled down the altars of Baalim that were before his face, and the high places that were above them; and he cut down the groves, and the graven images, and broke in pieces the molten images, and <u>reduced them to powder</u>, and cast it upon the surface of the tombs of those who had sacrificed to them.
 
 ## B. Vijanden, volken en koninkrijken verbrijzelen (ook in Daniël)

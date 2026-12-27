@@ -37,11 +37,11 @@ EN: Precious, prized (vessels, houses, vineyards)
 Mogelijke vertalingen: kostbaar · begeerlijk · kostelijk
 Possible translations: precious · prized · costly
 
-- **2 Kron 20:25** καὶ ἦλθεν Ιωσαφατ καὶ ὁ λαὸς αὐτοῦ σκυλεῦσαι τὰ σκῦλα αὐτῶν καὶ εὗρον κτήνη πολλὰ καὶ ἀποσκευὴν καὶ σκῦλα καὶ σκεύη **ἐπιθυμητὰ** καὶ ἐσκύλευσαν ἑαυτοῖς καὶ ἐγένοντο ἡμέραι τρεῖς σκυλευόντων αὐτῶν τὰ σκῦλα ὅτι πολλὰ ἦν
+- **2 Aanv 20:25** καὶ ἦλθεν Ιωσαφατ καὶ ὁ λαὸς αὐτοῦ σκυλεῦσαι τὰ σκῦλα αὐτῶν καὶ εὗρον κτήνη πολλὰ καὶ ἀποσκευὴν καὶ σκῦλα καὶ σκεύη **ἐπιθυμητὰ** καὶ ἐσκύλευσαν ἑαυτοῖς καὶ ἐγένοντο ἡμέραι τρεῖς σκυλευόντων αὐτῶν τὰ σκῦλα ὅτι πολλὰ ἦν
   And Josaphat and his people went out to spoil them, and they found much cattle, and furniture, and spoils, and <u>precious</u> things: and they spoiled them, and they were three days gathering the spoil, for it was abundant.
-- **2 Kron 32:27** καὶ ἐγένετο τῷ Εζεκια πλοῦτος καὶ δόξα πολλὴ σφόδρα καὶ θησαυροὺς ἐποίησεν ἑαυτῷ ἀργυρίου καὶ χρυσίου καὶ τοῦ λίθου τοῦ τιμίου καὶ εἰς τὰ ἀρώματα καὶ ὁπλοθήκας καὶ εἰς σκεύη **ἐπιθυμητὰ**
+- **2 Aanv 32:27** καὶ ἐγένετο τῷ Εζεκια πλοῦτος καὶ δόξα πολλὴ σφόδρα καὶ θησαυροὺς ἐποίησεν ἑαυτῷ ἀργυρίου καὶ χρυσίου καὶ τοῦ λίθου τοῦ τιμίου καὶ εἰς τὰ ἀρώματα καὶ ὁπλοθήκας καὶ εἰς σκεύη **ἐπιθυμητὰ**
   And Ezekias had wealth and very great glory: and he made for himself treasuries of gold, and silver, and precious stones, also for spices, and stores for arms, and for <u>precious</u> vessels;
-- **2 Kron 36:10** καὶ ἐπιστρέφοντος τοῦ ἐνιαυτοῦ ἀπέστειλεν ὁ βασιλεὺς Ναβουχοδονοσορ καὶ εἰσήνεγκεν αὐτὸν εἰς Βαβυλῶνα μετὰ τῶν σκευῶν τῶν **ἐπιθυμητῶν** οἴκου κυρίου καὶ ἐβασίλευσεν Σεδεκιαν ἀδελφὸν τοῦ πατρὸς αὐτοῦ ἐπὶ Ιουδαν καὶ Ιερουσαλημ
+- **2 Aanv 36:10** καὶ ἐπιστρέφοντος τοῦ ἐνιαυτοῦ ἀπέστειλεν ὁ βασιλεὺς Ναβουχοδονοσορ καὶ εἰσήνεγκεν αὐτὸν εἰς Βαβυλῶνα μετὰ τῶν σκευῶν τῶν **ἐπιθυμητῶν** οἴκου κυρίου καὶ ἐβασίλευσεν Σεδεκιαν ἀδελφὸν τοῦ πατρὸς αὐτοῦ ἐπὶ Ιουδαν καὶ Ιερουσαλημ
   And at the turn of the year, king Nabuchodonosor sent, and brought him to Babylon, with the <u>precious</u> vessels of the house of the Lord, and made Sedekias his father's brother king over Juda and Jerusalem.
 - **2 Esdr 8:27** καὶ καφουρη χρυσοῖ εἴκοσι εἰς τὴν ὁδὸν χαμανιμ χίλιοι καὶ σκεύη χαλκοῦ στίλβοντος ἀγαθοῦ διάφορα **ἐπιθυμητὰ** ἐν χρυσίῳ
   and twenty golden bowls, weighing about a thousand drachms, and superior vessels of fine shining brass, <u>precious</u> as gold.

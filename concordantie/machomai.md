@@ -82,7 +82,7 @@ Possible translations: fight · do battle · contend
   Note: A-text of Judges; Brenton translates the B-text.
 - **4 Koninkr 3:23** καὶ εἶπαν αἷμα τοῦτο τῆς ῥομφαίας **ἐμαχέσαντο** οἱ βασιλεῖς καὶ ἐπάταξαν ἀνὴρ τὸν πλησίον αὐτοῦ καὶ νῦν ἐπὶ τὰ σκῦλα Μωαβ
   And they said, This is the blood of the sword; and the kings have <u>fought</u>, and each man has smitten his neighbour; now then to the spoils, Moab.
-- **2 Kron 27:5** αὐτὸς **ἐμαχέσατο** πρὸς βασιλέα υἱῶν Αμμων καὶ κατίσχυσεν ἐπ᾿ αὐτόν καὶ ἐδίδουν αὐτῷ οἱ υἱοὶ Αμμων κατ᾿ ἐνιαυτὸν ἑκατὸν τάλαντα ἀργυρίου καὶ δέκα χιλιάδας κόρων πυροῦ καὶ κριθῶν δέκα χιλιάδας ταῦτα ἔφερεν αὐτῷ βασιλεὺς Αμμων κατ᾿ ἐνιαυτὸν ἐν τῷ πρώτῳ ἔτει καὶ τῷ δευτέρῳ καὶ τῷ τρίτῳ
+- **2 Aanv 27:5** αὐτὸς **ἐμαχέσατο** πρὸς βασιλέα υἱῶν Αμμων καὶ κατίσχυσεν ἐπ᾿ αὐτόν καὶ ἐδίδουν αὐτῷ οἱ υἱοὶ Αμμων κατ᾿ ἐνιαυτὸν ἑκατὸν τάλαντα ἀργυρίου καὶ δέκα χιλιάδας κόρων πυροῦ καὶ κριθῶν δέκα χιλιάδας ταῦτα ἔφερεν αὐτῷ βασιλεὺς Αμμων κατ᾿ ἐνιαυτὸν ἐν τῷ πρώτῳ ἔτει καὶ τῷ δευτέρῳ καὶ τῷ τρίτῳ
   He <u>fought</u> against the king of the children of Ammon, and prevailed against him: and the children of Ammon gave him even annually a hundred talents of silver, and ten thousand measures of wheat, and ten thousand of barley. These the king of the children of Ammon brought to him annually in the first and second and third years.
 - **2 Makk 10:17** οἷς καὶ προσβαλόντες εὐρώστως ἐγκρατεῖς ἐγένοντο τῶν τόπων πάντας τε τοὺς ἐπὶ τῷ τείχει **μαχομένους** ἠμύναντο κατέσφαζόν τε τοὺς ἐμπίπτοντας ἀνεῖλον δὲ οὐχ ἧττον τῶν δισμυρίων
   and assaulting them strongly, they won the holds, and kept off all that <u>fought</u> upon the wall, and slew all that fell into their hands, and killed no fewer than twenty thousand.

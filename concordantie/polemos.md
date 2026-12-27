@@ -341,79 +341,79 @@ Possible translations: war · battle · fight
   Then went up Raasson king of Syria and Phakee son of Romelias king of Israel against Jerusalem to <u>war</u>, and besieged Achaz, but could not prevail against him.
 - **4 Koninkr 18:20** εἶπας πλὴν λόγοι χειλέων βουλὴ καὶ δύναμις εἰς **πόλεμον** νῦν οὖν τίνι πεποιθὼς ἠθέτησας ἐν ἐμοί
   Thou hast said, (but they are mere words,) I have counsel and strength for <u>war</u>. Now then in whom dost thou trust, that thou hast revolted from me?
-- **1 Kron 5:10** καὶ ἐν ἡμέραις Σαουλ ἐποίησαν **πόλεμον** πρὸς τοὺς παροίκους καὶ ἔπεσον ἐν χερσὶν αὐτῶν κατοικοῦντες ἐν σκηναῖς ἕως πάντες κατ᾿ ἀνατολὰς τῆς Γαλααδ
+- **1 Aanv 5:10** καὶ ἐν ἡμέραις Σαουλ ἐποίησαν **πόλεμον** πρὸς τοὺς παροίκους καὶ ἔπεσον ἐν χερσὶν αὐτῶν κατοικοῦντες ἐν σκηναῖς ἕως πάντες κατ᾿ ἀνατολὰς τῆς Γαλααδ
   And in the days of Saul they made <u>war</u> upon the sojourners in the land; and they fell into their hands, all of them dwelling in their tents eastward of Galaad.
-- **1 Kron 5:19** καὶ ἐποίουν **πόλεμον** μετὰ τῶν Αγαρηνῶν καὶ Ιτουραίων καὶ Ναφισαίων καὶ Ναδαβαίων
+- **1 Aanv 5:19** καὶ ἐποίουν **πόλεμον** μετὰ τῶν Αγαρηνῶν καὶ Ιτουραίων καὶ Ναφισαίων καὶ Ναδαβαίων
   And they made <u>war</u> with the Agarenes, and Itureans, and Naphiseans, and Nadabeans,
-- **1 Kron 5:20** καὶ κατίσχυσαν ἐπ᾿ αὐτῶν καὶ ἐδόθησαν εἰς χεῖρας αὐτῶν οἱ Αγαραῖοι καὶ πάντα τὰ σκηνώματα αὐτῶν ὅτι πρὸς τὸν θεὸν ἐβόησαν ἐν τῷ **πολέμῳ** καὶ ἐπήκουσεν αὐτοῖς ὅτι ἤλπισαν ἐπ᾿ αὐτόν
+- **1 Aanv 5:20** καὶ κατίσχυσαν ἐπ᾿ αὐτῶν καὶ ἐδόθησαν εἰς χεῖρας αὐτῶν οἱ Αγαραῖοι καὶ πάντα τὰ σκηνώματα αὐτῶν ὅτι πρὸς τὸν θεὸν ἐβόησαν ἐν τῷ **πολέμῳ** καὶ ἐπήκουσεν αὐτοῖς ὅτι ἤλπισαν ἐπ᾿ αὐτόν
   and they prevailed against them: and the Agaræans were given into their hands, they and all their tents: for they cried to God in the <u>battle</u>, and he hearkened to them, because they trusted on him.
-- **1 Kron 10:3** καὶ ἐβαρύνθη ὁ **πόλεμος** ἐπὶ Σαουλ καὶ εὗρον αὐτὸν οἱ τοξόται ἐν τοῖς τόξοις καὶ πόνοις καὶ ἐπόνεσεν ἀπὸ τῶν τόξων
+- **1 Aanv 10:3** καὶ ἐβαρύνθη ὁ **πόλεμος** ἐπὶ Σαουλ καὶ εὗρον αὐτὸν οἱ τοξόται ἐν τοῖς τόξοις καὶ πόνοις καὶ ἐπόνεσεν ἀπὸ τῶν τόξων
   And the <u>battle</u> prevailed against Saul, and the archers hit him with bows and arrows, and they were wounded of the bows.
-- **1 Kron 11:13** οὗτος ἦν μετὰ Δαυιδ ἐν Φασοδομιν καὶ οἱ ἀλλόφυλοι συνήχθησαν ἐκεῖ εἰς **πόλεμον** καὶ ἦν μερὶς τοῦ ἀγροῦ πλήρης κριθῶν καὶ ὁ λαὸς ἔφυγεν ἀπὸ προσώπου ἀλλοφύλων
+- **1 Aanv 11:13** οὗτος ἦν μετὰ Δαυιδ ἐν Φασοδομιν καὶ οἱ ἀλλόφυλοι συνήχθησαν ἐκεῖ εἰς **πόλεμον** καὶ ἦν μερὶς τοῦ ἀγροῦ πλήρης κριθῶν καὶ ὁ λαὸς ἔφυγεν ἀπὸ προσώπου ἀλλοφύλων
   He was with David in Phasodamin, and the Philistines were gathered there to <u>battle</u>, and there was a portion of the field full of barley; and the people fled before the Philistines.
-- **1 Kron 12:20** καὶ ἀπὸ Μανασση προσεχώρησαν πρὸς Δαυιδ ἐν τῷ ἐλθεῖν τοὺς ἀλλοφύλους ἐπὶ Σαουλ εἰς **πόλεμον** καὶ οὐκ ἐβοήθησεν αὐτοῖς ὅτι ἐν βουλῇ ἐγένετο παρὰ τῶν στρατηγῶν τῶν ἀλλοφύλων λεγόντων ἐν ταῖς κεφαλαῖς τῶν ἀνδρῶν ἐκείνων ἐπιστρέψει πρὸς τὸν κύριον αὐτοῦ Σαουλ
+- **1 Aanv 12:20** καὶ ἀπὸ Μανασση προσεχώρησαν πρὸς Δαυιδ ἐν τῷ ἐλθεῖν τοὺς ἀλλοφύλους ἐπὶ Σαουλ εἰς **πόλεμον** καὶ οὐκ ἐβοήθησεν αὐτοῖς ὅτι ἐν βουλῇ ἐγένετο παρὰ τῶν στρατηγῶν τῶν ἀλλοφύλων λεγόντων ἐν ταῖς κεφαλαῖς τῶν ἀνδρῶν ἐκείνων ἐπιστρέψει πρὸς τὸν κύριον αὐτοῦ Σαουλ
   And some came to David from Manasse, when the Philistines came against Saul to <u>war</u>: and he helped them not, because the captains of the Philistines took counsel, saying, With the heads of those men will he return to his master Saul.
-- **1 Kron 12:34** καὶ ἀπὸ Ζαβουλων ἐκπορευόμενοι εἰς παράταξιν **πολέμου** ἐν πᾶσιν σκεύεσιν πολεμικοῖς πεντήκοντα χιλιάδες βοηθῆσαι τῷ Δαυιδ οὐχ ἑτεροκλινῶς
+- **1 Aanv 12:34** καὶ ἀπὸ Ζαβουλων ἐκπορευόμενοι εἰς παράταξιν **πολέμου** ἐν πᾶσιν σκεύεσιν πολεμικοῖς πεντήκοντα χιλιάδες βοηθῆσαι τῷ Δαυιδ οὐχ ἑτεροκλινῶς
   And of Zabulon they that went out to <u>battle</u>, with all weapons of war, were fifty thousand to help David, not weak-handed.
-- **1 Kron 12:37** καὶ ἀπὸ τοῦ Ασηρ ἐκπορευόμενοι βοηθῆσαι εἰς **πόλεμον** τεσσαράκοντα χιλιάδες
+- **1 Aanv 12:37** καὶ ἀπὸ τοῦ Ασηρ ἐκπορευόμενοι βοηθῆσαι εἰς **πόλεμον** τεσσαράκοντα χιλιάδες
   And of Aser, they that went out to give aid in <u>war</u>, forty thousand.
-- **1 Kron 14:15** καὶ ἔσται ἐν τῷ ἀκοῦσαί σε τὴν φωνὴν τοῦ συσσεισμοῦ τῶν ἄκρων τῶν ἀπίων τότε ἐξελεύσῃ εἰς τὸν **πόλεμον** ὅτι ἐξῆλθεν ὁ θεὸς ἔμπροσθέν σου τοῦ πατάξαι τὴν παρεμβολὴν τῶν ἀλλοφύλων
+- **1 Aanv 14:15** καὶ ἔσται ἐν τῷ ἀκοῦσαί σε τὴν φωνὴν τοῦ συσσεισμοῦ τῶν ἄκρων τῶν ἀπίων τότε ἐξελεύσῃ εἰς τὸν **πόλεμον** ὅτι ἐξῆλθεν ὁ θεὸς ἔμπροσθέν σου τοῦ πατάξαι τὴν παρεμβολὴν τῶν ἀλλοφύλων
   And it shall be, when thou shalt hear the sound of their tumult in the tops of the pear trees, then thou shalt go into the <u>battle</u>: for God has gone out before thee to smite the army of the Philistines.
-- **1 Kron 19:9** καὶ ἐξῆλθον οἱ υἱοὶ Αμμων καὶ παρατάσσονται εἰς **πόλεμον** παρὰ τὸν πυλῶνα τῆς πόλεως καὶ οἱ βασιλεῖς οἱ ἐλθόντες παρενέβαλον καθ᾿ ἑαυτοὺς ἐν τῷ πεδίῳ
+- **1 Aanv 19:9** καὶ ἐξῆλθον οἱ υἱοὶ Αμμων καὶ παρατάσσονται εἰς **πόλεμον** παρὰ τὸν πυλῶνα τῆς πόλεως καὶ οἱ βασιλεῖς οἱ ἐλθόντες παρενέβαλον καθ᾿ ἑαυτοὺς ἐν τῷ πεδίῳ
   And the children of Ammon came forth, and set themselves in array for <u>battle</u> by the gate of the city: and the kings that were come forth encamped by themselves in the plain.
-- **1 Kron 19:14** καὶ παρετάξατο Ιωαβ καὶ ὁ λαὸς ὁ μετ᾿ αὐτοῦ κατέναντι Σύρων εἰς **πόλεμον** καὶ ἔφυγον ἀπ᾿ αὐτοῦ
+- **1 Aanv 19:14** καὶ παρετάξατο Ιωαβ καὶ ὁ λαὸς ὁ μετ᾿ αὐτοῦ κατέναντι Σύρων εἰς **πόλεμον** καὶ ἔφυγον ἀπ᾿ αὐτοῦ
   So Joab and the people that were with him set themselves in <u>battle</u> array against the Syrians, and they fled from them.
-- **1 Kron 20:4** καὶ ἐγένετο μετὰ ταῦτα καὶ ἐγένετο ἔτι **πόλεμος** ἐν Γαζερ μετὰ τῶν ἀλλοφύλων τότε ἐπάταξεν Σοβοχαι ὁ Ουσαθι τὸν Σαφου ἀπὸ τῶν υἱῶν τῶν γιγάντων καὶ ἐταπείνωσεν αὐτόν
+- **1 Aanv 20:4** καὶ ἐγένετο μετὰ ταῦτα καὶ ἐγένετο ἔτι **πόλεμος** ἐν Γαζερ μετὰ τῶν ἀλλοφύλων τότε ἐπάταξεν Σοβοχαι ὁ Ουσαθι τὸν Σαφου ἀπὸ τῶν υἱῶν τῶν γιγάντων καὶ ἐταπείνωσεν αὐτόν
   And it came to pass afterward that there was again <u>war</u> with the Philistines in Gazer: then Sobochai the Sosathite smote Saphut of the sons of the giants, and laid him low.
-- **1 Kron 20:5** καὶ ἐγένετο ἔτι **πόλεμος** μετὰ τῶν ἀλλοφύλων καὶ ἐπάταξεν Ελλαναν υἱὸς Ιαϊρ τὸν Λεεμι ἀδελφὸν Γολιαθ τοῦ Γεθθαίου καὶ ξύλον δόρατος αὐτοῦ ὡς ἀντίον ὑφαινόντων
+- **1 Aanv 20:5** καὶ ἐγένετο ἔτι **πόλεμος** μετὰ τῶν ἀλλοφύλων καὶ ἐπάταξεν Ελλαναν υἱὸς Ιαϊρ τὸν Λεεμι ἀδελφὸν Γολιαθ τοῦ Γεθθαίου καὶ ξύλον δόρατος αὐτοῦ ὡς ἀντίον ὑφαινόντων
   And there was <u>war</u> again with the Philistines; and Eleanan the son of Jair smote Lachmi the brother of Goliath the Gittite, and the wood of his spear was as a weavers' beam.
-- **1 Kron 20:6** καὶ ἐγένετο ἔτι **πόλεμος** ἐν Γεθ καὶ ἦν ἀνὴρ ὑπερμεγέθης καὶ δάκτυλοι αὐτοῦ ἓξ καὶ ἕξ εἴκοσι τέσσαρες καὶ οὗτος ἦν ἀπόγονος γιγάντων
+- **1 Aanv 20:6** καὶ ἐγένετο ἔτι **πόλεμος** ἐν Γεθ καὶ ἦν ἀνὴρ ὑπερμεγέθης καὶ δάκτυλοι αὐτοῦ ἓξ καὶ ἕξ εἴκοσι τέσσαρες καὶ οὗτος ἦν ἀπόγονος γιγάντων
   And there was again <u>war</u> in Geth, and there was a man of extraordinary size, and his fingers and toes were six on each hand and foot, four and twenty; and he was descended from the giants.
-- **1 Kron 22:8** καὶ ἐγένετο ἐπ᾿ ἐμοὶ λόγος κυρίου λέγων αἷμα εἰς πλῆθος ἐξέχεας καὶ **πολέμους** μεγάλους ἐποίησας οὐκ οἰκοδομήσεις οἶκον τῷ ὀνόματί μου ὅτι αἵματα πολλὰ ἐξέχεας ἐπὶ τῆς γῆς ἐναντίον μου
+- **1 Aanv 22:8** καὶ ἐγένετο ἐπ᾿ ἐμοὶ λόγος κυρίου λέγων αἷμα εἰς πλῆθος ἐξέχεας καὶ **πολέμους** μεγάλους ἐποίησας οὐκ οἰκοδομήσεις οἶκον τῷ ὀνόματί μου ὅτι αἵματα πολλὰ ἐξέχεας ἐπὶ τῆς γῆς ἐναντίον μου
   But the word of the Lord came to me, saying, Thou hast shed blood abundantly, and hast carried on great <u>wars</u>: thou shalt not build a house to my name, because thou hast shed much blood upon the earth before me.
-- **1 Kron 26:27** ἃ ἔλαβεν ἐκ τῶν **πολέμων** καὶ ἐκ τῶν λαφύρων καὶ ἡγίασεν ἀπ᾿ αὐτῶν τοῦ μὴ καθυστερῆσαι τὴν οἰκοδομὴν τοῦ οἴκου τοῦ θεοῦ
+- **1 Aanv 26:27** ἃ ἔλαβεν ἐκ τῶν **πολέμων** καὶ ἐκ τῶν λαφύρων καὶ ἡγίασεν ἀπ᾿ αὐτῶν τοῦ μὴ καθυστερῆσαι τὴν οἰκοδομὴν τοῦ οἴκου τοῦ θεοῦ
   things which he took out of cities and from the spoils, and consecrated some of them, so that the building of the house of God should not want supplies;
   NB: Brentons Griekse tekst leest hier πόλεων (steden).
   Note: Brenton's Greek text reads πόλεων (steden) here.
-- **2 Kron 6:34** ἐὰν δὲ ἐξέλθῃ ὁ λαός σου εἰς **πόλεμον** ἐπὶ τοὺς ἐχθροὺς αὐτοῦ ἐν ὁδῷ ᾗ ἀποστελεῖς αὐτούς καὶ προσεύξωνται πρὸς σὲ κατὰ τὴν ὁδὸν τῆς πόλεως ταύτης ἣν ἐξελέξω ἐν αὐτῇ καὶ οἴκου οὗ ᾠκοδόμησα τῷ ὀνόματί σου
+- **2 Aanv 6:34** ἐὰν δὲ ἐξέλθῃ ὁ λαός σου εἰς **πόλεμον** ἐπὶ τοὺς ἐχθροὺς αὐτοῦ ἐν ὁδῷ ᾗ ἀποστελεῖς αὐτούς καὶ προσεύξωνται πρὸς σὲ κατὰ τὴν ὁδὸν τῆς πόλεως ταύτης ἣν ἐξελέξω ἐν αὐτῇ καὶ οἴκου οὗ ᾠκοδόμησα τῷ ὀνόματί σου
   And if thy people shall go forth to <u>war</u> against their enemies by the way by which thou shalt send them, and shall pray to thee toward this city which thou hast chosen, and toward the house which I have built to thy name;
-- **2 Kron 13:2** ἔτη τρία ἐβασίλευσεν ἐν Ιερουσαλημ καὶ ὄνομα τῇ μητρὶ αὐτοῦ Μααχα θυγάτηρ Ουριηλ ἀπὸ Γαβαων καὶ **πόλεμος** ἦν ἀνὰ μέσον Αβια καὶ ἀνὰ μέσον Ιεροβοαμ
+- **2 Aanv 13:2** ἔτη τρία ἐβασίλευσεν ἐν Ιερουσαλημ καὶ ὄνομα τῇ μητρὶ αὐτοῦ Μααχα θυγάτηρ Ουριηλ ἀπὸ Γαβαων καὶ **πόλεμος** ἦν ἀνὰ μέσον Αβια καὶ ἀνὰ μέσον Ιεροβοαμ
   He reigned three years in Jerusalem. And his mother's name was Maacha, daughter of Uriel of Gabaon. And there was <u>war</u> between Abia and Jeroboam.
-- **2 Kron 13:3** καὶ παρετάξατο Αβια τὸν **πόλεμον** ἐν δυνάμει πολεμισταῖς δυνάμεως τετρακοσίαις χιλιάσιν ἀνδρῶν δυνατῶν καὶ Ιεροβοαμ παρετάξατο πρὸς αὐτὸν **πόλεμον** ἐν ὀκτακοσίαις χιλιάσιν δυνατοὶ πολεμισταὶ δυνάμεως
+- **2 Aanv 13:3** καὶ παρετάξατο Αβια τὸν **πόλεμον** ἐν δυνάμει πολεμισταῖς δυνάμεως τετρακοσίαις χιλιάσιν ἀνδρῶν δυνατῶν καὶ Ιεροβοαμ παρετάξατο πρὸς αὐτὸν **πόλεμον** ἐν ὀκτακοσίαις χιλιάσιν δυνατοὶ πολεμισταὶ δυνάμεως
   And Abia set the <u>battle</u> in array with an army, with mighty men of war, even four hundred thousand mighty men: and Jeroboam set the <u>battle</u> in array against him with eight hundred thousand, they were mighty warriors of the host.
-- **2 Kron 13:14** καὶ ἀπέστρεψεν Ιουδας καὶ ἰδοὺ αὐτοῖς ὁ **πόλεμος** ἐκ τῶν ἔμπροσθεν καὶ ἐκ τῶν ὄπισθεν καὶ ἐβόησαν πρὸς κύριον καὶ οἱ ἱερεῖς ἐσάλπισαν ταῖς σάλπιγξιν
+- **2 Aanv 13:14** καὶ ἀπέστρεψεν Ιουδας καὶ ἰδοὺ αὐτοῖς ὁ **πόλεμος** ἐκ τῶν ἔμπροσθεν καὶ ἐκ τῶν ὄπισθεν καὶ ἐβόησαν πρὸς κύριον καὶ οἱ ἱερεῖς ἐσάλπισαν ταῖς σάλπιγξιν
   And Juda looked back, and, behold, the <u>battle</u> was against them before and behind: and they cried to the Lord, and the priests sounded with the trumpets.
-- **2 Kron 14:5** πόλεις τειχήρεις ἐν γῇ Ιουδα ὅτι εἰρήνευσεν ἡ γῆ καὶ οὐκ ἦν αὐτῷ **πόλεμος** ἐν τοῖς ἔτεσιν τούτοις ὅτι κατέπαυσεν αὐτῷ κύριος
+- **2 Aanv 14:5** πόλεις τειχήρεις ἐν γῇ Ιουδα ὅτι εἰρήνευσεν ἡ γῆ καὶ οὐκ ἦν αὐτῷ **πόλεμος** ἐν τοῖς ἔτεσιν τούτοις ὅτι κατέπαυσεν αὐτῷ κύριος
   fortified cities in the land of Juda; for the land was quiet, and he had no <u>war</u> in these years; for the Lord gave him rest.
-- **2 Kron 14:9** καὶ ἐξῆλθεν Ασα εἰς συνάντησιν αὐτῷ καὶ παρετάξατο **πόλεμον** ἐν τῇ φάραγγι κατὰ βορρᾶν Μαρισης
+- **2 Aanv 14:9** καὶ ἐξῆλθεν Ασα εἰς συνάντησιν αὐτῷ καὶ παρετάξατο **πόλεμον** ἐν τῇ φάραγγι κατὰ βορρᾶν Μαρισης
   And Asa went out to meet him, and set the <u>battle</u> in array in the valley north of Maresa.
-- **2 Kron 15:19** καὶ **πόλεμος** οὐκ ἦν μετ᾿ αὐτοῦ ἕως τοῦ πέμπτου καὶ τριακοστοῦ ἔτους τῆς βασιλείας Ασα
+- **2 Aanv 15:19** καὶ **πόλεμος** οὐκ ἦν μετ᾿ αὐτοῦ ἕως τοῦ πέμπτου καὶ τριακοστοῦ ἔτους τῆς βασιλείας Ασα
   And there was no <u>war</u> waged with him until the thirty-fifth year of the reign of Asa.
-- **2 Kron 16:9** ὅτι οἱ ὀφθαλμοὶ κυρίου ἐπιβλέπουσιν ἐν πάσῃ τῇ γῇ κατισχῦσαι ἐν πάσῃ καρδίᾳ πλήρει πρὸς αὐτόν ἠγνόηκας ἐπὶ τούτῳ ἀπὸ τοῦ νῦν ἔσται μετὰ σοῦ **πόλεμος**
+- **2 Aanv 16:9** ὅτι οἱ ὀφθαλμοὶ κυρίου ἐπιβλέπουσιν ἐν πάσῃ τῇ γῇ κατισχῦσαι ἐν πάσῃ καρδίᾳ πλήρει πρὸς αὐτόν ἠγνόηκας ἐπὶ τούτῳ ἀπὸ τοῦ νῦν ἔσται μετὰ σοῦ **πόλεμος**
   For the eyes of the Lord look upon all the earth, to strengthen every heart that is perfect toward him. In this thou hast done foolishly; henceforth there shall be <u>war</u> with thee.
-- **2 Kron 18:3** καὶ εἶπεν Αχααβ βασιλεὺς Ισραηλ πρὸς Ιωσαφατ βασιλέα Ιουδα πορεύσῃ μετ᾿ ἐμοῦ εἰς Ραμωθ τῆς Γαλααδίτιδος καὶ εἶπεν αὐτῷ ὡς ἐγώ οὕτως καὶ σύ ὡς ὁ λαός σου καὶ ὁ λαός μου μετὰ σοῦ εἰς **πόλεμον**
+- **2 Aanv 18:3** καὶ εἶπεν Αχααβ βασιλεὺς Ισραηλ πρὸς Ιωσαφατ βασιλέα Ιουδα πορεύσῃ μετ᾿ ἐμοῦ εἰς Ραμωθ τῆς Γαλααδίτιδος καὶ εἶπεν αὐτῷ ὡς ἐγώ οὕτως καὶ σύ ὡς ὁ λαός σου καὶ ὁ λαός μου μετὰ σοῦ εἰς **πόλεμον**
   And Achaab king of Israel said to Josaphat king of Juda, Wilt thou go with me to Ramoth of the country of Galaad? And he said to him, As I am, so also art thou, as thy people, so also is my people with thee for the <u>war</u>.
-- **2 Kron 18:5** καὶ συνήγαγεν ὁ βασιλεὺς Ισραηλ τοὺς προφήτας τετρακοσίους ἄνδρας καὶ εἶπεν αὐτοῖς εἰ πορευθῶ εἰς Ραμωθ Γαλααδ εἰς **πόλεμον** ἢ ἐπίσχω καὶ εἶπαν ἀνάβαινε καὶ δώσει ὁ θεὸς εἰς τὰς χεῖρας τοῦ βασιλέως
+- **2 Aanv 18:5** καὶ συνήγαγεν ὁ βασιλεὺς Ισραηλ τοὺς προφήτας τετρακοσίους ἄνδρας καὶ εἶπεν αὐτοῖς εἰ πορευθῶ εἰς Ραμωθ Γαλααδ εἰς **πόλεμον** ἢ ἐπίσχω καὶ εἶπαν ἀνάβαινε καὶ δώσει ὁ θεὸς εἰς τὰς χεῖρας τοῦ βασιλέως
   And the king of Israel gathered the prophets, four hundred men, and said to them, Shall I go to Ramoth Galaad to <u>battle</u>, or shall I forbear? And they said, Go up, and God shall deliver it into the hands of the king.
-- **2 Kron 18:14** καὶ ἦλθεν πρὸς τὸν βασιλέα καὶ εἶπεν αὐτῷ ὁ βασιλεύς Μιχαια εἰ πορευθῶ εἰς Ραμωθ Γαλααδ εἰς **πόλεμον** ἢ ἐπίσχω καὶ εἶπεν ἀνάβαινε καὶ εὐοδώσεις καὶ δοθήσονται εἰς χεῖρας ὑμῶν
+- **2 Aanv 18:14** καὶ ἦλθεν πρὸς τὸν βασιλέα καὶ εἶπεν αὐτῷ ὁ βασιλεύς Μιχαια εἰ πορευθῶ εἰς Ραμωθ Γαλααδ εἰς **πόλεμον** ἢ ἐπίσχω καὶ εἶπεν ἀνάβαινε καὶ εὐοδώσεις καὶ δοθήσονται εἰς χεῖρας ὑμῶν
   And he came to the king, and the king said to him, Michaias, shall I go up to Ramoth Galaad to <u>battle</u>, or shall I forbear? And he said, Go up, and thou shalt prosper, and they shall be given into your hands.
-- **2 Kron 18:29** καὶ εἶπεν βασιλεὺς Ισραηλ πρὸς Ιωσαφατ κατακαλύψομαι καὶ εἰσελεύσομαι εἰς τὸν **πόλεμον** καὶ σὺ ἔνδυσαι τὸν ἱματισμόν μου καὶ συνεκαλύψατο βασιλεὺς Ισραηλ καὶ εἰσῆλθεν εἰς τὸν **πόλεμον**
+- **2 Aanv 18:29** καὶ εἶπεν βασιλεὺς Ισραηλ πρὸς Ιωσαφατ κατακαλύψομαι καὶ εἰσελεύσομαι εἰς τὸν **πόλεμον** καὶ σὺ ἔνδυσαι τὸν ἱματισμόν μου καὶ συνεκαλύψατο βασιλεὺς Ισραηλ καὶ εἰσῆλθεν εἰς τὸν **πόλεμον**
   And the king of Israel said to Josaphat, Disguise me, and I will enter into the <u>battle</u>: and do thou put on my raiment. So the king of Israel disguised himself, and entered into the <u>battle</u>.
-- **2 Kron 18:33** καὶ ἀνὴρ ἐνέτεινεν τόξον εὐστόχως καὶ ἐπάταξεν τὸν βασιλέα Ισραηλ ἀνὰ μέσον τοῦ πνεύμονος καὶ ἀνὰ μέσον τοῦ θώρακος καὶ εἶπεν τῷ ἡνιόχῳ ἐπίστρεφε τὴν χεῖρά σου καὶ ἐξάγαγέ με ἐκ τοῦ **πολέμου** ὅτι ἐπόνεσα
+- **2 Aanv 18:33** καὶ ἀνὴρ ἐνέτεινεν τόξον εὐστόχως καὶ ἐπάταξεν τὸν βασιλέα Ισραηλ ἀνὰ μέσον τοῦ πνεύμονος καὶ ἀνὰ μέσον τοῦ θώρακος καὶ εἶπεν τῷ ἡνιόχῳ ἐπίστρεφε τὴν χεῖρά σου καὶ ἐξάγαγέ με ἐκ τοῦ **πολέμου** ὅτι ἐπόνεσα
   And a man drew a bow with a good aim, and smote the king of Israel between the lungs and the breastplate: and he said to the charioteer, Turn thine hand, drive me out of the <u>battle</u>, for I am wounded.
-- **2 Kron 18:34** καὶ ἐτροπώθη ὁ **πόλεμος** ἐν τῇ ἡμέρᾳ ἐκείνῃ καὶ ὁ βασιλεὺς Ισραηλ ἦν ἑστηκὼς ἐπὶ τοῦ ἅρματος ἕως ἑσπέρας ἐξ ἐναντίας Συρίας καὶ ἀπέθανεν δύνοντος τοῦ ἡλίου
+- **2 Aanv 18:34** καὶ ἐτροπώθη ὁ **πόλεμος** ἐν τῇ ἡμέρᾳ ἐκείνῃ καὶ ὁ βασιλεὺς Ισραηλ ἦν ἑστηκὼς ἐπὶ τοῦ ἅρματος ἕως ἑσπέρας ἐξ ἐναντίας Συρίας καὶ ἀπέθανεν δύνοντος τοῦ ἡλίου
   And the <u>battle</u> turned in that day; and the king of Israel remained on the chariot against Syria until evening, and died at sunset.
-- **2 Kron 20:1** καὶ μετὰ ταῦτα ἦλθον οἱ υἱοὶ Μωαβ καὶ οἱ υἱοὶ Αμμων καὶ μετ᾿ αὐτῶν ἐκ τῶν Μιναίων πρὸς Ιωσαφατ εἰς **πόλεμον**
+- **2 Aanv 20:1** καὶ μετὰ ταῦτα ἦλθον οἱ υἱοὶ Μωαβ καὶ οἱ υἱοὶ Αμμων καὶ μετ᾿ αὐτῶν ἐκ τῶν Μιναίων πρὸς Ιωσαφατ εἰς **πόλεμον**
   And after this came the children of Moab, and the children of Ammon, and with them some of the Minæans, against Josaphat to <u>battle</u>.
-- **2 Kron 22:5** καὶ ἐν ταῖς βουλαῖς αὐτῶν ἐπορεύθη καὶ ἐπορεύθη μετὰ Ιωραμ υἱοῦ Αχααβ εἰς **πόλεμον** ἐπὶ Αζαηλ βασιλέα Συρίας εἰς Ραμα Γαλααδ καὶ ἐπάταξαν οἱ τοξόται τὸν Ιωραμ
+- **2 Aanv 22:5** καὶ ἐν ταῖς βουλαῖς αὐτῶν ἐπορεύθη καὶ ἐπορεύθη μετὰ Ιωραμ υἱοῦ Αχααβ εἰς **πόλεμον** ἐπὶ Αζαηλ βασιλέα Συρίας εἰς Ραμα Γαλααδ καὶ ἐπάταξαν οἱ τοξόται τὸν Ιωραμ
   And he walked in their counsels, and he went with Joram son of Achaab king of Israel to <u>war</u> against Azael king of Syria to Ramoth Galaad: and the archers smote Joram.
-- **2 Kron 25:13** καὶ οἱ υἱοὶ τῆς δυνάμεως οὓς ἀπέστρεψεν Αμασιας τοῦ μὴ πορευθῆναι μετ᾿ αὐτοῦ εἰς **πόλεμον** καὶ ἐπέθεντο ἐπὶ τὰς πόλεις Ιουδα ἀπὸ Σαμαρείας ἕως Βαιθωρων καὶ ἐπάταξαν ἐν αὐτοῖς τρεῖς χιλιάδας καὶ ἐσκύλευσαν σκῦλα πολλά
+- **2 Aanv 25:13** καὶ οἱ υἱοὶ τῆς δυνάμεως οὓς ἀπέστρεψεν Αμασιας τοῦ μὴ πορευθῆναι μετ᾿ αὐτοῦ εἰς **πόλεμον** καὶ ἐπέθεντο ἐπὶ τὰς πόλεις Ιουδα ἀπὸ Σαμαρείας ἕως Βαιθωρων καὶ ἐπάταξαν ἐν αὐτοῖς τρεῖς χιλιάδας καὶ ἐσκύλευσαν σκῦλα πολλά
   And the men of the host whom Amasias sent back so that they should not go with him to <u>battle</u>, went and attacked the cities of Juda, from Samaria to Bæthoron; and they smote three thousand among them, and took much spoil.
-- **2 Kron 27:7** καὶ οἱ λοιποὶ λόγοι Ιωαθαμ καὶ ὁ **πόλεμος** καὶ αἱ πράξεις αὐτοῦ ἰδοὺ γεγραμμένοι ἐπὶ βιβλίῳ βασιλέων Ιουδα καὶ Ισραηλ
+- **2 Aanv 27:7** καὶ οἱ λοιποὶ λόγοι Ιωαθαμ καὶ ὁ **πόλεμος** καὶ αἱ πράξεις αὐτοῦ ἰδοὺ γεγραμμένοι ἐπὶ βιβλίῳ βασιλέων Ιουδα καὶ Ισραηλ
   And the rest of the acts of Joatham, and his <u>war</u>, and his deeds, behold, they are written in the book of the kings of Juda and Israel.
-- **2 Kron 28:12** καὶ ἀνέστησαν ἄρχοντες ἀπὸ τῶν υἱῶν Εφραιμ Ουδια ὁ τοῦ Ιωανου καὶ Βαραχιας ὁ τοῦ Μοσολαμωθ καὶ Εζεκιας ὁ τοῦ Σελλημ καὶ Αμασιας ὁ τοῦ Χοδλι ἐπὶ τοὺς ἐρχομένους ἀπὸ τοῦ **πολέμου**
+- **2 Aanv 28:12** καὶ ἀνέστησαν ἄρχοντες ἀπὸ τῶν υἱῶν Εφραιμ Ουδια ὁ τοῦ Ιωανου καὶ Βαραχιας ὁ τοῦ Μοσολαμωθ καὶ Εζεκιας ὁ τοῦ Σελλημ καὶ Αμασιας ὁ τοῦ Χοδλι ἐπὶ τοὺς ἐρχομένους ἀπὸ τοῦ **πολέμου**
   And the chiefs of the sons of Ephraim rose up, Udias the son of Joanas, and Barachias the son of Mosolamoth, and Ezekias the son of Sellem, and Amasias the son of Eldai, against those that came from the <u>war</u>,
-- **2 Kron 35:21** καὶ ἀπέστειλεν πρὸς αὐτὸν ἀγγέλους λέγων τί ἐμοὶ καὶ σοί βασιλεῦ Ιουδα οὐκ ἐπὶ σὲ ἥκω σήμερον **πόλεμον** ποιῆσαι καὶ ὁ θεὸς εἶπεν κατασπεῦσαί με πρόσεχε ἀπὸ τοῦ θεοῦ τοῦ μετ᾿ ἐμοῦ μὴ καταφθείρῃ σε
+- **2 Aanv 35:21** καὶ ἀπέστειλεν πρὸς αὐτὸν ἀγγέλους λέγων τί ἐμοὶ καὶ σοί βασιλεῦ Ιουδα οὐκ ἐπὶ σὲ ἥκω σήμερον **πόλεμον** ποιῆσαι καὶ ὁ θεὸς εἶπεν κατασπεῦσαί με πρόσεχε ἀπὸ τοῦ θεοῦ τοῦ μετ᾿ ἐμοῦ μὴ καταφθείρῃ σε
   And he sent messengers to him, saying, What have I to do with thee, O king of Juda? I am not come to-day to <u>war</u> against thee; and God has told me to hasten: beware of the God that is with me, lest he destroy thee.
 - **1 Esdr 1:23** καὶ μετὰ πᾶσαν τὴν πρᾶξιν ταύτην Ιωσιου συνέβη Φαραω βασιλέα Αἰγύπτου ἐλθόντα **πόλεμον** ἐγεῖραι ἐν Χαρκαμυς ἐπὶ τοῦ Εὐφράτου καὶ ἐξῆλθεν εἰς ἀπάντησιν αὐτῷ Ιωσιας
   Now after all these acts of Josias it came to pass that Pharaoh the king of Egypt came to raise <u>war</u> at Carcamys upon Euphrates: and Josias went out against him.
@@ -722,29 +722,29 @@ Possible translations: of war · for battle · warlike
   And all the men of might, even seven thousand, and one thousand artificers and smiths: all were mighty men fit for <u>war</u>; and the king of Babylon carried them captive to Babylon.
 - **4 Koninkr 25:4** καὶ ἐρράγη ἡ πόλις καὶ πάντες οἱ ἄνδρες τοῦ **πολέμου** ἐξῆλθον νυκτὸς ὁδὸν πύλης τῆς ἀνὰ μέσον τῶν τειχέων αὕτη ἥ ἐστιν τοῦ κήπου τοῦ βασιλέως καὶ οἱ Χαλδαῖοι ἐπὶ τὴν πόλιν κύκλῳ καὶ ἐπορεύθη ὁδὸν τὴν Αραβα
   And the city was broken up, and all the men of <u>war</u> went forth by night, by the way of the gate between the walls, this is the gate of the king's garden: and the Chaldeans were set against the city round about: and the king went by the way of the plain.
-- **1 Kron 5:18** υἱοὶ Ρουβην καὶ Γαδ καὶ ἥμισυ φυλῆς Μανασση ἐξ υἱῶν δυνάμεως ἄνδρες αἴροντες ἀσπίδας καὶ μάχαιραν καὶ τείνοντες τόξον καὶ δεδιδαγμένοι **πόλεμον** τεσσαράκοντα καὶ τέσσαρες χιλιάδες καὶ ἑπτακόσιοι καὶ ἑξήκοντα ἐκπορευόμενοι εἰς παράταξιν
+- **1 Aanv 5:18** υἱοὶ Ρουβην καὶ Γαδ καὶ ἥμισυ φυλῆς Μανασση ἐξ υἱῶν δυνάμεως ἄνδρες αἴροντες ἀσπίδας καὶ μάχαιραν καὶ τείνοντες τόξον καὶ δεδιδαγμένοι **πόλεμον** τεσσαράκοντα καὶ τέσσαρες χιλιάδες καὶ ἑπτακόσιοι καὶ ἑξήκοντα ἐκπορευόμενοι εἰς παράταξιν
   The sons of Ruben and Gad, and the half-tribe of Manasse, of mighty men, bearing shields and sword, and bending the bow, and skilled in <u>war</u>, were forty and four thousand and seven hundred and sixty, going forth to battle.
-- **1 Kron 7:4** καὶ ἐπ᾿ αὐτῶν κατὰ γενέσεις αὐτῶν κατ᾿ οἴκους πατρικοὺς αὐτῶν ἰσχυροὶ παρατάξασθαι εἰς **πόλεμον** τριάκοντα καὶ ἓξ χιλιάδες ὅτι ἐπλήθυναν γυναῖκας καὶ υἱούς
+- **1 Aanv 7:4** καὶ ἐπ᾿ αὐτῶν κατὰ γενέσεις αὐτῶν κατ᾿ οἴκους πατρικοὺς αὐτῶν ἰσχυροὶ παρατάξασθαι εἰς **πόλεμον** τριάκοντα καὶ ἓξ χιλιάδες ὅτι ἐπλήθυναν γυναῖκας καὶ υἱούς
   And with them, according to their generations, according to the houses of their families, were men mighty to set armies in array for <u>war</u>, thirty and six thousand, for they had multiplied their wives and children.
-- **1 Kron 12:1** καὶ οὗτοι οἱ ἐλθόντες πρὸς Δαυιδ εἰς Σωκλαγ ἔτι συνεχομένου ἀπὸ προσώπου Σαουλ υἱοῦ Κις καὶ οὗτοι ἐν τοῖς δυνατοῖς βοηθοῦντες ἐν **πολέμῳ**
+- **1 Aanv 12:1** καὶ οὗτοι οἱ ἐλθόντες πρὸς Δαυιδ εἰς Σωκλαγ ἔτι συνεχομένου ἀπὸ προσώπου Σαουλ υἱοῦ Κις καὶ οὗτοι ἐν τοῖς δυνατοῖς βοηθοῦντες ἐν **πολέμῳ**
   And these are they that came to Sikelag, when he yet kept himself close because of Saul the son of Kis; and these were among the mighty, aiding him in <u>war</u>,
-- **1 Kron 12:9** καὶ ἀπὸ τοῦ Γαδδι ἐχωρίσθησαν πρὸς Δαυιδ ἀπὸ τῆς ἐρήμου ἰσχυροὶ δυνατοὶ ἄνδρες παρατάξεως **πολέμου** αἴροντες θυρεοὺς καὶ δόρατα καὶ πρόσωπον λέοντος πρόσωπα αὐτῶν καὶ κοῦφοι ὡς δορκάδες ἐπὶ τῶν ὀρέων τῷ τάχει
+- **1 Aanv 12:9** καὶ ἀπὸ τοῦ Γαδδι ἐχωρίσθησαν πρὸς Δαυιδ ἀπὸ τῆς ἐρήμου ἰσχυροὶ δυνατοὶ ἄνδρες παρατάξεως **πολέμου** αἴροντες θυρεοὺς καὶ δόρατα καὶ πρόσωπον λέοντος πρόσωπα αὐτῶν καὶ κοῦφοι ὡς δορκάδες ἐπὶ τῶν ὀρέων τῷ τάχει
   And from Gad these separated themselves to David from the wilderness, strong mighty men of <u>war</u>, bearing shields and spears, and their faces were as the face of a lion, and they were nimble as roes upon the mountains in speed.
-- **1 Kron 12:36** καὶ ἀπὸ τῶν Δανιτῶν παρατασσόμενοι εἰς **πόλεμον** εἴκοσι ὀκτὼ χιλιάδες καὶ ὀκτακόσιοι
+- **1 Aanv 12:36** καὶ ἀπὸ τῶν Δανιτῶν παρατασσόμενοι εἰς **πόλεμον** εἴκοσι ὀκτὼ χιλιάδες καὶ ὀκτακόσιοι
   And of the Danites men ready for <u>war</u> twenty-eight thousand and eight hundred.
-- **2 Kron 11:1** καὶ ἦλθεν Ροβοαμ εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὸν Ιουδαν καὶ Βενιαμιν ἑκατὸν ὀγδοήκοντα χιλιάδας νεανίσκων ποιούντων **πόλεμον** καὶ ἐπολέμει πρὸς Ισραηλ τοῦ ἐπιστρέψαι τὴν βασιλείαν τῷ Ροβοαμ
+- **2 Aanv 11:1** καὶ ἦλθεν Ροβοαμ εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὸν Ιουδαν καὶ Βενιαμιν ἑκατὸν ὀγδοήκοντα χιλιάδας νεανίσκων ποιούντων **πόλεμον** καὶ ἐπολέμει πρὸς Ισραηλ τοῦ ἐπιστρέψαι τὴν βασιλείαν τῷ Ροβοαμ
   And Roboam came to Jerusalem; and he assembled Juda and Benjamin, a hundred and eighty thousand young men fit for <u>war</u>, and he waged war with Israel to recover the kingdom to Roboam.
-- **2 Kron 17:18** καὶ μετ᾿ αὐτὸν Ιωζαβαδ καὶ μετ᾿ αὐτοῦ ἑκατὸν ὀγδοήκοντα χιλιάδες δυνατοὶ **πολέμου**
+- **2 Aanv 17:18** καὶ μετ᾿ αὐτὸν Ιωζαβαδ καὶ μετ᾿ αὐτοῦ ἑκατὸν ὀγδοήκοντα χιλιάδες δυνατοὶ **πολέμου**
   And after him Jozabad, and with him a hundred and eighty thousand mighty men of <u>war</u>.
-- **2 Kron 25:5** καὶ συνήγαγεν Αμασιας τὸν οἶκον Ιουδα καὶ ἀνέστησεν αὐτοὺς κατ᾿ οἴκους πατριῶν αὐτῶν εἰς χιλιάρχους καὶ ἑκατοντάρχους ἐν παντὶ Ιουδα καὶ Ιερουσαλημ καὶ ἠρίθμησεν αὐτοὺς ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω καὶ εὗρεν αὐτοὺς τριακοσίας χιλιάδας δυνατοὺς ἐξελθεῖν εἰς **πόλεμον** κρατοῦντας δόρυ καὶ θυρεόν
+- **2 Aanv 25:5** καὶ συνήγαγεν Αμασιας τὸν οἶκον Ιουδα καὶ ἀνέστησεν αὐτοὺς κατ᾿ οἴκους πατριῶν αὐτῶν εἰς χιλιάρχους καὶ ἑκατοντάρχους ἐν παντὶ Ιουδα καὶ Ιερουσαλημ καὶ ἠρίθμησεν αὐτοὺς ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω καὶ εὗρεν αὐτοὺς τριακοσίας χιλιάδας δυνατοὺς ἐξελθεῖν εἰς **πόλεμον** κρατοῦντας δόρυ καὶ θυρεόν
   And Amasias assembled the house of Juda, and appointed them according to the houses of their families for captains of thousands and captains of hundreds in all Juda and Jerusalem: and he numbered them from twenty years old and upwards, and found them three hundred thousand able to go out to <u>war</u>, holding spear and shield.
-- **2 Kron 26:11** καὶ ἐγένετο τῷ Οζια δυνάμεις ποιοῦσαι **πόλεμον** καὶ ἐκπορευόμεναι εἰς παράταξιν εἰς ἀριθμόν καὶ ὁ ἀριθμὸς αὐτῶν διὰ χειρὸς Ιιηλ τοῦ γραμματέως καὶ Μαασαιου τοῦ κριτοῦ διὰ χειρὸς Ανανιου τοῦ διαδόχου τοῦ βασιλέως
+- **2 Aanv 26:11** καὶ ἐγένετο τῷ Οζια δυνάμεις ποιοῦσαι **πόλεμον** καὶ ἐκπορευόμεναι εἰς παράταξιν εἰς ἀριθμόν καὶ ὁ ἀριθμὸς αὐτῶν διὰ χειρὸς Ιιηλ τοῦ γραμματέως καὶ Μαασαιου τοῦ κριτοῦ διὰ χειρὸς Ανανιου τοῦ διαδόχου τοῦ βασιλέως
   And Ozias had a host of warriors, and that went out orderly to <u>war</u>, and returned orderly in number; and their number was made by the hand of Jeiel the scribe, and Maasias the judge, by the hand of Ananias the king's deputy.
-- **2 Kron 26:12** πᾶς ὁ ἀριθμὸς τῶν πατριαρχῶν τῶν δυνατῶν εἰς **πόλεμον** δισχίλιοι ἑξακόσιοι
+- **2 Aanv 26:12** πᾶς ὁ ἀριθμὸς τῶν πατριαρχῶν τῶν δυνατῶν εἰς **πόλεμον** δισχίλιοι ἑξακόσιοι
   The whole number of the chiefs of families of the mighty men of <u>war</u> was two thousand six hundred;
-- **2 Kron 26:13** καὶ μετ᾿ αὐτῶν δύναμις πολεμικὴ τριακόσιαι χιλιάδες καὶ ἑπτακισχίλιοι πεντακόσιοι οὗτοι οἱ ποιοῦντες **πόλεμον** ἐν δυνάμει ἰσχύος βοηθῆσαι τῷ βασιλεῖ ἐπὶ τοὺς ὑπεναντίους
+- **2 Aanv 26:13** καὶ μετ᾿ αὐτῶν δύναμις πολεμικὴ τριακόσιαι χιλιάδες καὶ ἑπτακισχίλιοι πεντακόσιοι οὗτοι οἱ ποιοῦντες **πόλεμον** ἐν δυνάμει ἰσχύος βοηθῆσαι τῷ βασιλεῖ ἐπὶ τοὺς ὑπεναντίους
   and with them was a warrior force, three hundred thousand and seven thousand and five hundred: these waged <u>war</u> mightily to help the king against his enemies.
-- **2 Kron 32:6** καὶ ἔθετο ἄρχοντας τοῦ **πολέμου** ἐπὶ τὸν λαόν καὶ συνήχθησαν πρὸς αὐτὸν εἰς τὴν πλατεῖαν τῆς πύλης τῆς φάραγγος καὶ ἐλάλησεν ἐπὶ καρδίαν αὐτῶν λέγων
+- **2 Aanv 32:6** καὶ ἔθετο ἄρχοντας τοῦ **πολέμου** ἐπὶ τὸν λαόν καὶ συνήχθησαν πρὸς αὐτὸν εἰς τὴν πλατεῖαν τῆς πύλης τῆς φάραγγος καὶ ἐλάλησεν ἐπὶ καρδίαν αὐτῶν λέγων
   And he appointed captains of <u>war</u> over the people, and they were gathered to meet him to the open place of the gate of the valley, and he encouraged them, saying,
 - **Judit 11:8** ἠκούσαμεν γὰρ τὴν σοφίαν σου καὶ τὰ πανουργεύματα τῆς ψυχῆς σου καὶ ἀνηγγέλη πάσῃ τῇ γῇ ὅτι σὺ μόνος ἀγαθὸς ἐν πάσῃ βασιλείᾳ καὶ δυνατὸς ἐν ἐπιστήμῃ καὶ θαυμαστὸς ἐν στρατεύμασιν **πολέμου**
   For we have heard of thy wisdom and thy policies, and it is reported in all the earth, that thou only art excellent in all the kingdom, and mighty in knowledge, and wonderful in feats of <u>war</u>.
@@ -801,9 +801,9 @@ Possible translations: war · battle · conflict
   He teaches my hands to <u>war</u>, and has broken a brazen bow by my arm.
 - **2 Koninkr 22:40** καὶ ἐνισχύσεις με δυνάμει εἰς **πόλεμον** κάμψεις τοὺς ἐπανιστανομένους μοι ὑποκάτω μου
   And thou shalt strengthen me with power for the <u>war</u>; thou shalt cause them that rise up against me to bow down under me.
-- **1 Kron 5:22** ὅτι τραυματίαι πολλοὶ ἔπεσον ὅτι παρὰ τοῦ θεοῦ ὁ **πόλεμος** καὶ κατῴκησαν ἀντ᾿ αὐτῶν ἕως τῆς μετοικεσίας
+- **1 Aanv 5:22** ὅτι τραυματίαι πολλοὶ ἔπεσον ὅτι παρὰ τοῦ θεοῦ ὁ **πόλεμος** καὶ κατῴκησαν ἀντ᾿ αὐτῶν ἕως τῆς μετοικεσίας
   For many fell slain, because the <u>war</u> was of God. And they dwelt in their place until the captivity.
-- **2 Kron 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ πολεμεῖν τὸν **πόλεμον** ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
+- **2 Aanv 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ πολεμεῖν τὸν **πόλεμον** ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
   With him are arms of flesh; but with us is the Lord our God to save us, and to fight our <u>battle</u>. And the people were encouraged at the words of Ezekias king of Juda.
 - **Judit 9:7** ἰδοὺ γὰρ Ἀσσύριοι ἐπληθύνθησαν ἐν δυνάμει αὐτῶν ὑψώθησαν ἐφ᾿ ἵππῳ καὶ ἀναβάτῃ ἐγαυρίασαν ἐν βραχίονι πεζῶν ἤλπισαν ἐν ἀσπίδι καὶ ἐν γαίσῳ καὶ τόξῳ καὶ σφενδόνῃ καὶ οὐκ ἔγνωσαν ὅτι σὺ εἶ κύριος συντρίβων **πολέμους**
   For, behold, the Assyrians are multiplied in their power; they are exalted with horse and man; they glory in the strength of their footmen; they trust in shield, and spear, and bow, and sling; and know not that thou art the Lord that breakest the <u>battles</u>: the Lord is thy name.

@@ -100,11 +100,11 @@ Possible translations: pursue · chase · follow after
   And David said to Amessai, Now shall Sabee the son of Bochori do us more harm than Abessalom: now then take thou with thee the servants of thy lord, and <u>follow after</u> him, lest he find for himself strong cities, so will he blind our eyes.
 - **3 Koninkr 21:20** ἐπάταξεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἐδευτέρωσεν ἕκαστος τὸν παρ᾿ αὐτοῦ καὶ ἔφυγεν Συρία καὶ **κατεδίωξεν** αὐτοὺς Ισραηλ καὶ σῴζεται υἱὸς Αδερ βασιλεὺς Συρίας ἐφ᾿ ἵππου ἱππέως
   smote each one the man next to him; and each one a second time smote the man next to him: and Syria fled, and Israel <u>pursued</u> them; and the son of Ader, even the king of Syria, escapes on the horse of a horseman.
-- **1 Kron 10:2** καὶ **κατεδίωξαν** ἀλλόφυλοι ὀπίσω Σαουλ καὶ ὀπίσω υἱῶν αὐτοῦ καὶ ἐπάταξαν ἀλλόφυλοι τὸν Ιωναθαν καὶ τὸν Αμιναδαβ καὶ τὸν Μελχισουε υἱοὺς Σαουλ
+- **1 Aanv 10:2** καὶ **κατεδίωξαν** ἀλλόφυλοι ὀπίσω Σαουλ καὶ ὀπίσω υἱῶν αὐτοῦ καὶ ἐπάταξαν ἀλλόφυλοι τὸν Ιωναθαν καὶ τὸν Αμιναδαβ καὶ τὸν Μελχισουε υἱοὺς Σαουλ
   And the Philistines <u>pursued after</u> Saul, and after his sons; and the Philistines smote Jonathan, and Aminadab, and Melchisue, sons of Saul.
-- **2 Kron 13:19** καὶ **κατεδίωξεν** Αβια ὀπίσω Ιεροβοαμ καὶ προκατελάβετο παρ᾿ αὐτοῦ πόλεις τὴν Βαιθηλ καὶ τὰς κώμας αὐτῆς καὶ τὴν Ισανα καὶ τὰς κώμας αὐτῆς καὶ τὴν Εφρων καὶ τὰς κώμας αὐτῆς
+- **2 Aanv 13:19** καὶ **κατεδίωξεν** Αβια ὀπίσω Ιεροβοαμ καὶ προκατελάβετο παρ᾿ αὐτοῦ πόλεις τὴν Βαιθηλ καὶ τὰς κώμας αὐτῆς καὶ τὴν Ισανα καὶ τὰς κώμας αὐτῆς καὶ τὴν Εφρων καὶ τὰς κώμας αὐτῆς
   And Abia <u>pursued after</u> Jeroboam, and he took from him the cities, Bæthel and her towns, and Jesyna and her towns, and Ephron and her towns.
-- **2 Kron 14:12** καὶ **κατεδίωξεν** Ασα καὶ ὁ λαὸς αὐτοῦ ἕως Γεδωρ καὶ ἔπεσον Αἰθίοπες ὥστε μὴ εἶναι ἐν αὐτοῖς περιποίησιν ὅτι συνετρίβησαν ἐνώπιον κυρίου καὶ ἐναντίον τῆς δυνάμεως αὐτοῦ καὶ ἐσκύλευσαν σκῦλα πολλά
+- **2 Aanv 14:12** καὶ **κατεδίωξεν** Ασα καὶ ὁ λαὸς αὐτοῦ ἕως Γεδωρ καὶ ἔπεσον Αἰθίοπες ὥστε μὴ εἶναι ἐν αὐτοῖς περιποίησιν ὅτι συνετρίβησαν ἐνώπιον κυρίου καὶ ἐναντίον τῆς δυνάμεως αὐτοῦ καὶ ἐσκύλευσαν σκῦλα πολλά
   And Asa and his people <u>pursued</u> them to Gedor; and the Ethiopians fell, so that they could not recover themselves; for they were crushed before the Lord, and before his host; and they took many spoils.
 - **2 Esdr 19:11** καὶ τὴν θάλασσαν ἔρρηξας ἐνώπιον αὐτῶν καὶ παρήλθοσαν ἐν μέσῳ τῆς θαλάσσης ἐν ξηρασίᾳ καὶ τοὺς **καταδιώξαντας** αὐτοὺς ἔρριψας εἰς βυθὸν ὡσεὶ λίθον ἐν ὕδατι σφοδρῷ
   And thou didst cleave the sea before them, and they passed through the midst of the sea on dry land; and thou didst cast into the deep them that were about to <u>pursue</u> them, as a stone in the mighty water.

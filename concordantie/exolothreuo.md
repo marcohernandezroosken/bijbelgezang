@@ -191,21 +191,21 @@ Possible translations: utterly destroy · exterminate · wipe out
   (for Joab and all Israel abode there six months in Idumæa, until he <u>utterly destroyed</u> every male in Idumæa;)
 - **3 Koninkr 20:26** καὶ ἐβδελύχθη σφόδρα πορεύεσθαι ὀπίσω τῶν βδελυγμάτων κατὰ πάντα ἃ ἐποίησεν ὁ Αμορραῖος ὃν **ἐξωλέθρευσεν** κύριος ἀπὸ προσώπου υἱῶν Ισραηλ
   And he did very abominably in following after the abominations, according to all that the Amorite did, whom the Lord <u>utterly destroyed</u> from before the children of Israel.
-- **1 Kron 17:8** καὶ ἤμην μετὰ σοῦ ἐν πᾶσιν οἷς ἐπορεύθης καὶ **ἐξωλέθρευσα** πάντας τοὺς ἐχθρούς σου ἀπὸ προσώπου σου καὶ ἐποίησά σοι ὄνομα κατὰ τὸ ὄνομα τῶν μεγάλων τῶν ἐπὶ τῆς γῆς
+- **1 Aanv 17:8** καὶ ἤμην μετὰ σοῦ ἐν πᾶσιν οἷς ἐπορεύθης καὶ **ἐξωλέθρευσα** πάντας τοὺς ἐχθρούς σου ἀπὸ προσώπου σου καὶ ἐποίησά σοι ὄνομα κατὰ τὸ ὄνομα τῶν μεγάλων τῶν ἐπὶ τῆς γῆς
   and I was with thee in all places whither thou wentest, and I <u>destroyed</u> all thine enemies from before thee, and I made for thee a name according to the name of the great ones that are upon the earth.
-- **2 Kron 8:8** ἦσαν ἐκ τῶν υἱῶν αὐτῶν τῶν καταλειφθέντων μετ᾿ αὐτοὺς ἐν τῇ γῇ οὓς οὐκ **ἐξωλέθρευσαν** οἱ υἱοὶ Ισραηλ καὶ ἀνήγαγεν αὐτοὺς Σαλωμων εἰς φόρον ἕως τῆς ἡμέρας ταύτης
+- **2 Aanv 8:8** ἦσαν ἐκ τῶν υἱῶν αὐτῶν τῶν καταλειφθέντων μετ᾿ αὐτοὺς ἐν τῇ γῇ οὓς οὐκ **ἐξωλέθρευσαν** οἱ υἱοὶ Ισραηλ καὶ ἀνήγαγεν αὐτοὺς Σαλωμων εἰς φόρον ἕως τῆς ἡμέρας ταύτης
   but were of the children of them whom the children of Israel <u>destroyed</u> not, that were left after them in the land, even them did Solomon make tributaries to this day.
-- **2 Kron 20:7** οὐχὶ σὺ εἶ ὁ κύριος ὁ **ἐξολεθρεύσας** τοὺς κατοικοῦντας τὴν γῆν ταύτην ἀπὸ προσώπου τοῦ λαοῦ σου Ισραηλ καὶ ἔδωκας αὐτὴν σπέρματι Αβρααμ τῷ ἠγαπημένῳ σου εἰς τὸν αἰῶνα
+- **2 Aanv 20:7** οὐχὶ σὺ εἶ ὁ κύριος ὁ **ἐξολεθρεύσας** τοὺς κατοικοῦντας τὴν γῆν ταύτην ἀπὸ προσώπου τοῦ λαοῦ σου Ισραηλ καὶ ἔδωκας αὐτὴν σπέρματι Αβρααμ τῷ ἠγαπημένῳ σου εἰς τὸν αἰῶνα
   Art not thou the Lord that didst <u>destroy</u> the inhabitants of this land before the face of thy people Israel, and didst give it to thy beloved seed of Abraham for ever?
-- **2 Kron 20:10** καὶ νῦν ἰδοὺ υἱοὶ Αμμων καὶ Μωαβ καὶ ὄρος Σηιρ εἰς οὓς οὐκ ἔδωκας τῷ Ισραηλ διελθεῖν δι᾿ αὐτῶν ἐξελθόντων αὐτῶν ἐκ γῆς Αἰγύπτου ὅτι ἐξέκλιναν ἀπ᾿ αὐτῶν καὶ οὐκ **ἐξωλέθρευσαν** αὐτούς
+- **2 Aanv 20:10** καὶ νῦν ἰδοὺ υἱοὶ Αμμων καὶ Μωαβ καὶ ὄρος Σηιρ εἰς οὓς οὐκ ἔδωκας τῷ Ισραηλ διελθεῖν δι᾿ αὐτῶν ἐξελθόντων αὐτῶν ἐκ γῆς Αἰγύπτου ὅτι ἐξέκλιναν ἀπ᾿ αὐτῶν καὶ οὐκ **ἐξωλέθρευσαν** αὐτούς
   And now, behold, the children of Ammon, and Moab, and mount Seir, with regard to whom thou didst not permit Israel to pass through their border, when they had come out of the land of Egypt, (for they turned away from them, and did not <u>destroy</u> them;)—
-- **2 Kron 20:23** καὶ ἀνέστησαν οἱ υἱοὶ Αμμων καὶ Μωαβ ἐπὶ τοὺς κατοικοῦντας ὄρος Σηιρ **ἐξολεθρεῦσαι** καὶ ἐκτρῖψαι καὶ ὡς συνετέλεσαν τοὺς κατοικοῦντας Σηιρ ἀνέστησαν εἰς ἀλλήλους τοῦ **ἐξολεθρευθῆναι**
+- **2 Aanv 20:23** καὶ ἀνέστησαν οἱ υἱοὶ Αμμων καὶ Μωαβ ἐπὶ τοὺς κατοικοῦντας ὄρος Σηιρ **ἐξολεθρεῦσαι** καὶ ἐκτρῖψαι καὶ ὡς συνετέλεσαν τοὺς κατοικοῦντας Σηιρ ἀνέστησαν εἰς ἀλλήλους τοῦ **ἐξολεθρευθῆναι**
   Then the children of Ammon and Moab rose up against the dwellers in mount Seir, to <u>destroy</u> and consume them; and when they had made an end of destroying the inhabitants of Seir, they rose up against one another so that they were utterly destroyed.
-- **2 Kron 28:3** καὶ ἔθυεν ἐν Γαιβενενομ καὶ διῆγεν τὰ τέκνα αὐτοῦ διὰ πυρὸς κατὰ τὰ βδελύγματα τῶν ἐθνῶν ὧν **ἐξωλέθρευσεν** κύριος ἀπὸ προσώπου υἱῶν Ισραηλ
+- **2 Aanv 28:3** καὶ ἔθυεν ἐν Γαιβενενομ καὶ διῆγεν τὰ τέκνα αὐτοῦ διὰ πυρὸς κατὰ τὰ βδελύγματα τῶν ἐθνῶν ὧν **ἐξωλέθρευσεν** κύριος ἀπὸ προσώπου υἱῶν Ισραηλ
   And he sacrificed to their idols in the valley of Benennom, and passed his children through the fire, according to the abominations of the heathen, whom the Lord <u>cast out</u> from before the children of Israel.
-- **2 Kron 32:14** τίς ἐν πᾶσι τοῖς θεοῖς τῶν ἐθνῶν τούτων οὓς **ἐξωλέθρευσαν** οἱ πατέρες μου μὴ ἠδύναντο σῶσαι τὸν λαὸν αὐτῶν ἐκ χειρός μου ὅτι δυνήσεται ὁ θεὸς ὑμῶν σῶσαι ὑμᾶς ἐκ χειρός μου
+- **2 Aanv 32:14** τίς ἐν πᾶσι τοῖς θεοῖς τῶν ἐθνῶν τούτων οὓς **ἐξωλέθρευσαν** οἱ πατέρες μου μὴ ἠδύναντο σῶσαι τὸν λαὸν αὐτῶν ἐκ χειρός μου ὅτι δυνήσεται ὁ θεὸς ὑμῶν σῶσαι ὑμᾶς ἐκ χειρός μου
   Who is there among all the gods of those nations whom my fathers <u>utterly destroyed</u>, worthy of trust? Could they deliver their people out of my hand, that your God should deliver you out of my hand?
-- **2 Kron 33:2** καὶ ἐποίησεν τὸ πονηρὸν ἐναντίον κυρίου ἀπὸ πάντων τῶν βδελυγμάτων τῶν ἐθνῶν οὓς **ἐξωλέθρευσεν** κύριος ἀπὸ προσώπου τῶν υἱῶν Ισραηλ
+- **2 Aanv 33:2** καὶ ἐποίησεν τὸ πονηρὸν ἐναντίον κυρίου ἀπὸ πάντων τῶν βδελυγμάτων τῶν ἐθνῶν οὓς **ἐξωλέθρευσεν** κύριος ἀπὸ προσώπου τῶν υἱῶν Ισραηλ
   And he did that which was evil in the sight of the Lord, according to all the abominations of the heathen, whom the Lord <u>destroyed</u> from before the face of the children of Israel.
 - **Judit 1:15** καὶ ἔλαβε τὸν Αρφαξαδ ἐν τοῖς ὄρεσι Ραγαυ καὶ κατηκόντισεν αὐτὸν ἐν ταῖς σιβύναις αὐτοῦ καὶ **ἐξωλέθρευσεν** αὐτὸν ἕως τῆς ἡμέρας ἐκείνης
   He took also Arphaxad in the mountains of Ragau, and smote him through with his darts, and <u>destroyed</u> him utterly that day.
@@ -346,15 +346,15 @@ Possible translations: destroy · root out · wipe out
   And thou shalt <u>utterly destroy</u> the house of Achaab thy master from before me, and shalt avenge the blood of my servants the prophets, and the blood of all the servants of the Lord, at the hand of Jezabel,
 - **4 Koninkr 9:8** καὶ ἐκ χειρὸς ὅλου τοῦ οἴκου Αχααβ καὶ **ἐξολεθρεύσεις** τῷ οἴκῳ Αχααβ οὐροῦντα πρὸς τοῖχον καὶ συνεχόμενον καὶ ἐγκαταλελειμμένον ἐν Ισραηλ
   and at the hand of the whole house of Achaab: and thou shalt <u>utterly cut off</u> from the house of Achaab every male, and him that is shut up and left in Israel.
-- **1 Kron 21:12** ἢ τρία ἔτη λιμοῦ ἢ τρεῖς μῆνας φεύγειν σε ἐκ προσώπου ἐχθρῶν σου καὶ μάχαιραν ἐχθρῶν σου τοῦ **ἐξολεθρεῦσαι** ἢ τρεῖς ἡμέρας ῥομφαίαν κυρίου καὶ θάνατον ἐν τῇ γῇ καὶ ἄγγελος κυρίου **ἐξολεθρεύων** ἐν πάσῃ κληρονομίᾳ Ισραηλ καὶ νῦν ἰδὲ τί ἀποκριθῶ τῷ ἀποστείλαντί με λόγον
+- **1 Aanv 21:12** ἢ τρία ἔτη λιμοῦ ἢ τρεῖς μῆνας φεύγειν σε ἐκ προσώπου ἐχθρῶν σου καὶ μάχαιραν ἐχθρῶν σου τοῦ **ἐξολεθρεῦσαι** ἢ τρεῖς ἡμέρας ῥομφαίαν κυρίου καὶ θάνατον ἐν τῇ γῇ καὶ ἄγγελος κυρίου **ἐξολεθρεύων** ἐν πάσῃ κληρονομίᾳ Ισραηλ καὶ νῦν ἰδὲ τί ἀποκριθῶ τῷ ἀποστείλαντί με λόγον
   either three years of famine, or that thou shouldest flee three months from the face of thine enemies, and the sword of thine enemies shall be employed to <u>destroy</u> thee, or that the sword of the Lord and pestilence should be three days in the land, and the angel of the Lord shall be destroying in all the inheritance of Israel. And now consider what I shall answer to him that sent the message.
-- **1 Kron 21:15** καὶ ἀπέστειλεν ὁ θεὸς ἄγγελον εἰς Ιερουσαλημ τοῦ **ἐξολεθρεῦσαι** αὐτήν καὶ ὡς **ἐξωλέθρευσεν** εἶδεν κύριος καὶ μετεμελήθη ἐπὶ τῇ κακίᾳ καὶ εἶπεν τῷ ἀγγέλῳ τῷ **ἐξολεθρεύοντι** ἱκανούσθω σοι ἄνες τὴν χεῖρά σου καὶ ὁ ἄγγελος κυρίου ἑστὼς ἐν τῷ ἅλῳ Ορνα τοῦ Ιεβουσαίου
+- **1 Aanv 21:15** καὶ ἀπέστειλεν ὁ θεὸς ἄγγελον εἰς Ιερουσαλημ τοῦ **ἐξολεθρεῦσαι** αὐτήν καὶ ὡς **ἐξωλέθρευσεν** εἶδεν κύριος καὶ μετεμελήθη ἐπὶ τῇ κακίᾳ καὶ εἶπεν τῷ ἀγγέλῳ τῷ **ἐξολεθρεύοντι** ἱκανούσθω σοι ἄνες τὴν χεῖρά σου καὶ ὁ ἄγγελος κυρίου ἑστὼς ἐν τῷ ἅλῳ Ορνα τοῦ Ιεβουσαίου
   And God sent an angel to Jerusalem to <u>destroy</u> it: and as he was destroying, the Lord saw, and repented for the evil, and said to the angel that was destroying, Let it suffice thee; withhold thine hand. And the angel of the Lord stood by the threshing-floor of Orna the Jebusite.
-- **2 Kron 21:7** καὶ οὐκ ἐβούλετο κύριος **ἐξολεθρεῦσαι** τὸν οἶκον Δαυιδ διὰ τὴν διαθήκην ἣν διέθετο τῷ Δαυιδ καὶ ὡς εἶπεν αὐτῷ δοῦναι αὐτῷ λύχνον καὶ τοῖς υἱοῖς αὐτοῦ πάσας τὰς ἡμέρας
+- **2 Aanv 21:7** καὶ οὐκ ἐβούλετο κύριος **ἐξολεθρεῦσαι** τὸν οἶκον Δαυιδ διὰ τὴν διαθήκην ἣν διέθετο τῷ Δαυιδ καὶ ὡς εἶπεν αὐτῷ δοῦναι αὐτῷ λύχνον καὶ τοῖς υἱοῖς αὐτοῦ πάσας τὰς ἡμέρας
   nevertheless the Lord would not <u>utterly destroy</u> the house of David, because of the covenant which he made with David, and as he said to him that he would give a light to him and his sons for ever.
-- **2 Kron 22:4** καὶ ἐποίησεν τὸ πονηρὸν ἐναντίον κυρίου ὡς οἶκος Αχααβ ὅτι αὐτοὶ ἦσαν αὐτῷ μετὰ τὸ ἀποθανεῖν τὸν πατέρα αὐτοῦ σύμβουλοι τοῦ **ἐξολεθρεῦσαι** αὐτόν
+- **2 Aanv 22:4** καὶ ἐποίησεν τὸ πονηρὸν ἐναντίον κυρίου ὡς οἶκος Αχααβ ὅτι αὐτοὶ ἦσαν αὐτῷ μετὰ τὸ ἀποθανεῖν τὸν πατέρα αὐτοῦ σύμβουλοι τοῦ **ἐξολεθρεῦσαι** αὐτόν
   And he did that which was evil in the sight of the Lord as the house of Achaab had done: for they were his counsellors after the death of his father to his <u>destruction</u>.
-- **2 Kron 36:5d** καὶ ἐν αἵματι ἀθῴῳ ᾧ ἐξέχεεν Ιωακιμ καὶ ἔπλησεν τὴν Ιερουσαλημ αἵματος ἀθῴου καὶ οὐκ ἠθέλησεν κύριος **ἐξολεθρεῦσαι** αὐτούς
+- **2 Aanv 36:5d** καὶ ἐν αἵματι ἀθῴῳ ᾧ ἐξέχεεν Ιωακιμ καὶ ἔπλησεν τὴν Ιερουσαλημ αἵματος ἀθῴου καὶ οὐκ ἠθέλησεν κύριος **ἐξολεθρεῦσαι** αὐτούς
   and for the innocent blood which Joakim shed, for he had filled Jerusalem with innocent blood; yet the Lord would not <u>utterly destroy</u> them.
 - **1 Makk 2:40** Καὶ εἶπεν ἀνὴρ τῷ πλησίον αὐτοῦ, ἐὰν πάντες ποιήσωμεν ὡς οἱ ἀδελφοὶ ἡμῶν ἐποίησαν, καὶ μὴ πολεμήσωμεν πρὸς τὰ ἔθνη ὑπὲρ τῶν ψυχῶν ἡμῶν καὶ τῶν δικαιωμάτων ἡμῶν, νῦν τάχιον ἡμᾶς **ἐξολοθρεύσουσιν** ἀπὸ τῆς γῆς.
   And one of them said to another, If we all do as our brethren have done, and fight not for our lives and laws against the heathen, they will now quickly <u>root us out</u> of the earth.
@@ -456,7 +456,7 @@ Possible translations: destroy · do away with · root out
   He removed the high places, and broke in pieces the pillars, and <u>utterly destroyed</u> the groves, and the brazen serpent which Moses made: because until those days the children of Israel burnt incense to it: and he called it Neesthan.
 - **4 Koninkr 23:14** καὶ συνέτριψεν τὰς στήλας καὶ **ἐξωλέθρευσεν** τὰ ἄλση καὶ ἔπλησεν τοὺς τόπους αὐτῶν ὀστέων ἀνθρώπων
   And he broke in pieces the pillars, and <u>utterly destroyed</u> the groves, and filled their places with the bones of men.
-- **2 Kron 34:11** καὶ ἔδωκαν τοῖς τέκτοσι καὶ τοῖς οἰκοδόμοις ἀγοράσαι λίθους τετραπέδους καὶ ξύλα εἰς δοκοὺς στεγάσαι τοὺς οἴκους οὓς **ἐξωλέθρευσαν** βασιλεῖς Ιουδα
+- **2 Aanv 34:11** καὶ ἔδωκαν τοῖς τέκτοσι καὶ τοῖς οἰκοδόμοις ἀγοράσαι λίθους τετραπέδους καὶ ξύλα εἰς δοκοὺς στεγάσαι τοὺς οἴκους οὓς **ἐξωλέθρευσαν** βασιλεῖς Ιουδα
   They gave it also to the carpenters and builders, to buy squared stones, and timber for beams to cover the houses which the kings of Juda had <u>destroyed</u>.
 - **Judit 3:8** καὶ κατέσκαψεν πάντα τὰ ὅρια αὐτῶν καὶ τὰ ἄλση αὐτῶν ἐξέκοψεν καὶ ἦν δεδομένον αὐτῷ **ἐξολεθρεῦσαι** πάντας τοὺς θεοὺς τῆς γῆς ὅπως αὐτῷ μόνῳ τῷ Ναβουχοδονοσορ λατρεύσωσι πάντα τὰ ἔθνη καὶ πᾶσαι αἱ γλῶσσαι καὶ αἱ φυλαὶ αὐτῶν ἐπικαλέσωνται αὐτὸν εἰς θεόν
   Yet he did cast down their frontiers, and cut down their groves: for he had decreed to <u>destroy</u> all the gods of the land, that all nations should worship Nabuchodonosor only, and that all tongues and tribes should call upon him as a god.

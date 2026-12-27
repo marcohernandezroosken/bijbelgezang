@@ -53,7 +53,7 @@ Possible translations: ask back · reclaim · demand payment
   And this is the ordinance of the release: thou shalt remit every private debt which thy neighbour owes thee, and thou shalt not <u>ask</u> payment of it from thy brother; for it has been called a release to the Lord thy God.
 - **Deut 15:3** τὸν ἀλλότριον **ἀπαιτήσεις** ὅσα ἐὰν ᾖ σοι παρ᾿ αὐτῷ τοῦ ἀδελφοῦ σου ἄφεσιν ποιήσεις τοῦ χρέους σου
   Of a stranger thou shalt <u>ask</u> again whatsoever he has of thine, but to thy brother thou shalt remit his debt to thee.
-- **2 Kron 36:4a** καὶ τὸ ἀργύριον καὶ τὸ χρυσίον ἔδωκαν τῷ Φαραω τότε ἤρξατο ἡ γῆ φορολογεῖσθαι τοῦ δοῦναι τὸ ἀργύριον ἐπὶ στόμα Φαραω καὶ ἕκαστος κατὰ δύναμιν **ἀπῄτει** τὸ ἀργύριον καὶ τὸ χρυσίον παρὰ τοῦ λαοῦ τῆς γῆς δοῦναι τῷ Φαραω Νεχαω
+- **2 Aanv 36:4a** καὶ τὸ ἀργύριον καὶ τὸ χρυσίον ἔδωκαν τῷ Φαραω τότε ἤρξατο ἡ γῆ φορολογεῖσθαι τοῦ δοῦναι τὸ ἀργύριον ἐπὶ στόμα Φαραω καὶ ἕκαστος κατὰ δύναμιν **ἀπῄτει** τὸ ἀργύριον καὶ τὸ χρυσίον παρὰ τοῦ λαοῦ τῆς γῆς δοῦναι τῷ Φαραω Νεχαω
   but he had given the silver and the gold to Pharao. At that time the land began to be taxed to give the money at the command of Pharao; and every one as he could <u>borrowed</u> the silver and the gold of the people of the land, to give to Pharao Nechao.
 - **2 Esdr 15:7** καὶ ἐβουλεύσατο καρδία μου ἐπ᾿ ἐμέ καὶ ἐμαχεσάμην πρὸς τοὺς ἐντίμους καὶ τοὺς ἄρχοντας καὶ εἶπα αὐτοῖς **ἀπαιτήσει** ἀνὴρ τὸν ἀδελφὸν αὐτοῦ ὑμεῖς **ἀπαιτεῖτε** καὶ ἔδωκα ἐπ᾿ αὐτοὺς ἐκκλησίαν μεγάλην
   And my heart took counsel within me, and I contended against the nobles, and the princes, and I said to them, Should every man <u>demand</u> of his brother what ye <u>demand</u>? And I appointed against them a great assembly,

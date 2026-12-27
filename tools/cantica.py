@@ -320,13 +320,13 @@ RUBRIEK_KORT = {("titus", "3:8"): "This is a faithful saying:"}
 NAMEN_NL = {"johannes": "Joannes", "romeinen": "Romeinen", "1-korintiers": "1 Korintiërs", "efeziers": "Efeziërs",
             "1-timoteus": "1 Timotheos", "2-timoteus": "2 Timotheos", "titus": "Titos", "hebreeen": "Hebreeën",
             "1-petrus": "1 Petros", "1-johannes": "1 Joannes", "openbaring": "Openbaring", "judas": "Joudas", "lucas": "Loukas", "matteus": "Matthaios",
-            "exodus": "Exodus", "deuteronomium": "Deuteronomium", "1-samuel": "1 Koninkrijken", "1-kronieken": "1 Kronieken",
+            "exodus": "Exodus", "deuteronomium": "Deuteronomium", "1-samuel": "1 Koninkrijken", "1-kronieken": "1 Aanvullingen",
             "tobit": "Tobit", "judit": "Joudith", "wijsheid": "Wijsheid", "sirach": "Sirach", "jesaja": "Esajas",
             "jeremia": "Jeremias", "ezechiel": "Jezekiël", "daniel": "Daniël", "jona": "Jonas", "habakuk": "Ambakoum",
             "gebed-van-manasse": "Gebed van Manasses", "hooglied": "Hooglied", "klaagliederen": "Klaagliederen"}
 NAMEN_EN = dict(NAMEN_NL, romeinen="Romans", efeziers="Ephesians", hebreeen="Hebrews", openbaring="Revelation", lucas="Luke", matteus="Matthew",
                 deuteronomium="Deuteronomy", wijsheid="Wisdom", hooglied="Song of Songs", klaagliederen="Lamentations", **{"1-korintiers": "1 Corinthians", "1-samuel": "1 Kingdoms",
-                "1-kronieken": "1 Chronicles", "gebed-van-manasse": "Prayer of Manasses"})
+                "1-kronieken": "1 Supplements", "gebed-van-manasse": "Prayer of Manasses"})
 
 
 def plaats(ranges, namen):

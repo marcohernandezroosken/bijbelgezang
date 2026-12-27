@@ -49,7 +49,7 @@ EN: The enemy in war
 Mogelijke vertalingen: vijand · tegenstander · vijandelijk
 Possible translations: enemy · adversary · hostile
 
-- **1 Kron 18:10** καὶ ἀπέστειλεν τὸν Ιδουραμ υἱὸν αὐτοῦ πρὸς τὸν βασιλέα Δαυιδ τοῦ ἐρωτῆσαι αὐτὸν τὰ εἰς εἰρήνην καὶ τοῦ εὐλογῆσαι αὐτὸν ὑπὲρ οὗ ἐπολέμησεν τὸν Αδρααζαρ καὶ ἐπάταξεν αὐτόν ὅτι ἀνὴρ **πολέμιος** Θωα ἦν τῷ Αδρααζαρ καὶ πάντα τὰ σκεύη ἀργυρᾶ καὶ χρυσᾶ
+- **1 Aanv 18:10** καὶ ἀπέστειλεν τὸν Ιδουραμ υἱὸν αὐτοῦ πρὸς τὸν βασιλέα Δαυιδ τοῦ ἐρωτῆσαι αὐτὸν τὰ εἰς εἰρήνην καὶ τοῦ εὐλογῆσαι αὐτὸν ὑπὲρ οὗ ἐπολέμησεν τὸν Αδρααζαρ καὶ ἐπάταξεν αὐτόν ὅτι ἀνὴρ **πολέμιος** Θωα ἦν τῷ Αδρααζαρ καὶ πάντα τὰ σκεύη ἀργυρᾶ καὶ χρυσᾶ
   And he sent Aduram his son to king David to ask how he was, and to congratulate him because he had fought against Adraazar, and smitten him; for Thoa was the <u>enemy</u> of Adraazar.
 - **1 Esdr 4:4** ἐὰν εἴπῃ αὐτοῖς ποιῆσαι πόλεμον ἕτερος πρὸς τὸν ἕτερον ποιοῦσιν ἐὰν δὲ ἐξαποστείλῃ αὐτοὺς πρὸς τοὺς **πολεμίους** βαδίζουσιν καὶ κατεργάζονται τὰ ὄρη καὶ τὰ τείχη καὶ τοὺς πύργους
   If he bid them make war the one against the other, they do it: if he send them out against the <u>enemies</u>, they go, and break down mountains, walls, and towers.

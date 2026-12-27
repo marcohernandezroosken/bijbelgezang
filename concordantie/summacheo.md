@@ -73,7 +73,7 @@ Possible translations: fight alongside · support · help
 
 - **Joz 1:14** αἱ γυναῖκες ὑμῶν καὶ τὰ παιδία ὑμῶν καὶ τὰ κτήνη ὑμῶν κατοικείτωσαν ἐν τῇ γῇ ᾗ ἔδωκεν ὑμῖν ὑμεῖς δὲ διαβήσεσθε εὔζωνοι πρότεροι τῶν ἀδελφῶν ὑμῶν πᾶς ὁ ἰσχύων καὶ **συμμαχήσετε** αὐτοῖς
   Let your wives and your children and your cattle dwell in the land, which he has given you; and ye shall go over well armed before your brethren, every one of you who is strong; and ye shall <u>fight on their side</u>;
-- **1 Kron 12:22** καὶ αὐτοὶ **συνεμάχησαν** τῷ Δαυιδ ἐπὶ τὸν γεδδουρ ὅτι δυνατοὶ ἰσχύος πάντες καὶ ἦσαν ἡγούμενοι ἐν τῇ στρατιᾷ ἐν τῇ δυνάμει
+- **1 Aanv 12:22** καὶ αὐτοὶ **συνεμάχησαν** τῷ Δαυιδ ἐπὶ τὸν γεδδουρ ὅτι δυνατοὶ ἰσχύος πάντες καὶ ἦσαν ἡγούμενοι ἐν τῇ στρατιᾷ ἐν τῇ δυνάμει
   And they <u>fought on the side</u> of David against a troop, for they were all men of might; and they were commanders in the army, because of their might.
 - **1 Makk 8:25** **συμμαχήσει** τὸ ἔθνος τῶν Ιουδαίων ὡς ἂν ὁ καιρὸς ὑπογράφῃ αὐτοῖς καρδίᾳ πλήρει
   the people of the Jews shall <u>help</u> them, as the time shall be appointed, with all their heart:

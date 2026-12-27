@@ -55,6 +55,8 @@ NAAM = {'jozua': ('Jesous Nauë', 'Jesous Nauë'), 'ruth': ('Routh', 'Routh'),
         # Marco 26 dec.: overal 1-4 Koninkrijken en 2 Esdras, zonder andere naam tussen haakjes (het zoekveld kent de oude namen nog)
         '1-samuel': ('1 Koninkrijken', '1 Kingdoms'), '2-samuel': ('2 Koninkrijken', '2 Kingdoms'),
         '1-koningen': ('3 Koninkrijken', '3 Kingdoms'), '2-koningen': ('4 Koninkrijken', '4 Kingdoms'),
+        # Marco 27 dec.: Paraleipomenon = Aanvullingen (EN Supplements, zoals NETS)
+        '1-kronieken': ('1 Aanvullingen', '1 Supplements'), '2-kronieken': ('2 Aanvullingen', '2 Supplements'),
         '1-esdras': ('1 Esdras', '1 Esdras'), '2-esdras': ('2 Esdras', '2 Esdras'),
         'esther': ('Esther', 'Esther'), 'judit': ('Joudith', 'Joudith'), 'tobit': ('Tobit', 'Tobit'),
         'gebed-van-manasse': ('Gebed van Manasses', 'Prayer of Manasses'), 'job': ('Job', 'Job'),

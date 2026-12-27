@@ -3,7 +3,7 @@
 label:         Blessing of David
 chapter:       
 psalmtitle:    10 And king David blessed the Lord before the congregation, saying,
-heading:       1 Chronicles 29:10–13
+heading:       1 Supplements 29:10–13
 toon:          I.4
 pointering:    palmer
 transpose:     G

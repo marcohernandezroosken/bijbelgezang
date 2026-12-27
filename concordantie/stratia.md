@@ -95,23 +95,23 @@ Possible translations: army · force · troops
   And Ader heard in Egypt that David slept with his fathers, and that Joab the captain of the <u>host</u> was dead; and Ader said to Pharao, Let me go, and I will return to my country.
 - **3 Koninkr 16:16** καὶ ἤκουσεν ὁ λαὸς ἐν τῇ παρεμβολῇ λεγόντων συνεστράφη Ζαμβρι καὶ ἔπαισεν τὸν βασιλέα καὶ ἐβασίλευσαν ἐν Ισραηλ τὸν Αμβρι τὸν ἡγούμενον τῆς **στρατιᾶς** ἐπὶ Ισραηλ ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐν τῇ παρεμβολῇ
   And the people heard in the <u>army</u>, saying, Zambri has conspired and smitten the king: and the people of Israel made Ambri the captain of the host king in that day in the camp over Israel.
-- **1 Kron 12:15** οὗτοι ἐκ τῶν υἱῶν Γαδ ἄρχοντες τῆς **στρατιᾶς** εἷς τοῖς ἑκατὸν μικρὸς καὶ μέγας τοῖς χιλίοις
+- **1 Aanv 12:15** οὗτοι ἐκ τῶν υἱῶν Γαδ ἄρχοντες τῆς **στρατιᾶς** εἷς τοῖς ἑκατὸν μικρὸς καὶ μέγας τοῖς χιλίοις
   These were chiefs of the <u>army</u> of the sons of Gad, the least one commander of a hundred, and the greatest one of a thousand.
-- **1 Kron 12:22** καὶ αὐτοὶ συνεμάχησαν τῷ Δαυιδ ἐπὶ τὸν γεδδουρ ὅτι δυνατοὶ ἰσχύος πάντες καὶ ἦσαν ἡγούμενοι ἐν τῇ **στρατιᾷ** ἐν τῇ δυνάμει
+- **1 Aanv 12:22** καὶ αὐτοὶ συνεμάχησαν τῷ Δαυιδ ἐπὶ τὸν γεδδουρ ὅτι δυνατοὶ ἰσχύος πάντες καὶ ἦσαν ἡγούμενοι ἐν τῇ **στρατιᾷ** ἐν τῇ δυνάμει
   And they fought on the side of David against a troop, for they were all men of might; and they were commanders in the <u>army</u>, because of their might.
-- **1 Kron 12:24** καὶ ταῦτα τὰ ὀνόματα τῶν ἀρχόντων τῆς **στρατιᾶς** οἱ ἐλθόντες πρὸς Δαυιδ εἰς Χεβρων τοῦ ἀποστρέψαι τὴν βασιλείαν Σαουλ πρὸς αὐτὸν κατὰ τὸν λόγον κυρίου
+- **1 Aanv 12:24** καὶ ταῦτα τὰ ὀνόματα τῶν ἀρχόντων τῆς **στρατιᾶς** οἱ ἐλθόντες πρὸς Δαυιδ εἰς Χεβρων τοῦ ἀποστρέψαι τὴν βασιλείαν Σαουλ πρὸς αὐτὸν κατὰ τὸν λόγον κυρίου
   And these are the names of the commanders of the <u>army</u>, who came to David to Chebron, to turn the kingdom of Saul to him according to the word of the Lord.
-- **1 Kron 18:15** καὶ Ιωαβ υἱὸς Σαρουια ἐπὶ τῆς **στρατιᾶς** καὶ Ιωσαφατ υἱὸς Αχιλουδ ὑπομνηματογράφος
+- **1 Aanv 18:15** καὶ Ιωαβ υἱὸς Σαρουια ἐπὶ τῆς **στρατιᾶς** καὶ Ιωσαφατ υἱὸς Αχιλουδ ὑπομνηματογράφος
   And Joab the son of Saruia was over the <u>army</u>, and Josaphat the son of Achilud was recorder.
-- **1 Kron 19:8** καὶ ἤκουσεν Δαυιδ καὶ ἀπέστειλεν τὸν Ιωαβ καὶ πᾶσαν τὴν **στρατιὰν** τῶν δυνατῶν
+- **1 Aanv 19:8** καὶ ἤκουσεν Δαυιδ καὶ ἀπέστειλεν τὸν Ιωαβ καὶ πᾶσαν τὴν **στρατιὰν** τῶν δυνατῶν
   And David heard, and sent Joab and all the <u>host</u> of mighty men.
-- **1 Kron 20:1** καὶ ἐγένετο ἐν τῷ ἐπιόντι ἔτει ἐν τῇ ἐξόδῳ τῶν βασιλέων καὶ ἤγαγεν Ιωαβ πᾶσαν τὴν δύναμιν τῆς **στρατιᾶς** καὶ ἔφθειραν τὴν χώραν υἱῶν Αμμων καὶ ἦλθεν καὶ περιεκάθισεν τὴν Ραββα καὶ Δαυιδ ἐκάθητο ἐν Ιερουσαλημ καὶ ἐπάταξεν Ιωαβ τὴν Ραββα καὶ κατέσκαψεν αὐτήν
+- **1 Aanv 20:1** καὶ ἐγένετο ἐν τῷ ἐπιόντι ἔτει ἐν τῇ ἐξόδῳ τῶν βασιλέων καὶ ἤγαγεν Ιωαβ πᾶσαν τὴν δύναμιν τῆς **στρατιᾶς** καὶ ἔφθειραν τὴν χώραν υἱῶν Αμμων καὶ ἦλθεν καὶ περιεκάθισεν τὴν Ραββα καὶ Δαυιδ ἐκάθητο ἐν Ιερουσαλημ καὶ ἐπάταξεν Ιωαβ τὴν Ραββα καὶ κατέσκαψεν αὐτήν
   And it came to pass at the return of the year, at the time of the going forth of kings to war, that Joab gathered the whole force of the <u>army</u>, and they ravaged the land of the children of Ammon; and he came and besieged Rabba. But David abode in Jerusalem. And Joab smote Rabba and destroyed it.
   NB: Brentons Griekse tekst leest hier στρατείας.
   Note: Brenton's Greek text reads στρατείας here.
-- **1 Kron 28:1** καὶ ἐξεκκλησίασεν Δαυιδ πάντας τοὺς ἄρχοντας Ισραηλ ἄρχοντας τῶν κριτῶν καὶ τοὺς ἄρχοντας τῶν ἐφημεριῶν τῶν περὶ τὸ σῶμα τοῦ βασιλέως καὶ ἄρχοντας τῶν χιλιάδων καὶ τῶν ἑκατοντάδων καὶ τοὺς γαζοφύλακας καὶ τοὺς ἐπὶ τῶν ὑπαρχόντων αὐτοῦ καὶ τοὺς δυνάστας καὶ τοὺς μαχητὰς τῆς **στρατιᾶς** ἐν Ιερουσαλημ
+- **1 Aanv 28:1** καὶ ἐξεκκλησίασεν Δαυιδ πάντας τοὺς ἄρχοντας Ισραηλ ἄρχοντας τῶν κριτῶν καὶ τοὺς ἄρχοντας τῶν ἐφημεριῶν τῶν περὶ τὸ σῶμα τοῦ βασιλέως καὶ ἄρχοντας τῶν χιλιάδων καὶ τῶν ἑκατοντάδων καὶ τοὺς γαζοφύλακας καὶ τοὺς ἐπὶ τῶν ὑπαρχόντων αὐτοῦ καὶ τοὺς δυνάστας καὶ τοὺς μαχητὰς τῆς **στρατιᾶς** ἐν Ιερουσαλημ
   And David assembled all the chief men of Israel, the chief of the judges, and all the chief men of the courses of attendance on the person of the king, and the captains of thousands and hundreds, and the treasurers, and the lords of his substance, and of all the king's property, and of his sons, together with the eunuchs, and the mighty men, and the warriors of the <u>army</u>, at Jerusalem.
-- **2 Kron 32:9** καὶ μετὰ ταῦτα ἀπέστειλεν Σενναχηριμ βασιλεὺς Ἀσσυρίων τοὺς παῖδας αὐτοῦ ἐπὶ Ιερουσαλημ καὶ αὐτὸς ἐπὶ Λαχις καὶ πᾶσα ἡ **στρατιὰ** μετ᾿ αὐτοῦ καὶ ἀπέστειλεν πρὸς Εζεκιαν βασιλέα Ιουδα καὶ πρὸς πάντα Ιουδαν τὸν ἐν Ιερουσαλημ λέγων
+- **2 Aanv 32:9** καὶ μετὰ ταῦτα ἀπέστειλεν Σενναχηριμ βασιλεὺς Ἀσσυρίων τοὺς παῖδας αὐτοῦ ἐπὶ Ιερουσαλημ καὶ αὐτὸς ἐπὶ Λαχις καὶ πᾶσα ἡ **στρατιὰ** μετ᾿ αὐτοῦ καὶ ἀπέστειλεν πρὸς Εζεκιαν βασιλέα Ιουδα καὶ πρὸς πάντα Ιουδαν τὸν ἐν Ιερουσαλημ λέγων
   And afterward Sennacherim king of the Assyrians sent his servants to Jerusalem; and he went himself against Lachis, and all his <u>army</u> with him, and sent to Ezekias king of Juda, and to all Juda that was in Jerusalem, saying,
 - **Judit 5:3** καὶ εἶπεν αὐτοῖς ἀναγγείλατε δή μοι υἱοὶ Χανααν τίς ὁ λαὸς οὗτος ὁ καθήμενος ἐν τῇ ὀρεινῇ καὶ τίνες ἃς κατοικοῦσιν πόλεις καὶ τὸ πλῆθος τῆς δυνάμεως αὐτῶν καὶ ἐν τίνι τὸ κράτος αὐτῶν καὶ ἡ ἰσχὺς αὐτῶν καὶ τίς ἀνέστηκεν ἐπ᾿ αὐτῶν βασιλεὺς ἡγούμενος **στρατιᾶς** αὐτῶν
   and he said unto them, Tell me now, ye sons of Chanaan, who this people is, that dwelleth in the hill country, and what are the cities that they inhabit, and what is the multitude of their <u>army</u>, and wherein is their power and strength, and what king is set over them, or captain of their army;
@@ -154,9 +154,9 @@ Possible translations: host · army · multitude
 
 - **3 Koninkr 22:19** καὶ εἶπεν Μιχαιας οὐχ οὕτως οὐκ ἐγώ ἄκουε ῥῆμα κυρίου οὐχ οὕτως εἶδον τὸν κύριον θεὸν Ισραηλ καθήμενον ἐπὶ θρόνου αὐτοῦ καὶ πᾶσα ἡ **στρατιὰ** τοῦ οὐρανοῦ εἱστήκει περὶ αὐτὸν ἐκ δεξιῶν αὐτοῦ καὶ ἐξ εὐωνύμων αὐτοῦ
   And Michaias said, Not so, it is not I: hear the word of the Lord; it is not so. I saw the God of Israel sitting on his throne, and all the <u>host</u> of heaven stood about him on his right hand and on his left.
-- **2 Kron 33:3** καὶ ἐπέστρεψεν καὶ ᾠκοδόμησεν τὰ ὑψηλά ἃ κατέσπασεν Εζεκιας ὁ πατὴρ αὐτοῦ καὶ ἔστησεν στήλας ταῖς Βααλιμ καὶ ἐποίησεν ἄλση καὶ προσεκύνησεν πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ καὶ ἐδούλευσεν αὐτοῖς
+- **2 Aanv 33:3** καὶ ἐπέστρεψεν καὶ ᾠκοδόμησεν τὰ ὑψηλά ἃ κατέσπασεν Εζεκιας ὁ πατὴρ αὐτοῦ καὶ ἔστησεν στήλας ταῖς Βααλιμ καὶ ἐποίησεν ἄλση καὶ προσεκύνησεν πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ καὶ ἐδούλευσεν αὐτοῖς
   And he returned and built the high places, which his father Ezekias had pulled down, and set up images to Baalim, and made groves, and worshipped all the <u>host</u> of heaven, and served them.
-- **2 Kron 33:5** καὶ ᾠκοδόμησεν θυσιαστήρια πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ ἐν ταῖς δυσὶν αὐλαῖς οἴκου κυρίου
+- **2 Aanv 33:5** καὶ ᾠκοδόμησεν θυσιαστήρια πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ ἐν ταῖς δυσὶν αὐλαῖς οἴκου κυρίου
   And he built altars to all the <u>host</u> of heaven in the two courts of the house of the Lord.
 - **2 Esdr 19:6** καὶ εἶπεν Εσδρας σὺ εἶ αὐτὸς κύριος μόνος σὺ ἐποίησας τὸν οὐρανὸν καὶ τὸν οὐρανὸν τοῦ οὐρανοῦ καὶ πᾶσαν τὴν στάσιν αὐτῶν τὴν γῆν καὶ πάντα ὅσα ἐστὶν ἐν αὐτῇ τὰς θαλάσσας καὶ πάντα τὰ ἐν αὐταῖς καὶ σὺ ζωοποιεῖς τὰ πάντα καὶ σοὶ προσκυνοῦσιν αἱ **στρατιαὶ** τῶν οὐρανῶν
   And Esdras said, Thou art the only true Lord; thou madest the heaven, and the heaven of heavens, and all their array, the earth, and all things that are in it, the seas, and all things in them; and thou quickenest all things, and the <u>hosts</u> of heaven worship thee.

@@ -68,11 +68,11 @@ Possible translations: ask · pray for · request
   And I have given thee what thou hast not <u>asked</u>, wealth and glory, so that there has not been any one like thee among kings.
 - **3 Koninkr 19:4** καὶ αὐτὸς ἐπορεύθη ἐν τῇ ἐρήμῳ ὁδὸν ἡμέρας καὶ ἦλθεν καὶ ἐκάθισεν ὑπὸ ραθμ ἓν καὶ **ᾐτήσατο** τὴν ψυχὴν αὐτοῦ ἀποθανεῖν καὶ εἶπεν ἱκανούσθω νῦν λαβὲ δὴ τὴν ψυχήν μου ἀπ᾿ ἐμοῦ κύριε ὅτι οὐ κρείσσων ἐγώ εἰμι ὑπὲρ τοὺς πατέρας μου
   And he himself went a day's journey in the wilderness, and came and sat under a juniper tree; and <u>asked</u> concerning his life that he might die, and said, Let it be enough now, O Lord, take, I pray thee, my life from me; for I am no better than my fathers.
-- **1 Kron 4:10** καὶ ἐπεκαλέσατο Ιγαβης τὸν θεὸν Ισραηλ λέγων ἐὰν εὐλογῶν εὐλογήσῃς με καὶ πληθύνῃς τὰ ὅριά μου καὶ ᾖ ἡ χείρ σου μετ᾿ ἐμοῦ καὶ ποιήσεις γνῶσιν τοῦ μὴ ταπεινῶσαί με καὶ ἐπήγαγεν ὁ θεὸς πάντα ὅσα **ᾐτήσατο**
+- **1 Aanv 4:10** καὶ ἐπεκαλέσατο Ιγαβης τὸν θεὸν Ισραηλ λέγων ἐὰν εὐλογῶν εὐλογήσῃς με καὶ πληθύνῃς τὰ ὅριά μου καὶ ᾖ ἡ χείρ σου μετ᾿ ἐμοῦ καὶ ποιήσεις γνῶσιν τοῦ μὴ ταπεινῶσαί με καὶ ἐπήγαγεν ὁ θεὸς πάντα ὅσα **ᾐτήσατο**
   And Igabes called on the God of Israel, saying, O that thou wouldest indeed bless me, and enlarge my coasts, and that thy hand might be with me, and that thou wouldest make me know that thou wilt not grieve me! And God granted him all that he <u>asked</u>.
-- **2 Kron 1:7** ἐν τῇ νυκτὶ ἐκείνῃ ὤφθη ὁ θεὸς τῷ Σαλωμων καὶ εἶπεν αὐτῷ **αἴτησαι** τί σοι δῶ
+- **2 Aanv 1:7** ἐν τῇ νυκτὶ ἐκείνῃ ὤφθη ὁ θεὸς τῷ Σαλωμων καὶ εἶπεν αὐτῷ **αἴτησαι** τί σοι δῶ
   In that night God appeared to Solomon, and said to him, <u>Ask</u> what I shall give thee.
-- **2 Kron 1:11** καὶ εἶπεν ὁ θεὸς πρὸς Σαλωμων ἀνθ᾿ ὧν ἐγένετο τοῦτο ἐν τῇ καρδίᾳ σου καὶ οὐκ **ᾐτήσω** πλοῦτον χρημάτων οὐδὲ δόξαν οὐδὲ τὴν ψυχὴν τῶν ὑπεναντίων καὶ ἡμέρας πολλὰς οὐκ **ᾐτήσω** καὶ **ᾔτησας** σεαυτῷ σοφίαν καὶ σύνεσιν ὅπως κρίνῃς τὸν λαόν μου ἐφ᾿ ὃν ἐβασίλευσά σε ἐπ᾿ αὐτόν
+- **2 Aanv 1:11** καὶ εἶπεν ὁ θεὸς πρὸς Σαλωμων ἀνθ᾿ ὧν ἐγένετο τοῦτο ἐν τῇ καρδίᾳ σου καὶ οὐκ **ᾐτήσω** πλοῦτον χρημάτων οὐδὲ δόξαν οὐδὲ τὴν ψυχὴν τῶν ὑπεναντίων καὶ ἡμέρας πολλὰς οὐκ **ᾐτήσω** καὶ **ᾔτησας** σεαυτῷ σοφίαν καὶ σύνεσιν ὅπως κρίνῃς τὸν λαόν μου ἐφ᾿ ὃν ἐβασίλευσά σε ἐπ᾿ αὐτόν
   And God said to Solomon, Because this was in thy heart, and thou hast not <u>asked</u> great wealth, nor glory, nor the life of thine enemies, and thou hast not <u>asked</u> long life; but hast <u>asked</u> for thyself wisdom and understanding, that thou mightest judge my people, over whom I have made thee king:
 - **Tob 4:2** καὶ εἶπεν ἐν ἑαυτῷ ἐγὼ **ᾐτησάμην** θάνατον τί οὐ καλῶ Τωβιαν τὸν υἱόν μου ἵνα αὐτῷ ὑποδείξω πρὶν ἀποθανεῖν με
   and said with himself, I have <u>wished for</u> death; wherefore do I not call for my son Tobias, that I may signify to him of the money before I die?
@@ -255,9 +255,9 @@ Possible translations: ask · request · beg
   And he said to her, Go, <u>borrow</u> for thyself vessels without of all thy neighbours, even empty vessels; borrow not a few.
 - **4 Koninkr 4:28** ἡ δὲ εἶπεν μὴ **ᾐτησάμην** υἱὸν παρὰ τοῦ κυρίου μου οὐκ εἶπα οὐ πλανήσεις μετ᾿ ἐμοῦ
   And she said, Did I <u>ask</u> a son of my lord? For did I not say, Do not deal deceitfully with me?
-- **2 Kron 9:12** καὶ ὁ βασιλεὺς Σαλωμων ἔδωκεν τῇ βασιλίσσῃ Σαβα πάντα τὰ θελήματα αὐτῆς ἃ **ᾔτησεν** ἐκτὸς πάντων ὧν ἤνεγκεν τῷ βασιλεῖ Σαλωμων καὶ ἀπέστρεψεν εἰς τὴν γῆν αὐτῆς
+- **2 Aanv 9:12** καὶ ὁ βασιλεὺς Σαλωμων ἔδωκεν τῇ βασιλίσσῃ Σαβα πάντα τὰ θελήματα αὐτῆς ἃ **ᾔτησεν** ἐκτὸς πάντων ὧν ἤνεγκεν τῷ βασιλεῖ Σαλωμων καὶ ἀπέστρεψεν εἰς τὴν γῆν αὐτῆς
   And king Solomon gave to the queen of Saba all that she <u>requested</u>, besides all that she brought to king Solomon: and she returned to her own land.
-- **2 Kron 11:23** καὶ ηὐξήθη παρὰ πάντας τοὺς υἱοὺς αὐτοῦ ἐν πᾶσιν τοῖς ὁρίοις Ιουδα καὶ Βενιαμιν καὶ ἐν ταῖς πόλεσιν ταῖς ὀχυραῖς καὶ ἔδωκεν αὐταῖς τροφὰς πλῆθος πολὺ καὶ **ᾐτήσατο** πλῆθος γυναικῶν
+- **2 Aanv 11:23** καὶ ηὐξήθη παρὰ πάντας τοὺς υἱοὺς αὐτοῦ ἐν πᾶσιν τοῖς ὁρίοις Ιουδα καὶ Βενιαμιν καὶ ἐν ταῖς πόλεσιν ταῖς ὀχυραῖς καὶ ἔδωκεν αὐταῖς τροφὰς πλῆθος πολὺ καὶ **ᾐτήσατο** πλῆθος γυναικῶν
   And he was exalted beyond all his other sons in all the coasts of Juda and Benjamin, and in the strong cities; and he gave them provisions in great abundance: and he <u>desired</u> many wives.
 - **1 Esdr 4:42** τότε ὁ βασιλεὺς εἶπεν αὐτῷ **αἴτησαι** ὃ θέλεις πλείω τῶν γεγραμμένων καὶ δώσομέν σοι ὃν τρόπον εὑρέθης σοφώτερος καὶ ἐχόμενός μου καθήσῃ καὶ συγγενής μου κληθήσῃ
   Then said the king unto him, <u>Ask</u> what thou wilt more than is appointed in the writings, and we will give it thee, because thou art found wisest; and thou shalt sit next me, and shalt be called my cousin.

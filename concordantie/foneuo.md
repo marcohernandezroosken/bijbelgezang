@@ -74,7 +74,7 @@ Possible translations: murder · commit murder · kill
   And thou shalt speak to him, saying, Thus saith the Lord, Forasmuch as thou hast <u>slain</u> and taken possession, therefore thus saith the Lord, In every place where the swine and the dogs have licked the blood of Nabuthai, there shall the dogs lick thy blood; and the harlots shall wash themselves in thy blood.
 - **3 Koninkr 21:40** καὶ ἐγενήθη περιεβλέψατο ὁ δοῦλός σου ὧδε καὶ ὧδε καὶ οὗτος οὐκ ἦν καὶ εἶπεν πρὸς αὐτὸν ὁ βασιλεὺς Ισραηλ ἰδοὺ καὶ τὰ ἔνεδρα παρ᾿ ἐμοὶ **ἐφόνευσας**
   And it came to pass, that thy servant looked round this way and that way, and the man was gone. And the king of Israel said to him, Behold, thou hast also <u>destroyed</u> snares set for me.
-- **2 Kron 25:3** καὶ ἐγένετο ὡς κατέστη ἡ βασιλεία ἐν χειρὶ αὐτοῦ καὶ ἐθανάτωσεν τοὺς παῖδας αὐτοῦ τοὺς **φονεύσαντας** τὸν βασιλέα πατέρα αὐτοῦ
+- **2 Aanv 25:3** καὶ ἐγένετο ὡς κατέστη ἡ βασιλεία ἐν χειρὶ αὐτοῦ καὶ ἐθανάτωσεν τοὺς παῖδας αὐτοῦ τοὺς **φονεύσαντας** τὸν βασιλέα πατέρα αὐτοῦ
   And it came to pass, when the kingdom was established in his hand, that he slew his servants who had <u>slain</u> the king his father.
 - **2 Esdr 14:5** καὶ εἶπαν οἱ θλίβοντες ἡμᾶς οὐ γνώσονται καὶ οὐκ ὄψονται ἕως ὅτου ἔλθωμεν εἰς μέσον αὐτῶν καὶ **φονεύσωμεν** αὐτοὺς καὶ καταπαύσωμεν τὸ ἔργον
   And they that afflicted us said, They shall not know, and they shall not see, until we come into the midst of them, and <u>slay</u> them, and cause the work to cease.

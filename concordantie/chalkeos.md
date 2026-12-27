@@ -108,37 +108,37 @@ Possible translations: brazen · bronze · of bronze
   Two pillars, and one sea, and the bases which Solomon made for the house of the Lord: there was no weight of the <u>brass</u> of all the vessels.
 - **4 Koninkr 25:17** ὀκτωκαίδεκα πήχεων ὕψος τοῦ στύλου τοῦ ἑνός καὶ τὸ χωθαρ ἐπ᾿ αὐτοῦ τὸ **χαλκοῦν** καὶ τὸ ὕψος τοῦ χωθαρ τριῶν πήχεων σαβαχα καὶ ῥοαὶ ἐπὶ τοῦ χωθαρ κύκλῳ τὰ πάντα **χαλκᾶ** καὶ κατὰ τὰ αὐτὰ τῷ στύλῳ τῷ δευτέρῳ ἐπὶ τῷ σαβαχα
   The height of one pillar was eighteen cubits, and the chapiter upon it was of <u>brass</u>: and the height of the chapiter was three cubits: the border, and the pomegranates on the chapiter round about were all of brass: and so it was with the second pillar with its border.
-- **1 Kron 15:19** καὶ οἱ ψαλτῳδοί Αιμαν Ασαφ καὶ Αιθαν ἐν κυμβάλοις **χαλκοῖς** τοῦ ἀκουσθῆναι ποιῆσαι
+- **1 Aanv 15:19** καὶ οἱ ψαλτῳδοί Αιμαν Ασαφ καὶ Αιθαν ἐν κυμβάλοις **χαλκοῖς** τοῦ ἀκουσθῆναι ποιῆσαι
   And the singers, Æman, Asaph, and Æthan, with <u>brazen</u> cymbals to make a sound to be heard.
-- **1 Kron 18:8** καὶ ἐκ τῆς μεταβηχας καὶ ἐκ τῶν ἐκλεκτῶν πόλεων τῶν Αδρααζαρ ἔλαβεν Δαυιδ χαλκὸν πολὺν σφόδρα ἐξ αὐτοῦ ἐποίησεν Σαλωμων τὴν θάλασσαν τὴν **χαλκῆν** καὶ τοὺς στύλους καὶ τὰ σκεύη τὰ **χαλκᾶ**
+- **1 Aanv 18:8** καὶ ἐκ τῆς μεταβηχας καὶ ἐκ τῶν ἐκλεκτῶν πόλεων τῶν Αδρααζαρ ἔλαβεν Δαυιδ χαλκὸν πολὺν σφόδρα ἐξ αὐτοῦ ἐποίησεν Σαλωμων τὴν θάλασσαν τὴν **χαλκῆν** καὶ τοὺς στύλους καὶ τὰ σκεύη τὰ **χαλκᾶ**
   And David took out of Matabeth, and out of the chief cities of Adraazar very much brass: of this Solomon made the <u>brazen</u> sea, and the pillars, and the brazen vessels.
-- **1 Kron 22:16** ἐν χρυσίῳ ἐν ἀργυρίῳ ἐν **χαλκῷ** καὶ ἐν σιδήρῳ οὐκ ἔστιν ἀριθμός ἀνάστηθι καὶ ποίει καὶ κύριος μετὰ σοῦ
+- **1 Aanv 22:16** ἐν χρυσίῳ ἐν ἀργυρίῳ ἐν **χαλκῷ** καὶ ἐν σιδήρῳ οὐκ ἔστιν ἀριθμός ἀνάστηθι καὶ ποίει καὶ κύριος μετὰ σοῦ
   in gold and silver, <u>brass</u> and iron, of which there is no number. Arise and do, and the Lord be with thee.
-- **1 Kron 29:7** καὶ ἔδωκαν εἰς τὰ ἔργα οἴκου κυρίου χρυσίου τάλαντα πεντακισχίλια καὶ χρυσοῦς μυρίους καὶ ἀργυρίου ταλάντων δέκα χιλιάδας καὶ **χαλκοῦ** τάλαντα μύρια ὀκτακισχίλια καὶ σιδήρου ταλάντων χιλιάδας ἑκατόν
+- **1 Aanv 29:7** καὶ ἔδωκαν εἰς τὰ ἔργα οἴκου κυρίου χρυσίου τάλαντα πεντακισχίλια καὶ χρυσοῦς μυρίους καὶ ἀργυρίου ταλάντων δέκα χιλιάδας καὶ **χαλκοῦ** τάλαντα μύρια ὀκτακισχίλια καὶ σιδήρου ταλάντων χιλιάδας ἑκατόν
   And they gave for the works of the house of the Lord five thousand talents of gold, and ten thousand gold pieces, and ten thousand talents of silver, and eighteen thousand talents of <u>brass</u>, and a hundred thousand talents of iron.
-- **2 Kron 1:5** καὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** ὃ ἐποίησεν Βεσελεηλ υἱὸς Ουριου υἱοῦ Ωρ ἐκεῖ ἦν ἔναντι τῆς σκηνῆς κυρίου καὶ ἐξεζήτησεν αὐτὸ Σαλωμων καὶ ἡ ἐκκλησία
+- **2 Aanv 1:5** καὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** ὃ ἐποίησεν Βεσελεηλ υἱὸς Ουριου υἱοῦ Ωρ ἐκεῖ ἦν ἔναντι τῆς σκηνῆς κυρίου καὶ ἐξεζήτησεν αὐτὸ Σαλωμων καὶ ἡ ἐκκλησία
   And the <u>brazen</u> altar which Beseleel the son of Urias, the son of Or, had made, was there before the tabernacle of the Lord: and Solomon and the congregation enquired at it.
-- **2 Kron 1:6** καὶ ἀνήνεγκεν ἐκεῖ Σαλωμων ἐπὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** ἐνώπιον κυρίου τὸ ἐν τῇ σκηνῇ καὶ ἀνήνεγκεν ἐπ᾿ αὐτὸ ὁλοκαύτωσιν χιλίαν
+- **2 Aanv 1:6** καὶ ἀνήνεγκεν ἐκεῖ Σαλωμων ἐπὶ τὸ θυσιαστήριον τὸ **χαλκοῦν** ἐνώπιον κυρίου τὸ ἐν τῇ σκηνῇ καὶ ἀνήνεγκεν ἐπ᾿ αὐτὸ ὁλοκαύτωσιν χιλίαν
   And Solomon brought victims thither to the <u>brazen</u> altar that was before the Lord in the tabernacle, and offered upon it a thousand whole-burnt-offerings.
-- **2 Kron 2:6** καὶ νῦν ἀπόστειλόν μοι ἄνδρα σοφὸν καὶ εἰδότα τοῦ ποιῆσαι ἐν τῷ χρυσίῳ καὶ ἐν τῷ ἀργυρίῳ καὶ ἐν τῷ **χαλκῷ** καὶ ἐν τῷ σιδήρῳ καὶ ἐν τῇ πορφύρᾳ καὶ ἐν τῷ κοκκίνῳ καὶ ἐν τῇ ὑακίνθῳ καὶ ἐπιστάμενον γλύψαι γλυφὴν μετὰ τῶν σοφῶν τῶν μετ᾿ ἐμοῦ ἐν Ιουδα καὶ ἐν Ιερουσαλημ ὧν ἡτοίμασεν Δαυιδ ὁ πατήρ μου
+- **2 Aanv 2:6** καὶ νῦν ἀπόστειλόν μοι ἄνδρα σοφὸν καὶ εἰδότα τοῦ ποιῆσαι ἐν τῷ χρυσίῳ καὶ ἐν τῷ ἀργυρίῳ καὶ ἐν τῷ **χαλκῷ** καὶ ἐν τῷ σιδήρῳ καὶ ἐν τῇ πορφύρᾳ καὶ ἐν τῷ κοκκίνῳ καὶ ἐν τῇ ὑακίνθῳ καὶ ἐπιστάμενον γλύψαι γλυφὴν μετὰ τῶν σοφῶν τῶν μετ᾿ ἐμοῦ ἐν Ιουδα καὶ ἐν Ιερουσαλημ ὧν ἡτοίμασεν Δαυιδ ὁ πατήρ μου
   And now send me a man wise and skilled to work in gold, and in silver, and in <u>brass</u>, and in iron, and in purple, and in scarlet, and in blue, and one that knows how to grave together with the craftsmen who are with me in Juda and in Jerusalem, which materials my father David prepared.
-- **2 Kron 2:13** ἡ μήτηρ αὐτοῦ ἀπὸ θυγατέρων Δαν καὶ ὁ πατὴρ αὐτοῦ ἀνὴρ Τύριος εἰδότα ποιῆσαι ἐν χρυσίῳ καὶ ἐν ἀργυρίῳ καὶ ἐν **χαλκῷ** καὶ ἐν σιδήρῳ ἐν λίθοις καὶ ξύλοις καὶ ὑφαίνειν ἐν τῇ πορφύρᾳ καὶ ἐν τῇ ὑακίνθῳ καὶ ἐν τῇ βύσσῳ καὶ ἐν τῷ κοκκίνῳ καὶ γλύψαι γλυφὰς καὶ διανοεῖσθαι πᾶσαν διανόησιν ὅσα ἂν δῷς αὐτῷ μετὰ τῶν σοφῶν σου καὶ σοφῶν Δαυιδ κυρίου μου πατρός σου
+- **2 Aanv 2:13** ἡ μήτηρ αὐτοῦ ἀπὸ θυγατέρων Δαν καὶ ὁ πατὴρ αὐτοῦ ἀνὴρ Τύριος εἰδότα ποιῆσαι ἐν χρυσίῳ καὶ ἐν ἀργυρίῳ καὶ ἐν **χαλκῷ** καὶ ἐν σιδήρῳ ἐν λίθοις καὶ ξύλοις καὶ ὑφαίνειν ἐν τῇ πορφύρᾳ καὶ ἐν τῇ ὑακίνθῳ καὶ ἐν τῇ βύσσῳ καὶ ἐν τῷ κοκκίνῳ καὶ γλύψαι γλυφὰς καὶ διανοεῖσθαι πᾶσαν διανόησιν ὅσα ἂν δῷς αὐτῷ μετὰ τῶν σοφῶν σου καὶ σοφῶν Δαυιδ κυρίου μου πατρός σου
   (his mother was of the daughters of Dan, and his father was a Tyrian), skilled to work in gold, and in silver, and in <u>brass</u>, and in iron, and in stones and wood; and to weave with purple, and blue, and fine linen, and scarlet; and to engrave, and to understand every device, whatsoever thou shalt give him to do with thy craftsmen, and the craftsmen of my lord David thy father.
-- **2 Kron 4:1** καὶ ἐποίησεν τὸ θυσιαστήριον **χαλκοῦν** πήχεων εἴκοσι μῆκος καὶ τὸ εὖρος πήχεων εἴκοσι ὕψος πήχεων δέκα
+- **2 Aanv 4:1** καὶ ἐποίησεν τὸ θυσιαστήριον **χαλκοῦν** πήχεων εἴκοσι μῆκος καὶ τὸ εὖρος πήχεων εἴκοσι ὕψος πήχεων δέκα
   And he made a <u>brazen</u> altar, the length of it twenty cubits, and the breadth twenty cubits, and the height ten cubits.
-- **2 Kron 4:9** καὶ ἐποίησεν τὴν αὐλὴν τῶν ἱερέων καὶ τὴν αὐλὴν τὴν μεγάλην καὶ θύρας τῇ αὐλῇ καὶ θυρώματα αὐτῶν κατακεχαλκωμένα **χαλκῷ**
+- **2 Aanv 4:9** καὶ ἐποίησεν τὴν αὐλὴν τῶν ἱερέων καὶ τὴν αὐλὴν τὴν μεγάλην καὶ θύρας τῇ αὐλῇ καὶ θυρώματα αὐτῶν κατακεχαλκωμένα **χαλκῷ**
   Also he made the priests' court, and the great court, and doors to the court, and their panels were overlaid with <u>brass</u>.
-- **2 Kron 4:16** καὶ τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας καὶ τὰς κρεάγρας καὶ πάντα τὰ σκεύη αὐτῶν ἃ ἐποίησεν Χιραμ καὶ ἀνήνεγκεν τῷ βασιλεῖ Σαλωμων ἐν οἴκῳ κυρίου **χαλκοῦ** καθαροῦ
+- **2 Aanv 4:16** καὶ τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας καὶ τὰς κρεάγρας καὶ πάντα τὰ σκεύη αὐτῶν ἃ ἐποίησεν Χιραμ καὶ ἀνήνεγκεν τῷ βασιλεῖ Σαλωμων ἐν οἴκῳ κυρίου **χαλκοῦ** καθαροῦ
   and the foot-baths, and the buckets, and the caldrons, and the flesh-hooks, and all their furniture (which Chiram made, and brought to king Solomon in the house of the Lord) of pure <u>brass</u>.
-- **2 Kron 4:18** καὶ ἐποίησεν Σαλωμων πάντα τὰ σκεύη ταῦτα εἰς πλῆθος σφόδρα ὅτι οὐκ ἐξέλιπεν ὁλκὴ τοῦ **χαλκοῦ**
+- **2 Aanv 4:18** καὶ ἐποίησεν Σαλωμων πάντα τὰ σκεύη ταῦτα εἰς πλῆθος σφόδρα ὅτι οὐκ ἐξέλιπεν ὁλκὴ τοῦ **χαλκοῦ**
   So Solomon made all these vessels in great abundance, for the quantity of <u>brass</u> failed not.
-- **2 Kron 6:13** ὅτι ἐποίησεν Σαλωμων βάσιν **χαλκῆν** καὶ ἔθηκεν αὐτὴν ἐν μέσῳ τῆς αὐλῆς τοῦ ἱεροῦ πέντε πηχῶν τὸ μῆκος αὐτῆς καὶ πέντε πήχεων τὸ εὖρος αὐτῆς καὶ τριῶν πήχεων τὸ ὕψος αὐτῆς καὶ ἔστη ἐπ᾿ αὐτῆς καὶ ἔπεσεν ἐπὶ τὰ γόνατα ἔναντι πάσης ἐκκλησίας Ισραηλ καὶ διεπέτασεν τὰς χεῖρας αὐτοῦ εἰς τὸν οὐρανὸν
+- **2 Aanv 6:13** ὅτι ἐποίησεν Σαλωμων βάσιν **χαλκῆν** καὶ ἔθηκεν αὐτὴν ἐν μέσῳ τῆς αὐλῆς τοῦ ἱεροῦ πέντε πηχῶν τὸ μῆκος αὐτῆς καὶ πέντε πήχεων τὸ εὖρος αὐτῆς καὶ τριῶν πήχεων τὸ ὕψος αὐτῆς καὶ ἔστη ἐπ᾿ αὐτῆς καὶ ἔπεσεν ἐπὶ τὰ γόνατα ἔναντι πάσης ἐκκλησίας Ισραηλ καὶ διεπέτασεν τὰς χεῖρας αὐτοῦ εἰς τὸν οὐρανὸν
   For Solomon had made a <u>brazen</u> scaffold, and set it in the midst of the court of the sanctuary; the length of it was five cubits, and the breadth of it five cubits, and the height of it three cubits: and he stood upon it, and fell upon his knees before the whole congregation of Israel, and spread abroad his hands to heaven,
-- **2 Kron 7:7** καὶ ἡγίασεν Σαλωμων τὸ μέσον τῆς αὐλῆς τῆς ἐν οἴκῳ κυρίου ὅτι ἐποίησεν ἐκεῖ τὰ ὁλοκαυτώματα καὶ τὰ στέατα τῶν σωτηρίων ὅτι τὸ θυσιαστήριον τὸ **χαλκοῦν** ὃ ἐποίησεν Σαλωμων οὐκ ἐξεποίει δέξασθαι τὰ ὁλοκαυτώματα καὶ τὰ μαναα καὶ τὰ στέατα
+- **2 Aanv 7:7** καὶ ἡγίασεν Σαλωμων τὸ μέσον τῆς αὐλῆς τῆς ἐν οἴκῳ κυρίου ὅτι ἐποίησεν ἐκεῖ τὰ ὁλοκαυτώματα καὶ τὰ στέατα τῶν σωτηρίων ὅτι τὸ θυσιαστήριον τὸ **χαλκοῦν** ὃ ἐποίησεν Σαλωμων οὐκ ἐξεποίει δέξασθαι τὰ ὁλοκαυτώματα καὶ τὰ μαναα καὶ τὰ στέατα
   And Solomon consecrated the middle of the court that was in the house of the Lord: for he offered there the whole-burnt-offerings and the fat of the peace-offerings, for the <u>brazen</u> altar which Solomon had made was not sufficient to receive the whole-burnt-offerings, and the meat-offerings, and the fat.
-- **2 Kron 24:12** καὶ ἔδωκεν αὐτὸ ὁ βασιλεὺς καὶ Ιωδαε ὁ ἱερεὺς τοῖς ποιοῦσιν τὰ ἔργα εἰς τὴν ἐργασίαν οἴκου κυρίου καὶ ἐμισθοῦντο λατόμους καὶ τέκτονας ἐπισκευάσαι τὸν οἶκον κυρίου καὶ χαλκεῖς σιδήρου καὶ **χαλκοῦ** ἐπισκευάσαι τὸν οἶκον κυρίου
+- **2 Aanv 24:12** καὶ ἔδωκεν αὐτὸ ὁ βασιλεὺς καὶ Ιωδαε ὁ ἱερεὺς τοῖς ποιοῦσιν τὰ ἔργα εἰς τὴν ἐργασίαν οἴκου κυρίου καὶ ἐμισθοῦντο λατόμους καὶ τέκτονας ἐπισκευάσαι τὸν οἶκον κυρίου καὶ χαλκεῖς σιδήρου καὶ **χαλκοῦ** ἐπισκευάσαι τὸν οἶκον κυρίου
   And the king and Jodae the priest gave it to the workmen employed in the service of the house of the Lord, and they hired masons and carpenters to repair the house of the Lord, also smiths and <u>braziers</u> to repair the house of the Lord.
-- **2 Kron 35:13** καὶ ὤπτησαν τὸ φασεχ ἐν πυρὶ κατὰ τὴν κρίσιν καὶ τὰ ἅγια ἥψησαν ἐν τοῖς **χαλκείοις** καὶ ἐν τοῖς λέβησιν καὶ εὐοδώθη καὶ ἔδραμον πρὸς πάντας τοὺς υἱοὺς τοῦ λαοῦ
+- **2 Aanv 35:13** καὶ ὤπτησαν τὸ φασεχ ἐν πυρὶ κατὰ τὴν κρίσιν καὶ τὰ ἅγια ἥψησαν ἐν τοῖς **χαλκείοις** καὶ ἐν τοῖς λέβησιν καὶ εὐοδώθη καὶ ἔδραμον πρὸς πάντας τοὺς υἱοὺς τοῦ λαοῦ
   And thus they did till the morning. And they roasted the passover with fire according to the ordinance; and boiled the holy pieces in <u>copper</u> vessels and caldrons, and the feast went on well, and they quickly served all the children of the people.
 - **1 Esdr 8:56** καὶ στήσας παρέδωκα αὐτοῖς ἀργυρίου τάλαντα ἑξακόσια πεντήκοντα καὶ σκεύη ἀργυρᾶ ταλάντων ἑκατὸν καὶ χρυσίου τάλαντα ἑκατὸν καὶ χρυσώματα εἴκοσι καὶ σκεύη **χαλκᾶ** ἀπὸ χρηστοῦ **χαλκοῦ** στίλβοντα χρυσοειδῆ σκεύη δώδεκα
   and twenty golden vessels, and twelve <u>vessels of brass</u>, even of fine brass, glittering like gold.
@@ -183,9 +183,9 @@ Possible translations: bronze · brazen · of bronze
   The son of Naber in Raboth Galaad, to him fell the lot of Ergab in Basan, sixty great cities with walls, and <u>brazen</u> bars, one.
 - **3 Koninkr 14:27** καὶ ἐποίησεν Ροβοαμ ὁ βασιλεὺς ὅπλα **χαλκᾶ** ἀντ᾿ αὐτῶν καὶ ἐπέθεντο ἐπ᾿ αὐτὸν οἱ ἡγούμενοι τῶν παρατρεχόντων οἱ φυλάσσοντες τὸν πυλῶνα οἴκου τοῦ βασιλέως
   And king Roboam made <u>brazen</u> shields instead of them; and the chiefs of the body guard, who kept the gate of the house of the king, were placed in charge over them.
-- **2 Kron 12:10** καὶ ἐποίησεν Ροβοαμ θυρεοὺς **χαλκοῦς** ἀντ᾿ αὐτῶν καὶ κατέστησεν ἐπ᾿ αὐτὸν Σουσακιμ ἄρχοντας παρατρεχόντων τοὺς φυλάσσοντας τὸν πυλῶνα τοῦ βασιλέως
+- **2 Aanv 12:10** καὶ ἐποίησεν Ροβοαμ θυρεοὺς **χαλκοῦς** ἀντ᾿ αὐτῶν καὶ κατέστησεν ἐπ᾿ αὐτὸν Σουσακιμ ἄρχοντας παρατρεχόντων τοὺς φυλάσσοντας τὸν πυλῶνα τοῦ βασιλέως
   And king Roboam made <u>brazen</u> shields instead of them. And Susakim set over him captains of footmen, as keepers of the gate of the king.
-- **2 Kron 36:6** καὶ ἀνέβη ἐπ᾿ αὐτὸν Ναβουχοδονοσορ βασιλεὺς Βαβυλῶνος καὶ ἔδησεν αὐτὸν ἐν **χαλκαῖς** πέδαις καὶ ἀπήγαγεν αὐτὸν εἰς Βαβυλῶνα
+- **2 Aanv 36:6** καὶ ἀνέβη ἐπ᾿ αὐτὸν Ναβουχοδονοσορ βασιλεὺς Βαβυλῶνος καὶ ἔδησεν αὐτὸν ἐν **χαλκαῖς** πέδαις καὶ ἀπήγαγεν αὐτὸν εἰς Βαβυλῶνα
   And Nabuchodonosor king of Babylon came up against him, and bound him with <u>brazen</u> fetters, and carried him away to Babylon.
 - **1 Esdr 1:38** ἐπ᾿ αὐτὸν δὲ ἀνέβη Ναβουχοδονοσορ βασιλεὺς Βαβυλῶνος καὶ δήσας αὐτὸν ἐν **χαλκείῳ** δεσμῷ ἀπήγαγεν εἰς Βαβυλῶνα
   Wherefore against him Nabuchodonosor the king of Babylon came up, and bound him with a <u>chain of brass</u>, and carried him into Babylon.

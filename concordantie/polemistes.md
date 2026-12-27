@@ -95,21 +95,21 @@ Possible translations: warrior · fighter · soldier
   But of the children of Israel Solomon made nothing; for they were the <u>warriors</u>, and his servants and rulers, and captains of the third order, and the captains of his chariots, and his horsemen.
 - **4 Koninkr 25:19** καὶ ἐκ τῆς πόλεως ἔλαβεν εὐνοῦχον ἕνα ὃς ἦν ἐπιστάτης ἐπὶ τῶν ἀνδρῶν τῶν **πολεμιστῶν** καὶ πέντε ἄνδρας τῶν ὁρώντων τὸ πρόσωπον τοῦ βασιλέως τοὺς εὑρεθέντας ἐν τῇ πόλει καὶ τὸν γραμματέα τοῦ ἄρχοντος τῆς δυνάμεως τὸν ἐκτάσσοντα τὸν λαὸν τῆς γῆς καὶ ἑξήκοντα ἄνδρας τοῦ λαοῦ τῆς γῆς τοὺς εὑρεθέντας ἐν τῇ πόλει
   And they took out of the city one eunuch who was commander of the <u>men of war</u>, and five men that saw the face of the king, that were found in the city, and the secretary of the commander-in-chief, who took account of the people of the land, and sixty men of the people of the land that were found in the city.
-- **1 Kron 12:39** πάντες οὗτοι ἄνδρες **πολεμισταὶ** παρατασσόμενοι παράταξιν ἐν ψυχῇ εἰρηνικῇ καὶ ἦλθον εἰς Χεβρων τοῦ βασιλεῦσαι τὸν Δαυιδ ἐπὶ πάντα Ισραηλ καὶ ὁ κατάλοιπος Ισραηλ ψυχὴ μία τοῦ βασιλεῦσαι τὸν Δαυιδ
+- **1 Aanv 12:39** πάντες οὗτοι ἄνδρες **πολεμισταὶ** παρατασσόμενοι παράταξιν ἐν ψυχῇ εἰρηνικῇ καὶ ἦλθον εἰς Χεβρων τοῦ βασιλεῦσαι τὸν Δαυιδ ἐπὶ πάντα Ισραηλ καὶ ὁ κατάλοιπος Ισραηλ ψυχὴ μία τοῦ βασιλεῦσαι τὸν Δαυιδ
   All these were <u>men of war</u>, setting the army in battle array, with a peaceful mind towards him, and they came to Chebron to make David king over all Israel: and the rest of Israel were of one mind to make David king.
-- **1 Kron 28:3** καὶ ὁ θεὸς εἶπεν οὐκ οἰκοδομήσεις ἐμοὶ οἶκον τοῦ ἐπονομάσαι τὸ ὄνομά μου ἐπ᾿ αὐτῷ ὅτι ἄνθρωπος **πολεμιστὴς** εἶ σὺ καὶ αἵματα ἐξέχεας
+- **1 Aanv 28:3** καὶ ὁ θεὸς εἶπεν οὐκ οἰκοδομήσεις ἐμοὶ οἶκον τοῦ ἐπονομάσαι τὸ ὄνομά μου ἐπ᾿ αὐτῷ ὅτι ἄνθρωπος **πολεμιστὴς** εἶ σὺ καὶ αἵματα ἐξέχεας
   but God said, Thou shalt not build me a house to call my name upon it, for thou art a <u>man of war</u>, and hast shed blood.
-- **2 Kron 8:9** καὶ ἐκ τῶν υἱῶν Ισραηλ οὐκ ἔδωκεν Σαλωμων εἰς παῖδας τῇ βασιλείᾳ αὐτοῦ ὅτι αὐτοὶ ἄνδρες **πολεμισταὶ** καὶ ἄρχοντες καὶ δυνατοὶ καὶ ἄρχοντες ἁρμάτων καὶ ἱππέων
+- **2 Aanv 8:9** καὶ ἐκ τῶν υἱῶν Ισραηλ οὐκ ἔδωκεν Σαλωμων εἰς παῖδας τῇ βασιλείᾳ αὐτοῦ ὅτι αὐτοὶ ἄνδρες **πολεμισταὶ** καὶ ἄρχοντες καὶ δυνατοὶ καὶ ἄρχοντες ἁρμάτων καὶ ἱππέων
   But Solomon did not make any of the children of Israel servants in his kingdom; for, behold, they were <u>warriors</u> and rulers, and mighty men, and captains of chariots and horsemen.
-- **2 Kron 13:3** καὶ παρετάξατο Αβια τὸν πόλεμον ἐν δυνάμει **πολεμισταῖς** δυνάμεως τετρακοσίαις χιλιάσιν ἀνδρῶν δυνατῶν καὶ Ιεροβοαμ παρετάξατο πρὸς αὐτὸν πόλεμον ἐν ὀκτακοσίαις χιλιάσιν δυνατοὶ **πολεμισταὶ** δυνάμεως
+- **2 Aanv 13:3** καὶ παρετάξατο Αβια τὸν πόλεμον ἐν δυνάμει **πολεμισταῖς** δυνάμεως τετρακοσίαις χιλιάσιν ἀνδρῶν δυνατῶν καὶ Ιεροβοαμ παρετάξατο πρὸς αὐτὸν πόλεμον ἐν ὀκτακοσίαις χιλιάσιν δυνατοὶ **πολεμισταὶ** δυνάμεως
   And Abia set the battle in array with an army, with mighty <u>men of war</u>, even four hundred thousand mighty men: and Jeroboam set the battle in array against him with eight hundred thousand, they were mighty <u>warriors</u> of the host.
-- **2 Kron 14:7** καὶ ἐγένετο τῷ Ασα δύναμις ὁπλοφόρων αἰρόντων θυρεοὺς καὶ δόρατα ἐν γῇ Ιουδα τριακόσιαι χιλιάδες καὶ ἐν γῇ Βενιαμιν πελτασταὶ καὶ τοξόται διακόσιαι καὶ πεντήκοντα χιλιάδες πάντες οὗτοι **πολεμισταὶ** δυνάμεως
+- **2 Aanv 14:7** καὶ ἐγένετο τῷ Ασα δύναμις ὁπλοφόρων αἰρόντων θυρεοὺς καὶ δόρατα ἐν γῇ Ιουδα τριακόσιαι χιλιάδες καὶ ἐν γῇ Βενιαμιν πελτασταὶ καὶ τοξόται διακόσιαι καὶ πεντήκοντα χιλιάδες πάντες οὗτοι **πολεμισταὶ** δυνάμεως
   And Asa had a force of armed men bearing shields and spears in the land of Juda, even three hundred thousand, and in the land of Benjamin two hundred and eighty thousand targeteers and archers: all these were mighty <u>warriors</u>.
-- **2 Kron 17:13** καὶ ἔργα πολλὰ ἐγένετο αὐτῷ ἐν τῇ Ιουδαίᾳ καὶ ἄνδρες **πολεμισταὶ** δυνατοὶ ἰσχύοντες ἐν Ιερουσαλημ
+- **2 Aanv 17:13** καὶ ἔργα πολλὰ ἐγένετο αὐτῷ ἐν τῇ Ιουδαίᾳ καὶ ἄνδρες **πολεμισταὶ** δυνατοὶ ἰσχύοντες ἐν Ιερουσαλημ
   And he had many works in Judea: and the mighty <u>men of war</u>, the men of strength, were in Jerusalem.
-- **2 Kron 28:14** καὶ ἀφῆκαν οἱ **πολεμισταὶ** τὴν αἰχμαλωσίαν καὶ τὰ σκῦλα ἐναντίον τῶν ἀρχόντων καὶ πάσης τῆς ἐκκλησίας
+- **2 Aanv 28:14** καὶ ἀφῆκαν οἱ **πολεμισταὶ** τὴν αἰχμαλωσίαν καὶ τὰ σκῦλα ἐναντίον τῶν ἀρχόντων καὶ πάσης τῆς ἐκκλησίας
   So the <u>warriors</u> left the prisoners and the spoils before the princes and all the congregation.
-- **2 Kron 32:21** καὶ ἀπέστειλεν κύριος ἄγγελον καὶ ἐξέτριψεν πᾶν δυνατὸν **πολεμιστὴν** καὶ ἄρχοντα καὶ στρατηγὸν ἐν τῇ παρεμβολῇ βασιλέως Ασσουρ καὶ ἀπέστρεψεν μετὰ αἰσχύνης προσώπου εἰς τὴν γῆν αὐτοῦ καὶ ἦλθεν εἰς οἶκον τοῦ θεοῦ αὐτοῦ καὶ τῶν ἐξελθόντων ἐκ κοιλίας αὐτοῦ κατέβαλον αὐτὸν ἐν ῥομφαίᾳ
+- **2 Aanv 32:21** καὶ ἀπέστειλεν κύριος ἄγγελον καὶ ἐξέτριψεν πᾶν δυνατὸν **πολεμιστὴν** καὶ ἄρχοντα καὶ στρατηγὸν ἐν τῇ παρεμβολῇ βασιλέως Ασσουρ καὶ ἀπέστρεψεν μετὰ αἰσχύνης προσώπου εἰς τὴν γῆν αὐτοῦ καὶ ἦλθεν εἰς οἶκον τοῦ θεοῦ αὐτοῦ καὶ τῶν ἐξελθόντων ἐκ κοιλίας αὐτοῦ κατέβαλον αὐτὸν ἐν ῥομφαίᾳ
   And the Lord sent an angel, and he destroyed every mighty man and <u>warrior</u>, and leader and captain in the camp of the king of Assyria: and he returned with shame of face to his own land and came into the house of his god: and some of them that came out of his bowels slew him with the sword.
 - **Judit 1:16** καὶ ἀνέστρεψεν μετ᾿ αὐτῶν αὐτὸς καὶ πᾶς ὁ σύμμικτος αὐτοῦ πλῆθος ἀνδρῶν **πολεμιστῶν** πολὺ σφόδρα καὶ ἦν ἐκεῖ ῥᾳθυμῶν καὶ εὐωχούμενος αὐτὸς καὶ ἡ δύναμις αὐτοῦ ἐφ᾿ ἡμέρας ἑκατὸν εἴκοσι
   So he returned afterward to Nineve, both he and all his company of sundry nations, being a very great multitude of <u>men of war</u>, and there he took his ease, and banqueted, both he and his army, an hundred and twenty days.
