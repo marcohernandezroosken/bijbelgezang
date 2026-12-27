@@ -1,10 +1,10 @@
-# controle: 6c63dd029e2a3269
+# controle: d713905a0dd4c255
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 13
 
 [1] Enoch zei tegen Azaël: “Ga. Voor u zal er geen vrede zijn. Een groot oordeel is tegen u uitgegaan om u te binden.
-[2] Voor u zal er geen uitstel zijn en geen *verhoor van uw* verzoek, vanwege de onrechtvaardigheden die u hebt getoond en alle werken van oneerbiedigheid, onrechtvaardigheid en zonde die u de mensen hebt aangewezen.”
+[2] Voor u zal er geen uitstel zijn en geen *verhoor van uw* verzoek, vanwege de onrechtvaardigheden die u hebt getoond en alle werken van goddeloosheid, onrechtvaardigheid en zonde die u de mensen hebt aangewezen.”
 [3] Toen ging ik en zei het hun allen. Zij werden allen bevreesd, en siddering en vrees grepen hen aan.
 [4] En zij verzochten mij om voor hen een verzoekschrift te schrijven, zodat zij vergeving zouden krijgen, en om hun verzoekschrift voor te lezen voor het aangezicht van de Heer van de hemel.
 [5] Want zij kunnen niet meer spreken of hun ogen naar de hemel opheffen, uit schaamte over wat zij gezondigd hadden en waarover zij veroordeeld waren.

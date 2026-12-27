@@ -1,4 +1,4 @@
-# controle: 84030784c2eb9359
+# controle: 043fe8f4db8b775a
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 10
@@ -22,6 +22,6 @@ hoofdstuk: 10
 [17] Nu zullen alle rechtvaardigen ontkomen. Zij zullen leven totdat zij duizenden hebben verwekt, en zij zullen alle dagen van hun jeugd en hun sabbatten in vrede volmaken.
 [18] Dan zal heel het land in rechtvaardigheid worden bewerkt. Er zal een boom op geplant worden en het zal vol zegen zijn.
 [19] Alle bomen van het land zullen juichen. Er zal geplant worden en zij zullen wijnstokken planten. De wijnstok die zij planten zal duizenden kruiken wijn opleveren; hij zal voortbrengen naar elke maat van het zaad. Aan olijven zal hij telkens tien bat opleveren.
-[20] En u, reinig het land van alle onreinheid, van alle onrechtvaardigheid, van alle zonde en oneerbiedigheid. Wis alle onreinheden uit die op het land gebeuren.
+[20] En u, reinig het land van alle onreinheid, van alle onrechtvaardigheid, van alle zonde en goddeloosheid. Wis alle onreinheden uit die op het land gebeuren.
 [21] Alle volken zullen Mij dienen, en allen zullen Mij zegenen en zich voor Mij neerbuigen.
 [22] Heel het land zal worden gereinigd van alle bezoedeling, van alle onreinheid, toorn en geseling. Ik zal die niet meer over hen zenden, in alle generaties van de eeuw.”

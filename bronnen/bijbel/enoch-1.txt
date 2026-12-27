@@ -1,4 +1,4 @@
-# controle: 50c393b0b41c7b19
+# controle: d60f64742ac5f4be
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 1
@@ -11,4 +11,4 @@ hoofdstuk: 1
 [6] En hoge bergen zullen beven en vallen en uiteenvallen, en hoge heuvels zullen vernederd worden, zodat bergen wegvloeien. En zij zullen smelten als was voor het aangezicht van vuur in een vlam.
 [7] En het land zal met een scheur openbarsten, en alles wat op het land is, zal vergaan, en er zal een oordeel zijn over allen.
 [8] En met de rechtvaardigen zal Hij vrede sluiten, en over de uitverkorenen zal bewaring en vrede zijn, en over hen zal genade komen. En zij zullen allen van God zijn. En Hij zal hun Zijn welwillendheid geven en allen zegenen, en Hij zal allen bijstaan en ons helpen. En aan hen zal licht verschijnen, en Hij zal vrede over hen brengen.
-[9] Want Hij komt met Zijn tienduizendtallen en met Zijn heiligen, om een oordeel te vellen over allen. En Hij zal alle oneerbiedigen te gronde richten en alle vlees terechtwijzen vanwege al hun werken van oneerbiedigheid waarmee zij oneerbiedig zijn geweest, en vanwege de harde woorden die zij gesproken hebben, en vanwege alles wat oneerbiedige zondaars tegen Hem gesproken hebben.
+[9] Want Hij komt met Zijn tienduizendtallen en met Zijn heiligen, om een oordeel te vellen over allen. En Hij zal alle goddelozen te gronde richten en alle vlees terechtwijzen vanwege al hun werken van goddeloosheid waarmee zij goddeloos zijn geweest, en vanwege de harde woorden die zij gesproken hebben, en vanwege alles wat goddeloze zondaars tegen Hem gesproken hebben.

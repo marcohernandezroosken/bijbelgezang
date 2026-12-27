@@ -1,11 +1,11 @@
-# controle: 6e8ba2af90ded805
+# controle: 6d6f53c6222a7007
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 103
 
 [1] Ik zweer u allen […]
 [2] Ik ken dit geheimenis, want ik heb de tafelen van de hemel ⟦gelezen⟧ en ik heb het gezaghebbende geschrift gezien. Ik heb leren kennen wat daarop ⟦geschreven⟧ en ⟦over⟧ u ingekerfd is,
-[3] namelijk dat goede dingen en verblijding en ⟦eer⟧ bereid en opgeschreven zijn voor de ⟦zielen⟧ van de gestorven eerbiedigen.
+[3] namelijk dat goede dingen en verblijding en ⟦eer⟧ bereid en opgeschreven zijn voor de ⟦zielen⟧ van de gestorven godsvruchtigen.
 [4] En zij zullen zich verblijden, en hun geesten zullen beslist niet vergaan, noch hun gedachtenis van voor het aangezicht van de Grote, tot in alle generaties van de eeuwen. Vrees dan hun smaad niet.
 [5] En u allen, de doden onder de zondaars, wanneer u allen sterven, zullen *anderen* over u zeggen: “Gelukzalig de zondaars, al hun dagen die zij in hun leven gezien hebben. En in glorie
 [6] zijn zij gestorven, en in hun leven is er geen oordeel geweest.”

@@ -1,4 +1,4 @@
-# controle: 476df588f92ca96d
+# controle: 58ba970b7d17b393
 # GEGENEREERD uit tekst/psalmen/psalm005.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm005.md, niet dit bestand
 label:         Psalm
 chapter:       5
@@ -39,7 +39,7 @@ transpose:     G
    met hun tong hebben |zij |be|dro|gen.
 
 11. Oordeel hen, o God! † Laat hen vallen vanwege hun eigen |raad|sla=gen;
-   verdrijf hen, naar de menigte van hun oneerbiedigheden, † omdat zij U ver|bit|terd |heb|ben.
+   verdrijf hen, naar de menigte van hun goddeloosheden, † omdat zij U ver|bit|terd |heb|ben.
 
 12. En laat allen die op U hopen |vro|lijk =zijn;
    tot in eeuwigheid zullen zij |zich |ver|heu|gen,

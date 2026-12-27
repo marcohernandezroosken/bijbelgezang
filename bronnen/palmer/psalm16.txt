@@ -1,4 +1,4 @@
-# controle: 0aa9ee9b7cee3164
+# controle: 63fb264ae19a4ece
 # GEGENEREERD uit tekst/psalmen/psalm016.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm016.md, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
@@ -35,7 +35,7 @@ transpose:     G
 8. Bewaak Mij als de pupil |van |het |oog;
    verschuil Mij in de schuilplaats |van |Uw |vleu|gels,
 
-9. voor het aangezicht van de oneerbiedigen † die Mij el|len|de |aan|doen;
+9. voor het aangezicht van de goddelozen † die Mij el|len|de |aan|doen;
    Mijn vijanden hebben Mijn |ziel |om|vat.
 
 10. Zij hebben zich om|slo|ten |in |vet;
@@ -48,7 +48,7 @@ transpose:     G
    als een welp die leeft in ver|bor|gen |plaat|sen.
 
 13. Sta op, o Heer: † wees hen voor en |werp |hen |neer!
-   Verlos Mijn ziel van de oneerbiedige: † Uw Zwaard van de vijand |van |Uw |hand.
+   Verlos Mijn ziel van de goddeloze: † Uw Zwaard van de vijand |van |Uw |hand.
 
 14. O Heer, vernietig hen van het land;
    verstrooi hen |in |hun |le|ven!

@@ -1,4 +1,4 @@
-# controle: 203c9b024cb98f6f
+# controle: 955698cd55e5f51e
 # GEGENEREERD uit tekst/psalmen/psalm017.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm017.md, niet dit bestand
 label:         Psalm
 chapter:       17 (18)
@@ -78,7 +78,7 @@ transpose:     G
    ja, naar de reinheid van Mijn |han|den |ver|gold =Hij =Mij,
 
 22. want Ik heb de wegen van de Heer be|waakt,
-   en Ik ben niet oneerbiedig afge|we|ken |van |Mijn =God;
+   en Ik ben niet goddeloos afge|we|ken |van |Mijn =God;
 
 23. want al Zijn oordelen zijn voor |Mij,
    en Zijn inzettingen heb Ik niet ver van |Mij |ver|wij|derd.

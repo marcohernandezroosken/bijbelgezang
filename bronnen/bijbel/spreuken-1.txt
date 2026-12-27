@@ -1,4 +1,4 @@
-# controle: abc44d1ac7f8d7bb
+# controle: b96e135bfc8c14d7
 # GEGENEREERD uit tekst/spreuken.md door tools/latex2bron.py; bewerk tekst/spreuken.md, niet dit bestand
 boek: Spreuken
 hoofdstuk: 1
@@ -18,5 +18,5 @@ hoofdstuk: 1
 
 [7] Het begin van de wijsheid is de vreze van God,
 	en verstand is goed voor die haar betrachten,
-en eerbied voor God is het begin van onderscheiding;
-	maar de oneerbiedigen verachten wijsheid en tucht.
+en godsvrucht jegens God is het begin van onderscheiding;
+	maar de goddelozen verachten wijsheid en tucht.

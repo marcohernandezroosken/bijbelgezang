@@ -1,4 +1,4 @@
-# controle: 4ab8b1a2cea83f22
+# controle: aab7d9b9fff00ad9
 # GEGENEREERD uit tekst/psalmen/psalm010.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm010.md, niet dit bestand
 label:         Psalm
 chapter:       10 (11)
@@ -22,7 +22,7 @@ transpose:     G
    Zijn ogen kijken aandachtig naar |de |po|ve|re;
    Zijn oogleden onderzoeken de zonen |van |de |men|sen.
 
-5. De Heer onderzoekt de rechtvaardige en de oneer|bie|di|ge,
+5. De Heer onderzoekt de rechtvaardige en de |god|de|lo|ze,
    en wie onrechtvaardigheid liefheeft, |haat |zijn |ei|gen =ziel.
 
 6. Hij zal het strikken laten regenen |op |de |zon|daars;
