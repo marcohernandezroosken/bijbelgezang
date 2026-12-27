@@ -184,6 +184,20 @@ html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:
 .cv-bron summary{cursor:pointer;color:var(--accent)}
 .cv-bron p{margin:.5em 0}
 
+.gids{list-style:none;padding:0}
+.conc .gids li{margin:0;padding:.55em 0;border-bottom:1px solid var(--line)}
+.gids .kop{display:flex;flex-wrap:wrap;gap:0 .8em;align-items:baseline}
+.gids .kop [lang=grc]{color:var(--accent);font-size:1.12em;font-weight:600}
+.conc .gids .kop [lang=grc] a{text-decoration:none}
+.conc .gids .kop [lang=grc] a:hover{text-decoration:underline}
+.gids .anders,.gids .plaats,.keuze .anders,.keuze .plaats{display:block;color:var(--mute);font-size:.88em;margin-top:.1em}
+.conc .gids .plaats a,.conc .keuze .plaats a{text-decoration:none;white-space:nowrap}
+.conc .gids .plaats a:hover,.conc .keuze .plaats a:hover{text-decoration:underline}
+.keuze{margin:.8em 0 1.2em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.keuze .kopje{display:block;color:var(--mute);font-size:.82em}
+.conc .keuze a{color:var(--accent)}
+.conc .gidslink{text-align:center;margin:0 0 1.1em}
+
 html{--mute:#6b645a}
 html[data-theme=dark]{color-scheme:dark;--ink:#f7f4ee;--paper:#0c0c0c;--accent:#ff8b78;--note:#ece7dd;
  --note-rgb:236,231,221;--accent-rgb:255,139,120;--line:#4a4642;--mute:#c9c3b8;--kaart:#1d1c1b;--uit:#121211;--uittekst:#8a857c;--zacht:#b3ada2}
@@ -228,6 +242,7 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <p class="terug"><a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a></p>
 <div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
 <h1><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></h1>
+<p class="gidslink"><a href="vertaalgids.html"><span class="l-nl" lang="nl">Vertaalgids: uitgangspunten en vaste weergaven van deze vertaling</span><span class="l-en" lang="en">Translation guide: principles and fixed renderings of this Dutch translation</span></a></p>
 <p class="uitleg"><span class="l-nl" lang="nl">Alle 723.411 woorden van de Griekse Bijbel onder 15.499 woordenboekvormen, met elke vindplaats, op volgorde van de Bijbelboeken.</span><span class="l-en" lang="en">All 723,411 words of the Greek Bible under 15,499 dictionary forms, with every occurrence, in the order of the books of the Bible.</span></p>
 <div id="cv">
 <form class="cv-zoek" role="search"><input id="cvq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="λόγος, logos, word…" aria-label="Zoek een woord / Search a word"></form>

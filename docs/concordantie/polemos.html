@@ -144,6 +144,20 @@ html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:
 .conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
 .conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
 
+.gids{list-style:none;padding:0}
+.conc .gids li{margin:0;padding:.55em 0;border-bottom:1px solid var(--line)}
+.gids .kop{display:flex;flex-wrap:wrap;gap:0 .8em;align-items:baseline}
+.gids .kop [lang=grc]{color:var(--accent);font-size:1.12em;font-weight:600}
+.conc .gids .kop [lang=grc] a{text-decoration:none}
+.conc .gids .kop [lang=grc] a:hover{text-decoration:underline}
+.gids .anders,.gids .plaats,.keuze .anders,.keuze .plaats{display:block;color:var(--mute);font-size:.88em;margin-top:.1em}
+.conc .gids .plaats a,.conc .keuze .plaats a{text-decoration:none;white-space:nowrap}
+.conc .gids .plaats a:hover,.conc .keuze .plaats a:hover{text-decoration:underline}
+.keuze{margin:.8em 0 1.2em;padding:.6em .9em;border:1px solid var(--line);border-radius:10px}
+.keuze .kopje{display:block;color:var(--mute);font-size:.82em}
+.conc .keuze a{color:var(--accent)}
+.conc .gidslink{text-align:center;margin:0 0 1.1em}
+
 html{--mute:#6b645a}
 html[data-theme=dark]{color-scheme:dark;--ink:#f7f4ee;--paper:#0c0c0c;--accent:#ff8b78;--note:#ece7dd;
  --note-rgb:236,231,221;--accent-rgb:255,139,120;--line:#4a4642;--mute:#c9c3b8;--kaart:#1d1c1b;--uit:#121211;--uittekst:#8a857c;--zacht:#b3ada2}
@@ -189,7 +203,7 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
 <h1>πόλεμος</h1>
 <p class="meta"><span><span class="l-nl" lang="nl">zelfstandig naamwoord</span><span class="l-en" lang="en">noun</span></span><span><span class="l-nl" lang="nl">LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1</span><span class="l-en" lang="en">LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1</span></span><span><span class="l-nl" lang="nl">psalm 17: verzen 35, 40 (Rahlfs)</span><span class="l-en" lang="en">Psalm 17: verses 35, 40 (Rahlfs)</span></span><span><span class="l-nl" lang="nl">Jakobos 4: vers 1</span><span class="l-en" lang="en">Jakobos 4: verse 1</span></span></p>
-<p class="l-nl" lang="nl">Per vers: de Griekse tekst (πόλεμος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat πόλεμος weergeeft onderstreept.</p>
+<div class="keuze"><span class="kopje"><span class="l-nl" lang="nl">Vaste weergave in deze vertaling</span><span class="l-en" lang="en">Fixed rendering in this Dutch translation</span> · <a href="vertaalgids.html"><span class="l-nl" lang="nl">Vertaalgids</span><span class="l-en" lang="en">Translation guide</span></a></span><span lang="grc">πόλεμος</span>: <b lang="nl">oorlog (de hele campagne) / strijd (een enkel gewapend conflict)</b><span class="anders" lang="nl">kan metaforisch gebruikt worden, maar is sterk militair; ≠ μάχη</span><span class="plaats"><span class="l-nl" lang="nl">Jak <a href="../lezer/jakobus-4.html#v1">4:1</a> (oorlogen); Ps <a href="../lezer/psalmen-17.html#v35">17:35</a> (strijden), <a href="../lezer/psalmen-17.html#v40">40</a> (strijd)</span><span class="l-en" lang="en">Jas <a href="../en/bible/jakobus-4.html#v1">4:1</a> (oorlogen); Ps <a href="../en/bible/psalmen-17.html#v35">17:35</a> (strijden), <a href="../en/bible/psalmen-17.html#v40">40</a> (strijd)</span></span></div><p class="l-nl" lang="nl">Per vers: de Griekse tekst (πόλεμος vet), daaronder de Engelse tekst van Brenton (1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat πόλεμος weergeeft onderstreept.</p>
 <p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan). Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.</p>
 <p class="l-en" lang="en">For each verse: the Greek text (πόλεμος in bold), below it the English text of Brenton (1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders πόλεμος underlined.</p>
 <p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), Brenton's Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan). Verses found only in Brenton's Greek text are marked.</p>
