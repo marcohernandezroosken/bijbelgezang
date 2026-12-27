@@ -39,6 +39,7 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 | −2 is in principe geen optie; alleen als niets anders bij een klemtoon past. | | 19 dec. |
 | De eerste noot mag bij lange formules op een onbelangrijk woord vallen, als dat −1 of +2 voorkomt. | `zegen \|en de eer`, `\|te gedenken` | 18 dec. |
 | Bij lange formules liever +1 als de formule daardoor op een belangrijkere klemtoon begint, **ook bij een woord van één lettergreep**. | `Neig Uw \|oor tot Mijn gebed`, `Zich\|zelf heeft vernederd` | 27 dec. |
+| Met de hand gezet in Psalm 24: de formule begint op het woord vóór een bezittelijk voornaamwoord, niet op "Uw" of "Mijn" zelf. | `en leer \|Mij Uw paden` (vers 4), `en vergeef \|al Mijn zonden` (vers 18) | 27 dec. |
 | Past de formule al precies op een klemtoon, dan niet verschuiven; ook niet als zij daardoor vóór een leesteken zou beginnen (uitwerking). | | 27 dec. |
 | Korte formules (G… A G, G… F G): de eerste noot meestal op de laatste klemtoon van de zin, als die belangrijker is dan het woord ervoor. | `o \|Heer`, `Mijn \|God` | 18 dec. |
 | De formule begint niet een heel woord te vroeg als zij later kan beginnen. | `it shall \|va\|nish \|a\|way` | 19 dec. |

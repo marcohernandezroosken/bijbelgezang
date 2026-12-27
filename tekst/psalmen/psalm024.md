@@ -64,7 +64,7 @@ transpose: G
     leid Mij uit Mijn noden.
 
 [18] Zie Mijn nederigheid en Mijn moeite,
-    en vergeef al Mijn zonden.
+    en vergeef |al Mijn zonden.
 
 [19] Zie Mijn vijanden, want zij zijn vermenigvuldigd,
     en hebben Mij gehaat met een onrechtvaardige haat.
