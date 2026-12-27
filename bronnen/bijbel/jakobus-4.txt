@@ -1,7 +1,7 @@
-# controle: 4e86547bf924e69d
+# controle: bb61b38dec34033a
 # GEGENEREERD uit tekst/jakobus.md door tools/latex2bron.py; bewerk tekst/jakobus.md, niet dit bestand
 boek: Jakobos
 hoofdstuk: 4
 bron: jacobus.tex
 
-[1] Waar komen oorlogen vandaan, en waar komen gevechten vandaan onder u? Komen zij niet hiervandaan: uw genoegens die oorlog voeren in uw lichaamsdelen?
+[1] Waar komen oorlogen vandaan, en waar komen conflicten vandaan onder u? Komen zij niet hiervandaan: uw genoegens die oorlog voeren in uw lichaamsdelen?
