@@ -1888,16 +1888,9 @@ def html_line(words, st):
 SYL_VOWELS = set("aeiouyàáâäèéêëìíîïòóôöùúûüæœ")
 
 
-def syllable_beats(sub, base=0.55):
-    """Beats for one recited syllable. Syllables packed with consonants (the
-    clusters in words like 'bloed-ver-want') are slower to pronounce, so they
-    get a little more time than a light, open syllable such as 'de' or 'na'."""
-    low = sub.lower()
-    cons = sum(1 for ch in low if ch.isalpha() and ch not in SYL_VOWELS)
-    # Marco 19 dec.: subtieler (was 0,09 per medeklinker, max. 0,45); in het Engels zegt de spelling weinig
-    # ('first', 'thought'), daar nog minder
-    stap, kap = (0.025, 0.1) if TEKST_TAAL == "en" else (0.05, 0.25)
-    return base + min(kap, stap * max(0, cons - 1))
+# Eén gereciteerde lettergreep in tellen (Marco 27 dec. 2026): overal even lang, ongeacht het aantal letters of de
+# lengte van het woord. Geldt voor de Engelse tekst; Nederlands: REC_NL. Dit is het oude gemiddelde (was 0,55-0,65).
+REC_TEL = 0.57
 
 
 GRIEKS_KLINKER = "aeiouy"
@@ -2046,7 +2039,7 @@ def opstart_klemtoon(words):
 # formulelettergrepen). Tijden in seconden zoals gezongen; de speler is op tempostap 4 TEMPO_NL keer zo traag.
 TEMPO_NL = 1.1
 TEL_STAP4 = 0.47 * 1.08 ** 2                       # seconden per tel op stap 4 (slotLen in SING_JS)
-REC_NL = {"basis": 0.22, "klemtoon": 0.07, "zwak": -0.07, "medeklinker": 0.04, "formule": 0.09, "begin": 0.08}
+REC_NL = 0.268                                     # elke gereciteerde lettergreep even lang (Marco 27 dec.); het oude gemiddelde
 NOOT_NL = {"med": 0.36, "end": 0.41}               # per formulenoot
 SLOT_NL = {"med": 1.06, "end": 1.25}               # laatste lettergreep van de regel
 SLOT_NL_KRUIS, RUST_NL_KRUIS = 0.86, 0.5           # laatste lettergreep vóór een †, en het † zelf
@@ -2060,34 +2053,22 @@ def tel_nl(sec):
 
 
 def zangtempo_nl(words, entries, rol):
-    """Zet de duur van elke lettergreep van een Nederlandse regel naar Marco's eigen zangtempo: de recitatie
-    volgt de spraak (klemtoon, medeklinkers en de lettergreep vóór de formule langer, 'de'/'ge' korter)."""
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
-    import palmer
+    """Zet de duur van elke lettergreep van een Nederlandse regel naar Marco's eigen zangtempo; elke
+    gereciteerde lettergreep is even lang (Marco 27 dec.), alleen de eerste klemtoon van de regel blijft langer."""
     rol = rol or "med"
-    info = []                                         # per entry: None (†) of (lettergreep, klemtoon?, noten)
+    info = []                                         # per entry: None (†) of het aantal noten
     for w in words:
-        text = "".join(s for s, rn in w if s not in SYMS)
-        if text:
-            _, core, _ = palmer.kern(text)
-            sy = palmer.lettergrepen(core)
-            k = palmer.klemtoon(core, sy) if sy else None
-        n = [(x, len(rn) if rn is not None else 0) for s, rn in w if s not in SYMS
-             for x in ([s] if rn is not None else syllabify(s))]
-        if text and k is not None and len(n) != len(sy):   # andere lettergreepgrens: evenredig schatten
-            k = min(len(n) - 1, round(k * len(n) / len(sy)))
-        j = 0
-        for s, rn in w:
-            if s == MEDIANT:
+        for x, rn in w:
+            if x == MEDIANT:
                 continue
-            if s in SYMS:
+            if x in SYMS:
                 info.append(None)
-                continue
-            for _ in ([s] if rn is not None else syllabify(s)):
-                info.append((n[j][0], j == k, n[j][1]))
-                j += 1
+            elif rn is not None:
+                info.append(len(rn))
+            else:
+                info.extend(0 for _ in syllabify(x))
     assert len(info) == len(entries), "zangtempo_nl: lettergrepen en stappen lopen niet gelijk"
-    echt = [i for i, x in enumerate(info) if x]
+    echt = [i for i, x in enumerate(info) if x is not None]
     for i, (x, e) in enumerate(zip(info, entries)):
         if e[4:] == ["o"]:                            # eerste klemtoon van de regel: lang aangehouden, zodat men
             continue                                  # kan instemmen (Marco 26 dec.; duur uit _html_line_lijn + 0,5 s)
@@ -2096,20 +2077,11 @@ def zangtempo_nl(words, entries, rol):
             sec = RUST_NL_KRUIS
         elif i == echt[-1]:
             kruis = i + 1 < len(info)
-            sec = (SLOT_NL_KRUIS if kruis else SLOT_NL[rol]) + NOOT_NL[rol] * max(0, x[2] - 1)
-        elif x[2]:
-            sec = NOOT_NL[rol] * x[2]
+            sec = (SLOT_NL_KRUIS if kruis else SLOT_NL[rol]) + NOOT_NL[rol] * max(0, x - 1)
+        elif x:
+            sec = NOOT_NL[rol] * x
         else:
-            low = "".join(c for c in x[0].lower() if c.isalpha())
-            sec = REC_NL["basis"] + REC_NL["medeklinker"] * min(4, max(0, sum(c not in SYL_VOWELS for c in low) - 1))
-            if x[1]:
-                sec += REC_NL["klemtoon"]
-            elif re.fullmatch(r"[^aeiouy]*e", low):   # de, ge-, be-, -de
-                sec += REC_NL["zwak"]
-            if i + 1 < len(info) and info[i + 1] and info[i + 1][2]:
-                sec += REC_NL["formule"]
-            if i == 0:
-                sec += REC_NL["begin"]
+            sec = REC_NL
         e[2] = tel_nl(sec)
 
 
@@ -2157,9 +2129,9 @@ def _html_line_sing(words, st, meta, ctr):
                                  "syl acc" if isinstance(s, Acc) else
                                  "syl mov" if isinstance(s, Mov) else "syl", 1)
                              + html_syllable(s, drawn, st) + "</span>")
-            else:                                     # recitation: brisk, weighted by consonants
+            else:                                     # recitation: every syllable equally long
                 for sub in syllabify(s):
-                    inner.append(add(sub, [tenor_m], syllable_beats(sub)) + esc(sub) + "</span>")
+                    inner.append(add(sub, [tenor_m], REC_TEL) + esc(sub) + "</span>")
         html.append('<span class="w">' + "".join(inner) + '</span>')
     if last_real >= 0:                                # hold the line's last syllable (cadence)
         entries[last_real][2] = 3.4 if len(entries[last_real][1]) > 1 else 2.6
@@ -2239,10 +2211,10 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last, basis=0):
                              + html_syllable(s, rn if isinstance(rn, Dup) else list(rn), st) + "</span>"))
             else:
                 for sub in syllabify(s):
-                    b = syllable_beats(sub)
+                    b = REC_TEL
                     rol = ""
                     if opstart and opstart[0] == wi and opstart[1] == nsub[0]:
-                        b = max(syllable_beats("", 0.55) * OPSTART, 1.25)   # niet naar het aantal letters (Marco 19 dec.)
+                        b = 0.55 * OPSTART   # niet naar het aantal letters (Marco 19 dec.)
                         rol = "o"                     # + 0,5 s in de speler (Marco 19 dec.)
                     nsub[0] += 1
                     toks.append(("r", (add(sub, [tenor_m], b, "syl", 0, rol), sub)))
