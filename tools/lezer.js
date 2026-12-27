@@ -5,16 +5,18 @@
  *   brengt een voorlees-app zoals ElevenReader in de war).
  * - Geen voorleesfunctie meer op de site (Marco 19 dec.); in plaats daarvan het leesplan: blok "Vandaag" op de index met een
  *   link naar één eenvoudige pagina per dag (plan/dag-<n>.html, Engels plan/day-<n>.html), gemaakt door lezer.py.
+ * - Concordantie (Marco 27 dec.): met de schakelaar bg_vb_cw wordt elk Grieks woord een link naar zijn lemma in de volledige
+ *   concordantie; de lemma's per boek (concordantie/lemma/<slug>.json) worden dan pas opgehaald.
  * - Taal van de site: <html data-site>; elementen met data-i, data-i-title, data-i-aria, data-i-ph, data-en.
  */
 (function () {
   'use strict';
   var T = {
     nl: { greek: 'Grieks', english: 'Engels', dutch: 'Nederlands', swap: 'Volgorde omwisselen', settings: 'Instellingen',
-      home: 'Bijbel', cw: 'Woorden uit de concordantie aanwijzen (Grieks)', findbook: 'Zoek een boek…',
+      home: 'Bijbel', cw: 'Griekse woorden linken naar de concordantie', findbook: 'Zoek een boek…',
       notyet: 'nog niet vertaald', textlang: 'Taal van de tekst', partlang: 'Taal van de parallelle tekst', parallel: 'Parallel' },
     en: { greek: 'Greek', english: 'English', dutch: 'Dutch', swap: 'Swap order', settings: 'Settings',
-      home: 'Bible', cw: 'Show words from the concordance (Greek)', findbook: 'Find a book…',
+      home: 'Bible', cw: 'Link Greek words to the concordance', findbook: 'Find a book…',
       notyet: 'not translated yet', textlang: 'Text language', partlang: 'Parallel text language', parallel: 'Parallel' }
   };
   var NAME = { g: 'greek', e: 'english', n: 'dutch' };
@@ -44,7 +46,37 @@
     if (h) document.title = h.textContent + ' — ' + t('home');
   }
 
-  var S = {}, arts = [], have;
+  var CONC = new URL('../concordantie/', document.currentScript.src).href;
+  var S = {}, arts = [], have, lemmas = {};
+
+  // het n-de lemma van een vers hoort bij het n-de woord ('-' = leesteken, '=vorm' = zonder lemma)
+  function links(art) {
+    var p = art.dataset.page, i = p.lastIndexOf('-'), slug = p.slice(0, i), h = p.slice(i + 1);
+    if (art.dataset.cw) return;
+    art.dataset.cw = '1';
+    lemmas[slug] = lemmas[slug] || fetch(CONC + 'lemma/' + slug + '.json').then(function (r) { if (!r.ok) throw r.status; return r.json(); });
+    lemmas[slug].then(function (d) {
+      art.querySelectorAll('.vr').forEach(function (vr) {
+        var c = vr.querySelector('.c.g'), l = ((d[h] || {})[vr.dataset.v] || '').split(' '), ws = c ? c.textContent.split(' ') : [];
+        if (l.length !== ws.length) return;
+        c.innerHTML = ws.map(function (w, k) {
+          var m = /^([^\p{L}]*)(.*?)([^\p{L}\p{M}’᾽ʼ']*)$/u.exec(w), x = l[k].replace(/_/g, ' ');
+          if (x === '-' || !m[2]) return esc(w);
+          return esc(m[1]) + '<a class="cw" href="' + CONC + 'index.html#' + encodeURIComponent(x) + '" title="' + esc(x.replace(/^=/, '')) + '">' + esc(m[2]) + '</a>' + esc(m[3]);
+        }).join(' ');
+      });
+    }).catch(function () { delete lemmas[slug]; delete art.dataset.cw; });
+  }
+  function concordantie() {
+    var aan = get('bg_vb_cw', '0') === '1';
+    arts.forEach(function (art) {
+      if (aan && art.querySelector('.c.g:not([hidden]):not(.leeg)')) links(art);
+      if (!aan && art.dataset.cw) {
+        art.querySelectorAll('a.cw').forEach(function (a) { a.replaceWith(a.textContent); });
+        delete art.dataset.cw;
+      }
+    });
+  }
 
   // dagpagina van het leesplan (Marco 19 dec.): de hoofdstukken van de dag uit de hoofdstukpagina's halen
   function laadPlan(box, klaar) {
@@ -61,7 +93,6 @@
         sec.className = 'pldeel';
         sec.innerHTML = c[1] ? '<h2><a href="' + esc(x[1]) + '">' + esc(c[1]) + '</a> <small class="pl-en" hidden>' + esc(pt('en')) + '</small></h2>' : '<p class="pl-verv">' + esc(c[0].replace(/^.*-/, '')) + '</p>';   // leeg = vervolg (Openbaring 2–3): alleen het hoofdstuknummer
         if (a) {
-          a.removeAttribute('data-page');
           a.querySelectorAll('[id]').forEach(function (e) { e.id = c[0] + '-' + e.id; });
           a.querySelectorAll('a[href]').forEach(function (e) {
             var h = e.getAttribute('href');
@@ -97,8 +128,7 @@
     var cw = $('lzCw');
     if (cw) {
       cw.checked = get('bg_vb_cw', '0') === '1';
-      document.documentElement.classList.toggle('cw-aan', cw.checked);
-      cw.addEventListener('change', function () { put('bg_vb_cw', cw.checked ? '1' : '0'); document.documentElement.classList.toggle('cw-aan', cw.checked); });
+      cw.addEventListener('change', function () { put('bg_vb_cw', cw.checked ? '1' : '0'); concordantie(); });
     }
     document.addEventListener('click', function (ev) {
       var fn = ev.target.closest('.par .fn');
@@ -148,6 +178,7 @@
       if (en) en.hidden = !(lang() === 'nl' && S.t1 === 'n' && a === 'e');
     });
     document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = !metN; });
+    concordantie();
   }
 
   // ---- leesplan: het kaartje "Vandaag" staat nu in tools/vandaag.js ----

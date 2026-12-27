@@ -7,6 +7,7 @@ build() (aangeroepen door concordantie.py) schrijft
   data/index.json    boeken, lemma's, omschrijvingen en per boek de lemmanummers van elk woord (base 36; vers per regel)
   data/vormen.json   woordvorm zonder accenten -> lemmanummers (voor zoeken op een verbogen vorm)
   data/<slug>.json   per boek de verzen [c:v, Grieks, Engels], pas opgehaald als een boek wordt opengeklapt
+  ../lemma/<slug>.json  per boek {hoofdstuk: {vers: lemma's}}, voor de links vanuit de lezer (tools/lezer.js)
   concordantie.js    bron: tools/concordantie.js
 en geeft de HTML van het zoekgedeelte terug. Het n-de lemma van een vers hoort bij het n-de woord van de Griekse tekst.
 """
@@ -106,7 +107,9 @@ def build(out_dir, studies):
     """studies = {lemma: slug} van de bestaande woordstudies."""
     import lezer
     data = os.path.join(out_dir, 'data')
+    ldir = os.path.join(out_dir, 'lemma')
     os.makedirs(data, exist_ok=True)
+    os.makedirs(ldir, exist_ok=True)
     boeken, tel, vormen = [], collections.Counter(), collections.defaultdict(collections.Counter)
     deel = -1
     for d, lijst in (('lxx', lezer.LXX), ('nt', lezer.NT)):
@@ -120,7 +123,7 @@ def build(out_dir, studies):
             fe = os.path.join(HERE, 'bronnen', 'engels', d, slug + '.txt')
             etitel, echs = lezer.lees(fe) if os.path.exists(fe) else (lezer.EN_LXX.get(slug, naam), {})
             etitel = lezer.NAAM[slug][1] if slug in lezer.NAAM else lezer.NAAM_EN_NT.get(slug, etitel)
-            verzen, lem = [], []
+            verzen, lem, per_h = [], [], {}
             for c, rij in chs.items():
                 en = {v: t for v, t, _, _ in echs.get(c, [])}
                 for v, tekst, lm, _ in rij:
@@ -131,10 +134,12 @@ def build(out_dir, studies):
                     lm = [unicodedata.normalize('NFC', x.replace('_', ' ')) for x in lm]
                     verzen.append([f'{c}:{v}', ' '.join(ws), e.strip()])
                     lem.append(lm)
+                    per_h.setdefault(c, {})[v] = ' '.join(x.replace(' ', '_') for x in lm)
                     for w, x in zip(ws, lm):
                         if x != '-':
                             tel[x] += 1
                             vormen[kaal(w)][x] += 1
+            schrijf(os.path.join(ldir, slug + '.json'), js(per_h))
             boeken.append((slug, naam, etitel, deel, verzen, lem, len(chs)))
     assert deel == len(DELEN) - 1, 'niet elk deel van de Bijbel is gevonden'
     # plaatsen die alleen in de tekst van Rahlfs staan

@@ -332,8 +332,7 @@ alles zelf gehost; model eenmalig van Hugging Face, bewaard in OPFS; per vers ee
 Northern English Male (CC BY-SA); NIET alan (alle rechten voorbehouden) of ryan (NC)). Grieks/Nederlands zonder mp3 en
 Engels als Piper faalt: stem van het apparaat, bij voorkeur mannelijk (`MAN`/`VROUW` in lezer.js).
 Taal van de site (`bg_taal`, nl/en, dezelfde sleutel als de NL | EN-schakelaar van de concordantie): alle bediening en koppen via `data-i`/`data-en` in lezer.js (voorbereiding Engelse site).
-Woorden met een concordantie-ingang worden een link: NT op lemma (`lemma:` in de .md), LXX op woordvorm zonder accenten
-(alle vetgedrukte Griekse vormen in de .md, ook zonder ν ἐφελκυστικόν). Nieuwe ingang = vanzelf nieuwe links.
+Links naar de concordantie: zie `bg_vb_cw` hieronder (sinds 27 dec. elk Grieks woord, naar de volledige concordantie).
 Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordantie.
 
 ## Nederlandse en Engelse site, Zingen + Voorleesbijbel (Marco 15 dec. 2026)
@@ -355,8 +354,10 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   lezer.py bouwt twee keer: `site='nl'` (docs/lezer/, met lezer.css/js en audio) en `site='en'` (docs/en/bible/, gebruikt
   ../../lezer/). `<html data-site>` bepaalt de taal in lezer.js; tekstkeuze per site in `bg_vb_*` (NL: Nederlands, geen
   parallel; EN: Engels + Grieks parallel); zonder Nederlands in een hoofdstuk eerst Engels. NL-index: zonder vertaling grijs
-  (`.zonder`), schakelaar "Alleen hoofdstukken met Nederlandse vertaling" standaard aan (`bg_vb_alleen`). Concordantiewoorden
-  alleen aangewezen met de schakelaar in de instellingen (`bg_vb_cw`, `html.cw-aan`).
+  (`.zonder`), schakelaar "Alleen hoofdstukken met Nederlandse vertaling" standaard aan (`bg_vb_alleen`). Met de schakelaar
+  "Griekse woorden linken naar de concordantie" in de instellingen (`bg_vb_cw`, standaard uit) wordt elk Grieks woord (LXX, NT, Enoch) een
+  link naar zijn lemma in de volledige concordantie (Marco 27 dec.: ook de woorden met een woordstudie; die is daar gelinkt). De links
+  zet lezer.js (`links`) met docs/concordantie/lemma/<slug>.json, niet in de HTML (scheelt ruim 100 MB); ook op de dagpagina's.
 - Boeknamen die persoonsnamen zijn: Griekse transliteratie (`NAAM` in lezer.py: Joudith, Tobit, Job, Esajas, ...).
 
 ## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026)

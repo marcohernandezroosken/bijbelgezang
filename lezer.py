@@ -16,23 +16,20 @@ per hoofdstuk), met hoofdstuk herhalen en autoplay naar het volgende hoofdstuk. 
 Voorlezen: als er voor een hoofdstuk een ingesproken mp3 is (docs/lezer/audio/<el|en|nl>/<slug>-<h>.mp3 + .json
 met de tijden per vers, gemaakt met tools/lezer_audio.py), dan die; anders de stem van het apparaat (Web Speech).
 
-Woorden die een ingang in de concordantie hebben (concordantie/<naam>.md) worden een link naar die ingang:
-  NT : op lemma (het `lemma:` uit de kop van de .md);
-  LXX: op woordvorm (zonder accenten): elke vetgedrukte Griekse vorm uit de .md telt mee.
-Zo komt een nieuwe ingang in de concordantie vanzelf in de lezer terecht.
+Links naar de concordantie (Marco 27 dec. 2026): met de schakelaar in de instellingen (bg_vb_cw) maakt lezer.js van elk Grieks
+woord een link naar zijn lemma in de volledige concordantie (docs/concordantie/lemma/<slug>.json, zie concordantie_vol.py).
+De links staan niet in de HTML: dat zou de site ruim 100 MB groter maken.
 """
 import glob
 import html
 import json
 import os
 import re
-import unicodedata
 
 import bijbel
 import psalmpoint as pp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CONC = '../concordantie/'          # map van de concordantie, gezien vanuit de pagina's (build zet hem)
 
 LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'), ('Numeri', 'numeri'),
        ('Deuteronomium', 'deuteronomium'), ('Jozua', 'jozua'), ('Richteren', 'richteren'), ('Ruth', 'ruth'),
@@ -113,9 +110,9 @@ CSS = """
 .lz .text{font-size:1.12em;line-height:1.75}
 .lz .text p{margin:0 0 .9em}
 .lz sup.v{font-size:.55em}
-.lz a.cw{color:var(--accent);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;
- font-weight:600}
-.lz a.cw:hover{background:rgba(var(--accent-rgb),.12)}
+/* links naar de volledige concordantie, gezet door lezer.js; bijna elk woord, dus een rustige stippellijn (Marco 27 dec.) */
+.lz a.cw{color:inherit;text-decoration:underline dotted var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
+.lz a.cw:hover{color:var(--accent);background:rgba(var(--accent-rgb),.12)}
 .lz .uitleg{color:var(--mute);text-align:center;font-size:.85em;margin:-.4em 0 1.4em}
 .lz .bron{color:var(--mute);font-size:.8em;text-align:center;margin-top:2em}
 .lz .bron span{display:block}
@@ -222,8 +219,6 @@ CSS = """
 .alleen-knop input{accent-color:var(--accent);width:auto!important;margin:0;padding:0;flex:none}
 .filter input[type=search]{flex:1 1 16em}
 .par.one .vr:has(> .c.leeg:not([hidden])){display:none}
-/* woorden uit de concordantie: alleen aangewezen als de schakelaar aanstaat */
-html:not(.cw-aan) .lz a.cw{color:inherit;text-decoration:none;font-weight:inherit;pointer-events:none;cursor:text}
 .lz .naar{text-align:center;margin:-.6em 0 1.2em;font-size:.9em}
 /* jaarplan (Marco 16 dec.): blok 'Vandaag' op de index, balk bovenaan een hoofdstuk */
 .vandaag{margin:1.2em 0 1.6em;padding:1em 1.1em 1.1em;border:1px solid rgba(var(--accent-rgb),.35);border-radius:14px;
@@ -267,7 +262,7 @@ BAR = f"""<div class="lzbar" id="lzbar">
 <label class="lzpar"><input type="checkbox" id="lzPar"> <span data-i="parallel">Parallel</span></label>
 <button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
 <div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings">{GEAR}</summary><div class="instel-in">
-<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Woorden uit de concordantie aanwijzen (Grieks)</span></label>
+<label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Griekse woorden linken naar de concordantie</span></label>
 </div></details></div>
 </div>"""
 
@@ -276,31 +271,6 @@ BAR = f"""<div class="lzbar" id="lzbar">
 # Blok "Vandaag" (jaarplan) in de Voorleesbijbel. Marco 18 dec.: even uit; 19 dec.: weer aan, op beide sites, met per
 # dag één eenvoudige pagina met alle teksten (plan/), om voor te laten lezen met een app zoals ElevenReader.
 JAARPLAN_AAN = True
-
-def kaal(w):
-    w = unicodedata.normalize('NFD', w)
-    w = ''.join(c for c in w if not unicodedata.combining(c))
-    return re.sub(r'[^α-ωϲς]', '', w.lower()).replace('ς', 'σ').replace('ϲ', 'σ')
-
-
-def concordantie():
-    """lemma -> slug en woordvorm -> slug, uit concordantie/*.md."""
-    lem, vorm = {}, {}
-    for f in sorted(glob.glob(os.path.join(HERE, 'concordantie', '*.md'))):
-        slug = os.path.basename(f)[:-3]
-        meta, text = __import__('concordantie').parse(f)
-        if 'lemma' in meta:
-            lem[unicodedata.normalize('NFC', meta['lemma'])] = (slug, meta['lemma'])
-        for line in text.splitlines():
-            if line.startswith('- **'):
-                for w in re.findall(r'\*\*([^*]+)\*\*', line)[1:]:      # [0] = de verwijzing
-                    k = kaal(w)
-                    if k:
-                        vorm[k] = (slug, meta.get('lemma', slug))
-                        if re.search(r'[ει]ν$', k):           # ν ἐφελκυστικόν: ook de vorm zonder ν
-                            vorm[k[:-1]] = (slug, meta.get('lemma', slug))
-    return lem, vorm
-
 
 def lees(path, lemmas=None):
     """bronnen/grieks|engels/<deel>/<slug>.txt -> (titel, {hoofdstuk: [(vers, tekst, lemma's, nieuwe alinea)]})
@@ -337,21 +307,6 @@ def lees(path, lemmas=None):
         rij.append((v, p[1], lm, para))
         para = False
     return titel, chs
-
-
-def woord(w, lemma, lem, vorm):
-    e = html.escape(w)
-    hit = None
-    if lemma is not None:
-        hit = lem.get(unicodedata.normalize('NFC', lemma.replace('_', ' ')))
-    if hit is None:
-        hit = vorm.get(kaal(w))
-    if hit:
-        m = re.match(r'^(\W*)(.*?)(\W*)$', w)
-        a, kern, z = m.groups() if m else ('', w, '')
-        return (f'{html.escape(a)}<a class="cw" href="{CONC}{hit[0]}.html" '
-                f'title="Concordantie: {html.escape(hit[1])}">{html.escape(kern)}</a>{html.escape(z)}')
-    return e
 
 
 def nederlands(odes=None):
@@ -444,8 +399,6 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     base = '' if nl_site else os.path.relpath(lz_dir, out_dir).replace(os.sep, '/') + '/'
     ander = os.path.relpath(en_dir if nl_site else lz_dir, out_dir).replace(os.sep, '/') + '/' if (en_dir or not nl_site) else None
     root = os.path.relpath(os.path.dirname(lz_dir), out_dir).replace(os.sep, '/') + '/'   # docs/
-    global CONC
-    CONC = root + 'concordantie/'
     brenton = set(brenton)
     knop = (lambda name: pp.taal_knop(name, ander + name, 'nl')) if nl_site else (lambda name: pp.taal_knop(ander + name, name, 'en'))
     if not ander:
@@ -456,7 +409,6 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             open(os.path.join(HERE, 'tools', 'lezer.js'), encoding='utf-8').read())
         open(os.path.join(out_dir, 'vandaag.js'), 'w', encoding='utf-8').write(
             open(os.path.join(HERE, 'tools', 'vandaag.js'), encoding='utf-8').read())
-    lem, vorm = concordantie()
     nl = nederlands(odes)
     # Marco 19 dec.: geen voorleesfunctie meer op de site (hij gebruikt een app zoals ElevenReader)
     audio, stem = {k: set() for k in KOL}, {k: '' for k in KOL}
@@ -480,7 +432,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     href = lambda b, c: f'{b[2]}-{c}.html'
     label = lambda b, c: b[1] if len(b[4]) == 1 else f'{b[1]} {c}'
     label_en = lambda b, c: b[6] if len(b[4]) == 1 else f'{b[6]} {c}'
-    n_links = n_nl = 0
+    n_nl = 0
     written = set()
     for i, (b, c) in enumerate(seq):
         deel, naam, slug, titel, hfst, chs, etitel, echs = b
@@ -503,17 +455,12 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
                            next((j for j, (w, _) in enumerate(orde) if w == na), len(orde)))
                 orde.insert(pos, (v, False))
                 gezien.add(v)
-        gr = {v: (t, lm) for v, t, lm, _ in chs[c]}
+        gr = {v: t for v, t, _, _ in chs[c]}
         rijen = []
         for v, para in orde:
             cel_g = ''
             if v in gr:
-                tekst, lemmas = gr[v]
-                ws = tekst.split()
-                lm = lemmas if lemmas and len(lemmas) == len(ws) else [None] * len(ws)
-                words = [woord(w, l, lem, vorm) for w, l in zip(ws, lm)]
-                n_links += sum('class="cw"' in x for x in words)
-                cel_g = ' '.join(words)
+                cel_g = html.escape(' '.join(gr[v].split()))
             cel_e = (inline_nl(en[v]) if slug in OPMAAK_EN else html.escape(en[v])) if v in en else ''
             cel_n = nlv.get(v, '')
             vn = '' if v == '0' else f'<span class="vn">{html.escape(v)}</span>'
@@ -639,8 +586,7 @@ q.addEventListener('input',filter);filter();}})();
     for f in glob.glob(os.path.join(out_dir, '*-*.html')):
         if os.path.basename(f) not in written:
             os.remove(f)
-    print(f'gezet: {"lezer" if nl_site else "en/bible"} ({len(seq)} hoofdstukken, {n_nl} met eigen vertaling, '
-          f'{n_links} woorden naar de concordantie)')
+    print(f'gezet: {"lezer" if nl_site else "en/bible"} ({len(seq)} hoofdstukken, {n_nl} met eigen vertaling)')
 
 
 def jaarplan_json(lz_dir, boeken, nl, root_dir):
