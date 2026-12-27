@@ -2189,7 +2189,8 @@ def _html_line_lijn(words, st, meta, add, entries, tenor_m, get_last, basis=0):
     toks = []                                         # (kind, html): r = recited, o = other, " " = space
     st["seg"] = st.get("seg", 0) + 1                  # a segment = one run of formula notes (ledger lines join)
     fresh = False
-    opstart = opstart_klemtoon(words)
+    # Engels: geen lange eerste klemtoon, elke gereciteerde lettergreep even lang (Marco 27 dec.); Nederlands houdt hem
+    opstart = opstart_klemtoon(words) if TEKST_TAAL != "en" else None
     for wi, w in enumerate(words):
         nsub = [0]
         if wi:
@@ -2712,7 +2713,7 @@ SING_JS = """(function(){
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
  function recompute(){ if(ZANG){ cum=OPN.t; total=OPN.d; durs=cum.map(function(t,k){ return (k+1<cum.length?cum[k+1]:total)-t; }); return; }
   var slot=slotLen(), acc=0, k; cum=[]; durs=[];
-  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Marco 19 dec.: eerste klemtoon + 0,5 s, Engels: slot 10%% sneller
+  for(k=0;k<seq.length;k++){ var r=seq[k][4];               // Marco 19 dec.: eerste klemtoon + 0,5 s (27 dec.: alleen Nederlands), Engels: slot 10%% sneller
    cum.push(acc); durs.push(seq[k][2]*slot*(r==="e"?0.9:1)+(r==="o"?0.5:0)); acc+=durs[k]; } total=acc; }
  var nextIdx=0, AHEAD=window.__bgAhead||8, feed=null;                          // seconds of audio scheduled in advance
  var LEG=0.05;                                               // legato: a note overlaps the next a little
