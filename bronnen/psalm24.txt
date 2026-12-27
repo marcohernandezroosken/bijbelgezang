@@ -1,4 +1,4 @@
-# controle: f4a594f9664cc346
+# controle: f711c0b7ddc52c24
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
@@ -67,7 +67,7 @@ transpose:     G
    leid Mij uit |Mijn |no|den.
 
 18. Zie Mijn nederigheid en Mijn |moei|te,
-   en vergeef al |Mijn |zon|den.
+   en vergeef |al |Mijn |zon=den.
 
 19. Zie Mijn vijanden, want zij zijn vermenig|vul|digd,
    en hebben Mij gehaat met een onrecht|vaar|di|ge =haat.
