@@ -2,13 +2,13 @@
 # niet met de hand bewerken
 label:         The faithful sayings
 chapter:       
-heading:       1 Timotheos 3:16; 2 Timotheos 2:11–13; Titos 3:8, 3–7
+heading:       1 Timotheos 3:16; 2 Timotheos 2:11–13
 toon:          III.5
 pointering:    palmer
 transpose:     G
 
 ~ 1 Tim. 3:16 And without controversy great is the mystery of godliness:
-1 Tim. 3:16 God was |ma|ni|fest |in =the =flesh,
+1 Tim. 3:16 God was manifest |in |the |flesh,
    justified in |the |Spi|rit,
    seen |of |an|gels,
    preached unto |the |Gen|tiles,
@@ -25,19 +25,7 @@ transpose:     G
 13. If we believe not, yet he a|bi|deth |faith|ful:
    he cannot de|ny |him|self.
 
-~ Tit. 3:8 This is a faithful saying:
-
-3. We ourselves also were sometimes foolish, disobedient, deceived, serving divers |lusts |and |plea|sures,
-   living in malice and envy, hateful, and hating |one |a|no=ther.
-
-4. But after that the |kind|ness |and |love
-   of God our Saviour toward |man |ap|peared,
-
-5. Not by works of righteousness which we have done, but according to his |mer|cy |he |saved =us,
-   by the washing of regeneration, and renewing of the |Ho|ly |Ghost;
-
-6. Which he shed on |us |a|bun|dant=ly
-   through Jesus |Christ |our |Sa=viour;
-
-7. That being |jus|ti|fied |by =his =grace,
-   we should be made heirs according to the hope of e|ter|nal |life.
+Rev. 5:13 Blessing, and honour, and |glo|ry, |and |pow=er,
+   be unto him that sitteth |u|pon |the =throne,
+   and |un|to |the |Lamb
+   for ever and |e|ver. |A=men.

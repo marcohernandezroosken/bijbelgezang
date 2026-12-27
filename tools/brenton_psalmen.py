@@ -48,6 +48,7 @@ ALTERNATIEF = {113: "VIII.1"}
 # Marco 26 dec.: de laatste psalmen van het jaar nagelopen (adempauze bij een duidelijk leesteken, vier parallellen =
 # vier halfregels, geen deling vlak vóór 'O Sion').
 INDELING = {
+    (57, "1"): "Destroy not: by David, / for a memorial.",      # anders geen reciteernoot na de intonatie (Marco 27 dec.)
     (145, "4"): "His breath shall go forth, † and he shall return to his earth; / in that day all his thoughts shall perish.",
     (145, "8"): "the Lord gives wisdom to the blind: / The Lord sets up the broken down: / "
                 "the Lord loves the righteous: / the Lord preserves the strangers;",
@@ -412,7 +413,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
         out.append(f"{v}. " + regels[0])
         out += ["   " + r for r in regels[1:]]
         out.append("")
-    # Marco 21 dec.: geen doxologie meer aan het eind van de NT-oden
+    out += DOXO                                  # Marco 27 dec.: de doxologie weer aan het eind van de NT-oden
     return "\n".join(out) + "\n"
 
 
@@ -542,7 +543,7 @@ def maak_cant(slug, naam, ranges, plaats, toon):
         if na:
             out.append(f"~ {v} {na}")
         out.append("")
-    if slug not in {c[0] for c in cantica.NT}:     # Marco 21 dec.: geen doxologie aan het eind van NT-canticles
+    if slug not in cantica.ZONDER_DOXOLOGIE:       # Marco 27 dec.: ook weer aan het eind van de NT-canticles
         out += DOXO if toon else [r.replace("|", "") for r in DOXO]
     while out and out[-1] == "":
         out.pop()

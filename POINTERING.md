@@ -389,6 +389,12 @@ een zwak woord onder de eerste noot (0,5 of 1,5): `Neig Uw |oor |tot |Mijn |ge=b
 al precies op een klemtoon (0), dan verschuift zij niet; beginnen vóór een leesteken kost nog steeds 1,5 extra. Mediatie en slot,
 Nederlands en Engels.
 
+**Reciteernoot heeft voorrang (Marco 27 dec., avond):** de uitzondering "na de intonatie" van 26 dec. is vervallen. Begint de
+formule het liefst op de eerste lettergreep na de intonatie (of van de regel), dan wordt opnieuw gekozen zonder die plek, en
+kost één noot weg nog maar 1,0 (`KOST_WEG_RECITATIE`): het slot wordt ingekort. `God was manifest |in |the |flesh` (was
+`God was |ma|ni|fest |in =the =flesh`), `O Lord, thou |hast |proved |me`, `Hallowed |be |thy |name`. Vervangt
+`KOST_GEEN_RECITATIE`. De plechtige vorm van de oden van Mariam en Zacharias houdt de oude pointering.
+
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede
 `<naam>-palmer.html`. In het instellingenmenu (tandwiel) kiest iedereen "Pointing: Versimpeld |

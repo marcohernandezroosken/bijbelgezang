@@ -1,4 +1,4 @@
-# controle: 62484cbd46e71694
+# controle: db1131d2604eb36e
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Mariam
 chapter:       
@@ -35,3 +35,8 @@ transpose:     G
 
 55. Zo/als Hij gesproken heeft |tot |on|ze |va|ders:
    tot Abraäm, en zijn zaad |tot |in |eeu|wig=heid.”
+
+Op. 5:13 Aan Hem die op de |troon |zit |en |aan |het =Lam
+   zij de |ze|gen |en |de =eer
+   en de glo/rie |en |de |kracht
+   tot in de eeuwen van de |eeu|wen. |A|men!

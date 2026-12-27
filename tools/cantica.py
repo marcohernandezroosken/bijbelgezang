@@ -16,11 +16,9 @@ NT = [
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-timotheos", "De getrouwe woorden", "The faithful sayings",   # Marco 21 dec.: beschrijvende titel
      # Marco 27 dec.: 1 Tim. 1:15 en 6:15-16 eruit
-     [("nt", "1-timoteus", 3, 16, 16), ("nt", "2-timoteus", 2, 11, 13),
-      # Marco 24 dec.: Titos 3:3-7 hoort hier ook bij (3:8 noemt het een "faithful saying"), i.p.v. een
-      # eigen canticle; vanaf "we ourselves also" (3:3 begint met "For", weg). Marco 27 dec.: vers 8 staat
-      # vooraan, als rubriek en alleen "This is a faithful saying" (VERTELLING, RUBRIEK_KORT).
-      ("nt", "titus", 3, 8, 8), ("nt", "titus", 3, 3, 7)]),
+     # Marco 27 dec. (avond): Titos 3:3-8 er weer uit (stond er sinds 24 dec. bij; de regels voor titus hieronder in
+     # WEGLATEN, INDELING, VERTELLING en RUBRIEK_KORT zijn nu ongebruikt)
+     [("nt", "1-timoteus", 3, 16, 16), ("nt", "2-timoteus", 2, 11, 13)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
     ("cant-petros", "Belijdenis uit 1 Petros", "Confession from 1 Petros", [("nt", "1-petrus", 2, 22, 24)]),
@@ -246,6 +244,10 @@ CYCLUS = ["ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "zaligspr
                                # Christus ons Pascha verwijderd (Marco 23 dec.)
 
 ALLE = NT + OT
+
+# De doxologie Openb. 5:13 staat weer aan het eind van elk NT-gezang (Marco 27 dec.; weg sinds 21 dec.), behalve waar dat
+# vers al in het gezang zelf staat
+ZONDER_DOXOLOGIE = {"cant-openbaring-1"}
 
 # Marco 21 dec.: in deze canticles geen verhalende zinnen als rubriek, maar alleen wie er zingt ("The great multitude:");
 # verzen die helemaal verhaal zijn vervallen. Geen kop per hoofdstuk: het eerste vers van elk hoofdstuk krijgt "h:v".

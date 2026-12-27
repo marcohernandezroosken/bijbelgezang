@@ -18,7 +18,8 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 
 ## 1. De korte versie
 
-1. Elke halfregel begint met de **reciteernoot**. Overslaan mag alleen als het echt niet anders kan.
+1. Elke halfregel begint met de **reciteernoot**, ook direct na de intonatie. Dit heeft **voorrang** op alle regels hieronder:
+   past het niet, dan wordt het slot (de ending) ingekort.
 2. Bij formules van **meer dan twee noten**: liever één of twee noten erbij dan een noot weg. **Twee noten weg
    is in principe geen optie.**
    Eén noot erbij heeft de **voorkeur** als de formule daardoor op een belangrijkere klemtoon begint, ook als dat
@@ -35,6 +36,7 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 | Regel | Voorbeeld | Datum |
 |---|---|---|
 | De reciteernoot niet overslaan, tenzij absoluut nodig. Is de tekst te kort, kort dan het slot achteraan in. | `to \|save \|sin\|ners` | 24 en 26 dec. |
+| Dit heeft voorrang; de ending wordt ervoor ingekort. Ook na de intonatie in de eerste regel. | `God was manifest \|in \|the \|flesh`, niet `God was \|ma\|ni\|fest` | 27 dec. |
 | Formules van meer dan twee noten: liever +2 dan −1. | `in de \|weg van de vrede` | 18 dec. |
 | −2 is in principe geen optie; alleen als niets anders bij een klemtoon past. | | 19 dec. |
 | De eerste noot mag bij lange formules op een onbelangrijk woord vallen, als dat −1 of +2 voorkomt. | `zegen \|en de eer`, `\|te gedenken` | 18 dec. |
@@ -110,4 +112,5 @@ De regel volgens het algoritme is `zo |niet!`; haal de `|` in tekst/psalmen/psal
 - Een lidwoord of voorzetsel onder de eerste noot vrijwel nooit (15 dec.): bij lange formules versoepeld op 18 dec.
 - +1 alleen bij woorden van meer dan één lettergreep (`oor |tot Mijn gebed`, 26 dec.): vervallen op 27 dec.; +1 geldt weer
   voor elke belangrijkere klemtoon, en sterker dan op 18 dec.
+- De reciteernoot vervalt na de intonatie (uitwerking van 26 dec.): vervallen op 27 dec.
 - Accent op elke stijgende noot (`-nk`, 10 dec.): alleen nog een proef in de devmodus.

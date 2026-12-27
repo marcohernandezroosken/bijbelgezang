@@ -292,21 +292,32 @@ KOST_LEESTEKEN = 1.5                                    # formule begint vóór 
 KOST_ERBIJ_KLEMTOON = 0.3       # lange formule (> 2 noten), één noot erbij om op een klemtoon te beginnen als de precies passende
                                 # lettergreep zwakker is: graag, ook bij een eenlettergrepig woord ('|oor tot Mijn gebed',
                                 # 'Zich|zelf heeft vernederd'; Marco 27 dec., vervangt de beperking van 26 dec. tot langere woorden)
-KOST_GEEN_RECITATIE = 12.0      # de formule begint meteen op de eerste lettergreep: de reciteernoot vervalt. Marco 26 dec.:
-                                # alleen als het niet anders kan, liever een ingekort slot ('to |save |sin|ners')
 
 
-def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False, na_intonatie=False):
+KOST_WEG_RECITATIE = 1.0        # één noot weg (het slot inkorten) als de formule anders het liefst op de eerste lettergreep begint
+                                # en zo de reciteernoot zou overslaan (Marco 27 dec.: de reciteernoot heeft voorrang)
+
+
+def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False):
+    """Kiest de lettergreep waar de formule begint. De lettergrepen van de intonatie zitten niet in soort: ook daarna
+    klinkt eerst minstens één keer de reciteernoot (Marco 27 dec.: 'God was |ma|ni|fest' sloeg hem over)."""
+    f = _begin_versimpeld(soort, n, woord, leesteken, melisme, False)
+    if f == 0 and len(soort) > 1:
+        f = _begin_versimpeld(soort, n, woord, leesteken, melisme, True)
+    return f
+
+
+def _begin_versimpeld(soort, n, woord, leesteken, melisme, reciteer):
     """soort per lettergreep; woord = het woord (kleine letters) per lettergreep; leesteken =
     True voor de laatste lettergreep van een woord met een leesteken erachter."""
     L = len(soort)
     exact = L - n
     if exact < 0:                                # te kort: na één gereciteerde lettergreep, de laatste noten vallen weg
-        return 1 if L > 2 and not na_intonatie else 0
+        return 1 if reciteer else 0
     best = None
     for d in (0, -1, 1, -2):
         f = exact + d
-        if f < 0 or f >= L:
+        if f < 0 or f >= L or (reciteer and f == 0):
             continue
         c = KOST_MELISME_WEG if d == 1 and melisme else KOST_VERSIMPELD[d]
         if TAAL == "en" and d == 1 and n > 2:
@@ -315,6 +326,8 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False, na_int
             c = min(c, KOST_KORT[d])             # erbij: 'verstandig |maakt', niet 'ver|standig maakt'
             if d == 1 and soort[f] != "klem":    # 18 dec.: alleen goedkoop als de laatste klemtoon zo
                 c = max(c, KOST_KORT_ZWAK)       # de eerste noot krijgt ('aan Zijn |volk')
+        if reciteer and d == 1:
+            c = min(c, KOST_WEG_RECITATIE)
         if soort[f] == "zwak" and TAAL == "en" and n > 2:
             c += KOST_ZWAK_EN
         elif soort[f] == "zwak" and woord and woord[f] in (HEEL_ZWAK_EN if TAAL == "en" else HEEL_ZWAK):
@@ -323,8 +336,6 @@ def begin_versimpeld(soort, n, woord=None, leesteken=None, melisme=False, na_int
             c += KOST_EERSTE_NOOT[soort[f]]
         if d == -1 and n > 2 and soort[f] == "klem":
             c = KOST_ERBIJ_KLEMTOON
-        if f == 0 and L > 2 and not na_intonatie:
-            c += KOST_GEEN_RECITATIE
         if d < 0 and leesteken and any(leesteken[i] for i in range(f, exact)):
             c += KOST_LEESTEKEN
         if best is None or c < best[0] - 1e-9:
@@ -646,7 +657,7 @@ def _pointeer_regel(text, meta, rol, intro_n=0, vast=None):
         f = begin_versimpeld([x[2] for x in flat], n, [wd[x[0]][0] for x in flat],
                              [x[1] == len(wd[x[0]][1]) - 1 and any(c in wd[x[0]][2] for c in ",;:.!?“”\"")
                               for x in flat],
-                             formula.rstrip().endswith(")"), bool(intro_n))
+                             formula.rstrip().endswith(")"))
     if f is not None and not toon.endswith("-nk"):
         # eigen '|' (Marco 13 dec.): vanaf daar één noot per lettergreep; te kort = de laatste
         # noten vallen weg, te lang = de extra lettergrepen op de laatste noot (POINTERING.md § 12)
