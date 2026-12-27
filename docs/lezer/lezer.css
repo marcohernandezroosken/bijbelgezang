@@ -225,8 +225,8 @@ html:not(.cw-aan) .lz a.cw{color:inherit;text-decoration:none;font-weight:inheri
 .lz .naar a{color:var(--accent)}
 
 html{--mute:#6b645a}
-html[data-theme=dark]{color-scheme:dark;--ink:#e6e0d4;--paper:#191714;--accent:#e08a76;--note:#d4cec2;
- --note-rgb:212,206,194;--accent-rgb:224,138,118;--line:#3a352e;--mute:#a8a093;--kaart:#221f1b;--uit:#1e1c19;--uittekst:#5f584d;--zacht:#8f877a}
+html[data-theme=dark]{color-scheme:dark;--ink:#f7f4ee;--paper:#0c0c0c;--accent:#ff8b78;--note:#ece7dd;
+ --note-rgb:236,231,221;--accent-rgb:255,139,120;--line:#4a4642;--mute:#c9c3b8;--kaart:#1d1c1b;--uit:#121211;--uittekst:#8a857c;--zacht:#b3ada2}
 html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
 html[data-theme=dark] .cell,html[data-theme=dark] .odes li,html[data-theme=dark] .book,html[data-theme=dark] .filter input{background:var(--kaart)}
 html[data-theme=dark] .cell.off,html[data-theme=dark] .odes li.off{background:var(--uit);color:var(--uittekst)}
