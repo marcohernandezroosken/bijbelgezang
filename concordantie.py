@@ -228,7 +228,7 @@ TAAL_KNOP = ('<div class="taal" role="group" aria-label="Taal / Language">'
              '<button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>')
 
 
-def page(title, body):
+def page(title, body, extra_css=''):
     return f"""<!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -237,7 +237,7 @@ def page(title, body):
 <title>{html.escape(title)}</title>
 {pp.THEMA_HEAD}
 {TAAL_HEAD}
-<style>{bijbel.CSS}{CSS}{pp.THEMA_CSS}</style>
+<style>{bijbel.CSS}{CSS}{extra_css}{pp.THEMA_CSS}</style>
 </head>
 <body>
 <div class="wrap conc">
@@ -352,25 +352,17 @@ def build(src_dir, out_dir):
         d = meta_delen(meta)
         info = tw(html.escape(' · '.join(x[0] for x in d)), html.escape(' · '.join(x[1] for x in d)))
         items.append(f'<li><a href="{slug}.html">{html.escape(title)}</a><span class="info">{info}</span></li>')
-    body = (nav(HOME, LEZER) + '\n<h1>' + tw('Concordantie', 'Concordance') + '</h1>\n'
+    import concordantie_vol                      # de volledige concordantie: alle woorden op één pagina (Marco 27 dec.)
+    vol = concordantie_vol.build(out_dir, {unicodedata.normalize('NFC', t): s for t, s, _ in entries})
+    body = (nav(HOME, LEZER) + '\n<h1>' + tw('Concordantie', 'Concordance') + '</h1>\n' + vol
+            + '<details class="studies" id="woordstudies"><summary>' + tw('Woordstudies', 'Word studies') + f' ({len(entries)})</summary>\n'
             '<p class="uitleg">' + tw(
-                'Woordstudies: alle vindplaatsen van een Grieks woord, met de Griekse verstekst en de Engelse '
-                'tekst van Brenton (Septuaginta) of de KJV (Nieuwe Testament).',
-                'Word studies: every occurrence of a Greek word, with the Greek text of the verse and the English '
-                'text of Brenton (Septuagint) or the KJV (New Testament).') + '</p>\n'
-            '<p class="uitleg klein">' + tw(
-                'Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, '
-                '3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo) en het Nieuwe Testament (Nestle 1904), '
-                'gecontroleerd met een zoektocht op woordvorm in die teksten, in de Griekse tekst van Brenton en in het '
-                'Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).',
-                'Searched by lemma in the lemmatised Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 '
-                'Maccabees, Psalm 151, the Odes and the Psalms of Solomon) and the New Testament (Nestle 1904), checked '
-                'by a search on word forms in those texts, in Brenton\'s Greek text and in the Greek 1 Enoch '
-                '(chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).') + '</p>\n'
+                'Uitgewerkte pagina\'s van een kleiner aantal woorden, ingedeeld in groepen, met mogelijke vertalingen en lexicontekst.',
+                'Worked-out pages for a smaller number of words, arranged in groups, with possible translations and lexicon text.') + '</p>\n'
             + ('<h2>' + tw('Per bijbelgedeelte', 'By passage') + '</h2>\n<ul class="woorden">\n' + '\n'.join(overzicht)
-               + '\n</ul>\n<h2>' + tw('Alle woorden', 'All words') + '</h2>\n' if overzicht else '')
-            + '<ul class="woorden">\n' + '\n'.join(items) + '\n</ul>')
-    open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page('Concordantie', body))
+               + '\n</ul>\n<h2>' + tw('Alle woordstudies', 'All word studies') + '</h2>\n' if overzicht else '')
+            + '<ul class="woorden">\n' + '\n'.join(items) + '\n</ul></details>')
+    open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8').write(page('Concordantie', body, concordantie_vol.CSS))
     print(f'gezet: concordantie ({len(entries)} woorden)')
 
 

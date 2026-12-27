@@ -271,6 +271,15 @@ en de tien woordfamilies; staat in de index bovenaan onder "Per bijbelgedeelte".
 Ingesprongen `EN: ` onder een lijstregel = Engelse versie van die regel. Scripts in de projectmap `woordstudie/concordantie/jakobos4/`: spec4.py, maak_md4.py, verwant.py, maak_overzicht.py.
 **Tweetalig** (Marco 15 dec.: alle beschrijvingen ook in het Engels, voor een latere Engelse site): in de .md staat onder elke kop een regel `EN: ...`, naast `Mogelijke vertalingen:` een regel `Possible translations:`, naast `*Bron:` een `*Source:`, en bij een vers `NB:`/`Note:`; de kop heeft `soort` en `kind`. Standaardinleiding en regel onder de titel maakt concordantie.py uit de kop. Schakelaar NL | EN bovenaan (`bg_taal` in localStorage, `html[data-taal]`, klassen `.l-nl`/`.l-en`); boekafkortingen in het Engels via `BOEK_EN`.
 
+**Volledige concordantie** (Marco 27 dec. 2026: hele Bijbel, geen AI-classificatie of betekenisgroepen, gesorteerd op deel van de Bijbel, één pagina):
+`concordantie_vol.py` (aangeroepen door concordantie.py) + `tools/concordantie.js` -> bovenaan `docs/concordantie/index.html`, gegevens in
+`docs/concordantie/data/` (index.json met per woord het lemmanummer, vormen.json, per boek de verzen; samen ±18 MB, pas opgehaald als het nodig is);
+de woordstudies staan ingeklapt onderaan. Adres van een woord: `concordantie/index.html#λόγος`. Tekst = Brenton/Nestle/Enoch zoals in de lezer,
+NIET Rahlfs (licentie); plaatsen die alleen in Rahlfs staan, worden als versnummer genoemd. Lemma per woord: `bronnen/grieks/lemma/<slug>.txt`
+(regel voor regel gelijk aan de Griekse tekst; `=vorm` = zonder lemma), gemaakt met `tools/concordantie_lemmas.py <bronnenmap>` (docstring:
+bronnen en werkwijze; `SAMEN`, `VORM`, `HAND` = verbeteringen op de lemmalijst). Verandert een Griekse tekst, dan dat script opnieuw
+draaien, anders stopt de bouw. Een fout lemma verbeteren: in het script (het overschrijft de lemma-bestanden).
+
 ## Griekse lezer (Marco 15 dec. 2026), parallel en met voorlezen
 **19 dec. (Marco): de voorleesfunctie is van de site gehaald; de "Voorleesbijbel" heet nu op de site "Bijbel" (EN "Bible").**
 **Alinea's** (Marco 19 dec.): de eigen vertaling houdt zijn alinea's en regels (`nederlands()`: per vers `a`/`l`/`i`, midden in een vers

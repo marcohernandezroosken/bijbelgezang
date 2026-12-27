@@ -144,6 +144,46 @@ html:not([data-taal="en"]) .conc .l-en,html[data-taal="en"] .conc .l-nl{display:
 .conc .uitleg{color:var(--mute);text-align:center;font-size:.9em;margin:0 0 1em}
 .conc .uitleg.klein{font-size:.8em;margin:0 0 1.8em}
 
+.cv-zoek{display:flex;gap:.6em;margin:0 0 .7em}
+.cv-zoek input{flex:1;min-width:0;font:inherit;font-size:1.1em;padding:.5em .9em;border:1px solid var(--line);border-radius:999px;
+ background:var(--paper);color:var(--ink)}
+.cv-zoek input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.cv-rij{display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;margin:0 0 .7em}
+.cv-rij button,.cv-meer,.cv-terug{font:inherit;color:var(--accent);background:none;border:1px solid var(--line);border-radius:999px;
+ cursor:pointer;padding:.15em .7em}
+.cv-rij.letters button{min-width:2.1em;padding:.15em .35em}
+.cv-rij.filter button{font-size:.82em}
+.cv-rij button[aria-pressed=true]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+.cv-lijst{list-style:none;padding:0;margin:0}
+.conc .cv-lijst li{margin:0;border-bottom:1px solid var(--line)}
+.conc .cv-lijst a{display:flex;gap:.7em;align-items:baseline;padding:.42em .2em;text-decoration:none;color:var(--ink)}
+.cv-lijst a:hover{background:rgba(var(--accent-rgb,140,43,31),.07)}
+.cv-lijst b{color:var(--accent);font-size:1.12em;font-weight:600}
+.cv-lijst .om{color:var(--mute);font-size:.88em;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cv-lijst .n{color:var(--mute);font-size:.82em;white-space:nowrap;margin-left:auto}
+.cv-info{color:var(--mute);font-size:.88em;text-align:center;margin:.5em 0 .8em}
+.cv-meer{display:block;margin:.9em auto;padding:.35em 1.2em}
+.cv-terug{font-size:.85em}
+.conc h2.cv-lemma{text-align:center;font-size:2em;border:0;margin:.5em 0 0;font-weight:600}
+.cv-oms{text-align:center;margin:.1em 0 .2em!important}
+.cv-deel{border-top:1px solid var(--line);margin:0}
+.cv-deel:last-of-type{border-bottom:1px solid var(--line)}
+.cv-deel>summary{cursor:pointer;padding:.55em 0;font-size:1.12em;font-weight:600;color:var(--accent)}
+.cv-boek{margin:0 0 .3em .9em}
+.cv-boek>summary{cursor:pointer;padding:.3em 0}
+.cv-deel summary .n{color:var(--mute);font-weight:400;font-size:.85em;margin-left:.4em}
+.conc .cv-verzen{margin:.3em 0 .8em}
+.conc .cv-verzen li a.ref{color:var(--accent);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.85em;
+ font-weight:700;text-decoration:none;white-space:nowrap;margin-right:.4em}
+.conc .cv-verzen li a.ref:hover{text-decoration:underline}
+.cv-verzen .gr b{color:var(--accent);font-weight:700}
+.cv-rahlfs{font-size:.9em;line-height:1.6;margin:.3em 0 .8em .9em}
+.studies{margin:2.4em 0 0;border-top:1px solid var(--line)}
+.studies>summary{cursor:pointer;padding:.6em 0;color:var(--accent);font-weight:600}
+.cv-bron{margin:1.6em 0 0;font-size:.85em;color:var(--mute)}
+.cv-bron summary{cursor:pointer;color:var(--accent)}
+.cv-bron p{margin:.5em 0}
+
 html{--mute:#6b645a}
 html[data-theme=dark]{color-scheme:dark;--ink:#f7f4ee;--paper:#0c0c0c;--accent:#ff8b78;--note:#ece7dd;
  --note-rgb:236,231,221;--accent-rgb:255,139,120;--line:#4a4642;--mute:#c9c3b8;--kaart:#1d1c1b;--uit:#121211;--uittekst:#8a857c;--zacht:#b3ada2}
@@ -188,13 +228,20 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <p class="terug"><a href="../index.html"><span class="l-nl" lang="nl">Bijbelse gezangen</span><span class="l-en" lang="en">Home</span></a> · <a href="../lezer/index.html"><span class="l-nl" lang="nl">Griekse lezer</span><span class="l-en" lang="en">Greek reader</span></a></p>
 <div class="taal" role="group" aria-label="Taal / Language"><button type="button" data-t="nl" lang="nl">NL</button><button type="button" data-t="en" lang="en">EN</button></div>
 <h1><span class="l-nl" lang="nl">Concordantie</span><span class="l-en" lang="en">Concordance</span></h1>
-<p class="uitleg"><span class="l-nl" lang="nl">Woordstudies: alle vindplaatsen van een Grieks woord, met de Griekse verstekst en de Engelse tekst van Brenton (Septuaginta) of de KJV (Nieuwe Testament).</span><span class="l-en" lang="en">Word studies: every occurrence of a Greek word, with the Greek text of the verse and the English text of Brenton (Septuagint) or the KJV (New Testament).</span></p>
-<p class="uitleg klein"><span class="l-nl" lang="nl">Gezocht op lemma in de gelemmatiseerde Septuaginta (Rahlfs 1935, met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo) en het Nieuwe Testament (Nestle 1904), gecontroleerd met een zoektocht op woordvorm in die teksten, in de Griekse tekst van Brenton en in het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).</span><span class="l-en" lang="en">Searched by lemma in the lemmatised Septuagint (Rahlfs 1935, with all deuterocanonical books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon) and the New Testament (Nestle 1904), checked by a search on word forms in those texts, in Brenton's Greek text and in the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).</span></p>
+<p class="uitleg"><span class="l-nl" lang="nl">Alle 723.411 woorden van de Griekse Bijbel onder 15.499 woordenboekvormen, met elke vindplaats, op volgorde van de Bijbelboeken.</span><span class="l-en" lang="en">All 723,411 words of the Greek Bible under 15,499 dictionary forms, with every occurrence, in the order of the books of the Bible.</span></p>
+<div id="cv">
+<form class="cv-zoek" role="search"><input id="cvq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="λόγος, logos, word…" aria-label="Zoek een woord / Search a word"></form>
+<div id="cv-uit"><p class="cv-info"><span class="l-nl" lang="nl">De concordantie wordt geladen…</span><span class="l-en" lang="en">Loading the concordance…</span></p></div>
+</div>
+<script src="concordantie.js" defer></script>
+<details class="cv-bron"><summary><span class="l-nl" lang="nl">Bronnen en werkwijze</span><span class="l-en" lang="en">Sources and method</span></summary><p class="l-nl" lang="nl">Tekst: Septuaginta in de Griekse uitgave van Brenton (Londen, 1851; publiek domein), met alle deuterocanonieke boeken, 3 en 4 Makkabeeën, het Gebed van Manasses en Psalm 151; Nieuwe Testament: Nestle 1904 (CC0); Enoch: de Griekse delen (hoofdstuk 1–32, 89 en 97–107; Online Critical Pseudepigrapha, CC BY 4.0).</p><p class="l-en" lang="en">Text: the Septuagint in Brenton's Greek edition (London, 1851; public domain), with all deuterocanonical books, 3 and 4 Maccabees, the Prayer of Manasses and Psalm 151; New Testament: Nestle 1904 (CC0); Enoch: the Greek portions (chapters 1–32, 89 and 97–107; Online Critical Pseudepigrapha, CC BY 4.0).</p><p class="l-nl" lang="nl">Engels: Brenton (Septuaginta), King James Version (Nieuwe Testament). Van 3 en 4 Makkabeeën is er geen Engelse tekst; bij Enoch is het Engels een voorlopige AI-vertaling uit het Grieks.</p><p class="l-en" lang="en">English: Brenton (Septuagint), King James Version (New Testament). There is no English text for 3 and 4 Maccabees; the English of Enoch is a provisional AI translation from the Greek.</p><p class="l-nl" lang="nl">Lemma's (woordenboekvormen): Septuaginta naar het Open Scriptures Septuagint Project (CC BY 4.0), dat de lemma's van CCAT bij de tekst van Rahlfs (1935) heeft verbeterd; Nieuwe Testament: Nestle 1904 (biblicalhumanities.org); woorden die daar niet in staan: de klassieke woordenlijst van het Classical Language Toolkit (MIT). Een woord zonder gevonden lemma staat onder zijn eigen vorm, bij "Zonder lemma". De lemma's zijn met de computer aan de tekst gekoppeld en niet per plaats nagelezen.</p><p class="l-en" lang="en">Lemmas (dictionary forms): Septuagint after the Open Scriptures Septuagint Project (CC BY 4.0), which corrected the CCAT lemmas of Rahlfs' text (1935); New Testament: Nestle 1904 (biblicalhumanities.org); words not found there: the classical word list of the Classical Language Toolkit (MIT). A word for which no lemma was found is listed under its own form, under "No lemma". The lemmas were linked to the text by computer and have not been proofread place by place.</p><p class="l-nl" lang="nl">"Alleen in de tekst van Rahlfs": plaatsen waar Rahlfs dit woord heeft en Brenton niet, met de versnummers van Rahlfs. Die tekst mag hier niet worden getoond.</p><p class="l-en" lang="en">"Only in Rahlfs' text": places where Rahlfs has this word and Brenton does not, with Rahlfs' verse numbers. That text may not be shown here.</p><p class="l-nl" lang="nl">Korte Engelse omschrijvingen: Dodson (publiek domein) en Logeion/Perseus.</p><p class="l-en" lang="en">Short English definitions: Dodson (public domain) and Logeion/Perseus.</p></details>
+<details class="studies" id="woordstudies"><summary><span class="l-nl" lang="nl">Woordstudies</span><span class="l-en" lang="en">Word studies</span> (71)</summary>
+<p class="uitleg"><span class="l-nl" lang="nl">Uitgewerkte pagina's van een kleiner aantal woorden, ingedeeld in groepen, met mogelijke vertalingen en lexicontekst.</span><span class="l-en" lang="en">Worked-out pages for a smaller number of words, arranged in groups, with possible translations and lexicon text.</span></p>
 <h2><span class="l-nl" lang="nl">Per bijbelgedeelte</span><span class="l-en" lang="en">By passage</span></h2>
 <ul class="woorden">
 <li><a href="jakobos-4-1-2.html">Jakobos 4:1–2</a><span class="info"><span class="l-nl" lang="nl">alle lemma’s, met de verwante woorden</span><span class="l-en" lang="en">all lemmas, with the related words</span></span></li>
 </ul>
-<h2><span class="l-nl" lang="nl">Alle woorden</span><span class="l-en" lang="en">All words</span></h2>
+<h2><span class="l-nl" lang="nl">Alle woordstudies</span><span class="l-en" lang="en">All word studies</span></h2>
 <ul class="woorden">
 <li><a href="aiteo.html">αἰτέω</a><span class="info"><span class="l-nl" lang="nl">werkwoord (actief en medium) · LXX 74 · deutero 13 · NT 70 · Jakobos 4: vers 2</span><span class="l-en" lang="en">verb (active and middle) · LXX 74 · deutero 13 · NT 70 · Jakobos 4: verse 2</span></span></li>
 <li><a href="aitema.html">αἴτημα</a><span class="info"><span class="l-nl" lang="nl">zelfstandig naamwoord · LXX 14 · deutero 1 · NT 3</span><span class="l-en" lang="en">noun · LXX 14 · deutero 1 · NT 3</span></span></li>
@@ -267,7 +314,7 @@ html[data-thema=licht] .seg [data-m=licht],html[data-thema=donker] .seg [data-m=
 <li><a href="fonos.html">φόνος</a><span class="info"><span class="l-nl" lang="nl">zelfstandig naamwoord · LXX 17 · deutero 7 · NT 9 · 1 Henoch 1 · alleen Brenton 1</span><span class="l-en" lang="en">noun · LXX 17 · deutero 7 · NT 9 · 1 Enoch 1 · Brenton only 1</span></span></li>
 <li><a href="chalkeos.html">χάλκεος</a><span class="info"><span class="l-nl" lang="nl">bijvoeglijk naamwoord (ook χαλκοῦς, χάλκειος) · LXX 118 · deutero 10 · NT 1 · psalm 17: vers 35 (Rahlfs)</span><span class="l-en" lang="en">adjective (also χαλκοῦς, χάλκειος) · LXX 118 · deutero 10 · NT 1 · Psalm 17: verse 35 (Rahlfs)</span></span></li>
 <li><a href="cholaino.html">χωλαίνω</a><span class="info"><span class="l-nl" lang="nl">werkwoord · LXX 3 · psalm 17: vers 46 (Rahlfs)</span><span class="l-en" lang="en">verb · LXX 3 · Psalm 17: verse 46 (Rahlfs)</span></span></li>
-</ul>
+</ul></details>
 <footer class="site-foot"><p>© 2026 Marco Hernandez Roosken — tekst vrij beschikbaar voor niet-commercieel gebruik onder <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.nl" rel="license">CC BY-NC 4.0</a>, met naamsvermelding.</p><p><a href="https://github.com/marcohernandezroosken/bijbelgezang/issues">Feedback of vragen</a></p><p class="thema"><span class="seg" role="group" aria-label="Weergave"><button type="button" data-m="licht" title="Licht" aria-label="Licht"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button><button type="button" data-m="donker" title="Donker" aria-label="Donker"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="vol" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><button type="button" data-m="auto" title="Automatisch: donker van zonsondergang tot zonsopkomst" aria-label="Automatisch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="vol" d="M12 4a8 8 0 0 1 0 16z"/></svg></button></span></p><script>(function(){if(window.__bgThemaKnop)return;window.__bgThemaKnop=1;document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".thema [data-m]");if(!b||!window.bgThema)return;window.bgThema.zet(b.getAttribute("data-m"));});})();</script></footer>
 </div>
 <script>(function(){var bs=document.querySelectorAll('.taal button');

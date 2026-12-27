@@ -302,8 +302,10 @@ def concordantie():
     return lem, vorm
 
 
-def lees(path):
-    """bronnen/grieks|engels/<deel>/<slug>.txt -> (titel, {hoofdstuk: [(vers, tekst, lemma's, nieuwe alinea)]})"""
+def lees(path, lemmas=None):
+    """bronnen/grieks|engels/<deel>/<slug>.txt -> (titel, {hoofdstuk: [(vers, tekst, lemma's, nieuwe alinea)]})
+    lemmas = bronnen/grieks/lemma/<slug>.txt (één regel per versregel) in plaats van de lemma's in het bestand zelf."""
+    extra = iter(open(lemmas, encoding='utf-8').read().splitlines()) if lemmas else None
     lines = open(path, encoding='utf-8').read().splitlines()
     titel = lines[0][2:] if lines and lines[0].startswith('# ') else ''
     chs = {}
@@ -315,6 +317,11 @@ def lees(path):
         p = line.split('\t')
         c, v = p[0].split(':', 1)
         lm = p[2].split() if len(p) > 2 else None
+        if extra:
+            ref, lm = next(extra).split('\t')
+            lm = lm.split()
+            if ref != p[0] or len(lm) != len(p[1].split()):
+                raise SystemExit(f'{lemmas} past niet bij {path} ({p[0]}): draai tools/concordantie_lemmas.py opnieuw')
         rij = chs.setdefault(c, [])
         eerder = next((k for k, x in enumerate(rij) if x[0] == v), None)
         if eerder is not None:
