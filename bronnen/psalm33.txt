@@ -1,4 +1,4 @@
-# controle: 956226b5f8fad82e
+# controle: 5221dd7cd1b68f8d
 # GEGENEREERD uit tekst/psalmen/psalm033.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm033.md, niet dit bestand
 label:         Psalm
 chapter:       33 (34)
@@ -31,7 +31,7 @@ transpose:     G
    en zal |hen |ver|los|sen.
 
 9. Proef en zie dat de Heer lief|da|dig =is;
-   gelukzalig is de Man |die |op |Hem |hoopt.
+   gelukzalig is de |Man |die |op |Hem =hoopt.
 
 10. Vrees de Heer, al Zijn |hei|li=gen!
    Want wie Hem vrezen, |heb|ben |geen |ge=brek.
@@ -56,7 +56,7 @@ transpose:     G
    en Zijn oren |tot |hun |ge|bed.
 
 17. Maar het aangezicht van de Heer is tegen degenen, die |kwaad |doen,
-   om hun gedachtenis van het land |uit |te |roei|en.
+   om hun gedachtenis van het |land |uit |te |roei=en.
 
 18. De rechtvaardigen riepen uit, en de Heer luisterde naar |hen,
    en verloste hen uit al |hun |ver|druk|kin=gen.
@@ -65,7 +65,7 @@ transpose:     G
    en Hij zal de nederigen |van |geest |red|den.
 
 20. Vele zijn de verdrukkingen van de recht|vaar|di=gen,
-   maar uit die allen zal de Heer |hen |ver|los|sen.
+   maar uit die allen zal de |Heer |hen |ver|los=sen.
 
 21. Hij bewaakt al hun |been|de=ren;
    niet één daarvan zal ge|bro|ken |wor|den.
