@@ -1,4 +1,4 @@
-# controle: 12e55357e748216b
+# controle: 61e06c45cc3941c9
 # GEGENEREERD uit tekst/psalmen/psalm002.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm002.md, niet dit bestand
 label:         Psalm
 chapter:       2
@@ -45,7 +45,7 @@ transpose:     G
 
 12. Grijp de tucht aan, zodat de |Heer |niet |toor|nig =wordt,
    en u allen vergaan van de rechtvaardige weg, † wanneer Zijn woede weldra |ont|brandt.
-   Gelukza|lig |zijn |al|len,
+   Geluk|za|lig =zijn |al|len,
    die hun vertrouwen op Hem ge|steld |heb|ben!
 
 Op. 5:13 Aan Hem die op de troon zit en |aan |het |Lam
