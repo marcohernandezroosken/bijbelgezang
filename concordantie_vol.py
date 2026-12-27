@@ -7,6 +7,8 @@ build() (aangeroepen door concordantie.py) schrijft
   data/index.json    boeken, lemma's, omschrijvingen en per boek de lemmanummers van elk woord (base 36; vers per regel)
   data/vormen.json   woordvorm zonder accenten -> lemmanummers (voor zoeken op een verbogen vorm)
   data/<slug>.json   per boek de verzen [c:v, Grieks, Engels], pas opgehaald als een boek wordt opengeklapt
+  ../parse/<slug>.json  idem met de parse van elk woord (bronnen/grieks/parse/, tools/parse_bron.py) voor het venstertje in de lezer
+  ../parse/_oms.json    {lemma: korte omschrijving}, voor hetzelfde venstertje
   ../lemma/<slug>.json  per boek {hoofdstuk: {vers: lemma's}}, voor de links vanuit de lezer (tools/lezer.js)
   concordantie.js    bron: tools/concordantie.js
 en geeft de HTML van het zoekgedeelte terug, met (nr, vormen, kaal) om een woord bij zijn lemma te zoeken (concordantie_gids.py). Het n-de lemma van een vers hoort bij het n-de woord van de Griekse tekst.
@@ -109,7 +111,9 @@ def build(out_dir, studies):
     data = os.path.join(out_dir, 'data')
     ldir = os.path.join(out_dir, 'lemma')
     os.makedirs(data, exist_ok=True)
+    pdir = os.path.join(out_dir, 'parse')
     os.makedirs(ldir, exist_ok=True)
+    os.makedirs(pdir, exist_ok=True)
     boeken, tel, vormen = [], collections.Counter(), collections.defaultdict(collections.Counter)
     deel = -1
     for d, lijst in (('lxx', lezer.LXX), ('nt', lezer.NT)):
@@ -140,6 +144,9 @@ def build(out_dir, studies):
                             tel[x] += 1
                             vormen[kaal(w)][x] += 1
             schrijf(os.path.join(ldir, slug + '.json'), js(per_h))
+            fp = os.path.join(GR, 'parse', slug + '.txt')        # tools/parse_bron.py; zelfde regels en woorden als de lemma's
+            schrijf(os.path.join(pdir, slug + '.json'),
+                    js({c: {v: ' '.join(lm) for v, _, lm, _ in rij} for c, rij in lezer.lees(f, fp)[1].items()}))
             boeken.append((slug, naam, etitel, deel, verzen, lem, len(chs)))
     assert deel == len(DELEN) - 1, 'niet elk deel van de Bijbel is gevonden'
     # plaatsen die alleen in de tekst van Rahlfs staan
@@ -167,6 +174,7 @@ def build(out_dir, studies):
                 oms[lm] = html.unescape(d)
             if al:
                 ook[nr[lm]] = al
+    schrijf(os.path.join(pdir, '_oms.json'), js(oms))
     # woordstudies: ook als het lemma daar iets anders gespeld is
     studie = {}
     for lm, slug in studies.items():

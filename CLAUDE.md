@@ -363,6 +363,13 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   "Griekse woorden linken naar de concordantie" in de instellingen (`bg_vb_cw`, standaard uit) wordt elk Grieks woord (LXX, NT, Enoch) een
   link naar zijn lemma in de volledige concordantie (Marco 27 dec.: ook de woorden met een woordstudie; die is daar gelinkt). De links
   zet lezer.js (`links`) met docs/concordantie/lemma/<slug>.json, niet in de HTML (scheelt ruim 100 MB); ook op de dagpagina's.
+- **Parse** (Marco 27 dec.: "werkwoordsvorm, persoon, tense, etc., mouse hover/clickable pop-up"): elk Grieks woord in de Bijbel (LXX, NT, Enoch, ook
+  de dagpagina's) toont bij aanwijzen of aantikken een venstertje met lemma, korte omschrijving (Engels), woordsoort en vorm, en een link naar de
+  concordantie; schakelaar in de instellingen (`bg_vb_parse`, standaard aan). Staan ook de links (`bg_vb_cw`) aan: muisklik volgt de link, aantikken
+  geeft het venstertje. Codes: `bronnen/grieks/parse/<slug>.txt` (regel voor regel gelijk aan de lemma-bestanden), gemaakt met
+  `tools/parse_bron.py <bronnenmap>` (docstring: codes, bronnen, werkwijze); concordantie_vol.py zet ze in docs/concordantie/parse/, `uitleg` in lezer.js
+  maakt er tekst van. NT: Nestle 1904 (CC0). LXX: OpenScriptorium/lxx-morph (CC BY 4.0, deels met AI bepaald, tekst van Rahlfs), op Brentons tekst
+  overgezet; NIET de codes van CCAT (mogen niet vrij worden verspreid). Verandert een Griekse tekst: eerst concordantie_lemmas.py, dan parse_bron.py.
 - Boeknamen die persoonsnamen zijn: Griekse transliteratie (`NAAM` in lezer.py: Joudith, Tobit, Job, Esajas, ...).
 
 ## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026)

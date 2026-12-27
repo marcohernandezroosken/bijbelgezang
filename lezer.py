@@ -19,6 +19,7 @@ met de tijden per vers, gemaakt met tools/lezer_audio.py), dan die; anders de st
 Links naar de concordantie (Marco 27 dec. 2026): met de schakelaar in de instellingen (bg_vb_cw) maakt lezer.js van elk Grieks
 woord een link naar zijn lemma in de volledige concordantie (docs/concordantie/lemma/<slug>.json, zie concordantie_vol.py).
 De links staan niet in de HTML: dat zou de site ruim 100 MB groter maken.
+Parse (Marco 27 dec. 2026): op dezelfde manier een venstertje per Grieks woord (bg_vb_parse; docs/concordantie/parse/<slug>.json).
 """
 import glob
 import html
@@ -77,14 +78,19 @@ EN_LXX = {'3-makkabeeen': '3 Maccabees', '4-makkabeeen': '4 Maccabees'}     # Br
 KOL = {'g': 'el', 'e': 'en', 'n': 'nl'}
 
 BRON = {'lxx': 'Grieks van de Septuaginta-uitgave van Brenton (Londen, 1851; publiek domein).',
-        'nt': 'Nestle 1904 (biblicalhumanities.org, CC0).',
+        'nt': 'Nestle 1904, met parse (biblicalhumanities.org, CC0).',
         'overig': 'Grieks van 1 Enoch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
                   'Chester Beatty–Michigan); versgrenzen en tekens bewerkt.'}
 BRON_EN = {'lxx': 'Greek and English: Brenton’s edition of the Septuagint (London, 1851; public domain).',
-           'nt': 'Greek: Nestle 1904 (biblicalhumanities.org, CC0). English: King James Version (public domain).',
+           'nt': 'Greek: Nestle 1904, with parsing (biblicalhumanities.org, CC0). English: King James Version (public domain).',
            'overig': 'Greek of 1 Enoch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
                      'Chester Beatty–Michigan); verse divisions and signs adapted. English: AI translation from the Greek '
                      '(provisional); 97:1–5 after R. H. Charles (1917, from the Ethiopic; public domain).'}
+# parse (tools/parse_bron.py), alleen bij Septuaginta en Enoch; CC BY 4.0 vraagt naam, licentie en vermelding van de bewerking
+PARSE_NL = ('Parse: LXX-morfologie van Seth Kushniryk (github.com/OpenScriptorium/lxx-morph, CC BY 4.0; tekst van Rahlfs, deels met AI '
+            'bepaald), met de computer op deze tekst overgezet en niet per plaats nagelezen.')
+PARSE_EN = ('Parsing: LXX morphology data by Seth Kushniryk (github.com/OpenScriptorium/lxx-morph, CC BY 4.0; Rahlfs’ text, partly determined '
+            'with AI), transferred to this text by computer and not proofread place by place.')
 EN_BRON = {'lxx': 'Engels: Brentons vertaling (1851; publiek domein).',
            'nt': 'Engels: King James Version (publiek domein).',
            'overig': 'Engels: AI-vertaling uit het Grieks (voorlopig); 97:1–5 naar R. H. Charles (1917, uit het Ethiopisch; '
@@ -113,6 +119,22 @@ CSS = """
 /* links naar de volledige concordantie, gezet door lezer.js; bijna elk woord, dus een rustige stippellijn (Marco 27 dec.) */
 .lz a.cw{color:inherit;text-decoration:underline dotted var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
 .lz a.cw:hover{color:var(--accent);background:rgba(var(--accent-rgb),.12)}
+/* parse van een Grieks woord (Marco 27 dec.), venstertje van lezer.js */
+.lz .gw[data-p]{cursor:pointer;border-radius:3px;-webkit-tap-highlight-color:transparent}
+.lz .gw[data-p]:hover,.lz .gw.aan{background:rgba(var(--accent-rgb),.14)}
+.gwpop{position:absolute;z-index:20;box-sizing:border-box;width:max-content;max-width:min(21em,calc(100vw - 16px));padding:.7em 1em .75em;
+ background:var(--paper);color:var(--ink);border:1px solid rgba(var(--accent-rgb),.35);border-radius:.7em;
+ box-shadow:0 8px 24px -10px rgba(0,0,0,.5);font-size:.95rem;line-height:1.45;text-align:left}
+.gwpop[hidden]{display:none}
+.gwpop p{margin:0 0 .35em}
+.gwpop .w{font-size:1.25em;padding-right:1.4em}
+.gwpop .l b{color:var(--accent);font-weight:600}
+.gwpop .om,.gwpop .meer{color:var(--mute);font-size:.9em}
+.gwpop .p b{font-weight:600}
+.gwpop .c{margin:.5em 0 0;font-size:.9em}
+.gwpop .c a{color:var(--accent)}
+.gwpop .x{position:absolute;top:.2em;right:.25em;width:1.9em;height:1.9em;border:0;background:none;color:var(--mute);font:inherit;
+ font-size:1.1em;cursor:pointer}
 .lz .uitleg{color:var(--mute);text-align:center;font-size:.85em;margin:-.4em 0 1.4em}
 .lz .bron{color:var(--mute);font-size:.8em;text-align:center;margin-top:2em}
 .lz .bron span{display:block}
@@ -263,6 +285,7 @@ BAR = f"""<div class="lzbar" id="lzbar">
 <button type="button" class="lzbtn swap" id="lzSwap" title="Volgorde omwisselen" data-i-title="swap">⇄</button><select id="lzT2" aria-label="Taal van de parallelle tekst" data-i-aria="partlang"></select></div>
 <div class="lzg"><details class="instel"><summary aria-label="Instellingen" title="Instellingen" data-i-title="settings" data-i-aria="settings">{GEAR}</summary><div class="instel-in">
 <label class="chk"><input type="checkbox" id="lzCw"> <span data-i="cw">Griekse woorden linken naar de concordantie</span></label>
+<label class="chk"><input type="checkbox" id="lzParse"> <span data-i="parse">Parse tonen bij Griekse woorden (aanwijzen of aantikken)</span></label>
 </div></details></div>
 </div>"""
 
@@ -291,7 +314,7 @@ def lees(path, lemmas=None):
             ref, lm = next(extra).split('\t')
             lm = lm.split()
             if ref != p[0] or len(lm) != len(p[1].split()):
-                raise SystemExit(f'{lemmas} past niet bij {path} ({p[0]}): draai tools/concordantie_lemmas.py opnieuw')
+                raise SystemExit(f'{lemmas} past niet bij {path} ({p[0]}): draai tools/concordantie_lemmas.py (en parse_bron.py) opnieuw')
         rij = chs.setdefault(c, [])
         eerder = next((k for k, x in enumerate(rij) if x[0] == v), None)
         if eerder is not None:
@@ -508,6 +531,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             naar = f'<p class="naar"><a href="{root}en/psalms/psalm{c}.html">Sing along</a></p>'
         bd = 'overig' if slug == 'enoch' else deel       # Enoch: eigen bron (OCP), geen Brenton
         bron = (f'<p class="bron"><span data-en="{html.escape(BRON_EN[bd])}">{BRON[bd]} {EN_BRON[bd]}</span>'
+                + (f'<span data-en="{html.escape(PARSE_EN)}">{PARSE_NL}</span>' if deel == 'lxx' else '')
                 + ((f'<span data-en="{html.escape(AI_BRON_EN)}">{AI_BRON}</span>' if slug in AI_BOEKEN else
                     f'<span data-en="{html.escape(NL_BRON_EN)}">{NL_BRON}</span>') if nlh else '')
                 + (f'<span data-en="Read aloud: {html.escape(" · ".join(stem[k] for k in KOL if k in au.split()))}">'
@@ -556,8 +580,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     nav_site = (f'<a href="{root}index.html">Psalmboek</a><a href="index.html" class="on" aria-current="page">Bijbel</a>'
                 if nl_site else
                 f'<a href="{root}en/index.html">Psalter</a><a href="index.html" class="on" aria-current="page">Bible</a>')
-    bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} Enoch: {BRON["overig"]} {NL_BRON}'
-                 if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enoch: {BRON_EN["overig"]} {NL_BRON_EN}')
+    bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} Enoch: {BRON["overig"]} {PARSE_NL} {NL_BRON}'
+                 if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enoch: {BRON_EN["overig"]} {PARSE_EN} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}</p>
