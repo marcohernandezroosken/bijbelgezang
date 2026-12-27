@@ -246,7 +246,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   via `site_footer()` en de `<head>`): keuze onderaan elke pagina als drie symbolen: zon (licht), maan (donker),
   halve cirkel (automatisch); geen knop bovenaan (Marco 8 dec.) (`bg_thema`, standaard auto). Automatisch = donker van zonsondergang
   tot zonsopkomst (Marco 27 dec.; was een uur eerder), berekend voor Utrecht (buiten tijdzone Amsterdam/Brussel ruwe schatting uit de tijdzone; geen
-  locatievraag), elke minuut opnieuw. `<html data-theme=dark|light>` = wat er getoond wordt; donkere kleuren via de
+  locatievraag), elke minuut opnieuw. Palet sinds 27 dec. (keuze Marco): zwart met helder rood. `<html data-theme=dark|light>` = wat er getoond wordt; donkere kleuren via de
   CSS-variabelen (`--note-rgb`/`--accent-rgb` voor de rgba's; nieuwe kleuren dus altijd als variabele). De OSMD-notenbalk
   krijgt in donker `--note` via CSS op `[fill="#49494b"]` (stokken zijn bewust transparant).
 - **Voorkeuren in `localStorage`**: `bg_tempo` (1–7) en `bg_pitch` (verschuiving −4..+4, standaard −2 voor nieuwe bezoekers (Marco 7 dec.),
