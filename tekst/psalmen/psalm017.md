@@ -75,7 +75,7 @@ transpose: G
     ja, naar de reinheid van Mijn handen vergold Hij Mij,
 
 [22] want Ik heb de wegen van de Heer bewaakt,
-    en Ik ben niet oneerbiedig afgeweken van Mijn God;
+    en Ik ben niet goddeloos afgeweken van Mijn God;
 
 [23] want al Zijn oordelen zijn voor Mij,
     en Zijn inzettingen heb Ik niet ver van Mij verwijderd.

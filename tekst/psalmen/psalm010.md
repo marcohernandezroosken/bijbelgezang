@@ -19,7 +19,7 @@ transpose: G
     Zijn ogen kijken aandachtig naar de povere;
     Zijn oogleden onderzoeken de zonen van de mensen.
 
-[5] De Heer onderzoekt de rechtvaardige en de oneerbiedige,
+[5] De Heer onderzoekt de rechtvaardige en de goddeloze,
     en wie onrechtvaardigheid liefheeft, haat zijn eigen ziel.
 
 [6] Hij zal het strikken laten regenen op de zondaars;

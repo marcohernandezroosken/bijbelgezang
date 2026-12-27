@@ -36,7 +36,7 @@ transpose: G
     met hun tong hebben zij bedrogen.
 
 [11] Oordeel hen, o God! † Laat hen vallen vanwege hun eigen raadslagen;
-    verdrijf hen, naar de menigte van hun oneerbiedigheden, † omdat zij U verbitterd hebben.
+    verdrijf hen, naar de menigte van hun goddeloosheden, † omdat zij U verbitterd hebben.
 
 [12] En laat allen die op U hopen vrolijk zijn;
     tot in eeuwigheid zullen zij zich verheugen,

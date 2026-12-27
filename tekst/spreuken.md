@@ -17,5 +17,5 @@
 
 [7] Het begin van de wijsheid is de vreze van God,
     en verstand is goed voor die haar betrachten,
-en eerbied voor God is het begin van onderscheiding;
-    maar de oneerbiedigen verachten wijsheid en tucht.
+en godsvrucht jegens God is het begin van onderscheiding;
+    maar de goddelozen verachten wijsheid en tucht.

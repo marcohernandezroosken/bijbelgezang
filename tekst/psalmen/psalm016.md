@@ -32,7 +32,7 @@ transpose: G
 [8] Bewaak Mij als de pupil van het oog;
     verschuil Mij in de schuilplaats van Uw vleugels,
 
-[9] voor het aangezicht van de oneerbiedigen † die Mij ellende aandoen;
+[9] voor het aangezicht van de goddelozen † die Mij ellende aandoen;
     Mijn vijanden hebben Mijn ziel omvat.
 
 [10] Zij hebben zich omsloten in vet;
@@ -45,7 +45,7 @@ transpose: G
     als een welp die leeft in verborgen plaatsen.
 
 [13] Sta op, o Heer: † wees hen voor en werp hen neer!
-    Verlos Mijn ziel van de oneerbiedige: † Uw Zwaard van de vijand van Uw hand.
+    Verlos Mijn ziel van de goddeloze: † Uw Zwaard van de vijand van Uw hand.
 
 [14] O Heer, vernietig hen van het land;
     verstrooi hen in hun leven!

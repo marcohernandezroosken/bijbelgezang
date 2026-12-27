@@ -18,7 +18,7 @@ transpose: G
 [5] omdat U Mijn oordeel en rechtzaak beslechtte;
     U zat op de troon, o U die rechtvaardig oordeelt.
 
-[6] U bestrafte de natiën en de oneerbiedige verging;
+[6] U bestrafte de natiën en de goddeloze verging;
     hun naam is uitgewist tot in eeuwigheid, † ja, tot in de eeuwigheid van de eeuwigheid.
 
 [7] De zwaarden van de vijanden hebben ten einde toe gefaald,
@@ -71,7 +71,7 @@ transpose: G
 [22] Waarom, o Heer, heeft U Zich ver teruggetrokken;
     kijkt U weg van ons op de geschikte tijd, in verdrukking?
 
-[23] Terwijl de oneerbiedige hoogmoedig leeft, ontbrandt de arme;
+[23] Terwijl de goddeloze hoogmoedig leeft, ontbrandt de arme;
     zij worden gevangen in de raadslagen die zij bedacht hebben.
 
 [24] Want de zondaar roemt in de begeertes van zijn ziel,
@@ -106,7 +106,7 @@ transpose: G
 [33] Sta op, o Heer God, laat Uw hand opgeheven worden;
     vergeet de poveren niet!
 
-[34] Waarom heeft de oneerbiedige God getergd?
+[34] Waarom heeft de goddeloze God getergd?
     Omdat hij in zijn hart gezegd heeft: † “Hij zal niet wreken.”
 
 [35] U ziet het, want U aanschouwt zwoegen en woede,

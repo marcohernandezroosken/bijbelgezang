@@ -141,8 +141,9 @@ tenzij in § 5 anders staat.
 | ἄμωμος | onbevlekt | niet *vlekkeloos* | Ps 14:2; 17:24, 31, 33; 18:8, 14; 118:1 |
 | ἀμίαντος | onbevlekt | (zelfde Nederlands woord als ἄμωμος) | Jak 1:27 |
 | ἄρχων | overste | niet *heerser* | Ps 2:2; 104:20–22; 118:23 |
-| ἀσεβής / ἀσεβέω | oneerbiedig(e) | niet *ontzagloos* | Ps 1:1, 4; 9:23; 10:5; 17:22; Spr 1:7 |
-| εὐσέβεια | eerbied | niet *ontzag* | Spr 1:7 |
+| ἀσεβής / ἀσεβέω | goddeloos, goddeloze(n) / goddeloos zijn | niet *oneerbiedig*, *ontzagloos* (Marco 27 dec.) | Ps 1:1, 4, 5, 6; 9:6, 23, 34; 10:5; 16:9, 13; 17:22; Spr 1:7 |
+| ἀσέβεια | goddeloosheid | niet *oneerbiedigheid* (Marco 27 dec.) | Ps 5:11 |
+| εὐσέβεια / εὐσεβής | godsvrucht / godsvruchtig(e) | niet *eerbied*, *ontzag* (Marco 27 dec.) | Spr 1:7 |
 | γενεά | generatie; ἐν γενεᾷ δικαίᾳ = de rechtvaardige generatie | niet *geslacht* | Ps 9:27; 11:8; 13:5; 94:10; 104:8; Lk 1:48, 50 |
 | γῆ | land (ook “heel het land”, “de einden van het land”) | niet *aarde* | Ps 1:4; 2:2, 8; 7:6; 8:2; 16:14; 18:5; 24:13; 33:17; 97:3–9; 104:7; Fil 2:10; Mt 6:10 |
 | πέρατα (τῆς γῆς) | einden (van het land) | niet *hoeken* | Ps 2:8; 94:4 |
@@ -229,7 +230,7 @@ Namen (§ 2), de Hebreeuwse letters in Psalm 118 (Aleph … Tau), Diapsalma, All
 Loskoper, en deze bewuste vormen:
 
 barensnoden, behagens, bijwonerschappen, bovenwezenlijk, daimonen, daimonisch, gebrokenen,
-gestaltenis, hetgene, honingraad, inzichtvolle, kindertje, leeghandig, loskoping, oneerbiedigheden,
+gestaltenis, hetgene, honingraad, inzichtvolle, kindertje, leeghandig, loskoping, goddeloosheden,
 ontfermingen, persoons (aanzien des persoons), pottenbakkersvat, psalmzing, rechtvaardigheden,
 verbijsteringen, voortgeblazen, waterbeken, wetteloosheden, poveren.
 

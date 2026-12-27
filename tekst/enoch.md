@@ -10,7 +10,7 @@
 [6] En hoge bergen zullen beven en vallen en uiteenvallen, en hoge heuvels zullen vernederd worden, zodat bergen wegvloeien. En zij zullen smelten als was voor het aangezicht van vuur in een vlam.
 [7] En het land zal met een scheur openbarsten, en alles wat op het land is, zal vergaan, en er zal een oordeel zijn over allen.
 [8] En met de rechtvaardigen zal Hij vrede sluiten, en over de uitverkorenen zal bewaring en vrede zijn, en over hen zal genade komen. En zij zullen allen van God zijn. En Hij zal hun Zijn welwillendheid geven en allen zegenen, en Hij zal allen bijstaan en ons helpen. En aan hen zal licht verschijnen, en Hij zal vrede over hen brengen.
-[9] Want Hij komt met Zijn tienduizendtallen en met Zijn heiligen, om een oordeel te vellen over allen. En Hij zal alle oneerbiedigen te gronde richten en alle vlees terechtwijzen vanwege al hun werken van oneerbiedigheid waarmee zij oneerbiedig zijn geweest, en vanwege de harde woorden die zij gesproken hebben, en vanwege alles wat oneerbiedige zondaars tegen Hem gesproken hebben.
+[9] Want Hij komt met Zijn tienduizendtallen en met Zijn heiligen, om een oordeel te vellen over allen. En Hij zal alle goddelozen te gronde richten en alle vlees terechtwijzen vanwege al hun werken van goddeloosheid waarmee zij goddeloos zijn geweest, en vanwege de harde woorden die zij gesproken hebben, en vanwege alles wat goddeloze zondaars tegen Hem gesproken hebben.
 
 ## 2
 
@@ -29,8 +29,8 @@
 [3] Zie hoe ook de zee en de rivieren *hun werken* volbrengen en ze niet veranderen in afwijking van Zijn woorden.
 [4] Maar u allen hebben niet volgehouden en niet naar Zijn geboden gehandeld. U allen zijn afvallig geworden en hebben met uw onreine mond grote en harde woorden tegen Zijn majesteit gesproken. Omdat u allen met uw leugens tegen *Hem* hebben gesproken, hardvochtigen, is er geen vrede voor u allen.
 [5] Daarom zullen u allen uw dagen vervloeken, ⟦en de jaren⟧ van uw leven zullen vergaan, en de jaren van uw ondergang zullen talrijk worden onder een vloek voor alle eeuwen. Er zal voor u allen geen genade en vrede zijn.
-[6] Dan zullen uw namen voor alle rechtvaardigen tot een eeuwige vloek zijn. Allen die vervloeken, zullen bij u allen vervloeken, en alle zondaars en oneerbiedigen zullen bij u allen zweren. Alle ⟦zondelozen⟧ zullen zich verblijden. Voor hen zal er kwijtschelding van zonden zijn, alle genade, vrede en mildheid. Voor hen zal er redding en goed licht zijn, en zij zullen het land erven. Voor u allen die zondaars zijn, zal er geen redding zijn, maar op u allen komt ondergang, een vloek.
-[7] Voor de uitverkorenen zal er licht, gunst en vrede zijn, en zij zullen het land erven. Maar voor u allen, de oneerbiedigen, zal er een vloek zijn.
+[6] Dan zullen uw namen voor alle rechtvaardigen tot een eeuwige vloek zijn. Allen die vervloeken, zullen bij u allen vervloeken, en alle zondaars en goddelozen zullen bij u allen zweren. Alle ⟦zondelozen⟧ zullen zich verblijden. Voor hen zal er kwijtschelding van zonden zijn, alle genade, vrede en mildheid. Voor hen zal er redding en goed licht zijn, en zij zullen het land erven. Voor u allen die zondaars zijn, zal er geen redding zijn, maar op u allen komt ondergang, een vloek.
+[7] Voor de uitverkorenen zal er licht, gunst en vrede zijn, en zij zullen het land erven. Maar voor u allen, de goddelozen, zal er een vloek zijn.
 [8] Dan zal aan de uitverkorenen licht en gunst gegeven worden, en zij zullen het land erven. Dan zal aan alle uitverkorenen wijsheid gegeven worden en zij zullen allen leven. Zij zullen beslist niet meer zondigen, noch in strijd met de waarheid[^Letterlijk: *niet naar waarheid* (οὐ κατ᾽ ἀλήθειαν). Mogelijk een schrijffout voor οὐ κατὰ λήθην: *noch uit vergetelheid*.], noch uit hoogmoed. In de verlichte mens zal licht zijn, en in de verstandige mens inzicht. Zij zullen geen misstap begaan,
 [9] noch zondigen, alle dagen van hun leven. Zij zullen beslist niet sterven in toornige woede, maar het getal van de dagen van hun leven volmaken. Hun leven zal toenemen in vrede en de jaren van hun vreugde zullen talrijk worden in gejuich en eeuwige vrede, alle dagen van hun leven.
 
@@ -57,7 +57,7 @@
 ## 8
 
 [1] Azaël leerde de mensen zwaarden te maken, wapens, schilden en borstpantsers, onderricht van boodschappers. Hij wees hun de metalen en de bewerking ervan, armbanden, sieraden, oogschmink en het mooi maken van de oogleden, allerlei uitgelezen stenen en verfstoffen.
-[2] Er ontstond grote oneerbiedigheid. Zij bedreven ontucht, dwaalden af en gingen te gronde op al hun wegen.
+[2] Er ontstond grote goddeloosheid. Zij bedreven ontucht, dwaalden af en gingen te gronde op al hun wegen.
 [3] Semiazas leerde bezweringen en het snijden van wortels; Armaros het opheffen van bezweringen; Barakiël sterrenwichelarij; Chochiël het duiden van tekens; Sathiël het waarnemen van sterren; Seriël het neerhalen van de maan[^σεληναγωγία: de maan door toverij naar beneden halen. Zo alleen in het Akhmim-handschrift; elders vaak opgevat als *de loop* of *de tekens van de maan*.].
 [4] Terwijl de mensen dus te gronde gingen, steeg de schreeuw op naar de hemelen.
 
@@ -96,7 +96,7 @@
 [17] Nu zullen alle rechtvaardigen ontkomen. Zij zullen leven totdat zij duizenden hebben verwekt, en zij zullen alle dagen van hun jeugd en hun sabbatten in vrede volmaken.
 [18] Dan zal heel het land in rechtvaardigheid worden bewerkt. Er zal een boom op geplant worden en het zal vol zegen zijn.
 [19] Alle bomen van het land zullen juichen. Er zal geplant worden en zij zullen wijnstokken planten. De wijnstok die zij planten zal duizenden kruiken wijn opleveren; hij zal voortbrengen naar elke maat van het zaad. Aan olijven zal hij telkens tien bat opleveren.
-[20] En u, reinig het land van alle onreinheid, van alle onrechtvaardigheid, van alle zonde en oneerbiedigheid. Wis alle onreinheden uit die op het land gebeuren.
+[20] En u, reinig het land van alle onreinheid, van alle onrechtvaardigheid, van alle zonde en goddeloosheid. Wis alle onreinheden uit die op het land gebeuren.
 [21] Alle volken zullen Mij dienen, en allen zullen Mij zegenen en zich voor Mij neerbuigen.
 [22] Heel het land zal worden gereinigd van alle bezoedeling, van alle onreinheid, toorn en geseling. Ik zal die niet meer over hen zenden, in alle generaties van de eeuw.”
 
@@ -117,7 +117,7 @@
 ## 13
 
 [1] Enoch zei tegen Azaël: “Ga. Voor u zal er geen vrede zijn. Een groot oordeel is tegen u uitgegaan om u te binden.
-[2] Voor u zal er geen uitstel zijn en geen *verhoor van uw* verzoek, vanwege de onrechtvaardigheden die u hebt getoond en alle werken van oneerbiedigheid, onrechtvaardigheid en zonde die u de mensen hebt aangewezen.”
+[2] Voor u zal er geen uitstel zijn en geen *verhoor van uw* verzoek, vanwege de onrechtvaardigheden die u hebt getoond en alle werken van goddeloosheid, onrechtvaardigheid en zonde die u de mensen hebt aangewezen.”
 [3] Toen ging ik en zei het hun allen. Zij werden allen bevreesd, en siddering en vrees grepen hen aan.
 [4] En zij verzochten mij om voor hen een verzoekschrift te schrijven, zodat zij vergeving zouden krijgen, en om hun verzoekschrift voor te lezen voor het aangezicht van de Heer van de hemel.
 [5] Want zij kunnen niet meer spreken of hun ogen naar de hemel opheffen, uit schaamte over wat zij gezondigd hadden en waarover zij veroordeeld waren.
@@ -293,7 +293,7 @@
 
 [1] Ik zei: “Waarom is dit land gezegend en helemaal vol bomen, maar is dit ravijn vervloekt?”
 [2] “*Het is* vervloekt land voor de vervloekten tot in eeuwigheid. Hier zullen alle vervloekten verzameld worden die met hun mond een ongepast woord tegen de Heer zullen spreken en harde dingen over Zijn glorie zullen zeggen. Hier zullen zij verzameld worden en hier zal hun woonplaats zijn.
-[3] In de laatste eeuwen, op de dagen van het ware oordeel, zullen de oneerbiedigen hier tegenover de rechtvaardigen de Heer van de Glorie, de Koning van de eeuw, zegenen, voor alle tijd.
+[3] In de laatste eeuwen, op de dagen van het ware oordeel, zullen de goddelozen hier tegenover de rechtvaardigen de Heer van de Glorie, de Koning van de eeuw, zegenen, voor alle tijd.
 [4] Op de dagen van hun oordeel zullen zij *Hem* zegenen in genade, zoals Hij hun heeft toebedeeld.”
 [5] Toen zegende ik de Heer van de Glorie. Ik maakte Zijn glorie bekend en bezong *Hem* met luister.
 
@@ -394,7 +394,7 @@
 [2] En ⟦een man⟧ zal ⟦zijn hand⟧ niet ⟦afhouden van⟧ zijn zoon, ⟦noch van⟧ zijn geliefde, om hem te doden. En een zondaar ⟦zal zijn hand niet afhouden⟧ van de geachte, noch van zijn broer. Van de vroege ochtend totdat de zon ondergaat, zullen zij samen vermoord worden.
 [3] En een paard zal tot aan zijn borst door het bloed van de zondaars gaan, en de wagen zal tot aan zijn assen wegzinken.
 [4] En op die dag zullen boodschappers neerdalen en de verborgen plaatsen binnengaan. En zij die de onrechtvaardigheid hielpen, zullen op één plaats samengebracht worden. En de Allerhoogste zal opstaan op een dag van oordeel om over allen een groot oordeel te vellen.
-[5] En over alle rechtvaardigen en heiligen zal Hij een wacht uit de heilige boodschappers stellen. En zij zullen bewaakt worden als de pupil van een oog, totdat het kwaad en de zonde ophouden. En vanaf dat *tijdstip* zullen de eerbiedigen een zoete slaap slapen, en er zal niemand meer zijn die hun schrik aanjaagt.
+[5] En over alle rechtvaardigen en heiligen zal Hij een wacht uit de heilige boodschappers stellen. En zij zullen bewaakt worden als de pupil van een oog, totdat het kwaad en de zonde ophouden. En vanaf dat *tijdstip* zullen de godsvruchtigen een zoete slaap slapen, en er zal niemand meer zijn die hun schrik aanjaagt.
 [6] Dan zullen de verstandigen onder de mensen zien, en de zonen van het land zullen acht slaan op deze woorden van deze brief. En *zij zullen* weten dat hun rijkdom hen niet kan redden bij de val van de onrechtvaardigheid.
 [7] Wee u allen, onrechtvaardigen, wanneer u allen de rechtvaardigen verdrukken op een dag van zware benauwdheid en hen in het vuur bewaken, want u allen zullen naar uw werken ontvangen.
 [8] Wee u allen, hard van hart, die waken om het kwade te bedenken. Vrees omringt u allen en er is niemand die u bijstaat.
@@ -420,9 +420,9 @@
 [1] En wanneer Hij over u de golfslag uitslingert van het vuur waarin u allen verbranden, waarheen zullen u allen vluchten en gered worden? En wanneer Hij Zijn stem tegen u verheft,
 [2] zullen u allen door een machtig geluid dooreengeschud worden en vrezen. En het hele land *zal* beven en sidderen en in verwarring raken,
 [3] en de boodschappers *zullen* volbrengen wat hun opgedragen is, en de hemel en de lichten *zullen* beven en sidderen, *en* alle zonen van het land *evenzo*. En voor u allen, zondaars, tot in de eeuwigheid vervloekten, is er geen verblijding.
-[4] Houd moed, zielen van de gestorven rechtvaardigen, van de rechtvaardigen en de eerbiedigen.
+[4] Houd moed, zielen van de gestorven rechtvaardigen, van de rechtvaardigen en de godsvruchtigen.
 [5] En wees niet bedroefd dat uw zielen met droefheid zijn neergedaald naar Hades, en dat het lichaam van uw vlees in uw leven niet werd bejegend naar uw vroomheid. Want de dagen waarin u allen leefden, waren dagen van zondaars en vervloekten op het land.
-[6] Wanneer u allen sterven, zullen de zondaars zeggen: “Eerbiedigen zijn overeenkomstig hun lot gestorven, en wat is hun ten deel gevallen vanwege hun werken?
+[6] Wanneer u allen sterven, zullen de zondaars zeggen: “Godsvruchtigen zijn overeenkomstig hun lot gestorven, en wat is hun ten deel gevallen vanwege hun werken?
 [7] Ook zij zijn net als wij gestorven. Zie dan hoe zij met droefheid en duisternis sterven. En wat is hun meer ten deel gevallen?
 [8] Laat hen van nu af opstaan en gered worden; dan zullen zij ons tot in de eeuwigheid zien eten en drinken.”
 [9] Dus *is het zaak* te roven en te zondigen en te plunderen en te verwerven en goede dagen ⟦te zien⟧.
@@ -433,7 +433,7 @@
 
 [1] Ik zweer u allen […]
 [2] Ik ken dit geheimenis, want ik heb de tafelen van de hemel ⟦gelezen⟧ en ik heb het gezaghebbende geschrift gezien. Ik heb leren kennen wat daarop ⟦geschreven⟧ en ⟦over⟧ u ingekerfd is,
-[3] namelijk dat goede dingen en verblijding en ⟦eer⟧ bereid en opgeschreven zijn voor de ⟦zielen⟧ van de gestorven eerbiedigen.
+[3] namelijk dat goede dingen en verblijding en ⟦eer⟧ bereid en opgeschreven zijn voor de ⟦zielen⟧ van de gestorven godsvruchtigen.
 [4] En zij zullen zich verblijden, en hun geesten zullen beslist niet vergaan, noch hun gedachtenis van voor het aangezicht van de Grote, tot in alle generaties van de eeuwen. Vrees dan hun smaad niet.
 [5] En u allen, de doden onder de zondaars, wanneer u allen sterven, zullen *anderen* over u zeggen: “Gelukzalig de zondaars, al hun dagen die zij in hun leven gezien hebben. En in glorie
 [6] zijn zij gestorven, en in hun leven is er geen oordeel geweest.”

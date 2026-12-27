@@ -61,7 +61,9 @@ mijd: \b[Vv]lekkelo\w* => onbevlekt | ἄμωμος
 mijd: \bontstel\w* => verontrusten | ταράσσω
 mijd: \b[Ee]ngel(en)?\b => boodschapper | ἄγγελος
 mijd: \b[Hh]eerser(s)?\b => overste | ἄρχων
-mijd: \b[Oo]ntzag\w* => eerbied / oneerbiedig | ἀσεβής, εὐσέβεια
+# ἀσεβής / ἀσέβεια / ἀσεβέω en εὐσέβεια / εὐσεβής (Marco 27 dec. 2026)
+mijd: \b([Oo]neerbied|[Oo]ntzagl)\w* => goddeloos / goddeloosheid | ἀσεβής, ἀσέβεια
+mijd: \b([Ee]erbied\w*|[Oo]ntzag)\b => godsvrucht / godsvruchtig | εὐσέβεια, εὐσεβής
 mijd: \b[Oo]ngerechtigheid\w* => wetteloosheid (ἀνομία) of onrechtvaardigheid (ἀδικία)
 mijd: \b[Uu]itda(ag|gen|gend|ging)\w* => beproeving / op de proef stellen | πειρασμός, πειράζω
 mijd: \bTot het uiterste\b => Ten einde toe | εἰς τὸ τέλος
