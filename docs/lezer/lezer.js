@@ -7,16 +7,18 @@
  *   link naar één eenvoudige pagina per dag (plan/dag-<n>.html, Engels plan/day-<n>.html), gemaakt door lezer.py.
  * - Concordantie (Marco 27 dec.): met de schakelaar bg_vb_cw wordt elk Grieks woord een link naar zijn lemma in de volledige
  *   concordantie; de lemma's per boek (concordantie/lemma/<slug>.json) worden dan pas opgehaald.
+ * - Parse (Marco 27 dec.): bij aanwijzen of aantikken van een Grieks woord een venstertje met lemma, omschrijving en vorm;
+ *   schakelaar bg_vb_parse (standaard aan), gegevens per boek in concordantie/parse/<slug>.json.
  * - Taal van de site: <html data-site>; elementen met data-i, data-i-title, data-i-aria, data-i-ph, data-en.
  */
 (function () {
   'use strict';
   var T = {
     nl: { greek: 'Grieks', english: 'Engels', dutch: 'Nederlands', swap: 'Volgorde omwisselen', settings: 'Instellingen',
-      home: 'Bijbel', cw: 'Griekse woorden linken naar de concordantie', findbook: 'Zoek een boek…',
+      home: 'Bijbel', cw: 'Griekse woorden linken naar de concordantie', parse: 'Parse tonen bij Griekse woorden (aanwijzen of aantikken)', findbook: 'Zoek een boek…',
       notyet: 'nog niet vertaald', textlang: 'Taal van de tekst', partlang: 'Taal van de parallelle tekst', parallel: 'Parallel' },
     en: { greek: 'Greek', english: 'English', dutch: 'Dutch', swap: 'Swap order', settings: 'Settings',
-      home: 'Bible', cw: 'Link Greek words to the concordance', findbook: 'Find a book…',
+      home: 'Bible', cw: 'Link Greek words to the concordance', parse: 'Show parsing of Greek words (hover or tap)', findbook: 'Find a book…',
       notyet: 'not translated yet', textlang: 'Text language', partlang: 'Parallel text language', parallel: 'Parallel' }
   };
   var NAME = { g: 'greek', e: 'english', n: 'dutch' };
@@ -47,35 +49,169 @@
   }
 
   var CONC = new URL('../concordantie/', document.currentScript.src).href;
-  var S = {}, arts = [], have, lemmas = {};
+  var S = {}, arts = [], have, gegevens = {};
 
-  // het n-de lemma van een vers hoort bij het n-de woord ('-' = leesteken, '=vorm' = zonder lemma)
-  function links(art) {
-    var p = art.dataset.page, i = p.lastIndexOf('-'), slug = p.slice(0, i), h = p.slice(i + 1);
-    if (art.dataset.cw) return;
-    art.dataset.cw = '1';
-    lemmas[slug] = lemmas[slug] || fetch(CONC + 'lemma/' + slug + '.json').then(function (r) { if (!r.ok) throw r.status; return r.json(); });
-    lemmas[slug].then(function (d) {
+  function aan(k) { return get(k[0], k[1]) === '1'; }
+  var CW = ['bg_vb_cw', '0'], PARSE = ['bg_vb_parse', '1'];
+  function haal(map, naam) {                // per boek één keer: lemma's (map lemma) of parses (map parse)
+    var k = map + '/' + naam;
+    if (!gegevens[k]) {
+      gegevens[k] = fetch(CONC + k + '.json').then(function (r) { if (!r.ok) throw r.status; return r.json(); });
+      gegevens[k].catch(function () { delete gegevens[k]; });
+    }
+    return gegevens[k];
+  }
+
+  // elk Grieks woord een eigen element: het n-de lemma en de n-de parse van een vers horen bij het n-de woord
+  // ('-' = leesteken of geen parse, '=vorm' = zonder lemma)
+  function woorden(art, cw, parse) {
+    var p = art.dataset.page, i = p.lastIndexOf('-'), slug = p.slice(0, i), h = p.slice(i + 1), wens = (cw ? 'c' : '') + (parse ? 'p' : '');
+    if ((art.dataset.gw || '') === wens) return;
+    art.dataset.gw = wens;
+    if (!wens) { kaal(art); return; }
+    Promise.all([haal('lemma', slug), parse ? haal('parse', slug) : {}]).then(function (d) {
+      if (art.dataset.gw !== wens) return;                          // intussen omgezet
+      kaal(art);
       art.querySelectorAll('.vr').forEach(function (vr) {
-        var c = vr.querySelector('.c.g'), l = ((d[h] || {})[vr.dataset.v] || '').split(' '), ws = c ? c.textContent.split(' ') : [];
+        var c = vr.querySelector('.c.g'), v = vr.dataset.v, ws = c ? c.textContent.split(' ') : [];
+        var l = ((d[0][h] || {})[v] || '').split(' '), q = ((d[1][h] || {})[v] || '').split(' ');
         if (l.length !== ws.length) return;
         c.innerHTML = ws.map(function (w, k) {
           var m = /^([^\p{L}]*)(.*?)([^\p{L}\p{M}’᾽ʼ']*)$/u.exec(w), x = l[k].replace(/_/g, ' ');
           if (x === '-' || !m[2]) return esc(w);
-          return esc(m[1]) + '<a class="cw" href="' + CONC + 'index.html#' + encodeURIComponent(x) + '" title="' + esc(x.replace(/^=/, '')) + '">' + esc(m[2]) + '</a>' + esc(m[3]);
+          var tag = cw ? 'a' : 'span';
+          return esc(m[1]) + '<' + tag + ' class="gw' + (cw ? ' cw' : '') + '"' + (cw ? ' href="' + adres(x) + '"' : '') +
+            (parse ? ' data-l="' + esc(x) + '" data-p="' + esc(q.length === ws.length ? q[k] : '-') + '"' : ' title="' + esc(x.replace(/^=/, '')) + '"') +
+            '>' + esc(m[2]) + '</' + tag + '>' + esc(m[3]);
         }).join(' ');
       });
-    }).catch(function () { delete lemmas[slug]; delete art.dataset.cw; });
+    }).catch(function () { if (art.dataset.gw === wens) delete art.dataset.gw; });
   }
-  function concordantie() {
-    var aan = get('bg_vb_cw', '0') === '1';
+  function kaal(art) {
+    sluit();
+    art.querySelectorAll('.c.g').forEach(function (c) { if (c.querySelector('.gw')) c.textContent = c.textContent; });
+  }
+  function adres(lemma) { return CONC + 'index.html#' + encodeURIComponent(lemma); }
+  function grieks() {
     arts.forEach(function (art) {
-      if (aan && art.querySelector('.c.g:not([hidden]):not(.leeg)')) links(art);
-      if (!aan && art.dataset.cw) {
-        art.querySelectorAll('a.cw').forEach(function (a) { a.replaceWith(a.textContent); });
-        delete art.dataset.cw;
-      }
+      if (art.querySelector('.c.g:not([hidden]):not(.leeg)')) woorden(art, aan(CW), aan(PARSE));
     });
+  }
+
+  // ---- parse (Marco 27 dec.): venstertje bij aanwijzen of aantikken; codes in tools/parse_bron.py ----
+  var G = {
+    nl: {
+      soort: { N: 'zelfstandig naamwoord', A: 'bijvoeglijk naamwoord', T: 'lidwoord', M: 'telwoord', MI: 'telwoord, onverbuigbaar', NI: 'eigennaam, onverbuigbaar',
+        P: 'persoonlijk voornaamwoord', Q: 'bezittelijk voornaamwoord', F: 'wederkerend voornaamwoord', R: 'betrekkelijk voornaamwoord',
+        D: 'aanwijzend voornaamwoord', I: 'vragend voornaamwoord', X: 'onbepaald voornaamwoord', K: 'voornaamwoord van hoeveelheid of hoedanigheid',
+        W: 'wederkerig voornaamwoord', O: 'voornaamwoord', V: 'werkwoord', E: 'voorzetsel', C: 'voegwoord', B: 'bijwoord', Y: 'partikel',
+        J: 'tussenwerpsel', H: 'onverbuigbaar woord' },
+      tijd: { P: 'presens', I: 'imperfectum', F: 'futurum', A: 'aoristus', R: 'perfectum', L: 'plusquamperfectum' },
+      genus: { A: 'activum', M: 'medium', P: 'passivum' },
+      wijs: { I: 'indicativus', S: 'conjunctivus', O: 'optativus', M: 'imperativus', N: 'infinitivus', P: 'participium' },
+      naamval: { N: 'nominativus', V: 'vocativus', A: 'accusativus', G: 'genitivus', D: 'dativus' },
+      getal: { S: 'enkelvoud', P: 'meervoud', D: 'dualis' }, geslacht: { M: 'mannelijk', F: 'vrouwelijk', N: 'onzijdig' },
+      trap: { C: 'vergrotende trap', S: 'overtreffende trap' }, pers: { 1: '1e persoon', 2: '2e persoon', 3: '3e persoon' },
+      of: ' of ', dep: 'deponens', geen: 'Geen parse beschikbaar.', meer: 'Mogelijke vormen:', conc: 'Concordantie', sluit: 'Sluiten', titel: 'Parse' },
+    en: {
+      soort: { N: 'noun', A: 'adjective', T: 'article', M: 'numeral', MI: 'numeral, indeclinable', NI: 'proper noun, indeclinable',
+        P: 'personal pronoun', Q: 'possessive pronoun', F: 'reflexive pronoun', R: 'relative pronoun', D: 'demonstrative pronoun',
+        I: 'interrogative pronoun', X: 'indefinite pronoun', K: 'correlative pronoun', W: 'reciprocal pronoun', O: 'pronoun', V: 'verb',
+        E: 'preposition', C: 'conjunction', B: 'adverb', Y: 'particle', J: 'interjection', H: 'indeclinable word' },
+      tijd: { P: 'present', I: 'imperfect', F: 'future', A: 'aorist', R: 'perfect', L: 'pluperfect' },
+      genus: { A: 'active', M: 'middle', P: 'passive' },
+      wijs: { I: 'indicative', S: 'subjunctive', O: 'optative', M: 'imperative', N: 'infinitive', P: 'participle' },
+      naamval: { N: 'nominative', V: 'vocative', A: 'accusative', G: 'genitive', D: 'dative' },
+      getal: { S: 'singular', P: 'plural', D: 'dual' }, geslacht: { M: 'masculine', F: 'feminine', N: 'neuter' },
+      trap: { C: 'comparative', S: 'superlative' }, pers: { 1: '1st person', 2: '2nd person', 3: '3rd person' },
+      of: ' or ', dep: 'deponent', geen: 'No parse available.', meer: 'Possible forms:', conc: 'Concordance', sluit: 'Close', titel: 'Parse' }
+  };
+  function uitleg(code) {                   // 'V.A.A.I.3S' -> ['werkwoord', 'aoristus · activum · indicativus · 3e persoon enkelvoud']
+    var g = G[lang()], f = code.split('.'), uit = [];
+    function een(tabel, letters) { return letters.split('').map(function (x) { return tabel[x]; }).filter(Boolean).join(g.of); }
+    function naam(a) { uit.push(een(g.naamval, a[0]), een(g.getal, a[1]), een(g.geslacht, a[2] || '')); }
+    if (f[0] === 'V') {
+      uit.push(een(g.tijd, f[1]), een(g.genus, f[2].replace('d', '')) + (/d/.test(f[2]) ? ' (' + g.dep + ')' : ''), een(g.wijs, f[3]));
+      if (f[3] === 'P') naam(f.slice(4));
+      else if (f[4]) uit.push(g.pers[f[4][0]] + ' ' + g.getal[f[4][1]]);
+    } else if ('PQF'.indexOf(f[0]) >= 0 && f.length > 1) {
+      if (f[1] !== '0') uit.push(g.pers[f[1]]);
+      naam(f.slice(2));
+    } else if (f.length > 1) {
+      naam(f.slice(1));
+      if (f[4]) uit.push(g.trap[f[4]]);
+    }
+    return [g.soort[f[0]] || '', uit.filter(Boolean).join(' · ')];
+  }
+
+  var pop = null, bij = null, vast = false, wacht = 0, aanwijzer = 'mouse';
+  function sluit() {
+    clearTimeout(wacht);
+    if (bij) bij.classList.remove('aan');
+    if (pop) pop.hidden = true;
+    bij = null; vast = false;
+  }
+  function toon(w, houd) {
+    clearTimeout(wacht);
+    if (bij === w) { vast = vast || houd; return; }
+    sluit();
+    var g = G[lang()], l = w.dataset.l, zonder = l.charAt(0) === '=', codes = w.dataset.p === '-' ? [] : w.dataset.p.split('/');
+    if (!pop) {
+      pop = document.createElement('div');
+      pop.className = 'gwpop'; pop.id = 'gwpop';
+      pop.setAttribute('role', 'dialog');
+      document.body.appendChild(pop);
+      pop.addEventListener('pointerenter', function () { clearTimeout(wacht); });
+      pop.addEventListener('pointerleave', function () { if (!vast) wacht = setTimeout(sluit, 250); });
+    }
+    pop.setAttribute('aria-label', g.titel);
+    pop.innerHTML = '<button type="button" class="x" aria-label="' + g.sluit + '">×</button>' +
+      '<p class="w" lang="grc">' + esc(w.textContent) + '</p>' +
+      (zonder ? '' : '<p class="l"><b lang="grc">' + esc(l) + '</b><span class="om" lang="en"></span></p>') +
+      (codes.length > 1 ? '<p class="meer">' + g.meer + '</p>' : '') +
+      (codes.length ? codes.map(function (c) { var u = uitleg(c); return '<p class="p"><b>' + esc(u[0]) + '</b>' + (u[1] ? '<br>' + esc(u[1]) : '') + '</p>'; }).join('')
+        : '<p class="p">' + g.geen + '</p>') +
+      '<p class="c"><a href="' + adres(l) + '">' + g.conc + ' ›</a></p>';
+    pop.hidden = false; bij = w; vast = houd;
+    w.classList.add('aan');
+    plaats();
+    if (!zonder) haal('parse', '_oms').then(function (o) {
+      if (bij === w && o[l]) { pop.querySelector('.om').textContent = ' ' + o[l]; plaats(); }
+    }).catch(function () { });
+  }
+  function plaats() {                       // onder het woord, of erboven als daar geen ruimte is
+    var r = bij.getClientRects()[0], B = document.documentElement.clientWidth, b = pop.offsetWidth, h = pop.offsetHeight;
+    if (!r) return;
+    var x = Math.max(8, Math.min(r.left + r.width / 2 - b / 2, B - b - 8));
+    var y = r.bottom + 6 + h > window.innerHeight && r.top - 6 - h > 0 ? r.top - 6 - h : r.bottom + 6;
+    pop.style.left = (x + window.pageXOffset) + 'px'; pop.style.top = (y + window.pageYOffset) + 'px';
+  }
+  function parseVenster() {
+    var doel = function (ev) { return ev.target.closest && ev.target.closest('.gw[data-p]'); };
+    document.addEventListener('pointerdown', function (ev) { aanwijzer = ev.pointerType || 'mouse'; }, true);
+    document.addEventListener('pointerover', function (ev) {
+      var w = doel(ev);
+      if (!w || ev.pointerType !== 'mouse' || vast || ev.buttons) return;
+      clearTimeout(wacht);
+      wacht = setTimeout(function () { toon(w, false); }, bij ? 60 : 180);
+    });
+    document.addEventListener('pointerout', function (ev) {
+      if (!doel(ev) || ev.pointerType !== 'mouse' || vast) return;
+      clearTimeout(wacht);
+      wacht = setTimeout(sluit, 250);
+    });
+    document.addEventListener('click', function (ev) {
+      var w = doel(ev), sel = window.getSelection();
+      if (w) {
+        // met de links naar de concordantie aan: klikken met de muis volgt de link, aantikken geeft het venstertje (met de link erin)
+        if (w.tagName === 'A') { if (aanwijzer === 'mouse') return; ev.preventDefault(); }
+        if (sel && !sel.isCollapsed) return;
+        if (bij === w && vast) sluit(); else toon(w, true);
+      } else if (bij && (!pop.contains(ev.target) || ev.target.closest('.x'))) sluit();
+    });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') sluit(); });
+    document.addEventListener('focusin', function (ev) { var w = doel(ev); if (w && w.matches(':focus-visible')) toon(w, false); });
+    window.addEventListener('resize', sluit);
   }
 
   // dagpagina van het leesplan (Marco 19 dec.): de hoofdstukken van de dag uit de hoofdstukpagina's halen
@@ -127,9 +263,15 @@
     $('lzSwap').addEventListener('click', function () { var x = S.t1; S.t1 = S.t2; S.t2 = x; saveCols(); apply(); });
     var cw = $('lzCw');
     if (cw) {
-      cw.checked = get('bg_vb_cw', '0') === '1';
-      cw.addEventListener('change', function () { put('bg_vb_cw', cw.checked ? '1' : '0'); concordantie(); });
+      cw.checked = aan(CW);
+      cw.addEventListener('change', function () { put(CW[0], cw.checked ? '1' : '0'); grieks(); });
     }
+    var ps = $('lzParse');
+    if (ps) {
+      ps.checked = aan(PARSE);
+      ps.addEventListener('change', function () { put(PARSE[0], ps.checked ? '1' : '0'); grieks(); });
+    }
+    parseVenster();
     document.addEventListener('click', function (ev) {
       var fn = ev.target.closest('.par .fn');
       if (fn && fn.nextElementSibling) fn.nextElementSibling.hidden = !fn.nextElementSibling.hidden;
@@ -178,7 +320,8 @@
       if (en) en.hidden = !(lang() === 'nl' && S.t1 === 'n' && a === 'e');
     });
     document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = !metN; });
-    concordantie();
+    if (bij) sluit();
+    grieks();
   }
 
   // ---- leesplan: het kaartje "Vandaag" staat nu in tools/vandaag.js ----

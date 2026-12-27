@@ -86,6 +86,22 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 /* links naar de volledige concordantie, gezet door lezer.js; bijna elk woord, dus een rustige stippellijn (Marco 27 dec.) */
 .lz a.cw{color:inherit;text-decoration:underline dotted var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
 .lz a.cw:hover{color:var(--accent);background:rgba(var(--accent-rgb),.12)}
+/* parse van een Grieks woord (Marco 27 dec.), venstertje van lezer.js */
+.lz .gw[data-p]{cursor:pointer;border-radius:3px;-webkit-tap-highlight-color:transparent}
+.lz .gw[data-p]:hover,.lz .gw.aan{background:rgba(var(--accent-rgb),.14)}
+.gwpop{position:absolute;z-index:20;box-sizing:border-box;width:max-content;max-width:min(21em,calc(100vw - 16px));padding:.7em 1em .75em;
+ background:var(--paper);color:var(--ink);border:1px solid rgba(var(--accent-rgb),.35);border-radius:.7em;
+ box-shadow:0 8px 24px -10px rgba(0,0,0,.5);font-size:.95rem;line-height:1.45;text-align:left}
+.gwpop[hidden]{display:none}
+.gwpop p{margin:0 0 .35em}
+.gwpop .w{font-size:1.25em;padding-right:1.4em}
+.gwpop .l b{color:var(--accent);font-weight:600}
+.gwpop .om,.gwpop .meer{color:var(--mute);font-size:.9em}
+.gwpop .p b{font-weight:600}
+.gwpop .c{margin:.5em 0 0;font-size:.9em}
+.gwpop .c a{color:var(--accent)}
+.gwpop .x{position:absolute;top:.2em;right:.25em;width:1.9em;height:1.9em;border:0;background:none;color:var(--mute);font:inherit;
+ font-size:1.1em;cursor:pointer}
 .lz .uitleg{color:var(--mute);text-align:center;font-size:.85em;margin:-.4em 0 1.4em}
 .lz .bron{color:var(--mute);font-size:.8em;text-align:center;margin-top:2em}
 .lz .bron span{display:block}
