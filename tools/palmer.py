@@ -60,7 +60,7 @@ def kern(tok):
 
 # Taal van de bron (15 dec.): "nl" (de eigen vertaling) of "en" (Brentons psalmen, tools/engels.py)
 TAAL = "nl"
-HEEL_ZWAK_EN = set("the a an and or nor of to in on at by with from into unto upon for as".split())
+HEEL_ZWAK_EN = set("the a an and or nor of to in on at by with from into unto upon for as o".split())   # o: Marco 29 dec.
 # Engels (Marco 19 dec., Song of Love): bij formules van meer dan twee noten begint het slot te vaak een heel
 # woord te vroeg ('it |shall vanish away', 'they |shall tremble in it'). Een zwak woord (lidwoord, voorzetsel,
 # voornaamwoord, hulpwerkwoord) onder de eerste noot kost daar 2,8: een klemtoon met een noot erbij (1,2) of
@@ -312,6 +312,8 @@ def _begin_versimpeld(soort, n, woord, leesteken, melisme, reciteer):
     True voor de laatste lettergreep van een woord met een leesteken erachter."""
     L = len(soort)
     exact = L - n
+    if TAAL == "en" and n <= 2 and woord:        # Marco 29 dec.: 'O |Lord', niet '|O |Lord' (zoals 'o |Heer')
+        soort = ["zwak" if w == "o" else s for s, w in zip(soort, woord)]
     if exact < 0:                                # te kort: na één gereciteerde lettergreep, de laatste noten vallen weg
         return 1 if reciteer else 0
     best = None

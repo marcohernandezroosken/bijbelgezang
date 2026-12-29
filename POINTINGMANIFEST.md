@@ -1,12 +1,12 @@
 ---
 titel: Pointingmanifest — Bijbelgezang
-stand: 27 december 2026
+stand: 29 december 2026
 doel: uw regels voor pointing, regelverdeling en adempauzes; uitgangspunt bij elke vraag om de pointing na te lopen of te verbeteren
 ---
 
 # Pointingmanifest
 
-Dit document bundelt wat Marco van 5 t/m 27 december 2026 over de pointing heeft gezegd. Lees het helemaal
+Dit document bundelt wat Marco van 5 t/m 29 december 2026 over de pointing heeft gezegd. Lees het helemaal
 voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 
 - **Rangorde bij verschil:** een nieuw bericht van Marco, dan dit manifest, dan `POINTERING.md` in de repository
@@ -44,6 +44,8 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 | Met de hand gezet in Psalm 24: de formule begint op het woord vóór een bezittelijk voornaamwoord, niet op "Uw" of "Mijn" zelf. | `en leer \|Mij Uw paden` (vers 4), `en vergeef \|al Mijn zonden` (vers 18) | 27 dec. |
 | Past de formule al precies op een klemtoon, dan niet verschuiven; ook niet als zij daardoor vóór een leesteken zou beginnen (uitwerking). | | 27 dec. |
 | Korte formules (G… A G, G… F G): de eerste noot meestal op de laatste klemtoon van de zin, als die belangrijker is dan het woord ervoor. | `o \|Heer`, `Mijn \|God` | 18 dec. |
+| Korte formules, ook in het Engels: niet op de aanroep "O" maar op het woord erna. | `Thou art worthy, O \|Lord` | 29 dec. |
+| Met de hand gezet in Psalm 24: de mediatie begint op de klemtoon van het hele woord, ook als er dan een lettergreep bij komt. | `niet be\|schaamd worden` (vers 2 en 3), `die de \|Heer vreest?` (vers 12) | 29 dec. |
 | De formule begint niet een heel woord te vroeg als zij later kan beginnen. | `it shall \|va\|nish \|a\|way` | 19 dec. |
 | Nooit op een onbeklemtoonde lettergreep van een inhoudswoord, zoals een voorvoegsel of achtervoegsel (uitwerking). | `ge\|ven`: fout, `\|ge\|ven`: goed | 13 dec. |
 | Eén noot per lettergreep; alleen de laatste noot wordt herhaald of valt weg. | | 13 dec. |
@@ -81,6 +83,7 @@ De regel volgens het algoritme is `zo |niet!`; haal de `|` in tekst/psalmen/psal
 ## 5. Lettergrepen en klemtoon
 
 - Gebruik de **moderne uitspraak**: `people`, niet `pe-o-ple`; `turned`, niet `turn-ed` (22 dec.).
+- Samenstellingen met there-, where- en here-: knippen vóór het voorzetsel, `there|of`, niet `the|reof` (29 dec.).
 - Controleer de lettergrepen altijd met de hand mee als u een gezang naloopt (19 en 21 dec.).
 - Woorden waarvan de splitsing of klemtoon fout is, komen in de uitzonderingen, zodat het overal goed gaat:
   Nederlands in `tools/klemtoon.txt`, Engels in `EIGEN` in `tools/engels.py`.

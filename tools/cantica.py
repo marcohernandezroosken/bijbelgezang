@@ -29,7 +29,9 @@ NT = [
       ("nt", "openbaring", 7, 9, 12)]),
     ("cant-openbaring-2", "Oden uit Openbaring II", "Odes from Revelation II",
      [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
-      ("nt", "openbaring", 15, 3, 4), ("nt", "openbaring", 19, 1, 8)]),
+      ("nt", "openbaring", 15, 3, 4)]),
+    # Marco 29 dec.: II = hoofdstuk 11 t/m 15, III = hoofdstuk 19
+    ("cant-openbaring-3", "Oden uit Openbaring III", "Odes from Revelation III", [("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Heilig, heilig, heilig", "Holy, holy, holy",   # Marco 23 dec.: naam ingekort
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
       ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
@@ -93,7 +95,7 @@ TONEN = {
     # NT-cyclus
     "cant-engelen": "VII.3", "cant-onzevader": "VI", "cant-liefde": "IV.4",
     "cant-timotheos": "III.5", "cant-petros": "II.2", "cant-geloof": "I.5",   # toon voorgesteld door Claude 21 dec.
-    "cant-openbaring-1": "VIII.5", "cant-openbaring-2": "VIII.5",   # één toon voor beide delen
+    "cant-openbaring-1": "VIII.5", "cant-openbaring-2": "VIII.5", "cant-openbaring-3": "VIII.5",   # één toon voor alle delen
     # NT buiten de cyclus
     "cant-romeinen-11": "VIII.3",
     # OT
@@ -239,8 +241,8 @@ BESTAAND = {
 # de NT-cyclus van 20, in deze volgorde (dag 1 = de eerste)
 CYCLUS = ["ode-mariam", "ode-zacharias", "ode-sumeon", "cant-engelen", "zaligsprekingen", "cant-onzevader",
           "cant-liefde", "ode-filippenzen", "ode-kolossenzen", "cant-timotheos", "cant-petros",
-          "cant-openbaring-1", "cant-openbaring-2"]   # keuze Marco 16 dec. (+ Lied van de engelen);
-                               # Openbaring sinds 26 dec. in twee delen (I en II);
+          "cant-openbaring-1", "cant-openbaring-2", "cant-openbaring-3"]   # keuze Marco 16 dec. (+ Lied van de engelen);
+                               # Openbaring sinds 26 dec. in twee delen, sinds 29 dec. in drie (I, II en III);
                                # Christus ons Pascha verwijderd (Marco 23 dec.)
 
 ALLE = NT + OT
@@ -266,6 +268,8 @@ ZANGERS = {
         ("openbaring", "11:15"): "Great voices in heaven:",
         ("openbaring", "11:17"): "The four and twenty elders:",
         ("openbaring", "15:3"): "They that had gotten the victory over the beast:",
+    },
+    "cant-openbaring-3": {
         ("openbaring", "19:1"): "Much people in heaven:",
         ("openbaring", "19:5"): "A voice out of the throne:",
         ("openbaring", "19:6"): "The great multitude:",

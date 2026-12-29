@@ -9,11 +9,11 @@ transpose: G
 [1] [formule] Tot U, o Heer, hef Ik Mijn ziel op, Mijn God.
 
 [2] [formule] Op U heb Ik Mijn vertrouwen gesteld;
-    laat Mij niet beschaamd worden,
+    laat Mij niet be|schaamd worden,
     noch Mijn vijanden spottend om Mij lachen.
 
 [3] Want allen die op U wachten †
-    zullen ook beslist niet beschaamd worden;
+    zullen ook beslist niet be|schaamd worden;
     laat hen allen beschaamd worden, die wetteloosheid bedrijven zonder oorzaak.
 
 [4] O Heer, maak Mij Uw wegen bekend,
@@ -43,8 +43,8 @@ transpose: G
     maak toch verzoening voor Mijn zonde,
     want die is groot.
 
-[12] Wie is de Man die de Heer vreest?
-    Hij zal Hem een wet stellen
+[12] Wie is de Man die de |Heer vreest?
+    Hij zal Hem een wet stellen †
     voor de weg die Hij gekozen heeft.
 
 [13] Zijn Ziel zal overnachten in het goede,

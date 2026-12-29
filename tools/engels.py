@@ -65,6 +65,12 @@ EIGEN.update({
     "goliad": ("Go-li-ad", 1), "anointed": ("a-noint-ed", 1),
     "business": ("busi-ness", 0), "mesopotamia": ("Mes-o-po-ta-mi-a", 3), "irremediable": ("ir-re-me-di-a-ble", 2),
 })
+# Marco 29 dec. ('there|of', niet 'the|reof'): there-/where-/here- + voorzetsel is altijd voorvoegsel | voorzetsel,
+# met de klemtoon op het voorzetsel (therefore en wherefore: op de eerste lettergreep)
+for _v in ("there", "where", "here"):
+    for _z in ("of", "in", "by", "with", "on", "at", "to", "un-to", "up-on", "in-to"):
+        EIGEN[_v + _z.replace("-", "")] = (f"{_v}-{_z}", 2 if _z in ("un-to", "up-on") else 1)
+EIGEN.update({"therefore": ("there-fore", 0), "wherefore": ("where-fore", 0)})
 SAMEN = ("th", "ch", "sh", "ph", "wh", "gh", "ck", "qu", "dg")
 VAST = ("bl", "br", "cl", "cr", "dr", "fl", "fr", "gl", "gr", "pl", "pr", "tr", "thr", "chr", "shr", "tw", "dw", "wr", "kn")
 
