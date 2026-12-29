@@ -1,8 +1,8 @@
-# controle: 291750182e251680
+# controle: 07a1c82e9bbf2981
 # GEGENEREERD uit tekst/psalmen/psalm097.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm097.md, niet dit bestand
 label:         Psalm
 chapter:       97 (98)
-psalmtitle:    Een psalm van Dauid.
+psalmtitle:    Een psalm van David.
 heading:       Zing een nieuw lied voor de Heer
 toon:          VI
 alternatief:   I.4

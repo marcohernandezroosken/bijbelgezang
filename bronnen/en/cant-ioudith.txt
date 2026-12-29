@@ -1,9 +1,9 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Praise of Joudith
+label:         Praise of Judith
 chapter:       
 psalmtitle:    2 And Judith said,
-heading:       Joudith 16:2–17
+heading:       Judith 16:2–17
 toon:          VII.1
 pointering:    palmer
 transpose:     G

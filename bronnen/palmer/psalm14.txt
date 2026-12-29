@@ -1,8 +1,8 @@
-# controle: ffd829d660fa2138
+# controle: 6ac0690f7e7f71ef
 # GEGENEREERD uit tekst/psalmen/psalm014.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm014.md, niet dit bestand
 label:         Psalm
 chapter:       14 (15)
-psalmtitle:    Een psalm van Dauid.
+psalmtitle:    Een psalm van David.
 heading:       O Heer, wie zal verblijven in Uw tabernakel
 toon:          VIII.5
 alternatief:   V.2

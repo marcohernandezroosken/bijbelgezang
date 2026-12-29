@@ -1,8 +1,8 @@
-# controle: 60fed8eb6c251b5e
+# controle: 3f11e54eaaed9923
 # GEGENEREERD uit tekst/psalmen/psalm039.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm039.md, niet dit bestand
 label:         Psalm
 chapter:       39 (40)
-psalmtitle:    Ten einde toe; een psalm van Dauid.
+psalmtitle:    Ten einde toe; een psalm van David.
 heading:       Ik heb wachtend gewacht op de Heer
 toon:          VI
 pointering:    palmer

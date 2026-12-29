@@ -1,12 +1,12 @@
-# controle: eee34142c8bf099a
+# controle: 136b778121c8a6c7
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 106
 
-[1] En na verloop van tijd nam Mathousalek een vrouw voor mijn zoon. En zij baarde een zoon en noemde zijn naam Lamech. De rechtvaardigheid werd vernederd tot op die dag. En toen hij op leeftijd kwam, nam hij voor hem een vrouw, en zij baarde hem een kind.
+[1] En na verloop van tijd nam Mathusalek een vrouw voor mijn zoon. En zij baarde een zoon en noemde zijn naam Lamech. De rechtvaardigheid werd vernederd tot op die dag. En toen hij op leeftijd kwam, nam hij voor hem een vrouw, en zij baarde hem een kind.
 [2] En toen het kind geboren werd, was het lichaam witter dan sneeuw en roder dan een roos. Het haar was helemaal wit, als witte wol, en gekruld en glorievol. En toen hij zijn ogen opende, straalde het huis als de zon.
 [3] En hij stond op uit de handen van de vroedvrouw, en hij opende zijn mond en zegende de Heer.
-[4] En Lamech werd bevreesd voor hem en vluchtte. En hij kwam bij Mathousalek, zijn vader, en zei tegen hem:
+[4] En Lamech werd bevreesd voor hem en vluchtte. En hij kwam bij Mathusalek, zijn vader, en zei tegen hem:
 [5] Er is mij een andersoortig kind geboren, niet gelijk aan de mensen, maar aan de kinderen van de boodschappers van de hemel, en zijn gestalte is anders, niet gelijk aan ons. Zijn ogen zijn als de stralen van de zon, en zijn gezicht is glorievol.
 [6] En ik vermoed dat hij niet uit mij is, maar uit een boodschapper, en ik vrees hem, dat er misschien iets in zijn dagen in het land zal gebeuren.
 [7] En ik verzoek *u*, ⟦vader, en⟧ ik smeek *u*: ga naar Eno⟦ch, onze vader, en vraag⟧ […]

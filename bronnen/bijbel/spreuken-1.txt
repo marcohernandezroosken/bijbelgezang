@@ -1,9 +1,9 @@
-# controle: b96e135bfc8c14d7
+# controle: 212b26819a01e931
 # GEGENEREERD uit tekst/spreuken.md door tools/latex2bron.py; bewerk tekst/spreuken.md, niet dit bestand
 boek: Spreuken
 hoofdstuk: 1
 
-[1] De spreuken van Salomon, de zoon van Dauid, die regeerde in Israël,
+[1] De spreuken van Salomon, de zoon van David, die regeerde in Israël,
 [2] om wijsheid en tucht te kennen,
 	woorden van verstand in te zien,
 [3] ingewikkelde woorden te ontvangen,

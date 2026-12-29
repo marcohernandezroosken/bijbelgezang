@@ -1,8 +1,8 @@
-# controle: 8018008a11495766
+# controle: 0ff0720577ff14b9
 # GEGENEREERD uit tekst/psalmen/psalm013.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm013.md, niet dit bestand
 label:         Psalm
 chapter:       13 (14)
-psalmtitle:    Ten einde toe; een psalm van Dauid.
+psalmtitle:    Ten einde toe; een psalm van David.
 heading:       De dwaas heeft in zijn hart gezegd
 toon:          IV.6
 pointering:    palmer

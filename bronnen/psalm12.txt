@@ -1,8 +1,8 @@
-# controle: f25f0f02e18dd303
+# controle: 62b43fb5e80bd259
 # GEGENEREERD uit tekst/psalmen/psalm012.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm012.md, niet dit bestand
 label:         Psalm
 chapter:       12 (13)
-psalmtitle:    Ten einde toe; een psalm van Dauid.
+psalmtitle:    Ten einde toe; een psalm van David.
 heading:       Hoe lang, o Heer, zult U Mij ten einde toe verlaten
 toon:          II.1
 alternatief:   III.5 II.1-nl

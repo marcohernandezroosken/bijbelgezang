@@ -1,5 +1,5 @@
-# controle: 8b8ed762f92b144f
+# controle: f8d5d46d5e8b39ff
 # GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
-boek: Matthaios
+boek: Mattheüs
 hoofdstuk: 6
 bron: De Liturgie (Onze Vader)

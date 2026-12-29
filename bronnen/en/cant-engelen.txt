@@ -2,13 +2,13 @@
 # niet met de hand bewerken
 label:         Holy, holy, holy
 chapter:       
-heading:       Esajas 6:3; Luke 2:14; Matthew 21:9; Revelation 4:8
+heading:       Esaias 6:3; Luke 2:14; Matthew 21:9; Revelation 4:8
 toon:          VII.3
 pointering:    palmer
 transpose:     G
 
 ~ The seraphim:
-Jes. 6:3 Ho/ly, holy, holy, is |the |Lord |of |hosts:
+Esa. 6:3 Ho/ly, holy, holy, is |the |Lord |of |hosts:
    the whole earth is |full |of |his |glo=ry.
 
 ~ The angels:
