@@ -5,7 +5,7 @@
 [1] Het woord van de zegen van Enoch, zoals hij de uitverkoren rechtvaardigen zegende, die er zullen zijn op de dag van benauwdheid, om alle vijanden weg te nemen. En rechtvaardigen zullen gered worden.
 [2] En zijn gelijkenis opnemend, zei Enoch: Een rechtvaardig mens is hij. Een visioen van God was voor hem geopend, terwijl hij het visioen van de Heilige en van de hemel had. *Hij* toonde *het* mij, en ik hoorde heiligen die heilige dingen spraken, en zoals ik alles van hen hoorde, begreep ik *het* terwijl ik toekeek. En ik had de huidige generatie niet in gedachten, maar ik spreek over een *generatie* die ver weg is.
 [3] En over de uitverkorenen spreek ik nu, en over hen heb ik mijn gelijkenis opgenomen. En mijn grote Heilige zal uit Zijn woonplaats komen,
-[4] en de God van de eeuwigheid zal het land betreden, op de berg Sinaï. En Hij zal verschijnen uit Zijn kamp, en Hij zal verschijnen in de kracht van Zijn sterkte, vanuit de hemel van de hemelen.
+[4] en de God van de eeuwigheid zal het land betreden, op de berg Sina. En Hij zal verschijnen uit Zijn kamp, en Hij zal verschijnen in de kracht van Zijn sterkte, vanuit de hemel van de hemelen.
 [5] En allen zullen vrezen en de Wachters zullen geloven, en zij zullen verborgen dingen zingen aan alle uiteinden *van het land*. En alle uiteinden van het land zullen beven, en siddering en grote vrees zullen hen aangrijpen tot aan de einden van het land.
 [6] En hoge bergen zullen beven en vallen en uiteenvallen, en hoge heuvels zullen vernederd worden, zodat bergen wegvloeien. En zij zullen smelten als was voor het aangezicht van vuur in een vlam.
 [7] En het land zal met een scheur openbarsten, en alles wat op het land is, zal vergaan, en er zal een oordeel zijn over allen.
@@ -124,7 +124,7 @@
 [6] Toen schreef ik hun verzoekschrift en hun smeekbeden op, over hun geesten en over de dingen waarom zij smeken, zodat zij vergeving en uitstel zouden krijgen.
 [7] En ik ging en ging zitten bij de wateren van Dan, in het land Dan, dat rechts van Hermoniïm[^Het handschrift heeft Ἑρμωνειείμ; in 6:6 Ἑρμονιείμ.] ligt, naar het westen. Ik las het geschrift met hun smeekbeden voor.
 [8] Toen ik in slaap viel, zie, kwamen dromen over mij en overvielen visioenen mij. Ik zag visioenen van toorn. En er kwam een stem, die zei: “Spreek tot de zonen van de hemel om hen terecht te wijzen.”
-[9] En toen ik wakker werd, ging ik naar hen toe. Zij zaten allen bijeen, rouwend in Ebelsata, tussen de Libanon en Senisel, met hun gezicht bedekt.
+[9] En toen ik wakker werd, ging ik naar hen toe. Zij zaten allen bijeen, rouwend in Ebelsata, tussen de Libanus en Senisel, met hun gezicht bedekt.
 [10] Voor hun aangezicht maakte ik hun alle visioenen bekend die ik in mijn slaap had gezien, en ik begon de woorden van rechtvaardigheid te spreken, terwijl ik de Wachters van de hemel terechtwees.
 
 ## 14

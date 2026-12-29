@@ -75,16 +75,17 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 ### Namen
 - **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen het Grieks via het
   Latijn, in Nederlandse spelling** (Marco 29 dec.; was de Griekse transliteratie: Jesous, Dauid): de gewone Latijns-Nederlandse
-  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Jezechiël, Naüm, Neëmias, Ambakum). Een theta is altijd th: David, Jezus, Moyses, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
-  Abessalom, Zacharias, Symeon, Raäb, Chanaän, Chusi, Jemeni.
-  Spiritus asper wordt weggelaten (Esaias, Oseë, Enoch).
+  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Jezekiël, Ambakum). Een theta is altijd th: David, Jezus, Moyses, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
+  Abessalom, Zacharias, Symeon, Rahab, Chanaän, Chusi, Jemeni.
+  Spiritus asper wordt weggelaten (Esaias, Oseë, Enoch), maar de h tussen klinkers blijft, zoals in het Latijn (Abraham, Rahab, Nahum, Nehemias; 29 dec.).
 - Boeknamen: Mattheüs, Markus, Lukas, Johannes, Jakobus, Petrus, Judas, Timotheüs, Titus, Filemon;
   Jezus Nave, Ruth, Samuël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Judith, Tobit, Job, Salomon, Sirach,
-  Oseë, Amos, Micheas, Joël, Abdias, Jonas, Naüm, Ambakum, Sofonias, Aggeüs, Zacharias, Malachias,
-  Esaias, Jeremias, Baruch, Jezechiël, Susanna, Daniël, Manasses.
+  Oseë, Amos, Micheas, Joël, Abdias, Jonas, Nahum, Ambakum, Sofonias, Aggeüs, Zacharias, Malachias,
+  Esaias, Jeremias, Baruch, Jezekiël, Susanna, Daniël, Manasses.
   Niet-persoonsnamen blijven Nederlands: Korinthiërs, Filippenzen, Kolossenzen, Spreuken, Psalmen,
   Makkabeeën (aanname, niet bevestigd).
-- Volks- en plaatsnamen zoals Israël, Sion, Egypte(naren), Judeeërs blijven Nederlands.
+- Volks- en plaatsnamen volgen dezelfde weg, Grieks -> Latijn -> gebruikelijk Nederlands (Marco 29 dec.): Libanus (niet Libanon), Sina (niet Sinaï), Chanaän;
+  Israël, Sion, Egypte(naren), Judeeërs komen al zo uit het Latijn.
 - Χριστός = **de Gezalfde** (“Jezus de Gezalfde”), niet *Christus*.
 - ᾅδης = **Hades**; Γέεννα = **Gehenna**; δαιμόνιον = **daimon**.
 

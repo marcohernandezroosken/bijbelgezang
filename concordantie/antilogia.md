@@ -32,7 +32,7 @@ Possible translations: dispute · controversy · lawsuit
   For men verily swear by the greater: and an oath for confirmation is to them an end of all <u>strife</u>. *(KJV)*
 
 ## B. "Water van ἀντιλογία" (Kades)
-EN: "Water of ἀντιλογία" (Kadesh)
+EN: "Water of ἀντιλογία" (Kades)
 
 Mogelijke vertalingen: water van twist · water van tegenspraak · water van onenigheid
 Possible translations: water of strife · water of contradiction · water of dispute

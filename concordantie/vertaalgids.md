@@ -57,12 +57,12 @@ EN: Forms of address
 
 ### Namen
 EN: Names
-- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Jezechiël, Ambakum.
-  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Jezechiël, Ambakum.
-- De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch.
-  EN: The rough breathing is omitted: Esaias, Oseë, Enoch.
-- Andere boeknamen, en namen van volken en plaatsen, blijven Nederlands: Korinthiërs, Spreuken, Israël, Sion, Egypte.
-  EN: Other book names, and names of peoples and places, remain Dutch: Korinthiërs, Spreuken, Israël, Sion, Egypte.
+- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Jezekiël, Ambakum.
+  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Jezekiël, Ambakum.
+- De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch. De h tussen klinkers blijft, zoals in het Latijn: Abraham, Rahab, Nahum, Nehemias.
+  EN: The rough breathing is omitted: Esaias, Oseë, Enoch. The h between vowels remains, as in Latin: Abraham, Rahab, Nahum, Nehemias.
+- Namen van volken en plaatsen volgen dezelfde weg: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Andere boeknamen blijven Nederlands: Spreuken, Psalmen.
+  EN: Names of peoples and places follow the same route: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Other book names remain Dutch: Spreuken, Psalmen.
 - Χριστός is “de Gezalfde”, ᾅδης “Hades”, Γέεννα “Gehenna” en δαιμόνιον “daimon”.
   EN: Χριστός is “de Gezalfde” (the Anointed One), ᾅδης “Hades”, Γέεννα “Gehenna” and δαιμόνιον “daimon”.
 
