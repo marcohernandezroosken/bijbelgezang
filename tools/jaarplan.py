@@ -42,6 +42,12 @@ OCHTEND_OT = {"enoch", "genesis", "exodus", "leviticus", "numeri", "deuteronomiu
               "ezechiel", "susanna", "daniel", "bel", "haggai", "zacharia", "maleachi"}
 EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 
+# Testversie 'chronologisch' (Marco 29 dec. 2026, 20:43): beide OT-boekenleggers lopen door dezelfde tijdsvolgorde (OT hierboven): 's ochtends
+# vanaf Enoch, 's avonds vanaf het boek halverwege (het eerste boek na 4 Koninkrijken, op 52% van de woorden) tot en met Makkabeeën.
+# 's Ochtends in het NT de evangeliën vóór Handelingen (volgorde van de gebeurtenissen); de brieven en Openbaring zoals in NT.
+CHRONO_HELFT = "obadja"
+CHRONO_NT = ["matteus", "marcus", "lucas", "johannes", "handelingen"]
+
 # psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Tot en met de datum in EERST is het die psalm,
 # daarna Psalm 1 (tot en met zondag 10 januari 2027); na de laatste begint de lijst opnieuw. De browser rekent de week uit
 # de datum uit. Vaste lijst, zodat het schema niet verschuift als er een vertaling bij komt: nieuwe psalmen achteraan toevoegen
@@ -154,13 +160,13 @@ def controleer_cyclus():
         raise SystemExit("tools/jaarplan.py: ZANGCYCLUS bevat niet elke psalm en elke OT-ode (cantica.OT) precies één keer")
 
 
-def nt_lezingen():
+def nt_lezingen(evangelie=None):
     """(ochtend, avond): 365 lezingen elk. Drie rondes evangeliën en Handelingen, drie rondes brieven, dan Openbaring op de
     plaatsen die overblijven (eerst alleen 's ochtends, de laatste dagen ook 's avonds)."""
     ch = lambda s: [[x[:2]] for x in hoofdstukken((s,), "nt")]
     samen = lambda lijst, paren: [sum(lijst[i:i + 2], []) if i + 1 in paren else lijst[i]
                                   for i in range(len(lijst)) if i not in paren]
-    ochtend = [x for s in NT if s in EVANGELIE for x in ch(s)] * 3
+    ochtend = [x for s in evangelie or [s for s in NT if s in EVANGELIE] for x in ch(s)] * 3
     brieven = [x for s in NT if s not in EVANGELIE and s != "openbaring" for x in ch(s)]
     k = brieven.index([("2-johannes", "1")])                    # 2 en 3 Johannes op één avond
     avond = (brieven[:k] + [brieven[k] + brieven[k + 1]] + brieven[k + 2:]) * 3
@@ -176,13 +182,17 @@ def nt_lezingen():
     return ochtend, avond
 
 
-def plan():
+def plan(chronologisch=False):
     """-> 365 dagen: [ochtend, avond], elk {'z': psalmen/OT-odes, 'o': [[slug, h], ...], 'n': [[slug, h], ...], 'c': NT-ode}
     met z = [('ps', psalm, van, tot) of ('cant', slug), ...] (van/tot None = de hele psalm)."""
     controleer_cyclus()
     ot = [c for spec in OT if spec[0] != "psalmen" for c in hoofdstukken(spec, "lxx")]
-    o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]
-    n = nt_lezingen()
+    if chronologisch:
+        k = next(i for i, c in enumerate(ot) if c[0] == CHRONO_HELFT)
+        o = [verdeel(ot[:k], DAGEN), verdeel(ot[k:], DAGEN)]
+    else:
+        o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]
+    n = nt_lezingen(CHRONO_NT if chronologisch else None)
     m = len(cantica.CYCLUS)
     uit = []
     for i in range(DAGEN):

@@ -3,6 +3,7 @@
  * Marco 29 dec. 2026: bovenaan de psalm van de week, daaronder een vak Ochtend en een vak Avond, elk met wat er gezongen
  * (psalmen of OT-odes), gelezen (OT, NT) en weer gezongen wordt (NT-ode), en een knop naar de leespagina met alle teksten.
  * Gebruik: <div id="vandaag"></div><script src="<docs>/lezer/vandaag.js" data-root="<pad naar docs/>" data-site="nl|en"></script>
+ * data-plan="rooster-chronologisch" (testversie, Marco 29 dec.): een ander rooster, met zijn eigen gegevens en leespagina's.
  */
 (function () {
   'use strict';
@@ -13,6 +14,8 @@
     en: { today: 'Today', yest: 'Yesterday', tom: 'Tomorrow', prev: 'Previous day', next: 'Next day', plan: 'Bible in a year', day: 'day', week: 'Psalm of the week',
       delen: ['Morning', 'Evening'], open: ['Open morning', 'Open evening'], en: 'English', page: 'en/bible/plan/day-', slugs: ['morning', 'evening'], bible: 'en/bible/' }
   }[SITE];
+  var PLAN = me.dataset.plan;
+  if (PLAN) T.page = T.page.replace('/plan/', '/' + PLAN + '/');
   var WEEK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
   var BOEK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 6.5C10 5 7 4.6 3.5 5v13c3.5-.4 6.5 0 8.5 1.5 2-1.5 5-1.9 8.5-1.5V5C17 4.6 14 5 12 6.5zM12 6.5v13"/></svg>';
   var NOOT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 17.5a3 3 0 1 1-2-2.83V5l11-2v12.5a3 3 0 1 1-2-2.83V7.4L9 8.7z"/></svg>';
@@ -110,6 +113,6 @@
   var box = document.getElementById('vandaag');
   if (!box) return;
   var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
-  fetch(ROOT + 'lezer/jaarplan.json').then(function (r) { return r.json(); })
+  fetch(ROOT + 'lezer/' + (PLAN || 'jaarplan') + '.json').then(function (r) { return r.json(); })
     .then(function (d) { maak(box, d, 0); }).catch(function () { });
 })();
