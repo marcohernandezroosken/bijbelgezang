@@ -163,3 +163,26 @@ KU-ros
 a-KU-las
 on-WE-tend on-WE-ten-de on-WE-tend-heid on-WE-tend-he-den
 u-LIE-den
+# Latijnse namen via het Grieks (naamgeving A, Marco 29 dec. 2026)
+mat-THE-üs
+jo-HAN-nes
+ja-KO-bus
+ti-MO-the-üs
+JE-zus
+ma-RI-a
+SI-me-on
+za-cha-RI-as
+A-bra-ham
+I-za-äk
+JA-kob
+JO-zef
+MOY-zes
+DA-vid
+SAUL
+a-BES-sa-lom
+CHU-si
+JE-me-ni
+RA-hab
+CHA-na-än
+e-ze-CHI-as
+al-le-LU-ja

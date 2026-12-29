@@ -9,29 +9,29 @@ Loskoper
 # --- namen (Griekse vorm, keuze Marco)
 Abessalom
 Abimelech
-Abraäm
-Allelouja
+Abraham
+Alleluja
 Cham
 Chanaän
 Cherubin
-Chousi
-Dauid
-Geënna
+Chusi
+David
+Gehenna
 Jakob
-Jakobos
+Jakobus
 Jemeni
-Jesous
-Josef
-Joannes
+Jezus
+Jozef
+Johannes
 Izaäk
 Judeeërs
-Loukas
-Mariam
-Matthaios
-Moüses
-Raäb
-Saoul
-Sumeon
+Lukas
+Maria
+Mattheüs
+Moyzes
+Rahab
+Saul
+Simeon
 Zacharias
 
 # --- Hebreeuwse letters (rubrieken in psalm 118)

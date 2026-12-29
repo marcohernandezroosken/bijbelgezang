@@ -30,8 +30,8 @@ EN: Concordant and literal
   EN: One Greek word receives one fixed Dutch rendering, as far as the context allows.
 - Verwante Griekse woorden krijgen verschillende Nederlandse woorden, zodat het onderscheid zichtbaar blijft: ἐλπίζω *hopen* naast πέποιθα *vertrouwen stellen*, θυμός *woede* naast ὀργή *toorn*.
   EN: Related Greek words receive different Dutch words, so that the distinction remains visible: ἐλπίζω *hopen* (hope) beside πέποιθα *vertrouwen stellen* (put trust), θυμός *woede* (rage) beside ὀργή *toorn* (wrath).
-- Leidend voor een vaste weergave zijn Psalm 1–15 en Jakobos.
-  EN: Psalms 1–15 and Jakobos (James) set the standard for a fixed rendering.
+- Leidend voor een vaste weergave zijn Psalm 1–15 en Jakobus.
+  EN: Psalms 1–15 and James set the standard for a fixed rendering.
 - Griekse constructies blijven zichtbaar: deelwoorden (“verblijdende het hart”), herhalingen (“Ik heb wachtend gewacht”), meervouden (“de wegen van het leven”) en dubbele genitieven (“tot in de eeuwigheid van de eeuwigheid”).
   EN: Greek constructions remain visible: participles (“verblijdende het hart”), repetitions (“Ik heb wachtend gewacht”), plurals (“de wegen van het leven”) and double genitives (“tot in de eeuwigheid van de eeuwigheid”).
 - Bewust ouderwetse of zelfgemaakte woorden zijn toegestaan.
@@ -57,14 +57,14 @@ EN: Forms of address
 
 ### Namen
 EN: Names
-- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks: Dauid, Jesous, Moüses, Mariam, Abraäm, Matthaios, Loukas, Joannes, Jakobos. Ze staan zonder klemtoonteken, met een trema waar nodig (Daniël) en met een j vóór een klinker (Jesous).
-  EN: Personal names, and book names that are personal names, follow the Greek: Dauid, Jesous, Moüses, Mariam, Abraäm, Matthaios, Loukas, Joannes, Jakobos. They have no accent mark, a diaeresis where needed (Daniël) and a j before a vowel (Jesous).
-- De spiritus asper wordt weggelaten: Esajas, Oseë, Enoch.
-  EN: The rough breathing is omitted: Esajas, Oseë, Enoch.
-- Andere boeknamen, en namen van volken en plaatsen, blijven Nederlands: Korintiërs, Spreuken, Israël, Sion, Egypte.
-  EN: Other book names, and names of peoples and places, remain Dutch: Korintiërs, Spreuken, Israël, Sion, Egypte.
-- Χριστός is “de Gezalfde”, ᾅδης “Hades”, Γέεννα “Geënna” en δαιμόνιον “daimon”.
-  EN: Χριστός is “de Gezalfde” (the Anointed One), ᾅδης “Hades”, Γέεννα “Geënna” and δαιμόνιον “daimon”.
+- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moyzes, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Ambakum.
+  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moyzes, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Ambakum.
+- De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch.
+  EN: The rough breathing is omitted: Esaias, Oseë, Enoch.
+- Andere boeknamen, en namen van volken en plaatsen, blijven Nederlands: Korinthiërs, Spreuken, Israël, Sion, Egypte.
+  EN: Other book names, and names of peoples and places, remain Dutch: Korinthiërs, Spreuken, Israël, Sion, Egypte.
+- Χριστός is “de Gezalfde”, ᾅδης “Hades”, Γέεννα “Gehenna” en δαιμόνιον “daimon”.
+  EN: Χριστός is “de Gezalfde” (the Anointed One), ᾅδης “Hades”, Γέεννα “Gehenna” and δαιμόνιον “daimon”.
 
 ### Liturgie en zang
 EN: Liturgy and song

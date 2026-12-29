@@ -26,8 +26,8 @@ EN: Also related, but rare (no page of their own):
 - εὐμελής · bijvoeglijk naamwoord · welluidend · deutero 1 (Wijsh 17:17)
   EN: εὐμελής · adjective · melodious · deutero 1 (Wis 17:17)
 
-Woord uit [Jakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μέλος.
-EN: Word from [Jakobos 4:1–2](jakobos-4-1-2.md) in this word family: μέλος.
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μέλος.
+EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: μέλος.
 
 ## A. In stukken verdelen (offerdier, lichaam)
 EN: To cut in pieces (sacrificial animal, body)

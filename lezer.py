@@ -51,27 +51,27 @@ LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'),
 NT = [(n, s) for n, s, _ in bijbel.NT]
 # Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Joudith"),
 # op de Nederlandse en de Engelse site. (Nederlandse naam, Engelse naam)
-NAAM = {'jozua': ('Jesous Nauë', 'Jesous Nauë'), 'ruth': ('Routh', 'Routh'),
+NAAM = {'jozua': ('Jezus Nave', 'Jesus Nave'), 'ruth': ('Ruth', 'Ruth'),
         # Marco 26 dec.: overal 1-4 Koninkrijken en 2 Esdras, zonder andere naam tussen haakjes (het zoekveld kent de oude namen nog)
         '1-samuel': ('1 Koninkrijken', '1 Kingdoms'), '2-samuel': ('2 Koninkrijken', '2 Kingdoms'),
         '1-koningen': ('3 Koninkrijken', '3 Kingdoms'), '2-koningen': ('4 Koninkrijken', '4 Kingdoms'),
         # Marco 27 dec.: Paraleipomenon = Aanvullingen (EN Supplements, zoals NETS)
         '1-kronieken': ('1 Aanvullingen', '1 Supplements'), '2-kronieken': ('2 Aanvullingen', '2 Supplements'),
         '1-esdras': ('1 Esdras', '1 Esdras'), '2-esdras': ('2 Esdras', '2 Esdras'),
-        'esther': ('Esther', 'Esther'), 'judit': ('Joudith', 'Joudith'), 'tobit': ('Tobit', 'Tobit'),
+        'esther': ('Esther', 'Esther'), 'judit': ('Judith', 'Judith'), 'tobit': ('Tobit', 'Tobit'),
         'gebed-van-manasse': ('Gebed van Manasses', 'Prayer of Manasses'), 'job': ('Job', 'Job'),
         'wijsheid': ('Wijsheid van Salomon', 'Wisdom of Salomon'), 'sirach': ('Sirach', 'Sirach'),
-        'hosea': ('Oseë', 'Oseë'), 'amos': ('Amos', 'Amos'), 'micha': ('Michaias', 'Michaias'), 'joel': ('Joël', 'Joël'),
-        'obadja': ('Abdiou', 'Abdiou'), 'jona': ('Jonas', 'Jonas'), 'nahum': ('Naoum', 'Naoum'),
-        'habakuk': ('Ambakoum', 'Ambakoum'), 'sefanja': ('Sofonias', 'Sofonias'), 'haggai': ('Aggaios', 'Aggaios'),
-        'zacharia': ('Zacharias', 'Zacharias'), 'maleachi': ('Malachias', 'Malachias'), 'jesaja': ('Esajas', 'Esajas'),
-        'jeremia': ('Jeremias', 'Jeremias'), 'baruch': ('Barouch', 'Barouch'),
-        'brief-van-jeremia': ('Brief van Jeremias', 'Letter of Jeremias'), 'ezechiel': ('Jezekiël', 'Jezekiël'),
-        'susanna': ('Sousanna', 'Sousanna'), 'daniel': ('Daniël', 'Daniël'), 'enoch': ('Enoch', 'Enoch')}
-NAAM_EN_NT = {'matteus': 'Matthaios', 'marcus': 'Markos', 'lucas': 'Loukas', 'johannes': 'Joannes',
-              'jakobus': 'Jakobos', '1-petrus': '1 Petros', '2-petrus': '2 Petros', '1-johannes': '1 Joannes',
-              '2-johannes': '2 Joannes', '3-johannes': '3 Joannes', 'judas': 'Joudas', '1-timoteus': '1 Timotheos',
-              '2-timoteus': '2 Timotheos', 'titus': 'Titos', 'filemon': 'Filemon'}
+        'hosea': ('Oseë', 'Oseë'), 'amos': ('Amos', 'Amos'), 'micha': ('Micheas', 'Micheas'), 'joel': ('Joël', 'Joël'),
+        'obadja': ('Abdias', 'Abdias'), 'jona': ('Jonas', 'Jonas'), 'nahum': ('Nahum', 'Nahum'),
+        'habakuk': ('Ambakum', 'Ambakum'), 'sefanja': ('Sofonias', 'Sophonias'), 'haggai': ('Aggeüs', 'Aggeüs'),
+        'zacharia': ('Zacharias', 'Zacharias'), 'maleachi': ('Malachias', 'Malachias'), 'jesaja': ('Esaias', 'Esaias'),
+        'jeremia': ('Jeremias', 'Jeremias'), 'baruch': ('Baruch', 'Baruch'),
+        'brief-van-jeremia': ('Brief van Jeremias', 'Letter of Jeremias'), 'ezechiel': ('Ezechiël', 'Ezechiël'),
+        'susanna': ('Susanna', 'Susanna'), 'daniel': ('Daniël', 'Daniël'), 'enoch': ('Enoch', 'Enoch')}
+NAAM_EN_NT = {'matteus': 'Matthew', 'marcus': 'Mark', 'lucas': 'Luke', 'johannes': 'John',
+              'jakobus': 'James', '1-petrus': '1 Peter', '2-petrus': '2 Peter', '1-johannes': '1 John',
+              '2-johannes': '2 John', '3-johannes': '3 John', 'judas': 'Jude', '1-timoteus': '1 Timothy',
+              '2-timoteus': '2 Timothy', 'titus': 'Titus', 'filemon': 'Philemon'}
 OUDE_NAAM = {s: n for n, s in LXX}                 # voor het zoekveld: 'judit' vindt Joudith
 LXX = [(NAAM.get(s, (n,))[0], s) for n, s in LXX]
 EN_LXX = {'3-makkabeeen': '3 Maccabees', '4-makkabeeen': '4 Maccabees'}     # Brenton heeft ze niet in het Engels

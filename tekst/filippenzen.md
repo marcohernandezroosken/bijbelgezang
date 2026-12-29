@@ -19,10 +19,10 @@ transpose: G
 [9] Daarom heeft God Hem ook uitermate verhoogd,
     en Hem een Naam gegeven, die boven elke naam is,
 
-[10] zodat in de Naam van Jesous elke knie zich buigen zou:
+[10] zodat in de Naam van Jezus elke knie zich buigen zou:
     van degenen, die in de hemel, en die op het land, † en die onder het land zijn;
 
-[11] en iedere tong openlijk zou belijden: † “Jesous de Gezalfde is Heer”,
+[11] en iedere tong openlijk zou belijden: † “Jezus de Gezalfde is Heer”,
     tot de glorie van God de Vader.
 
 [doxologie]

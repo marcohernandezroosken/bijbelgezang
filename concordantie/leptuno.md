@@ -8,7 +8,7 @@ psalm 17: 43
 
 # λεπτύνω
 
-## A. Afgodsbeelden, altaren en heilige palen fijnmaken (hervormingen van Josia e.a.)
+## A. Afgodsbeelden, altaren en heilige palen fijnmaken (hervormingen van Josias e.a.)
 EN: Grinding idols, altars and groves to powder (the reforms of Josiah and others)
 
 Mogelijke vertalingen: verpulveren · fijnmalen · vergruizen

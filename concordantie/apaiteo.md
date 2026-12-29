@@ -40,8 +40,8 @@ EN: Also related, but rare (no page of their own):
 - προσαίτης · zelfstandig naamwoord · bedelaar · NT 2 (Mk 10:46, Joh 9:8)
   EN: προσαίτης · noun · beggar · NT 2 (Mark 10:46, John 9:8)
 
-Woord uit [Jakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
-EN: Word from [Jakobos 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
+EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
 
 ## A. Terugvragen, een schuld opeisen
 EN: To ask back, claim a debt

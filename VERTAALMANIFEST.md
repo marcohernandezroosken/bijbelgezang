@@ -48,7 +48,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
   Griekse woorden krijgen juist verschillende Nederlandse woorden, zodat het onderscheid in het
   Nederlands zichtbaar blijft (bv. ἐλπίζω *hopen* naast πέποιθα *vertrouwen stellen*; θυμός *woede*
   naast ὀργή *toorn*). Zie de tabel in § 4.
-- Leidend voor een vaste weergave zijn **Psalm 1–15 en Jakobos** (het nieuwere werk); oudere teksten
+- Leidend voor een vaste weergave zijn **Psalm 1–15 en Jakobus** (het nieuwere werk); oudere teksten
   zijn daarmee gelijkgetrokken.
 - **Griekse constructies blijven zichtbaar:** deelwoorden (“wetende dat”, “verlost zijnde”,
   “verblijdende het hart”), herhalingen als “Ik heb wachtend gewacht”, meervouden waar het Grieks
@@ -73,19 +73,20 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 - κύριος = **Heer** (nooit *Heere*); aanroep “o Heer”.
 
 ### Namen
-- **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen een eigen transliteratie van het
-  Grieks**, zonder klemtoonteken, met trema (Daniël) en j vóór een klinker (Jesous): Dauid, Jesous, Moüses, Mariam, Jakob, Abraäm, Izaäk, Josef, Saoul,
-  Abessalom, Zacharias, Sumeon, Raäb, Chanaän, Chousi, Jemeni.
-  Spiritus asper wordt weggelaten (Esajas, Oseë, Enoch).
-- Boeknamen: Matthaios, Markos, Loukas, Joannes, Jakobos, Petros, Joudas, Timotheos, Titos, Filemon;
-  Jesous Nauë, Routh, Samouël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Joudith, Tobit, Job, Salomon, Sirach,
-  Oseë, Amos, Michaias, Joël, Abdiou, Jonas, Naoum, Ambakoum, Sofonias, Aggaios, Zacharias, Malachias,
-  Esajas, Jeremias, Barouch, Jezekiël, Sousanna, Daniël, Manasses.
-  Niet-persoonsnamen blijven Nederlands: Korintiërs, Filippenzen, Kolossenzen, Spreuken, Psalmen,
+- **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen het Grieks via het
+  Latijn, in Nederlandse spelling** (Marco 29 dec.; was de Griekse transliteratie: Jesous, Dauid): de gewone Latijns-Nederlandse
+  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Ambakum). Een theta is altijd th: David, Jezus, Moyzes, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
+  Abessalom, Zacharias, Simeon, Rahab, Chanaän, Chusi, Jemeni.
+  Spiritus asper wordt weggelaten (Esaias, Oseë, Enoch).
+- Boeknamen: Mattheüs, Markus, Lukas, Johannes, Jakobus, Petrus, Judas, Timotheüs, Titus, Filemon;
+  Jezus Nave, Ruth, Samuël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Judith, Tobit, Job, Salomon, Sirach,
+  Oseë, Amos, Micheas, Joël, Abdias, Jonas, Nahum, Ambakum, Sofonias, Aggeüs, Zacharias, Malachias,
+  Esaias, Jeremias, Baruch, Ezechiël, Susanna, Daniël, Manasses.
+  Niet-persoonsnamen blijven Nederlands: Korinthiërs, Filippenzen, Kolossenzen, Spreuken, Psalmen,
   Makkabeeën (aanname, niet bevestigd).
 - Volks- en plaatsnamen zoals Israël, Sion, Egypte(naren), Judeeërs blijven Nederlands.
-- Χριστός = **de Gezalfde** (“Jesous de Gezalfde”), niet *Christus*.
-- ᾅδης = **Hades**; Γέεννα = **Geënna**; δαιμόνιον = **daimon**.
+- Χριστός = **de Gezalfde** (“Jezus de Gezalfde”), niet *Christus*.
+- ᾅδης = **Hades**; Γέεννα = **Gehenna**; δαιμόνιον = **daimon**.
 
 ### Liturgie en zang
 - **Geen Gloria Patri**: alles moet uit de Schrift komen. Na een gezongen psalm volgt de bijbelse
@@ -103,7 +104,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 
 | Wat | Schrijf |
 | --- | --- |
-| boek / hoofdstuk | `# Jakobos` / `## 2` |
+| boek / hoofdstuk | `# Jakobus` / `## 2` |
 | psalmkop | `# Psalm 11 (12) \| beginwoorden` |
 | versnummer | `[12]`, ook midden in een regel |
 | nieuwe alinea | lege regel |
@@ -113,7 +114,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 | OT-citaat in het NT (kleinkapitaal) | `{u zult uw naaste liefhebben}` |
 | voetnoot | `[^Of *tevergeefs*]`, `[^Let. *houd*]` (Let. = letterlijk) |
 | verwijzing | `[@Gen. 1:16]` |
-| opschrift psalm | `> Een psalm van Dauid.` |
+| opschrift psalm | `> Een psalm van David.` |
 | rubriek | `~ Diapsalma` |
 
 - Aanhalingstekens: typografisch “…” en ’ (’s nachts).
@@ -227,7 +228,7 @@ laat ze staan tenzij Marco anders beslist.
 
 ## 6. Woorden die goed zijn (geen spelfout)
 
-Namen (§ 2), de Hebreeuwse letters in Psalm 118 (Aleph … Tau), Diapsalma, Allelouja, Cherubin,
+Namen (§ 2), de Hebreeuwse letters in Psalm 118 (Aleph … Tau), Diapsalma, Alleluja, Cherubin,
 Loskoper, en deze bewuste vormen:
 
 barensnoden, behagens, bijwonerschappen, bovenwezenlijk, daimonen, daimonisch, gebrokenen,

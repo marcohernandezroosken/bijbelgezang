@@ -2,7 +2,7 @@
 # Niet gegenereerd; wordt niet bijgewerkt als de tekst in tekst/ verandert.
 label:         Psalm
 chapter:       13 (14)
-psalmtitle:    Ten einde toe; een psalm van Dauid.
+psalmtitle:    Ten einde toe; een psalm van David.
 heading:       De dwaas heeft in zijn hart gezegd
 toon:          IV.6
 transpose:     G

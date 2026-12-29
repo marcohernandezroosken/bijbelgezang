@@ -38,12 +38,12 @@ BRON_KJV = {"nl": "Tekst: King James Version (publiek domein).", "en": "Text: Ki
 # Hymnes en oden (alles uit de Schrift), in bijbelse volgorde:
 # (nummer, naam, bestand)  ->  bronnen/<bestand>.txt  ->  docs/oden/<bestand>.html
 ODES = [
-    ("1", "Ode van Moüses", "ode-mouses"),
+    ("1", "Ode van Moyzes", "ode-mouses"),
     ("2", "Zaligsprekingen", "zaligsprekingen"),
     ("3", "Het gebed van de Heer", "cant-onzevader"),      # Marco 19 dec.: ook in het Nederlands (toon VI, zoals Engels)
-    ("4", "Ode van Mariam", "ode-mariam"),
+    ("4", "Ode van Maria", "ode-mariam"),
     ("5", "Ode van Zacharias", "ode-zacharias"),
-    ("6", "Ode van Sumeon", "ode-sumeon"),
+    ("6", "Ode van Simeon", "ode-sumeon"),
     ("7", "Filippenzen-belijdenis", "ode-filippenzen"),
     ("8", "Kolossenzen-belijdenis", "ode-kolossenzen"),
 ]
@@ -434,7 +434,7 @@ def brenton(a, available):
 
 def bron_kort(heading):
     """'1 Corinthians 5:7–8; Romans 6:9–11' -> '1 Corinthians, Romans'; 'Revelation 4:8; 19:1' -> 'Revelation 4–19';
-    'Loukas 1:46–55' -> 'Loukas 1' (Marco 19 dec.: de hoofdstukken van de bron onder elk canticle)."""
+    'Lukas 1:46–55' -> 'Lukas 1' (Marco 19 dec.: de hoofdstukken van de bron onder elk canticle)."""
     boeken, boek = [], None                       # [(boek, [hoofdstukken])]
     for deel in heading.split(";"):
         m = re.match(r"^\s*(.*?)\s*(\d+):", deel)
@@ -504,7 +504,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
     bron_nl = {c[0]: bron_kort(cantica.plaats(c[3], cantica.NAMEN_NL)) for c in cantica.NT + cantica.OT}
     sleutel = canon_sleutel()
     rijen = []                                    # (slug, li-klasse, href of None, naam, bron, engels)
-    # Ode van Moüses (Exodus 15) heeft nog geen Nederlandse pagina; het Engelse 'Ode of Moüses at the sea' staat bij het OT
+    # Ode van Moyzes (Exodus 15) heeft nog geen Nederlandse pagina; het Engelse 'Ode of Moyzes at the sea' staat bij het OT
     for n, title, slug in ODES:
         if slug == "ode-mouses" and slug not in available:
             continue

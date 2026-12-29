@@ -4,7 +4,7 @@ alternatief: I.4
 pointering: palmer
 transpose: G
 
-> Een psalm van Dauid.
+> Een psalm van David.
 
 [1] Zing een nieuw lied voor de Heer,
     want de Heer heeft wonderen verricht.

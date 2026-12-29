@@ -119,6 +119,16 @@ BOEK_EN = {
 }
 
 
+# afkortingen op de site volgens de naamgeving (de .md-bestanden houden de oude afkorting)
+AFK_NL = {'Joz': 'Nave', 'Joz(A)': 'Nave(A)', 'Judit': 'Judith', 'Hos': 'Oseë', 'Micha': 'Mich', 'Jona': 'Jonas',
+          'Obadja': 'Abd', 'Hab': 'Amb', 'Sef': 'Sof', 'Hag': 'Agg', 'Jes': 'Esa', '1 Henoch': '1 Enoch'}
+
+
+def ref_nl(ref):
+    b, _, cv = ref.rpartition(' ')
+    return f'{AFK_NL.get(b, b)} {cv}' if b else ref
+
+
 def ref_en(ref):
     b, _, cv = ref.rpartition(' ')
     return f'{BOEK_EN.get(b, b)} {cv}' if b else ref
@@ -199,7 +209,7 @@ def to_html(text):
             item = inline(s[2:])
             m = re.match(r'<strong>(.*?)</strong>\s*(.*)', item)
             if m:
-                item = f'<strong>{tw(m.group(1), html.escape(ref_en(html.unescape(m.group(1))), quote=False))}</strong> <span class="gr">{m.group(2)}</span>'
+                item = f'<strong>{tw(html.escape(ref_nl(html.unescape(m.group(1))), quote=False), html.escape(ref_en(html.unescape(m.group(1))), quote=False))}</strong> <span class="gr">{m.group(2)}</span>'
             out.append(f'<li>{item}</li>')
         elif s.startswith('> '):
             out.append(f'<blockquote>{inline(s[2:])}</blockquote>')
@@ -253,7 +263,7 @@ def page(title, body, extra_css=''):
 
 
 TEL_EN = {'Henoch': '1 Enoch', 'Brenton': 'Brenton only'}
-TEL_NL = {'Henoch': '1 Henoch', 'Brenton': 'alleen Brenton'}
+TEL_NL = {'Henoch': '1 Enoch', 'Brenton': 'alleen Brenton'}
 
 
 def tel(v, d):
@@ -268,9 +278,9 @@ def ps17(v):
 
 
 def jak4(v):
-    """'1' of '1, 2' -> (nl, en); de boeknaam is in beide talen Jakobos."""
+    """'1' of '1, 2' -> (nl, en); Jakobus / James."""
     meer = ',' in v
-    return (f'Jakobos 4: {"verzen" if meer else "vers"} {v}', f'Jakobos 4: {"verses" if meer else "verse"} {v}')
+    return (f'Jakobus 4: {"verzen" if meer else "vers"} {v}', f'James 4: {"verses" if meer else "verse"} {v}')
 
 
 def meta_delen(meta):
@@ -299,9 +309,9 @@ def inleiding(meta, text):
     nl = (f'<p class="l-nl" lang="nl">Per vers: de Griekse tekst ({L} vet), daaronder de Engelse tekst van Brenton '
           f'(1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat {L} weergeeft '
           'onderstreept.</p>\n<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke '
-          'boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomo), Nieuwe Testament (Nestle 1904), '
-          'de Griekse tekst van Brenton en het Griekse 1 Henoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).'
-          + ('' if henoch else f' In 1 Henoch komt {L} niet voor.')
+          'boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), '
+          'de Griekse tekst van Brenton en het Griekse 1 Enoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).'
+          + ('' if henoch else f' In 1 Enoch komt {L} niet voor.')
           + (' Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.' if brenton else '') + '</p>')
     en = (f'<p class="l-en" lang="en">For each verse: the Greek text ({L} in bold), below it the English text of Brenton '
           f'(1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders {L} '

@@ -41,8 +41,8 @@ EN: Also related, but rare (no page of their own):
 - ἡδύοσμον · zelfstandig naamwoord · munt (letterlijk: wat aangenaam ruikt) · NT 2 (Mt 23:23, Lk 11:42)
   EN: ἡδύοσμον · noun · mint (literally: what smells sweet) · NT 2 (Matt 23:23, Luke 11:42)
 
-Woord uit [Jakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Jakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
+EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
 ## A. Smaak, wat aangenaam is
 EN: Taste, what is pleasant

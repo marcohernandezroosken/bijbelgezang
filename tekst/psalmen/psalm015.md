@@ -3,7 +3,7 @@ toon: I.1
 pointering: palmer
 transpose: G
 
-> Een inscriptie van Dauid.
+> Een inscriptie van David.
 
 [1] Bewaak Mij, o Heer,
     want op U heb Ik gehoopt.

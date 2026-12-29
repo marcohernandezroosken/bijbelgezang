@@ -2,6 +2,7 @@
 # Pas gerust aan en draai daarna opnieuw: python3 tools/naamgeving.py a b c d
 #
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
+# Sinds 29 dec. 2026 is kolom A de naamgeving van de hele site (Marco).
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
 #     In A en B wordt een Griekse theta altijd th.
 # C = Byzantijnse/moderne spelling, geen Latijnse vormen: eu = ev/ef, au = av/af, ai = e, ei = i, upsilon = y, beta = b,

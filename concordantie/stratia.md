@@ -62,8 +62,8 @@ EN: Also related, but rare (no page of their own):
 - καταστρατοπεδεύω · werkwoord · zich legeren · LXX 1 · deutero 3 (Joz 4:19, Judit 3:10, Judit 7:18, 2 Makk 4:22)
   EN: καταστρατοπεδεύω · verb · encamp · LXX 1 · deutero 3 (Josh 4:19, Jdt 3:10, Jdt 7:18, 2 Macc 4:22)
 
-Woord uit [Jakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: στρατεύω.
-EN: Word from [Jakobos 4:1–2](jakobos-4-1-2.md) in this word family: στρατεύω.
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: στρατεύω.
+EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: στρατεύω.
 
 ## A. Leger
 EN: Army

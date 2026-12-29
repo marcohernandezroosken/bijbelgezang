@@ -28,8 +28,8 @@ EN: Also related, but rare (no page of their own):
 - κατεπίθυμος · bijvoeglijk naamwoord · vol begeerte · deutero 1 (Judit 12:16)
   EN: κατεπίθυμος · adjective · very desirous · deutero 1 (Jdt 12:16)
 
-Woord uit [Jakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιθυμέω.
-EN: Word from [Jakobos 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιθυμέω.
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιθυμέω.
+EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιθυμέω.
 
 ## A. Iemand die begeert
 EN: One who desires

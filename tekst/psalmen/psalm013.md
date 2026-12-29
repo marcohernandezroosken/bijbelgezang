@@ -3,7 +3,7 @@ toon: IV.6
 pointering: palmer
 transpose: G
 
-> Ten einde toe; een psalm van Dauid.
+> Ten einde toe; een psalm van David.
 
 [1] De dwaas heeft in zijn hart gezegd: “Er is geen God”;
     zij hebben verdorven en zijn gruwelijk geworden in hun daden.

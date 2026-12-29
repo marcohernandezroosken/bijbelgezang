@@ -42,7 +42,7 @@
 [4] Daarop antwoordden zij hem allen: “Laten wij allen een eed zweren en elkaar allen onder een vloek stellen om niet van dit voornemen af te keren totdat wij het hebben uitgevoerd en deze daad hebben gedaan.”
 [5] Toen zwoeren zij allen samen en stelden elkaar daarbij onder een vloek.
 [6] Het waren tweehonderd die in de dagen van Jared neerdaalden op de top van het gebergte Hermoniïm. Zij noemden de berg Hermom, omdat zij daarop hadden gezworen en elkaar onder een vloek hadden gesteld.
-[7] Dit zijn de namen van hun oversten: Semiaza, hij was hun overste, Arathak, Kimbra, Sammane, Daniël, Arearos, Semiël, Jomiël, Chochariël, Ezekiël, Batriël, Sathiël, Atriël, Tamiël, Barakiël, Ananthna, Thoniël, Ramiël, Aseäl, Rakiël en Touriël.
+[7] Dit zijn de namen van hun oversten: Semiaza, hij was hun overste, Arathak, Kimbra, Sammane, Daniël, Arearos, Semiël, Jomiël, Chochariël, Ezechiël, Batriël, Sathiël, Atriël, Tamiël, Barakiël, Ananthna, Thoniël, Ramiël, Aseäl, Rakiël en Turiël.
 [8] Dit zijn hun aanvoerders over tien.
 
 ## 7
@@ -63,7 +63,7 @@
 
 ## 9
 
-[1] Toen bogen Michaël, Ouriël, Rafaël en Gabriël zich voorover. Vanuit de hemel zagen zij veel bloed dat op het land werd uitgegoten.
+[1] Toen bogen Michaël, Uriël, Rafaël en Gabriël zich voorover. Vanuit de hemel zagen zij veel bloed dat op het land werd uitgegoten.
 [2] Zij zeiden tegen elkaar: “De stem van hen die op het land schreeuwen, reikt tot de poorten van de hemel.”
 [3] De zielen van de mensen dienen een verzoek in en zeggen: “Breng onze rechtszaak voor de Allerhoogste.”
 [4] En zij zeiden tegen de Heer: “U bent Heer van de heren, God van de goden en Koning van de eeuwen. De troon van Uw glorie is voor alle generaties van de eeuw, en Uw naam is heilig, groot en gezegend tot in alle eeuwen.” Toen gaf de Allerhoogste de heilige aartsboodschappers bevel, en zij bonden hun opperhoofden en wierpen hen in de afgrond tot aan het oordeel.
@@ -80,7 +80,7 @@
 [1] Toen sprak de Allerhoogste hierover, de grote Heilige. Hij sprak en zei, en Hij zond Istraël naar de zoon van Lemech:
 [2] “Zeg hem in Mijn naam: ‘Verberg u’, en maak hem het komende einde bekend. Want heel het land gaat te gronde en er staat een vloed over heel het land te gebeuren; die zal alles wat erop is verdelgen.
 [3] Leer hem hoe hij kan ontkomen. Zijn zaad zal blijven in alle generaties van de eeuw.”
-[4] Tegen Rafaël zei Hij: “Bind Azaël aan voeten en handen en werp hem in de duisternis. Open de wildernis die in Dadouël is en werp hem daarin.
+[4] Tegen Rafaël zei Hij: “Bind Azaël aan voeten en handen en werp hem in de duisternis. Open de wildernis die in Daduël is en werp hem daarin.
 [5] Leg ruwe en scherpe stenen onder hem en bedek hem met de duisternis. Laat hem daar wonen tot in de eeuwen. Sluit zijn ogen af, zodat hij geen licht ziet.
 [6] Op de dag van het grote oordeel zal hij naar het brandende vuur worden weggevoerd.
 [7] Het land dat de boodschappers hebben verwoest zal worden genezen. Maak de genezing van het land bekend, zodat zij de wond genezen, zodat niet alle zonen van de mensen omkomen door heel het geheim dat de Wachters hebben opgedragen en aan hun zonen hebben geleerd.
@@ -209,16 +209,16 @@
 
 ## 19
 
-[1] En Ouriël zei tegen mij: “Hier zullen de boodschappers staan die zich met de vrouwen hebben vermengd. En hun geesten, die vele gedaanten aannemen, richten onder de mensen verderf aan en zullen hen misleiden om aan de daimonen te offeren, tot het grote oordeel waarin zij voor de voleinding geoordeeld zullen worden.
+[1] En Uriël zei tegen mij: “Hier zullen de boodschappers staan die zich met de vrouwen hebben vermengd. En hun geesten, die vele gedaanten aannemen, richten onder de mensen verderf aan en zullen hen misleiden om aan de daimonen te offeren, tot het grote oordeel waarin zij voor de voleinding geoordeeld zullen worden.
 [2] En de vrouwen van hen, van de boodschappers die overtreden hebben, zullen sirenen worden.”
 [3] En ik, Enoch, heb alleen de dingen gezien die te aanschouwen waren, de uiteinden van alles. Geen enkel mens zal zien zoals ik heb gezien.
 
 ## 20
 
 [1] Boodschappers van de machten.
-[2] Ouriël, een van de heilige boodschappers, die over de wereld en de Tartaros is *aangesteld*.
+[2] Uriël, een van de heilige boodschappers, die over de wereld en de Tartarus is *aangesteld*.
 [3] Rafaël, een van de heilige boodschappers, die over de geesten van de mensen is *aangesteld*.
-[4] Ragouël, een van de heilige boodschappers, die straf voltrekt aan de wereld van de lichten.
+[4] Raguël, een van de heilige boodschappers, die straf voltrekt aan de wereld van de lichten.
 [5] Michaël, een van de heilige boodschappers, aangesteld over de goede dingen van het volk en over de chaos.
 [6] Sariël, een van de heilige boodschappers, die over de geesten is *aangesteld* die in de geest zondigen.
 [7] Gabriël, een van de heilige boodschappers, die over het paradijs, de draken en de Cherubin is *aangesteld*. Zeven namen van aartsboodschappers.
@@ -230,7 +230,7 @@
 [2] En daar zag ik iets vreeswekkends. Ik zag geen hemel daarboven, en ik zag geen gefundeerd land, maar een ongevormde en vreeswekkende plaats.
 [3] En daar zag ik zeven van de sterren van de hemel, daarin gebonden en geworpen, als grote bergen en brandend in vuur.
 [4] Toen zei ik: “Om welke reden zijn zij gebonden, en waarom zijn zij hierheen geworpen?”
-[5] Toen zei Ouriël tegen mij, een van de heilige boodschappers die bij mij was en zelf over hen stond, en hij zei tegen mij: “Enoch, waarnaar vraagt u en waarover zoekt u zo gretig de waarheid?
+[5] Toen zei Uriël tegen mij, een van de heilige boodschappers die bij mij was en zelf over hen stond, en hij zei tegen mij: “Enoch, waarnaar vraagt u en waarover zoekt u zo gretig de waarheid?
 [6] Dit zijn die sterren van de hemel die het gebod van de Heer hebben overtreden. Hier zijn zij gebonden totdat tienduizend jaar vervuld zijn, de tijd van hun zonden.”
 [7] En vandaar reisde ik naar een andere plaats, vreeswekkender dan deze. Daar zag ik nog vreeswekkender dingen, een groot vuur dat daar brandde en vlamde. De plaats had een spleet tot aan de afgrond en was vol zuilen van groot vuur die neerdaalden. Ik kon maat noch breedte zien of schatten.
 [8] Toen zei ik: “Hoe vreeswekkend is die plaats en hoe huiveringwekkend om te zien!”
@@ -259,7 +259,7 @@
 [1] Vandaar trok ik naar een andere plaats, naar het westen, bij de uiteinden van het land.
 [2] Ik zag vuur dat voortliep, niet rustte en zijn loop niet onderbrak. Overdag en ’s nachts ging het onafgebroken door.
 [3] Ik vroeg: “Wat is dit dat geen rust heeft?”
-[4] Toen antwoordde Ragouël, een van de heilige boodschappers die bij mij was: “Dit is de loop van het vuur. Het vuur in het westen jaagt alle lichten van de hemel voort.”
+[4] Toen antwoordde Raguël, een van de heilige boodschappers die bij mij was: “Dit is de loop van het vuur. Het vuur in het westen jaagt alle lichten van de hemel voort.”
 
 ## 24
 
@@ -464,10 +464,10 @@
 
 ## 106
 
-[1] En na verloop van tijd nam Mathousalek een vrouw voor mijn zoon. En zij baarde een zoon en noemde zijn naam Lamech. De rechtvaardigheid werd vernederd tot op die dag. En toen hij op leeftijd kwam, nam hij voor hem een vrouw, en zij baarde hem een kind.
+[1] En na verloop van tijd nam Mathusalek een vrouw voor mijn zoon. En zij baarde een zoon en noemde zijn naam Lamech. De rechtvaardigheid werd vernederd tot op die dag. En toen hij op leeftijd kwam, nam hij voor hem een vrouw, en zij baarde hem een kind.
 [2] En toen het kind geboren werd, was het lichaam witter dan sneeuw en roder dan een roos. Het haar was helemaal wit, als witte wol, en gekruld en glorievol. En toen hij zijn ogen opende, straalde het huis als de zon.
 [3] En hij stond op uit de handen van de vroedvrouw, en hij opende zijn mond en zegende de Heer.
-[4] En Lamech werd bevreesd voor hem en vluchtte. En hij kwam bij Mathousalek, zijn vader, en zei tegen hem:
+[4] En Lamech werd bevreesd voor hem en vluchtte. En hij kwam bij Mathusalek, zijn vader, en zei tegen hem:
 [5] Er is mij een andersoortig kind geboren, niet gelijk aan de mensen, maar aan de kinderen van de boodschappers van de hemel, en zijn gestalte is anders, niet gelijk aan ons. Zijn ogen zijn als de stralen van de zon, en zijn gezicht is glorievol.
 [6] En ik vermoed dat hij niet uit mij is, maar uit een boodschapper, en ik vrees hem, dat er misschien iets in zijn dagen in het land zal gebeuren.
 [7] En ik verzoek *u*, ⟦vader, en⟧ ik smeek *u*: ga naar Eno⟦ch, onze vader, en vraag⟧ […]
@@ -488,4 +488,4 @@
 
 [1] Toen aanschouwde ik wat geschreven stond ⟦op die tafelen⟧, dat de ene generatie er⟦ger zal zijn⟧ dan de andere. En ik zag dit totdat een generatie van rechtvaardigheid ⟦opstaat⟧. En het kwaad zal vergaan en de zonde zal weggaan van het land, en de goede dingen zullen op het land komen, over hen.
 [2] En nu, loop weg, kind, en geef Lamech, uw zoon, te kennen dat dit kind dat geboren is naar recht zijn kind is en niet bedrieglijk.
-[3] En toen Mathousalek de woorden van Enoch, zijn vader, hoorde, want hij had hem *dit* op verborgen wijze geopenbaard, en zijn naam werd Noë genoemd, die het land vrolijk maakt na de ondergang.
+[3] En toen Mathusalek de woorden van Enoch, zijn vader, hoorde, want hij had hem *dit* op verborgen wijze geopenbaard, en zijn naam werd Noë genoemd, die het land vrolijk maakt na de ondergang.

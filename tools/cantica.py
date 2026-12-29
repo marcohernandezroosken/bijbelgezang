@@ -12,16 +12,16 @@ Versnummers volgen de bronnen in bronnen/engels/ (Brenton-telling voor de LXX).
 
 NT = [
     ("cant-onzevader", "Het gebed van de Heer", "The Lord's Prayer", [("nt", "matteus", 6, 9, 13)]),
-    ("cant-romeinen-11", "Ode van Paulos", "Ode of Paulos", [("nt", "romeinen", 11, 33, 36)]),
+    ("cant-romeinen-11", "Ode van Paulus", "Ode of Paul", [("nt", "romeinen", 11, 33, 36)]),
     ("cant-liefde", "Hymne van de liefde", "Hymn of love", [("nt", "1-korintiers", 13, 4, 13)]),
     ("cant-timotheos", "Het Mysterie van de Godvrucht", "The Mystery of Godliness",   # Marco 27 dec. (1 Tim. 3:16); was "De getrouwe woorden"
      # Marco 27 dec.: 1 Tim. 1:15 en 6:15-16 eruit
-     # Marco 27 dec. (avond): Titos 3:3-8 er weer uit (stond er sinds 24 dec. bij; de regels voor titus hieronder in
+     # Marco 27 dec. (avond): Titus 3:3-8 er weer uit (stond er sinds 24 dec. bij; de regels voor titus hieronder in
      # WEGLATEN, INDELING, VERTELLING en RUBRIEK_KORT zijn nu ongebruikt)
      [("nt", "1-timoteus", 3, 16, 16), ("nt", "2-timoteus", 2, 11, 13)]),
     # Marco 21 dec.: Hebreeën 11:4-40 als één hymne
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
-    ("cant-petros", "Belijdenis uit 1 Petros", "Confession from 1 Petros", [("nt", "1-petrus", 2, 22, 24)]),
+    ("cant-petros", "Belijdenis uit 1 Petrus", "Confession from 1 Peter", [("nt", "1-petrus", 2, 22, 24)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
     # (beschrijvende titel; 23 dec.: "uit"); 26 dec.: gesplitst in I en II
     # Marco 29 dec.: I eindigt precies op de doxologie van 5:13 met het vaste "Amen" (VERVANG),
@@ -42,22 +42,22 @@ NT = [
 # (Ex. 15:1, Deut. 31:30), anders de soort tekst volgens het Grieks: gebed (προσευχή), zegening (εὐλογῶ/εὐλογητός), hymne (ὕμνος),
 # lofprijzing (αἴνεσις), lied (ᾆσμα)
 OT = [
-    ("cant-mouses-zee", "Ode van Moüses bij de zee", "Ode of Moüses at the sea", [("lxx", "exodus", 15, 1, 19)]),
-    ("cant-mouses-1", "Ode van Moüses I", "Ode of Moüses I", [("lxx", "deuteronomium", 32, 1, 21)]),
-    ("cant-mouses-2", "Ode van Moüses II", "Ode of Moüses II", [("lxx", "deuteronomium", 32, 22, 43)]),
+    ("cant-mouses-zee", "Ode van Moyzes bij de zee", "Ode of Moyses at the sea", [("lxx", "exodus", 15, 1, 19)]),
+    ("cant-mouses-1", "Ode van Moyzes I", "Ode of Moyses I", [("lxx", "deuteronomium", 32, 1, 21)]),
+    ("cant-mouses-2", "Ode van Moyzes II", "Ode of Moyses II", [("lxx", "deuteronomium", 32, 22, 43)]),
     ("cant-anna", "Gebed van Anna", "Prayer of Anna", [("lxx", "1-samuel", 2, 1, 10)]),
     ("cant-david", "Zegening van David", "Blessing of David", [("lxx", "1-kronieken", 29, 10, 13)]),
     ("cant-tobit-1", "Gebed van Tobit I", "Prayer of Tobit I", [("lxx", "tobit", 13, 1, 8)]),
     ("cant-tobit-2", "Gebed van Tobit II", "Prayer of Tobit II", [("lxx", "tobit", 13, 9, 18)]),
-    ("cant-ioudith", "Lofprijzing van Joudith", "Praise of Joudith", [("lxx", "judit", 16, 2, 17)]),
+    ("cant-ioudith", "Lofprijzing van Judith", "Praise of Judith", [("lxx", "judit", 16, 2, 17)]),
     ("cant-wijsheid", "Gebed van Salomon", "Prayer of Salomon", [("lxx", "wijsheid", 9, 1, 12)]),
-    ("cant-sirach", "Gebed van Jesous Sirach", "Prayer of Jesous Sirach", [("lxx", "sirach", 33, 1, 11), ("lxx", "sirach", 36, 17, 22)]),
+    ("cant-sirach", "Gebed van Jezus Sirach", "Prayer of Jesus Sirach", [("lxx", "sirach", 33, 1, 11), ("lxx", "sirach", 36, 17, 22)]),
     ("cant-wijngaard", "Lied van de wijngaard", "Song of the vineyard", [("lxx", "jesaja", 5, 1, 7)]),
-    ("cant-esaias-12", "Zegening van Esajas", "Blessing of Esajas", [("lxx", "jesaja", 12, 1, 6)]),
+    ("cant-esaias-12", "Zegening van Esaias", "Blessing of Esaias", [("lxx", "jesaja", 12, 1, 6)]),
     ("cant-esaias-26a", "Lied van de sterke stad", "Song of the strong city", [("lxx", "jesaja", 26, 1, 7)]),
-    ("cant-esaias-26b", "Gebed van Esajas", "Prayer of Esajas", [("lxx", "jesaja", 26, 8, 20)]),
-    ("cant-ezekias", "Gebed van Ezekias", "Prayer of Ezekias", [("lxx", "jesaja", 38, 10, 20)]),
-    ("cant-esaias-42", "Hymne van Esajas", "Hymn of Esajas", [("lxx", "jesaja", 42, 10, 12)]),
+    ("cant-esaias-26b", "Gebed van Esaias", "Prayer of Esaias", [("lxx", "jesaja", 26, 8, 20)]),
+    ("cant-ezekias", "Gebed van Ezechias", "Prayer of Ezechias", [("lxx", "jesaja", 38, 10, 20)]),
+    ("cant-esaias-42", "Hymne van Esaias", "Hymn of Esaias", [("lxx", "jesaja", 42, 10, 12)]),
     ("cant-ieremias-14", "Gebed van Jeremias", "Prayer of Jeremias", [("lxx", "jeremia", 14, 17, 21)]),
     ("cant-azarias", "Gebed van Azarias", "Prayer of Azarias", [("lxx", "daniel", 3, 26, 45)]),
     ("cant-gezegend", "Hymne van de drie jongemannen I", "Hymn of the three young men I", [("lxx", "daniel", 3, 52, 56)]),
@@ -86,7 +86,7 @@ OT = [
     ("cant-klaagliederen-5", "Klaagliederen V", "Lamentations V",
      [("lxx", "klaagliederen", 5, 1, 22)]),
     ("cant-ionas", "Gebed van Jonas", "Prayer of Jonas", [("lxx", "jona", 2, 3, 10)]),
-    ("cant-ambakoum", "Gebed van Ambakoum", "Prayer of Ambakoum", [("lxx", "habakuk", 3, 2, 19)]),
+    ("cant-ambakoum", "Gebed van Ambakum", "Prayer of Ambakum", [("lxx", "habakuk", 3, 2, 19)]),
     ("cant-manasses", "Gebed van Manasses", "Prayer of Manasses", [("lxx", "gebed-van-manasse", 1, 1, 15)]),
 ]
 
@@ -121,7 +121,7 @@ TONEN = {
 WEGLATEN = {("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
             ("openbaring", "19:4"): "*", ("titus", "3:3"): "For "}   # Marco 24 dec.: begint bij "we ourselves also"
 # WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt
-WEGLATEN_EIND = {# Marco 23 dec.: Belijdenis van Petros eindigt bij "should live unto righteousness" (de rest spreekt
+WEGLATEN_EIND = {# Marco 23 dec.: Belijdenis van Petrus eindigt bij "should live unto righteousness" (de rest spreekt
                   # de lezer("s) aan met "ye").
                   ("1-petrus", "2:24"): ": by whose stripes ye were healed."}
 AANHANGEN = {("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
@@ -131,7 +131,7 @@ VERVANG = {("1-petrus", "2:22"): ("Who did no sin", "He who did not sin"),
            # Marco 29 dec.: Oden uit Openbaring I eindigt op de doxologie, met hetzelfde "Amen" als elders
            ("openbaring", "5:13"): ("for ever and ever.", "for ever and ever. Amen.")}
 
-# Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timotheos): (boek, "h:v") -> de gezongen tekst met
+# Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timotheüs): (boek, "h:v") -> de gezongen tekst met
 # " / " tussen de halfregels en " † " bij een buiging. Zonder de tekens moet de tekst gelijk zijn aan de bron.
 INDELING = {
     # Lied van de liefde (Marco 19 dec.): korte zinsdelen niet elk een eigen halfregel, maar twee halfregels met buigingen
@@ -234,9 +234,9 @@ INDELING = {
 # de bestaande oden in de NT-cyclus (Nederlandse pagina in docs/oden/, Engelse in docs/en/psalms/)
 BESTAAND = {
     "zaligsprekingen": ("Zaligsprekingen", "The Beatitudes"),
-    "ode-mariam": ("Ode van Mariam", "Ode of Mariam"),
+    "ode-mariam": ("Ode van Maria", "Ode of Mary"),
     "ode-zacharias": ("Ode van Zacharias", "Ode of Zacharias"),
-    "ode-sumeon": ("Ode van Sumeon", "Ode of Sumeon"),
+    "ode-sumeon": ("Ode van Simeon", "Ode of Simeon"),
     "ode-filippenzen": ("Filippenzen-belijdenis", "Philippians confession"),
     "ode-kolossenzen": ("Kolossenzen-belijdenis", "Colossians confession"),
 }
@@ -319,19 +319,20 @@ VERTELLING = {
 }
 
 # RUBRIEK_KORT: (boek, "h:v") -> kortere rubriek voor een vers dat in VERTELLING helemaal verhaal ("*") is
-# (Marco 27 dec.: van Titos 3:8 alleen "This is a faithful saying", vóór 3:3-7).
+# (Marco 27 dec.: van Titus 3:8 alleen "This is a faithful saying", vóór 3:3-7).
 RUBRIEK_KORT = {("titus", "3:8"): "This is a faithful saying:"}
 
-NAMEN_NL = {"johannes": "Joannes", "romeinen": "Romeinen", "1-korintiers": "1 Korintiërs", "efeziers": "Efeziërs",
-            "1-timoteus": "1 Timotheos", "2-timoteus": "2 Timotheos", "titus": "Titos", "hebreeen": "Hebreeën",
-            "1-petrus": "1 Petros", "1-johannes": "1 Joannes", "openbaring": "Openbaring", "judas": "Joudas", "lucas": "Loukas", "matteus": "Matthaios",
+NAMEN_NL = {"johannes": "Johannes", "romeinen": "Romeinen", "1-korintiers": "1 Korinthiërs", "efeziers": "Efeziërs",
+            "1-timoteus": "1 Timotheüs", "2-timoteus": "2 Timotheüs", "titus": "Titus", "hebreeen": "Hebreeën",
+            "1-petrus": "1 Petrus", "1-johannes": "1 Johannes", "openbaring": "Openbaring", "judas": "Judas", "lucas": "Lukas", "matteus": "Mattheüs",
             "exodus": "Exodus", "deuteronomium": "Deuteronomium", "1-samuel": "1 Koninkrijken", "1-kronieken": "1 Aanvullingen",
-            "tobit": "Tobit", "judit": "Joudith", "wijsheid": "Wijsheid", "sirach": "Sirach", "jesaja": "Esajas",
-            "jeremia": "Jeremias", "ezechiel": "Jezekiël", "daniel": "Daniël", "jona": "Jonas", "habakuk": "Ambakoum",
+            "tobit": "Tobit", "judit": "Judith", "wijsheid": "Wijsheid", "sirach": "Sirach", "jesaja": "Esaias",
+            "jeremia": "Jeremias", "ezechiel": "Ezechiël", "daniel": "Daniël", "jona": "Jonas", "habakuk": "Ambakum",
             "gebed-van-manasse": "Gebed van Manasses", "hooglied": "Hooglied", "klaagliederen": "Klaagliederen"}
 NAMEN_EN = dict(NAMEN_NL, romeinen="Romans", efeziers="Ephesians", hebreeen="Hebrews", openbaring="Revelation", lucas="Luke", matteus="Matthew",
                 deuteronomium="Deuteronomy", wijsheid="Wisdom", hooglied="Song of Songs", klaagliederen="Lamentations", **{"1-korintiers": "1 Corinthians", "1-samuel": "1 Kingdoms",
-                "1-kronieken": "1 Supplements", "gebed-van-manasse": "Prayer of Manasses"})
+                "1-kronieken": "1 Supplements", "gebed-van-manasse": "Prayer of Manasses",
+                "johannes": "John", "1-timoteus": "1 Timothy", "2-timoteus": "2 Timothy", "1-petrus": "1 Peter", "1-johannes": "1 John", "judas": "Jude"})
 
 
 def plaats(ranges, namen):

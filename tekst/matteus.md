@@ -1,8 +1,8 @@
-# Matthaios
+# Mattheüs
 
 ## 5
 
-### zaligsprekingen | Zaligsprekingen | Matthaios 5:3–12
+### zaligsprekingen | Zaligsprekingen | Mattheüs 5:3–12
 toon: I.1
 pointering: palmer
 transpose: G
@@ -42,7 +42,7 @@ transpose: G
 ## 6
 bron: De Liturgie (Onze Vader)
 
-### cant-onzevader | Het gebed van de Heer | Matthaios 6:9–13
+### cant-onzevader | Het gebed van de Heer | Mattheüs 6:9–13
 toon: VI
 pointering: palmer
 transpose: G

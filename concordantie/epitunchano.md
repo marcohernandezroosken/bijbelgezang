@@ -45,8 +45,8 @@ EN: Also related, but rare (no page of their own):
 - ἀτυχία · zelfstandig naamwoord · ongeluk, tegenslag · deutero 2 (2 Makk 12:30, 2 Makk 14:14)
   EN: ἀτυχία · noun · misfortune · deutero 2 (2 Macc 12:30, 2 Macc 14:14)
 
-Woord uit [Jakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Jakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
+EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
 ## A. Verkrijgen wat men zoekt of verwacht
 EN: To obtain what one seeks or expects

@@ -5,12 +5,12 @@ schrijft er de LaTeX van (latex/boeken/, voor bijbel.tex). latex2bron.py maakt e
 van de site van, met pointering.
 
 Notatie (kort):
-  # Jakobos                       boek (bestand tekst/<slug>.md)
+  # Jakobus                       boek (bestand tekst/<slug>.md)
   ## 2                            hoofdstuk
   # Psalm 11 (12) | beginwoorden  psalm (bestand tekst/psalmen/psalm011.md)
-  ### ode-mariam | Ode van Mariam | Loukas 1:46–55     een gezongen ode (tot de volgende kop of ---)
+  ### ode-mariam | Ode van Maria | Lukas 1:46–55     een gezongen ode (tot de volgende kop of ---)
   toon: VII.1                     gegevens, direct onder de kop
-  > Een psalm van Dauid.          opschrift
+  > Een psalm van David.          opschrift
   [12]                            versnummer
   *woorden*  {citaat}  [^voetnoot]  [@verwijzing]
   lege regel = alinea; bijbeltekst: een regel die inspringt = poëzie

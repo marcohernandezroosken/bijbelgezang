@@ -42,8 +42,8 @@ EN: Also related, but rare (no page of their own):
 - πολεμοτροφέω · werkwoord · de oorlog gaande houden · deutero 3 (2 Makk 10:14, 2 Makk 10:15, 2 Makk 14:6)
   EN: πολεμοτροφέω · verb · keep up the war · deutero 3 (2 Macc 10:14, 2 Macc 10:15, 2 Macc 14:6)
 
-Woord uit [Jakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Jakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
+EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
 ## A. Oorlog of veldslag tussen volken en legers
 EN: War or battle between peoples and armies

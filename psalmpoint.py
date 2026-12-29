@@ -18,7 +18,7 @@ INPUT FILE   (see psalm14.txt)
 ----------
     label:       Psalm            (header line 1 is "PSALM 14")
     chapter:     14
-    psalmtitle:  Een psalm van Dauid.
+    psalmtitle:  Een psalm van David.
     heading:     auto             (auto = first 5 words of verse 1; or write it)
     heading_words: 5
     subtitle:    Toon VIII.5

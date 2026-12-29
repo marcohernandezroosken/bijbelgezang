@@ -1,14 +1,14 @@
-# Loukas
+# Lukas
 
 ## 1
 
-### ode-mariam | Ode van Mariam | Loukas 1:46–55
+### ode-mariam | Ode van Maria | Lukas 1:46–55
 toon: VIII.1
 plechtig: ja
 psalmgewijs: standaard
 transpose: G
 
-> En Mariam zei:
+> En Maria zei:
 
 [46] [formule] “Mijn ziel maakt de Heer groot,
 [47] [formule] en mijn geest heeft zich verheugd in God mijn Redder,
@@ -35,11 +35,11 @@ transpose: G
     om Zijn genade te gedenken.
 
 [55] Zoals Hij gesproken heeft tot onze vaders:
-    tot Abraäm, en zijn zaad tot in eeuwigheid.”
+    tot Abraham, en zijn zaad tot in eeuwigheid.”
 
 [doxologie]
 
-### ode-zacharias | Ode van Zacharias | Loukas 1:68–79
+### ode-zacharias | Ode van Zacharias | Lukas 1:68–79
 toon: II.1-nl
 plechtig: ja
 psalmgewijs: standaard
@@ -52,7 +52,7 @@ transpose: G
     en loskoping teweeggebracht voor Zijn volk,
 
 [69] en Hij heeft een hoorn van redding opgeheven
-    in het huis van Dauid, Zijn knecht,
+    in het huis van David, Zijn knecht,
 
 [70] zoals Hij gesproken heeft tot Zijn heilige profeten,
     die er vanaf de eeuwigheid geweest zijn:
@@ -64,7 +64,7 @@ transpose: G
     en om Zijn heilig testament te gedenken;
 
 [73] de eed die Hij gezworen heeft
-    aan Abraäm, onze vader;
+    aan Abraham, onze vader;
     om ons te geven dat wij, †
 
 [74] verlost zijnde uit de hand van onze vijanden,
@@ -89,7 +89,7 @@ transpose: G
 
 ## 2
 
-### ode-sumeon | Ode van Sumeon | Loukas 2:29–32
+### ode-sumeon | Ode van Simeon | Lukas 2:29–32
 toon: III.1
 pointering: palmer
 transpose: G
