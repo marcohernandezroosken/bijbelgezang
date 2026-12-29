@@ -62,6 +62,7 @@ voordat u een psalm, ode of canticle naloopt of het algoritme wijzigt.
 | Een vers dat te kort is voor een eigen paar met reciteernoot: een † erachter en verbinden met het vers erna. | `My soul, praise the Lord. †` + Ps. 145:2 | 26 dec. |
 | Regels zijn niet te lang, maar ook niet té snel gebroken. | | 6 en 19 dec. |
 | Zeer korte opsommingen van vier of meer delen samenvoegen tot regels van redelijke lengte, of splitsen als de tekst lang is. | Tit. 3:3 | 24 dec. |
+| Enter = volgende helft van de melodie (mediatie of slot); lege regel = de melodie opnieuw; `+` = verder op dezelfde helft, ook over een versgrens. Geen `[formule]`-haken nodig. | `tekst/engels/hymne-van-de-liefde.md` | 29 dec. |
 | Regels niet samenvoegen als Marco dat niet zelf met een + heeft aangegeven. In `tekst/` is elke regel een halfregel. | Ps. 17:2–3 | 14 dec. |
 | **NT-canticles** hoeven niet strikt één melodie per vers te hebben: een vers van vier delen mag over twee melodieën. | 1 Tim. 3:16 (zes halfregels) | 19 dec. |
 
@@ -103,7 +104,7 @@ De regel volgens het algoritme is `zo |niet!`; haal de `|` in tekst/psalmen/psal
 3. Los een fout op in het **algoritme** als die vaker voorkomt. Leg alleen een echt uitzonderingsgeval met de hand vast:
    - Nederlands: `|`, `†` en regels in `tekst/`;
    - Engelse psalmen: `INDELING` in `tools/brenton_psalmen.py`;
-   - canticles en Engelse odes: `INDELING` in `tools/cantica.py`.
+   - canticles en Engelse odes: `tekst/engels/<naam>.md` als dat bestand er is, anders `INDELING` in `tools/cantica.py`.
 4. Maak de bronnen opnieuw en bekijk **alle** verschillen, ook in de andere gezangen.
 5. Controleer: geen halfregel zonder reciteernoot, elk gezang een even aantal halfregels, tekst ongewijzigd.
 6. Bewaar een lijst van de verschillen (projectmap `pointering/`) en meld kort wat er per gezang is veranderd.

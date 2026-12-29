@@ -49,10 +49,10 @@ transpose: G
 
 [9] Onze Vader die in de hemelen is,
     laat Uw Naam geheiligd worden.
-[10] Laat Uw koninkrijk komen;
+[10] Laat Uw koninkrijk komen; †
     laat Uw wil gebeuren,
     zoals in de hemel, zo ook op het land.
-[11] Geef ons vandaag ons bovenwezenlijk brood.
+[11] Geef ons vandaag ons bovenwezenlijk brood. †
 [12] En vergeef ons onze schulden,
     zoals ook wij onze schuldenaren vergeven.
 [13] En leid ons niet in beproeving,

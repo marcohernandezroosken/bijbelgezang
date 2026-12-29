@@ -225,6 +225,73 @@ def hand(indeling):
     return regels, None
 
 
+REGELS = os.path.join(ROOT, "tekst", "engels")
+
+
+def regelbestanden():
+    """tekst/engels/*.md (Marco 29 dec.): de regelverdeling van een Engels canticle, met alleen enters, lege regels en
+    plussen. -> {slug: (bestand, [(vers, tekst zonder tekens)], [regels per vers voor de bron])}. Welke regels een
+    formule krijgen bepaalt latex2bron.roles, dezelfde regels als voor de Nederlandse gezangen."""
+    import latex2bron
+    out = {}
+    for naam in sorted(os.listdir(REGELS)) if os.path.isdir(REGELS) else []:
+        if not naam.endswith(".md"):
+            continue
+        rel = f"tekst/engels/{naam}"
+        slug, body, eigenaar, nummers = None, [], [], []        # eigenaar[i] = index in nummers van body[i]
+        for ln, line in enumerate(open(os.path.join(REGELS, naam), encoding="utf-8").read().splitlines(), 1):
+            s = line.strip()
+            m = re.match(r"^gezang\s*:\s*(\S+)$", s)
+            if m and not nummers:
+                slug = m.group(1)
+                continue
+            if s.startswith(("#", ">")):                        # titel en uitleg
+                continue
+            if not s:
+                body.append("")
+                eigenaar.append(None)
+                continue
+            stukjes = [d.strip() for d in re.split(r"(?=\[\d+\])", s) if d.strip()]
+            for k, d in enumerate(stukjes):
+                m = re.match(r"^\[(\d+)\]\s*(.*)$", d)
+                if m:
+                    nummers.append(m.group(1))
+                    d = m.group(2)
+                if not nummers:
+                    raise SystemExit(f"{rel}:{ln}: tekst vóór het eerste versnummer (bv. [4])")
+                delen = [" ".join(x.split()) for x in re.split(r"(?:^|(?<=\s))[+†](?=\s|$)", d)]
+                door = delen[-1] == "" or k < len(stukjes) - 1  # eindigt op '+', of het volgende vers op dezelfde regel
+                delen = [x for x in delen if x]
+                if not delen:
+                    # een losse '+' (op een eigen regel of vóór de tekst): de regel ervoor loopt door
+                    vorige = next((i for i in range(len(body) - 1, -1, -1) if body[i]), None)
+                    if vorige is not None and not m and not body[vorige].endswith("†"):
+                        body[vorige] += " †"
+                    continue
+                for j, x in enumerate(delen):
+                    body.append("   " + x + (" †" if door or j < len(delen) - 1 else ""))
+                    eigenaar.append(len(nummers) - 1)
+        if not slug:
+            raise SystemExit(f"{rel}: de regel 'gezang: cant-...' ontbreekt")
+        rol = latex2bron.roles(body)
+        teksten, regels = [""] * len(nummers), [[] for _ in nummers]
+        for i, k in enumerate(eigenaar):
+            if k is None:
+                continue
+            x = body[i].strip()
+            kaal = x.removesuffix(" †")
+            teksten[k] = (teksten[k] + " " + kaal).strip()
+            if rol[i]:
+                *voor, laatste = kaal.split()
+                regels[k].append(" ".join(voor + ["|" + laatste]))
+            else:
+                if x == kaal:
+                    print(f"LET OP: {rel}: oneven aantal regels tussen twee lege regels; deze regel wordt gereciteerd: {kaal}")
+                regels[k].append(kaal + " †")
+        out[slug] = (rel, list(zip(nummers, teksten)), regels)
+    return out
+
+
 def noten(toon):
     """(aantal noten mediatie, aantal noten slot) van een toon uit modi.txt."""
     import psalmpoint as pp
@@ -426,7 +493,7 @@ AFK = {"1-korintiers": "1 Kor.", "1-kronieken": "1 Aanv.", "1-petrus": "1 Petr."
        "romeinen": "Rom.", "sirach": "Sir.", "titus": "Tit.", "tobit": "Tob.", "wijsheid": "Wijsh."}
 
 
-def maak_cant(slug, naam, ranges, plaats, toon):
+def maak_cant(slug, naam, ranges, plaats, toon, eigen=None):
     """Een canticle uit tools/cantica.py (één of meer stukken). Zonder toon: recto tono (geen '|').
     Verhalende woorden (cantica.VERTELLING) worden een rubriek: cursief, niet gezongen."""
     import cantica
@@ -520,7 +587,19 @@ def maak_cant(slug, naam, ranges, plaats, toon):
     eerste = True
     gez = [k for k, x in enumerate(verzen) if x[1]]
     nt = all(r[0] == "nt" for r in ranges)
-    plan, nr = verdeel([verzen[k][1] for k in gez], {i: hand(handplan[k]) for i, k in enumerate(gez) if k in handplan}, nt), 0
+    if eigen:                                      # tekst/engels/: de regelverdeling van Marco, tekst zoals de bron
+        rel, gegeven, regels = eigen
+        bron = [(verzen[k][0], " ".join(verzen[k][1].split())) for k in gez]
+        if [v for v, _ in gegeven] != [v for v, _ in bron]:
+            raise SystemExit(f"{rel}: de versnummers moeten zijn: {' '.join(f'[{v}]' for v, _ in bron)}")
+        for (v, a), (_, b) in zip(gegeven, bron):
+            if a != b:
+                raise SystemExit(f"{rel}: de tekst van vers {v} wijkt af van de bron (alleen enters en + wijzigen).\n"
+                                 f"  bron:    {b}\n  bestand: {a}")
+        plan, nr = [(r, None) for r in regels], 0
+    else:
+        plan, nr = verdeel([verzen[k][1] for k in gez],
+                           {i: hand(handplan[k]) for i, k in enumerate(gez) if k in handplan}, nt), 0
     for k, (v, t, voor, na) in enumerate(verzen):
         if k in koppen:
             out.append(f"§ {koppen[k]}")
@@ -573,10 +652,14 @@ def main():
         open(path, "w", encoding="utf-8").write(maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon))
         palmer.herpointeer(path)
     import cantica
+    eigen = regelbestanden()
+    onbekend = set(eigen) - {c[0] for c in cantica.ALLE}
+    if onbekend:
+        raise SystemExit(f"tekst/engels/: onbekend gezang {', '.join(sorted(onbekend))} (zie tools/cantica.py)")
     for slug, naam_nl, naam_en, ranges in cantica.ALLE:
         toon = cantica.TONEN.get(slug)
         path = os.path.join(OUT, f"{slug}.txt")
-        open(path, "w", encoding="utf-8").write(maak_cant(slug, naam_en, ranges, cantica.plaats(ranges, cantica.NAMEN_EN), toon))
+        open(path, "w", encoding="utf-8").write(maak_cant(slug, naam_en, ranges, cantica.plaats(ranges, cantica.NAMEN_EN), toon, eigen.get(slug)))
         if toon:
             palmer.herpointeer(path)
     palmer.zet_taal("nl")

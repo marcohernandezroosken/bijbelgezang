@@ -89,16 +89,27 @@ transpose: G
   uit `standaardtonen.md` met `pointering: palmer` en `transpose: G`; `toon: recto tono` = bewust zonder melodie), `alternatief:` (om uit te proberen op de site),
   `pointering: palmer` (automatisch; zonder deze regel blijft je eigen pointering in psalm 11–14 staan
   zolang de tekst van die halfregel niet verandert), `transpose: G`.
-- `>` = het opschrift. Elke regel is een **halfregel**; per vers wisselen mediatie en slot af (bij een
-  oneven aantal wordt de eerste gereciteerd). Inspringen is alleen voor het oog.
-- `†` = korte pauze in een halfregel (een losse `+` mag ook). `~ Diapsalma` = rubriek. `[doxologie]` = Openb. 5:13 eronder
+- `>` = het opschrift. Inspringen is alleen voor het oog.
+- **De melodie volgt uit enters, lege regels en plussen** (sinds 29 december 2026), niet uit de versnummers:
+  - één enter = de volgende helft van de melodie (mediatie, slot, mediatie, slot ...);
+  - een lege regel = de melodie begint opnieuw;
+  - een losse `+` (of `†`), midden in of aan het eind van een regel = korte pauze, de zang blijft op de reciteertoon
+    en gaat verder met dezelfde helft, ook over een lege regel of een versnummer heen;
+  - staat er tussen twee lege regels een oneven aantal helften, dan wordt de eerste gereciteerd, alsof er een `+` achter staat. `~ Diapsalma` = rubriek. `[doxologie]` = Openb. 5:13 eronder
   (alleen gezongen, niet in de Bijbel).
-- Uitzondering op de afwisseling: `[recitatie]` (geen formule) of `[formule]` (wel een formule) aan het
+- Zelden nodig, uitzondering op de afwisseling: `[recitatie]` (geen formule) of `[formule]` (wel een formule) aan het
   begin van de regel.
 - **Eigen pointering:** een `|` in een halfregel zegt waar de formule (mediatie of slot) begint, tussen
   twee woorden (`oefent Hij Zich | dag en nacht`) of midden in een woord (`zal voor|spoedig zijn`).
   De computer zet de noten vanaf daar; een regel zonder `|` wordt helemaal automatisch gepointeerd.
   Hooguit één `|` per halfregel; in de leestekst en de Bijbel-PDF staat de streep niet.
+
+## Engels gezang: alleen de regelverdeling
+
+Van een Engels gezang (de tekst is de King James Version of Brenton) past u alleen de regelverdeling aan, in
+`tekst/engels/`. Nu staat daar `hymne-van-de-liefde.md` (1 Korinthiërs 13). Dezelfde regels als hierboven: enter,
+lege regel en `+`. De regel `gezang: cant-liefde` en de versnummers `[4]` blijven staan, en de woorden zelf blijven
+gelijk; verandert er per ongeluk een woord, dan stopt de bouw met een melding welk vers het is.
 
 ## Ode
 

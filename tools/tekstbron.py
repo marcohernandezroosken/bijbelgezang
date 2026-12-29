@@ -27,6 +27,9 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import latexbron as lb  # noqa: E402
 
 TEKST = os.path.join(ROOT, "tekst")
+# mappen in tekst/ die geen vertaling zijn: vertaalnoten (lezer.vertaalnoten) en de regelverdeling van Engelse gezangen
+# (tools/brenton_psalmen.py, regelbestanden)
+GEEN_VERTALING = ("vertaalnoten", "engels")
 META = ("toon", "alternatief", "pointering", "plechtig", "psalmgewijs", "transpose", "bron", "onvolledig")
 
 
@@ -228,7 +231,7 @@ def song(u, body):
 def read_all():
     units = []
     for root, _, names in os.walk(TEKST):
-        if os.path.basename(root) == "vertaalnoten":      # geen Bijbeltekst, zie lezer.vertaalnoten
+        if os.path.basename(root) in GEEN_VERTALING:
             continue
         for n in sorted(names):
             if n.endswith(".md") and n != "LEESMIJ.md":

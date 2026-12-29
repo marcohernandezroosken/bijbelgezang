@@ -10,9 +10,10 @@ dat zelf ook). Elke gegenereerde bron krijgt een controleregel; is een bron daar
 bewerkt, dan stopt het script in plaats van die wijziging te overschrijven.
 
 Pointering:
-  * welke halfregels een formule krijgen: per vers wisselen mediatie en slot af; een regel die
-    op † eindigt loopt door in de volgende; heeft een vers een oneven aantal halfregels, dan is
-    de eerste recitatie (zoals tools/punteer.py). Afwijken: \\recitatie (geen formule) of
+  * welke halfregels een formule krijgen: elke nieuwe regel is de volgende helft van de melodie
+    (mediatie, slot, mediatie ...) en een lege regel begint de melodie opnieuw, los van de versnummers
+    (Marco 29 dec.); een regel die op † (+) eindigt loopt door in de volgende, ook over een lege regel of
+    versnummer heen; heeft een blok een oneven aantal halfregels, dan is de eerste recitatie. Afwijken: \\recitatie (geen formule) of
     \\formule (wel een formule) aan het begin van de regel;
   * `%@ pointering: palmer`: de lettergrepen zet tools/palmer.py (Palmers regels, POINTERING.md);
     een eigen `|` in tekst/ (Marco 12 dec.) legt vast waar de formule begint, palmer.py zet de
@@ -55,13 +56,15 @@ def stamp(text, src):
 
 
 def roles(body):
-    """body-regels -> {regelindex: True (formule) / False (recitatie)}, zoals tools/punteer.py."""
-    verses, cur = [], None
+    """body-regels -> {regelindex: True (formule) / False (recitatie)}, per blok tussen lege regels."""
+    verses, cur = [], None                                 # blokken tussen lege regels (Marco 29 dec.; was: per vers)
     for i, line in enumerate(body):
         s = line.strip()
+        if not s:
+            cur = None
         if not s or s.startswith(("~", "#")):
             continue
-        if re.match(r"^(\d+\.\s|Op\. 5:13\s)", line):
+        if cur is None:
             cur = []
             verses.append(cur)
         cur.append(i)
@@ -236,7 +239,7 @@ def main(args):
     units = []
     if os.path.isdir(tb_.TEKST):
         for root, _, names in os.walk(tb_.TEKST):
-            if os.path.basename(root) == "vertaalnoten":      # geen Bijbeltekst, zie lezer.vertaalnoten
+            if os.path.basename(root) in tb_.GEEN_VERTALING:
                 continue
             for n in sorted(names):
                 if not n.endswith(".md") or n == "LEESMIJ.md":

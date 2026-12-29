@@ -134,18 +134,7 @@ VERVANG = {("1-petrus", "2:22"): ("Who did no sin", "He who did not sin"),
 # Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timotheüs): (boek, "h:v") -> de gezongen tekst met
 # " / " tussen de halfregels en " † " bij een buiging. Zonder de tekens moet de tekst gelijk zijn aan de bron.
 INDELING = {
-    # Lied van de liefde (Marco 19 dec.): korte zinsdelen niet elk een eigen halfregel, maar twee halfregels met buigingen
-    ("1-korintiers", "13:4"): "Charity suffereth long, and is kind; † charity envieth not; / "
-                              "charity vaunteth not itself, is not puffed up,",
-    ("1-korintiers", "13:5"): "Doth not behave itself unseemly, † seeketh not her own, / "
-                              "is not easily provoked, † thinketh no evil;",
-    ("1-korintiers", "13:7"): "Beareth all things, believeth all things, / hopeth all things, endureth all things.",
-    ("1-korintiers", "13:8"): "Charity never faileth: / but whether there be prophecies, they shall fail; / "
-                              "whether there be tongues, they shall cease; / whether there be knowledge, it shall vanish away.",
-    ("1-korintiers", "13:11"): "When I was a child, I spake as a child, / I understood as a child, I thought as a child: / "
-                               "but when I became a man, / I put away childish things.",
-    ("1-korintiers", "13:12"): "For now we see through a glass, darkly; † but then face to face: / "
-                               "now I know in part; † but then shall I know even as also I am known.",
+    # Hymne van de liefde (1 Kor. 13): sinds 29 dec. in tekst/engels/hymne-van-de-liefde.md, waar Marco hem zelf aanpast
     # Odes van Openbaring (Marco 21 dec.: lijnverdeling met de hand nagelopen; geen buigingen waar een eigen halfregel kan)
     ("openbaring", "4:8"): "Holy, holy, holy, LORD God Almighty, / which was, and is, and is to come.",
     ("openbaring", "4:11"): "Thou art worthy, O Lord, / to receive glory and honour and power: / for thou hast created all things, / "
