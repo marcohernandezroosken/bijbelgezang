@@ -75,8 +75,8 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 ### Namen
 - **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen het Grieks via het
   Latijn, in Nederlandse spelling** (Marco 29 dec.; was de Griekse transliteratie: Jesous, Dauid): de gewone Latijns-Nederlandse
-  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Ambakum). Een theta is altijd th: David, Jezus, Moyzes, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
-  Abessalom, Zacharias, Simeon, Rahab, Chanaän, Chusi, Jemeni.
+  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Ambakum). Een theta is altijd th: David, Jezus, Moyses, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
+  Abessalom, Zacharias, Symeon, Rahab, Chanaän, Chusi, Jemeni.
   Spiritus asper wordt weggelaten (Esaias, Oseë, Enoch).
 - Boeknamen: Mattheüs, Markus, Lukas, Johannes, Jakobus, Petrus, Judas, Timotheüs, Titus, Filemon;
   Jezus Nave, Ruth, Samuël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Judith, Tobit, Job, Salomon, Sirach,

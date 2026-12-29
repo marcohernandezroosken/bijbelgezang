@@ -170,13 +170,13 @@ ja-KO-bus
 ti-MO-the-üs
 JE-zus
 ma-RI-a
-SI-me-on
+SY-me-on
 za-cha-RI-as
 A-bra-ham
 I-za-äk
 JA-kob
 JO-zef
-MOY-zes
+MOY-ses
 DA-vid
 SAUL
 a-BES-sa-lom

@@ -3,6 +3,7 @@
 #
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
 # Sinds 29 dec. 2026 is kolom A de naamgeving van de hele site (Marco).
+# Moyses en Symeon in kolom A: keuze Marco 29 dec. (was Moyzes en Simeon).
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
 #     In A en B wordt een Griekse theta altijd th.
 # C = Byzantijnse/moderne spelling, geen Latijnse vormen: eu = ev/ef, au = av/af, ai = e, ei = i, upsilon = y, beta = b,
@@ -25,7 +26,7 @@ Filémon | Filemon | Filemon | Filimon
 Ióudas | Judas | Judas | Ioudas
 Iesóus | Jezus | Jezus | Iisous | JE-zus | JE-zus | i-i-SOUS
 Mariám | Maria | Mariam | Mariam | ma-RI-a | MA-ri-am | ma-ri-AM
-Sumeón | Simeon | Symeon | Symeon | SI-me-on | SY-me-on | sy-me-ON
+Sumeón | Symeon | Symeon | Symeon | SY-me-on | SY-me-on | sy-me-ON
 Zacharías | Zacharias | Zacharias | Zacharias | za-cha-RI-as | za-cha-RI-as | za-cha-RI-as
 Tessalonicenzen | Thessalonicenzen | Thessalonicenzen | Thessalonicenzen
 Korintiërs | Korinthiërs | Korinthiërs | Korinthiërs
@@ -34,7 +35,7 @@ Abraä́m | Abraham | Abraham | Abraäm | A-bra-ham | A-bra-ham | a-bra-ÄM
 Izaä́k | Izaäk | Izaäk | Isaäk | I-za-äk | I-za-äk | i-sa-ÄK
 Iakób | Jakob | Jakob | Iakob | JA-kob | JA-kob | i-a-KOB
 Ioséf | Jozef | Jozef | Iosif | JO-zef | JO-zef | i-o-SIF
-Moüsés | Moyzes | Moyzes | Moÿsis | MOY-zes | MOY-zes | mo-ÿ-SIS
+Moüsés | Moyses | Moyzes | Moÿsis | MOY-ses | MOY-zes | mo-ÿ-SIS
 Dauíd | David | David | David | DA-vid | DA-vid | da-VID
 Saóul | Saul | Saul | Saoul | SAUL | SAUL | sa-OUL
 Abessalóm | Abessalom | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom | a-bes-sa-LOM

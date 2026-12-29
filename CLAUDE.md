@@ -447,9 +447,9 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 **1–2 Aanvullingen** (EN Supplements; Paraleipomenon, was Kronieken; concordantie `1 Aanv`, EN `1 Suppl`; Marco 27 dec.), **1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
 zoekveld kent de oude namen). Op de Nederlandse site staat de boekverwijzing boven een Engelse canticle in het Nederlands (`plaats_nl` in build.py).
 **Sinds 29 dec. 2026 (Marco): alle namen Latijns via het Grieks = versie A** (kolom A in `tools/naamgeving/namen.txt`), in tekst/, de code en op de
-site. Dit vervangt de Griekse transliteratie (versie D, 25–29 dec.: Jesous, Dauid, Jakobos), die elders in dit bestand nog in oudere notities staat.
+site. Moyses en Symeon (niet Moyzes, Simeon): keuze Marco 29 dec. Dit vervangt de Griekse transliteratie (versie D, 25–29 dec.: Jesous, Dauid, Jakobos), die elders in dit bestand nog in oudere notities staat.
 - de gewone Latijns-Nederlandse naam (Jezus, David, Jakobus, Mattheüs, Maria, Jozef); waar die uit het Hebreeuws komt: Grieks -> Latijn ->
-  Nederlands (Jezus Nave, Moyzes, Esaias, Ezechias, Ambakum, Aggeüs, Abessalom, Chusi). Theta = th (Korinthiërs, Thessalonicenzen).
+  Nederlands (Jezus Nave, Moyses, Esaias, Ezechias, Ambakum, Aggeüs, Abessalom, Chusi). Theta = th (Korinthiërs, Thessalonicenzen).
 - Engelse site: dezelfde keuze in Engelse spelling (aanname): Matthew, John, James, Mary, Joseph, maar Jesus Nave, Moyses, Esaias, Ambakum.
   De geciteerde bijbeltekst (Brenton, KJV) blijft zoals hij is.
 - Afkortingen in de concordantie: `AFK_NL` in concordantie.py (Nave, Esa, Amb ...); de .md-bestanden houden de oude afkorting.

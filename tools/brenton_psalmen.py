@@ -369,7 +369,7 @@ ODEN = [
     ("zaligsprekingen", "The Beatitudes", "nt", "matteus", 5, 3, 12, None, "Matthew 5:3–12"),
     ("ode-mariam", "Ode of Mary", "nt", "lucas", 1, 46, 55, None, "Luke 1:46–55"),
     ("ode-zacharias", "Ode of Zacharias", "nt", "lucas", 1, 68, 79, 67, "Luke 1:68–79"),
-    ("ode-sumeon", "Ode of Simeon", "nt", "lucas", 2, 29, 32, None, "Luke 2:29–32"),
+    ("ode-sumeon", "Ode of Symeon", "nt", "lucas", 2, 29, 32, None, "Luke 2:29–32"),
     ("ode-filippenzen", "Philippians confession", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
     ("ode-kolossenzen", "Colossians confession", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
 ]

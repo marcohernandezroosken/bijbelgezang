@@ -81,7 +81,7 @@ transpose: G
 [25] Hij veranderde hun hart om Zijn volk te haten;
     om bedrieglijk om te gaan met Zijn slaven.
 
-[26] Hij zond Moyzes, Zijn slaaf, uit;
+[26] Hij zond Moyses, Zijn slaaf, uit;
     Aäron, die Hij uitverkoren had.
 
 [27] Hij stelde Zijn woorden en tekenen in hun midden,

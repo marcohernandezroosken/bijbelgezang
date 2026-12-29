@@ -89,7 +89,7 @@ transpose: G
 
 ## 2
 
-### ode-sumeon | Ode van Simeon | Lukas 2:29–32
+### ode-sumeon | Ode van Symeon | Lukas 2:29–32
 toon: III.1
 pointering: palmer
 transpose: G

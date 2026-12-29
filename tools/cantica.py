@@ -42,9 +42,9 @@ NT = [
 # (Ex. 15:1, Deut. 31:30), anders de soort tekst volgens het Grieks: gebed (προσευχή), zegening (εὐλογῶ/εὐλογητός), hymne (ὕμνος),
 # lofprijzing (αἴνεσις), lied (ᾆσμα)
 OT = [
-    ("cant-mouses-zee", "Ode van Moyzes bij de zee", "Ode of Moyses at the sea", [("lxx", "exodus", 15, 1, 19)]),
-    ("cant-mouses-1", "Ode van Moyzes I", "Ode of Moyses I", [("lxx", "deuteronomium", 32, 1, 21)]),
-    ("cant-mouses-2", "Ode van Moyzes II", "Ode of Moyses II", [("lxx", "deuteronomium", 32, 22, 43)]),
+    ("cant-mouses-zee", "Ode van Moyses bij de zee", "Ode of Moyses at the sea", [("lxx", "exodus", 15, 1, 19)]),
+    ("cant-mouses-1", "Ode van Moyses I", "Ode of Moyses I", [("lxx", "deuteronomium", 32, 1, 21)]),
+    ("cant-mouses-2", "Ode van Moyses II", "Ode of Moyses II", [("lxx", "deuteronomium", 32, 22, 43)]),
     ("cant-anna", "Gebed van Anna", "Prayer of Anna", [("lxx", "1-samuel", 2, 1, 10)]),
     ("cant-david", "Zegening van David", "Blessing of David", [("lxx", "1-kronieken", 29, 10, 13)]),
     ("cant-tobit-1", "Gebed van Tobit I", "Prayer of Tobit I", [("lxx", "tobit", 13, 1, 8)]),
@@ -236,7 +236,7 @@ BESTAAND = {
     "zaligsprekingen": ("Zaligsprekingen", "The Beatitudes"),
     "ode-mariam": ("Ode van Maria", "Ode of Mary"),
     "ode-zacharias": ("Ode van Zacharias", "Ode of Zacharias"),
-    "ode-sumeon": ("Ode van Simeon", "Ode of Simeon"),
+    "ode-sumeon": ("Ode van Symeon", "Ode of Symeon"),
     "ode-filippenzen": ("Filippenzen-belijdenis", "Philippians confession"),
     "ode-kolossenzen": ("Kolossenzen-belijdenis", "Colossians confession"),
 }
