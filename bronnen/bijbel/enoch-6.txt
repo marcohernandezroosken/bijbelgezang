@@ -1,4 +1,4 @@
-# controle: ba433b5f95472af8
+# controle: 6b6ffb03588a263e
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 6
@@ -9,5 +9,5 @@ hoofdstuk: 6
 [4] Daarop antwoordden zij hem allen: “Laten wij allen een eed zweren en elkaar allen onder een vloek stellen om niet van dit voornemen af te keren totdat wij het hebben uitgevoerd en deze daad hebben gedaan.”
 [5] Toen zwoeren zij allen samen en stelden elkaar daarbij onder een vloek.
 [6] Het waren tweehonderd die in de dagen van Jared neerdaalden op de top van het gebergte Hermoniïm. Zij noemden de berg Hermom, omdat zij daarop hadden gezworen en elkaar onder een vloek hadden gesteld.
-[7] Dit zijn de namen van hun oversten: Semiaza, hij was hun overste, Arathak, Kimbra, Sammane, Daniël, Arearos, Semiël, Jomiël, Chochariël, Ezechiël, Batriël, Sathiël, Atriël, Tamiël, Barakiël, Ananthna, Thoniël, Ramiël, Aseäl, Rakiël en Turiël.
+[7] Dit zijn de namen van hun oversten: Semiaza, hij was hun overste, Arathak, Kimbra, Sammane, Daniël, Arearos, Semiël, Jomiël, Chochariël, Ezekiël, Batriël, Sathiël, Atriël, Tamiël, Barakiël, Ananthna, Thoniël, Ramiël, Aseäl, Rakiël en Turiël.
 [8] Dit zijn hun aanvoerders over tien.
