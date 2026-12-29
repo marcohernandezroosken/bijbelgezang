@@ -378,18 +378,19 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 
 ## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026; ochtend en avond in BCP-tempo sinds 29 dec. 2026)
 - `tools/jaarplan.py` = het plan (besluit Marco 29 dec., tempo van het BCP 1662; vervangt de indeling Psalm van de week, Zingen, Lezen van
-  26 dec.). `plan()` geeft per dag `[ochtend, avond]`. **Volgorde van een dagdeel:** psalm van de week, psalmen of OT-odes, OT-lezing,
-  NT-lezing, NT-ode. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
+  26 dec.). `plan()` geeft per dag `[ochtend, avond]`. **Volgorde van een dagdeel** (Marco 29 dec., 14:42): eerst alle gezangen (psalmen of
+  OT-odes, NT-ode), dan de OT- en de NT-lezing. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
   - Vier boekenleggers: ochtend OT = Enoch, Wet, Profeten; avond OT = Job, geschiedenis, wijsheid (OT 1x, zonder 4 Makk en zonder psalmen);
     ochtend NT = evangeliën en Handelingen, avond NT = brieven (elk 3x); Openbaring 18–31 december.
   - Zingen: `ZANGCYCLUS` = 39 dagen (78 porties: de dagporties van het BCP in LXX-telling, met de 34 OT-odes chronologisch na psalm 40, 71,
     88, 105 en 151), begint elk jaar op 1 januari opnieuw. Twee NT-odes per dag in de volgorde van `CYCLUS` in tools/cantica.py.
-  - Psalm van de week: `WEEKPSALMEN`, elke maandag de volgende; t/m maandag 4 jan. 2027 Psalm 24 (`EERST`), daarna Psalm 1.
+  - Psalm van de week: `WEEKPSALMEN`, elke maandag de volgende; t/m maandag 4 jan. 2027 Psalm 24 (`EERST`), daarna Psalm 1; alleen op het kaartje, niet op de
+    leespagina's (Marco 29 dec.).
 - `lezer.py`: `jaarplan_json` -> docs/lezer/jaarplan.json (boeknamen, zang-links, dagen); `leesplan` -> per dag **twee leespagina's**, mét de
   tekst die gezongen wordt: docs/lezer/plan/dag-<n>-ochtend.html en -avond.html (EN docs/en/bible/plan/day-<n>-morning.html, -evening.html).
   lezer.js haalt de hoofdstukken uit de hoofdstukpagina's (`laadPlan`) en de zangteksten uit docs/lezer/zang/<gezang>.html (`laadZang`; gemaakt
-  met `tools/zangtekst.py` uit de meezing-pagina's: zelfde halfregels, † en *). De psalm van de week komt van tools/vandaag.js, want die
-  hangt van de datum af. Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen:
+  met `tools/zangtekst.py` uit de meezing-pagina's: zelfde halfregels, † en *).
+  Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen:
   kale tekst zonder versnummers, alles in de pagina zelf, voor een voorleesapp zoals ElevenReader. `dag-<n>.html` stuurt door (vanaf 15 uur
   naar de avond). Zonder Nederlandse zangpagina (en bij de delen van psalm 118) staat er Engels, met label.
 - **Kaartje Vandaag** (`tools/vandaag.js` -> docs/lezer/vandaag.js, `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's

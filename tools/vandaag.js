@@ -1,10 +1,8 @@
 /* vandaag.js — het kaartje "Vandaag" (Bijbel in een jaar) op de beginpagina's van het Psalmboek en de Bijbel, Nederlands
  * en Engels. Bron: tools/vandaag.js, gekopieerd naar docs/lezer/vandaag.js door lezer.py.
- * Marco 29 dec. 2026: bovenaan de psalm van de week, daaronder een vak Ochtend en een vak Avond, elk met wat er gezongen (psalmen
- * of OT-odes), gelezen (OT, NT) en weer gezongen wordt (NT-ode), en een knop naar de leespagina met alle teksten.
+ * Marco 29 dec. 2026: bovenaan de psalm van de week, daaronder een vak Ochtend en een vak Avond, elk met wat er gezongen
+ * (psalmen of OT-odes, NT-ode) en daarna gelezen wordt (OT, NT), en een knop naar de leespagina met alle teksten.
  * Gebruik: <div id="vandaag"></div><script src="<docs>/lezer/vandaag.js" data-root="<pad naar docs/>" data-site="nl|en"></script>
- * Op de leespagina's (lezer.py, leesplan): data-dag="<n>" met data-vorm="dag" of "kaal" (eenvoudige weergave): zet daar de tekst van
- * de psalm van de week neer, want die hangt van de datum af (data-p = de psalm die er al staat).
  */
 (function () {
   'use strict';
@@ -54,12 +52,6 @@
     if (new Date(y, 1, 29).getMonth() === 1 && n > 59) n--;
     return Math.min(n, 365);
   }
-  function datumVan(n, nu) {        // dag n van het plan: de datum die het dichtst bij vandaag ligt (de dagpagina's kennen geen jaar)
-    return [-1, 0, 1].map(function (k) {
-      var y = nu.getFullYear() + k, dt = new Date(y, 0, n);
-      return dagnr(dt) === n ? dt : new Date(y, 0, n + 1);
-    }).sort(function (a, b) { return Math.abs(a - nu) - Math.abs(b - nu); })[0];
-  }
   function weekpsalm(d, dt) {        // elke maandag de volgende psalm; tot en met de datum in d.eerst die psalm
     var m = d.maandag.split('-');
     var dagen = Math.round((Date.UTC(dt.getFullYear(), dt.getMonth(), dt.getDate()) - Date.UTC(+m[0], m[1] - 1, +m[2])) / 864e5);
@@ -98,7 +90,7 @@
   }
   function dagdeel(d, n, i) {
     var x = d.dagen[n - 1][i], boek = function (r) { return [BOEK, r]; };
-    return vak(i ? MAAN : ZON, T.delen[i], zang(d, x.z).concat(lezingen(d, x.o).map(boek), lezingen(d, x.n).map(boek), zang(d, [x.c])), '',
+    return vak(i ? MAAN : ZON, T.delen[i], zang(d, x.z).concat(zang(d, [x.c]), lezingen(d, x.o).map(boek), lezingen(d, x.n).map(boek)), '',
       '<a class="vd-knop" href="' + esc(ROOT + T.page + n + '-' + T.slugs[i] + '.html') + '">' + esc(T.open[i]) + ' ›</a>');
   }
   function maak(box, d, off) {         // off = dagen vanaf vandaag (Marco 19 dec.: knoppen gisteren en morgen)
@@ -117,14 +109,7 @@
   }
   var box = document.getElementById('vandaag');
   if (!box) return;
-  var DAG = +box.dataset.dag, KAAL = box.dataset.vorm === 'kaal';
-  if (!DAG) { var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st); }
+  var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
   fetch(ROOT + 'lezer/jaarplan.json').then(function (r) { return r.json(); })
-    .then(function (d) {
-      if (!DAG) { maak(box, d, 0); return; }
-      var p = weekpsalm(d, datumVan(DAG, new Date()));
-      if (box.dataset.p === String(p)) return;
-      return fetch('../zang/ps' + p + (KAAL ? '-kaal' : '') + '.html').then(function (r) { if (!r.ok) throw r.status; return r.text(); })
-        .then(function (t) { box.innerHTML = t; box.dataset.p = p; });
-    }).catch(function () { });
+    .then(function (d) { maak(box, d, 0); }).catch(function () { });
 })();
