@@ -26,7 +26,7 @@ Possible translations: set up · establish · make firm
   And let thy name be established and magnified for ever, men saying, Lord, Lord, Almighty God of Israel: and let the house of thy servant David be <u>established</u> before thee.
 - **1 Aanv 22:10** οὗτος οἰκοδομήσει οἶκον τῷ ὀνόματί μου καὶ οὗτος ἔσται μοι εἰς υἱὸν κἀγὼ αὐτῷ εἰς πατέρα καὶ **ἀνορθώσω** θρόνον βασιλείας αὐτοῦ ἐν Ισραηλ ἕως αἰῶνος
   He shall build a house to my name; and he shall be a son to me, and I will be a father to him; and I will <u>establish</u> the throne of his kingdom in Israel for ever.
-- **Spr 24:3** μετὰ σοφίας οἰκοδομεῖται οἶκος καὶ μετὰ συνέσεως **ἀνορθοῦται**
+- **Gez 24:3** μετὰ σοφίας οἰκοδομεῖται οἶκος καὶ μετὰ συνέσεως **ἀνορθοῦται**
   A house is built by wisdom, and is <u>set up</u> by understanding.
 - **Jer 10:12** κύριος ὁ ποιήσας τὴν γῆν ἐν τῇ ἰσχύι αὐτοῦ ὁ **ἀνορθώσας** τὴν οἰκουμένην ἐν τῇ σοφίᾳ αὐτοῦ καὶ τῇ φρονήσει αὐτοῦ ἐξέτεινεν τὸν οὐρανὸν
   It is the Lord that made the earth by his strength, who <u>set up</u> the world by his wisdom, and by his understanding stretched out the sky,

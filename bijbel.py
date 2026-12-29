@@ -36,7 +36,7 @@ OT = [
     ("2 Koninkrijken", "2-samuel", 24), ("3 Koninkrijken", "1-koningen", 22), ("4 Koninkrijken", "2-koningen", 25),
     ("1 Aanvullingen", "1-kronieken", 29), ("2 Aanvullingen", "2-kronieken", 36), ("Ezra", "ezra", 10),
     ("Nehemia", "nehemia", 13), ("Esther", "esther", 10), ("Job", "job", 42),
-    ("Psalmen", "psalmen", 151), ("Spreuken", "spreuken", 31), ("Prediker", "prediker", 12),
+    ("Psalmen", "psalmen", 151), ("Gezegdes", "spreuken", 31), ("Prediker", "prediker", 12),
     ("Hooglied", "hooglied", 8), ("Jesaja", "jesaja", 66), ("Jeremia", "jeremia", 52),
     ("Klaagliederen", "klaagliederen", 5), ("Ezechiël", "ezechiel", 48), ("Daniël", "daniel", 12),
     ("Hosea", "hosea", 14), ("Joël", "joel", 3), ("Amos", "amos", 9), ("Obadja", "obadja", 1),
@@ -89,6 +89,7 @@ ALIAS = {"Lucas": "Lukas", "Loukas": "Lukas", "Matteüs": "Mattheüs", "Matthaio
          "1 Tessalonicenzen": "1 Thessalonicenzen", "2 Tessalonicenzen": "2 Thessalonicenzen",
          "1 Samuël": "1 Koninkrijken", "2 Samuël": "2 Koninkrijken", "1 Koningen": "3 Koninkrijken", "2 Koningen": "4 Koninkrijken",
          "1 Kronieken": "1 Aanvullingen", "2 Kronieken": "2 Aanvullingen",
+         "Spreuken": "Gezegdes",   # Marco 29 dec. 2026 (Παροιμίαι)
          "1 Chronicles": "1 Supplements", "2 Chronicles": "2 Supplements",   # alleen voor het Engelse zoekveld
          # de namen met klemtoonteken (tot 25 dec. 2026) blijven werken in tekst/
          "Matthaíos": "Mattheüs", "Márkos": "Markus", "Lóukas": "Lukas", "Ioánnes": "Johannes", "Iákobos": "Jakobus", "Pétros": "Petrus", "Ióudas": "Judas", "Timótheos": "Timotheüs", "Títos": "Titus", "Filémon": "Filemon"}
@@ -525,7 +526,7 @@ none.hidden=n>0;}});}})();
 
 
 def load_chapters(src_dir, odes=()):
-    """Alle hoofdstukken: bronnen/bijbel/*.txt + gezongen psalmen + oden, samengevoegd."""
+    """Alle hoofdstukken: bronnen/bijbel/*.txt + gezongen psalmen + odes, samengevoegd."""
     chs = [parse(p) for p in glob.glob(os.path.join(src_dir, "*.txt"))]
     psalter = os.path.join(os.path.dirname(src_dir), "")
     chs += [from_psalter(p) for p in glob.glob(os.path.join(psalter, "psalm[0-9]*.txt"))]

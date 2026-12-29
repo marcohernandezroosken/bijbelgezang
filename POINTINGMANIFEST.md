@@ -74,7 +74,7 @@ De regel volgens het algoritme is `zo |niet!`; haal de `|` in tekst/psalmen/psal
 |---|---|---|
 | Een † bij een natuurlijke pauze in de zin (punt, komma, puntkomma, dubbele punt) en in heel lange regels. | `Mijn hart: † 's nachts` (Ps. 16) | 15 en 19 dec. |
 | Korte en onnodige daggers weglaten, zoals na een korte aanroep of in een korte regel. | niet: `O Heer, Mijn God, † op U` | 7 dec. |
-| NT-canticles: niet te veel daggers. Liever een eigen halfregel (uitwerking). | Oden uit Openbaring | 21 dec. |
+| NT-canticles: niet te veel daggers. Liever een eigen halfregel (uitwerking). | Odes uit Openbaring | 21 dec. |
 | Is een regel lang genoeg voor een eigen mediatie, gebruik dan `*` en geen †. | `came into the world * / to save sinners` | 24 dec. |
 | Meer gereciteerde regels achter elkaar: altijd een † aan het eind van zo'n regel. | Ps. 24:1 | 5 dec. |
 | Na elke † en elke `*` begint een nieuwe regel: na † met dezelfde inspringing, na `*` springt het slot in. | | 5 dec. |
@@ -103,7 +103,7 @@ De regel volgens het algoritme is `zo |niet!`; haal de `|` in tekst/psalmen/psal
 3. Los een fout op in het **algoritme** als die vaker voorkomt. Leg alleen een echt uitzonderingsgeval met de hand vast:
    - Nederlands: `|`, `†` en regels in `tekst/`;
    - Engelse psalmen: `INDELING` in `tools/brenton_psalmen.py`;
-   - canticles en Engelse oden: `INDELING` in `tools/cantica.py`.
+   - canticles en Engelse odes: `INDELING` in `tools/cantica.py`.
 4. Maak de bronnen opnieuw en bekijk **alle** verschillen, ook in de andere gezangen.
 5. Controleer: geen halfregel zonder reciteernoot, elk gezang een even aantal halfregels, tekst ongewijzigd.
 6. Bewaar een lijst van de verschillen (projectmap `pointering/`) en meld kort wat er per gezang is veranderd.

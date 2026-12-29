@@ -111,27 +111,27 @@ Possible translations: strife · quarrel · fighting
   And Abram said to Lot, Let there not be a <u>strife</u> between me and thee, and between my herdmen and thy herdmen, for we are brethren.
 - **2 Koninkr 22:44** καὶ ῥύσῃ με ἐκ **μάχης** λαῶν φυλάξεις με εἰς κεφαλὴν ἐθνῶν λαός ὃν οὐκ ἔγνων ἐδούλευσάν μοι
   And thou shalt deliver me from the <u>striving</u> of the peoples, thou shalt keep me to be the head of the Gentiles: a people which I knew not served me.
-- **Spr 15:18** ἀνὴρ θυμώδης παρασκευάζει **μάχας** μακρόθυμος δὲ καὶ τὴν μέλλουσαν καταπραΰνει
+- **Gez 15:18** ἀνὴρ θυμώδης παρασκευάζει **μάχας** μακρόθυμος δὲ καὶ τὴν μέλλουσαν καταπραΰνει
   A passionate man stirs up <u>strife</u>; but he that is slow to anger appeases even a rising one.
-- **Spr 17:1** κρείσσων ψωμὸς μεθ᾿ ἡδονῆς ἐν εἰρήνῃ ἢ οἶκος πλήρης πολλῶν ἀγαθῶν καὶ ἀδίκων θυμάτων μετὰ **μάχης**
+- **Gez 17:1** κρείσσων ψωμὸς μεθ᾿ ἡδονῆς ἐν εἰρήνῃ ἢ οἶκος πλήρης πολλῶν ἀγαθῶν καὶ ἀδίκων θυμάτων μετὰ **μάχης**
   Better is a morsel with pleasure in peace, than a house full of many good things and unjust sacrifices, with <u>strife</u>.
-- **Spr 17:14** ἐξουσίαν δίδωσιν λόγοις ἀρχὴ δικαιοσύνης προηγεῖται δὲ τῆς ἐνδείας στάσις καὶ **μάχη**
+- **Gez 17:14** ἐξουσίαν δίδωσιν λόγοις ἀρχὴ δικαιοσύνης προηγεῖται δὲ τῆς ἐνδείας στάσις καὶ **μάχη**
   Rightful rule gives power to words; but sedition and <u>strife</u> precede poverty.
-- **Spr 17:19** φιλαμαρτήμων χαίρει **μάχαις**
+- **Gez 17:19** φιλαμαρτήμων χαίρει **μάχαις**
   A lover of sin rejoices in <u>strifes</u>;
-- **Spr 25:8** μὴ πρόσπιπτε εἰς **μάχην** ταχέως ἵνα μὴ μεταμεληθῇς ἐπ᾿ ἐσχάτων ἡνίκα ἄν σε ὀνειδίσῃ ὁ σὸς φίλος
+- **Gez 25:8** μὴ πρόσπιπτε εἰς **μάχην** ταχέως ἵνα μὴ μεταμεληθῇς ἐπ᾿ ἐσχάτων ἡνίκα ἄν σε ὀνειδίσῃ ὁ σὸς φίλος
   Get not suddenly into a <u>quarrel</u>, lest thou repent at last.
-- **Spr 25:10** μή σε ὀνειδίσῃ μὲν ὁ φίλος ἡ δὲ **μάχη** σου καὶ ἡ ἔχθρα οὐκ ἀπέσται ἀλλ᾿ ἔσται σοι ἴση θανάτῳ
+- **Gez 25:10** μή σε ὀνειδίσῃ μὲν ὁ φίλος ἡ δὲ **μάχη** σου καὶ ἡ ἔχθρα οὐκ ἀπέσται ἀλλ᾿ ἔσται σοι ἴση θανάτῳ
   lest thy friend continue to reproach thee, so thy <u>quarrel</u> and enmity shall not depart, but shall be to thee like death.
-- **Spr 26:20** ἐν πολλοῖς ξύλοις θάλλει πῦρ ὅπου δὲ οὐκ ἔστιν δίθυμος ἡσυχάζει **μάχη**
+- **Gez 26:20** ἐν πολλοῖς ξύλοις θάλλει πῦρ ὅπου δὲ οὐκ ἔστιν δίθυμος ἡσυχάζει **μάχη**
   With much wood fire increases; but where there is not a double-minded man, <u>strife</u> ceases.
-- **Spr 26:21** ἐσχάρα ἄνθραξιν καὶ ξύλα πυρί ἀνὴρ δὲ λοίδορος εἰς ταραχὴν **μάχης**
+- **Gez 26:21** ἐσχάρα ἄνθραξιν καὶ ξύλα πυρί ἀνὴρ δὲ λοίδορος εἰς ταραχὴν **μάχης**
   A hearth for coals, and wood for fire; and a railing man for the tumult of <u>strife</u>.
-- **Spr 30:32** ἐὰν πρόῃ σεαυτὸν εἰς εὐφροσύνην καὶ ἐκτείνῃς τὴν χεῖρά σου μετὰ **μάχης** ἀτιμασθήσῃ
+- **Gez 30:32** ἐὰν πρόῃ σεαυτὸν εἰς εὐφροσύνην καὶ ἐκτείνῃς τὴν χεῖρά σου μετὰ **μάχης** ἀτιμασθήσῃ
   If thou abandon thyself to mirth, and stretch forth thine hand in a <u>quarrel</u>, thou shalt be disgraced.
   NB: Bij Brenton 24:52.
   Note: Brenton: 24:52.
-- **Spr 30:33** ἄμελγε γάλα καὶ ἔσται βούτυρον ἐὰν δὲ ἐκπιέζῃς μυκτῆρας ἐξελεύσεται αἷμα ἐὰν δὲ ἐξέλκῃς λόγους ἐξελεύσονται κρίσεις καὶ **μάχαι**
+- **Gez 30:33** ἄμελγε γάλα καὶ ἔσται βούτυρον ἐὰν δὲ ἐκπιέζῃς μυκτῆρας ἐξελεύσεται αἷμα ἐὰν δὲ ἐξέλκῃς λόγους ἐξελεύσονται κρίσεις καὶ **μάχαι**
   Milk out milk, and there shall be butter, and if thou wring one's nostrils there shall come out blood: so if thou extort words, there will come forth quarrels and <u>strifes</u>.
   NB: Bij Brenton 24:53.
   Note: Brenton: 24:53.

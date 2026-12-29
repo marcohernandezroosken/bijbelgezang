@@ -59,13 +59,13 @@ Possible translations: desire · longing · wish
   Blessed is the man who shall satisfy his <u>desire</u> with them: they shall not be ashamed when they shall speak to their enemies in the gates.
 - **Ps 139:9** μὴ παραδῷς με κύριε ἀπὸ τῆς **ἐπιθυμίας** μου ἁμαρτωλῷ διελογίσαντο κατ᾿ ἐμοῦ μὴ ἐγκαταλίπῃς με μήποτε ὑψωθῶσιν διάψαλμα
   Deliver me not, O Lord, to the sinner, according to my <u>desire</u>: they have devised mischief against me; forsake me not, lest they should be exalted. Pause.
-- **Spr 10:24** ἐν ἀπωλείᾳ ἀσεβὴς περιφέρεται **ἐπιθυμία** δὲ δικαίου δεκτή
+- **Gez 10:24** ἐν ἀπωλείᾳ ἀσεβὴς περιφέρεται **ἐπιθυμία** δὲ δικαίου δεκτή
   The ungodly is engulphed in destruction; but the <u>desire</u> of the righteous is acceptable.
-- **Spr 11:23** **ἐπιθυμία** δικαίων πᾶσα ἀγαθή ἐλπὶς δὲ ἀσεβῶν ἀπολεῖται
+- **Gez 11:23** **ἐπιθυμία** δικαίων πᾶσα ἀγαθή ἐλπὶς δὲ ἀσεβῶν ἀπολεῖται
   All the <u>desire</u> of the righteous is good: but the hope of the ungodly shall perish.
-- **Spr 13:12** κρείσσων ἐναρχόμενος βοηθῶν καρδίᾳ τοῦ ἐπαγγελλομένου καὶ εἰς ἐλπίδα ἄγοντος δένδρον γὰρ ζωῆς **ἐπιθυμία** ἀγαθή
+- **Gez 13:12** κρείσσων ἐναρχόμενος βοηθῶν καρδίᾳ τοῦ ἐπαγγελλομένου καὶ εἰς ἐλπίδα ἄγοντος δένδρον γὰρ ζωῆς **ἐπιθυμία** ἀγαθή
   Better is he that begins to help heartily, than he that promises and leads another to hope: for a good <u>desire</u> is a tree of life.
-- **Spr 13:19** **ἐπιθυμίαι** εὐσεβῶν ἡδύνουσιν ψυχήν ἔργα δὲ ἀσεβῶν μακρὰν ἀπὸ γνώσεως
+- **Gez 13:19** **ἐπιθυμίαι** εὐσεβῶν ἡδύνουσιν ψυχήν ἔργα δὲ ἀσεβῶν μακρὰν ἀπὸ γνώσεως
   The <u>desires</u> of the godly gladden the soul, but the works of the ungodly are far from knowledge.
 - **Wijsh 6:17** ἀρχὴ γὰρ αὐτῆς ἡ ἀληθεστάτη παιδείας **ἐπιθυμία** φροντὶς δὲ παιδείας ἀγάπη
   For the very true beginning of her is the <u>desire</u> of discipline; and the care of discipline is love;
@@ -172,15 +172,15 @@ Possible translations: lust · craving · passion
   And they lusted <u>exceedingly</u> in the wilderness, and tempted God in the dry land.
 - **Ps 111:10** ἁμαρτωλὸς ὄψεται καὶ ὀργισθήσεται τοὺς ὀδόντας αὐτοῦ βρύξει καὶ τακήσεται **ἐπιθυμία** ἁμαρτωλῶν ἀπολεῖται
   The sinner shall see and be angry, he shall gnash his teeth, and consume away: the <u>desire</u> of the sinner shall perish.
-- **Spr 6:25** μή σε νικήσῃ κάλλους **ἐπιθυμία** μηδὲ ἀγρευθῇς σοῖς ὀφθαλμοῖς μηδὲ συναρπασθῇς ἀπὸ τῶν αὐτῆς βλεφάρων
+- **Gez 6:25** μή σε νικήσῃ κάλλους **ἐπιθυμία** μηδὲ ἀγρευθῇς σοῖς ὀφθαλμοῖς μηδὲ συναρπασθῇς ἀπὸ τῶν αὐτῆς βλεφάρων
   Let not the <u>desire</u> of beauty overcome thee, neither be thou caught by thine eyes, neither be captivated with her eyelids.
-- **Spr 12:12** **ἐπιθυμίαι** ἀσεβῶν κακαί αἱ δὲ ῥίζαι τῶν εὐσεβῶν ἐν ὀχυρώμασιν
+- **Gez 12:12** **ἐπιθυμίαι** ἀσεβῶν κακαί αἱ δὲ ῥίζαι τῶν εὐσεβῶν ἐν ὀχυρώμασιν
   The <u>desires</u> of the ungodly are evil; but the roots of the godly are firmly set.
-- **Spr 13:4** ἐν **ἐπιθυμίαις** ἐστὶν πᾶς ἀεργός χεῖρες δὲ ἀνδρείων ἐν ἐπιμελείᾳ
+- **Gez 13:4** ἐν **ἐπιθυμίαις** ἐστὶν πᾶς ἀεργός χεῖρες δὲ ἀνδρείων ἐν ἐπιμελείᾳ
   Every slothful man <u>desires</u>, but the hands of the active are diligent.
-- **Spr 21:25** **ἐπιθυμίαι** ὀκνηρὸν ἀποκτείνουσιν οὐ γὰρ προαιροῦνται αἱ χεῖρες αὐτοῦ ποιεῖν τι
+- **Gez 21:25** **ἐπιθυμίαι** ὀκνηρὸν ἀποκτείνουσιν οὐ γὰρ προαιροῦνται αἱ χεῖρες αὐτοῦ ποιεῖν τι
   <u>Desires</u> kill the sluggard; for his hands do not choose to do anything.
-- **Spr 21:26** ἀσεβὴς ἐπιθυμεῖ ὅλην τὴν ἡμέραν **ἐπιθυμίας** κακάς ὁ δὲ δίκαιος ἐλεᾷ καὶ οἰκτίρει ἀφειδῶς
+- **Gez 21:26** ἀσεβὴς ἐπιθυμεῖ ὅλην τὴν ἡμέραν **ἐπιθυμίας** κακάς ὁ δὲ δίκαιος ἐλεᾷ καὶ οἰκτίρει ἀφειδῶς
   An ungodly man entertains evil <u>desires</u> all the day: but the righteous is unsparingly merciful and compassionate.
 - **Job 20:20** οὐκ ἔστιν αὐτοῦ σωτηρία τοῖς ὑπάρχουσιν ἐν **ἐπιθυμίᾳ** αὐτοῦ οὐ σωθήσεται
   There is no security to his possessions; he shall not be saved by his <u>desire</u>.

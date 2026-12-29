@@ -60,15 +60,15 @@ Possible translations: be jealous · envy · be envious
   A Psalm of David. Fret not thyself because of evil-doers, neither be <u>envious</u> of them that do iniquity.
 - **Ps 72:3** ὅτι **ἐζήλωσα** ἐπὶ τοῖς ἀνόμοις εἰρήνην ἁμαρτωλῶν θεωρῶν
   For I was <u>jealous</u> of the transgressors, beholding the tranquillity of sinners.
-- **Spr 3:31** μὴ κτήσῃ κακῶν ἀνδρῶν ὀνείδη μηδὲ **ζηλώσῃς** τὰς ὁδοὺς αὐτῶν
+- **Gez 3:31** μὴ κτήσῃ κακῶν ἀνδρῶν ὀνείδη μηδὲ **ζηλώσῃς** τὰς ὁδοὺς αὐτῶν
   Procure not the reproaches of bad men, neither do thou <u>covet</u> their ways.
-- **Spr 4:14** ὁδοὺς ἀσεβῶν μὴ ἐπέλθῃς μηδὲ **ζηλώσῃς** ὁδοὺς παρανόμων
+- **Gez 4:14** ὁδοὺς ἀσεβῶν μὴ ἐπέλθῃς μηδὲ **ζηλώσῃς** ὁδοὺς παρανόμων
   Go not in the ways of the ungodly, neither <u>covet</u> the ways of transgressors.
-- **Spr 23:17** μὴ **ζηλούτω** ἡ καρδία σου ἁμαρτωλούς ἀλλὰ ἐν φόβῳ κυρίου ἴσθι ὅλην τὴν ἡμέραν
+- **Gez 23:17** μὴ **ζηλούτω** ἡ καρδία σου ἁμαρτωλούς ἀλλὰ ἐν φόβῳ κυρίου ἴσθι ὅλην τὴν ἡμέραν
   Let not thine heart <u>envy</u> sinners: but be thou in the fear of the Lord all the day.
-- **Spr 24:1** υἱέ μὴ **ζηλώσῃς** κακοὺς ἄνδρας μηδὲ ἐπιθυμήσῃς εἶναι μετ᾿ αὐτῶν
+- **Gez 24:1** υἱέ μὴ **ζηλώσῃς** κακοὺς ἄνδρας μηδὲ ἐπιθυμήσῃς εἶναι μετ᾿ αὐτῶν
   My son, <u>envy</u> not bad men, nor desire to be with them.
-- **Spr 24:19** μὴ χαῖρε ἐπὶ κακοποιοῖς μηδὲ **ζήλου** ἁμαρτωλούς
+- **Gez 24:19** μὴ χαῖρε ἐπὶ κακοποιοῖς μηδὲ **ζήλου** ἁμαρτωλούς
   Rejoice not in evil-doers, neither be <u>envious</u> of sinners.
 - **Sir 9:1** μὴ **ζήλου** γυναῖκα τοῦ κόλπου σου μηδὲ διδάξῃς ἐπὶ σεαυτὸν παιδείαν πονηράν
   Be not <u>jealous</u> over the wife of thy bosom, and teach her not an evil lesson against thyself.
@@ -138,9 +138,9 @@ Possible translations: be jealous · be zealous · be provoked
   And the Lord saw, and was <u>jealous</u>; and was provoked by the anger of his sons and daughters,
 - **Joz 24:19** καὶ εἶπεν Ἰησοῦς πρὸς τὸν λαόν οὐ μὴ δύνησθε λατρεύειν κυρίῳ ὅτι θεὸς ἅγιός ἐστιν καὶ **ζηλώσας** οὗτος οὐκ ἀνήσει ὑμῶν τὰ ἁμαρτήματα καὶ τὰ ἀνομήματα ὑμῶν
   And Joshua said to the people, Indeed ye will not be able to serve the Lord, for God is holy; and he being <u>jealous</u> will not forgive your sins and your transgressions.
-- **Oden 2:19** καὶ εἶδεν κύριος καὶ **ἐζήλωσεν** καὶ παρωξύνθη δι᾿ ὀργὴν υἱῶν αὐτοῦ καὶ θυγατέρων
+- **Odes 2:19** καὶ εἶδεν κύριος καὶ **ἐζήλωσεν** καὶ παρωξύνθη δι᾿ ὀργὴν υἱῶν αὐτοῦ καὶ θυγατέρων
   —
-  NB: Oden herhaalt hier Deut 32:19; zie daar voor Brentons Engels.
+  NB: Odes herhaalt hier Deut 32:19; zie daar voor Brentons Engels.
   Note: The Odes repeat Deut 32:19 here; see there for Brenton's English.
 - **Joël 2:18** καὶ **ἐζήλωσεν** κύριος τὴν γῆν αὐτοῦ καὶ ἐφείσατο τοῦ λαοῦ αὐτοῦ
   But the Lord was <u>jealous</u> of his land, and spared his people.
@@ -163,7 +163,7 @@ Possible translations: strive for · seek eagerly · emulate
 
 - **2 Makk 4:16** ὧν καὶ χάριν περιέσχεν αὐτοὺς χαλεπὴ περίστασις καὶ ὧν **ἐζήλουν** τὰς ἀγωγὰς καὶ καθ᾿ ἅπαν ἤθελον ἐξομοιοῦσθαι τούτους πολεμίους καὶ τιμωρητὰς ἔσχον
   By reason whereof sore calamity came upon them: for they had them to be their enemies and avengers, whose custom they followed so <u>earnestly</u>, and unto whom they desired to be like in all things.
-- **Spr 6:6** ἴθι πρὸς τὸν μύρμηκα ὦ ὀκνηρέ καὶ **ζήλωσον** ἰδὼν τὰς ὁδοὺς αὐτοῦ καὶ γενοῦ ἐκείνου σοφώτερος
+- **Gez 6:6** ἴθι πρὸς τὸν μύρμηκα ὦ ὀκνηρέ καὶ **ζήλωσον** ἰδὼν τὰς ὁδοὺς αὐτοῦ καὶ γενοῦ ἐκείνου σοφώτερος
   Go to the ant, O sluggard; and see, and <u>emulate</u> his ways, and become wiser than he.
 - **Wijsh 1:12** μὴ **ζηλοῦτε** θάνατον ἐν πλάνῃ ζωῆς ὑμῶν μηδὲ ἐπισπᾶσθε ὄλεθρον ἐν ἔργοις χειρῶν ὑμῶν
   <u>Seek</u> not death in the error of your life: and pull not upon yourselves destruction with the works of your hands.

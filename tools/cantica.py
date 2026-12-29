@@ -1,5 +1,5 @@
 """Nieuwe canticles voor het jaarplan (Marco 16 dec. 2026): de nieuwtestamentische cyclus (20 stuks, waarvan 6 al
-bestonden) en 31 oudtestamentische canticles (Septuaginta-boek Oden + het katholieke getijdengebed).
+bestonden) en 31 oudtestamentische canticles (Septuaginta-boek Odes + het katholieke getijdengebed).
 
 Ze staan (voorlopig) alleen in het Engels: KJV voor het NT, Brenton voor het OT, gemaakt door tools/brenton_psalmen.py
 (bronnen/en/<slug>.txt -> docs/en/psalms/ en docs/brenton/). Marco vertaalt ze later zelf.
@@ -26,13 +26,13 @@ NT = [
     # (beschrijvende titel; 23 dec.: "uit"); 26 dec.: gesplitst in I en II
     # Marco 29 dec.: I eindigt precies op de doxologie van 5:13 met het vaste "Amen" (VERVANG),
     # zoals DOXO bij de andere gezangen; 7:9-12 eruit (de regels voor 7:9-12 hieronder zijn nu ongebruikt)
-    ("cant-openbaring-1", "Oden uit Openbaring I", "Odes from Revelation I",
+    ("cant-openbaring-1", "Odes uit Openbaring I", "Odes from Revelation I",
      [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 13)]),
-    ("cant-openbaring-2", "Oden uit Openbaring II", "Odes from Revelation II",
+    ("cant-openbaring-2", "Odes uit Openbaring II", "Odes from Revelation II",
      [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
       ("nt", "openbaring", 15, 3, 4)]),
     # Marco 29 dec.: II = hoofdstuk 11 t/m 15, III = hoofdstuk 19
-    ("cant-openbaring-3", "Oden uit Openbaring III", "Odes from Revelation III", [("nt", "openbaring", 19, 1, 8)]),
+    ("cant-openbaring-3", "Odes uit Openbaring III", "Odes from Revelation III", [("nt", "openbaring", 19, 1, 8)]),
     ("cant-engelen", "Heilig, heilig, heilig", "Holy, holy, holy",   # Marco 23 dec.: naam ingekort
      [("lxx", "jesaja", 6, 3, 3), ("nt", "lucas", 2, 14, 14), ("nt", "matteus", 21, 9, 9),
       ("nt", "openbaring", 4, 8, 8)]),                      # Openbaring 4 aan het eind (Marco 19 dec.)
@@ -128,7 +128,7 @@ AANHANGEN = {("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; All
 # VERVANG: (boek, "h:v") -> (oude tekst, nieuwe tekst), een stukje van het vers vervangen (Marco 23 dec.: "Who did no
 # sin" -> "He who did not sin", zodat het vers op zichzelf kan staan nu vers 21 ervoor is weggelaten).
 VERVANG = {("1-petrus", "2:22"): ("Who did no sin", "He who did not sin"),
-           # Marco 29 dec.: Oden uit Openbaring I eindigt op de doxologie, met hetzelfde "Amen" als elders
+           # Marco 29 dec.: Odes uit Openbaring I eindigt op de doxologie, met hetzelfde "Amen" als elders
            ("openbaring", "5:13"): ("for ever and ever.", "for ever and ever. Amen.")}
 
 # Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timotheüs): (boek, "h:v") -> de gezongen tekst met
@@ -146,7 +146,7 @@ INDELING = {
                                "but when I became a man, / I put away childish things.",
     ("1-korintiers", "13:12"): "For now we see through a glass, darkly; † but then face to face: / "
                                "now I know in part; † but then shall I know even as also I am known.",
-    # Oden van Openbaring (Marco 21 dec.: lijnverdeling met de hand nagelopen; geen buigingen waar een eigen halfregel kan)
+    # Odes van Openbaring (Marco 21 dec.: lijnverdeling met de hand nagelopen; geen buigingen waar een eigen halfregel kan)
     ("openbaring", "4:8"): "Holy, holy, holy, LORD God Almighty, / which was, and is, and is to come.",
     ("openbaring", "4:11"): "Thou art worthy, O Lord, / to receive glory and honour and power: / for thou hast created all things, / "
                             "and for thy pleasure they are and were created.",
@@ -193,7 +193,7 @@ INDELING = {
                            "through Jesus Christ; to whom be glory / for ever and ever. Amen.",
     ("judas", "1:24"): "Now unto him that is able to keep you from falling, / and to present you faultless / "
                        "before the presence of his glory / with exceeding joy,",
-    # NT-oden (Engels, KJV)
+    # NT-odes (Engels, KJV)
     ("lucas", "1:73"): "The oath which he sware / to our father Abraham,",
     ("lucas", "1:74"): "That he would grant unto us, † that we being delivered out of the hand of our enemies / "
                        "might serve him without fear,",
@@ -231,7 +231,7 @@ INDELING = {
     ("titus", "3:7"): "That being justified by his grace, / we should be made heirs according to the hope of eternal life.",
 }
 
-# de bestaande oden in de NT-cyclus (Nederlandse pagina in docs/oden/, Engelse in docs/en/psalms/)
+# de bestaande odes in de NT-cyclus (Nederlandse pagina in docs/oden/, Engelse in docs/en/psalms/)
 BESTAAND = {
     "zaligsprekingen": ("Zaligsprekingen", "The Beatitudes"),
     "ode-mariam": ("Ode van Maria", "Ode of Mary"),

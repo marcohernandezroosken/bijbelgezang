@@ -48,7 +48,7 @@ EN: Also related, but rare (no page of their own):
   EN: ἐπιστρατεύω · verb · march against · deutero 2 · LXX 4
 - ἐπιστρατεία · zelfstandig naamwoord · veldtocht tegen iemand · deutero 1 (3 Makk 3:14)
   EN: ἐπιστρατεία · noun · campaign against · deutero 1 (3 Macc 3:14)
-- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Spr 30:27)
+- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Gez 30:27)
   EN: ἐκστρατεύω · verb · march out · LXX 1 (Prov 30:27)
 - ἀντιστρατεύω · werkwoord · strijd voeren tegen (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)
   EN: ἀντιστρατεύω · verb · war against (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)
@@ -90,7 +90,7 @@ Possible translations: serve as a soldier · go on campaign · march
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-- **Spr 30:27** Ἀβασίλευτόν ἐστιν ἡ ἀκρὶς, καὶ **στρατεύει** ἀφʼ ἑνὸς κελεύσματος εὐτάκτως·
+- **Gez 30:27** Ἀβασίλευτόν ἐστιν ἡ ἀκρὶς, καὶ **στρατεύει** ἀφʼ ἑνὸς κελεύσματος εὐτάκτως·
   The locusts have no king, and yet <u>march</u> orderly at one command.
   NB: Alleen in de Griekse tekst van Brenton (24:47); Rahlfs ἐκστρατεύει.
   Note: Only in Brenton's Greek text (24:47); Rahlfs ἐκστρατεύει.

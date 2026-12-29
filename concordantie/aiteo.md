@@ -94,11 +94,11 @@ Possible translations: ask · pray for · request
   And they tempted God in their hearts, in <u>asking</u> meat for the desire of their souls.
 - **Ps 104:40** **ᾔτησαν** καὶ ἦλθεν ὀρτυγομήτρα καὶ ἄρτον οὐρανοῦ ἐνέπλησεν αὐτούς
   They <u>asked</u>, and the quail came, and he satisfied them with the bread of heaven.
-- **Oden 12:13** **αἰτοῦμαι** δεόμενός σου ἄνες μοι κύριε ἄνες μοι μὴ συναπολέσῃς με ταῖς ἀνομίαις μου μηδὲ εἰς τὸν αἰῶνα μηνίσας τηρήσῃς τὰ κακά μοι μηδὲ καταδικάσῃς με ἐν τοῖς κατωτάτοις τῆς γῆς ὅτι σὺ εἶ κύριε ὁ θεὸς τῶν μετανοούντων
+- **Odes 12:13** **αἰτοῦμαι** δεόμενός σου ἄνες μοι κύριε ἄνες μοι μὴ συναπολέσῃς με ταῖς ἀνομίαις μου μηδὲ εἰς τὸν αἰῶνα μηνίσας τηρήσῃς τὰ κακά μοι μηδὲ καταδικάσῃς με ἐν τοῖς κατωτάτοις τῆς γῆς ὅτι σὺ εἶ κύριε ὁ θεὸς τῶν μετανοούντων
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-- **Spr 30:7** δύο **αἰτοῦμαι** παρὰ σοῦ μὴ ἀφέλῃς μου χάριν πρὸ τοῦ ἀποθανεῖν με
+- **Gez 30:7** δύο **αἰτοῦμαι** παρὰ σοῦ μὴ ἀφέλῃς μου χάριν πρὸ τοῦ ἀποθανεῖν με
   Two things I <u>ask</u> of thee; take not favour from me before I die.
   NB: Bij Brenton 24:22m.
   Note: Brenton: 24:22m.

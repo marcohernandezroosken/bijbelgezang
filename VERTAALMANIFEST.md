@@ -79,10 +79,10 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
   Abessalom, Zacharias, Symeon, Rahab, Chanaän, Chusi, Jemeni.
   Spiritus asper wordt weggelaten (Esaias, Oseë, Enoch), maar de h tussen klinkers blijft, zoals in het Latijn (Abraham, Rahab, Nahum, Nehemias; 29 dec.).
 - Boeknamen: Mattheüs, Markus, Lukas, Johannes, Jakobus, Petrus, Judas, Timotheüs, Titus, Filemon;
-  Jezus Nave, Ruth, Samuël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Judith, Tobit, Job, Salomon, Sirach,
+  Jezus Nave, Ruth, Samuël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.), Gezegdes (Παροιμίαι, niet Spreuken; 29 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Judith, Tobit, Job, Salomon, Sirach,
   Oseë, Amos, Micheas, Joël, Abdias, Jonas, Nahum, Ambakum, Sofonias, Aggeüs, Zacharias, Malachias,
   Esaias, Jeremias, Baruch, Jezekiël, Susanna, Daniël, Manasses.
-  Niet-persoonsnamen blijven Nederlands: Korinthiërs, Filippenzen, Kolossenzen, Spreuken, Psalmen,
+  Niet-persoonsnamen blijven Nederlands: Korinthiërs, Filippenzen, Kolossenzen, Gezegdes, Psalmen,
   Makkabeeën (aanname, niet bevestigd).
 - Volks- en plaatsnamen volgen dezelfde weg, Grieks -> Latijn -> gebruikelijk Nederlands (Marco 29 dec.): Libanus (niet Libanon), Sina (niet Sinaï), Chanaän;
   Israël, Sion, Egypte(naren), Judeeërs komen al zo uit het Latijn.
@@ -144,9 +144,9 @@ tenzij in § 5 anders staat.
 | ἄμωμος | onbevlekt | niet *vlekkeloos* | Ps 14:2; 17:24, 31, 33; 18:8, 14; 118:1 |
 | ἀμίαντος | onbevlekt | (zelfde Nederlands woord als ἄμωμος) | Jak 1:27 |
 | ἄρχων | overste | niet *heerser* | Ps 2:2; 104:20–22; 118:23 |
-| ἀσεβής / ἀσεβέω | goddeloos, goddeloze(n) / goddeloos zijn | niet *oneerbiedig*, *ontzagloos* (Marco 27 dec.) | Ps 1:1, 4, 5, 6; 9:6, 23, 34; 10:5; 16:9, 13; 17:22; Spr 1:7 |
+| ἀσεβής / ἀσεβέω | goddeloos, goddeloze(n) / goddeloos zijn | niet *oneerbiedig*, *ontzagloos* (Marco 27 dec.) | Ps 1:1, 4, 5, 6; 9:6, 23, 34; 10:5; 16:9, 13; 17:22; Gez 1:7 |
 | ἀσέβεια | goddeloosheid | niet *oneerbiedigheid* (Marco 27 dec.) | Ps 5:11 |
-| εὐσέβεια / εὐσεβής | godsvrucht / godsvruchtig(e) | niet *eerbied*, *ontzag* (Marco 27 dec.) | Spr 1:7 |
+| εὐσέβεια / εὐσεβής | godsvrucht / godsvruchtig(e) | niet *eerbied*, *ontzag* (Marco 27 dec.) | Gez 1:7 |
 | γενεά | generatie; ἐν γενεᾷ δικαίᾳ = de rechtvaardige generatie | niet *geslacht* | Ps 9:27; 11:8; 13:5; 94:10; 104:8; Lk 1:48, 50 |
 | γῆ | land (ook “heel het land”, “de einden van het land”) | niet *aarde* | Ps 1:4; 2:2, 8; 7:6; 8:2; 16:14; 18:5; 24:13; 33:17; 97:3–9; 104:7; Fil 2:10; Mt 6:10 |
 | πέρατα (τῆς γῆς) | einden (van het land) | niet *hoeken* | Ps 2:8; 94:4 |
@@ -181,8 +181,9 @@ tenzij in § 5 anders staat.
 | μάχη | strijd (in gevecht, bij fysieke strijd) / conflict (bij verbale of persoonlijke onenigheid) | ≠ πόλεμος (Marco 27 dec.) | Jak 4:1 (conflicten) |
 | μελετάω / μελέτη | zich oefenen in / oefening | niet *zich toewijden*, *toewijding*, *zich toeleggen op*, *beoefening*, *peinzen*, *gedachten* (Marco 26 dec.) | Ps 1:2; 2:1; 18:15; 118:16, 24 |
 | ὁδηγέω | gidsen | *leiden/uitleiden* = ἐξάγω | Ps 5:9; 24:5, 9 |
-| παιδεία | tucht | niet *onderwijs* | Ps 2:12; Spr 1:2, 7 |
+| παιδεία | tucht | niet *onderwijs* | Ps 2:12; Gez 1:2, 7 |
 | πειρασμός / πειράζω | beproeving / op de proef stellen | niet *uitdaging*, niet *verzoeking* | Jak 1:2, 12, 13; Ps 94:8–9; Mt 6:13 |
+| παροιμία | gezegde | niet *spreuk*, *gelijkenis* (Marco 29 dec.); ≠ παραβολή | Gez 1:1 |
 | πένης | povere | | Ps 9:13, 19, 33, 38 |
 | πλατύνω | verbreden | niet *vergroten* (Marco 26 dec.) | Ps 4:2; 17:37; 24:17 |
 | πνεῦμα | geest | *ziel* = ψυχή | Jak 2:26; Lk 1:47 |
@@ -210,7 +211,7 @@ tenzij in § 5 anders staat.
 | εἰς (τὸν) αἰῶνα (τοῦ) αἰῶνος | tot in de eeuwigheid van de eeuwigheid | Ps 9:6, 37; 18:10 |
 | ἐν πάσῃ τῇ γῇ | in heel het land | Ps 8:2; 104:7 |
 | πέρατα τῆς γῆς | de einden van het land | Ps 2:8; 94:4; 97:3 |
-| σοφία καὶ παιδεία | wijsheid en tucht | Spr 1:2, 7 |
+| σοφία καὶ παιδεία | wijsheid en tucht | Gez 1:2, 7 |
 
 ## 5. Bewuste uitzonderingen en open punten
 

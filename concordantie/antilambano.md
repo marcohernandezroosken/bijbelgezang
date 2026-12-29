@@ -81,11 +81,11 @@ Possible translations: help · support · uphold
   <u>Uphold</u> me according to thy word, and quicken me; and make me not ashamed of my expectation.
 - **Ps 138:13** ὅτι σὺ ἐκτήσω τοὺς νεφρούς μου κύριε **ἀντελάβου** μου ἐκ γαστρὸς μητρός μου
   For thou, O Lord, hast possessed my reins; thou hast <u>helped</u> me from my mother's womb.
-- **Oden 9:54** **ἀντελάβετο** Ισραηλ παιδὸς αὐτοῦ μνησθῆναι ἐλέους
+- **Odes 9:54** **ἀντελάβετο** Ισραηλ παιδὸς αὐτοῦ μνησθῆναι ἐλέους
   He hath <u>holpen</u> his servant Israel, in remembrance of his mercy; *(KJV)*
   NB: Ode 9 = Lk 1:46–55, 68–79; Engels: KJV.
   Note: Ode 9 = Luke 1:46–55, 68–79; English: KJV.
-- **Spr 11:28** ὁ πεποιθὼς ἐπὶ πλούτῳ οὗτος πεσεῖται ὁ δὲ **ἀντιλαμβανόμενος** δικαίων οὗτος ἀνατελεῖ
+- **Gez 11:28** ὁ πεποιθὼς ἐπὶ πλούτῳ οὗτος πεσεῖται ὁ δὲ **ἀντιλαμβανόμενος** δικαίων οὗτος ἀνατελεῖ
   He that trusts in wealth shall fall; but he that <u>helps</u> righteous men shall rise.
 - **Wijsh 2:18** εἰ γάρ ἐστιν ὁ δίκαιος υἱὸς θεοῦ **ἀντιλήμψεται** αὐτοῦ καὶ ῥύσεται αὐτὸν ἐκ χειρὸς ἀνθεστηκότων
   For if the just man be the son of God, he will <u>help</u> him, and deliver him from the hand of his enemies.

@@ -39,7 +39,7 @@ EN: Also related, but rare (no page of their own):
   EN: ἀποτυγχάνω · verb · miss, fail to obtain · LXX 1 (Job 31:16)
 - τύχη · zelfstandig naamwoord · lot, geluk · LXX 3 · deutero 1
   EN: τύχη · noun · fortune, luck · LXX 3 · deutero 1
-- ἀτυχέω · werkwoord · niet slagen, ongeluk hebben · LXX 1 (Spr 27:10)
+- ἀτυχέω · werkwoord · niet slagen, ongeluk hebben · LXX 1 (Gez 27:10)
   EN: ἀτυχέω · verb · fail, be unfortunate · LXX 1 (Prov 27:10)
 - ἀτυχία · zelfstandig naamwoord · ongeluk, tegenslag · deutero 2 (2 Makk 12:30, 2 Makk 14:14)
   EN: ἀτυχία · noun · misfortune · deutero 2 (2 Macc 12:30, 2 Macc 14:14)

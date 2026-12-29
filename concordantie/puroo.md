@@ -22,11 +22,11 @@ Possible translations: refined · purified · tried in the fire
   As for my God, his way is perfect: the oracles of the Lord are <u>tried in the fire</u>; he is a protector of all them that hope in him.
 - **Ps 118:140** **πεπυρωμένον** τὸ λόγιόν σου σφόδρα καὶ ὁ δοῦλός σου ἠγάπησεν αὐτό
   Thy word has been very fully <u>tried</u>; and thy servant loves it.
-- **Spr 10:20** ἄργυρος **πεπυρωμένος** γλῶσσα δικαίου καρδία δὲ ἀσεβοῦς ἐκλείψει
+- **Gez 10:20** ἄργυρος **πεπυρωμένος** γλῶσσα δικαίου καρδία δὲ ἀσεβοῦς ἐκλείψει
   The tongue of the just is <u>tried</u> silver; but the heart of the ungodly shall fail.
-- **Spr 30:5** πάντες λόγοι θεοῦ **πεπυρωμένοι** ὑπερασπίζει δὲ αὐτὸς τῶν εὐλαβουμένων αὐτόν
+- **Gez 30:5** πάντες λόγοι θεοῦ **πεπυρωμένοι** ὑπερασπίζει δὲ αὐτὸς τῶν εὐλαβουμένων αὐτόν
   For all the words of God are <u>tried in the fire</u>, and he defends those that reverence him.
-  NB: Bij Brenton Spr 24:22k.
+  NB: Bij Brenton Gez 24:22k.
   Note: Brenton: Prov 24:22k.
 - **Job 22:25** ἔσται οὖν σου ὁ παντοκράτωρ βοηθὸς ἀπὸ ἐχθρῶν καθαρὸν δὲ ἀποδώσει σε ὥσπερ ἀργύριον **πεπυρωμένον**
   So the Almighty shall be thy helper from enemies, and he shall bring thee forth pure as silver that has been <u>tried by fire</u>.

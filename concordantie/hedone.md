@@ -52,7 +52,7 @@ Possible translations: taste · delight · pleasure
 
 - **Num 11:8** καὶ διεπορεύετο ὁ λαὸς καὶ συνέλεγον καὶ ἤληθον αὐτὸ ἐν τῷ μύλῳ καὶ ἔτριβον ἐν τῇ θυίᾳ καὶ ἥψουν αὐτὸ ἐν τῇ χύτρᾳ καὶ ἐποίουν αὐτὸ ἐγκρυφίας καὶ ἦν ἡ **ἡδονὴ** αὐτοῦ ὡσεὶ γεῦμα ἐγκρὶς ἐξ ἐλαίου
   And the people went through the field, and gathered, and ground it in the mill, or pounded it in a mortar, and baked it in a pan, and made cakes of it; and the sweetness of it was as the <u>taste</u> of wafer made with oil.
-- **Spr 17:1** κρείσσων ψωμὸς μεθ᾿ **ἡδονῆς** ἐν εἰρήνῃ ἢ οἶκος πλήρης πολλῶν ἀγαθῶν καὶ ἀδίκων θυμάτων μετὰ μάχης
+- **Gez 17:1** κρείσσων ψωμὸς μεθ᾿ **ἡδονῆς** ἐν εἰρήνῃ ἢ οἶκος πλήρης πολλῶν ἀγαθῶν καὶ ἀδίκων θυμάτων μετὰ μάχης
   Better is a morsel with <u>pleasure</u> in peace, than a house full of many good things and unjust sacrifices, with strife.
 - **Wijsh 16:20** ἀνθ᾿ ὧν ἀγγέλων τροφὴν ἐψώμισας τὸν λαόν σου καὶ ἕτοιμον ἄρτον ἀπ᾿ οὐρανοῦ παρέσχες αὐτοῖς ἀκοπιάτως πᾶσαν **ἡδονὴν** ἰσχύοντα καὶ πρὸς πᾶσαν ἁρμόνιον γεῦσιν
   Instead whereof thou feddest thine own people with angels' food, and didst send them from heaven bread prepared without their labour, able to content every man's <u>delight</u>, and agreeing to every taste.

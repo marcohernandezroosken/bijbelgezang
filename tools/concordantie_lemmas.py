@@ -201,7 +201,7 @@ def rahlfs(d):
         if kaal(w).startswith('επεποθ'):
             lm = nfc('ἐπιποθέω')
         lm = TOKFIX.get((b, c, v, w), lm)
-        if b == 'Prov' and c.isdigit() and 32 <= int(c) <= 36:      # de database telt Spr 25-29 als 32-36
+        if b == 'Prov' and c.isdigit() and 32 <= int(c) <= 36:      # de database telt Gez 25-29 als 32-36
             c = str(int(c) - 7)
         boek[b].append((f'{c}:{v}', w, lm))
     return boek

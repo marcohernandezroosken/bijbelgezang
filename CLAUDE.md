@@ -4,7 +4,7 @@ Projectsamenvatting voor volgende Claude-sessies. Lees dit eerst.
 
 ## Wat is dit
 Een **meezing-site** voor **de 151 psalmen** (Septuaginta-telling) en **de geestelijke
-liederen / oden**. Alle tekst komt uit de Schrift. Elke psalm is een HTML-pagina waar
+liederen / odes**. Alle tekst komt uit de Schrift. Elke psalm is een HTML-pagina waar
 de gebruiker meezingt: de tekst licht lettergreep voor lettergreep op terwijl de toon
 klinkt (Web Audio), met de pointering (noten) boven/onder de tekst en de gegraveerde
 toonformule (notenbalk) erboven. Live op GitHub Pages (domein `bijbelgezang`).
@@ -19,7 +19,7 @@ build.py           bouwt de hele site naar docs/
 requirements.txt   reportlab (PDF+noten), music21 + showscore (notenbalk via OSMD, inline)
 bronnen/psalm<N>.txt   bronbestanden; <N> = LXX-nummer (bv. psalm11.txt = LXX 11 / MT 12)
 bronnen/modi.txt   de modi (psalmtonen) centraal: modus, intonatie, reciteertoon, mediatie, slot
-bronnen/<ode>.txt  hymnes/oden; bestandsnaam = 3e veld in `ODES` (build.py), bv. ode-kolossenzen
+bronnen/<ode>.txt  hymnes/odes; bestandsnaam = 3e veld in `ODES` (build.py), bv. ode-kolossenzen
 tekst/             DE BRON VAN DE VERTALING (Marco 9 dec. 2026; notatie in tekst/LEESMIJ.md, parser tools/tekstbron.py):
   <boek>.md, psalmen/psalm<NNN>.md   eenvoudige tekst die Marco bewerkt (ook op github.com), geen pointering
 .github/workflows/taalcontrole.yml  bij een push naar tekst/: tools/taalcontrole.py (hunspell-nl + woorden.txt/regels.txt in
@@ -43,7 +43,7 @@ tools/punteer.py   geeft een recto-tono-bron een modus + mechanische pointering
                    (`python3 tools/punteer.py bronnen/psalm16.txt III.5 VII.7`)
 tools/tex2bron.py  VEROUDERD (oude LaTeX in latex/oud/); alleen nog als bibliotheek (point_line) gebruikt
 docs/              GitHub Pages-root (committen!)
-  index.html         landingspagina 'Bijbelgezang': rooster (151 psalmen) + lijst 'Hymnes en oden'
+  index.html         landingspagina 'Bijbelgezang': rooster (151 psalmen) + lijst 'Hymnes en odes'
   psalmen/psalm<N>.html   de meezing-pagina per psalm (ENIGE gepubliceerde HTML-vorm)
   oden/<ode>.html         idem per hymne/ode (alleen als bronnen/<ode>.txt bestaat)
   psalmen.pdf        één gecombineerde PDF van alle psalmen (doorlopend, geen pagina-einde per psalm)
@@ -64,7 +64,7 @@ lege regel = alinea, inspringen = poëzie, `[12]` vers, `*..*` cursief, `{..}` O
 het oude tools/tex2bijbel.py (vervangt 'ulieden'/'jullie' door 'u allen' (sinds 27 dec. juist 'ulieden'), Heere door Heer, Jezus door Jesous) is verouderd.
 Liturgie-fragmenten (Matt 6, Joh 6, 1 Kor 11, Num 6) staan er als losse hoofdstukken; Ps 116 (117) is een gezongen psalm
 (V.1, uit de liturgie). Alle gezongen psalmen staan ook als leestekst in de browser (`from_psalter`).
-De oden/cantica (`ODES` in build.py) staan ook op hun bijbelplaats (`from_ode`, plaats uit `heading:`,
+De odes/cantica (`ODES` in build.py) staan ook op hun bijbelplaats (`from_ode`, plaats uit `heading:`,
 bv. Lukas 1:46–55 -> Lucas 1); meerdere bronnen voor één hoofdstuk worden samengevoegd (`merge`, Lucas 1 =
 Mariam + Zacharias), met per stuk een link "Zing mee: <naam>". **Eén bron per tekst:** hetzelfde vers in
 twee bronnen geeft een bouwfout. De vertaling pas je aan in **tekst/** (Marco 9 dec.: eenvoudige tekst is leidend); `latex/boeken/`, `bronnen/*.txt` en
@@ -144,7 +144,7 @@ Psalm 16, 17 en 97 zijn daarop omgezet (VII.7, V.2, VI; de oude toon is nu `alte
 Psalmen 16–18, 24, 33, 94, 97, 104 kregen Palmers eerste keuze; psalm 118 (uit
 `latex/psalm17-118.tex`, v. 1–24, letterkoppen als rubriek `~ 2 Beth`; `~` vóór vers 1 = `lead_rubrics`)
 heeft voorlopig Palmers keuze III.5 (TONEN[118] in tex2bron; de afdelingen hebben bij Palmer eigen, onleesbare suggesties);
-psalm 39 heeft toon VI (Palmer, opgegeven door Marco 6 dec.). Oden (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
+psalm 39 heeft toon VI (Palmer, opgegeven door Marco 6 dec.). Odes (keuze gebruiker 5 dec. 2026): Máriam VIII.1,
 Zacharias II.1, Sumeon III.1, Zaligsprekingen I.1; 'Filippenzen-hymne' VII.1 en 'Kolossenzen-hymne'
 VIII.1 (keuze Marco 6 dec. uit voorstellen; tonen nooit zelf doorvoeren, eerst voorstellen)
 (cantica uit LaTeX via CANTICA_TONEN in tex2bron, de andere via tools/punteer.py).
@@ -241,7 +241,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Vorige/volgende**: boven en onder elke pagina knoppen met alleen een pijl (‹ / ›, Marco 8 dec.: rustiger;
   ook in de Voorleesbijbel), de naam van het vorige/volgende gezang staat in `title`/`aria-label`
   (autoplay leest `title`), en in het midden een link naar de beginpagina
-  (`nav_html`; volgorde in `build.py`: psalmen oplopend, daarna de oden zodra die pagina's hebben).
+  (`nav_html`; volgorde in `build.py`: psalmen oplopend, daarna de odes zodra die pagina's hebben).
 - **Donkere modus** (Marco 8 dec.; `THEMA_HEAD`/`THEMA_CSS`/`THEMA_KNOP` in psalmpoint.py, gebruikt door alle pagina's
   via `site_footer()` en de `<head>`): keuze onderaan elke pagina als drie symbolen: zon (licht), maan (donker),
   halve cirkel (automatisch); geen knop bovenaan (Marco 8 dec.) (`bg_thema`, standaard auto). Automatisch = donker van zonsondergang
@@ -262,7 +262,7 @@ eruit). Gegenereerd met de scripts in de projectmap `woordstudie/concordantie/` 
 .md leidend. Vindplaatsen = exacte zoektocht op lemma (geen woordenboeken, geen semantische zoektocht), gecontroleerd met
 een zoektocht op woordvorm in Rahlfs, Nestle, Brenton-Grieks en 1 Henoch (Swete, First1KGreek tlg1463: hfst. 1–32, 89; 97–107 uit bronnen/grieks/lxx/enoch.txt);
 Marco wil dat ALLES gevonden wordt, ook deuterocanoniek/orthodox en Henoch. Lemmafouten in de LXX-database: `LEMMAFIX`
-in woordstudie.py (ἴσνος -> ἴχνος, Spr 5:5 en 30:19), losse tokens in `TOKFIX` (Jes 9:10 ἐπανιστανομένους). Eerste vijf (psalm 17:36–44): συμποδίζω, νῶτος, ἀνορθόω, ἴχνος, ἀντιλογία; 15 dec.: περιζώννυμι, καταρτίζω, πυρόω, ἀντιλαμβάνω, πλατύνω, ἐπανίστημι, καταδιώκω, ὑπερασπισμός, διάβημα. Daarna (Marco 15 dec.: woorden uit Ps 17:31–51 zonder Strong's-nummer op Blue Letter Bible; verder niets van BLB overnemen): ὑπερασπιστής, ἔλαφος, χάλκεος (met χαλκοῦς/χάλκειος), ἐκθλίβω, ἐξολοθρεύω (met ἐξολεθρεύω), λεπτύνω, λεαίνω, χωλαίνω, ῥύστης. Verzen die alleen in de Griekse tekst van Brenton staan (andere lezing dan Rahlfs) komen erbij met een NB-regel en tellen als `Brenton N`; 1 Henoch als `Henoch N`. 
+in woordstudie.py (ἴσνος -> ἴχνος, Gez 5:5 en 30:19), losse tokens in `TOKFIX` (Jes 9:10 ἐπανιστανομένους). Eerste vijf (psalm 17:36–44): συμποδίζω, νῶτος, ἀνορθόω, ἴχνος, ἀντιλογία; 15 dec.: περιζώννυμι, καταρτίζω, πυρόω, ἀντιλαμβάνω, πλατύνω, ἐπανίστημι, καταδιώκω, ὑπερασπισμός, διάβημα. Daarna (Marco 15 dec.: woorden uit Ps 17:31–51 zonder Strong's-nummer op Blue Letter Bible; verder niets van BLB overnemen): ὑπερασπιστής, ἔλαφος, χάλκεος (met χαλκοῦς/χάλκειος), ἐκθλίβω, ἐξολοθρεύω (met ἐξολεθρεύω), λεπτύνω, λεαίνω, χωλαίνω, ῥύστης. Verzen die alleen in de Griekse tekst van Brenton staan (andere lezing dan Rahlfs) komen erbij met een NB-regel en tellen als `Brenton N`; 1 Henoch als `Henoch N`. 
 **Jakobos 4:1–2 en verwante woorden** (Marco 26 dec. 2026): 12 lemma's uit de tekst en 36 verwante woorden (zelfstandig naamwoord, werkwoord,
 bijvoeglijk naamwoord, bijwoord), elk met een eigen pagina en een kop "Verwante woorden" met links naar de familie; zeldzame familieleden staan daar
 alleen genoemd, met telling. `concordantie/jakobos-4-1-2.md` = overzichtspagina (kop `titel:`/`titel en:` in plaats van `lemma`): tekst, alle lemma's
@@ -405,7 +405,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   Vijfde testvariant rooster-test-dagelijks/: hetzelfde plan met het NT 1x (hoogstens één NT-hoofdstuk per dag, 106 dagen zonder NT).
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament
-  canticles". Verhalende woorden ("And they sung a new song, saying,", "It is a faithful saying:") zijn rubrieken, niet gezongen (Marco 16 dec.; `VERTELLING` in tools/cantica.py). Rubrieken (rood) staan altijd links uitgelijnd (`.rubric`, Marco 19 dec.). **Doxologie** Openb. 5:13 sluit sinds 27 dec. (Marco) weer elk NT-gezang af (Engels: `DOXO`; Nederlands: `[doxologie]` in tekst/), behalve Oden uit Openbaring I, waar het vers al in staat (`ZONDER_DOXOLOGIE`). **NT-canticles en -oden** (Marco 19 dec.): niet strikt één melodie per vers; een vers met vier delen mag over twee melodieën, ook bij komma's (`LANG_NT` = 24, `nt` in `_vers`/`verdeel`). Regelverdeling met de hand: `INDELING` in tools/cantica.py (` / ` = halfregel, ` † ` = buiging; 1 Tim. 1:17 en 3:16 = zes halfregels; Lied van de liefde 1 Kor. 13:4, 5, 7, 8, 11, 12: korte zinsdelen als buiging, niet elk een eigen halfregel); 1 Tim. 1:16 vervalt (`WEGLATEN`). NT-cyclus = keuze Marco 16 dec. (Openbaring sinds 29 dec. in drie delen: `cant-openbaring-1` = 4:8–5:13, eindigt op de doxologie, `-2` = 11:15–15:4, `-3` = 19:1–8). **Het gebed van de Heer** staat sinds 19 dec. (Marco) ook in het Nederlands: ode `cant-onzevader` in tekst/matteus.md (toon VI, "Amen" op de slotregel) en in `ODES`; jaarplan en taalknop linken dan naar oden/cant-onzevader.html. Tonen: `TONEN` in tools/cantica.py = keuze Marco 19 dec. (voorstel versie 2: sfeer van de modus, katholiek gebruik waar bekend, veel variatie, geen nieuw VIII.1); tonen nooit zelf wijzigen, eerst voorstellen.
+  canticles". Verhalende woorden ("And they sung a new song, saying,", "It is a faithful saying:") zijn rubrieken, niet gezongen (Marco 16 dec.; `VERTELLING` in tools/cantica.py). Rubrieken (rood) staan altijd links uitgelijnd (`.rubric`, Marco 19 dec.). **Doxologie** Openb. 5:13 sluit sinds 27 dec. (Marco) weer elk NT-gezang af (Engels: `DOXO`; Nederlands: `[doxologie]` in tekst/), behalve Odes uit Openbaring I, waar het vers al in staat (`ZONDER_DOXOLOGIE`). **NT-canticles en -odes** (Marco 19 dec.): niet strikt één melodie per vers; een vers met vier delen mag over twee melodieën, ook bij komma's (`LANG_NT` = 24, `nt` in `_vers`/`verdeel`). Regelverdeling met de hand: `INDELING` in tools/cantica.py (` / ` = halfregel, ` † ` = buiging; 1 Tim. 1:17 en 3:16 = zes halfregels; Lied van de liefde 1 Kor. 13:4, 5, 7, 8, 11, 12: korte zinsdelen als buiging, niet elk een eigen halfregel); 1 Tim. 1:16 vervalt (`WEGLATEN`). NT-cyclus = keuze Marco 16 dec. (Openbaring sinds 29 dec. in drie delen: `cant-openbaring-1` = 4:8–5:13, eindigt op de doxologie, `-2` = 11:15–15:4, `-3` = 19:1–8). **Het gebed van de Heer** staat sinds 19 dec. (Marco) ook in het Nederlands: ode `cant-onzevader` in tekst/matteus.md (toon VI, "Amen" op de slotregel) en in `ODES`; jaarplan en taalknop linken dan naar oden/cant-onzevader.html. Tonen: `TONEN` in tools/cantica.py = keuze Marco 19 dec. (voorstel versie 2: sfeer van de modus, katholiek gebruik waar bekend, veel variatie, geen nieuw VIII.1); tonen nooit zelf wijzigen, eerst voorstellen.
 
 ## Conventies
 - **Nummering = Septuaginta.** Bestandsnaam `psalm<N>` gebruikt het LXX-nummer; in de
@@ -428,7 +428,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
    X lettergrepen. Makkelijk te verschuiven als een cadens net anders moet vallen.
 2. **Doxologie Openb. 5:13** is bij elke nieuwe psalm toegevoegd (keuze, niet door gebruiker
    bevestigd).
-3. **Hymnes en oden**: 7 stuks in bijbelse volgorde (`ODES` in `build.py`). Zaligsprekingen,
+3. **Hymnes en odes**: 7 stuks in bijbelse volgorde (`ODES` in `build.py`). Zaligsprekingen,
    Filippenzen en Kolossenzen hebben een pagina (recto tono; de gebruiker geeft de toon later;
    in de LaTeX staan transpositie-hints `| -7` / `| -5`). Moüses, Máriam, Zacharias, Sumeon
    (Máriam, Zacharias, Sumeon inmiddels ook toegevoegd, recto tono; Moüses heeft nog geen bron).
@@ -444,7 +444,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam; OT (Marco 26 dec.) eenvoudig: Romeinse cijfers per boek (Hooglied I–VI, Klaagliederen I–V), verder de soort tekst volgens het Grieks: ode, gebed, zegening, hymne, lofprijzing of lied (`OT` in tools/cantica.py).
 
 ## Naamgeving (Marco 29 dec. 2026: Latijns via het Grieks, versie A)
-**1–2 Aanvullingen** (EN Supplements; Paraleipomenon, was Kronieken; concordantie `1 Aanv`, EN `1 Suppl`; Marco 27 dec.), **1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
+**1–2 Aanvullingen** (EN Supplements; Paraleipomenon, was Kronieken; concordantie `1 Aanv`, EN `1 Suppl`; Marco 27 dec.), **Gezegdes** (Παροιμίαι, was Spreuken; afkorting `Gez`, EN Proverbs; Marco 29 dec.; meervoud van ode = "odes", niet "oden"; map docs/oden/ ongewijzigd), **1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
 zoekveld kent de oude namen). Op de Nederlandse site staat de boekverwijzing boven een Engelse canticle in het Nederlands (`plaats_nl` in build.py).
 **Sinds 29 dec. 2026 (Marco): alle namen Latijns via het Grieks = versie A** (kolom A in `tools/naamgeving/namen.txt`), in tekst/, de code en op de
 site. Moyses en Symeon (niet Moyzes, Simeon): keuze Marco 29 dec. Een kappa wordt k (of c als dat in het Latijn gewoon was), nooit ch; ch is alleen de chi (Marco 29 dec.): Jezekiël, Ezekias. De h tussen klinkers blijft, zoals de Romeinen die herstelden: Abraham, Rahab, Nahum, Nehemias (Marco 29 dec.). Plaatsnamen volgen dezelfde weg (Marco 29 dec.): Libanus, Sina. De engel Ἐζεκιήλ in 1 Enoch: Ezekiël. Dit vervangt de Griekse transliteratie (versie D, 25–29 dec.: Jesous, Dauid, Jakobos), die elders in dit bestand nog in oudere notities staat.

@@ -141,7 +141,7 @@ Possible translations: gird · equip · clothe
   For the day before the Sabbath, when the land was first inhabited, the praise of a Song by David. The Lord reigns; he has clothed himself with honour: the Lord has clothed and <u>girded</u> himself with strength; for he has established the world, which shall not be moved.
 - **Ps 108:19** γενηθήτω αὐτῷ ὡς ἱμάτιον ὃ περιβάλλεται καὶ ὡσεὶ ζώνη ἣν διὰ παντὸς **περιζώννυται**
   Let it be to him as a garment which he puts on, and as a girdle with which he <u>girds</u> himself continually.
-- **Oden 3:4** τόξον δυνατῶν ἠσθένησεν καὶ ἀσθενοῦντες **περιεζώσαντο** δύναμιν
+- **Odes 3:4** τόξον δυνατῶν ἠσθένησεν καὶ ἀσθενοῦντες **περιεζώσαντο** δύναμιν
   The bow of the mighty has waxed feeble, and the weak have <u>girded</u> themselves with strength.
   NB: Ode 3 = 1 Koninkr 2:1–10.
   Note: Ode 3 = 1 Kgdms (1 Sam) 2:1–10.

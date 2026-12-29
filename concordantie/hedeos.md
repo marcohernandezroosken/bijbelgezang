@@ -95,9 +95,9 @@ EN: Sweetly, softly
 Mogelijke vertalingen: zoet · zacht · aangenaam
 Possible translations: sweetly · softly · pleasantly
 
-- **Spr 3:24** ἐὰν γὰρ κάθῃ ἄφοβος ἔσῃ ἐὰν δὲ καθεύδῃς **ἡδέως** ὑπνώσεις
+- **Gez 3:24** ἐὰν γὰρ κάθῃ ἄφοβος ἔσῃ ἐὰν δὲ καθεύδῃς **ἡδέως** ὑπνώσεις
   For if thou rest, thou shalt be undismayed; and if thou sleep, thou shalt slumber <u>sweetly</u>.
-- **Spr 9:17** ἄρτων κρυφίων **ἡδέως** ἅψασθε καὶ ὕδατος κλοπῆς γλυκεροῦ
+- **Gez 9:17** ἄρτων κρυφίων **ἡδέως** ἅψασθε καὶ ὕδατος κλοπῆς γλυκεροῦ
   Take and enjoy secret bread, and the <u>sweet</u> water of theft.
 - **Sir 22:11** ἐπὶ νεκρῷ κλαῦσον ἐξέλιπεν γὰρ φῶς καὶ ἐπὶ μωρῷ κλαῦσον ἐξέλιπεν γὰρ σύνεσιν **ἥδιον** κλαῦσον ἐπὶ νεκρῷ ὅτι ἀνεπαύσατο τοῦ δὲ μωροῦ ὑπὲρ θάνατον ἡ ζωὴ πονηρά
   Weep for the dead, for he hath lost the light: and weep for the fool, for he wanteth understanding: make <u>little</u> weeping for the dead, for he is at rest: but the life of the fool is worse than death.

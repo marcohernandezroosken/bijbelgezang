@@ -51,9 +51,9 @@ Possible translations: make jealous · provoke · challenge
   And Roboam did evil in the sight of the Lord; and he <u>provoked</u> him in all the things which their fathers did in their sins which they sinned.
 - **Ps 77:58** καὶ παρώργισαν αὐτὸν ἐν τοῖς βουνοῖς αὐτῶν καὶ ἐν τοῖς γλυπτοῖς αὐτῶν **παρεζήλωσαν** αὐτόν
   And they provoked him with their high places, and <u>moved him to jealousy</u> with their graven images.
-- **Oden 2:21** αὐτοὶ **παρεζήλωσάν** με ἐπ᾿ οὐ θεῷ παρώργισάν με ἐν τοῖς εἰδώλοις αὐτῶν κἀγὼ **παραζηλώσω** αὐτοὺς ἐπ᾿ οὐκ ἔθνει ἐπ᾿ ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς
+- **Odes 2:21** αὐτοὶ **παρεζήλωσάν** με ἐπ᾿ οὐ θεῷ παρώργισάν με ἐν τοῖς εἰδώλοις αὐτῶν κἀγὼ **παραζηλώσω** αὐτοὺς ἐπ᾿ οὐκ ἔθνει ἐπ᾿ ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς
   —
-  NB: Oden herhaalt hier Deut 32:21; zie daar voor Brentons Engels.
+  NB: Odes herhaalt hier Deut 32:21; zie daar voor Brentons Engels.
   Note: The Odes repeat Deut 32:21 here; see there for Brenton's English.
 - **Sir 30:3** ὁ διδάσκων τὸν υἱὸν αὐτοῦ **παραζηλώσει** τὸν ἐχθρὸν καὶ ἔναντι φίλων ἐπ᾿ αὐτῷ ἀγαλλιάσεται
   He that teacheth his son <u>grieveth</u> the enemy: and before his friends he shall rejoice of him.

@@ -59,9 +59,9 @@ Possible translations: footprint · track · step
   Thou hast made room for my goings under me, and my <u>footsteps</u> did not fail.
 - **Ps 76:20** ἐν τῇ θαλάσσῃ ἡ ὁδός σου καὶ αἱ τρίβοι σου ἐν ὕδασι πολλοῖς καὶ τὰ **ἴχνη** σου οὐ γνωσθήσονται
   Thy way is in the sea, and thy paths in many waters, and thy <u>footsteps</u> cannot be known.
-- **Spr 30:19** **ἴχνη** ἀετοῦ πετομένου καὶ ὁδοὺς ὄφεως ἐπὶ πέτρας καὶ τρίβους νηὸς ποντοπορούσης καὶ ὁδοὺς ἀνδρὸς ἐν νεότητι
+- **Gez 30:19** **ἴχνη** ἀετοῦ πετομένου καὶ ὁδοὺς ὄφεως ἐπὶ πέτρας καὶ τρίβους νηὸς ποντοπορούσης καὶ ὁδοὺς ἀνδρὸς ἐν νεότητι
   the <u>track</u> of a flying eagle; and the ways of a serpent on a rock; and the paths of a ship passing through the sea; and the ways of a man in youth.
-  NB: Bij Brenton Spr 24:39.
+  NB: Bij Brenton Gez 24:39.
   Note: Brenton: Prov 24:39.
 - **Job 9:26** ἦ καὶ ἔστιν ναυσὶν **ἴχνος** ὁδοῦ ἢ ἀετοῦ πετομένου ζητοῦντος βοράν
   Or again, is there a <u>trace</u> of their path left by ships? or is there one of the flying eagle as it seeks its prey?
@@ -88,7 +88,7 @@ EN: Figurative: following in someone's footsteps, a way or manner of life
 Mogelijke vertalingen: voetsporen · spoor · pad
 Possible translations: footsteps · track · path
 
-- **Spr 5:5** τῆς γὰρ ἀφροσύνης οἱ πόδες κατάγουσιν τοὺς χρωμένους αὐτῇ μετὰ θανάτου εἰς τὸν ᾅδην τὰ δὲ **ἴχνη** αὐτῆς οὐκ ἐρείδεται
+- **Gez 5:5** τῆς γὰρ ἀφροσύνης οἱ πόδες κατάγουσιν τοὺς χρωμένους αὐτῇ μετὰ θανάτου εἰς τὸν ᾅδην τὰ δὲ **ἴχνη** αὐτῆς οὐκ ἐρείδεται
   For the feet of folly lead those who deal with her down to the grave with death; and her <u>steps</u> are not established.
 - **Job 11:7** ἦ **ἴχνος** κυρίου εὑρήσεις ἢ εἰς τὰ ἔσχατα ἀφίκου ἃ ἐποίησεν ὁ παντοκράτωρ
   Wilt thou find out the <u>traces</u> of the Lord? or hast thou come to the end of that which the Almighty has made?

@@ -37,7 +37,7 @@ DELEN = [('wet', 'De Wet', 'The Law', 'genesis'),
 # boekcodes in _rahlfs.tsv (plaatsen die alleen in Rahlfs staan): code -> (Nederlands, Engels)
 RAHLFS = {'JoshA': ('Joz (A)', 'Josh (A)'), 'JudgA': ('Richt (A)', 'Judg (A)'), 'TobS': ('Tob (S)', 'Tob (S)'),
           'DanOG': ('Dan (OG)', 'Dan (OG)'), 'SusOG': ('Sus (OG)', 'Sus (OG)'), 'BelOG': ('Bel (OG)', 'Bel (OG)'),
-          'PsSol': ('Psalmen van Salomon', 'Psalms of Salomon'), 'Odes': ('Oden', 'Odes')}
+          'PsSol': ('Psalmen van Salomon', 'Psalms of Salomon'), 'Odes': ('Odes', 'Odes')}
 
 CSS = """
 .cv-zoek{display:flex;gap:.6em;margin:0 0 .7em}

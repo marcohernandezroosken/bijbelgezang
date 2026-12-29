@@ -362,7 +362,7 @@ def maak(n, verzen, mt, toon, alt=""):
     return "\n".join(out) + "\n"
 
 
-# De oden op de Engelse site (Marco 15 dec.: "uit de brenton+kjv"): NT-oden uit de KJV (bronnen/engels/nt/),
+# De odes op de Engelse site (Marco 15 dec.: "uit de brenton+kjv"): NT-odes uit de KJV (bronnen/engels/nt/),
 # de toon van de Nederlandse ode (psalmgewijs, zonder '-nl'). (slug, Engelse naam, deel, boek, hfst, eerste, laatste,
 # vers met de inleiding (psalmtitle) of None, Engelse plaats)
 ODEN = [
@@ -413,7 +413,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
         out.append(f"{v}. " + regels[0])
         out += ["   " + r for r in regels[1:]]
         out.append("")
-    out += DOXO                                  # Marco 27 dec.: de doxologie weer aan het eind van de NT-oden
+    out += DOXO                                  # Marco 27 dec.: de doxologie weer aan het eind van de NT-odes
     return "\n".join(out) + "\n"
 
 
@@ -580,7 +580,7 @@ def main():
         if toon:
             palmer.herpointeer(path)
     palmer.zet_taal("nl")
-    print(f"gezet: bronnen/en/ ({len(ps)} psalmen, Brenton; {len(ODEN)} oden, KJV; {len(cantica.ALLE)} canticles)")
+    print(f"gezet: bronnen/en/ ({len(ps)} psalmen, Brenton; {len(ODEN)} odes, KJV; {len(cantica.ALLE)} canticles)")
 
 
 if __name__ == "__main__":

@@ -53,9 +53,9 @@ Possible translations: murder · killing · bloodshed
   But when their hatred went so far, that by one of Simon's faction <u>murders</u> were committed,
 - **2 Makk 4:35** δι᾿ ἣν αἰτίαν οὐ μόνον Ιουδαῖοι πολλοὶ δὲ καὶ τῶν ἄλλων ἐθνῶν ἐδείναζον καὶ ἐδυσφόρουν ἐπὶ τῷ τοῦ ἀνδρὸς ἀδίκῳ **φόνῳ**
   For the which cause not only the Jews, but many also of other nations, took great indignation, and were much grieved for the unjust <u>murder</u> of the man.
-- **Spr 1:18** αὐτοὶ γὰρ οἱ **φόνου** μετέχοντες θησαυρίζουσιν ἑαυτοῖς κακά ἡ δὲ καταστροφὴ ἀνδρῶν παρανόμων κακή
+- **Gez 1:18** αὐτοὶ γὰρ οἱ **φόνου** μετέχοντες θησαυρίζουσιν ἑαυτοῖς κακά ἡ δὲ καταστροφὴ ἀνδρῶν παρανόμων κακή
   For they that are concerned in <u>murder</u> store up evils for themselves; and the overthrow of transgressors is evil.
-- **Spr 28:17** ἄνδρα τὸν ἐν αἰτίᾳ **φόνου** ὁ ἐγγυώμενος φυγὰς ἔσται καὶ οὐκ ἐν ἀσφαλείᾳ
+- **Gez 28:17** ἄνδρα τὸν ἐν αἰτίᾳ **φόνου** ὁ ἐγγυώμενος φυγὰς ἔσται καὶ οὐκ ἐν ἀσφαλείᾳ
   He that becomes surety for a man charged with <u>murder</u> shall be an exile, and not in safety.
 - **Job 21:22** πότερον οὐχὶ ὁ κύριός ἐστιν ὁ διδάσκων σύνεσιν καὶ ἐπιστήμην αὐτὸς δὲ **φόνους** διακρινεῖ
   Is it not the Lord who teaches understanding and knowledge? and does not he judge <u>murders</u>?

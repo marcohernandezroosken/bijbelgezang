@@ -1,6 +1,6 @@
 # Bijbelgezang
 
-Een meezing-site voor **de 151 psalmen** en **de geestelijke liederen (de oden)**,
+Een meezing-site voor **de 151 psalmen** en **de geestelijke liederen (de odes)**,
 alles rechtstreeks uit de Schrift (Septuaginta-telling). Elke psalm is een
 pagina waarop je kunt meezingen: de tekst licht lettergreep voor lettergreep op
 terwijl de toon klinkt, met de pointering (noten) boven en onder de tekst en de
@@ -22,7 +22,7 @@ Dit zet:
 - `docs/psalmen/psalm<N>.html` &mdash; de meezing-pagina per psalm;
 - `docs/psalmen.pdf` &mdash; één gecombineerde PDF met alle psalmen;
 - `docs/index.html` &mdash; de landingspagina: een rooster van de 151 psalmen
-  (10 breed) en de lijst met oden.
+  (10 breed) en de lijst met odes.
 
 Extra opties worden doorgegeven aan de zetter, bijv.
 `python3 build.py --style numbers --size 12`. Zie `python3 psalmpoint.py --help`.

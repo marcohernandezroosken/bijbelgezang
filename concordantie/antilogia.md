@@ -26,7 +26,7 @@ Possible translations: dispute · controversy · lawsuit
   And if there should be a <u>dispute</u> between men, and they should come forward to judgment, and the judges judge, and justify the righteous, and condemn the wicked:
 - **2 Koninkr 15:4** καὶ εἶπεν Αβεσσαλωμ τίς με καταστήσει κριτὴν ἐν τῇ γῇ καὶ ἐπ᾿ ἐμὲ ἐλεύσεται πᾶς ἀνήρ ᾧ ἐὰν ᾖ **ἀντιλογία** καὶ κρίσις καὶ δικαιώσω αὐτόν
   And Abessalom said, O that one would make me a judge in the land; then every man who had a <u>dispute</u> or a cause would come to me, and I would judge him!
-- **Spr 18:18** **ἀντιλογίας** παύει κλῆρος ἐν δὲ δυνάσταις ὁρίζει
+- **Gez 18:18** **ἀντιλογίας** παύει κλῆρος ἐν δὲ δυνάσταις ὁρίζει
   A silent man quells <u>strifes</u>, and determines between great powers.
 - **Hebr 6:16** ἄνθρωποι γὰρ κατὰ τοῦ μείζονος ὀμνύουσιν, καὶ πάσης αὐτοῖς **ἀντιλογίας** πέρας εἰς βεβαίωσιν ὁ ὅρκος·
   For men verily swear by the greater: and an oath for confirmation is to them an end of all <u>strife</u>. *(KJV)*
@@ -66,7 +66,7 @@ Possible translations: contradiction · strife · rebellion
   Destroy, O Lord, and divide their tongues: for I have seen iniquity and <u>gainsaying</u> in the city.
 - **Ps 79:7** ἔθου ἡμᾶς εἰς **ἀντιλογίαν** τοῖς γείτοσιν ἡμῶν καὶ οἱ ἐχθροὶ ἡμῶν ἐμυκτήρισαν ἡμᾶς
   Thou hast made us a <u>strife</u> to our neighbours; and our enemies have mocked at us.
-- **Spr 17:11** **ἀντιλογίας** ἐγείρει πᾶς κακός ὁ δὲ κύριος ἄγγελον ἀνελεήμονα ἐκπέμψει αὐτῷ
+- **Gez 17:11** **ἀντιλογίας** ἐγείρει πᾶς κακός ὁ δὲ κύριος ἄγγελον ἀνελεήμονα ἐκπέμψει αὐτῷ
   Every bad man stirs up <u>strifes</u>: but the Lord will send out against him an unmerciful messenger.
 - **Hebr 7:7** χωρὶς δὲ πάσης **ἀντιλογίας** τὸ ἔλαττον ὑπὸ τοῦ κρείττονος εὐλογεῖται.
   And without all <u>contradiction</u> the less is blessed of the better. *(KJV)*

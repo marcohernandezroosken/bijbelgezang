@@ -106,7 +106,7 @@ BOEK_EN = {
     '2 Koninkr': '2 Kgdms', '3 Koninkr': '3 Kgdms', '4 Koninkr': '4 Kgdms',
     '1 Aanv': '1 Suppl', '2 Aanv': '2 Suppl', '1 Esdr': '1 Esd', '2 Esdr': '2 Esd', 'Est': 'Esth', 'Judit': 'Jdt',
     'Tob': 'Tob', 'Tob(S)': 'Tob(S)', '1 Makk': '1 Macc', '2 Makk': '2 Macc', '3 Makk': '3 Macc', '4 Makk': '4 Macc',
-    'Ps': 'Ps', 'Oden': 'Odes', 'Spr': 'Prov', 'Pred': 'Eccl', 'Hgl': 'Song', 'Job': 'Job', 'Wijsh': 'Wis',
+    'Ps': 'Ps', 'Odes': 'Odes', 'Gez': 'Prov', 'Pred': 'Eccl', 'Hgl': 'Song', 'Job': 'Job', 'Wijsh': 'Wis',
     'Sir': 'Sir', 'PsSal': 'Pss. Sol.', 'Hos': 'Hos', 'Micha': 'Mic', 'Amos': 'Amos', 'Joël': 'Joel', 'Jona': 'Jonah',
     'Obadja': 'Obad', 'Nah': 'Nah', 'Hab': 'Hab', 'Sef': 'Zeph', 'Hag': 'Hag', 'Zach': 'Zech', 'Mal': 'Mal',
     'Jes': 'Isa', 'Jer': 'Jer', 'Bar': 'Bar', 'Br Jer': 'Ep Jer', 'Klaagl': 'Lam', 'Ezech': 'Ezek',
@@ -309,7 +309,7 @@ def inleiding(meta, text):
     nl = (f'<p class="l-nl" lang="nl">Per vers: de Griekse tekst ({L} vet), daaronder de Engelse tekst van Brenton '
           f'(1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat {L} weergeeft '
           'onderstreept.</p>\n<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke '
-          'boeken, 3 en 4 Makkabeeën, Psalm 151, de Oden en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), '
+          'boeken, 3 en 4 Makkabeeën, Psalm 151, de Odes en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), '
           'de Griekse tekst van Brenton en het Griekse 1 Enoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).'
           + ('' if henoch else f' In 1 Enoch komt {L} niet voor.')
           + (' Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.' if brenton else '') + '</p>')

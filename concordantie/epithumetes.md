@@ -39,7 +39,7 @@ Possible translations: one who craves · lover · desirer
 
 - **Num 11:34** καὶ ἐκλήθη τὸ ὄνομα τοῦ τόπου ἐκείνου μνήματα τῆς ἐπιθυμίας ὅτι ἐκεῖ ἔθαψαν τὸν λαὸν τὸν **ἐπιθυμητήν**
   And the name of that place was called the Graves of Lust; for there they buried the people that <u>lusted</u>.
-- **Spr 1:22** ὅσον ἂν χρόνον ἄκακοι ἔχωνται τῆς δικαιοσύνης οὐκ αἰσχυνθήσονται οἱ δὲ ἄφρονες τῆς ὕβρεως ὄντες **ἐπιθυμηταί** ἀσεβεῖς γενόμενοι ἐμίσησαν αἴσθησιν
+- **Gez 1:22** ὅσον ἂν χρόνον ἄκακοι ἔχωνται τῆς δικαιοσύνης οὐκ αἰσχυνθήσονται οἱ δὲ ἄφρονες τῆς ὕβρεως ὄντες **ἐπιθυμηταί** ἀσεβεῖς γενόμενοι ἐμίσησαν αἴσθησιν
   So long as the simple cleave to justice, they shall not be ashamed: but the foolish being <u>lovers</u> of haughtiness, having become ungodly have hated knowledge, and are become subject to reproofs.
 - **1 Kor 10:6** Ταῦτα δὲ τύποι ἡμῶν ἐγενήθησαν, εἰς τὸ μὴ εἶναι ἡμᾶς **ἐπιθυμητὰς** κακῶν, καθὼς κἀκεῖνοι ἐπεθύμησαν.
   Now these things were our examples, to the intent we should not <u>lust after</u> evil things, as they also lusted. *(KJV)*

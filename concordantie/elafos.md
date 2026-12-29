@@ -47,9 +47,9 @@ Possible translations: hart · hind · gazelle
   He makes my feet like <u>harts</u>' feet, and sets me upon the high places.
 - **Ps 17:34** ὁ καταρτιζόμενος τοὺς πόδας μου ὡς **ἐλάφου** καὶ ἐπὶ τὰ ὑψηλὰ ἱστῶν με
   who strengthens my feet as <u>hart</u>'s feet, and sets me upon high places.
-- **Spr 7:23** ἢ ὡς **ἔλαφος** τοξεύματι πεπληγὼς εἰς τὸ ἧπαρ σπεύδει δὲ ὥσπερ ὄρνεον εἰς παγίδα οὐκ εἰδὼς ὅτι περὶ ψυχῆς τρέχει
+- **Gez 7:23** ἢ ὡς **ἔλαφος** τοξεύματι πεπληγὼς εἰς τὸ ἧπαρ σπεύδει δὲ ὥσπερ ὄρνεον εἰς παγίδα οὐκ εἰδὼς ὅτι περὶ ψυχῆς τρέχει
   And he followed her, being gently led on, and that as an ox is led to the slaughter, and as a dog to bonds, or as a <u>hart</u> shot in the liver with an arrow:
-  NB: Bij Brenton Spr 7:22.
+  NB: Bij Brenton Gez 7:22.
   Note: Brenton: Prov 7:22.
 - **Hgl 2:9** ὅμοιός ἐστιν ἀδελφιδός μου τῇ δορκάδι ἢ νεβρῷ **ἐλάφων** ἐπὶ τὰ ὄρη Βαιθηλ ἰδοὺ οὗτος ἕστηκεν ὀπίσω τοῦ τοίχου ἡμῶν παρακύπτων διὰ τῶν θυρίδων ἐκκύπτων διὰ τῶν δικτύων
   My kinsman is like a roe or a young <u>hart</u> on the mountains of Bæthel: behold, he is behind our wall, looking through the windows, peeping through the lattices.
@@ -68,7 +68,7 @@ Possible translations: hart · hind · doe
 
 - **Ps 41:2** ὃν τρόπον ἐπιποθεῖ ἡ **ἔλαφος** ἐπὶ τὰς πηγὰς τῶν ὑδάτων οὕτως ἐπιποθεῖ ἡ ψυχή μου πρὸς σέ ὁ θεός
   As the <u>hart</u> earnestly desires the fountains of water, so my soul earnestly longs for thee, O God.
-- **Spr 5:19** **ἔλαφος** φιλίας καὶ πῶλος σῶν χαρίτων ὁμιλείτω σοι ἡ δὲ ἰδία ἡγείσθω σου καὶ συνέστω σοι ἐν παντὶ καιρῷ ἐν γὰρ τῇ ταύτης φιλίᾳ συμπεριφερόμενος πολλοστὸς ἔσῃ
+- **Gez 5:19** **ἔλαφος** φιλίας καὶ πῶλος σῶν χαρίτων ὁμιλείτω σοι ἡ δὲ ἰδία ἡγείσθω σου καὶ συνέστω σοι ἐν παντὶ καιρῷ ἐν γὰρ τῇ ταύτης φιλίᾳ συμπεριφερόμενος πολλοστὸς ἔσῃ
   Let thy loving <u>hart</u> and thy graceful colt company with thee, and let her be considered thine own, and be with thee at all times; for ravished with her love thou shalt be greatly increased.
 
 ## Analyse uit lexicons

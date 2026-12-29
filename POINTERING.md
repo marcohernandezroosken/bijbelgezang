@@ -393,7 +393,7 @@ Nederlands en Engels.
 formule het liefst op de eerste lettergreep na de intonatie (of van de regel), dan wordt opnieuw gekozen zonder die plek, en
 kost één noot weg nog maar 1,0 (`KOST_WEG_RECITATIE`): het slot wordt ingekort. `God was manifest |in |the |flesh` (was
 `God was |ma|ni|fest |in =the =flesh`), `O Lord, thou |hast |proved |me`, `Hallowed |be |thy |name`. Vervangt
-`KOST_GEEN_RECITATIE`. De plechtige vorm van de oden van Maria en Zacharias houdt de oude pointering.
+`KOST_GEEN_RECITATIE`. De plechtige vorm van de odes van Maria en Zacharias houdt de oude pointering.
 
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede

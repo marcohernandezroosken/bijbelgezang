@@ -47,7 +47,7 @@ EN: Also related, but rare (no page of their own):
   EN: ἐπιστρατεύω · verb · march against · deutero 2 · LXX 4
 - ἐπιστρατεία · zelfstandig naamwoord · veldtocht tegen iemand · deutero 1 (3 Makk 3:14)
   EN: ἐπιστρατεία · noun · campaign against · deutero 1 (3 Macc 3:14)
-- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Spr 30:27)
+- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Gez 30:27)
   EN: ἐκστρατεύω · verb · march out · LXX 1 (Prov 30:27)
 - ἀντιστρατεύω · werkwoord · strijd voeren tegen (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)
   EN: ἀντιστρατεύω · verb · war against (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)

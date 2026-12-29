@@ -224,7 +224,7 @@ EN: Rare:
   EN: ἐπιστρατεύω · verb · march against · deutero 2 · LXX 4
 - ἐπιστρατεία · zelfstandig naamwoord · veldtocht tegen iemand · deutero 1 (3 Makk 3:14)
   EN: ἐπιστρατεία · noun · campaign against · deutero 1 (3 Macc 3:14)
-- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Spr 30:27)
+- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Gez 30:27)
   EN: ἐκστρατεύω · verb · march out · LXX 1 (Prov 30:27)
 - ἀντιστρατεύω · werkwoord · strijd voeren tegen (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)
   EN: ἀντιστρατεύω · verb · war against (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)
@@ -418,7 +418,7 @@ EN: Rare:
   EN: ἀποτυγχάνω · verb · miss, fail to obtain · LXX 1 (Job 31:16)
 - τύχη · zelfstandig naamwoord · lot, geluk · LXX 3 · deutero 1
   EN: τύχη · noun · fortune, luck · LXX 3 · deutero 1
-- ἀτυχέω · werkwoord · niet slagen, ongeluk hebben · LXX 1 (Spr 27:10)
+- ἀτυχέω · werkwoord · niet slagen, ongeluk hebben · LXX 1 (Gez 27:10)
   EN: ἀτυχέω · verb · fail, be unfortunate · LXX 1 (Prov 27:10)
 - ἀτυχία · zelfstandig naamwoord · ongeluk, tegenslag · deutero 2 (2 Makk 12:30, 2 Makk 14:14)
   EN: ἀτυχία · noun · misfortune · deutero 2 (2 Macc 12:30, 2 Macc 14:14)

@@ -63,8 +63,8 @@ EN: Names
   EN: A κ becomes k (or c where that was usual in Latin), never ch; ch only stands for a χ: Jezekiël, Ezekias, but Zacharias, Malachias.
 - De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch. De h tussen klinkers blijft, zoals in het Latijn: Abraham, Rahab, Nahum, Nehemias.
   EN: The rough breathing is omitted: Esaias, Oseë, Enoch. The h between vowels remains, as in Latin: Abraham, Rahab, Nahum, Nehemias.
-- Namen van volken en plaatsen volgen dezelfde weg: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Andere boeknamen blijven Nederlands: Spreuken, Psalmen.
-  EN: Names of peoples and places follow the same route: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Other book names remain Dutch: Spreuken, Psalmen.
+- Namen van volken en plaatsen volgen dezelfde weg: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Andere boeknamen blijven Nederlands: Gezegdes, Psalmen.
+  EN: Names of peoples and places follow the same route: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Other book names remain Dutch: Gezegdes, Psalmen.
 - Χριστός is “de Gezalfde”, ᾅδης “Hades”, Γέεννα “Gehenna” en δαιμόνιον “daimon”.
   EN: Χριστός is “de Gezalfde” (the Anointed One), ᾅδης “Hades”, Γέεννα “Gehenna” and δαιμόνιον “daimon”.
 

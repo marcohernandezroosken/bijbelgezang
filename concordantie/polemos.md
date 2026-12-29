@@ -605,9 +605,9 @@ Possible translations: war · battle · fight
   Thou hast turned back the help of his sword, and hast not helped him in the <u>battle</u>.
 - **Ps 139:8** κύριε κύριε δύναμις τῆς σωτηρίας μου ἐπεσκίασας ἐπὶ τὴν κεφαλήν μου ἐν ἡμέρᾳ **πολέμου**
   O Lord God, the strength of my salvation; thou hast screened my head in the day of <u>battle</u>.
-- **Spr 21:31** ἵππος ἑτοιμάζεται εἰς ἡμέραν **πολέμου** παρὰ δὲ κυρίου ἡ βοήθεια
+- **Gez 21:31** ἵππος ἑτοιμάζεται εἰς ἡμέραν **πολέμου** παρὰ δὲ κυρίου ἡ βοήθεια
   A horse is prepared for the day of <u>battle</u>; but help is of the Lord.
-- **Spr 24:6** μετὰ κυβερνήσεως γίνεται **πόλεμος** βοήθεια δὲ μετὰ καρδίας βουλευτικῆς
+- **Gez 24:6** μετὰ κυβερνήσεως γίνεται **πόλεμος** βοήθεια δὲ μετὰ καρδίας βουλευτικῆς
   <u>War</u> is carried on with generalship, and aid is supplied to the heart of a counsellor.
 - **Pred 3:8** καιρὸς τοῦ φιλῆσαι καὶ καιρὸς τοῦ μισῆσαι καιρὸς **πολέμου** καὶ καιρὸς εἰρήνης
   a time to love, and a time to hate; a time of <u>war</u>, and a time of peace.
@@ -823,9 +823,9 @@ Possible translations: war · battle · conflict
   There he broke the power of the bows, the shield, and the sword, and the <u>battle</u>. Pause.
 - **Ps 143:1** τῷ Δαυιδ πρὸς τὸν Γολιαδ εὐλογητὸς κύριος ὁ θεός μου ὁ διδάσκων τὰς χεῖράς μου εἰς παράταξιν τοὺς δακτύλους μου εἰς **πόλεμον**
   A Psalm of David concerning Goliad. Blessed be the Lord my God, who instructs my hands for <u>battle</u>, and my fingers for war.
-- **Oden 1:3** κύριος συντρίβων **πολέμους** κύριος ὄνομα αὐτῷ
+- **Odes 1:3** κύριος συντρίβων **πολέμους** κύριος ὄνομα αὐτῷ
   —
-  NB: Oden herhaalt hier Ex 15:3; zie daar voor Brentons Engels.
+  NB: Odes herhaalt hier Ex 15:3; zie daar voor Brentons Engels.
   Note: The Odes repeat Exod 15:3 here; see there for Brenton's English.
 - **Job 5:20** ἐν λιμῷ ῥύσεταί σε ἐκ θανάτου ἐν **πολέμῳ** δὲ ἐκ χειρὸς σιδήρου λύσει σε
   In famine he shall deliver thee from death: and in <u>war</u> he shall free thee from the power of the sword.

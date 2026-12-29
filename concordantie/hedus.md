@@ -92,9 +92,9 @@ Possible translations: pleasure-loving · pleasant · enjoyable
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-- **Spr 12:11a** ὅς ἐστιν **ἡδὺς** ἐν οἴνων διατριβαῖς ἐν τοῖς ἑαυτοῦ ὀχυρώμασιν καταλείψει ἀτιμίαν
+- **Gez 12:11a** ὅς ἐστιν **ἡδὺς** ἐν οἴνων διατριβαῖς ἐν τοῖς ἑαυτοῦ ὀχυρώμασιν καταλείψει ἀτιμίαν
   He that <u>enjoys himself</u> in banquets of wine, shall leave dishonour in his own strong holds.
-- **Spr 14:23** ἐν παντὶ μεριμνῶντι ἔνεστιν περισσόν ὁ δὲ **ἡδὺς** καὶ ἀνάλγητος ἐν ἐνδείᾳ ἔσται
+- **Gez 14:23** ἐν παντὶ μεριμνῶντι ἔνεστιν περισσόν ὁ δὲ **ἡδὺς** καὶ ἀνάλγητος ἐν ἐνδείᾳ ἔσται
   With every one who is careful there is abundance: but the <u>pleasure-taking</u> and indolent shall be in want.
 - **Jes 44:16** οὗ τὸ ἥμισυ αὐτοῦ κατέκαυσαν ἐν πυρὶ καὶ καύσαντες ἔπεψαν ἄρτους ἐπ᾿ αὐτῶν καὶ ἐπ᾿ αὐτοῦ κρέας ὀπτήσας ἔφαγεν καὶ ἐνεπλήσθη καὶ θερμανθεὶς εἶπεν **ἡδύ** μοι ὅτι ἐθερμάνθην καὶ εἶδον πῦρ
   Half thereof he burns in the fire, and with half of it he bakes loaves on the coals; and having roasted flesh on it he eats, and is satisfied, and having warmed himself he says, I am <u>comfortable</u>, for I have warmed myself, and have seen the fire.

@@ -20,6 +20,10 @@ kies: hoogten / hoogtes
 # μελετάω / μελέτη (Marco 26 dec. 2026)
 mijd: \b(toegewijd|toewijding\w*|toewijden)\b => zich oefenen in / oefening | μελετάω, μελέτη
 
+# παροιμία (Marco 29 dec. 2026); gelijkenis blijft voor παραβολή
+mijd: \b[Ss]preuk(en)?\b => gezegde(s) | παροιμία; het boek heet Gezegdes
+mijd: \b[Oo]den\b => odes
+
 # μάχη = strijd (fysiek) of conflict (verbaal, persoonlijk); πόλεμος = oorlog (campagne) of strijd (een enkel gewapend conflict)
 # (Marco 27 dec. 2026). Hangt van de context af, daarom geen automatische controle; zie VERTAALMANIFEST.md § 4.
 

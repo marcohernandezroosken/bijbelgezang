@@ -94,9 +94,9 @@ Possible translations: murder · commit murder · kill
   How long will ye assault a man? ye are all <u>slaughtering</u> as with a bowed wall and a broken hedge.
 - **Ps 93:6** χήραν καὶ προσήλυτον ἀπέκτειναν καὶ ὀρφανοὺς **ἐφόνευσαν**
   They have slain the widow and fatherless, and <u>murdered</u> the stranger.
-- **Spr 1:32** ἀνθ᾿ ὧν γὰρ ἠδίκουν νηπίους **φονευθήσονται** καὶ ἐξετασμὸς ἀσεβεῖς ὀλεῖ
+- **Gez 1:32** ἀνθ᾿ ὧν γὰρ ἠδίκουν νηπίους **φονευθήσονται** καὶ ἐξετασμὸς ἀσεβεῖς ὀλεῖ
   For because they wronged the simple, they shall be <u>slain</u>; and an inquisition shall ruin the ungodly.
-- **Spr 7:26** πολλοὺς γὰρ τρώσασα καταβέβληκεν καὶ ἀναρίθμητοί εἰσιν οὓς **πεφόνευκεν**
+- **Gez 7:26** πολλοὺς γὰρ τρώσασα καταβέβληκεν καὶ ἀναρίθμητοί εἰσιν οὓς **πεφόνευκεν**
   for she has wounded and cast down many, and those whom she has <u>slain</u> are innumerable.
 - **Sir 9:13** μακρὰν ἄπεχε ἀπὸ ἀνθρώπου ὃς ἔχει ἐξουσίαν τοῦ **φονεύειν** καὶ οὐ μὴ ὑποπτεύσῃς φόβον θανάτου κἂν προσέλθῃς μὴ πλημμελήσῃς ἵνα μὴ ἀφέληται τὴν ζωήν σου ἐπίγνωθι ὅτι ἐν μέσῳ παγίδων διαβαίνεις καὶ ἐπὶ ἐπάλξεων πόλεως περιπατεῖς
   Keep thee far from the man that hath power to <u>kill</u>: so shalt thou not doubt the fear of death: and if thou come unto him, make no fault, lest he take away thy life presently: remember that thou goest in the midst of snares, and that thou walkest upon the battlements of the city.

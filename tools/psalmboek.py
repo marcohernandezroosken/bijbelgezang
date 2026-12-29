@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bronnen (bronnen/psalm*.txt en de oden) -> latex/gen/: de gepointeerde tekst voor het psalmboek.
+"""Bronnen (bronnen/psalm*.txt en de odes) -> latex/gen/: de gepointeerde tekst voor het psalmboek.
 
     python3 tools/psalmboek.py
 
@@ -111,7 +111,7 @@ def staffs(stems):
     for stem, page in stems:
         svg = os.path.join(STAFF_SVG, stem + ".svg")
         if not os.path.exists(svg) and page and shutil.which("node"):
-            build.refresh_staffs([page])               # oden: notenbalk uit de meezing-pagina lezen
+            build.refresh_staffs([page])               # odes: notenbalk uit de meezing-pagina lezen
         pdf = os.path.join(GEN, "notenbalk", stem + ".pdf")
         if not os.path.exists(svg):
             print("let op: geen notenbalk voor", stem)
@@ -142,7 +142,7 @@ def main():
         if meta["alternatief"] or meta["psalmgewijs"]:     # de standaardmelodie van de site
             meta, verses = build.melodieen(path, "x.html", meta, verses)[0][2:4]
         if not stem.startswith("psalm") and not odes_started:
-            parts.append("\\deel{Oden}\n")
+            parts.append("\\deel{Odes}\n")
             odes_started = True
         parts.append(song_tex(meta, verses, title, stem))
     os.makedirs(GEN, exist_ok=True)

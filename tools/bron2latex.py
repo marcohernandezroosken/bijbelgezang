@@ -174,7 +174,7 @@ def main():
         n = int(re.search(r"psalm(\d+)", path).group(1))
         dst = os.path.join(OUT, "psalmen", f"psalm{n:03d}.tex")
         open(dst, "w", encoding="utf-8").write(song_tex(path, "psalm"))
-    # bijbelboeken: hoofdstukken uit bronnen/bijbel + de oden op hun plaats
+    # bijbelboeken: hoofdstukken uit bronnen/bijbel + de odes op hun plaats
     books = {}
     for path in glob.glob(os.path.join(ROOT, "bronnen", "bijbel", "*.txt")):
         ch = bijbel.parse(path)

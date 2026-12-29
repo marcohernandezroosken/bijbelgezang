@@ -47,7 +47,7 @@ EN: Also related, but rare (no page of their own):
   EN: ἐπιστρατεύω · verb · march against · deutero 2 · LXX 4
 - ἐπιστρατεία · zelfstandig naamwoord · veldtocht tegen iemand · deutero 1 (3 Makk 3:14)
   EN: ἐπιστρατεία · noun · campaign against · deutero 1 (3 Macc 3:14)
-- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Spr 30:27)
+- ἐκστρατεύω · werkwoord · uittrekken · LXX 1 (Gez 30:27)
   EN: ἐκστρατεύω · verb · march out · LXX 1 (Prov 30:27)
 - ἀντιστρατεύω · werkwoord · strijd voeren tegen (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)
   EN: ἀντιστρατεύω · verb · war against (ἀντιστρατεύομαι) · NT 1 (Rom 7:23)
@@ -81,7 +81,7 @@ Possible translations: encamp · pitch camp · camp
   And Balaam lifted up his eyes, and sees Israel <u>encamped</u> by their tribes; and the Spirit of God came upon him.
 - **Deut 1:40** καὶ ὑμεῖς ἐπιστραφέντες **ἐστρατοπεδεύσατε** εἰς τὴν ἔρημον ὁδὸν τὴν ἐπὶ τῆς ἐρυθρᾶς θαλάσσης
   And ye turned and <u>marched</u> into the wilderness, in the way by the Red Sea.
-- **Spr 4:15** ἐν ᾧ ἂν τόπῳ **στρατοπεδεύσωσιν** μὴ ἐπέλθῃς ἐκεῖ ἔκκλινον δὲ ἀπ᾿ αὐτῶν καὶ παράλλαξον
+- **Gez 4:15** ἐν ᾧ ἂν τόπῳ **στρατοπεδεύσωσιν** μὴ ἐπέλθῃς ἐκεῖ ἔκκλινον δὲ ἀπ᾿ αὐτῶν καὶ παράλλαξον
   In whatever place they shall <u>pitch their camp</u>, go not thither; but turn from them, and pass away.
 
 ## B. Met een leger gelegerd zijn of optrekken

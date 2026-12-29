@@ -131,13 +131,13 @@ Possible translations: covet · lust after · crave
   Note: Not in Brenton's English translation.
 - **Ps 105:14** καὶ **ἐπεθύμησαν** ἐπιθυμίαν ἐν τῇ ἐρήμῳ καὶ ἐπείρασαν τὸν θεὸν ἐν ἀνύδρῳ
   And they <u>lusted</u> exceedingly in the wilderness, and tempted God in the dry land.
-- **Spr 21:26** ἀσεβὴς **ἐπιθυμεῖ** ὅλην τὴν ἡμέραν ἐπιθυμίας κακάς ὁ δὲ δίκαιος ἐλεᾷ καὶ οἰκτίρει ἀφειδῶς
+- **Gez 21:26** ἀσεβὴς **ἐπιθυμεῖ** ὅλην τὴν ἡμέραν ἐπιθυμίας κακάς ὁ δὲ δίκαιος ἐλεᾷ καὶ οἰκτίρει ἀφειδῶς
   An ungodly man <u>entertains</u> evil desires all the day: but the righteous is unsparingly merciful and compassionate.
-- **Spr 23:3** εἰ δὲ ἀπληστότερος εἶ μὴ **ἐπιθύμει** τῶν ἐδεσμάτων αὐτοῦ ταῦτα γὰρ ἔχεται ζωῆς ψευδοῦς
+- **Gez 23:3** εἰ δὲ ἀπληστότερος εἶ μὴ **ἐπιθύμει** τῶν ἐδεσμάτων αὐτοῦ ταῦτα γὰρ ἔχεται ζωῆς ψευδοῦς
   <u>desire</u> not his provisions; for these belong to a false life.
-- **Spr 23:6** μὴ συνδείπνει ἀνδρὶ βασκάνῳ μηδὲ **ἐπιθύμει** τῶν βρωμάτων αὐτοῦ
+- **Gez 23:6** μὴ συνδείπνει ἀνδρὶ βασκάνῳ μηδὲ **ἐπιθύμει** τῶν βρωμάτων αὐτοῦ
   Sup not with an envious man, neither <u>desire</u> thou his meats:
-- **Spr 24:1** υἱέ μὴ ζηλώσῃς κακοὺς ἄνδρας μηδὲ **ἐπιθυμήσῃς** εἶναι μετ᾿ αὐτῶν
+- **Gez 24:1** υἱέ μὴ ζηλώσῃς κακοὺς ἄνδρας μηδὲ **ἐπιθυμήσῃς** εἶναι μετ᾿ αὐτῶν
   My son, envy not bad men, nor <u>desire</u> to be with them.
 - **Sir 16:1** μὴ **ἐπιθύμει** τέκνων πλῆθος ἀχρήστων μηδὲ εὐφραίνου ἐπὶ υἱοῖς ἀσεβέσιν
   <u>Desire</u> not a multitude of unprofitable children, neither delight in ungodly sons.

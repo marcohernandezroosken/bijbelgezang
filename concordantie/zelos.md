@@ -47,7 +47,7 @@ Possible translations: jealousy · envy · rivalry
 
 - **1 Makk 8:16** καὶ πιστεύουσιν ἑνὶ ἀνθρώπῳ ἄρχειν αὐτῶν κατ᾿ ἐνιαυτὸν καὶ κυριεύειν πάσης τῆς γῆς αὐτῶν καὶ πάντες ἀκούουσιν τοῦ ἑνός καὶ οὐκ ἔστιν φθόνος οὐδὲ **ζῆλος** ἐν αὐτοῖς
   and that they committed their government to one man every year, who ruled over all their country, and that all were obedient to that one, and that there was neither envy nor <u>emulation</u> among them.
-- **Spr 27:4** ἀνελεήμων θυμὸς καὶ ὀξεῖα ὀργή ἀλλ᾿ οὐδένα ὑφίσταται **ζῆλος**
+- **Gez 27:4** ἀνελεήμων θυμὸς καὶ ὀξεῖα ὀργή ἀλλ᾿ οὐδένα ὑφίσταται **ζῆλος**
   Wrath is merciless, and anger sharp: but <u>envy</u> can bear nothing.
 - **Pred 4:4** καὶ εἶδον ἐγὼ σὺν πάντα τὸν μόχθον καὶ σὺν πᾶσαν ἀνδρείαν τοῦ ποιήματος ὅτι αὐτὸ **ζῆλος** ἀνδρὸς ἀπὸ τοῦ ἑταίρου αὐτοῦ καί γε τοῦτο ματαιότης καὶ προαίρεσις πνεύματος
   And I saw all labour, and all the diligent work, that this is a man's <u>envy</u> from his neighbour. This is also vanity and waywardness of spirit.
@@ -86,7 +86,7 @@ EN: Jealousy in love
 Mogelijke vertalingen: jaloezie · naijver · minnenijd
 Possible translations: jealousy · ardour · passion
 
-- **Spr 6:34** μεστὸς γὰρ **ζήλου** θυμὸς ἀνδρὸς αὐτῆς οὐ φείσεται ἐν ἡμέρᾳ κρίσεως
+- **Gez 6:34** μεστὸς γὰρ **ζήλου** θυμὸς ἀνδρὸς αὐτῆς οὐ φείσεται ἐν ἡμέρᾳ κρίσεως
   For the soul of her husband is full of <u>jealousy</u>: he will not spare in the day of vengeance.
 - **Hgl 8:6** θές με ὡς σφραγῖδα ἐπὶ τὴν καρδίαν σου ὡς σφραγῖδα ἐπὶ τὸν βραχίονά σου ὅτι κραταιὰ ὡς θάνατος ἀγάπη σκληρὸς ὡς ᾅδης **ζῆλος** περίπτερα αὐτῆς περίπτερα πυρός φλόγες αὐτῆς
   Set me as a seal upon thy heart, as a seal upon thine arm; for love is strong as death; <u>jealousy</u> is cruel as the grave, her shafts are shafts of fire, even the flames thereof.
@@ -146,9 +146,9 @@ Possible translations: zeal · jealousy · ardour
   For from Jerusalem shall go forth a remnant, and he that escapes from the mountain of Sion: the <u>zeal</u> of the Lord of hosts shall do this.
 - **Ps 78:5** ἕως πότε κύριε ὀργισθήσῃ εἰς τέλος ἐκκαυθήσεται ὡς πῦρ ὁ **ζῆλός** σου
   How long, O Lord? wilt thou be angry for ever? shall thy <u>jealousy</u> burn like fire?
-- **Oden 5:11** κύριε ὑψηλός σου ὁ βραχίων καὶ οὐκ ᾔδεισαν γνόντες δὲ αἰσχυνθήτωσαν **ζῆλος** λήμψεται λαὸν ἀπαίδευτον καὶ νῦν πῦρ τοὺς ὑπεναντίους ἔδεται
+- **Odes 5:11** κύριε ὑψηλός σου ὁ βραχίων καὶ οὐκ ᾔδεισαν γνόντες δὲ αἰσχυνθήτωσαν **ζῆλος** λήμψεται λαὸν ἀπαίδευτον καὶ νῦν πῦρ τοὺς ὑπεναντίους ἔδεται
   —
-  NB: Oden herhaalt hier Jes 26:11; zie daar voor Brentons Engels.
+  NB: Odes herhaalt hier Jes 26:11; zie daar voor Brentons Engels.
   Note: The Odes repeat Isa 26:11 here; see there for Brenton's English.
 - **Wijsh 5:17** λήμψεται πανοπλίαν τὸν **ζῆλον** αὐτοῦ καὶ ὁπλοποιήσει τὴν κτίσιν εἰς ἄμυναν ἐχθρῶν
   He shall take to him his <u>jealousy</u> for complete armour, and make the creature his weapon for the revenge of his enemies.

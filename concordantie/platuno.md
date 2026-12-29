@@ -55,11 +55,11 @@ Possible translations: open wide · enlarge · widen
   For I am the Lord thy God, that brought thee out of the land of Egypt: <u>open thy mouth wide</u>, and I will fill it.
 - **Ps 118:32** ὁδὸν ἐντολῶν σου ἔδραμον ὅταν **ἐπλάτυνας** τὴν καρδίαν μου
   I ran the way of thy commandments, when thou didst <u>enlarge</u> my heart.
-- **Oden 3:1** ἐστερεώθη ἡ καρδία μου ἐν κυρίῳ ὑψώθη κέρας μου ἐν θεῷ μου **ἐπλατύνθη** ἐπ᾿ ἐχθρούς μου τὸ στόμα μου ηὐφράνθην ἐν σωτηρίᾳ σου
+- **Odes 3:1** ἐστερεώθη ἡ καρδία μου ἐν κυρίῳ ὑψώθη κέρας μου ἐν θεῷ μου **ἐπλατύνθη** ἐπ᾿ ἐχθρούς μου τὸ στόμα μου ηὐφράνθην ἐν σωτηρίᾳ σου
   My heart is established in the Lord, my horn is exalted in my God; my mouth is <u>enlarged</u> over my enemies, I have rejoiced in thy salvation.
   NB: Ode 3 = 1 Koninkr 2:1–10.
   Note: Ode 3 = 1 Kgdms (1 Sam) 2:1–10.
-- **Spr 24:28** μὴ ἴσθι ψευδὴς μάρτυς ἐπὶ σὸν πολίτην μηδὲ **πλατύνου** σοῖς χείλεσιν
+- **Gez 24:28** μὴ ἴσθι ψευδὴς μάρτυς ἐπὶ σὸν πολίτην μηδὲ **πλατύνου** σοῖς χείλεσιν
   Be not a false witness against thy fellow citizen, neither <u>exaggerate</u> with thy lips.
 - **Hab 2:5** ὁ δὲ κατοινωμένος καὶ καταφρονητὴς ἀνὴρ ἀλαζών οὐδὲν μὴ περάνῃ ὃς **ἐπλάτυνεν** καθὼς ὁ ᾅδης τὴν ψυχὴν αὐτοῦ καὶ οὗτος ὡς θάνατος οὐκ ἐμπιπλάμενος καὶ ἐπισυνάξει ἐπ᾿ αὐτὸν πάντα τὰ ἔθνη καὶ εἰσδέξεται πρὸς αὐτὸν πάντας τοὺς λαούς
   But the arrogant man and the scorner, the boastful man, shall not finish anything; who has <u>enlarged</u> his desire as the grave, and like death he is never satisfied, and he will gather to himself all the nations, and will receive to himself all the peoples.
@@ -82,7 +82,7 @@ Possible translations: grow broad · grow fat · be puffed up
   So Jacob ate and was filled, and the beloved one kicked; he grew fat, he became thick and <u>broad</u>: then he forsook the God that made him, and departed from God his Saviour.
 - **Ps 24:17** αἱ θλίψεις τῆς καρδίας μου **ἐπλατύνθησαν** ἐκ τῶν ἀναγκῶν μου ἐξάγαγέ με
   The afflictions of my heart have been <u>multiplied</u>; deliver me from my distresses.
-- **Oden 2:15** καὶ ἔφαγεν Ιακωβ καὶ ἐνεπλήσθη καὶ ἀπελάκτισεν ὁ ἠγαπημένος ἐλιπάνθη ἐπαχύνθη **ἐπλατύνθη** καὶ ἐγκατέλιπεν θεὸν τὸν ποιήσαντα αὐτὸν καὶ ἀπέστη ἀπὸ θεοῦ σωτῆρος αὐτοῦ
+- **Odes 2:15** καὶ ἔφαγεν Ιακωβ καὶ ἐνεπλήσθη καὶ ἀπελάκτισεν ὁ ἠγαπημένος ἐλιπάνθη ἐπαχύνθη **ἐπλατύνθη** καὶ ἐγκατέλιπεν θεὸν τὸν ποιήσαντα αὐτὸν καὶ ἀπέστη ἀπὸ θεοῦ σωτῆρος αὐτοῦ
   So Jacob ate and was filled, and the beloved one kicked; he grew fat, he became thick and <u>broad</u>: then he forsook the God that made him, and departed from God his Saviour.
   NB: Ode 2 = Deut 32:1–43.
   Note: Ode 2 = Deut 32:1–43.

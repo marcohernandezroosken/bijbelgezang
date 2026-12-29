@@ -49,7 +49,7 @@ Possible translations: oppress · hem in · afflict
   For thou, O God, art my strength: wherefore hast thou cast me off? and why do I go sad of countenance, while the enemy <u>oppresses</u> me?
 - **Ps 118:157** πολλοὶ οἱ ἐκδιώκοντές με καὶ **ἐκθλίβοντές** με ἐκ τῶν μαρτυρίων σου οὐκ ἐξέκλινα
   Many are they that persecute me and <u>oppress</u> me: but I have not declined from thy testimonies.
-- **Spr 12:13a** ὁ βλέπων λεῖα ἐλεηθήσεται ὁ δὲ συναντῶν ἐν πύλαις **ἐκθλίψει** ψυχάς
+- **Gez 12:13a** ὁ βλέπων λεῖα ἐλεηθήσεται ὁ δὲ συναντῶν ἐν πύλαις **ἐκθλίψει** ψυχάς
   He whose looks are gentle shall be pitied, but he that contends in the gates will <u>afflict</u> souls.
 - **Micha 7:2** ὅτι ἀπόλωλεν εὐλαβὴς ἀπὸ τῆς γῆς καὶ κατορθῶν ἐν ἀνθρώποις οὐχ ὑπάρχει πάντες εἰς αἵματα δικάζονται ἕκαστος τὸν πλησίον αὐτοῦ **ἐκθλίβουσιν** **ἐκθλιβῇ**
   For the godly is perished from the earth; and there is none among men that orders his way aright: they all quarrel even to blood: they <u>grievously afflict</u> every one his neighbour:

@@ -61,9 +61,9 @@ Possible translations: murderer · killer · slayer
   And Elisaie was sitting in his house, and the elders were sitting with him; and the king sent a man before him: before the messenger came to him, he also said to the elders, Do ye see that this son of a <u>murderer</u> has sent to take away my head? See, as soon as the messenger shall have come, shut the door, and forcibly detain him at the door: is not the sound of his master's feet behind him?
 - **4 Koninkr 9:31** καὶ Ιου εἰσεπορεύετο ἐν τῇ πόλει καὶ εἶπεν εἰ εἰρήνη Ζαμβρι ὁ **φονευτὴς** τοῦ κυρίου αὐτοῦ
   And Ju entered into the city; and she said, Had Zambri, the <u>murderer</u> of his master, peace?
-- **Spr 22:13** προφασίζεται καὶ λέγει ὀκνηρός λέων ἐν ταῖς ὁδοῖς ἐν δὲ ταῖς πλατείαις **φονευταί**
+- **Gez 22:13** προφασίζεται καὶ λέγει ὀκνηρός λέων ἐν ταῖς ὁδοῖς ἐν δὲ ταῖς πλατείαις **φονευταί**
   The sluggard makes excuses, and says, There is a lion in the ways, and <u>murderers</u> in the streets.
-- **Spr 26:13** Λέγει ὀκνηρὸς ἀποστελλόμενος εἰς ὁδὸν, λέων ἐν ταῖς ἐν δὲ ταῖς πλατείαις **φονευταί**.
+- **Gez 26:13** Λέγει ὀκνηρὸς ἀποστελλόμενος εἰς ὁδὸν, λέων ἐν ταῖς ἐν δὲ ταῖς πλατείαις **φονευταί**.
   A sluggard when sent on a journey says, There is a lion in the ways, and there are <u>murderers</u> in the streets.
   NB: Alleen in de Griekse tekst van Brenton.
   Note: Only in Brenton's Greek text.

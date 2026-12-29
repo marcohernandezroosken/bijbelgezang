@@ -90,7 +90,7 @@ EN: Quarrelsome
 Mogelijke vertalingen: ruzieachtig · twistziek · strijdlustig
 Possible translations: quarrelsome · contentious · combative
 
-- **Spr 21:19** κρεῖσσον οἰκεῖν ἐν γῇ ἐρήμῳ ἢ μετὰ γυναικὸς **μαχίμου** καὶ γλωσσώδους καὶ ὀργίλου
+- **Gez 21:19** κρεῖσσον οἰκεῖν ἐν γῇ ἐρήμῳ ἢ μετὰ γυναικὸς **μαχίμου** καὶ γλωσσώδους καὶ ὀργίλου
   It is better to dwell in a wilderness than with a <u>quarrelsome</u> and talkative and passionate woman.
 
 ## Analyse uit lexicons

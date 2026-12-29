@@ -72,7 +72,7 @@ Possible translations: desirable · lovely · to be desired
   To be <u>desired</u> more than gold, and much precious stone: sweeter also than honey and the honey-comb.
 - **Ps 105:24** καὶ ἐξουδένωσαν γῆν **ἐπιθυμητήν** οὐκ ἐπίστευσαν τῷ λόγῳ αὐτοῦ
   Moreover they set at nought the <u>desirable</u> land, and believed not his word.
-- **Spr 21:20** θησαυρὸς **ἐπιθυμητὸς** ἀναπαύσεται ἐπὶ στόματος σοφοῦ ἄφρονες δὲ ἄνδρες καταπίονται αὐτόν
+- **Gez 21:20** θησαυρὸς **ἐπιθυμητὸς** ἀναπαύσεται ἐπὶ στόματος σοφοῦ ἄφρονες δὲ ἄνδρες καταπίονται αὐτόν
   A <u>desirable</u> treasure will rest on the mouth of the wise; but foolish men will swallow it up.
 - **Wijsh 8:5** εἰ δὲ πλοῦτός ἐστιν **ἐπιθυμητὸν** κτῆμα ἐν βίῳ τί σοφίας πλουσιώτερον τῆς τὰ πάντα ἐργαζομένης
   If riches be a possession to be <u>desired</u> in this life; what is richer than wisdom, that worketh all things?

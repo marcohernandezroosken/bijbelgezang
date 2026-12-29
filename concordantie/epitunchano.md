@@ -40,7 +40,7 @@ EN: Also related, but rare (no page of their own):
   EN: ἀποτυγχάνω · verb · miss, fail to obtain · LXX 1 (Job 31:16)
 - τύχη · zelfstandig naamwoord · lot, geluk · LXX 3 · deutero 1
   EN: τύχη · noun · fortune, luck · LXX 3 · deutero 1
-- ἀτυχέω · werkwoord · niet slagen, ongeluk hebben · LXX 1 (Spr 27:10)
+- ἀτυχέω · werkwoord · niet slagen, ongeluk hebben · LXX 1 (Gez 27:10)
   EN: ἀτυχέω · verb · fail, be unfortunate · LXX 1 (Prov 27:10)
 - ἀτυχία · zelfstandig naamwoord · ongeluk, tegenslag · deutero 2 (2 Makk 12:30, 2 Makk 14:14)
   EN: ἀτυχία · noun · misfortune · deutero 2 (2 Macc 12:30, 2 Macc 14:14)
@@ -54,7 +54,7 @@ EN: To obtain what one seeks or expects
 Mogelijke vertalingen: verkrijgen · bereiken · slagen
 Possible translations: obtain · attain · succeed
 
-- **Spr 12:27** οὐκ **ἐπιτεύξεται** δόλιος θήρας κτῆμα δὲ τίμιον ἀνὴρ καθαρός
+- **Gez 12:27** οὐκ **ἐπιτεύξεται** δόλιος θήρας κτῆμα δὲ τίμιον ἀνὴρ καθαρός
   A deceitful man shall <u>catch</u> no game; but a blameless man is a precious possession.
 - **Rom 11:7** Τί οὖν; ὃ ἐπιζητεῖ Ἰσραήλ, τοῦτο οὐκ **ἐπέτυχεν**, ἡ δὲ ἐκλογὴ **ἐπέτυχεν·** οἱ δὲ λοιποὶ ἐπωρώθησαν,
   What then? Israel hath not <u>obtained</u> that which he seeketh for; but the election hath <u>obtained</u> it, and the rest were blinded. *(KJV)*

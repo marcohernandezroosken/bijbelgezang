@@ -24,7 +24,7 @@ Possible translations: steps · footsteps · gait
   But my feet were almost overthrown; my <u>goings</u> very nearly slipped.
 - **Ps 139:5** φύλαξόν με κύριε ἐκ χειρὸς ἁμαρτωλοῦ ἀπὸ ἀνθρώπων ἀδίκων ἐξελοῦ με οἵτινες ἐλογίσαντο ὑποσκελίσαι τὰ **διαβήματά** μου
   Keep me, O Lord, from the hand of the sinner; rescue me from unjust men; who have purposed to overthrow my <u>goings</u>.
-- **Spr 4:12** ἐὰν γὰρ πορεύῃ οὐ συγκλεισθήσεταί σου τὰ **διαβήματα** ἐὰν δὲ τρέχῃς οὐ κοπιάσεις
+- **Gez 4:12** ἐὰν γὰρ πορεύῃ οὐ συγκλεισθήσεταί σου τὰ **διαβήματα** ἐὰν δὲ τρέχῃς οὐ κοπιάσεις
   For when thou goest, thy <u>steps</u> shall not be straitened; and when thou runnest, thou shalt not be distressed.
 - **Hgl 7:2** τί ὡραιώθησαν **διαβήματά** σου ἐν ὑποδήμασιν θύγατερ Ναδαβ ῥυθμοὶ μηρῶν σου ὅμοιοι ὁρμίσκοις ἔργῳ χειρῶν τεχνίτου
   Thy <u>steps</u> are beautiful in shoes, O daughter of the prince: the joints of thy thighs are like chains, the work of the craftsman.
@@ -45,9 +45,9 @@ Possible translations: steps · ways · course of life
   Righteousness shall go before him; and shall set his <u>steps</u> in the way.
 - **Ps 118:133** τὰ **διαβήματά** μου κατεύθυνον κατὰ τὸ λόγιόν σου καὶ μὴ κατακυριευσάτω μου πᾶσα ἀνομία
   Order my <u>steps</u> according to thy word: and let not any iniquity have dominion over me.
-- **Spr 15:29b** καρδία ἀνδρὸς λογιζέσθω δίκαια ἵνα ὑπὸ τοῦ θεοῦ διορθωθῇ τὰ **διαβήματα** αὐτοῦ
+- **Gez 15:29b** καρδία ἀνδρὸς λογιζέσθω δίκαια ἵνα ὑπὸ τοῦ θεοῦ διορθωθῇ τὰ **διαβήματα** αὐτοῦ
   Let the heart of a man think justly, that his <u>steps</u> may be rightly ordered of God.
-- **Spr 20:24** παρὰ κυρίου εὐθύνεται τὰ **διαβήματα** ἀνδρί θνητὸς δὲ πῶς ἂν νοήσαι τὰς ὁδοὺς αὐτοῦ
+- **Gez 20:24** παρὰ κυρίου εὐθύνεται τὰ **διαβήματα** ἀνδρί θνητὸς δὲ πῶς ἂν νοήσαι τὰς ὁδοὺς αὐτοῦ
   A man's <u>goings</u> are directed of the Lord: how then can a mortal understand his ways?
 - **Job 31:4** οὐχὶ αὐτὸς ὄψεται ὁδόν μου καὶ πάντα τὰ **διαβήματά** μου ἐξαριθμήσεται
   Will he not see my way, and number all my <u>steps</u>?

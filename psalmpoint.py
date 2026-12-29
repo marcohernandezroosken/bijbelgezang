@@ -2820,7 +2820,7 @@ SING_JS = """(function(){
 })();"""
 
 
-# Past de rij vorige/beginpagina/volgende niet (lange namen, zoals bij de oden), dan komt de
+# Past de rij vorige/beginpagina/volgende niet (lange namen, zoals bij de odes), dan komt de
 # beginpagina-link een regel hoger en staan de knoppen eronder.
 PNAV_JS = "<script>(function(){function f(){document.querySelectorAll('.pnav').forEach(function(n){n.classList.remove('stack');if(n.scrollWidth>n.clientWidth+1)n.classList.add('stack');});}f();addEventListener('resize',f);})();</script>"
 

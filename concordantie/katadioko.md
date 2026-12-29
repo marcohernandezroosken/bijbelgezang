@@ -206,9 +206,9 @@ Possible translations: pursue · chase after · follow
   They that reward evil for good slandered me; because I <u>followed</u> righteousness.
 - **Ps 82:16** οὕτως **καταδιώξεις** αὐτοὺς ἐν τῇ καταιγίδι σου καὶ ἐν τῇ ὀργῇ σου ταράξεις αὐτούς
   so shalt thou <u>persecute</u> them with thy tempest, and trouble them in thine anger.
-- **Spr 12:26** ἐπιγνώμων δίκαιος ἑαυτοῦ φίλος ἔσται αἱ δὲ γνῶμαι τῶν ἀσεβῶν ἀνεπιεικεῖς ἁμαρτάνοντας **καταδιώξεται** κακά ἡ δὲ ὁδὸς τῶν ἀσεβῶν πλανήσει αὐτούς
+- **Gez 12:26** ἐπιγνώμων δίκαιος ἑαυτοῦ φίλος ἔσται αἱ δὲ γνῶμαι τῶν ἀσεβῶν ἀνεπιεικεῖς ἁμαρτάνοντας **καταδιώξεται** κακά ἡ δὲ ὁδὸς τῶν ἀσεβῶν πλανήσει αὐτούς
   A just arbitrator shall be his own friend; but mischief shall <u>pursue</u> sinners; and the way of ungodly men shall lead them astray.
-- **Spr 13:21** ἁμαρτάνοντας **καταδιώξεται** κακά τοὺς δὲ δικαίους καταλήμψεται ἀγαθά
+- **Gez 13:21** ἁμαρτάνοντας **καταδιώξεται** κακά τοὺς δὲ δικαίους καταλήμψεται ἀγαθά
   Evil shall <u>pursue</u> sinners; but good shall overtake the righteous.
 - **Sir 27:17** στέρξον φίλον καὶ πιστώθητι μετ᾿ αὐτοῦ ἐὰν δὲ ἀποκαλύψῃς τὰ μυστήρια αὐτοῦ μὴ **καταδιώξῃς** ὀπίσω αὐτοῦ
   Love thy friend, and be faithful unto him: but if thou betrayest his secrets, <u>follow</u> no more after him.

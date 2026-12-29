@@ -68,7 +68,7 @@ EN: To make pleasant, gladden
 Mogelijke vertalingen: zoet maken · verblijden · veraangenamen
 Possible translations: sweeten · gladden · make pleasant
 
-- **Spr 13:19** ἐπιθυμίαι εὐσεβῶν **ἡδύνουσιν** ψυχήν ἔργα δὲ ἀσεβῶν μακρὰν ἀπὸ γνώσεως
+- **Gez 13:19** ἐπιθυμίαι εὐσεβῶν **ἡδύνουσιν** ψυχήν ἔργα δὲ ἀσεβῶν μακρὰν ἀπὸ γνώσεως
   The desires of the godly <u>gladden</u> the soul, but the works of the ungodly are far from knowledge.
 - **Job 24:5** ἀπέβησαν δὲ ὥσπερ ὄνοι ἐν ἀγρῷ ὑπὲρ ἐμοῦ ἐξελθόντες τὴν ἑαυτῶν πρᾶξιν **ἡδύνθη** αὐτῷ ἄρτος εἰς νεωτέρους
   And they have departed like asses in the field, having gone forth on my account according to their own order: his bread is <u>sweet</u> to his little ones.

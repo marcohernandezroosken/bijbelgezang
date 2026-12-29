@@ -58,7 +58,7 @@ EN: Binding or restraining someone, without violence
 Mogelijke vertalingen: in toom houden · beteugelen · binden
 Possible translations: restrain · curb · bind
 
-- **Spr 20:11** καὶ ὁ ποιῶν αὐτὰ ἐν τοῖς ἐπιτηδεύμασιν αὐτοῦ **συμποδισθήσεται** νεανίσκος μετὰ ὁσίου καὶ εὐθεῖα ἡ ὁδὸς αὐτοῦ
+- **Gez 20:11** καὶ ὁ ποιῶν αὐτὰ ἐν τοῖς ἐπιτηδεύμασιν αὐτοῦ **συμποδισθήσεται** νεανίσκος μετὰ ὁσίου καὶ εὐθεῖα ἡ ὁδὸς αὐτοῦ
   A youth when in company with a godly man, will be <u>restrained</u> in his devices, and then his way will be straight.
 - **Hos 11:3** καὶ ἐγὼ **συνεπόδισα** τὸν Εφραιμ ἀνέλαβον αὐτὸν ἐπὶ τὸν βραχίονά μου καὶ οὐκ ἔγνωσαν ὅτι ἴαμαι αὐτούς
   Yet I <u>bound the feet</u> of Ephraim, I took him on my arm; but they knew not that I healed them.

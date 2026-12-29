@@ -30,7 +30,7 @@ CSS = """
 
 # boekafkorting in het manifest -> slug van de lezer; een onbekende afkorting blijft gewone tekst
 BOEK = {'Gen': 'genesis', 'Ex': 'exodus', 'Lev': 'leviticus', 'Num': 'numeri', 'Deut': 'deuteronomium', 'Ps': 'psalmen',
-        'Spr': 'spreuken', 'Pred': 'prediker', 'Hgl': 'hooglied', 'Job': 'job', 'Jes': 'jesaja', 'Jer': 'jeremia',
+        'Gez': 'spreuken', 'Pred': 'prediker', 'Hgl': 'hooglied', 'Job': 'job', 'Jes': 'jesaja', 'Jer': 'jeremia',
         'Ezech': 'ezechiel', 'Dan': 'daniel', 'Mt': 'matteus', 'Mk': 'marcus', 'Lk': 'lucas', 'Joh': 'johannes',
         'Hand': 'handelingen', 'Rom': 'romeinen', '1 Kor': '1-korintiers', '2 Kor': '2-korintiers', 'Gal': 'galaten',
         'Ef': 'efeziers', 'Fil': 'filippenzen', 'Kol': 'kolossenzen', 'Hebr': 'hebreeen', 'Jak': 'jakobus',

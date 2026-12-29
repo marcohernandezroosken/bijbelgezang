@@ -35,7 +35,7 @@ BRON_BRENTON = {"nl": "Tekst: Brentons Septuaginta (Londen, 1851; publiek domein
                 "en": "Text: Brenton’s Septuagint (London, 1851; public domain); doxology: King James Version."}
 BRON_KJV = {"nl": "Tekst: King James Version (publiek domein).", "en": "Text: King James Version (public domain)."}
 
-# Hymnes en oden (alles uit de Schrift), in bijbelse volgorde:
+# Hymnes en odes (alles uit de Schrift), in bijbelse volgorde:
 # (nummer, naam, bestand)  ->  bronnen/<bestand>.txt  ->  docs/oden/<bestand>.html
 ODES = [
     ("1", "Ode van Moyses", "ode-mouses"),
@@ -132,7 +132,7 @@ def variant(path, toon=None, plechtig=None, stijl="versimpeld"):
 
 def melodieen(path, rel, meta, verses):
     """[(rel, label, meta, verses)] met de standaard eerst: de toon uit de bron plus elke toon
-    uit 'alternatief:' (Palmers andere keuze of die van de vertaler), of bij de oden met
+    uit 'alternatief:' (Palmers andere keuze of die van de vertaler), of bij de odes met
     'psalmgewijs:' de gewone psalmtoon naast de plechtige vorm ('psalmgewijs: standaard' =
     psalmgewijs is de standaardpagina)."""
     base, ext = os.path.splitext(rel)
@@ -357,7 +357,7 @@ def build():
 
 
 def brenton(a, available):
-    """Brentons psalmen en de oden (KJV) in het Engels als meezing-pagina's: docs/brenton/ (Nederlandse bediening,
+    """Brentons psalmen en de odes (KJV) in het Engels als meezing-pagina's: docs/brenton/ (Nederlandse bediening,
     tekstkeuze bij Zingen) en docs/en/psalms/ (de Engelse site). Bronnen: tools/brenton_psalmen.py -> bronnen/en/.
     -> (psalmnummers, {ode-slug: Engelse naam})"""
     sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -428,7 +428,7 @@ def brenton(a, available):
                                     a.size, a.step, a.style, a.versegap, nav)
     finally:
         pp.zet_tekst_taal("nl")
-    print(f"gezet: brenton/ en en/psalms/ ({len(nums)} psalmen, {len(oden)} oden)")
+    print(f"gezet: brenton/ en en/psalms/ ({len(nums)} psalmen, {len(oden)} odes)")
     return nums, oden
 
 
@@ -566,13 +566,13 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
 
   <p class="legenda"><span class="cell off">1</span> grijs: alleen in het Engels (Brenton)</p>
 
-  <details class="ot"><summary><h2>OT Hymnes en oden</h2></summary>
+  <details class="ot"><summary><h2>OT Hymnes en odes</h2></summary>
   <ul class="odes">
 {ot_nl}
   </ul>
   </details>
 
-  <h2>NT Hymnes en oden</h2>
+  <h2>NT Hymnes en odes</h2>
   <ul class="odes">
 {odes_html}
   </ul>
