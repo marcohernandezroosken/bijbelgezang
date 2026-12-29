@@ -978,12 +978,12 @@ def chrono_index(site, data, T, adres, base, proot, test, kopjes, ander):
             f'<li><a href="{adres(a, d)}">{esc(boek(s))}{f" {h0}–{h1}" if s in dubbel else ""}</a> <small>{datum(a)}{"" if a == b else " – " + datum(b)}</small></li>'
             for s, a, b, h0, h1 in r) + '</ol>'
     if nlsite:
-        uitleg = ('Alle boekenleggers lopen hier in tijdsvolgorde. De avond leest de tijd van de koningen en de profeten, de ochtend de tijd ervoor en erna. Dit is een testversie: het gewone leesrooster op de site is niet veranderd. '
+        uitleg = ('Alle boekenleggers lopen hier in tijdsvolgorde. De ochtend loopt van Enoch tot en met 4 Koninkrijken; de avond begint met de Aanvullingen, als context bij de profeten, en loopt door tot en met Makkabeeën. Dit is een testversie: het gewone leesrooster op de site is niet veranderd. '
                   'De gezangen en het tempo zijn gelijk aan het gewone rooster.')
         namen = [('Ochtend, Oude Testament', 'o', 0), ('Avond, Oude Testament', 'o', 1), ('Ochtend, Nieuwe Testament', 'n', 0), ('Avond, Nieuwe Testament', 'n', 1)]
         k1, k2, gewoon = 'De vier boekenleggers', 'Het hele jaar', 'Het gewone rooster'
     else:
-        uitleg = ('All bookmarks run in chronological order here. The evening reads the time of the kings and the prophets, the morning the time before and after. This is a test version: the regular reading plan on the site has not changed. '
+        uitleg = ('All bookmarks run in chronological order here. The morning runs from Enoch to 4 Kingdoms; the evening begins with Supplements, as context for the prophets, and runs on to Maccabees. This is a test version: the regular reading plan on the site has not changed. '
                   'The songs and the pace are the same as in the regular plan.')
         namen = [('Morning, Old Testament', 'o', 0), ('Evening, Old Testament', 'o', 1), ('Morning, New Testament', 'n', 0), ('Evening, New Testament', 'n', 1)]
         k1, k2, gewoon = 'The four bookmarks', 'The whole year', 'The regular plan'
