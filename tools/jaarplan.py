@@ -51,14 +51,14 @@ _SALOMO = ["spreuken", "prediker", "wijsheid"]
 _PROFETEN = ["jesaja", "nahum", "sefanja", "habakuk", "jeremia", "baruch", "brief-van-jeremia", "ezechiel", "susanna", "daniel", "bel"]
 TESTROOSTERS = {
     # één tijdsvolgorde over twee boekenleggers: Enoch t/m 4 Koninkrijken | Aanvullingen, profeten t/m Makkabeeën. Marco: Aanvullingen vóór de profeten
-    # als context, ver van Koninkrijken (22:11); 1 en 2 Esdras naast elkaar vóór de profeten uit die tijd (22:15); Judith na de herbouw van de tempel (22:25)
+    # als context, ver van Koninkrijken (22:11); 1 en 2 Esdras naast elkaar vóór de profeten uit die tijd (22:15); Judith na de herbouw van de tempel (22:25) en na Esther (22:46)
     "rooster-chronologisch": (
         ["enoch", *_WET, "job", "jozua", "richteren", "ruth", "1-samuel", "2-samuel", ("1-koningen", 1, 11), *_SALOMO, ("1-koningen", 12, 99), "2-koningen"],
         ["1-kronieken", "2-kronieken", "obadja", "joel", "jona", "amos", "hosea", "micha", "tobit", *_PROFETEN,
-         "1-esdras", "2-esdras", "haggai", "zacharia", "judit", "esther", "maleachi", "3-makkabeeen", "sirach", "1-makkabeeen", "2-makkabeeen"]),
+         "1-esdras", "2-esdras", "haggai", "zacharia", "esther", "judit", "maleachi", "3-makkabeeen", "sirach", "1-makkabeeen", "2-makkabeeen"]),
     # Marco 22:26: ochtend = geschiedenis, avond = profeten en wijsheid, elk chronologisch; 22:42: de Aanvullingen 's ochtends, na 4 Koninkrijken
     "rooster-geschiedenis-profeten": (
-        [*_WET, "jozua", "richteren", "ruth", "1-samuel", "2-samuel", "1-koningen", "2-koningen", "1-kronieken", "2-kronieken", "tobit", "1-esdras", "2-esdras", "judit", "esther",
+        [*_WET, "jozua", "richteren", "ruth", "1-samuel", "2-samuel", "1-koningen", "2-koningen", "1-kronieken", "2-kronieken", "tobit", "1-esdras", "2-esdras", "esther", "judit",
          "3-makkabeeen", "1-makkabeeen", "2-makkabeeen"],
         ["enoch", "job", *_SALOMO,
          "obadja", "joel", "jona", "amos", "hosea", "micha", *_PROFETEN, "haggai", "zacharia", "maleachi", "sirach"])
