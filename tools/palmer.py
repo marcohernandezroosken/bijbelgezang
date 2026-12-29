@@ -33,7 +33,7 @@ moet wil hij zij ze wij we jij je u gij ik mij me hem haar hen hun ons onze zich
 want maar dus toch nu doch opdat zodat omdat wanneer waar hoe welke wiens wier deze dit elk ieder
 alle tot binnen uit o noch geen zit""".split())
 ONBEKLEMTOOND_VOOR = ("be", "ge", "ver", "ont", "her", "er")
-KLINKERS = "aeiouyáéíóúýäëïöüàèìòù"
+KLINKERS = "aeiouyáéíóúýäëïöüÿàèìòù"
 
 
 def lexicon():

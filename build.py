@@ -38,7 +38,7 @@ BRON_KJV = {"nl": "Tekst: King James Version (publiek domein).", "en": "Text: Ki
 # Hymnes en odes (alles uit de Schrift), in bijbelse volgorde:
 # (nummer, naam, bestand)  ->  bronnen/<bestand>.txt  ->  docs/oden/<bestand>.html
 ODES = [
-    ("1", "Ode van Moyses", "ode-mouses"),
+    ("1", "Ode van Moÿses", "ode-mouses"),
     ("2", "Zaligsprekingen", "zaligsprekingen"),
     ("3", "Het gebed van de Heer", "cant-onzevader"),      # Marco 19 dec.: ook in het Nederlands (toon VI, zoals Engels)
     ("4", "Ode van Maria", "ode-mariam"),
@@ -504,7 +504,7 @@ def write_index(available, brenton_nums=(), brenton_oden=None):
     bron_nl = {c[0]: bron_kort(cantica.plaats(c[3], cantica.NAMEN_NL)) for c in cantica.NT + cantica.OT}
     sleutel = canon_sleutel()
     rijen = []                                    # (slug, li-klasse, href of None, naam, bron, engels)
-    # Ode van Moyses (Exodus 15) heeft nog geen Nederlandse pagina; het Engelse 'Ode of Moyses at the sea' staat bij het OT
+    # Ode van Moÿses (Exodus 15) heeft nog geen Nederlandse pagina; het Engelse 'Ode of Moÿses at the sea' staat bij het OT
     for n, title, slug in ODES:
         if slug == "ode-mouses" and slug not in available:
             continue

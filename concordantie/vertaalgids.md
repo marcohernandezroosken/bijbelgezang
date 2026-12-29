@@ -57,12 +57,12 @@ EN: Forms of address
 
 ### Namen
 EN: Names
-- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Jezekiël, Ambakum.
-  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Jezekiël, Ambakum.
+- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moÿses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Jezekiël, Ambakum.
+  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moÿses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Jezekiël, Ambakum.
 - Een κ wordt een k (of een c waar dat in het Latijn gewoon was), nooit ch; ch staat alleen voor een χ: Jezekiël, Ezekias, maar Zacharias, Malachias.
   EN: A κ becomes k (or c where that was usual in Latin), never ch; ch only stands for a χ: Jezekiël, Ezekias, but Zacharias, Malachias.
-- De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch. De h tussen klinkers blijft, zoals in het Latijn: Abraham, Rahab, Nahum, Nehemias.
-  EN: The rough breathing is omitted: Esaias, Oseë, Enoch. The h between vowels remains, as in Latin: Abraham, Rahab, Nahum, Nehemias.
+- De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch. De h tussen klinkers blijft, zoals in het Latijn: Abraham, Rahab, Nehemias (maar Naüm).
+  EN: The rough breathing is omitted: Esaias, Oseë, Enoch. The h between vowels remains, as in Latin: Abraham, Rahab, Nehemias (but Naüm).
 - Namen van volken en plaatsen volgen dezelfde weg: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Andere boeknamen blijven Nederlands: Gezegdes, Psalmen.
   EN: Names of peoples and places follow the same route: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Other book names remain Dutch: Gezegdes, Psalmen.
 - Χριστός is “de Gezalfde”, ᾅδης “Hades”, Γέεννα “Gehenna” en δαιμόνιον “daimon”.

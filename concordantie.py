@@ -121,7 +121,7 @@ BOEK_EN = {
 
 # afkortingen op de site volgens de naamgeving (de .md-bestanden houden de oude afkorting)
 AFK_NL = {'Joz': 'Nave', 'Joz(A)': 'Nave(A)', 'Judit': 'Judith', 'Hos': 'Oseë', 'Micha': 'Mich', 'Jona': 'Jonas',
-          'Obadja': 'Abd', 'Hab': 'Amb', 'Sef': 'Sof', 'Hag': 'Agg', 'Jes': 'Esa', 'Ezech': 'Jezek', '1 Henoch': '1 Enoch'}
+          'Obadja': 'Abd', 'Nah': 'Naüm', 'Hab': 'Amb', 'Sef': 'Sof', 'Hag': 'Agg', 'Jes': 'Esa', 'Ezech': 'Jezek', '1 Henoch': '1 Enoch'}
 
 
 def ref_nl(ref):

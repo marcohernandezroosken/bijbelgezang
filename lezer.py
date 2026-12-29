@@ -63,7 +63,7 @@ NAAM = {'jozua': ('Jezus Nave', 'Jesus Nave'), 'ruth': ('Ruth', 'Ruth'),
         'wijsheid': ('Wijsheid van Salomon', 'Wisdom of Salomon'), 'sirach': ('Sirach', 'Sirach'),
         'spreuken': ('Gezegdes', 'Proverbs'),      # Παροιμίαι (Marco 29 dec.)
         'hosea': ('Oseë', 'Oseë'), 'amos': ('Amos', 'Amos'), 'micha': ('Micheas', 'Micheas'), 'joel': ('Joël', 'Joël'),
-        'obadja': ('Abdias', 'Abdias'), 'jona': ('Jonas', 'Jonas'), 'nahum': ('Nahum', 'Nahum'),
+        'obadja': ('Abdias', 'Abdias'), 'jona': ('Jonas', 'Jonas'), 'nahum': ('Naüm', 'Naüm'),
         'habakuk': ('Ambakum', 'Ambakum'), 'sefanja': ('Sofonias', 'Sophonias'), 'haggai': ('Aggeüs', 'Aggeüs'),
         'zacharia': ('Zacharias', 'Zacharias'), 'maleachi': ('Malachias', 'Malachias'), 'jesaja': ('Esaias', 'Esaias'),
         'jeremia': ('Jeremias', 'Jeremias'), 'baruch': ('Baruch', 'Baruch'),

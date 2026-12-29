@@ -3,8 +3,8 @@
 #
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
 # Sinds 29 dec. 2026 is kolom A de naamgeving van de hele site (Marco).
-# Moyses en Symeon in kolom A: keuze Marco 29 dec. (was Moyzes en Simeon).
-# Jezekiël, Ezekias, Ezekiël (engel): een kappa wordt k (of c als dat in het Latijn gewoon was), nooit ch; ch is alleen de chi (Marco 29 dec.); de h tussen klinkers blijft (Rahab, Nehemias, Nahum), want de Romeinen herstelden die ook.
+# Moÿses (met trema) en Symeon in kolom A: keuze Marco 29 dec. (was Moyzes en Simeon).
+# Jezekiël, Ezekias, Ezekiël (engel): een kappa wordt k (of c als dat in het Latijn gewoon was), nooit ch; ch is alleen de chi (Marco 29 dec.); de h tussen klinkers blijft (Rahab, Nehemias; uitzondering Naüm), want de Romeinen herstelden die ook.
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
 #     In A en B wordt een Griekse theta altijd th.
 # C = Byzantijnse/moderne spelling, geen Latijnse vormen: eu = ev/ef, au = av/af, ai = e, ei = i, upsilon = y, beta = b,
@@ -36,7 +36,7 @@ Abraä́m | Abraham | Abraham | Abraäm | A-bra-ham | A-bra-ham | a-bra-ÄM
 Izaä́k | Izaäk | Izaäk | Isaäk | I-za-äk | I-za-äk | i-sa-ÄK
 Iakób | Jakob | Jakob | Iakob | JA-kob | JA-kob | i-a-KOB
 Ioséf | Jozef | Jozef | Iosif | JO-zef | JO-zef | i-o-SIF
-Moüsés | Moyses | Moyzes | Moÿsis | MOY-ses | MOY-zes | mo-ÿ-SIS
+Moüsés | Moÿses | Moyzes | Moÿsis | MO-ÿ-ses | MOY-zes | mo-ÿ-SIS
 Dauíd | David | David | David | DA-vid | DA-vid | da-VID
 Saóul | Saul | Saul | Saoul | SAUL | SAUL | sa-OUL
 Abessalóm | Abessalom | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom | a-bes-sa-LOM
@@ -65,7 +65,7 @@ Michaías | Micheas | Micheas | Micheas
 Ioél | Joël | Joël | Ioïl
 Abdióu | Abdias | Abdias | Abdiou
 Ionás | Jonas | Jonas | Ionas
-Naóum | Nahum | Nahum | Naoum
+Naóum | Naüm | Nahum | Naoum
 Ambakóum | Ambakum | Ambakum | Ambakoum
 Sofonías | Sofonias | Sofonias | Sofonias
 Aggaíos | Aggeüs | Aggeös | Aggeos

@@ -55,8 +55,8 @@ UITZONDERING = {
     "dauíd": "Da-uíd",
 }
 
-VOWELS = "aeiouyáéíóúàèìòùâêîôûäëïöü"
-DIAER = "ëïöüä"
+VOWELS = "aeiouyáéíóúàèìòùâêîôûäëïöüÿ"
+DIAER = "ëïöüäÿ"
 HYPH = pyphen.Pyphen(lang="nl_NL", left=1, right=1)
 WARN = []
 

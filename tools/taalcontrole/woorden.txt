@@ -28,7 +28,7 @@ Judeeërs
 Lukas
 Maria
 Mattheüs
-Moyses
+Moÿses
 Rahab
 Libanus
 Sina
@@ -94,3 +94,4 @@ gebrokenen
 pottenbakkersvat
 ulieden
 Ulieden
+Naüm
