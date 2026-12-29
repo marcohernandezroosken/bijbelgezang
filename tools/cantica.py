@@ -23,10 +23,11 @@ NT = [
     ("cant-geloof", "Hymne van het geloof", "Hymn of faith", [("nt", "hebreeen", 11, 4, 40)]),
     ("cant-petros", "Belijdenis uit 1 Petros", "Confession from 1 Petros", [("nt", "1-petrus", 2, 22, 24)]),
     # Marco 21 dec.: de drie Openbaring-canticles (troon, overwinning, bruiloft) samengevoegd tot één
-    # (beschrijvende titel; 23 dec.: "uit"); 26 dec.: na 7:12 gesplitst in I en II
+    # (beschrijvende titel; 23 dec.: "uit"); 26 dec.: gesplitst in I en II
+    # Marco 29 dec.: I eindigt precies op de doxologie van 5:13 met het vaste "Amen" (VERVANG),
+    # zoals DOXO bij de andere gezangen; 7:9-12 eruit (de regels voor 7:9-12 hieronder zijn nu ongebruikt)
     ("cant-openbaring-1", "Oden uit Openbaring I", "Odes from Revelation I",
-     [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 14),
-      ("nt", "openbaring", 7, 9, 12)]),
+     [("nt", "openbaring", 4, 8, 8), ("nt", "openbaring", 4, 11, 11), ("nt", "openbaring", 5, 9, 13)]),
     ("cant-openbaring-2", "Oden uit Openbaring II", "Odes from Revelation II",
      [("nt", "openbaring", 11, 15, 15), ("nt", "openbaring", 11, 17, 18),
       ("nt", "openbaring", 15, 3, 4)]),
@@ -117,16 +118,18 @@ TONEN = {
 # Marco 16 dec.: een los "Amen" komt achter de vorige zangregel; de tekst ertussen vervalt (niet als rubriek).
 # WEGLATEN: (boek, "h:v") -> begin dat stil vervalt, of "*" = hele vers vervalt.
 # AANHANGEN: (boek, "h:v") -> tekst die achter het vorige gezongen vers komt.
-WEGLATEN = {("openbaring", "5:14"): "*", ("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
+WEGLATEN = {("openbaring", "7:11"): "*", ("openbaring", "7:12"): "Saying, Amen:",
             ("openbaring", "19:4"): "*", ("titus", "3:3"): "For "}   # Marco 24 dec.: begint bij "we ourselves also"
 # WEGLATEN_EIND: (boek, "h:v") -> einde van het vers dat stil vervalt
 WEGLATEN_EIND = {# Marco 23 dec.: Belijdenis van Petros eindigt bij "should live unto righteousness" (de rest spreekt
                   # de lezer("s) aan met "ye").
                   ("1-petrus", "2:24"): ": by whose stripes ye were healed."}
-AANHANGEN = {("openbaring", "5:14"): "Amen.", ("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
+AANHANGEN = {("openbaring", "7:12"): "Amen.", ("openbaring", "19:4"): "Amen; Alleluia."}
 # VERVANG: (boek, "h:v") -> (oude tekst, nieuwe tekst), een stukje van het vers vervangen (Marco 23 dec.: "Who did no
 # sin" -> "He who did not sin", zodat het vers op zichzelf kan staan nu vers 21 ervoor is weggelaten).
-VERVANG = {("1-petrus", "2:22"): ("Who did no sin", "He who did not sin")}
+VERVANG = {("1-petrus", "2:22"): ("Who did no sin", "He who did not sin"),
+           # Marco 29 dec.: Oden uit Openbaring I eindigt op de doxologie, met hetzelfde "Amen" als elders
+           ("openbaring", "5:13"): ("for ever and ever.", "for ever and ever. Amen.")}
 
 # Regelverdeling met de hand (Marco 19 dec., Belijdenissen aan Timotheos): (boek, "h:v") -> de gezongen tekst met
 # " / " tussen de halfregels en " † " bij een buiging. Zonder de tekens moet de tekst gelijk zijn aan de bron.
@@ -154,7 +157,7 @@ INDELING = {
     ("openbaring", "5:12"): "Worthy is the Lamb that was slain / to receive power, and riches, and wisdom, / "
                             "and strength, and honour, / and glory, and blessing.",
     ("openbaring", "5:13"): "Blessing, and honour, and glory, and power, / be unto him that sitteth upon the throne, / "
-                            "and unto the Lamb / for ever and ever.",
+                            "and unto the Lamb / for ever and ever. Amen.",
     ("openbaring", "7:10"): "Salvation to our God which sitteth upon the throne, / and unto the Lamb.",
     ("openbaring", "7:12"): "Blessing, and glory, and wisdom, and thanksgiving, / and honour, and power, and might, / "
                             "be unto our God / for ever and ever. Amen.",
@@ -261,8 +264,6 @@ ZANGERS = {
         ("openbaring", "5:9"): "The four beasts and the four and twenty elders:",
         ("openbaring", "5:12"): "Many angels:",
         ("openbaring", "5:13"): "Every creature:",
-        ("openbaring", "7:10"): "The great multitude:",
-        ("openbaring", "7:12"): "All the angels:",
     },
     "cant-openbaring-2": {
         ("openbaring", "11:15"): "Great voices in heaven:",
