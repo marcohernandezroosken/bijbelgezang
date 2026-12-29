@@ -4,6 +4,7 @@
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
 # Sinds 29 dec. 2026 is kolom A de naamgeving van de hele site (Marco).
 # Moyses en Symeon in kolom A: keuze Marco 29 dec. (was Moyzes en Simeon).
+# Later die dag: Jezechiël, Naüm, Neëmias en Raäb (was Ezechiël, Nahum, Nehemias, Rahab): Augustinus heeft Hiezechiel, Naum, Raab.
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
 #     In A en B wordt een Griekse theta altijd th.
 # C = Byzantijnse/moderne spelling, geen Latijnse vormen: eu = ev/ef, au = av/af, ai = e, ei = i, upsilon = y, beta = b,
@@ -41,7 +42,7 @@ Saóul | Saul | Saul | Saoul | SAUL | SAUL | sa-OUL
 Abessalóm | Abessalom | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom | a-bes-sa-LOM
 Choúsi | Chusi | Chusi | Chousi | CHU-si | CHU-si | chou-SI
 Iemení | Jemeni | Jemeni | Iemeni | JE-me-ni | JE-me-ni | i-e-me-NI
-Raä́b | Rahab | Rahab | Raäb | RA-hab | RA-hab | ra-ÄB
+Raä́b | Raäb | Rahab | Raäb | RA-äb | RA-hab | ra-ÄB
 Chanaä́n | Chanaän | Chanaän | Chanaän | CHA-na-än | CHA-na-än | cha-na-ÄN
 Ezekías | Ezechias | Ezechias | Ezekias | e-ze-CHI-as | e-ze-CHI-as | e-ze-KI-as
 Azarías | Azarias | Azarias | Azarias
@@ -50,7 +51,7 @@ Naué | Nave | Nave | Navi
 Routh | Ruth | Ruth | Routh
 Samouél | Samuël | Samuël | Samouil
 Ésdras | Esdras | Esdras | Esdras
-Neemías | Nehemias | Nehemias | Neemias
+Neemías | Neëmias | Nehemias | Neemias
 Esthér | Esther | Esther | Esthir
 Ioudíth | Judith | Judith | Ioudith
 Tobít | Tobit | Tobit | Tobit
@@ -64,7 +65,7 @@ Michaías | Micheas | Micheas | Micheas
 Ioél | Joël | Joël | Ioïl
 Abdióu | Abdias | Abdias | Abdiou
 Ionás | Jonas | Jonas | Ionas
-Naóum | Nahum | Nahum | Naoum
+Naóum | Naüm | Nahum | Naoum
 Ambakóum | Ambakum | Ambakum | Ambakoum
 Sofonías | Sofonias | Sofonias | Sofonias
 Aggaíos | Aggeüs | Aggeös | Aggeos
@@ -72,7 +73,7 @@ Malachías | Malachias | Malachias | Malachias
 Esaḯas | Esaias | Esaias | Isaïas
 Ieremías | Jeremias | Jeremias | Ieremias
 Baróuch | Baruch | Baruch | Barouch
-Iezekiél | Ezechiël | Ezechiël | Iezekiil
+Iezekiél | Jezechiël | Ezechiël | Iezekiil
 Sousánna | Susanna | Susanna | Sousanna
 Daniél | Daniël | Daniël | Daniil
 Enóch | Enoch | Enoch | Enoch

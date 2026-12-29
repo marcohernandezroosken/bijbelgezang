@@ -108,7 +108,7 @@ Possible translations: pursue · chase · follow after
   And Asa and his people <u>pursued</u> them to Gedor; and the Ethiopians fell, so that they could not recover themselves; for they were crushed before the Lord, and before his host; and they took many spoils.
 - **2 Esdr 19:11** καὶ τὴν θάλασσαν ἔρρηξας ἐνώπιον αὐτῶν καὶ παρήλθοσαν ἐν μέσῳ τῆς θαλάσσης ἐν ξηρασίᾳ καὶ τοὺς **καταδιώξαντας** αὐτοὺς ἔρριψας εἰς βυθὸν ὡσεὶ λίθον ἐν ὕδατι σφοδρῷ
   And thou didst cleave the sea before them, and they passed through the midst of the sea on dry land; and thou didst cast into the deep them that were about to <u>pursue</u> them, as a stone in the mighty water.
-  NB: Bij Brenton Nehemias 9:11.
+  NB: Bij Brenton Neëmias 9:11.
   Note: Brenton: Neh 9:11.
 - **1 Makk 7:45** καὶ **κατεδίωκον** αὐτοὺς ὁδὸν ἡμέρας μιᾶς ἀπὸ Αδασα ἕως τοῦ ἐλθεῖν εἰς Γαζηρα καὶ ἐσάλπιζον ὀπίσω αὐτῶν ταῖς σάλπιγξιν τῶν σημασιῶν
   Then they <u>pursued after</u> them a day's journey, from Adasa unto Gazera, sounding an alarm after them with their trumpets.

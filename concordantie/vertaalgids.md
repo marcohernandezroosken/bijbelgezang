@@ -57,8 +57,8 @@ EN: Forms of address
 
 ### Namen
 EN: Names
-- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Ambakum.
-  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Ambakum.
+- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Jezechiël, Ambakum.
+  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moyses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Jezechiël, Ambakum.
 - De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch.
   EN: The rough breathing is omitted: Esaias, Oseë, Enoch.
 - Andere boeknamen, en namen van volken en plaatsen, blijven Nederlands: Korinthiërs, Spreuken, Israël, Sion, Egypte.

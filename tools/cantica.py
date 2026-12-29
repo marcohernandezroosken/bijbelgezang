@@ -327,7 +327,7 @@ NAMEN_NL = {"johannes": "Johannes", "romeinen": "Romeinen", "1-korintiers": "1 K
             "1-petrus": "1 Petrus", "1-johannes": "1 Johannes", "openbaring": "Openbaring", "judas": "Judas", "lucas": "Lukas", "matteus": "Mattheüs",
             "exodus": "Exodus", "deuteronomium": "Deuteronomium", "1-samuel": "1 Koninkrijken", "1-kronieken": "1 Aanvullingen",
             "tobit": "Tobit", "judit": "Judith", "wijsheid": "Wijsheid", "sirach": "Sirach", "jesaja": "Esaias",
-            "jeremia": "Jeremias", "ezechiel": "Ezechiël", "daniel": "Daniël", "jona": "Jonas", "habakuk": "Ambakum",
+            "jeremia": "Jeremias", "ezechiel": "Jezechiël", "daniel": "Daniël", "jona": "Jonas", "habakuk": "Ambakum",
             "gebed-van-manasse": "Gebed van Manasses", "hooglied": "Hooglied", "klaagliederen": "Klaagliederen"}
 NAMEN_EN = dict(NAMEN_NL, romeinen="Romans", efeziers="Ephesians", hebreeen="Hebrews", openbaring="Revelation", lucas="Luke", matteus="Matthew",
                 deuteronomium="Deuteronomy", wijsheid="Wisdom", hooglied="Song of Songs", klaagliederen="Lamentations", **{"1-korintiers": "1 Corinthians", "1-samuel": "1 Kingdoms",

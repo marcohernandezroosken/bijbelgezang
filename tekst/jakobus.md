@@ -32,7 +32,7 @@ bron: jacobus.tex
 
 [18] Maar iemand zal zeggen: “U heeft geloof, en ik heb werken.”[^Mogelijk loopt dit citaat door tot het einde van het vers.] Toon mij uw geloof zonder werken! En ik zal u het geloof tonen door mijn werken. [19] U gelooft dat God één is? U doet wel; de daimonen[^Of *demonen*. Een woord uit de Griekse mythologie voor wijze *halfgoden*, maar in de LXX: *kwade geesten*] geloven het ook, en zij beven. [20] Wilt u weten, o nutteloos mens, dat geloof zonder werken dood is? [21] Is Abraham onze vader niet uit werken rechtvaardig verklaard toen hij Izaäk, zijn zoon, aanbood op het altaar? [22] U ziet dus dat het geloof samenwerkte met zijn werken, en uit zijn werken is zijn geloof volmaakt, [23] en de Schrift werd vervuld, die zegt: “{Abraham geloofde God, en het werd hem tot rechtvaardigheid gerekend},” en hij werd een vriend van God genoemd.
 
-[24] Ulieden zien dus dat de mens uit werken rechtvaardig verklaard wordt, en niet uit geloof alleen. [25] Zo is ook Rahab, de hoer, uit werken rechtvaardig verklaard, toen zij de boodschappers ontving en via een andere weg wegstuurde. [26] Want zoals het lichaam zonder geest dood is, zo is ook het geloof zonder werken dood.
+[24] Ulieden zien dus dat de mens uit werken rechtvaardig verklaard wordt, en niet uit geloof alleen. [25] Zo is ook Raäb, de hoer, uit werken rechtvaardig verklaard, toen zij de boodschappers ontving en via een andere weg wegstuurde. [26] Want zoals het lichaam zonder geest dood is, zo is ook het geloof zonder werken dood.
 
 ## 3
 bron: jacobus.tex
