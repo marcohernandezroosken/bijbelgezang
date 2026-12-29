@@ -75,7 +75,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 ### Namen
 - **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen het Grieks via het
   Latijn, in Nederlandse spelling** (Marco 29 dec.; was de Griekse transliteratie: Jesous, Dauid): de gewone Latijns-Nederlandse
-  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Jezekiël, Ambakum). Een theta is altijd th: David, Jezus, Moyses, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
+  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Jezekiël, Ambakum). Een theta is altijd th; een kappa wordt k (of c als dat in het Latijn gewoon was), nooit ch, want ch is de chi (Jezekiël, Ezekias; 29 dec.): David, Jezus, Moyses, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
   Abessalom, Zacharias, Symeon, Rahab, Chanaän, Chusi, Jemeni.
   Spiritus asper wordt weggelaten (Esaias, Oseë, Enoch), maar de h tussen klinkers blijft, zoals in het Latijn (Abraham, Rahab, Nahum, Nehemias; 29 dec.).
 - Boeknamen: Mattheüs, Markus, Lukas, Johannes, Jakobus, Petrus, Judas, Timotheüs, Titus, Filemon;

@@ -4,7 +4,7 @@
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
 # Sinds 29 dec. 2026 is kolom A de naamgeving van de hele site (Marco).
 # Moyses en Symeon in kolom A: keuze Marco 29 dec. (was Moyzes en Simeon).
-# Jezekiël (was Ezechiël): voorlopige keuze Marco 29 dec.; de h tussen klinkers blijft (Rahab, Nehemias, Nahum), want de Romeinen herstelden die ook.
+# Jezekiël, Ezekias, Ezekiël (engel): een kappa wordt k (of c als dat in het Latijn gewoon was), nooit ch; ch is alleen de chi (Marco 29 dec.); de h tussen klinkers blijft (Rahab, Nehemias, Nahum), want de Romeinen herstelden die ook.
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
 #     In A en B wordt een Griekse theta altijd th.
 # C = Byzantijnse/moderne spelling, geen Latijnse vormen: eu = ev/ef, au = av/af, ai = e, ei = i, upsilon = y, beta = b,
@@ -44,7 +44,7 @@ Choúsi | Chusi | Chusi | Chousi | CHU-si | CHU-si | chou-SI
 Iemení | Jemeni | Jemeni | Iemeni | JE-me-ni | JE-me-ni | i-e-me-NI
 Raä́b | Rahab | Rahab | Raäb | RA-hab | RA-hab | ra-ÄB
 Chanaä́n | Chanaän | Chanaän | Chanaän | CHA-na-än | CHA-na-än | cha-na-ÄN
-Ezekías | Ezechias | Ezechias | Ezekias | e-ze-CHI-as | e-ze-CHI-as | e-ze-KI-as
+Ezekías | Ezekias | Ezechias | Ezekias | e-ze-KI-as | e-ze-CHI-as | e-ze-KI-as
 Azarías | Azarias | Azarias | Azarias
 # --- Oude Testament: boeken
 Naué | Nave | Nave | Navi
@@ -109,7 +109,7 @@ Arearós | Arearos | Arearos | Arearos
 Semiél | Semiël | Semiël | Semiil
 Iomiél | Jomiël | Jomiël | Iomiil
 Chochariél | Chochariël | Chochariël | Chochariil
-Ezekiél | Ezechiël | Ezechiël | Ezekiil
+Ezekiél | Ezekiël | Ezechiël | Ezekiil
 Batriél | Batriël | Batriël | Batriil
 Sathiél | Sathiël | Sathiël | Sathiil
 Atriél | Atriël | Atriël | Atriil

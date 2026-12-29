@@ -56,7 +56,7 @@ OT = [
     ("cant-esaias-12", "Zegening van Esaias", "Blessing of Esaias", [("lxx", "jesaja", 12, 1, 6)]),
     ("cant-esaias-26a", "Lied van de sterke stad", "Song of the strong city", [("lxx", "jesaja", 26, 1, 7)]),
     ("cant-esaias-26b", "Gebed van Esaias", "Prayer of Esaias", [("lxx", "jesaja", 26, 8, 20)]),
-    ("cant-ezekias", "Gebed van Ezechias", "Prayer of Ezechias", [("lxx", "jesaja", 38, 10, 20)]),
+    ("cant-ezekias", "Gebed van Ezekias", "Prayer of Ezekias", [("lxx", "jesaja", 38, 10, 20)]),
     ("cant-esaias-42", "Hymne van Esaias", "Hymn of Esaias", [("lxx", "jesaja", 42, 10, 12)]),
     ("cant-ieremias-14", "Gebed van Jeremias", "Prayer of Jeremias", [("lxx", "jeremia", 14, 17, 21)]),
     ("cant-azarias", "Gebed van Azarias", "Prayer of Azarias", [("lxx", "daniel", 3, 26, 45)]),
