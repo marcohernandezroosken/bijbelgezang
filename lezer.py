@@ -319,7 +319,19 @@ BAR = f"""<div class="lzbar" id="lzbar">
 # Blok "Vandaag" (jaarplan) in de Voorleesbijbel. Marco 18 dec.: even uit; 19 dec.: weer aan, op beide sites, met per
 # dag één eenvoudige pagina met alle teksten (plan/), om voor te laten lezen met een app zoals ElevenReader.
 JAARPLAN_AAN = True
-CHRONO = 'rooster-chronologisch'      # map van de testversie van het rooster (Marco 29 dec.), nergens gelinkt
+# Testversies van het rooster (Marco 29 dec.), nergens gelinkt behalve onderling: map (sleutel van TESTROOSTERS in tools/jaarplan.py) -> titel en uitleg (NL, EN)
+TESTVERSIES = {
+    'rooster-chronologisch': {
+        'nl': ('Chronologisch leesrooster (testversie)', 'De ochtend loopt van Enoch tot en met 4 Koninkrijken; de avond begint met de Aanvullingen, als context bij '
+               'de profeten, en loopt door tot en met Makkabeeën.'),
+        'en': ('Chronological reading plan (test version)', 'The morning runs from Enoch to 4 Kingdoms; the evening begins with Supplements, as context for the '
+               'prophets, and runs on to Maccabees.')},
+    'rooster-geschiedenis-profeten': {
+        'nl': ('Leesrooster geschiedenis en profeten (testversie)', '’s Ochtends de geschiedenis, van Genesis tot en met Makkabeeën; ’s avonds de profeten en de '
+               'wijsheid, met de Aanvullingen als context. Beide in tijdsvolgorde.'),
+        'en': ('Reading plan: history and prophets (test version)', 'History in the morning, from Genesis to Maccabees; the prophets and wisdom in the evening, with '
+               'Supplements as context. Both in chronological order.')},
+}
 
 def lees(path, lemmas=None):
     """bronnen/grieks|engels/<deel>/<slug>.txt -> (titel, {hoofdstuk: [(vers, tekst, lemma's, nieuwe alinea)]})
@@ -500,8 +512,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     plandata = jaarplan_json(lz_dir, boeken, nl, root_dir=os.path.dirname(lz_dir))
     if JAARPLAN_AAN:
         leesplan(out_dir, site, plandata, boeken, nl, root)
-        # testversie met alle boekenleggers in tijdsvolgorde (Marco 29 dec.)
-        leesplan(out_dir, site, jaarplan_json(lz_dir, boeken, nl, root_dir=os.path.dirname(lz_dir), test=CHRONO), boeken, nl, root, test=CHRONO)
+        for test in TESTVERSIES:
+            leesplan(out_dir, site, jaarplan_json(lz_dir, boeken, nl, root_dir=os.path.dirname(lz_dir), test=test), boeken, nl, root, test=test)
     seq = [(b, c) for b in boeken for c in b[4]]
     href = lambda b, c: f'{b[2]}-{c}.html'
     label = lambda b, c: b[1] if len(b[4]) == 1 else f'{b[1]} {c}'
@@ -672,7 +684,7 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir, test=None):
     import jaarplan
     import cantica
     import brenton_psalmen
-    dagen = jaarplan.plan(chronologisch=bool(test))
+    dagen = jaarplan.plan(test)
     boek = {b[2]: [b[1], b[6], len(b[4])] for b in boeken}
     plaats_oud = {o[0]: o[8] for o in brenton_psalmen.ODEN}
     bestaat = lambda rel: os.path.exists(os.path.join(root_dir, rel))
@@ -723,13 +735,13 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir, test=None):
 
 PLAN_T = {
     'nl': dict(titel='Bijbel in een jaar', dag='dag', delen=('Ochtend', 'Avond'), slugs=('ochtend', 'avond'), bestand='dag',
-               chrono='Chronologisch leesrooster (testversie)', rooster='Rooster', psalmen='Psalmen', odes='Odes', psodes='Psalmen en odes', ot='Oude Testament',
+               rooster='Rooster', psalmen='Psalmen', odes='Odes', psodes='Psalmen en odes', ot='Oude Testament',
                nt='Nieuwe Testament', ode='Ode', terug='Bijbel', engels='Engels', grieks='met Grieks eronder',
                zonder='zonder Grieks', eenvoudig='Eenvoudige weergave', gewoon='Gewone weergave', e_bestand='eenvoudig',
                maanden='januari februari maart april mei juni juli augustus september oktober november december'.split(),
                hint='Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.'),
     'en': dict(titel='Bible in a year', dag='day', delen=('Morning', 'Evening'), slugs=('morning', 'evening'), bestand='day',
-               chrono='Chronological reading plan (test version)', rooster='Plan', psalmen='Psalms', odes='Odes', psodes='Psalms and odes', ot='Old Testament',
+               rooster='Plan', psalmen='Psalms', odes='Odes', psodes='Psalms and odes', ot='Old Testament',
                nt='New Testament', ode='Ode', terug='Bible', engels='English', grieks='with Greek below',
                zonder='without Greek', eenvoudig='Simple view', gewoon='Normal view', e_bestand='simple',
                maanden='January February March April May June July August September October November December'.split(),
@@ -764,7 +776,7 @@ def leesplan(out_dir, site, data, boeken, nl, root, test=None):
     import zingmee
     T = PLAN_T[site]
     if test:
-        T = {**T, 'titel': T['chrono'], 'terug': T['rooster']}
+        T = {**T, 'titel': TESTVERSIES[test][site][0], 'terug': T['rooster']}
     d_out = os.path.join(out_dir, test or 'plan')
     os.makedirs(d_out, exist_ok=True)
     docs = os.path.normpath(os.path.join(out_dir, root))
@@ -973,17 +985,18 @@ def chrono_index(site, data, T, adres, base, proot, test, kopjes, ander):
 
     def lijst(d, k):
         r = reeks(d, k)
-        dubbel = {s for s, *_ in r if s == '1-koningen'}       # in twee stukken gelezen (vóór en na de boeken van Salomo)
+        namen_ = [s for s, *_ in r]
+        dubbel = {s for s in namen_ if k == 'o' and namen_.count(s) > 1}       # in twee stukken gelezen (vóór en na de boeken van Salomo)
         return '<ol>' + ''.join(
             f'<li><a href="{adres(a, d)}">{esc(boek(s))}{f" {h0}–{h1}" if s in dubbel else ""}</a> <small>{datum(a)}{"" if a == b else " – " + datum(b)}</small></li>'
             for s, a, b, h0, h1 in r) + '</ol>'
     if nlsite:
-        uitleg = ('Alle boekenleggers lopen hier in tijdsvolgorde. De ochtend loopt van Enoch tot en met 4 Koninkrijken; de avond begint met de Aanvullingen, als context bij de profeten, en loopt door tot en met Makkabeeën. Dit is een testversie: het gewone leesrooster op de site is niet veranderd. '
+        uitleg = (TESTVERSIES[test][site][1] + ' Dit is een testversie: het gewone leesrooster op de site is niet veranderd. '
                   'De gezangen en het tempo zijn gelijk aan het gewone rooster.')
         namen = [('Ochtend, Oude Testament', 'o', 0), ('Avond, Oude Testament', 'o', 1), ('Ochtend, Nieuwe Testament', 'n', 0), ('Avond, Nieuwe Testament', 'n', 1)]
         k1, k2, gewoon = 'De vier boekenleggers', 'Het hele jaar', 'Het gewone rooster'
     else:
-        uitleg = ('All bookmarks run in chronological order here. The morning runs from Enoch to 4 Kingdoms; the evening begins with Supplements, as context for the prophets, and runs on to Maccabees. This is a test version: the regular reading plan on the site has not changed. '
+        uitleg = (TESTVERSIES[test][site][1] + ' This is a test version: the regular reading plan on the site has not changed. '
                   'The songs and the pace are the same as in the regular plan.')
         namen = [('Morning, Old Testament', 'o', 0), ('Evening, Old Testament', 'o', 1), ('Morning, New Testament', 'n', 0), ('Evening, New Testament', 'n', 1)]
         k1, k2, gewoon = 'The four bookmarks', 'The whole year', 'The regular plan'
@@ -998,7 +1011,8 @@ def chrono_index(site, data, T, adres, base, proot, test, kopjes, ander):
            '.ch-j td,.ch-j th{border-top:1px solid var(--line);padding:.35em .5em;text-align:left;vertical-align:top}.ch-j td{width:47%}</style>')
     body = (f'<nav class="pnav"><a class="home" href="../index.html">{PLAN_T[site]["terug"]}</a></nav><h1 class="ch">{T["titel"]}</h1>'
             f'<p class="uitleg">{uitleg}</p>{css}'
-            f'<div id="vandaag"></div><script src="{base}vandaag.js" data-root="{proot}" data-site="{site}" data-plan="{test}"></script>'
+            + '<p class="uitleg">' + ' · '.join(f'<b>{t[site][0]}</b>' if v == test else f'<a href="../{v}/index.html">{t[site][0]}</a>' for v, t in TESTVERSIES.items()) + '</p>'
+            + f'<div id="vandaag"></div><script src="{base}vandaag.js" data-root="{proot}" data-site="{site}" data-plan="{test}"></script>'
             f'<h2>{k1}</h2><div class="ch-bl">' + ''.join(f'<section><h3>{t}</h3>{lijst(d, k)}</section>' for t, k, d in namen) + '</div>'
             f'<h2>{k2}</h2><div class="ch-j">' + ''.join(
                 f'<details><summary>{T["maanden"][m]}</summary><table><thead><tr><th></th><th>{T["delen"][0]}</th><th>{T["delen"][1]}</th></tr></thead>'

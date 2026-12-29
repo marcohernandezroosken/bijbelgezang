@@ -4,8 +4,8 @@ Prayer (1662), met elke dag een ochtend en een avond.
   - vier leesreeksen naast elkaar ('boekenleggers'), elk in Marco's volgorde, hele hoofdstukken, verdeeld op Griekse woorden:
       ochtend OT = Enoch, Wet en Profeten (OCHTEND_OT)        avond OT = Job, geschiedenis en wijsheid (de rest van OT)
       ochtend NT = evangeliën en Handelingen (EVANGELIE)      avond NT = de brieven
-    Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, Hooglied en
-    Klaagliederen, die worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
+    Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, Hooglied,
+    Klaagliederen en het Gebed van Manasses, die worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
   - zingen: de psalmen en de OT-odes vormen een cyclus van 39 dagen (ZANGCYCLUS): gelijkmatige porties in de telling van de
     Septuaginta, met de odes in tijdsvolgorde na elk van de vijf psalmboeken (Psalm 40, 71, 88, 105, 151). De cyclus begint elk
     jaar op 1 januari opnieuw. Daarnaast elke ochtend en elke avond één NT-ode (cantica.CYCLUS), en de psalm van de week.
@@ -20,15 +20,15 @@ import cantica
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GR = os.path.join(ROOT, "bronnen", "grieks")
 
-# Hooglied en Klaagliederen staan er niet in: die worden al helemaal gezongen (Marco 29 dec., 15:33)
+# Hooglied en Klaagliederen staan er niet in: die worden al helemaal gezongen (Marco 29 dec., 15:33); het Gebed van Manasses ook niet (Marco 29 dec., 22:26)
 # Marco's rangorde (16 dec.), met de aanpassingen uit het voorstel (3 Koninkrijken 1-11 vóór Salomons geschriften,
-# na de ballingschap 1 Esdras - Haggai - Zacharia - Esther - 2 Esdras - Maleachi, 3 Makkabeeën en Gebed van Manasse erbij)
+# na de ballingschap 1 Esdras - Haggai - Zacharia - Esther - 2 Esdras - Maleachi, 3 Makkabeeën erbij)
 OT = [("enoch",), ("genesis",), ("exodus",), ("leviticus",), ("numeri",), ("deuteronomium",), ("job",),
       ("jozua",), ("richteren",), ("ruth",), ("1-samuel",), ("2-samuel",), ("psalmen",), ("1-koningen", 1, 11),
       ("spreuken",), ("prediker",), ("wijsheid",), ("1-koningen", 12, 99), ("2-koningen",),
       ("obadja",), ("joel",), ("jona",), ("amos",), ("hosea",), ("micha",), ("tobit",), ("jesaja",), ("nahum",),
       ("sefanja",), ("habakuk",), ("judit",), ("jeremia",), ("baruch",), ("brief-van-jeremia",),
-      ("ezechiel",), ("susanna",), ("daniel",), ("bel",), ("1-kronieken",), ("2-kronieken",), ("gebed-van-manasse",),
+      ("ezechiel",), ("susanna",), ("daniel",), ("bel",), ("1-kronieken",), ("2-kronieken",),
       ("1-esdras",), ("haggai",), ("zacharia",), ("esther",), ("2-esdras",), ("maleachi",), ("3-makkabeeen",),
       ("sirach",), ("1-makkabeeen",), ("2-makkabeeen",)]
 NT = ["jakobus", "galaten", "matteus", "1-tessalonicenzen", "2-tessalonicenzen", "marcus", "1-korintiers",
@@ -42,14 +42,27 @@ OCHTEND_OT = {"enoch", "genesis", "exodus", "leviticus", "numeri", "deuteronomiu
               "ezechiel", "susanna", "daniel", "bel", "haggai", "zacharia", "maleachi"}
 EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 
-# Testversie 'chronologisch' (Marco 29 dec. 2026, 21:43 en 22:11): beide OT-boekenleggers in tijdsvolgorde. 's Ochtends Enoch t/m 4 Koninkrijken,
-# 's avonds eerst de Aanvullingen (dezelfde tijd als Koninkrijken, een half jaar eerder gelezen, als context), dan de profeten (vanaf Abdias) t/m Makkabeeën.
-# 's Ochtends in het NT de evangeliën vóór Handelingen (volgorde van de gebeurtenissen); de brieven en Openbaring zoals in NT.
-CHRONO_AVOND = ["1-kronieken", "2-kronieken", "gebed-van-manasse"]       # begin van de avond; daarna alles na 4 Koninkrijken
-# Marco 22:15: 1 en 2 Esdras naast elkaar, vóór de profeten uit die tijd (Aggeüs, Zacharias, Malachias);
-# 22:25: Judith speelt na de terugkeer en de herbouw van de tempel (Judith 4:3), dus na Zacharias
-CHRONO_ESDRAS = ["1-esdras", "2-esdras", "haggai", "zacharia", "judit", "esther", "maleachi"]
+# Testversies van het rooster (Marco 29 dec. 2026 vanaf 21:43; nog geen besluit): per map de boeken van de ochtend en van de avond in het OT,
+# elk in tijdsvolgorde. In het NT 's ochtends de evangeliën vóór Handelingen (CHRONO_NT); de brieven en Openbaring zoals in NT.
 CHRONO_NT = ["matteus", "marcus", "lucas", "johannes", "handelingen"]
+_WET = ["genesis", "exodus", "leviticus", "numeri", "deuteronomium"]
+_SALOMO = ["spreuken", "prediker", "wijsheid"]
+_PROFETEN = ["jesaja", "nahum", "sefanja", "habakuk", "jeremia", "baruch", "brief-van-jeremia", "ezechiel", "susanna", "daniel", "bel"]
+TESTROOSTERS = {
+    # één tijdsvolgorde over twee boekenleggers: Enoch t/m 4 Koninkrijken | Aanvullingen, profeten t/m Makkabeeën. Marco: Aanvullingen vóór de profeten
+    # als context, ver van Koninkrijken (22:11); 1 en 2 Esdras naast elkaar vóór de profeten uit die tijd (22:15); Judith na de herbouw van de tempel (22:25)
+    "rooster-chronologisch": (
+        ["enoch", *_WET, "job", "jozua", "richteren", "ruth", "1-samuel", "2-samuel", ("1-koningen", 1, 11), *_SALOMO, ("1-koningen", 12, 99), "2-koningen"],
+        ["1-kronieken", "2-kronieken", "obadja", "joel", "jona", "amos", "hosea", "micha", "tobit", *_PROFETEN,
+         "1-esdras", "2-esdras", "haggai", "zacharia", "judit", "esther", "maleachi", "3-makkabeeen", "sirach", "1-makkabeeen", "2-makkabeeen"]),
+    # Marco 22:26: ochtend = geschiedenis, avond = profeten en wijsheid, elk chronologisch. De Aanvullingen 's avonds als context bij de profeten (keuze Claude:
+    # niet direct na Koninkrijken, en de avond is anders maar een derde), met Salomo's boeken na 2 Aanvullingen 9
+    "rooster-geschiedenis-profeten": (
+        [*_WET, "jozua", "richteren", "ruth", "1-samuel", "2-samuel", "1-koningen", "2-koningen", "tobit", "1-esdras", "2-esdras", "judit", "esther",
+         "3-makkabeeen", "1-makkabeeen", "2-makkabeeen"],
+        ["enoch", "job", "1-kronieken", ("2-kronieken", 1, 9), *_SALOMO, ("2-kronieken", 10, 99),
+         "obadja", "joel", "jona", "amos", "hosea", "micha", *_PROFETEN, "haggai", "zacharia", "maleachi", "sirach"])
+}
 
 # psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Tot en met de datum in EERST is het die psalm,
 # daarna Psalm 1 (tot en met zondag 10 januari 2027); na de laatste begint de lijst opnieuw. De browser rekent de week uit
@@ -185,23 +198,19 @@ def nt_lezingen(evangelie=None):
     return ochtend, avond
 
 
-def plan(chronologisch=False):
+def plan(test=None):
     """-> 365 dagen: [ochtend, avond], elk {'z': psalmen/OT-odes, 'o': [[slug, h], ...], 'n': [[slug, h], ...], 'c': NT-ode}
     met z = [('ps', psalm, van, tot) of ('cant', slug), ...] (van/tot None = de hele psalm)."""
     controleer_cyclus()
     ot = [c for spec in OT if spec[0] != "psalmen" for c in hoofdstukken(spec, "lxx")]
-    if chronologisch:
-        k = max(i for i, c in enumerate(ot) if c[0] == "2-koningen") + 1
-        begin = [c for c in ot if c[0] in CHRONO_AVOND]
-        rest = [c for c in ot[k:] if c[0] not in CHRONO_AVOND]
-        blok = sorted((c for c in rest if c[0] in CHRONO_ESDRAS), key=lambda c: CHRONO_ESDRAS.index(c[0]))
-        rest = [c for c in rest if c[0] not in CHRONO_ESDRAS]
-        e = next(i for i, c in enumerate(rest) if c[0] == "3-makkabeeen")
-        rest[e:e] = blok
-        o = [verdeel(ot[:k], DAGEN), verdeel(begin + rest, DAGEN)]
+    if test:                            # een testrooster (sleutel van TESTROOSTERS)
+        delen = [[c for b in boeken for c in hoofdstukken(b if isinstance(b, tuple) else (b,), "lxx")] for boeken in TESTROOSTERS[test]]
+        if sorted(delen[0] + delen[1]) != sorted(ot):
+            raise SystemExit(f"tools/jaarplan.py: testrooster {test} bevat niet precies dezelfde hoofdstukken als het gewone rooster")
+        o = [verdeel(d, DAGEN) for d in delen]
     else:
         o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]
-    n = nt_lezingen(CHRONO_NT if chronologisch else None)
+    n = nt_lezingen(CHRONO_NT if test else None)
     m = len(cantica.CYCLUS)
     uit = []
     for i in range(DAGEN):
