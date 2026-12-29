@@ -1,4 +1,4 @@
-# controle: f711c0b7ddc52c24
+# controle: 39431665beef19a5
 # GEGENEREERD uit tekst/psalmen/psalm024.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm024.md, niet dit bestand
 label:         Psalm
 chapter:       24 (25)
@@ -12,11 +12,11 @@ transpose:     G
 1. Tot U, o Heer, hef Ik Mijn ziel op, Mijn |God.
 
 2. Op U heb Ik Mijn ver|trou|wen |ge=steld;
-   laat Mij niet beschaamd |wor|den,
+   laat Mij niet be|schaamd |wor=den,
    noch Mijn vijanden spottend om |Mij |la|chen.
 
 3. Want allen die op U wachten †
-   zullen ook beslist niet beschaamd |wor|den;
+   zullen ook beslist niet be|schaamd |wor=den;
    laat hen allen beschaamd worden, die wetteloosheid bedrijven |zon|der |oor=zaak.
 
 4. O Heer, maak Mij Uw wegen be|kend,
@@ -46,8 +46,8 @@ transpose:     G
    maak toch verzoening voor Mijn |zon|de,
    want |die |is |groot.
 
-12. Wie is de Man die de Heer vreest?
-   Hij zal Hem een wet |stel|len
+12. Wie is de Man die de |Heer |vreest?
+   Hij zal Hem een wet stellen †
    voor de weg die Hij ge|ko|zen |heeft.
 
 13. Zijn Ziel zal overnachten in het |goe|de,
