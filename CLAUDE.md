@@ -382,7 +382,8 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   NT-lezing, NT-ode. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
   - Vier boekenleggers: ochtend OT = Enoch, Wet, Profeten; avond OT = Job, geschiedenis, wijsheid (OT 1x, zonder 4 Makk en zonder psalmen);
     ochtend NT = evangeliën en Handelingen, avond NT = brieven (elk 3x); Openbaring 18–31 december.
-  - Zingen: `ZANGCYCLUS` = 39 dagen (78 porties: de dagporties van het BCP in LXX-telling, met de 34 OT-odes chronologisch na psalm 40, 71,
+  - Zingen: `ZANGCYCLUS` = 39 dagen (78 porties, sinds 29 dec. (keuze Marco) gelijkmatig verdeeld op woorden van de zangtekst in plaats van de BCP-dagporties;
+    Psalm 77 en 118 gesplitst, `GESPLITST`; LXX-telling, met de 34 OT-odes chronologisch na psalm 40, 71,
     88, 105 en 151), begint elk jaar op 1 januari opnieuw. Twee NT-odes per dag in de volgorde van `CYCLUS` in tools/cantica.py.
   - Psalm van de week: `WEEKPSALMEN`, elke maandag de volgende; t/m maandag 4 jan. 2027 Psalm 24 (`EERST`), daarna Psalm 1; alleen op het kaartje, niet op de
     leespagina's (Marco 29 dec.).
@@ -392,9 +393,13 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   `tools/zingmee.py` maakt docs/lezer/zing.css, zing.js en zing-en.js uit SING_CSS/SING_JS/INSTR_JS in psalmpoint.py (één bron; de bouw stopt als een
   vervangen stukje daar verandert) en haalt de tekst uit de meezing-pagina zelf (bij Psalm 118 alleen de verzen van die dag). Elk gezang een eigen
   kader `.zing`; één speelt tegelijk, Autoplay gaat door naar het volgende gezang op de pagina, instellingen gelden voor alle. Geen notenbalk bovenaan.
-  Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen:
+  **Doxologie** op de leespagina's (Marco 29 dec., 15:01) alleen na het laatste gezang van het psalmendeel en na de NT-ode (vierde waarde in `data-zang`); de
+  losse psalm- en odepagina's houden hem. **Parallel** (Marco 29 dec.): de taalbalk staat bovenaan de leespagina en geldt ook voor de gezangen: `zangPar` in lezer.js zet
+  onder elk gezongen vers de parallelle tekst (`.zpar`) uit de hoofdstukpagina, met docs/lezer/zang-plaatsen.json (bijbelplaats per element, `bijbelplaatsen` in
+  tools/zangtekst.py). Lettertype van de gezangen hier hoogstens 17px (Marco 29 dec.: kleiner op laptop), op de meezing-pagina's ongewijzigd.
+  Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen en gezangen:
   kale tekst zonder versnummers (gezangen via `tools/zangtekst.py`), alles in de pagina zelf, voor een voorleesapp zoals ElevenReader. `dag-<n>.html` stuurt door (vanaf 15 uur
-  naar de avond). Zonder Nederlandse zangpagina (en bij de delen van psalm 118) staat er Engels, met label.
+  naar de avond). Zonder Nederlandse zangpagina (en bij de delen van psalm 118 na vers 24) staat er Engels, met label.
 - **Kaartje Vandaag** (`tools/vandaag.js` -> docs/lezer/vandaag.js, `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's
   van Psalmboek en Bijbel, NL en EN: Psalm van de week, Ochtend, Avond, elk dagdeel met een knop naar zijn leespagina; opeenvolgende
   hoofdstukken op één rij; knoppen ‹ Gisteren / Morgen ›. Uit te zetten met `JAARPLAN_AAN` in lezer.py.

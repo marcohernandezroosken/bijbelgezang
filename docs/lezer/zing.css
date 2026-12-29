@@ -1,6 +1,6 @@
 /* gemaakt door tools/zingmee.py uit psalmpoint.py: niet bewerken */
 html:not([data-theme=dark]){--note:#49494b;--note-rgb:73,73,75}
-.zing{max-width:44em;margin:0 auto;text-align:left;line-height:normal;font-size:clamp(15px,1.5vw + 9.5px,21px)}
+.zing{max-width:44em;margin:0 auto;text-align:left;line-height:normal;font-size:clamp(15px,1.5vw + 9.5px,17px)}
 .zing .psalmtitle{text-align:center;font-style:italic;color:var(--accent);font-size:1.1em;margin:0 0 .5em}
 .zing .tone{text-align:center;color:var(--accent);font-size:.95em;letter-spacing:.08em;margin:.4em 0 .2em}
 .zing .trsel{font-size:.8em;color:var(--note);letter-spacing:.03em}

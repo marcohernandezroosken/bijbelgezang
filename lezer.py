@@ -228,6 +228,9 @@ CSS = """
 .par.two .vn{position:absolute;left:0;top:.45em;font-size:.62em}
 .par.two .pb{height:.6em}
 .par .c[hidden]{display:none!important}
+/* de parallelle tekst onder een gezongen vers (Marco 29 dec.) */
+.zpar{font-size:.98em;line-height:1.55;color:var(--mute);margin:.1em 0 1.1em;padding-left:.9em;border-left:2px solid var(--line)}
+.zpar[hidden]{display:none}.zpar .vn{font-size:.62em;margin-right:.4em}.zpar .vr:only-child .vn{display:none}.zpar .c{display:inline}
 .par .fn{color:var(--accent);cursor:pointer;font-size:.7em;padding:0 .15em}
 .par .fnt{font-size:.85em;color:var(--mute);font-style:italic}
 /* vertaalnoot (Marco 27 dec.): rustig grijs rondje achter het vers, opent de verdediging van een vertaalkeuze */
@@ -731,6 +734,16 @@ PLAN_T = {
 }
 
 
+def zangstukken(k):
+    """De bijbelgedeelten van een gezang uit het jaarplan: [(slug, hoofdstuk, van, tot), ...]"""
+    import cantica
+    if m := re.match(r'ps(\d+)', k):
+        return [('psalmen', int(m.group(1)), 0, 999)]
+    eigen = {'zaligsprekingen': ('matteus', 5, 3, 12), 'ode-mariam': ('lucas', 1, 46, 55), 'ode-zacharias': ('lucas', 1, 67, 79),
+             'ode-sumeon': ('lucas', 2, 29, 32), 'ode-filippenzen': ('filippenzen', 2, 6, 11), 'ode-kolossenzen': ('kolossenzen', 1, 15, 20)}
+    return [eigen[k]] if k in eigen else [x[1:] for x in next(c for c in cantica.ALLE if c[0] == k)[3]]
+
+
 def leesplan(out_dir, site, data, boeken, nl, root):
     """Bijbel in een jaar: per dag een leespagina voor de ochtend en een voor de avond, met alles achter elkaar, ook de tekst die
     gezongen wordt (Marco 29 dec.). Volgorde: psalmen of OT-odes, OT-lezing, NT-lezing, NT-ode; de psalm
@@ -817,13 +830,34 @@ def leesplan(out_dir, site, data, boeken, nl, root):
 
     # de gezongen teksten voor de eenvoudige weergave, uit de meezing-pagina's
     nodig = {k for dag in data['dagen'] for x in dag for k in (*x['z'], x['c'])}
-    zkaal = {}
+    zkaal = {}                           # (gezang, met doxologie, met Grieks) -> html
+    grv = {}
+
+    def grieks_onder(ref):               # 'psalmen-3:4' of 'psalmen-50:1-2'
+        plek, v = ref.rsplit(':', 1)
+        if plek not in grv:
+            slug, c = plek.rsplit('-', 1)
+            grv[plek] = {x[0]: x[1] for x in info[slug][5].get(c, [])}
+        van, _, tot = v.partition('-')
+        return '\n'.join(f'<p lang="grc" class="gr">{esc(grv[plek][str(i)])}</p>' for i in range(int(van), int(tot or van) + 1) if str(i) in grv[plek])
     zfile = lambda k: k.replace(':', '-')
     deel = lambda k: list(map(int, re.fullmatch(r'ps\d+:(\d+)-(\d+)', k).groups())) if ':' in k else []
+    plaatsen = {}
     for k in sorted(nodig):
         naam_, pad, eng = data['zang'][k]['nl' if nlsite else 'en']
-        zkaal[k] = (f'<h3>{esc(re.sub(r" [(].*[)]$", "", naam_))}' + (f' <small>({T["engels"]})</small>' if eng else '') + '</h3>\n'
-                    + zangtekst.als_kaal(zangtekst.lees(os.path.join(docs, pad), *deel(k)), 'en' if eng or not nlsite else 'nl'))
+        refs = zangtekst.bijbelplaatsen(os.path.join(docs, pad), zangstukken(k))
+        plaatsen[pad] = [r or 0 for r in refs]
+        alles = zangtekst.lees(os.path.join(docs, pad), *(deel(k) or (None, None)), refs)
+        zonder = alles[:-1] if zangtekst.is_doxologie(alles[-1]) else alles
+        kop_ = (f'<h3>{esc(re.sub(r" [(].*[)]$", "", naam_))}' + (f' <small>({T["engels"]})</small>' if eng else '') + '</h3>\n')
+        for dox in (False, True):
+            for gr in (False, True):
+                zkaal[k, dox, gr] = kop_ + zangtekst.als_kaal(alles if dox else zonder, 'en' if eng or not nlsite else 'nl', grieks_onder if gr else None)
+    # de bijbelplaatsen van de gezongen verzen (parallelle tekst in lezer.js), voor beide sites in één bestand
+    pf = os.path.join(docs, 'lezer', 'zang-plaatsen.json')
+    if not nlsite:
+        plaatsen = {**json.load(open(pf, encoding='utf-8')), **plaatsen}
+    schrijf('zang-plaatsen.json', json.dumps(plaatsen, separators=(',', ':')), os.path.dirname(pf))
     # het meezingen in de gewone weergave: tools/zingmee.py
     if nlsite:
         schrijf('zing.css', zingmee.css(os.path.join(docs, 'psalmen', 'psalm3.html')), out_dir)
@@ -864,9 +898,9 @@ def leesplan(out_dir, site, data, boeken, nl, root):
                    f'<nav><a href="{adres(i)}">{T["gewoon"]}</a><a href="{adres(i - 1, e + g)}">‹ {buur(i - 1)}</a>'
                    f'<a href="{adres(i + 1, e + g)}">{buur(i + 1)} ›</a><a href="{adres(i, e + ("" if grieks else "-gr"))}">'
                    f'{T["zonder"] if grieks else T["grieks"]}</a></nav>\n<main>\n<h1>{titel}</h1>\n'
-                   f'<h2>{zkop}</h2>\n' + '\n'.join(zkaal[k] for k in x['z'])
+                   f'<h2>{zkop}</h2>\n' + '\n'.join(zkaal[k, j == len(x['z']) - 1, grieks] for j, k in enumerate(x['z']))
                    + f'\n<h2>{T["ot"]}</h2>\n{lees_(x["o"])}\n<h2>{T["nt"]}</h2>\n{lees_(x["n"])}\n'
-                   + f'<h2>{T["ode"]}</h2>\n{zkaal[x["c"]]}\n</main>\n</body>\n</html>\n')
+                   + f'<h2>{T["ode"]}</h2>\n{zkaal[x["c"], True, grieks]}\n</main>\n</body>\n</html>\n')
             schrijf(adres(i, e + g), doc)
         # de gewone weergave
         js = lambda v: esc(json.dumps(v, ensure_ascii=False))
@@ -881,18 +915,18 @@ def leesplan(out_dir, site, data, boeken, nl, root):
         wissel = ''.join(f'<a href="{adres(i - d + j)}"' + (' class="on" aria-current="page"' if j == d else '') + f'>{T["delen"][j]}</a>' for j in (0, 1))
         def zang(ks, suf=''):
             uit = ''
-            for k in ks:
+            for j, k in enumerate(ks):      # de doxologie alleen na het laatste gezang (Marco 29 dec., 15:01)
                 naam_, pad, eng = data['zang'][k][site]
                 label = f' <small class="pl-en">{T["engels"]}</small>' if eng else ''
-                uit += (f'<section class="pldeel plz" id="{zfile(k)}{suf}" data-zang="{js([proot + pad, *deel(k)])}">'
+                uit += (f'<section class="pldeel plz" id="{zfile(k)}{suf}" data-zang="{js([proot + pad, *(deel(k) or (0, 0)), int(j == len(ks) - 1)])}">'
                         f'<h3><a href="{esc(proot + pad)}">{esc(kort(k))}</a>{label}</h3></section>')
             return uit
         body = (nav() + f'<h1 class="ch">{titel}</h1><p class="pl-dag">{T["titel"]}, {T["dag"]} {n}</p>'
                 f'<p class="pl-wissel">{wissel}</p>'
                 + '<nav class="pl-inh">' + ''.join(f'<a href="#{id_}">{esc(t)}</a>' for id_, t in inhoud) + '</nav>'
                 + f'<p class="pl-eenv"><a class="lzbtn" href="{adres(i, e)}">{T["eenvoudig"]}</a> <span>{T["hint"]}</span></p>'
-                + kop('gezang', zkop) + zang(x['z'])
-                + kop('ot', T['ot']) + BAR + f'<div class="plandag" data-chs="{js(ot)}"></div>'
+                + BAR + kop('gezang', zkop) + zang(x['z'])
+                + kop('ot', T['ot']) + f'<div class="plandag" data-chs="{js(ot)}"></div>'
                 + kop('nt', T['nt']) + f'<div class="plandag" data-chs="{js(nt)}"></div>'
                 + kop('ode', T['ode']) + zang([x['c']], '-nt') + zscript
                 + nav('bottom'))

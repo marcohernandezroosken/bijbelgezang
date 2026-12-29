@@ -6,7 +6,7 @@ Prayer (1662), met elke dag een ochtend en een avond.
       ochtend NT = evangeliën en Handelingen (EVANGELIE)      avond NT = de brieven
     Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, die
     worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
-  - zingen: de psalmen en de OT-odes vormen een cyclus van 39 dagen (ZANGCYCLUS): de dagporties van het BCP in de telling van de
+  - zingen: de psalmen en de OT-odes vormen een cyclus van 39 dagen (ZANGCYCLUS): gelijkmatige porties in de telling van de
     Septuaginta, met de odes in tijdsvolgorde na elk van de vijf psalmboeken (Psalm 40, 71, 88, 105, 151). De cyclus begint elk
     jaar op 1 januari opnieuw. Daarnaast elke ochtend en elke avond één NT-ode (cantica.CYCLUS), en de psalm van de week.
 Dag 1 = 1 januari; in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag (in vandaag.js).
@@ -49,48 +49,50 @@ EERST = (24, "2027-01-04")        # Marco 26 dec.: tot en met deze datum Psalm 2
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 
 # Psalmen en OT-odes: 39 dagen, per dag (ochtend, avond) (Marco 29 dec. 2026). Getal = psalm (van-tot, of psalm:vers-vers), woord = ode
-# (cant-<woord>). Alleen Psalm 40-42 is ten opzichte van het BCP gesplitst: het eerste psalmboek eindigt na Psalm 40.
+# (cant-<woord>). Sinds 29 dec. (keuze Marco) niet meer de dagporties van het BCP, maar gelijkmatig verdeeld op het aantal woorden van
+# de zangtekst (541-1026 per portie; was 404-1302), in dezelfde volgorde; daarvoor zijn Psalm 77 (na vers 39) en 118 (per acht) gesplitst.
 ZANGCYCLUS = [
     ("1-5", "6-8"),
-    ("9-10", "11-13"),
+    ("9", "10-13"),
     ("14-16", "17"),
     ("18-20", "21-22"),
     ("23-25", "26-28"),
     ("29-30", "31-33"),
     ("34-35", "36"),
-    ("37-39", "40 mouses-zee"),
-    ("mouses-1", "mouses-2 anna david"),
-    ("41-42", "43-45"),
-    ("46-48", "49-51"),
-    ("52-54", "55-57"),
-    ("58-60", "61-63"),
-    ("64-66", "67"),
-    ("68-69", "70-71"),
-    ("hooglied-1 hooglied-2", "hooglied-3 hooglied-4"),
-    ("hooglied-5", "hooglied-6 wijsheid"),
-    ("72-73", "74-76"),
-    ("77", "78-80"),
-    ("81-84", "85-87"),
-    ("88", "ionas tobit-1 tobit-2"),
-    ("wijngaard esaias-12 esaias-26a esaias-26b", "89-91"),
-    ("92-93", "94-96"),
+    ("37-38", "39-40"),
+    ("mouses-zee mouses-1", "mouses-2"),
+    ("anna david 41", "42-43"),
+    ("44-46", "47-48"),
+    ("49-50", "51-54"),
+    ("55-57", "58-60"),
+    ("61-63", "64-66"),
+    ("67", "68-69"),
+    ("70-71", "hooglied-1 hooglied-2"),
+    ("hooglied-3 hooglied-4", "hooglied-5"),
+    ("hooglied-6 wijsheid", "72-73"),
+    ("74-76", "77:1-39"),
+    ("77:40-72 78", "79-81"),
+    ("82-84", "85-87"),
+    ("88", "ionas tobit-1 tobit-2 wijngaard"),
+    ("esaias-12 esaias-26a esaias-26b", "89-90"),
+    ("91-93", "94-96"),
     ("97-100", "101-102"),
     ("103", "104"),
     ("105", "ezekias esaias-42 manasses"),
     ("ambakoum", "ioudith ieremias-14"),
     ("106", "107-108"),
-    ("109-112", "113"),
-    ("114-117", "118:1-32"),
-    ("118:33-72", "118:73-104"),
-    ("118:105-144", "118:145-176"),
-    ("119-124", "125-130"),
+    ("109-112", "113-116"),
+    ("117 118:1-16", "118:17-64"),
+    ("118:65-112", "118:113-168"),
+    ("118:169-176 119-123", "124-130"),
     ("131-134", "135-137"),
-    ("138-140", "141-142"),
-    ("143-145", "146-151"),
+    ("138-140", "141-143"),
+    ("144-146", "147-151"),
     ("klaagliederen-1", "klaagliederen-2"),
     ("klaagliederen-3", "klaagliederen-4 klaagliederen-5"),
     ("azarias gezegend", "drie-jongemannen sirach"),
 ]
+GESPLITST = {77: 72, 118: 176}       # psalm: aantal verzen
 
 
 def woorden(deel, slug):
@@ -144,9 +146,9 @@ def controleer_cyclus():
     """Elke psalm en elke OT-ode precies één keer in de zangcyclus."""
     alles = [x for dag in ZANGCYCLUS for deel in dag for x in zangdeel(deel)]
     ps = [x[1] for x in alles if x[0] == "ps" and x[2] is None]
-    v118 = [v for x in alles if x[0] == "ps" and x[2] for v in range(x[2], x[3] + 1)]
+    deel = {p: [v for x in alles if x[:2] == ("ps", p) and x[2] for v in range(x[2], x[3] + 1)] for p in GESPLITST}
     odes = [x[1] for x in alles if x[0] == "cant"]
-    if (ps != [p for p in range(1, 152) if p != 118] or v118 != list(range(1, 177))
+    if (ps != [p for p in range(1, 152) if p not in GESPLITST] or any(deel[p] != list(range(1, n + 1)) for p, n in GESPLITST.items())
             or sorted(odes) != sorted(c[0] for c in cantica.OT)):
         raise SystemExit("tools/jaarplan.py: ZANGCYCLUS bevat niet elke psalm en elke OT-ode (cantica.OT) precies één keer")
 

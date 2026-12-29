@@ -58,7 +58,7 @@ def css(pagina):
         raise SystemExit("tools/zingmee.py: de opmaak van de meezing-pagina (LIJN_CSS) is veranderd")
     return ("/* gemaakt door tools/zingmee.py uit psalmpoint.py: niet bewerken */\n"
             "html:not([data-theme=dark]){--note:#49494b;--note-rgb:73,73,75}\n"
-            ".zing{max-width:44em;margin:0 auto;text-align:left;line-height:normal;font-size:clamp(15px,1.5vw + 9.5px,21px)}\n"
+            ".zing{max-width:44em;margin:0 auto;text-align:left;line-height:normal;font-size:clamp(15px,1.5vw + 9.5px,17px)}\n"
             + _css(s) + "\n.zing.simpel .acc{font-weight:inherit}\n.zing .psalmtitle.intext{margin:.4em 0 .9em}\n"
             ".zing .verse:last-child{margin-bottom:0}\n")
 
@@ -94,9 +94,11 @@ def _speler():
 
 
 KADER = r"""
-// de gezangen op de leespagina: <section data-zang='["<meezing-pagina>", van, tot]'> -> tekst met noten en speler
+// de gezangen op de leespagina: <section data-zang='["<meezing-pagina>", van, tot, doxologie]'> -> tekst met noten en speler
+// (doxologie 0 = zonder; elk opschrift, elke rubriek en elk vers krijgt in data-b zijn bijbelplaats, voor de parallelle tekst van lezer.js)
 (function(){
- var NAAR_NL=@@;
+ var NAAR_NL=@@, HIER=document.currentScript.src, DOCS=new URL('../',HIER).href;
+ var plaatsen=fetch(new URL('zang-plaatsen.json',HIER).href).then(function(r){ return r.json(); }).catch(function(){ return {}; });
  window.__bgPop=true;                                         // geen herladen bij een sprong naar een #adres
  var alle=[];                                                 // {D: kader, s: speler}, in de volgorde van de pagina
  function volg(ik){ return { start:function(){ alle.forEach(function(x){ if(x!==ik && x.s) x.s.stop(); }); },
@@ -115,8 +117,8 @@ KADER = r"""
    try{ w=localStorage.getItem('bg_pointering'); }catch(e){}
    if(pm && palmer!==false && w && w!==pm.content) return haal(new URL(pm.dataset.ander,url).href,false);
    return [d,t,url]; }); }
- window.BG_ZANG=function(sec){ var a=JSON.parse(sec.dataset.zang), ik={}; alle.push(ik);
-  return haal(new URL(a[0],location.href).href).then(function(r){
+ window.BG_ZANG=function(sec){ var a=JSON.parse(sec.dataset.zang), ik={}, adres=new URL(a[0],location.href).href; alle.push(ik);
+  return Promise.all([haal(adres),plaatsen]).then(function(rp){ var r=rp[0], b=rp[1][adres.slice(DOCS.length)]||[];
    var d=r[0], t=r[1], m=/var seq=(\[\[.*?\]\]), baseM=(\d+), OPN=(null|\{.*?\});/.exec(t), main=d.querySelector('main');
    var seq=JSON.parse(m[1]), opn=JSON.parse(m[3]), k=document.createElement('div'); k.className='zing';
    var lp=/\.ln,\.mel,\.rc\{padding-top:([\d.]+em)/.exec(t); if(lp) k.style.setProperty('--lp',lp[1]);
@@ -130,7 +132,10 @@ KADER = r"""
    bar.querySelectorAll('[id]').forEach(function(e){ e.dataset.z=e.id; e.removeAttribute('id'); });
    k.appendChild(bar);
    var clef=main.querySelector('.clef'), los=[], nr=0;        // verzen a[1]-a[2] (Psalm 118), met de letterkoppen erboven en de doxologie
-   main.querySelectorAll('.psalmtitle,.rubric,.perikoop,.verse').forEach(function(e){
+   var delen=main.querySelectorAll('.psalmtitle,.rubric,.perikoop,.verse');
+   if(b.length===delen.length) delen.forEach(function(e,i){ if(b[i]) e.dataset.b=b[i]; });
+   var dox=a[3]===0 && delen[delen.length-1]; if(dox && !(dox.classList.contains('glo') && /5:13$/.test(dox.querySelector('.vnum').textContent.trim()))) dox=null;
+   delen.forEach(function(e){ if(e===dox) return;
     if(!a[1]){ k.appendChild(e); return; }
     if(!e.classList.contains('verse')){ los.push(e); return; }
     if(!e.classList.contains('glo')){ var n=e.querySelector('.vnum'); if(n && /^\d/.test(n.textContent)) nr=parseInt(n.textContent,10);
@@ -138,7 +143,7 @@ KADER = r"""
      los.forEach(function(x){ k.appendChild(x); }); }
     los=[]; k.appendChild(e); });
    if(clef && !k.querySelector('.clef')){ var h=k.querySelector('.half'); h.classList.add('hasclef'); h.insertBefore(clef,h.querySelector('.ln')); }
-   if(a[1]){ var idx={}, houd=false; opn=null;                 // alleen de noten van deze verzen, opnieuw genummerd
+   if(a[1] || dox){ var idx={}, houd=false; opn=null;                 // alleen de noten van deze verzen, opnieuw genummerd
     k.querySelectorAll('.syl').forEach(function(e,i){ idx[e.dataset.i]=i; e.dataset.i=i; });
     seq=seq.filter(function(s){ if(s[0]>=0){ houd=s[0] in idx; if(houd) s[0]=idx[s[0]]; } return houd; }); }
    if(opn) opn.src=new URL(opn.src,r[2]).href;
