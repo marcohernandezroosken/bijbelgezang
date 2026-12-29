@@ -328,9 +328,9 @@ TESTVERSIES = {
                'prophets, and runs on to Maccabees.')},
     'rooster-geschiedenis-profeten': {
         'nl': ('Leesrooster geschiedenis en profeten (testversie)', '’s Ochtends de geschiedenis, van Genesis tot en met Makkabeeën; ’s avonds de profeten en de '
-               'wijsheid, met de Aanvullingen als context. Beide in tijdsvolgorde. De brieven staan in de ochtend, de evangeliën en Handelingen in de avond.'),
-        'en': ('Reading plan: history and prophets (test version)', 'History in the morning, from Genesis to Maccabees; the prophets and wisdom in the evening, with '
-               'Supplements as context. Both in chronological order. The epistles are in the morning, the gospels and Acts in the evening.')},
+               'wijsheid. Beide in tijdsvolgorde. De brieven staan in de ochtend, de evangeliën en Handelingen in de avond.'),
+        'en': ('Reading plan: history and prophets (test version)', 'History in the morning, from Genesis to Maccabees; the prophets and wisdom in the evening. '
+               'Both in chronological order. The epistles are in the morning, the gospels and Acts in the evening.')},
 }
 
 def lees(path, lemmas=None):

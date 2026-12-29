@@ -56,12 +56,11 @@ TESTROOSTERS = {
         ["enoch", *_WET, "job", "jozua", "richteren", "ruth", "1-samuel", "2-samuel", ("1-koningen", 1, 11), *_SALOMO, ("1-koningen", 12, 99), "2-koningen"],
         ["1-kronieken", "2-kronieken", "obadja", "joel", "jona", "amos", "hosea", "micha", "tobit", *_PROFETEN,
          "1-esdras", "2-esdras", "haggai", "zacharia", "judit", "esther", "maleachi", "3-makkabeeen", "sirach", "1-makkabeeen", "2-makkabeeen"]),
-    # Marco 22:26: ochtend = geschiedenis, avond = profeten en wijsheid, elk chronologisch. De Aanvullingen 's avonds als context bij de profeten (keuze Claude:
-    # niet direct na Koninkrijken, en de avond is anders maar een derde), met Salomo's boeken na 2 Aanvullingen 9
+    # Marco 22:26: ochtend = geschiedenis, avond = profeten en wijsheid, elk chronologisch; 22:42: de Aanvullingen 's ochtends, na 4 Koninkrijken
     "rooster-geschiedenis-profeten": (
-        [*_WET, "jozua", "richteren", "ruth", "1-samuel", "2-samuel", "1-koningen", "2-koningen", "tobit", "1-esdras", "2-esdras", "judit", "esther",
+        [*_WET, "jozua", "richteren", "ruth", "1-samuel", "2-samuel", "1-koningen", "2-koningen", "1-kronieken", "2-kronieken", "tobit", "1-esdras", "2-esdras", "judit", "esther",
          "3-makkabeeen", "1-makkabeeen", "2-makkabeeen"],
-        ["enoch", "job", "1-kronieken", ("2-kronieken", 1, 9), *_SALOMO, ("2-kronieken", 10, 99),
+        ["enoch", "job", *_SALOMO,
          "obadja", "joel", "jona", "amos", "hosea", "micha", *_PROFETEN, "haggai", "zacharia", "maleachi", "sirach"])
 }
 
