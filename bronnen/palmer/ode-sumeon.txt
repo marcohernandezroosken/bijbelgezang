@@ -1,6 +1,6 @@
-# controle: 6f409f8a458aa142
+# controle: f5e17cb9f38e150a
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
-label:         Ode van Simeon
+label:         Ode van Symeon
 chapter:       
 psalmtitle:    
 heading:       Lukas 2:29–32

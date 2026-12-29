@@ -1,4 +1,4 @@
-# controle: 5c8dcb95e6a07c33
+# controle: 48a3474011f11c5a
 # GEGENEREERD uit tekst/psalmen/psalm104.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm104.md, niet dit bestand
 label:         Psalm
 chapter:       104 (105)
@@ -84,7 +84,7 @@ transpose:     G
 25. Hij veranderde hun hart om Zijn |volk |te |ha|ten;
    om bedrieglijk om te |gaan |met |Zijn |sla=ven.
 
-26. Hij zond |Moy|zes, |Zijn |slaaf, =uit;
+26. Hij zond |Moy|ses, |Zijn |slaaf, =uit;
    Aäron, die Hij uitver|ko|ren |had.
 
 27. Hij stelde Zijn woorden en tekenen |in |hun |mid|den,

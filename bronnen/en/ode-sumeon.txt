@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Ode of Simeon
+label:         Ode of Symeon
 chapter:       
 heading:       Luke 2:29–32
 toon:          III.1
