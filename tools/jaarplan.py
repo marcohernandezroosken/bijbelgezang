@@ -4,8 +4,8 @@ Prayer (1662), met elke dag een ochtend en een avond.
   - vier leesreeksen naast elkaar ('boekenleggers'), elk in Marco's volgorde, hele hoofdstukken, verdeeld op Griekse woorden:
       ochtend OT = Enoch, Wet en Profeten (OCHTEND_OT)        avond OT = Job, geschiedenis en wijsheid (de rest van OT)
       ochtend NT = evangeliën en Handelingen (EVANGELIE)      avond NT = de brieven
-    Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, die
-    worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
+    Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, Hooglied en
+    Klaagliederen, die worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
   - zingen: de psalmen en de OT-odes vormen een cyclus van 39 dagen (ZANGCYCLUS): gelijkmatige porties in de telling van de
     Septuaginta, met de odes in tijdsvolgorde na elk van de vijf psalmboeken (Psalm 40, 71, 88, 105, 151). De cyclus begint elk
     jaar op 1 januari opnieuw. Daarnaast elke ochtend en elke avond één NT-ode (cantica.CYCLUS), en de psalm van de week.
@@ -20,13 +20,14 @@ import cantica
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GR = os.path.join(ROOT, "bronnen", "grieks")
 
+# Hooglied en Klaagliederen staan er niet in: die worden al helemaal gezongen (Marco 29 dec., 15:33)
 # Marco's rangorde (16 dec.), met de aanpassingen uit het voorstel (3 Koninkrijken 1-11 vóór Salomons geschriften,
 # na de ballingschap 1 Esdras - Haggai - Zacharia - Esther - 2 Esdras - Maleachi, 3 Makkabeeën en Gebed van Manasse erbij)
 OT = [("enoch",), ("genesis",), ("exodus",), ("leviticus",), ("numeri",), ("deuteronomium",), ("job",),
       ("jozua",), ("richteren",), ("ruth",), ("1-samuel",), ("2-samuel",), ("psalmen",), ("1-koningen", 1, 11),
-      ("hooglied",), ("spreuken",), ("prediker",), ("wijsheid",), ("1-koningen", 12, 99), ("2-koningen",),
+      ("spreuken",), ("prediker",), ("wijsheid",), ("1-koningen", 12, 99), ("2-koningen",),
       ("obadja",), ("joel",), ("jona",), ("amos",), ("hosea",), ("micha",), ("tobit",), ("jesaja",), ("nahum",),
-      ("sefanja",), ("habakuk",), ("judit",), ("jeremia",), ("klaagliederen",), ("baruch",), ("brief-van-jeremia",),
+      ("sefanja",), ("habakuk",), ("judit",), ("jeremia",), ("baruch",), ("brief-van-jeremia",),
       ("ezechiel",), ("susanna",), ("daniel",), ("bel",), ("1-kronieken",), ("2-kronieken",), ("gebed-van-manasse",),
       ("1-esdras",), ("haggai",), ("zacharia",), ("esther",), ("2-esdras",), ("maleachi",), ("3-makkabeeen",),
       ("sirach",), ("1-makkabeeen",), ("2-makkabeeen",)]
@@ -37,7 +38,7 @@ NT = ["jakobus", "galaten", "matteus", "1-tessalonicenzen", "2-tessalonicenzen",
 
 DAGEN = 365
 OCHTEND_OT = {"enoch", "genesis", "exodus", "leviticus", "numeri", "deuteronomium", "obadja", "joel", "jona", "amos", "hosea",
-              "micha", "jesaja", "nahum", "sefanja", "habakuk", "jeremia", "klaagliederen", "baruch", "brief-van-jeremia",
+              "micha", "jesaja", "nahum", "sefanja", "habakuk", "jeremia", "baruch", "brief-van-jeremia",
               "ezechiel", "susanna", "daniel", "bel", "haggai", "zacharia", "maleachi"}
 EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 

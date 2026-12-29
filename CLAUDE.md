@@ -380,7 +380,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - `tools/jaarplan.py` = het plan (besluit Marco 29 dec., tempo van het BCP 1662; vervangt de indeling Psalm van de week, Zingen, Lezen van
   26 dec.). `plan()` geeft per dag `[ochtend, avond]`. **Volgorde van een dagdeel** (Marco 29 dec., 14:48): psalmen of OT-odes, OT-lezing,
   NT-lezing, NT-ode. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
-  - Vier boekenleggers: ochtend OT = Enoch, Wet, Profeten; avond OT = Job, geschiedenis, wijsheid (OT 1x, zonder 4 Makk en zonder psalmen);
+  - Vier boekenleggers: ochtend OT = Enoch, Wet, Profeten; avond OT = Job, geschiedenis, wijsheid (OT 1x, zonder 4 Makk en zonder psalmen, Hooglied en Klaagliederen: die worden gezongen, Marco 29 dec.);
     ochtend NT = evangeliën en Handelingen, avond NT = brieven (elk 3x); Openbaring 18–31 december.
   - Zingen: `ZANGCYCLUS` = 39 dagen (78 porties, sinds 29 dec. (keuze Marco) gelijkmatig verdeeld op woorden van de zangtekst in plaats van de BCP-dagporties;
     Psalm 77 en 118 gesplitst, `GESPLITST`; LXX-telling, met de 34 OT-odes chronologisch na psalm 40, 71,
