@@ -455,7 +455,7 @@ site. Dit vervangt de Griekse transliteratie (versie D, 25–29 dec.: Jesous, Da
 - Afkortingen in de concordantie: `AFK_NL` in concordantie.py (Nave, Esa, Amb ...); de .md-bestanden houden de oude afkorting.
 Lettergrepen en klemtoon van de namen staan in `tools/klemtoon.txt` (nieuwe naam: daar toevoegen). De oude spelling (D en met accent)
 wordt door de taalcontrole gemeld (`regels.txt`); boekkoppen met de oude naam werken nog (`ALIAS` in bijbel.py). URL's ongewijzigd.
-**Terugdraaien:** tag `namen-voor-latijns` = de stand van vóór de omzetting; draai de commit "Namen Latijns via het Grieks" terug (`git revert`) en laat
+**Terugdraaien:** branch `namen-voor-latijns` = de stand van vóór de omzetting; draai de commit "Namen Latijns via het Grieks" terug (`git revert`) en laat
 build.py opnieuw bouwen.
 Testversies `docs/versie-a/` (Latijns-Nederlands), `-b/` (-os), `-c/` (Byzantijns), `-d/` (de Griekse vorm van 25–29 dec.): momentopnamen, niet
 ververst door build.py, samen ±450 MB (Pages: max. 1 GB). Gemaakt met `tools/naamgeving.py` uit de oude namen: dat script werkt
