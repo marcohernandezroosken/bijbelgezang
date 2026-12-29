@@ -1,7 +1,7 @@
 /* vandaag.js — het kaartje "Vandaag" (Bijbel in een jaar) op de beginpagina's van het Psalmboek en de Bijbel, Nederlands
  * en Engels. Bron: tools/vandaag.js, gekopieerd naar docs/lezer/vandaag.js door lezer.py.
  * Marco 29 dec. 2026: bovenaan de psalm van de week, daaronder een vak Ochtend en een vak Avond, elk met wat er gezongen
- * (psalmen of OT-odes, NT-ode) en daarna gelezen wordt (OT, NT), en een knop naar de leespagina met alle teksten.
+ * (psalmen of OT-odes), gelezen (OT, NT) en weer gezongen wordt (NT-ode), en een knop naar de leespagina met alle teksten.
  * Gebruik: <div id="vandaag"></div><script src="<docs>/lezer/vandaag.js" data-root="<pad naar docs/>" data-site="nl|en"></script>
  */
 (function () {
@@ -90,7 +90,7 @@
   }
   function dagdeel(d, n, i) {
     var x = d.dagen[n - 1][i], boek = function (r) { return [BOEK, r]; };
-    return vak(i ? MAAN : ZON, T.delen[i], zang(d, x.z).concat(zang(d, [x.c]), lezingen(d, x.o).map(boek), lezingen(d, x.n).map(boek)), '',
+    return vak(i ? MAAN : ZON, T.delen[i], zang(d, x.z).concat(lezingen(d, x.o).map(boek), lezingen(d, x.n).map(boek), zang(d, [x.c])), '',
       '<a class="vd-knop" href="' + esc(ROOT + T.page + n + '-' + T.slugs[i] + '.html') + '">' + esc(T.open[i]) + ' ›</a>');
   }
   function maak(box, d, off) {         // off = dagen vanaf vandaag (Marco 19 dec.: knoppen gisteren en morgen)

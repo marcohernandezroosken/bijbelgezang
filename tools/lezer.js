@@ -241,15 +241,11 @@
       });
     });
   }
-  function laadZang(sec) {                 // de gezongen tekst: ../zang/<gezang>.html, gemaakt door lezer.py (leesplan)
-    return fetch('../zang/' + sec.dataset.zang + '.html').then(function (r) { if (!r.ok) throw r.status; return r.text(); })
-      .then(function (t) { sec.innerHTML = t; }).catch(function () { });          // anders blijft de kop met de link staan
-  }
 
   function init() {
     i18n(document);
     var alle = function (sel, f) { return Array.prototype.map.call(document.querySelectorAll(sel), f); };
-    var plan = alle('.plandag[data-chs], #plan[data-chs]', laadPlan), zang = alle('[data-zang]', laadZang);
+    var plan = alle('.plandag[data-chs], #plan[data-chs]', laadPlan), zang = window.BG_ZANG ? alle('[data-zang]', BG_ZANG) : [];      // gezangen met Zing mee: zing.js (tools/zingmee.py)
     if (!plan.length) { initTekst(); return; }
     Promise.all(plan).then(initTekst);
     Promise.all(plan.concat(zang)).then(function () {        // een #adres klopt pas als alle teksten er staan

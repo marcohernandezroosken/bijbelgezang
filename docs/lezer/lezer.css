@@ -180,15 +180,6 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .pl-soort{text-align:center;text-transform:uppercase;letter-spacing:.1em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.78em;color:var(--mute);
  border-top:1px solid var(--line);margin:3em 0 0;padding-top:1.4em}
 .pl-soort,.pldeel{scroll-margin-top:3.5em}
-.ztekst{max-width:34em;margin:0 auto;line-height:1.55}
-.zv{position:relative;padding-left:2em;margin:0 0 .55em}
-.zv .zn{position:absolute;left:0;top:.35em;font-size:.62em;color:var(--accent)}
-.zv.glo{margin-top:1.1em}.zv.glo .zn{position:static;display:block}
-.zr{display:block;padding-left:1.2em;text-indent:-1.2em}.zr.in{padding-left:2.6em}
-.zt,.zr1,.zk{color:var(--accent);font-size:.88em;margin:.2em 0 .7em}
-.zt{text-align:center;font-style:italic}
-.zmee{text-align:center;margin:.9em 0 0;font-size:.88em}.zmee a{color:var(--accent)}
-.zmee svg{width:.75em;height:.75em;fill:currentColor;margin-right:.4em}
 .par.one[data-t=n] .vr.ni::before{content:"";display:inline-block;width:1.6em}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
 .par.one .vr,.par.one .c{display:inline}

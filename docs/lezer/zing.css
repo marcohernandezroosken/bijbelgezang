@@ -1,0 +1,122 @@
+/* gemaakt door tools/zingmee.py uit psalmpoint.py: niet bewerken */
+html:not([data-theme=dark]){--note:#49494b;--note-rgb:73,73,75}
+.zing{max-width:44em;margin:0 auto;text-align:left;line-height:normal;font-size:clamp(15px,1.5vw + 9.5px,21px)}
+.zing .psalmtitle{text-align:center;font-style:italic;color:var(--accent);font-size:1.1em;margin:0 0 .5em}
+.zing .tone{text-align:center;color:var(--accent);font-size:.95em;letter-spacing:.08em;margin:.4em 0 .2em}
+.zing .trsel{font-size:.8em;color:var(--note);letter-spacing:.03em}
+.zing .trsel select{font:inherit;font-size:1em;color:var(--note);background:var(--paper);
+ border:1px solid var(--note);border-radius:6px;padding:.15em .4em;margin-left:.3em}
+.zing .playbtn{font:inherit;font-size:.9em;color:var(--paper);background:var(--accent);border:none;
+ border-radius:999px;padding:.4em 1.2em;cursor:pointer;opacity:.9;transition:opacity .2s}
+.zing .playbtn:hover,.zing .playbtn.playing{opacity:1}
+.zing .playbtn.playing{background:var(--note)}
+.zing .verse{margin:0 0 0.8em}
+.zing .verse.glo{margin-top:1.5em}
+.zing .vnum{color:var(--accent);font-weight:700;font-size:.8em;margin-right:.35em}
+.zing .half{display:block;text-align:left;line-height:1.500}
+.zing .half.ind1{padding-left:2.2em}
+.zing .half.ind2{padding-left:4.4em}
+.zing .half.ind3{padding-left:6.6em}
+.zing .verse.join{margin-top:-0.8em}
+.zing .half[class*=" ind"]>.vnum{position:absolute;transform:translateX(calc(-100% - .35em))}
+.zing .rubric{font-style:italic;color:var(--accent);margin:-.3em 0 0.8em 0;font-size:.95em;text-align:left}
+.zing .rubric.lead{margin:0 0 .5em}
+.zing .perikoop{font-variant:small-caps;letter-spacing:.03em;color:var(--accent);font-size:.95em;margin:1.1em 0 .35em;text-align:left}
+.zing .perikoop:first-of-type{margin-top:.2em}
+.zing .w{white-space:nowrap}
+.zing .s{position:relative;display:inline-block;line-height:1}
+.zing .s svg{position:absolute;left:50%;overflow:visible;fill:var(--note);pointer-events:none}
+.zing .pause{color:var(--accent)}
+.zing .num{position:absolute;left:50%;transform:translateX(-50%);font-size:.5em;line-height:1}
+.zing .num.u{top:-.55em}
+.zing .num.d{top:1.35em}
+.zing .psalmtitle.intext{text-align:left;font-size:.85em;margin:1.4em 0 .9em}
+.zing .readlink{text-align:center;margin:1.6em 0 .4em}
+.zing .readlink a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.zing html.keuze-aan .keuze{display:flex}
+.zing html.keuze-aan .tone.k{display:none}
+.zing .sing{position:relative;top:0;z-index:6;display:flex;gap:.7em;justify-content:center;align-items:center;
+ flex-wrap:wrap;margin:0 -1em 1.3em;padding:.6em 1em;background:var(--paper)}
+.zing .sing.on{position:sticky;box-shadow:0 3px 12px -7px rgba(0,0,0,.45)}
+.zing .sing .tempo{font-size:.8em;color:var(--note)}
+.zing .instel{position:relative}
+.zing .instel summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;width:2.3em;height:2.3em;
+ border-radius:50%;color:var(--accent);border:1px solid rgba(var(--accent-rgb),.45);user-select:none;-webkit-tap-highlight-color:transparent}
+.zing .instel summary::-webkit-details-marker{display:none}
+.zing .loopbtn{font:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;width:2.3em;height:2.3em;padding:0;
+ border-radius:50%;color:var(--accent);background:transparent;border:1px solid rgba(var(--accent-rgb),.45);-webkit-tap-highlight-color:transparent}
+.zing .loopbtn svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.zing .loopbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.zing .loopbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:22em){.zing .sing{gap:.45em}}
+.zing .instel summary svg{width:1.25em;height:1.25em;fill:currentColor;transition:transform .25s}
+.zing .instel[open] summary{background:rgba(var(--accent-rgb),.12)}
+.zing .instel[open] summary svg{transform:rotate(60deg)}
+.zing .instel-in{position:absolute;top:calc(100% + .5em);right:-.5em;z-index:8;display:flex;flex-direction:column;align-items:flex-start;
+ gap:.85em;min-width:15em;padding:1em 1.1em;background:var(--paper);border:1px solid rgba(var(--accent-rgb),.3);
+ border-radius:.8em;box-shadow:0 8px 24px -10px rgba(0,0,0,.45);font-size:1rem;text-align:left}
+.zing .instel-in label{font-size:.85em;color:var(--note)}
+.zing .instel-in input[type=range]{accent-color:var(--accent)}
+.zing .instel-thema{display:flex;align-items:center;gap:.7em;font-size:.85em;color:var(--note)}
+.zing .instel-thema .thema{margin:0;font-size:1.15em}
+.zing .sing .tempo input{vertical-align:middle;margin-left:.3em}
+.zing .playbtn .ic{width:.8em;height:.8em;fill:currentColor;vertical-align:-.05em;margin-right:.45em}
+.zing .more{font-size:.8em;color:var(--note)}
+.zing .more summary{cursor:pointer;list-style:none;user-select:none;padding:.15em .2em}
+.zing .more summary::-webkit-details-marker{display:none}
+.zing .more summary::after{content:"";display:inline-block;width:.38em;height:.38em;margin-left:.45em;
+ border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.2em) rotate(45deg);transition:transform .15s}
+.zing .more[open] summary::after{transform:translateY(.05em) rotate(-135deg)}
+.zing .more[open]{flex-basis:100%;text-align:center}
+.zing .more-in{display:inline-flex;flex-wrap:wrap;gap:.7em;align-items:center;justify-content:center;margin-top:.4em;font-size:1.25em}
+.zing .sing .auto{font-size:.8em;color:var(--note);cursor:pointer;user-select:none}
+.zing .sing .auto input{vertical-align:middle;margin:0 .2em 0 0;accent-color:var(--accent)}
+.zing .sing .tempo output{margin-left:.45em;font-variant-numeric:tabular-nums;color:var(--accent)}
+.zing .syl{border-radius:4px;cursor:pointer;transition:background .12s ease,color .12s ease}
+.zing .syl:hover{background:rgba(var(--accent-rgb),.09)}
+.zing .syl.lit{background:rgba(var(--accent-rgb),.16);color:var(--accent)}
+.zing .syl.lit .s svg{fill:var(--accent)}
+.zing .syl.lit .s svg.whole ellipse+ellipse{fill:var(--paper)}
+.zing .syl.lit .s svg line,.zing .syl.lit .s svg path{stroke:var(--accent)}
+.zing .acc{font-weight:700}
+.zing .mov{font-style:italic}
+.zing .slur{font-style:italic}
+.zing .toggle{display:inline-flex;align-items:center;gap:.45em;font-size:.8em;color:var(--note);cursor:pointer;user-select:none}
+.zing .toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.zing .toggle .sw{position:relative;width:2.1em;height:1.2em;border-radius:999px;background:#cfc9bf;transition:background .15s}
+.zing .toggle .sw::after{content:"";position:absolute;top:.15em;left:.15em;width:.9em;height:.9em;border-radius:50%;background:var(--paper);transition:transform .15s;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.zing .toggle input:checked+.sw{background:var(--accent)}
+.zing .toggle input:checked+.sw::after{transform:translateX(.9em)}
+.zing .toggle input:focus-visible+.sw{outline:2px solid var(--accent);outline-offset:2px}
+.zing .view{display:inline-flex;border:1px solid var(--note);border-radius:999px;overflow:hidden;font-size:.8em}
+.zing .view button{font:inherit;color:var(--note);background:transparent;border:0;padding:.25em .75em;cursor:pointer}
+.zing .view button+button{border-left:1px solid var(--note)}
+.zing .view button[aria-pressed="true"]{background:var(--note);color:var(--paper)}
+.zing.v-klem .s svg,.zing.v-klem .num,.zing.v-tekst .s svg,.zing.v-tekst .num{display:none}
+.zing.v-tekst .mov{font-style:inherit}
+.zing.v-klem .half,.zing.v-tekst .half{line-height:1.6}
+.zing .ln,.zing .rec{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.zing .ln,.zing .mel,.zing .rc{padding-top:var(--lp,1.5em)}
+.zing .mel,.zing .ln,.zing .rc{-webkit-box-decoration-break:clone;box-decoration-break:clone;--ly:calc(var(--lnD,0em) - var(--L) - 0.0364em)}
+.zing .mel{background:linear-gradient(var(--note),var(--note)) 0 var(--ly)/100% 0.0727em no-repeat}
+.zing .half:not(.mh) .ln{background:none!important}
+.zing .half.mh .ln{background:linear-gradient(rgba(var(--note-rgb),var(--fa,.7)),rgba(var(--note-rgb),var(--fa,.7))) 0 var(--ly)/100% 0.0727em no-repeat}
+.zing .mel.s0{margin-left:-1.6em;padding-left:1.6em;background-image:linear-gradient(90deg,transparent,var(--note) 1.6em)}
+.zing .mel.s1{margin-right:-1.6em;padding-right:1.6em;background-image:linear-gradient(90deg,var(--note) calc(100% - 1.6em),transparent)}
+.zing .mel.s0.s1{background-image:linear-gradient(90deg,transparent,var(--note) 1.6em,var(--note) calc(100% - 1.6em),transparent)}
+.zing .half.mh{line-height:var(--LH)}
+.zing .verse .half.mh{padding-top:var(--PT);margin-bottom:calc(0em - var(--PT))}
+.zing .verse .half.mh:not(:first-child){padding-top:calc(var(--PT) + .45em)}
+.zing .verse .half.hasclef{padding-top:1.1em}
+.zing.v-klem .clef,.zing.v-tekst .clef{display:none}
+.zing .half{line-height:1.500}
+.zing.v-klem .verse .half,.zing.v-tekst .verse .half{padding-top:0!important;margin-bottom:0!important;line-height:1.6!important}
+.zing .sep{color:var(--accent)}
+.zing.v-noten .s{min-width:var(--mw,0);text-align:center}
+.zing .lgx{position:absolute;background:var(--note);pointer-events:none;z-index:5}
+.zing.v-klem .lgx,.zing.v-tekst .lgx{display:none}
+.zing.v-klem .mel,.zing.v-tekst .mel,.zing.v-klem .ln,.zing.v-tekst .ln{background:none!important}
+.zing.v-klem .half,.zing.v-tekst .half{padding-top:0}
+.zing.simpel .acc{font-weight:inherit}
+.zing .psalmtitle.intext{margin:.4em 0 .9em}
+.zing .verse:last-child{margin-bottom:0}

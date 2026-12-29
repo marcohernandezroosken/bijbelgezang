@@ -1,4 +1,4 @@
-"""De gezongen tekst van een meezing-pagina, voor de leespagina's van het leesrooster (Marco 29 dec. 2026: ochtend en avond met de
+"""De gezongen tekst van een meezing-pagina, voor de eenvoudige weergave (voorleesapp) van de leespagina's van het leesrooster (Marco 29 dec. 2026: ochtend en avond met de
 teksten die gezongen worden). lees() haalt de tekst uit de gebouwde pagina (docs/psalmen/, oden/, brenton/, en/psalms/), zodat hij
 altijd gelijk is aan wat er gezongen wordt: zelfde halfregels, buigingen (†), rubrieken en doxologie."""
 import html
@@ -7,7 +7,6 @@ from html.parser import HTMLParser
 
 LEEG = {"br", "img", "input", "hr", "meta", "link", "path", "line", "rect", "circle", "ellipse", "use"}
 BLOK = {"psalmtitle": "titel", "rubric": "rubriek", "perikoop": "kop"}
-KLASSE = {"titel": "zt", "rubriek": "zr1", "kop": "zk"}
 
 
 class _Lezer(HTMLParser):
@@ -94,21 +93,6 @@ def lees(pad, van=None, tot=None):
     if not any(x[0] in ("vers", "glo") for x in uit):
         raise SystemExit(f"tools/zangtekst.py: geen gezongen tekst gevonden in {pad}")
     return uit
-
-
-def als_html(blokken):
-    """Voor de gewone leespagina: halfregels onder elkaar, zoals op de meezing-pagina."""
-    esc = lambda t: html.escape(t, quote=False)
-    vast = lambda t: re.sub(r"\s+([*†])$", "\u00a0\\1", t)          # het teken niet los op een nieuwe regel
-    uit = []
-    for x in blokken:
-        if len(x) == 2:
-            uit.append(f'<p class="{KLASSE[x[0]]}">{esc(x[1])}</p>')
-        else:
-            regels = "".join(f'<span class="zr{" in" if i else ""}">{vast(esc(t))}</span>' for i, t in x[2])
-            nr = f'<span class="zn">{esc(x[1])}</span>' if x[1] else ""
-            uit.append(f'<div class="zv{" glo" if x[0] == "glo" else ""}">{nr}{regels}</div>')
-    return "\n".join(uit)
 
 
 def als_kaal(blokken, taal):
