@@ -405,7 +405,8 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   hoofdstukken op één rij; knoppen ‹ Gisteren / Morgen ›. Uit te zetten met `JAARPLAN_AAN` in lezer.py.
 - **Testversie chronologisch rooster** (Marco 29 dec., 20:43; wacht op zijn oordeel): `plan(chronologisch=True)`, wordt meegebouwd (`CHRONO` in lezer.py) naar
   docs/lezer/rooster-chronologisch/ en docs/en/bible/rooster-chronologisch/ (index.html = kaartje, boekenleggers met data, hele jaar), nergens gelinkt; zonder de `-gr`-pagina's.
-  Ochtend OT = Enoch t/m 4 Koninkrijken, avond OT = Abdias t/m 2 Makkabeeën (één tijdsvolgorde, tweede boekenlegger halverwege, `CHRONO_HELFT`); ochtend NT = de
+  Avond OT = 1 Koninkrijken t/m Daniël, met de Aanvullingen vóór de profeten (Marco, 22:03: Koninkrijken en Aanvullingen niet los van de profeten); ochtend OT = Enoch
+  t/m Ruth, dan 1 Esdras t/m 2 Makkabeeën (`CHRONO_AVOND`, elk de helft van de woorden); ochtend NT = de
   vier evangeliën, dan Handelingen (`CHRONO_NT`); brieven, Openbaring, gezangen en tempo als in het gewone rooster.
 - **Testversie nieuw leesrooster** (Marco 25 dec.; sinds 29 dec. bevroren: de pagina's staan er nog, maar worden niet meer gebouwd): `tools/rooster_test.py` (plan + pagina's) en
   `tools/rooster_test.js` -> docs/lezer/rooster-test/ en docs/en/bible/rooster-test/ (index.html, dag.html?n=), nergens gelinkt. Per dag:

@@ -42,10 +42,12 @@ OCHTEND_OT = {"enoch", "genesis", "exodus", "leviticus", "numeri", "deuteronomiu
               "ezechiel", "susanna", "daniel", "bel", "haggai", "zacharia", "maleachi"}
 EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 
-# Testversie 'chronologisch' (Marco 29 dec. 2026, 20:43): beide OT-boekenleggers lopen door dezelfde tijdsvolgorde (OT hierboven): 's ochtends
-# vanaf Enoch, 's avonds vanaf het boek halverwege (het eerste boek na 4 Koninkrijken, op 52% van de woorden) tot en met Makkabeeën.
+# Testversie 'chronologisch' (Marco 29 dec. 2026, 20:43 en 21:03 UTC): beide OT-boekenleggers in tijdsvolgorde. 's Avonds van 1 Koninkrijken t/m
+# Daniël (Bel), met de Aanvullingen vóór de profeten, zodat de geschiedenis bij de profeten staat; 's ochtends Enoch t/m Ruth en daarna de tijd
+# na de ballingschap (1 Esdras t/m Makkabeeën). Zo is elke boekenlegger de helft van de woorden.
 # 's Ochtends in het NT de evangeliën vóór Handelingen (volgorde van de gebeurtenissen); de brieven en Openbaring zoals in NT.
-CHRONO_HELFT = "obadja"
+CHRONO_AVOND = ("1-samuel", "bel")                   # eerste en laatste boek van de avond in OT
+CHRONO_NA_KONINKRIJKEN = ["1-kronieken", "2-kronieken", "gebed-van-manasse"]
 CHRONO_NT = ["matteus", "marcus", "lucas", "johannes", "handelingen"]
 
 # psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Tot en met de datum in EERST is het die psalm,
@@ -188,8 +190,12 @@ def plan(chronologisch=False):
     controleer_cyclus()
     ot = [c for spec in OT if spec[0] != "psalmen" for c in hoofdstukken(spec, "lxx")]
     if chronologisch:
-        k = next(i for i, c in enumerate(ot) if c[0] == CHRONO_HELFT)
-        o = [verdeel(ot[:k], DAGEN), verdeel(ot[k:], DAGEN)]
+        van = next(i for i, c in enumerate(ot) if c[0] == CHRONO_AVOND[0])
+        tot = max(i for i, c in enumerate(ot) if c[0] == CHRONO_AVOND[1]) + 1
+        k = max(i for i, c in enumerate(ot) if c[0] == "2-koningen") + 1
+        aanv = [c for c in ot if c[0] in CHRONO_NA_KONINKRIJKEN]
+        ochtend = [c for c in ot[:van] + ot[tot:] if c[0] not in CHRONO_NA_KONINKRIJKEN]
+        o = [verdeel(ochtend, DAGEN), verdeel(ot[van:k] + aanv + ot[k:tot], DAGEN)]
     else:
         o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]
     n = nt_lezingen(CHRONO_NT if chronologisch else None)
