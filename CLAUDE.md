@@ -376,20 +376,26 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   (`## 4:3 | woorden`, notatie in tekst/LEESMIJ.md) -> `vertaalnoten()` in lezer.py: grijs rondje (`.vnb`) achter het vers dat de noot (`.vnt`)
   opent; niet in de PDF of de eenvoudige dagweergave. Tekst van Marco zelf: alleen spelling en grammatica verbeteren.
 
-## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026)
-- `tools/jaarplan.py` = het plan (Marco's chronologische volgorde, met de aanpassingen uit het Claude-document "Jaarplan lezen en
-  zingen (voorstel)"): OT (LXX, orthodoxe canon zonder 4 Makk, met Enoch vooraan) 1x, NT 2x (dag 1–183, 184–365), hele hoofdstukken
-  verdeeld op Griekse woorden. Zingen: elke dag een psalm of OT-canticle en een NT-canticle (cyclus `CYCLUS` in tools/cantica.py); alle psalmen (118 in 11 delen; 9, 17, 68, 77, 88, 105 in 2) en alle 31 OT-canticles 2x per jaar (canticles na de psalmboeken,
-  sinds 26 dec. niet meer op de leesdag), waar nodig twee korte naburige psalmen op één dag. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
-- `lezer.py` (`jaarplan_json`) schrijft docs/lezer/jaarplan.json (boeknamen, zang-links relatief aan docs/, dagen). lezer.js: blok
-  "Vandaag" (`#vandaag`) bovenaan de index van de Voorleesbijbel, NL en EN (`JAARPLAN_AAN` in lezer.py), met ‹ › per dag, de lezingen,
-  de twee gezangen en een link naar de dagpagina. **Kaartje Vandaag** (Marco 19 dec. avond): `tools/vandaag.js` (-> docs/lezer/vandaag.js,
-  `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's van Psalmboek en Bijbel, NL en EN; kort: lezingen, gezangen,
-  knop naar de dagpagina. Sinds 26 dec. drie vakken (Psalm van de week, Zingen, Lezen; zie onder), hoofdstukken uit hetzelfde boek op één rij; knoppen ‹ Gisteren / Morgen ›. **Dagpagina** (Marco 19 dec., `leesplan` in lezer.py): docs/lezer/plan/dag-<n>.html
-  (EN docs/en/bible/plan/day-<n>.html) = gewone weergave zoals een Bijbelhoofdstuk (taalkeuze, Parallel, versnummers, alinea's); lezer.js
-  (`laadPlan`) haalt de hoofdstukken op uit de hoofdstukpagina's. Knop "Eenvoudige weergave" -> dag-<n>-eenvoudig.html (EN -simple), met
-  `-gr` het Grieks onder elk vers: kale tekst zonder versnummers in alinea's, voor een voorleesapp zoals ElevenReader. Zonder Nederlandse zangpagina linkt NL naar en/psalms/ (label "Engels").
-- **Testversie nieuw leesrooster** (Marco 25 dec.; het gewone jaarplan is ongewijzigd): `tools/rooster_test.py` (plan + pagina's) en
+## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026; ochtend en avond in BCP-tempo sinds 29 dec. 2026)
+- `tools/jaarplan.py` = het plan (besluit Marco 29 dec., tempo van het BCP 1662; vervangt de indeling Psalm van de week, Zingen, Lezen van
+  26 dec.). `plan()` geeft per dag `[ochtend, avond]`. **Volgorde van een dagdeel:** psalm van de week, psalmen of OT-odes, OT-lezing,
+  NT-lezing, NT-ode. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
+  - Vier boekenleggers: ochtend OT = Enoch, Wet, Profeten; avond OT = Job, geschiedenis, wijsheid (OT 1x, zonder 4 Makk en zonder psalmen);
+    ochtend NT = evangeliën en Handelingen, avond NT = brieven (elk 3x); Openbaring 18–31 december.
+  - Zingen: `ZANGCYCLUS` = 39 dagen (78 porties: de dagporties van het BCP in LXX-telling, met de 34 OT-odes chronologisch na psalm 40, 71,
+    88, 105 en 151), begint elk jaar op 1 januari opnieuw. Twee NT-odes per dag in de volgorde van `CYCLUS` in tools/cantica.py.
+  - Psalm van de week: `WEEKPSALMEN`, elke maandag de volgende; t/m maandag 4 jan. 2027 Psalm 24 (`EERST`), daarna Psalm 1.
+- `lezer.py`: `jaarplan_json` -> docs/lezer/jaarplan.json (boeknamen, zang-links, dagen); `leesplan` -> per dag **twee leespagina's**, mét de
+  tekst die gezongen wordt: docs/lezer/plan/dag-<n>-ochtend.html en -avond.html (EN docs/en/bible/plan/day-<n>-morning.html, -evening.html).
+  lezer.js haalt de hoofdstukken uit de hoofdstukpagina's (`laadPlan`) en de zangteksten uit docs/lezer/zang/<gezang>.html (`laadZang`; gemaakt
+  met `tools/zangtekst.py` uit de meezing-pagina's: zelfde halfregels, † en *). De psalm van de week komt van tools/vandaag.js, want die
+  hangt van de datum af. Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen:
+  kale tekst zonder versnummers, alles in de pagina zelf, voor een voorleesapp zoals ElevenReader. `dag-<n>.html` stuurt door (vanaf 15 uur
+  naar de avond). Zonder Nederlandse zangpagina (en bij de delen van psalm 118) staat er Engels, met label.
+- **Kaartje Vandaag** (`tools/vandaag.js` -> docs/lezer/vandaag.js, `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's
+  van Psalmboek en Bijbel, NL en EN: Psalm van de week, Ochtend, Avond, elk dagdeel met een knop naar zijn leespagina; opeenvolgende
+  hoofdstukken op één rij; knoppen ‹ Gisteren / Morgen ›. Uit te zetten met `JAARPLAN_AAN` in lezer.py.
+- **Testversie nieuw leesrooster** (Marco 25 dec.; sinds 29 dec. bevroren: de pagina's staan er nog, maar worden niet meer gebouwd): `tools/rooster_test.py` (plan + pagina's) en
   `tools/rooster_test.js` -> docs/lezer/rooster-test/ en docs/en/bible/rooster-test/ (index.html, dag.html?n=), nergens gelinkt. Per dag:
   OT-lied, NT-lied, één lezing uit één boek (OT/NT om en om, zelfde volgorde als het jaarplan); per week (ma-zo) een
   psalm van de week (`WEEKPSALMEN`; Psalm 1 loopt t/m zondag 10 jan. 2027). Kaartje = de look van `tools/vandaag.js` vorm 1 met de
@@ -399,9 +405,6 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   hetzelfde rooster 365 dagen verder; samen is dat elk kalenderjaar OT 1x en NT 2x. In jaar 2 begint het NT halverwege (`NT_HELFT`), zodat beide lezingen nooit in hetzelfde NT-boek zitten. Het eerste jaar eindigt met 4 Koninkrijken (`HELFT`), zodat de
   optionele lezing bij Efeziërs begint; hoofdstukken uit hetzelfde boek op één rij ("Enoch 1–3, 5–6").
   OT-canticles (Marco 26 dec.): in blokken na de vijf psalmboeken, LXX-telling 40, 71, 88, 105, 151 (`PSALMBOEKEN`), niet op de leesdag.
-  **Besluit 26 dec. (Marco):** het gewone jaarplan blijft live met zijn eigen lezingen (OT 1x, NT 2x, geen optionele lezing), maar met de
-  indeling van het voorstel: Psalm van de week, Zingen, Lezen (OT, dan NT), geen ochtend/avond; op het kaartje, de dagpagina en de
-  eenvoudige weergave (`tools/vandaag.js`, `leesplan` in lezer.py). Psalm van de week en `PSALMBOEKEN` staan in tools/jaarplan.py; t/m maandag 4 jan. 2027 is het Psalm 24 (`EERST`, Marco 26 dec.), daarna Psalm 1.
   Vijfde testvariant rooster-test-dagelijks/: hetzelfde plan met het NT 1x (hoogstens één NT-hoofdstuk per dag, 106 dagen zonder NT).
 - `tools/cantica.py`: 14 nieuwe NT- en 31 OT-canticles, alleen in het Engels (KJV/Brenton) via tools/brenton_psalmen.py
   (`maak_cant`) -> bronnen/en/cant-*.txt -> docs/en/psalms/; Engelse beginpagina: "Hymns and odes" en "Old Testament

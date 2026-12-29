@@ -1,15 +1,16 @@
-"""Het jaarplan (Marco 16 dec. 2026): de Bijbel in één jaar, chronologisch, Oude en Nieuwe Testament tegelijk.
+"""Het jaarplan (Marco 16 dec. 2026; nieuw rooster 29 dec. 2026): de Bijbel in één jaar, in het tempo van het Book of Common
+Prayer (1662), met elke dag een ochtend en een avond.
 
-  - Oude Testament: de hele Septuaginta in de orthodoxe canon (zonder 4 Makkabeeën, Marco 16 dec.) met de
-    Griekse delen van Enoch, één keer per jaar, in Marco's volgorde (OT hieronder);
-  - Nieuwe Testament: twee keer per jaar (dag 1–183 en 184–365), in Marco's volgorde (NT hieronder);
-  - per dag hele hoofdstukken, verdeeld op het aantal Griekse woorden;
-  - zingen: elke dag een psalm of een oudtestamentische canticle, en een NT-canticle (cyclus in tools/cantica.py). Alle psalmen
-    twee keer per jaar (psalm 118 in 11 delen, 9, 17, 68, 77, 88 en 105 in 2), met de OT-canticles aan het eind van elk van de
-    vijf psalmboeken (PSALMBOEKEN, Marco 26 dec.);
-  - indeling op de site (Marco 26 dec.): psalm van de week, zingen, lezen (OT, dan NT); geen ochtend en avond meer.
-Dag 1 = 1 januari; in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag (in lezer.js).
-Uitgewerkt voorstel: Claude-document "Jaarplan lezen en zingen (voorstel)".
+  - vier leesreeksen naast elkaar ('boekenleggers'), elk in Marco's volgorde, hele hoofdstukken, verdeeld op Griekse woorden:
+      ochtend OT = Enoch, Wet en Profeten (OCHTEND_OT)        avond OT = Job, geschiedenis en wijsheid (de rest van OT)
+      ochtend NT = evangeliën en Handelingen (EVANGELIE)      avond NT = de brieven
+    Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, die
+    worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
+  - zingen: de psalmen en de OT-odes vormen een cyclus van 39 dagen (ZANGCYCLUS): de dagporties van het BCP in de telling van de
+    Septuaginta, met de odes in tijdsvolgorde na elk van de vijf psalmboeken (Psalm 40, 71, 88, 105, 151). De cyclus begint elk
+    jaar op 1 januari opnieuw. Daarnaast elke ochtend en elke avond één NT-ode (cantica.CYCLUS), en de psalm van de week.
+Dag 1 = 1 januari; in een schrikkeljaar tellen 28 en 29 februari als dezelfde dag (in vandaag.js).
+Voorstel met toelichting: Claude-document "Leesrooster in het tempo van het Book of Common Prayer".
 """
 import os
 import re
@@ -34,7 +35,11 @@ NT = ["jakobus", "galaten", "matteus", "1-tessalonicenzen", "2-tessalonicenzen",
       "1-timoteus", "titus", "1-petrus", "2-petrus", "2-timoteus", "judas", "hebreeen", "johannes", "1-johannes",
       "2-johannes", "3-johannes", "openbaring"]
 
-DAGEN, RONDE = 365, 182          # dagen in het plan; de eerste ronde psalmen en OT-canticles (de tweede is een dag langer)
+DAGEN = 365
+OCHTEND_OT = {"enoch", "genesis", "exodus", "leviticus", "numeri", "deuteronomium", "obadja", "joel", "jona", "amos", "hosea",
+              "micha", "jesaja", "nahum", "sefanja", "habakuk", "jeremia", "klaagliederen", "baruch", "brief-van-jeremia",
+              "ezechiel", "susanna", "daniel", "bel", "haggai", "zacharia", "maleachi"}
+EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 
 # psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Tot en met de datum in EERST is het die psalm,
 # daarna Psalm 1 (tot en met zondag 10 januari 2027); na de laatste begint de lijst opnieuw. De browser rekent de week uit
@@ -43,23 +48,49 @@ MAANDAG = "2027-01-04"
 EERST = (24, "2027-01-04")        # Marco 26 dec.: tot en met deze datum Psalm 24; daarna de gewone lijst (Psalm 1 vanaf dinsdag 5 januari)
 WEEKPSALMEN = [*range(1, 19), 24, 33, 39, 94, 97, 104, 116, 118]
 
-# De vijf psalmboeken in de Septuaginta-telling: (laatste psalm, canticles erna). De eerste vier boeken eindigen met een
-# lofprijzing (40:14, 71:18-19, 88:53, 105:48); het vijfde loopt tot en met Psalm 151. De canticles staan in canonieke volgorde, met
-# bij elkaar horende stukken in één groep (indeling Claude, 26 dec.).
-PSALMBOEKEN = [
-    (40, ["cant-mouses-zee", "cant-mouses-1", "cant-mouses-2", "cant-anna", "cant-david", "cant-ioudith", "cant-tobit-1",
-          "cant-tobit-2", "cant-manasses"]),
-    (71, [f"cant-hooglied-{i}" for i in range(1, 7)]),
-    (88, ["cant-wijsheid", "cant-sirach", "cant-ionas", "cant-ambakoum"]),
-    (105, ["cant-wijngaard", "cant-esaias-12", "cant-esaias-26a", "cant-esaias-26b", "cant-ezekias", "cant-esaias-42",
-           "cant-ieremias-14"]),
-    (151, [f"cant-klaagliederen-{i}" for i in range(1, 6)] + ["cant-azarias", "cant-gezegend", "cant-drie-jongemannen"]),
+# Psalmen en OT-odes: 39 dagen, per dag (ochtend, avond) (Marco 29 dec. 2026). Getal = psalm (van-tot, of psalm:vers-vers), woord = ode
+# (cant-<woord>). Alleen Psalm 40-42 is ten opzichte van het BCP gesplitst: het eerste psalmboek eindigt na Psalm 40.
+ZANGCYCLUS = [
+    ("1-5", "6-8"),
+    ("9-10", "11-13"),
+    ("14-16", "17"),
+    ("18-20", "21-22"),
+    ("23-25", "26-28"),
+    ("29-30", "31-33"),
+    ("34-35", "36"),
+    ("37-39", "40 mouses-zee"),
+    ("mouses-1", "mouses-2 anna david"),
+    ("41-42", "43-45"),
+    ("46-48", "49-51"),
+    ("52-54", "55-57"),
+    ("58-60", "61-63"),
+    ("64-66", "67"),
+    ("68-69", "70-71"),
+    ("hooglied-1 hooglied-2", "hooglied-3 hooglied-4"),
+    ("hooglied-5", "hooglied-6 wijsheid"),
+    ("72-73", "74-76"),
+    ("77", "78-80"),
+    ("81-84", "85-87"),
+    ("88", "ionas tobit-1 tobit-2"),
+    ("wijngaard esaias-12 esaias-26a esaias-26b", "89-91"),
+    ("92-93", "94-96"),
+    ("97-100", "101-102"),
+    ("103", "104"),
+    ("105", "ezekias esaias-42 manasses"),
+    ("ambakoum", "ioudith ieremias-14"),
+    ("106", "107-108"),
+    ("109-112", "113"),
+    ("114-117", "118:1-32"),
+    ("118:33-72", "118:73-104"),
+    ("118:105-144", "118:145-176"),
+    ("119-124", "125-130"),
+    ("131-134", "135-137"),
+    ("138-140", "141-142"),
+    ("143-145", "146-151"),
+    ("klaagliederen-1", "klaagliederen-2"),
+    ("klaagliederen-3", "klaagliederen-4 klaagliederen-5"),
+    ("azarias gezegend", "drie-jongemannen sirach"),
 ]
-
-SPLIT = {9: [(1, 21), (22, 39)], 17: [(1, 25), (26, 51)], 68: [(1, 19), (20, 37)], 77: [(1, 39), (40, 72)],
-         88: [(1, 19), (20, 53)], 105: [(1, 23), (24, 48)]}
-LET = ["Alef", "Beth", "Gimel", "Daleth", "He", "Wau", "Zain", "Heth", "Teth", "Jod", "Kaf", "Lamed", "Mem", "Nun",
-       "Samech", "Ain", "Pe", "Tsade", "Kof", "Resj", "Sin", "Tau"]
 
 
 def woorden(deel, slug):
@@ -94,71 +125,72 @@ def verdeel(chs, dagen):
     return out
 
 
-# hoofdstukken die op dezelfde dag gelezen worden (Marco 20 dec.: Openbaring 2-3, de brieven aan de gemeenten)
-SAMEN = [("openbaring", "2", "3")]
-
-
-def verdeel_samen(chs, dagen):
-    """verdeel(), maar de hoofdstukken uit SAMEN blijven bij elkaar."""
-    groepen = []
-    for x in chs:
-        if groepen and any(x[0] == b and x[1] == tot and groepen[-1][-1][:2] == (b, van) for b, van, tot in SAMEN):
-            groepen[-1].append(x)
-        else:
-            groepen.append([x])
-    dag = verdeel([(g, None, sum(w for *_, w in g)) for g in groepen], dagen)
-    return [[x for g, _, _ in d for x in g] for d in dag]
-
-
-def psalmen():
-    """De 167 zang-eenheden: (psalm, eerste vers of None, laatste vers of None, rubriek)."""
-    units = []
-    for p in range(1, 152):
-        if p == 118:
-            units += [(118, k * 16 + 1, k * 16 + 16, f"{LET[2 * k]}–{LET[2 * k + 1]}") for k in range(11)]
-        elif p in SPLIT:
-            units += [(p, a, b, "") for a, b in SPLIT[p]]
-        else:
-            units.append((p, None, None, ""))
-    return units
-
-
-def ot_liederen():
-    """Per dag van het jaar [['ps', ...], ...] of [['cant', slug]]: in elke ronde (half jaar) alle psalmen op volgorde, met
-    de OT-canticles na het laatste lied van elk psalmboek (PSALMBOEKEN)."""
-    assert sorted(c for _, cs in PSALMBOEKEN for c in cs) == sorted(c[0] for c in cantica.OT)
-    pw = {int(c): w for c, w in woorden("lxx", "psalmen")}
-    eind = {p: cs for p, cs in PSALMBOEKEN}
+def zangdeel(tekst):
+    """'40 mouses-zee' -> [('ps', 40, None, None), ('cant', 'cant-mouses-zee')]"""
     uit = []
-    for dagen in (RONDE, DAGEN - RONDE):
-        units = [[["ps", *u]] for u in psalmen()]
-        while len(units) + len(cantica.OT) > dagen:                      # twee korte naburige psalmen op één dag, niet over een boekgrens heen
-            kand = [(pw[a[0][1]] + pw[b[0][1]], k) for k, (a, b) in enumerate(zip(units, units[1:]))
-                    if len(a) == len(b) == 1 and a[0][2] is None and b[0][2] is None and a[0][1] not in eind]
-            k = min(kand)[1]
-            units[k] += units.pop(k + 1)
-        ronde = []
-        for i, u in enumerate(units):
-            ronde.append(u)
-            p = u[-1][1]
-            if p in eind and (i + 1 == len(units) or units[i + 1][0][1] != p):      # ook na het laatste deel van een psalm
-                ronde += [[["cant", c]] for c in eind[p]]
-        assert len(ronde) == dagen, len(ronde)
-        uit += ronde
+    for x in tekst.split():
+        if not x[0].isdigit():
+            uit.append(("cant", "cant-" + x))
+        elif ":" in x:
+            p, vs = x.split(":")
+            uit.append(("ps", int(p), *map(int, vs.split("-"))))
+        else:
+            van, _, tot = x.partition("-")
+            uit += [("ps", p, None, None) for p in range(int(van), int(tot or van) + 1)]
     return uit
 
 
+def controleer_cyclus():
+    """Elke psalm en elke OT-ode precies één keer in de zangcyclus."""
+    alles = [x for dag in ZANGCYCLUS for deel in dag for x in zangdeel(deel)]
+    ps = [x[1] for x in alles if x[0] == "ps" and x[2] is None]
+    v118 = [v for x in alles if x[0] == "ps" and x[2] for v in range(x[2], x[3] + 1)]
+    odes = [x[1] for x in alles if x[0] == "cant"]
+    if (ps != [p for p in range(1, 152) if p != 118] or v118 != list(range(1, 177))
+            or sorted(odes) != sorted(c[0] for c in cantica.OT)):
+        raise SystemExit("tools/jaarplan.py: ZANGCYCLUS bevat niet elke psalm en elke OT-ode (cantica.OT) precies één keer")
+
+
+def nt_lezingen():
+    """(ochtend, avond): 365 lezingen elk. Drie rondes evangeliën en Handelingen, drie rondes brieven, dan Openbaring op de
+    plaatsen die overblijven (eerst alleen 's ochtends, de laatste dagen ook 's avonds)."""
+    ch = lambda s: [[x[:2]] for x in hoofdstukken((s,), "nt")]
+    samen = lambda lijst, paren: [sum(lijst[i:i + 2], []) if i + 1 in paren else lijst[i]
+                                  for i in range(len(lijst)) if i not in paren]
+    ochtend = [x for s in NT if s in EVANGELIE for x in ch(s)] * 3
+    brieven = [x for s in NT if s not in EVANGELIE and s != "openbaring" for x in ch(s)]
+    k = brieven.index([("2-johannes", "1")])                    # 2 en 3 Johannes op één avond
+    avond = (brieven[:k] + [brieven[k] + brieven[k + 1]] + brieven[k + 2:]) * 3
+    # Openbaring 2-3 bij elkaar (Marco 20 dec.); 10-11 en 15-16 ook, zodat het precies past
+    op = samen(ch("openbaring"), {2, 10, 15})
+    if len(ochtend) + len(avond) + len(op) != 2 * DAGEN:
+        raise SystemExit("tools/jaarplan.py: het NT past niet in 730 lezingen")
+    while op:
+        if len(ochtend) <= len(avond):
+            ochtend.append(op.pop(0))
+        else:
+            avond.append(op.pop(0))
+    return ochtend, avond
+
+
 def plan():
-    """-> 365 dagen: {'o': [[slug, h], ...], 'n': [[slug, h], ...], 'z': OT-lied, 'c': NT-canticle}
-    met OT-lied = [['ps', psalm, van, tot, rubriek], ...] (soms twee psalmen) of [['cant', slug]]."""
-    ot = [c for spec in OT for c in hoofdstukken(spec, "lxx")]
-    nt = [c for s in NT for c in hoofdstukken((s,), "nt")]
-    o = verdeel(ot, DAGEN)
-    n = verdeel_samen(nt, 183) + verdeel_samen(nt, 182)
-    return [{"o": [[s, c] for s, c, _ in o[i]], "n": [[s, c] for s, c, _ in n[i]], "z": z,
-             "c": cantica.CYCLUS[i % len(cantica.CYCLUS)]} for i, z in enumerate(ot_liederen())]
+    """-> 365 dagen: [ochtend, avond], elk {'z': psalmen/OT-odes, 'o': [[slug, h], ...], 'n': [[slug, h], ...], 'c': NT-ode}
+    met z = [('ps', psalm, van, tot) of ('cant', slug), ...] (van/tot None = de hele psalm)."""
+    controleer_cyclus()
+    ot = [c for spec in OT if spec[0] != "psalmen" for c in hoofdstukken(spec, "lxx")]
+    o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]
+    n = nt_lezingen()
+    m = len(cantica.CYCLUS)
+    uit = []
+    for i in range(DAGEN):
+        # twee NT-odes per dag; bij een even aantal schuift de reeks na elke ronde één op, zodat ochtend en avond wisselen
+        k = 2 * i + (i // (m // 2) if m % 2 == 0 else 0)
+        uit.append([{"z": zangdeel(ZANGCYCLUS[i % len(ZANGCYCLUS)][d]), "o": [[s, c] for s, c, _ in o[d][i]],
+                     "n": [list(x) for x in n[d][i]], "c": cantica.CYCLUS[(k + d) % m]} for d in (0, 1)])
+    return uit
 
 
 if __name__ == "__main__":
-    d = plan()
-    print(len(d), d[0], d[349], sep="\n")
+    for i, (a, b) in enumerate(plan(), 1):
+        if i in (1, 191, 352, 360, 361, 365):
+            print(i, a, b, sep="\n")

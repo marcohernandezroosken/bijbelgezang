@@ -1,4 +1,7 @@
-"""Testversie van het nieuwe leesrooster (Marco 25 dec. 2026). Marco 26 dec.: het gewone jaarplan
+"""LET OP: sinds 29 dec. 2026 (ochtend- en avondrooster live) niet meer aangeroepen; de testpagina's in docs/ blijven staan zoals ze
+zijn. Dit script werkt alleen nog met tools/jaarplan.py van vóór die datum.
+
+Testversie van het nieuwe leesrooster (Marco 25 dec. 2026). Marco 26 dec.: het gewone jaarplan
 (tools/jaarplan.py) blijft op de site, met de indeling van dit voorstel; deze testversies blijven ernaast staan.
 
   - psalm van de week, bovenaan (WEEKPSALMEN in jaarplan.py, de psalmen met eigen vertaling): elke maandag de volgende; de eerste

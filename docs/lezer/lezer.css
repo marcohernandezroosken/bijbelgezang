@@ -168,7 +168,27 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .lz .pl-verv{text-align:center;color:var(--accent);font-size:1.3em;margin:1.2em 0 .4em;font-weight:600}
 .pldeel h2{font-size:1.3em;margin:1.8em 0 .6em;color:var(--accent);text-align:center}
 .pldeel h2 a{color:inherit;text-decoration:none}.pldeel h2 small{font-size:.6em;color:var(--mute);font-weight:400}
-.plzang{list-style:none;padding:0;text-align:center;line-height:1.9}.plzang a{color:var(--accent)}
+.pldeel h2,.pldeel h3{font-size:1.3em;margin:1.4em 0 .5em;color:var(--accent);text-align:center;font-weight:600}
+.pldeel h2 a,.pldeel h3 a{color:inherit;text-decoration:none}.pldeel h2 .pl-en,.pldeel h3 .pl-en{font-weight:400;font-size:.55em;vertical-align:.25em}
+.pl-dag{text-align:center;color:var(--mute);margin:-.4em 0 1em;font-size:.95em}
+.pl-wissel{display:flex;justify-content:center;margin:0 0 1em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.92em}
+.pl-wissel a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:.4em 1.3em}
+.pl-wissel a:first-child{border-radius:999px 0 0 999px;border-right:0}.pl-wissel a:last-child{border-radius:0 999px 999px 0}
+.pl-wissel a.on{background:var(--accent);color:var(--paper)}
+.pl-inh{display:flex;flex-wrap:wrap;justify-content:center;gap:.4em;margin:0 0 1em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.84em}
+.pl-inh a{color:var(--accent);text-decoration:none;background:rgba(var(--accent-rgb),.06);border-radius:999px;padding:.35em .85em}
+.pl-soort{text-align:center;text-transform:uppercase;letter-spacing:.1em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.78em;color:var(--mute);
+ border-top:1px solid var(--line);margin:3em 0 0;padding-top:1.4em}
+.pl-soort,.pldeel{scroll-margin-top:3.5em}
+.ztekst{max-width:34em;margin:0 auto;line-height:1.55}
+.zv{position:relative;padding-left:2em;margin:0 0 .55em}
+.zv .zn{position:absolute;left:0;top:.35em;font-size:.62em;color:var(--accent)}
+.zv.glo{margin-top:1.1em}.zv.glo .zn{position:static;display:block}
+.zr{display:block;padding-left:1.2em;text-indent:-1.2em}.zr.in{padding-left:2.6em}
+.zt,.zr1,.zk{color:var(--accent);font-size:.88em;margin:.2em 0 .7em}
+.zt{text-align:center;font-style:italic}
+.zmee{text-align:center;margin:.9em 0 0;font-size:.88em}.zmee a{color:var(--accent)}
+.zmee svg{width:.75em;height:.75em;fill:currentColor;margin-right:.4em}
 .par.one[data-t=n] .vr.ni::before{content:"";display:inline-block;width:1.6em}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
 .par.one .vr,.par.one .c{display:inline}

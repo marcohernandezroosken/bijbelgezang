@@ -204,7 +204,27 @@ CSS = """
 .lz .pl-verv{text-align:center;color:var(--accent);font-size:1.3em;margin:1.2em 0 .4em;font-weight:600}
 .pldeel h2{font-size:1.3em;margin:1.8em 0 .6em;color:var(--accent);text-align:center}
 .pldeel h2 a{color:inherit;text-decoration:none}.pldeel h2 small{font-size:.6em;color:var(--mute);font-weight:400}
-.plzang{list-style:none;padding:0;text-align:center;line-height:1.9}.plzang a{color:var(--accent)}
+.pldeel h2,.pldeel h3{font-size:1.3em;margin:1.4em 0 .5em;color:var(--accent);text-align:center;font-weight:600}
+.pldeel h2 a,.pldeel h3 a{color:inherit;text-decoration:none}.pldeel h2 .pl-en,.pldeel h3 .pl-en{font-weight:400;font-size:.55em;vertical-align:.25em}
+.pl-dag{text-align:center;color:var(--mute);margin:-.4em 0 1em;font-size:.95em}
+.pl-wissel{display:flex;justify-content:center;margin:0 0 1em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.92em}
+.pl-wissel a{color:var(--accent);text-decoration:none;border:1px solid var(--accent);padding:.4em 1.3em}
+.pl-wissel a:first-child{border-radius:999px 0 0 999px;border-right:0}.pl-wissel a:last-child{border-radius:0 999px 999px 0}
+.pl-wissel a.on{background:var(--accent);color:var(--paper)}
+.pl-inh{display:flex;flex-wrap:wrap;justify-content:center;gap:.4em;margin:0 0 1em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.84em}
+.pl-inh a{color:var(--accent);text-decoration:none;background:rgba(var(--accent-rgb),.06);border-radius:999px;padding:.35em .85em}
+.pl-soort{text-align:center;text-transform:uppercase;letter-spacing:.1em;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.78em;color:var(--mute);
+ border-top:1px solid var(--line);margin:3em 0 0;padding-top:1.4em}
+.pl-soort,.pldeel{scroll-margin-top:3.5em}
+.ztekst{max-width:34em;margin:0 auto;line-height:1.55}
+.zv{position:relative;padding-left:2em;margin:0 0 .55em}
+.zv .zn{position:absolute;left:0;top:.35em;font-size:.62em;color:var(--accent)}
+.zv.glo{margin-top:1.1em}.zv.glo .zn{position:static;display:block}
+.zr{display:block;padding-left:1.2em;text-indent:-1.2em}.zr.in{padding-left:2.6em}
+.zt,.zr1,.zk{color:var(--accent);font-size:.88em;margin:.2em 0 .7em}
+.zt{text-align:center;font-style:italic}
+.zmee{text-align:center;margin:.9em 0 0;font-size:.88em}.zmee a{color:var(--accent)}
+.zmee svg{width:.75em;height:.75em;fill:currentColor;margin-right:.4em}
 .par.one[data-t=n] .vr.ni::before{content:"";display:inline-block;width:1.6em}
 /* één tekst: doorlopend als gewone tekst, alinea's uit het Grieks */
 .par.one .vr,.par.one .c{display:inline}
@@ -485,8 +505,6 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     plandata = jaarplan_json(lz_dir, boeken, nl, root_dir=os.path.dirname(lz_dir))
     if JAARPLAN_AAN:
         leesplan(out_dir, site, plandata, boeken, nl, root)
-        import rooster_test                    # testversie van het nieuwe leesrooster (Marco 25 dec.), tools/rooster_test.py
-        rooster_test.maak(os.path.dirname(lz_dir), out_dir, site, plandata, page, BAR, pp.taal_knop)
     seq = [(b, c) for b in boeken for c in b[4]]
     href = lambda b, c: f'{b[2]}-{c}.html'
     label = lambda b, c: b[1] if len(b[4]) == 1 else f'{b[1]} {c}'
@@ -663,14 +681,14 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
     bestaat = lambda rel: os.path.exists(os.path.join(root_dir, rel))
     zang = {}
 
-    def ps_key(p, a, b, rub):
+    def ps_key(p, a=None, b=None):
         k = f'ps{p}' + (f':{a}-{b}' if a else '')
         if k not in zang:
             vs = f':{a}–{b}' if a else ''
             nlv = nl.get(('psalmen', p), {}).get('v', {})
             nums = [int(v) for v in nlv if v.isdigit()]
             ned = bestaat(f'psalmen/psalm{p}.html') and nums and max(nums) >= (b or 0)
-            zang[k] = {'nl': [f'Psalm {p}{vs}' + (f' ({rub})' if rub else ''),
+            zang[k] = {'nl': [f'Psalm {p}{vs}',
                               f'psalmen/psalm{p}.html' if ned else f'brenton/psalm{p}.html' if bestaat(f'brenton/psalm{p}.html')
                               else f'en/psalms/psalm{p}.html', 0 if ned else 1],      # Psalm 118 vanaf vers 17: alleen op de Engelse site
                        'en': [f'Psalm {p}{vs}', f'en/psalms/psalm{p}.html', 0]}
@@ -694,8 +712,10 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
         return slug
     uit = []
     for d in dagen:
-        z = [ps_key(*x[1:]) if x[0] == 'ps' else c_key(x[1]) for x in d['z']]
-        uit.append({'n': d['n'], 'o': d['o'], 'z': z, 'c': c_key(d['c'])})
+        uit.append([{'z': [ps_key(*x[1:]) if x[0] == 'ps' else c_key(x[1]) for x in deel['z']],
+                     'o': deel['o'], 'n': deel['n'], 'c': c_key(deel['c'])} for deel in d])      # [ochtend, avond]
+    for p in {*jaarplan.WEEKPSALMEN, jaarplan.EERST[0]}:
+        ps_key(p)
     data = {'boek': boek, 'zang': zang, 'maandag': jaarplan.MAANDAG, 'week': jaarplan.WEEKPSALMEN, 'eerst': jaarplan.EERST, 'dagen': uit}
     txt = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
     path = os.path.join(lz_dir, 'jaarplan.json')
@@ -705,34 +725,44 @@ def jaarplan_json(lz_dir, boeken, nl, root_dir):
 
 
 PLAN_T = {
-    'nl': dict(titel='Bijbel in een jaar', dag='Dag', zingen='Zingen', vorige='Vorige dag', volgende='Volgende dag',
-               terug='Bijbel', engels='Engels', grieks='met Grieks eronder', zonder='zonder Grieks', map='plan', bestand='dag',
-               eenvoudig='Eenvoudige weergave', gewoon='Gewone weergave', e_bestand='eenvoudig',
+    'nl': dict(titel='Bijbel in een jaar', dag='dag', delen=('Ochtend', 'Avond'), slugs=('ochtend', 'avond'), bestand='dag',
+               week='Psalm van de week', psalmen='Psalmen', odes='Odes', psodes='Psalmen en odes', ot='Oude Testament',
+               nt='Nieuwe Testament', ode='Ode', zing='Zing mee', terug='Bijbel', engels='Engels', grieks='met Grieks eronder',
+               zonder='zonder Grieks', eenvoudig='Eenvoudige weergave', gewoon='Gewone weergave', e_bestand='eenvoudig',
+               maanden='januari februari maart april mei juni juli augustus september oktober november december'.split(),
                hint='Zonder versnummers en opmaak: handig om voor te laten lezen met een app zoals ElevenReader.'),
-    'en': dict(titel='Bible in a year', dag='Day', zingen='Sing', vorige='Previous day', volgende='Next day',
-               terug='Bible', engels='English', grieks='with Greek below', zonder='without Greek', map='plan', bestand='day',
-               eenvoudig='Simple view', gewoon='Normal view', e_bestand='simple',
+    'en': dict(titel='Bible in a year', dag='day', delen=('Morning', 'Evening'), slugs=('morning', 'evening'), bestand='day',
+               week='Psalm of the week', psalmen='Psalms', odes='Odes', psodes='Psalms and odes', ot='Old Testament',
+               nt='New Testament', ode='Ode', zing='Sing along', terug='Bible', engels='English', grieks='with Greek below',
+               zonder='without Greek', eenvoudig='Simple view', gewoon='Normal view', e_bestand='simple',
+               maanden='January February March April May June July August September October November December'.split(),
                hint='Without verse numbers and layout: handy for a read-aloud app such as ElevenReader.'),
 }
 
 
 def leesplan(out_dir, site, data, boeken, nl, root):
-    """Bijbel in een jaar, per dag (Marco 19 dec.):
-    - plan/dag-<n>.html (Engels day-<n>.html): de gewone weergave, zoals een hoofdstuk in de Bijbel (versnummers, alinea's,
-      taalkeuze en Parallel); lezer.js haalt de hoofdstukken van die dag op uit de hoofdstukpagina's (zo blijft de site klein).
-    - plan/dag-<n>-eenvoudig.html (day-<n>-simple.html) en ...-gr.html: kale tekst zonder versnummers, in alinea's, om voor te
-      laten lezen met een app zoals ElevenReader; -gr met het Grieks onder elk vers.
-    Bovenaan de psalm van de week (vandaag.js, uit de datum) en de gezangen, daarna het lezen, OT en dan NT (Marco 26 dec.). Nederlands: de eigen vertaling waar die er is, anders Engels; Engels: Brenton/KJV."""
+    """Bijbel in een jaar: per dag een leespagina voor de ochtend en een voor de avond, met alles achter elkaar, ook de tekst die
+    gezongen wordt (Marco 29 dec.). Volgorde: psalm van de week, psalmen of OT-odes, OT-lezing, NT-lezing, NT-ode.
+    - plan/dag-<n>-ochtend.html en -avond.html (Engels day-<n>-morning, -evening): de gewone weergave. lezer.js haalt de hoofdstukken
+      op uit de hoofdstukpagina's en de zangteksten uit ../zang/<gezang>.html (zo blijft de site klein); de psalm van de week
+      hangt van de datum af en komt van vandaag.js;
+    - ...-eenvoudig.html (-simple.html) en ...-gr.html: kale tekst zonder versnummers, in alinea's, om voor te laten lezen met een
+      app zoals ElevenReader, alles in de pagina zelf; -gr met het Grieks onder elk vers van de lezingen;
+    - plan/dag-<n>.html (het adres van vóór 29 dec.) stuurt door naar de ochtend of, vanaf 15 uur, de avond.
+    Nederlands: de eigen vertaling waar die er is, anders Engels; Engels: Brenton/KJV."""
+    import datetime
+    import zangtekst
     T = PLAN_T[site]
-    d_out = os.path.join(out_dir, T['map'])
+    d_out, z_out = os.path.join(out_dir, 'plan'), os.path.join(out_dir, 'zang')
     os.makedirs(d_out, exist_ok=True)
+    os.makedirs(z_out, exist_ok=True)
+    docs = os.path.normpath(os.path.join(out_dir, root))
     info = {b[2]: b for b in boeken}
     nlsite = site == 'nl'
     esc = html.escape
     proot = '../' + root                                   # docs/, gezien vanuit plan/
     base = '../' if nlsite else '../' + root + 'lezer/'      # lezer.css/js
     ander = proot + ('en/bible/plan/' if nlsite else 'lezer/plan/')
-    PT_ANDER = PLAN_T['en' if nlsite else 'nl']
 
     def schoon_en(slug, t):
         if slug in OPMAAK_EN:
@@ -763,7 +793,7 @@ def leesplan(out_dir, site, data, boeken, nl, root):
             taal = 'en'
         gr = {v: t for v, t, _, _ in b[5].get(c, [])}
         kop = esc(naam(slug, c)) + (f' <small>({T["engels"]})</small>' if nlsite and taal == 'en' else '')
-        out = [f'<h2>{kop}</h2>']
+        out = [f'<h3>{kop}</h3>']
         if grieks:                       # per vers, met het Grieks eronder
             for v, _, t in tekst:
                 if t:
@@ -782,66 +812,112 @@ def leesplan(out_dir, site, data, boeken, nl, root):
 
     css = (':root{color-scheme:light dark}body{font-family:Georgia,"Times New Roman",serif;max-width:40em;margin:0 auto;'
            'padding:1.2em 1.1em 3em;line-height:1.6;font-size:1.08em}h1{font-size:1.5em;margin:.2em 0 .1em}'
-           'h2{font-size:1.15em;margin:1.6em 0 .4em}h2 small{font-weight:400;font-size:.75em}p{margin:0 0 .7em}'
+           'h2{font-size:1.25em;margin:1.8em 0 .3em}h3{font-size:1.08em;margin:1.3em 0 .4em}h3 small{font-weight:400;font-size:.8em}p{margin:0 0 .7em}'
            'p.gr{font-style:italic;opacity:.8;margin-bottom:.9em}nav{font-family:system-ui,sans-serif;font-size:.85em;margin:0 0 1em}'
            'nav a{margin-right:1em}a{color:#a33}@media(prefers-color-scheme:dark){a{color:#e08a7c}}')
     geschreven = set()
 
-    def schrijf(naam_, doc):
-        geschreven.add(naam_)
-        path = os.path.join(d_out, naam_)
+    def schrijf(naam_, doc, map_=d_out):
+        path = os.path.join(map_, naam_)
+        geschreven.add(path)
         if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
             open(path, 'w', encoding='utf-8').write(doc)
 
-    for n, x in enumerate(data['dagen'], 1):
-        dag = lambda m, suf='': f'{T["bestand"]}-{m}{suf}.html'
-        vor, volg = 365 if n == 1 else n - 1, 1 if n == 365 else n + 1
-        zang = []
-        for k in x['z'] + [x['c']]:
-            z = data['zang'][k]['nl' if nlsite else 'en']
-            zang.append(f'<li><a href="{esc(proot + z[1])}">'
-                        f'{esc(z[0])}</a>' + (f' ({T["engels"]})' if nlsite and z[2] else '') + '</li>')
-        zang = f'<h2>{T["zingen"]}</h2>\n<ul class="plzang">\n' + '\n'.join(zang) + '\n</ul>\n'
-        titel = f'{T["titel"]}, {T["dag"].lower()} {n}'
-        week = lambda vorm, inh='': (f'<div id="vandaag" data-dag="{n}" data-vorm="{vorm}">{inh}</div>'
-                                     f'<script src="{base}vandaag.js" data-root="{proot}" data-site="{site}"></script>\n')
-        e = '-' + T['e_bestand']
-        # de eenvoudige weergave (kaal), met en zonder Grieks
-        for grieks in (False, True):
-            g = '-gr' if grieks else ''
-            body = '\n'.join(kaal_hoofdstuk(sl, c, grieks) for sl, c in x['o'] + x['n'])
-            doc = (f'<!DOCTYPE html>\n<html lang="{site}">\n<head>\n<meta charset="utf-8">\n'
-                   f'<meta name="viewport" content="width=device-width,initial-scale=1">\n'
-                   f'<title>{titel}</title>\n<style>{css}</style>\n</head>\n<body>\n'
-                   f'<nav><a href="{dag(n)}">{T["gewoon"]}</a><a href="{dag(vor, e + g)}">‹ {T["vorige"]}</a>'
-                   f'<a href="{dag(volg, e + g)}">{T["volgende"]} ›</a><a href="{dag(n, e + ("" if grieks else "-gr"))}">'
-                   f'{T["zonder"] if grieks else T["grieks"]}</a></nav>\n'
-                   f'<main>\n<h1>{titel}</h1>\n{week("kaal")}{zang}{body}\n</main>\n</body>\n</html>\n')
-            schrijf(dag(n, e + g), doc)
-        # de gewone weergave: de hoofdstukken haalt lezer.js op
-        seq = x['o'] + x['n']
-        chs = [[f'{sl}-{c}', naam(sl, c)] for sl, c in seq]
-        head = 0                     # Marco 21 dec.: opeenvolgende hoofdstukken altijd als één kop ('Openbaring 2–3')
+    # de gezongen teksten, uit de meezing-pagina's: zang/<gezang>.html (gewoon) en, voor de psalm van de week, -kaal.html
+    weekps = {f'ps{p}' for p in (*data['week'], data['eerst'][0])}
+    zkaal = {}
+    zfile = lambda k: k.replace(':', '-')
+    for k, z in data['zang'].items():
+        naam_, pad, eng = z['nl' if nlsite else 'en']
+        naam_ = re.sub(r' \(.*\)$', '', naam_)
+        m = re.fullmatch(r'ps\d+:(\d+)-(\d+)', k)
+        blokken = zangtekst.lees(os.path.join(docs, pad), *(map(int, m.groups()) if m else ()))
+        taal = 'en' if eng or not nlsite else 'nl'
+        label = f' <small class="pl-en">{T["engels"]}</small>' if eng else ''
+        href = esc(proot + pad)
+        schrijf(zfile(k) + '.html', f'<h3><a href="{href}">{esc(naam_)}</a>{label}</h3>\n<div class="ztekst" lang="{taal}">\n'
+                f'{zangtekst.als_html(blokken)}\n</div>\n<p class="zmee"><a href="{href}">{PLAY}{T["zing"]}</a></p>\n', z_out)
+        zkaal[k] = f'<h3>{esc(naam_)}' + (f' <small>({T["engels"]})</small>' if eng else '') + f'</h3>\n{zangtekst.als_kaal(blokken, taal)}'
+        if k in weekps:
+            schrijf(zfile(k) + '-kaal.html', zkaal[k], z_out)
+
+    def weekpsalm(datum):                # zelfde regel als weekpsalm() in tools/vandaag.js
+        dagen = (datum - datetime.date.fromisoformat(data['maandag'])).days
+        if datum <= datetime.date.fromisoformat(data['eerst'][1]):
+            return data['eerst'][0]
+        return data['week'][max(0, dagen // 7) % len(data['week'])]
+
+    def koppen(lijst):                   # Marco 21 dec.: opeenvolgende hoofdstukken altijd als één kop ('Openbaring 2–3')
+        chs, head = [[f'{sl}-{c}', naam(sl, c)] for sl, c in lijst], 0
         for k in range(1, len(chs)):
-            (s0, c0), (s1, c1) = seq[k - 1], seq[k]
+            (s0, c0), (s1, c1) = lijst[k - 1], lijst[k]
             if s0 == s1 and c0.isdigit() and c1.isdigit() and int(c1) == int(c0) + 1:
-                chs[head][1] = naam(s0, seq[head][1]) + f'–{c1}'
+                chs[head][1] = naam(s0, lijst[head][1]) + f'–{c1}'
                 chs[k][1] = ''
             else:
                 head = k
-        nav = lambda cls='': (f'<nav class="pnav {cls}"><a class="prev" href="{dag(vor)}" title="{T["vorige"]}" aria-label="{T["vorige"]}">‹</a>'
+        return chs
+
+    e = '-' + T['e_bestand']
+    A = PLAN_T['en' if nlsite else 'nl']
+    reeks = [(n, d) for n in range(1, len(data['dagen']) + 1) for d in (0, 1)]
+    adres = lambda i, suf='', P=T: f'{P["bestand"]}-{reeks[i % len(reeks)][0]}-{P["slugs"][reeks[i % len(reeks)][1]]}{suf}.html'
+    for i, (n, d) in enumerate(reeks):
+        x = data['dagen'][n - 1][d]
+        datum = datetime.date(int(data['maandag'][:4]), 1, 1) + datetime.timedelta(n - 1)       # geen schrikkeljaar: 28 feb. = dag 59
+        dagnaam = f'{datum.day} {T["maanden"][datum.month - 1]}'
+        titel = f'{T["delen"][d]}, {dagnaam}'
+        buur = lambda j: f'{T["delen"][reeks[j % len(reeks)][1]]}, {T["dag"]} {reeks[j % len(reeks)][0]}'
+        psalm = [k.startswith('ps') for k in x['z']]
+        zkop = T['psalmen'] if all(psalm) else T['psodes'] if any(psalm) else T['odes']
+        script = f'<script src="{base}vandaag.js" data-root="{proot}" data-site="{site}"></script>\n'
+        # de eenvoudige weergave (kaal), met en zonder Grieks
+        wk = weekpsalm(datum)
+        for grieks in (False, True):
+            g = '-gr' if grieks else ''
+            lees_ = lambda lijst: '\n'.join(kaal_hoofdstuk(sl, c, grieks) for sl, c in lijst)
+            doc = (f'<!DOCTYPE html>\n<html lang="{site}">\n<head>\n<meta charset="utf-8">\n'
+                   f'<meta name="viewport" content="width=device-width,initial-scale=1">\n'
+                   f'<title>{titel}</title>\n<style>{css}</style>\n</head>\n<body>\n'
+                   f'<nav><a href="{adres(i)}">{T["gewoon"]}</a><a href="{adres(i - 1, e + g)}">‹ {buur(i - 1)}</a>'
+                   f'<a href="{adres(i + 1, e + g)}">{buur(i + 1)} ›</a><a href="{adres(i, e + ("" if grieks else "-gr"))}">'
+                   f'{T["zonder"] if grieks else T["grieks"]}</a></nav>\n<main>\n<h1>{titel}</h1>\n'
+                   f'<h2>{T["week"]}</h2>\n<div id="vandaag" data-dag="{n}" data-vorm="kaal" data-p="{wk}">\n{zkaal[f"ps{wk}"]}\n</div>\n{script}'
+                   f'<h2>{zkop}</h2>\n' + '\n'.join(zkaal[k] for k in x['z'])
+                   + f'\n<h2>{T["ot"]}</h2>\n{lees_(x["o"])}\n<h2>{T["nt"]}</h2>\n{lees_(x["n"])}\n'
+                   + f'<h2>{T["ode"]}</h2>\n{zkaal[x["c"]]}\n</main>\n</body>\n</html>\n')
+            schrijf(adres(i, e + g), doc)
+        # de gewone weergave
+        js = lambda v: esc(json.dumps(v, ensure_ascii=False))
+        ot, nt = koppen(x['o']), koppen(x['n'])
+        kort = lambda k: re.sub(r' \(.*\)$', '', data['zang'][k][site][0])
+        kop = lambda id_, t: f'<p class="pl-soort" id="{id_}">{t}</p>'
+        inhoud = ([('week', T['week'])] + [(zfile(k), kort(k)) for k in x['z']]
+                  + [(c, t) for c, t in ot + nt if t] + [(zfile(x['c']) + '-nt', kort(x['c']))])
+        nav = lambda cls='': (f'<nav class="pnav {cls}"><a class="prev" href="{adres(i - 1)}" title="{buur(i - 1)}" aria-label="{buur(i - 1)}">‹</a>'
                               f'<a class="home" href="../index.html">{T["terug"]}</a>'
-                              f'<a class="next" href="{dag(volg)}" title="{T["volgende"]}" aria-label="{T["volgende"]}">›</a></nav>')
-        body = (nav() + f'<h1 class="ch">{titel}</h1>'
-                + week('dag', zang)             # zonder JavaScript alleen de gezangen
-                + f'<p class="pl-eenv"><a class="lzbtn" href="{dag(n, e)}">{T["eenvoudig"]}</a> <span>{T["hint"]}</span></p>'
-                + BAR + f'<div class="plandag" id="plan" data-chs="{esc(json.dumps(chs, ensure_ascii=False))}"></div>'
+                              f'<a class="next" href="{adres(i + 1)}" title="{buur(i + 1)}" aria-label="{buur(i + 1)}">›</a></nav>')
+        wissel = ''.join(f'<a href="{adres(i - d + j)}"' + (' class="on" aria-current="page"' if j == d else '') + f'>{T["delen"][j]}</a>' for j in (0, 1))
+        zang = lambda ks, suf='': ''.join(f'<section class="pldeel plz" id="{zfile(k)}{suf}" data-zang="{zfile(k)}"><h3><a href="{esc(proot + data["zang"][k][site][1])}">{esc(kort(k))}</a></h3></section>' for k in ks)
+        body = (nav() + f'<h1 class="ch">{titel}</h1><p class="pl-dag">{T["titel"]}, {T["dag"]} {n}</p>'
+                f'<p class="pl-wissel">{wissel}</p>'
+                + '<nav class="pl-inh">' + ''.join(f'<a href="#{id_}">{esc(t)}</a>' for id_, t in inhoud) + '</nav>'
+                + f'<p class="pl-eenv"><a class="lzbtn" href="{adres(i, e)}">{T["eenvoudig"]}</a> <span>{T["hint"]}</span></p>'
+                + kop('week', T['week']) + f'<section class="pldeel plz" id="vandaag" data-dag="{n}" data-vorm="dag"></section>{script}'
+                + kop('gezang', zkop) + zang(x['z'])
+                + kop('ot', T['ot']) + BAR + f'<div class="plandag" data-chs="{js(ot)}"></div>'
+                + kop('nt', T['nt']) + f'<div class="plandag" data-chs="{js(nt)}"></div>'
+                + kop('ode', T['ode']) + zang([x['c']], '-nt')
                 + nav('bottom'))
-        knop = (pp.taal_knop(dag(n), ander + f'{PT_ANDER["bestand"]}-{n}.html', 'nl') if nlsite else
-                pp.taal_knop(ander + f'{PT_ANDER["bestand"]}-{n}.html', dag(n), 'en'))
-        schrijf(dag(n), page(titel, body, lang=site, base=base, knop=knop))
-    for f in glob.glob(os.path.join(d_out, '*.html')):
-        if os.path.basename(f) not in geschreven:
+        ander_ = ander + adres(i, P=A)
+        knop = pp.taal_knop(adres(i), ander_, 'nl') if nlsite else pp.taal_knop(ander_, adres(i), 'en')
+        schrijf(adres(i), page(titel, body, lang=site, base=base, knop=knop))
+        if d == 0:                       # het oude adres
+            schrijf(f'{T["bestand"]}-{n}.html', f'<!DOCTYPE html>\n<html lang="{site}">\n<head>\n<meta charset="utf-8">\n<title>{T["titel"]}, {T["dag"]} {n}</title>\n'
+                    f'<script>location.replace(new Date().getHours()<15?"{adres(i)}":"{adres(i + 1)}");</script>\n</head>\n<body>\n'
+                    f'<p><a href="{adres(i)}">{T["delen"][0]}</a> · <a href="{adres(i + 1)}">{T["delen"][1]}</a></p>\n</body>\n</html>\n')
+    for f in glob.glob(os.path.join(d_out, '*.html')) + glob.glob(os.path.join(z_out, '*.html')):
+        if f not in geschreven:
             os.remove(f)
 
 

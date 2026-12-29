@@ -4,7 +4,7 @@
  *   (bg_vb_par) en de taal van de parallelle tekst (bg_vb_t2). Parallel = per vers ONDER elkaar (Marco 19 dec.: naast elkaar
  *   brengt een voorlees-app zoals ElevenReader in de war).
  * - Geen voorleesfunctie meer op de site (Marco 19 dec.); in plaats daarvan het leesplan: blok "Vandaag" op de index met een
- *   link naar één eenvoudige pagina per dag (plan/dag-<n>.html, Engels plan/day-<n>.html), gemaakt door lezer.py.
+ *   leespagina voor de ochtend en een voor de avond (plan/dag-<n>-ochtend.html, Engels plan/day-<n>-morning.html), gemaakt door lezer.py.
  * - Concordantie (Marco 27 dec.): met de schakelaar bg_vb_cw wordt elk Grieks woord een link naar zijn lemma in de volledige
  *   concordantie; de lemma's per boek (concordantie/lemma/<slug>.json) worden dan pas opgehaald.
  * - Parse (Marco 27 dec.): bij aanwijzen of aantikken van een Grieks woord een venstertje met lemma, omschrijving en vorm;
@@ -214,10 +214,10 @@
     window.addEventListener('resize', sluit);
   }
 
-  // dagpagina van het leesplan (Marco 19 dec.): de hoofdstukken van de dag uit de hoofdstukpagina's halen
-  function laadPlan(box, klaar) {
+  // leespagina van het leesplan (Marco 19 dec.; ochtend en avond 29 dec.): de hoofdstukken uit de hoofdstukpagina's halen
+  function laadPlan(box) {
     var chs = JSON.parse(box.dataset.chs);
-    Promise.all(chs.map(function (c) {
+    return Promise.all(chs.map(function (c) {
       var url = '../' + c[0] + '.html';
       return fetch(url).then(function (r) { return r.text(); }).then(function (t) { return [c, url, t]; })
         .catch(function () { return [c, url, '']; });
@@ -227,7 +227,8 @@
         var doc = new DOMParser().parseFromString(x[2], 'text/html'), a = doc.querySelector('article.par');
         var sec = document.createElement('section');
         sec.className = 'pldeel';
-        sec.innerHTML = c[1] ? '<h2><a href="' + esc(x[1]) + '">' + esc(c[1]) + '</a> <small class="pl-en" hidden>' + esc(pt('en')) + '</small></h2>' : '<p class="pl-verv">' + esc(c[0].replace(/^.*-/, '')) + '</p>';   // leeg = vervolg (Openbaring 2–3): alleen het hoofdstuknummer
+        if (c[1]) sec.id = c[0];
+        sec.innerHTML = c[1] ? '<h3><a href="' + esc(x[1]) + '">' + esc(c[1]) + '</a> <small class="pl-en" hidden>' + esc(pt('en')) + '</small></h3>' : '<p class="pl-verv">' + esc(c[0].replace(/^.*-/, '')) + '</p>';   // leeg = vervolg (Openbaring 2–3): alleen het hoofdstuknummer
         if (a) {
           a.querySelectorAll('[id]').forEach(function (e) { e.id = c[0] + '-' + e.id; });
           a.querySelectorAll('a[href]').forEach(function (e) {
@@ -238,14 +239,23 @@
         }
         box.appendChild(sec);
       });
-      klaar();
     });
+  }
+  function laadZang(sec) {                 // de gezongen tekst: ../zang/<gezang>.html, gemaakt door lezer.py (leesplan)
+    return fetch('../zang/' + sec.dataset.zang + '.html').then(function (r) { if (!r.ok) throw r.status; return r.text(); })
+      .then(function (t) { sec.innerHTML = t; }).catch(function () { });          // anders blijft de kop met de link staan
   }
 
   function init() {
     i18n(document);
-    var plan = $('plan');
-    if (plan) laadPlan(plan, initTekst); else initTekst();
+    var alle = function (sel, f) { return Array.prototype.map.call(document.querySelectorAll(sel), f); };
+    var plan = alle('.plandag[data-chs], #plan[data-chs]', laadPlan), zang = alle('[data-zang]', laadZang);
+    if (!plan.length) { initTekst(); return; }
+    Promise.all(plan).then(initTekst);
+    Promise.all(plan.concat(zang)).then(function () {        // een #adres klopt pas als alle teksten er staan
+      var doel = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (doel) doel.scrollIntoView();
+    });
   }
 
   function initTekst() {
