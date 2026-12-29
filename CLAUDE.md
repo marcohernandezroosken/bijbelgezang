@@ -409,9 +409,9 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   hoofdstukken op één rij; knoppen ‹ Gisteren / Morgen ›. Uit te zetten met `JAARPLAN_AAN` in lezer.py.
 - **Testversies van het rooster** (Marco 29 dec. vanaf 21:43; wacht op zijn keuze): `TESTROOSTERS` in tools/jaarplan.py (boeken per dagdeel) + `TESTVERSIES` in lezer.py (titel,
   uitleg), meegebouwd naar docs/lezer/<map>/ en docs/en/bible/<map>/ (index.html = kaartje, boekenleggers met data, hele jaar), alleen onderling gelinkt; zonder de `-gr`-pagina's.
-  NT 's ochtends de vier evangeliën, dan Handelingen (`CHRONO_NT`); brieven, Openbaring, gezangen en tempo als in het gewone rooster.
+  NT 's ochtends (behalve bij `NT_GEWISSELD`) de vier evangeliën, dan Handelingen (`CHRONO_NT`); brieven, Openbaring, gezangen en tempo als in het gewone rooster.
   - `rooster-chronologisch`: ochtend Enoch t/m 4 Koninkrijken; avond Aanvullingen, profeten, 1–2 Esdras, Aggeüs, Zacharias, Judith, Esther, Malachias t/m 2 Makkabeeën.
-  - `rooster-geschiedenis-profeten` (22:26): ochtend de geschiedenis (Genesis t/m Makkabeeën), avond profeten en wijsheid met de Aanvullingen als context.
+  - `rooster-geschiedenis-profeten` (22:26): ochtend de geschiedenis (Genesis t/m Makkabeeën), avond profeten en wijsheid met de Aanvullingen als context; NT gewisseld (`NT_GEWISSELD`, Marco 22:37): brieven 's ochtends, evangeliën en Handelingen 's avonds.
 - **Testversie nieuw leesrooster** (Marco 25 dec.; sinds 29 dec. bevroren: de pagina's staan er nog, maar worden niet meer gebouwd): `tools/rooster_test.py` (plan + pagina's) en
   `tools/rooster_test.js` -> docs/lezer/rooster-test/ en docs/en/bible/rooster-test/ (index.html, dag.html?n=), nergens gelinkt. Per dag:
   OT-lied, NT-lied, één lezing uit één boek (OT/NT om en om, zelfde volgorde als het jaarplan); per week (ma-zo) een

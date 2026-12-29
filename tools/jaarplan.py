@@ -44,6 +44,7 @@ EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 
 # Testversies van het rooster (Marco 29 dec. 2026 vanaf 21:43; nog geen besluit): per map de boeken van de ochtend en van de avond in het OT,
 # elk in tijdsvolgorde. In het NT 's ochtends de evangeliën vóór Handelingen (CHRONO_NT); de brieven en Openbaring zoals in NT.
+NT_GEWISSELD = {"rooster-geschiedenis-profeten"}      # brieven 's ochtends, evangeliën en Handelingen 's avonds (Marco 29 dec., 22:37: evenwicht in lengte)
 CHRONO_NT = ["matteus", "marcus", "lucas", "johannes", "handelingen"]
 _WET = ["genesis", "exodus", "leviticus", "numeri", "deuteronomium"]
 _SALOMO = ["spreuken", "prediker", "wijsheid"]
@@ -211,6 +212,12 @@ def plan(test=None):
     else:
         o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]
     n = nt_lezingen(CHRONO_NT if test else None)
+    if test in NT_GEWISSELD:
+        n = n[::-1]
+        # Openbaring weer in leesvolgorde: per dag eerst de ochtend, dan de avond
+        plek = [(i, d) for i in range(DAGEN) for d in (0, 1) if n[d][i][0][0] == "openbaring"]
+        for (i, d), x in zip(plek, sorted((n[d][i] for i, d in plek), key=lambda x: int(x[0][1]))):
+            n[d][i] = x
     m = len(cantica.CYCLUS)
     uit = []
     for i in range(DAGEN):
