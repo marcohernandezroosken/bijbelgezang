@@ -46,8 +46,9 @@ EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 # 's avonds eerst de Aanvullingen (dezelfde tijd als Koninkrijken, een half jaar eerder gelezen, als context), dan de profeten (vanaf Abdias) t/m Makkabeeën.
 # 's Ochtends in het NT de evangeliën vóór Handelingen (volgorde van de gebeurtenissen); de brieven en Openbaring zoals in NT.
 CHRONO_AVOND = ["1-kronieken", "2-kronieken", "gebed-van-manasse"]       # begin van de avond; daarna alles na 4 Koninkrijken
-# Marco 22:15: 1 en 2 Esdras naast elkaar, vóór de profeten uit die tijd (Aggeüs, Zacharias, Malachias)
-CHRONO_ESDRAS = ["1-esdras", "2-esdras", "haggai", "zacharia", "esther", "maleachi"]
+# Marco 22:15: 1 en 2 Esdras naast elkaar, vóór de profeten uit die tijd (Aggeüs, Zacharias, Malachias);
+# 22:25: Judith speelt na de terugkeer en de herbouw van de tempel (Judith 4:3), dus na Zacharias
+CHRONO_ESDRAS = ["1-esdras", "2-esdras", "haggai", "zacharia", "judit", "esther", "maleachi"]
 CHRONO_NT = ["matteus", "marcus", "lucas", "johannes", "handelingen"]
 
 # psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Tot en met de datum in EERST is het die psalm,
@@ -193,9 +194,10 @@ def plan(chronologisch=False):
         k = max(i for i, c in enumerate(ot) if c[0] == "2-koningen") + 1
         begin = [c for c in ot if c[0] in CHRONO_AVOND]
         rest = [c for c in ot[k:] if c[0] not in CHRONO_AVOND]
-        e = next(i for i, c in enumerate(rest) if c[0] in CHRONO_ESDRAS)
-        n_e = sum(c[0] in CHRONO_ESDRAS for c in rest)               # aaneengesloten blok
-        rest[e:e + n_e] = sorted(rest[e:e + n_e], key=lambda c: CHRONO_ESDRAS.index(c[0]))
+        blok = sorted((c for c in rest if c[0] in CHRONO_ESDRAS), key=lambda c: CHRONO_ESDRAS.index(c[0]))
+        rest = [c for c in rest if c[0] not in CHRONO_ESDRAS]
+        e = next(i for i, c in enumerate(rest) if c[0] == "3-makkabeeen")
+        rest[e:e] = blok
         o = [verdeel(ot[:k], DAGEN), verdeel(begin + rest, DAGEN)]
     else:
         o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]

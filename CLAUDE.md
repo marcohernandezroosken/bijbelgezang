@@ -411,7 +411,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   docs/lezer/rooster-chronologisch/ en docs/en/bible/rooster-chronologisch/ (index.html = kaartje, boekenleggers met data, hele jaar), nergens gelinkt; zonder de `-gr`-pagina's.
   Ochtend OT = Enoch t/m 4 Koninkrijken; avond OT = 1–2 Aanvullingen, dan Abdias en de andere profeten t/m 2 Makkabeeën (Marco, 22:11: Aanvullingen vóór de
   profeten als context, ver van Koninkrijken; `CHRONO_AVOND`),
-  1 en 2 Esdras naast elkaar vóór Aggeüs, Zacharias, Esther en Malachias (Marco, 22:15; `CHRONO_ESDRAS`); ochtend NT = de
+  1 en 2 Esdras naast elkaar vóór Aggeüs, Zacharias, Judith (Marco, 22:25: na de terugkeer), Esther en Malachias (Marco, 22:15; `CHRONO_ESDRAS`); ochtend NT = de
   vier evangeliën, dan Handelingen (`CHRONO_NT`); brieven, Openbaring, gezangen en tempo als in het gewone rooster.
 - **Testversie nieuw leesrooster** (Marco 25 dec.; sinds 29 dec. bevroren: de pagina's staan er nog, maar worden niet meer gebouwd): `tools/rooster_test.py` (plan + pagina's) en
   `tools/rooster_test.js` -> docs/lezer/rooster-test/ en docs/en/bible/rooster-test/ (index.html, dag.html?n=), nergens gelinkt. Per dag:
