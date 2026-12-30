@@ -384,8 +384,8 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - `tools/jaarplan.py` = het plan (besluit Marco 29 dec., tempo van het BCP 1662; vervangt de indeling Psalm van de week, Zingen, Lezen van
   26 dec.). `plan()` geeft per dag `[ochtend, avond]`. **Volgorde van een dagdeel** (Marco 29 dec., 14:48): psalmen of OT-odes, OT-lezing,
   NT-lezing, NT-ode. Dag 1 = 1 januari (28/29 feb. = zelfde dag).
-  - Vier boekenleggers: ochtend OT = Enoch, Wet, Profeten; avond OT = Job, geschiedenis, wijsheid (OT 1x, zonder 4 Makk en zonder psalmen, Hooglied, Klaagliederen en Gebed van Manasses: die worden gezongen, Marco 29 dec.);
-    ochtend NT = evangeliën en Handelingen, avond NT = brieven (elk 3x); Openbaring 18–31 december.
+  - Vier boekenleggers, sinds 30 dec. (Marco: "zet maar live") in tijdsvolgorde (`LIVE` en `ROOSTERS`): ochtend OT = geschiedenis (Genesis t/m Makkabeeën, Aanvullingen na 4 Koninkrijken, Judith na Esther); avond OT = Enoch, Job, wijsheid, profeten, Sirach (OT 1x, zonder 4 Makk en zonder psalmen, Hooglied, Klaagliederen en Gebed van Manasses: die worden gezongen, Marco 29 dec.);
+    ochtend NT = brieven, avond NT = de vier evangeliën, dan Handelingen (elk 3x); Openbaring 18–31 december.
   - Zingen: `ZANGCYCLUS` = 39 dagen (78 porties, sinds 29 dec. (keuze Marco) gelijkmatig verdeeld op woorden van de zangtekst in plaats van de BCP-dagporties;
     Psalm 77 en 118 gesplitst, `GESPLITST`; LXX-telling, met de 34 OT-odes chronologisch na psalm 40, 71,
     88, 105 en 151), begint elk jaar op 1 januari opnieuw. Twee NT-odes per dag in de volgorde van `CYCLUS` in tools/cantica.py.
@@ -407,11 +407,11 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - **Kaartje Vandaag** (`tools/vandaag.js` -> docs/lezer/vandaag.js, `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's
   van Psalmboek en Bijbel, NL en EN: Psalm van de week, Ochtend, Avond, elk dagdeel met een knop naar zijn leespagina; opeenvolgende
   hoofdstukken op één rij; knoppen ‹ Gisteren / Morgen ›. Uit te zetten met `JAARPLAN_AAN` in lezer.py.
-- **Testversies van het rooster** (Marco 29 dec. vanaf 21:43; wacht op zijn keuze): `TESTROOSTERS` in tools/jaarplan.py (boeken per dagdeel) + `TESTVERSIES` in lezer.py (titel,
-  uitleg), meegebouwd naar docs/lezer/<map>/ en docs/en/bible/<map>/ (index.html = kaartje, boekenleggers met data, hele jaar), alleen onderling gelinkt; zonder de `-gr`-pagina's.
-  NT 's ochtends (behalve bij `NT_GEWISSELD`) de vier evangeliën, dan Handelingen (`CHRONO_NT`); brieven, Openbaring, gezangen en tempo als in het gewone rooster.
-  - `rooster-chronologisch`: ochtend Enoch t/m 4 Koninkrijken; avond Aanvullingen, profeten, 1–2 Esdras, Aggeüs, Zacharias, Esther, Judith, Malachias t/m 2 Makkabeeën.
-  - `rooster-geschiedenis-profeten` (22:26): ochtend de geschiedenis (Genesis t/m Makkabeeën), met de Aanvullingen na 4 Koninkrijken (22:42), avond profeten en wijsheid; NT gewisseld (`NT_GEWISSELD`, Marco 22:37): brieven 's ochtends, evangeliën en Handelingen 's avonds.
+- **Overzichten en testversie van het rooster** (Marco 29 en 30 dec.): `ROOSTERS` in tools/jaarplan.py (boeken per dagdeel; `NT_GEWISSELD` = brieven 's ochtends) + `TESTVERSIES` in
+  lezer.py (titel, uitleg), meegebouwd naar docs/lezer/<map>/ en docs/en/bible/<map>/ (index.html = kaartje, boekenleggers met data, hele jaar), alleen onderling gelinkt; zonder `-gr`.
+  - `rooster-geschiedenis-profeten`: gelijk aan het gewone rooster (`LIVE`).
+  - `rooster-chronologisch`: testversie; ochtend Enoch t/m 4 Koninkrijken; avond Aanvullingen, profeten, 1–2 Esdras, Aggeüs, Zacharias, Esther, Judith, Malachias t/m 2 Makkabeeën.
+  Het rooster van vóór 30 dec. (ochtend Enoch, Wet, Profeten; avond Job, geschiedenis, wijsheid) staat in de git-geschiedenis (commit 594c3dee).
 - **Testversie nieuw leesrooster** (Marco 25 dec.; sinds 29 dec. bevroren: de pagina's staan er nog, maar worden niet meer gebouwd): `tools/rooster_test.py` (plan + pagina's) en
   `tools/rooster_test.js` -> docs/lezer/rooster-test/ en docs/en/bible/rooster-test/ (index.html, dag.html?n=), nergens gelinkt. Per dag:
   OT-lied, NT-lied, één lezing uit één boek (OT/NT om en om, zelfde volgorde als het jaarplan); per week (ma-zo) een

@@ -1,9 +1,9 @@
-"""Het jaarplan (Marco 16 dec. 2026; nieuw rooster 29 dec. 2026): de Bijbel in één jaar, in het tempo van het Book of Common
+"""Het jaarplan (Marco 16 dec. 2026; nieuw rooster 29 en 30 dec. 2026): de Bijbel in één jaar, in het tempo van het Book of Common
 Prayer (1662), met elke dag een ochtend en een avond.
 
-  - vier leesreeksen naast elkaar ('boekenleggers'), elk in Marco's volgorde, hele hoofdstukken, verdeeld op Griekse woorden:
-      ochtend OT = Enoch, Wet en Profeten (OCHTEND_OT)        avond OT = Job, geschiedenis en wijsheid (de rest van OT)
-      ochtend NT = evangeliën en Handelingen (EVANGELIE)      avond NT = de brieven
+  - vier leesreeksen naast elkaar ('boekenleggers'), in tijdsvolgorde (ROOSTERS[LIVE], Marco 30 dec.), hele hoofdstukken, verdeeld op Griekse woorden:
+      ochtend OT = de geschiedenis, Genesis t/m Makkabeeën    avond OT = Enoch, Job, wijsheid en profeten
+      ochtend NT = de brieven                                 avond NT = evangeliën en Handelingen (EVANGELIE)
     Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, Hooglied,
     Klaagliederen en het Gebed van Manasses, die worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
   - zingen: de psalmen en de OT-odes vormen een cyclus van 39 dagen (ZANGCYCLUS): gelijkmatige porties in de telling van de
@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GR = os.path.join(ROOT, "bronnen", "grieks")
 
 # Hooglied en Klaagliederen staan er niet in: die worden al helemaal gezongen (Marco 29 dec., 15:33); het Gebed van Manasses ook niet (Marco 29 dec., 22:26)
-# Marco's rangorde (16 dec.), met de aanpassingen uit het voorstel (3 Koninkrijken 1-11 vóór Salomons geschriften,
+# De boeken die gelezen worden; de volgorde per dagdeel staat in ROOSTERS. Marco's rangorde (16 dec.), met de aanpassingen uit het voorstel (3 Koninkrijken 1-11 vóór Salomons geschriften,
 # na de ballingschap 1 Esdras - Haggai - Zacharia - Esther - 2 Esdras - Maleachi, 3 Makkabeeën erbij)
 OT = [("enoch",), ("genesis",), ("exodus",), ("leviticus",), ("numeri",), ("deuteronomium",), ("job",),
       ("jozua",), ("richteren",), ("ruth",), ("1-samuel",), ("2-samuel",), ("psalmen",), ("1-koningen", 1, 11),
@@ -37,19 +37,17 @@ NT = ["jakobus", "galaten", "matteus", "1-tessalonicenzen", "2-tessalonicenzen",
       "2-johannes", "3-johannes", "openbaring"]
 
 DAGEN = 365
-OCHTEND_OT = {"enoch", "genesis", "exodus", "leviticus", "numeri", "deuteronomium", "obadja", "joel", "jona", "amos", "hosea",
-              "micha", "jesaja", "nahum", "sefanja", "habakuk", "jeremia", "baruch", "brief-van-jeremia",
-              "ezechiel", "susanna", "daniel", "bel", "haggai", "zacharia", "maleachi"}
 EVANGELIE = {"matteus", "marcus", "lucas", "handelingen", "johannes"}
 
-# Testversies van het rooster (Marco 29 dec. 2026 vanaf 21:43; nog geen besluit): per map de boeken van de ochtend en van de avond in het OT,
+# Roosters (Marco 29 dec. 2026 vanaf 21:43): LIVE is sinds 30 dec. (Marco: "zet maar live") het gewone rooster, het andere een testversie. Per map de boeken van de ochtend en van de avond in het OT,
 # elk in tijdsvolgorde. In het NT 's ochtends de evangeliën vóór Handelingen (CHRONO_NT); de brieven en Openbaring zoals in NT.
 NT_GEWISSELD = {"rooster-geschiedenis-profeten"}      # brieven 's ochtends, evangeliën en Handelingen 's avonds (Marco 29 dec., 22:37: evenwicht in lengte)
 CHRONO_NT = ["matteus", "marcus", "lucas", "johannes", "handelingen"]
 _WET = ["genesis", "exodus", "leviticus", "numeri", "deuteronomium"]
 _SALOMO = ["spreuken", "prediker", "wijsheid"]
 _PROFETEN = ["jesaja", "nahum", "sefanja", "habakuk", "jeremia", "baruch", "brief-van-jeremia", "ezechiel", "susanna", "daniel", "bel"]
-TESTROOSTERS = {
+LIVE = "rooster-geschiedenis-profeten"
+ROOSTERS = {
     # één tijdsvolgorde over twee boekenleggers: Enoch t/m 4 Koninkrijken | Aanvullingen, profeten t/m Makkabeeën. Marco: Aanvullingen vóór de profeten
     # als context, ver van Koninkrijken (22:11); 1 en 2 Esdras naast elkaar vóór de profeten uit die tijd (22:15); Judith na de herbouw van de tempel (22:25) en na Esther (22:46)
     "rooster-chronologisch": (
@@ -176,13 +174,13 @@ def controleer_cyclus():
         raise SystemExit("tools/jaarplan.py: ZANGCYCLUS bevat niet elke psalm en elke OT-ode (cantica.OT) precies één keer")
 
 
-def nt_lezingen(evangelie=None):
+def nt_lezingen(evangelie):
     """(ochtend, avond): 365 lezingen elk. Drie rondes evangeliën en Handelingen, drie rondes brieven, dan Openbaring op de
     plaatsen die overblijven (eerst alleen 's ochtends, de laatste dagen ook 's avonds)."""
     ch = lambda s: [[x[:2]] for x in hoofdstukken((s,), "nt")]
     samen = lambda lijst, paren: [sum(lijst[i:i + 2], []) if i + 1 in paren else lijst[i]
                                   for i in range(len(lijst)) if i not in paren]
-    ochtend = [x for s in evangelie or [s for s in NT if s in EVANGELIE] for x in ch(s)] * 3
+    ochtend = [x for s in evangelie for x in ch(s)] * 3
     brieven = [x for s in NT if s not in EVANGELIE and s != "openbaring" for x in ch(s)]
     k = brieven.index([("2-johannes", "1")])                    # 2 en 3 Johannes op één avond
     avond = (brieven[:k] + [brieven[k] + brieven[k + 1]] + brieven[k + 2:]) * 3
@@ -203,15 +201,13 @@ def plan(test=None):
     met z = [('ps', psalm, van, tot) of ('cant', slug), ...] (van/tot None = de hele psalm)."""
     controleer_cyclus()
     ot = [c for spec in OT if spec[0] != "psalmen" for c in hoofdstukken(spec, "lxx")]
-    if test:                            # een testrooster (sleutel van TESTROOSTERS)
-        delen = [[c for b in boeken for c in hoofdstukken(b if isinstance(b, tuple) else (b,), "lxx")] for boeken in TESTROOSTERS[test]]
-        if sorted(delen[0] + delen[1]) != sorted(ot):
-            raise SystemExit(f"tools/jaarplan.py: testrooster {test} bevat niet precies dezelfde hoofdstukken als het gewone rooster")
-        o = [verdeel(d, DAGEN) for d in delen]
-    else:
-        o = [verdeel([c for c in ot if (c[0] in OCHTEND_OT) == ochtend], DAGEN) for ochtend in (True, False)]
-    n = nt_lezingen(CHRONO_NT if test else None)
-    if test in NT_GEWISSELD:
+    rooster = test or LIVE
+    delen = [[c for b in boeken for c in hoofdstukken(b if isinstance(b, tuple) else (b,), "lxx")] for boeken in ROOSTERS[rooster]]
+    if sorted(delen[0] + delen[1]) != sorted(ot):
+        raise SystemExit(f"tools/jaarplan.py: rooster {rooster} bevat niet precies alle hoofdstukken van OT")
+    o = [verdeel(d, DAGEN) for d in delen]
+    n = nt_lezingen(CHRONO_NT)
+    if rooster in NT_GEWISSELD:
         n = n[::-1]
         # Openbaring weer in leesvolgorde: per dag eerst de ochtend, dan de avond
         plek = [(i, d) for i in range(DAGEN) for d in (0, 1) if n[d][i][0][0] == "openbaring"]

@@ -319,7 +319,7 @@ BAR = f"""<div class="lzbar" id="lzbar">
 # Blok "Vandaag" (jaarplan) in de Voorleesbijbel. Marco 18 dec.: even uit; 19 dec.: weer aan, op beide sites, met per
 # dag één eenvoudige pagina met alle teksten (plan/), om voor te laten lezen met een app zoals ElevenReader.
 JAARPLAN_AAN = True
-# Testversies van het rooster (Marco 29 dec.), nergens gelinkt behalve onderling: map (sleutel van TESTROOSTERS in tools/jaarplan.py) -> titel en uitleg (NL, EN)
+# Overzichten van de roosters (Marco 29 dec.; LIVE in tools/jaarplan.py is sinds 30 dec. het gewone rooster), nergens gelinkt behalve onderling: map (sleutel van ROOSTERS in tools/jaarplan.py) -> titel en uitleg (NL, EN)
 TESTVERSIES = {
     'rooster-chronologisch': {
         'nl': ('Chronologisch leesrooster (testversie)', 'De ochtend loopt van Enoch tot en met 4 Koninkrijken; de avond begint met de Aanvullingen, als context bij '
@@ -327,9 +327,9 @@ TESTVERSIES = {
         'en': ('Chronological reading plan (test version)', 'The morning runs from Enoch to 4 Kingdoms; the evening begins with Supplements, as context for the '
                'prophets, and runs on to Maccabees.')},
     'rooster-geschiedenis-profeten': {
-        'nl': ('Leesrooster geschiedenis en profeten (testversie)', '’s Ochtends de geschiedenis, van Genesis tot en met Makkabeeën; ’s avonds de profeten en de '
+        'nl': ('Leesrooster geschiedenis en profeten', '’s Ochtends de geschiedenis, van Genesis tot en met Makkabeeën; ’s avonds de profeten en de '
                'wijsheid. Beide in tijdsvolgorde. De brieven staan in de ochtend, de evangeliën en Handelingen in de avond.'),
-        'en': ('Reading plan: history and prophets (test version)', 'History in the morning, from Genesis to Maccabees; the prophets and wisdom in the evening. '
+        'en': ('Reading plan: history and prophets', 'History in the morning, from Genesis to Maccabees; the prophets and wisdom in the evening. '
                'Both in chronological order. The epistles are in the morning, the gospels and Acts in the evening.')},
 }
 
@@ -990,14 +990,17 @@ def chrono_index(site, data, T, adres, base, proot, test, kopjes, ander):
         return '<ol>' + ''.join(
             f'<li><a href="{adres(a, d)}">{esc(boek(s))}{f" {h0}–{h1}" if s in dubbel else ""}</a> <small>{datum(a)}{"" if a == b else " – " + datum(b)}</small></li>'
             for s, a, b, h0, h1 in r) + '</ol>'
+    import jaarplan
     if nlsite:
-        uitleg = (TESTVERSIES[test][site][1] + ' Dit is een testversie: het gewone leesrooster op de site is niet veranderd. '
-                  'De gezangen en het tempo zijn gelijk aan het gewone rooster.')
+        uitleg = (TESTVERSIES[test][site][1] + (' Dit is het gewone leesrooster van de site. '
+                  if test == jaarplan.LIVE else ' Dit is een testversie, niet het gewone leesrooster van de site. ')
+                  + 'De gezangen en het tempo zijn in alle roosters gelijk.')
         namen = [('Ochtend, Oude Testament', 'o', 0), ('Avond, Oude Testament', 'o', 1), ('Ochtend, Nieuwe Testament', 'n', 0), ('Avond, Nieuwe Testament', 'n', 1)]
         k1, k2, gewoon = 'De vier boekenleggers', 'Het hele jaar', 'Het gewone rooster'
     else:
-        uitleg = (TESTVERSIES[test][site][1] + ' This is a test version: the regular reading plan on the site has not changed. '
-                  'The songs and the pace are the same as in the regular plan.')
+        uitleg = (TESTVERSIES[test][site][1] + (' This is the regular reading plan of the site. '
+                  if test == jaarplan.LIVE else ' This is a test version, not the regular reading plan of the site. ')
+                  + 'The songs and the pace are the same in all plans.')
         namen = [('Morning, Old Testament', 'o', 0), ('Evening, Old Testament', 'o', 1), ('Morning, New Testament', 'n', 0), ('Evening, New Testament', 'n', 1)]
         k1, k2, gewoon = 'The four bookmarks', 'The whole year', 'The regular plan'
     maanden = ['' for _ in range(12)]
