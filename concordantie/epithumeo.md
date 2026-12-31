@@ -29,8 +29,8 @@ EN: Also related, but rare (no page of their own):
 - κατεπίθυμος · bijvoeglijk naamwoord · vol begeerte · deutero 1 (Judit 12:16)
   EN: κατεπίθυμος · adjective · very desirous · deutero 1 (Jdt 12:16)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. Verlangen, graag willen (eten, rust, wat het hart wenst)
 EN: To desire, want (food, rest, what the heart wishes)

@@ -22,7 +22,7 @@ Possible translations: protection · shield · defence
   Note: Brenton renders ὑπερασπισμὸν σωτηρίας μου as "made me secure in my salvation".
 - **Sir 34:16** οἱ ὀφθαλμοὶ κυρίου ἐπὶ τοὺς ἀγαπῶντας αὐτόν **ὑπερασπισμὸς** δυναστείας καὶ στήριγμα ἰσχύος σκέπη ἀπὸ καύσωνος καὶ σκέπη ἀπὸ μεσημβρίας φυλακὴ ἀπὸ προσκόμματος καὶ βοήθεια ἀπὸ πτώσεως
   For the eyes of the Lord are upon them that love him, he is their <u>mighty protection</u> and strong stay, a defence from heat, and a cover from the sun at noon, a preservation from stumbling, and an help from falling;
-  NB: Bij Brenton Sirach 31:16.
+  NB: Bij Brenton Sirách 31:16.
   Note: Brenton: Sir 31:16.
 
 ## B. Bedekking, omhulsel

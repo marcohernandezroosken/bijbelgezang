@@ -15,7 +15,7 @@ Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά
 EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
 
 - [πόλεμος](polemos.md) · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1
-  EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1
+  EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enóch 1 · Brenton only 1
 - [ἐκπολεμέω](ekpolemeo.md) · werkwoord · beoorlogen, uitvechten · LXX 8 · deutero 4
   EN: [ἐκπολεμέω](ekpolemeo.md) · verb · make war on, fight out · LXX 8 · deutero 4
 - [πολεμιστής](polemistes.md) · zelfstandig naamwoord · krijgsman, strijder · LXX 41 · deutero 9
@@ -41,8 +41,8 @@ EN: Also related, but rare (no page of their own):
 - πολεμοτροφέω · werkwoord · de oorlog gaande houden · deutero 3 (2 Makk 10:14, 2 Makk 10:15, 2 Makk 14:6)
   EN: πολεμοτροφέω · verb · keep up the war · deutero 3 (2 Macc 10:14, 2 Macc 10:15, 2 Macc 14:6)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. Oorlog voeren, strijden tegen een volk, stad of leger
 EN: To wage war, fight against a people, city or army

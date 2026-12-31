@@ -463,20 +463,25 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
 - **Bron- en licentieregels altijd onderaan** (Marco 19 dec.): in de lezer via `page(..., onder=...)` vlak boven de footer, onder de vorige/volgende-knoppen.
 - **Canticle-lijsten op de beginpagina's** (Marco 19 dec.): OT boven NT, canonieke volgorde (`canon_sleutel` in build.py), onder elke naam de bron (`bron_kort`: boek + hoofdstuk, of alleen de boeken). Canticle-namen: traditionele naam; OT (Marco 26 dec.) eenvoudig: Romeinse cijfers per boek (Hooglied I–VI, Klaagliederen I–V), verder de soort tekst volgens het Grieks: ode, gebed, zegening, hymne, lofprijzing of lied (`OT` in tools/cantica.py).
 
-## Naamgeving (Marco 31 dec. 2026: Griekse transliteratie met i, versie E)
+## Naamgeving (Marco 31 dec. 2026: Griekse transliteratie met i, versie E, met klemtoontekens)
 **1–2 Aanvullingen** (EN Supplements; Paraleipomenon, was Kronieken; concordantie `1 Aanv`, EN `1 Suppl`; Marco 27 dec.), **Gezegdes** (Παροιμίαι, was Spreuken; afkorting `Gez`, EN Proverbs; Marco 29 dec.; meervoud van ode = "odes", niet "oden"; map docs/oden/ ongewijzigd), **1–4 Koninkrijken** (EN Kingdoms) en **2 Esdras** overal zonder andere naam tussen haakjes; concordantie `3 Koninkr 9:9` (Marco 26 dec.; slugs ongewijzigd,
 zoekveld kent de oude namen). Op de Nederlandse site staat de boekverwijzing boven een Engelse canticle in het Nederlands (`plaats_nl` in build.py).
 **Sinds 31 dec. 2026 (Marco): alle namen in Griekse transliteratie = versie E** (kolom E in `tools/naamgeving/namen.txt`), in tekst/, de code en op de
 NL- en EN-site (zelfde namen; geciteerde Brenton/KJV blijft zoals hij is). Vervangt versie A (Latijns via het Grieks, 29–31 dec.).
-- υ = u (Sumeon, Moüses; kort y geweest, dezelfde dag teruggedraaid); ι altijd i, nooit j (Iesous, Iakobos, Ioannes, Iob); αυ/ευ/ου altijd au/eu/ou, nooit v (Dauid, Nauë): keuzes Marco 31 dec.
-- θ = th, χ = ch, κ = k, φ = f, σ = s (Isaäk); geen klemtoontekens; geen spiritus asper.
-- trema in Moüses en Kaïn en op een e of a die na een klinker een lettergreep opent (Daniël, Abraäm, Nauë); niet op de i: Esaias, Allelouia (keuze Marco 31 dec.).
-- plaatsnamen Libanos en Sina; volks- en ingeburgerde namen Nederlands (Israël, Egypte, Korintiërs, Tessalonicenzen).
-- φ = f en Libanos/Sina: keuzes Marco 31 dec.
-- Afkortingen in de concordantie: `AFK_NL` in concordantie.py (Nauë, Esa, Iezek ...); de .md-bestanden houden de oude afkorting.
-Lettergrepen en klemtoon van de namen staan in `tools/klemtoon.txt` (nieuwe naam: daar toevoegen, en in namen.txt). Een oudere spelling (A, D, met accent)
-wordt door de taalcontrole gemeld (`regels.txt`); boekkoppen met een oude naam werken nog (`ALIAS` in bijbel.py) en het zoekveld kent ze (`ZOEK` in lezer.py). URL's ongewijzigd.
-**Terugdraaien naar versie A**: de commit "Namen in Griekse transliteratie met i" terugdraaien en opnieuw bouwen. Branch `namen-voor-latijns` = versie D (Jesous, Sumeon).
+- υ = u (Sumeón, Moüsés); ι altijd i, nooit j (Iesóus, Iákobos, Ioánnes, Iób); αυ en ου altijd au en ou, nooit v (Dauíd, Naué); **ευ = ew** (Éwa, Lewí,
+  Ninewé, Ewfrátes; keuze Marco 31 dec., 12:48; in tekst/ komt nog geen naam met ευ voor, voorbeelden staan in namen.txt). Gevestigde boektitels blijven (Leviticus, Deuteronomium).
+- **klemtoontekens** (Marco 31 dec., 12:48: "zet de klemtoon accenten terug") met de plaatsing van vóór 25 dec.: bij au/ou op de eerste letter (Páulos, Iesóus),
+  bij ai op de i (Matthaíos). Ook in boeknamen en op de Engelse site. Afgekorte boeknamen (Esa, Iezek) hebben er geen.
+- θ = th, χ = ch, κ = k, φ = f, σ = s (Isaä́k); geen spiritus asper.
+- trema in Moüsés en Káïn en op een e of a die na een klinker een lettergreep opent (Neëmías, Abraä́m, Oseë́); een é na a, i, o of ou zonder trema (Daniél, Naué);
+  niet op de i: Esaías, Allelóuia (keuze Marco 31 dec.).
+- plaatsnamen Líbanos en Siná; volks- en ingeburgerde namen Nederlands (Israël, Egypte, Korintiërs, Tessalonicenzen).
+- φ = f en Líbanos/Siná: keuzes Marco 31 dec.
+- Afkortingen in de concordantie: `AFK_NL` in concordantie.py (Naué, Esa, Iezek ...); de .md-bestanden houden de oude afkorting.
+Lettergrepen en klemtoon leest `grieks()` in psalmpoint.py uit de naam met klemtoonteken; alleen uitzonderingen (Esaías) staan in `tools/klemtoon.txt`. Nieuwe naam:
+in namen.txt. Een oudere spelling (A, D, zonder accent) wordt door de taalcontrole gemeld (`regels.txt`); boekkoppen met een oude naam werken nog (`ALIAS` in
+bijbel.py) en het zoekveld kent ze (`ZOEK` in lezer.py; accenten tellen daar niet). URL's ongewijzigd.
+**Terugdraaien naar versie A**: de commit "Namen in Griekse transliteratie met i" en de commit met de klemtoontekens erna terugdraaien en opnieuw bouwen. Branch `namen-voor-latijns` = versie D (Jesous, Sumeon).
 Testversies `docs/versie-a/` (Latijns-Nederlands), `-b/` (-os), `-c/` (Byzantijns), `-d/` (de Griekse vorm van 25–29 dec.): momentopnamen, niet
 ververst door build.py, samen ±450 MB (Pages: max. 1 GB). Gemaakt met `tools/naamgeving.py` uit de oude namen: dat script werkt
 alleen op de repo van vóór de omzetting (commit e20d3045). Mogen weg zodra Marco dat goedvindt.

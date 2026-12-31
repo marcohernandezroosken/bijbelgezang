@@ -212,7 +212,7 @@ Possible translations: bronze · brazen · of bronze
 - **Dan 4:23** καὶ ὅτι εἶδεν ὁ βασιλεὺς ιρ καὶ ἅγιον καταβαίνοντα ἀπὸ τοῦ οὐρανοῦ καὶ εἶπεν ἐκτίλατε τὸ δένδρον καὶ διαφθείρατε αὐτό πλὴν τὴν φυὴν τῶν ῥιζῶν αὐτοῦ ἐάσατε ἐν τῇ γῇ καὶ ἐν δεσμῷ σιδηρῷ καὶ **χαλκῷ** καὶ ἐν τῇ χλόῃ τῇ ἔξω καὶ ἐν τῇ δρόσῳ τοῦ οὐρανοῦ αὐλισθήσεται καὶ μετὰ θηρίων ἀγρίων ἡ μερὶς αὐτοῦ ἕως οὗ ἑπτὰ καιροὶ ἀλλοιωθῶσιν ἐπ᾿ αὐτόν
   And whereas the king saw a watcher and a holy one coming down from heaven, and he said, Strip the tree, and destroy it; only leave the stump of its roots in the ground, and bind it with a band of iron and <u>brass</u>; and it shall lie in the grass that is without, and in the dew of heaven, and its portion shall be with wild beasts, until seven times have passed over it;
 
-## C. Beeld en vergelijking: hemel als koper, een koperen muur of voorhoofd, het beeld in Daniël, glanzend als koper
+## C. Beeld en vergelijking: hemel als koper, een koperen muur of voorhoofd, het beeld in Daniél, glanzend als koper
 EN: Image and comparison: heaven like bronze, a bronze wall or forehead, the statue in Daniel, gleaming like bronze
 
 Mogelijke vertalingen: koperen · bronzen · als brons

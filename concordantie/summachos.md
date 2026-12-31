@@ -62,8 +62,8 @@ EN: Also related, but rare (no page of their own):
 - ἀκαταμάχητος · bijvoeglijk naamwoord · onoverwinnelijk · deutero 1 (Wijsh 5:19)
   EN: ἀκαταμάχητος · adjective · invincible · deutero 1 (Wis 5:19)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μάχη, μάχομαι.
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: μάχη, μάχομαι.
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μάχη, μάχομαι.
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md) in this word family: μάχη, μάχομαι.
 
 ## A. Bondgenoot van een volk of vorst
 EN: Ally of a people or ruler

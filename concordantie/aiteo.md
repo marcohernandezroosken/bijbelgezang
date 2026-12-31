@@ -21,7 +21,7 @@ EN: Base word: αἰτέω (ask). αἰτία (cause, charge) and αἴτιος 
 - [ἀπαιτέω](apaiteo.md) · werkwoord · terugvragen, opeisen · LXX 9 · deutero 2 · NT 2
   EN: [ἀπαιτέω](apaiteo.md) · verb · ask back, demand · LXX 9 · deutero 2 · NT 2
 - [παραιτέομαι](paraiteomai.md) · werkwoord · verzoeken; afwijzen · LXX 5 · deutero 3 · NT 12 · 1 Henoch 1
-  EN: [παραιτέομαι](paraiteomai.md) · verb · beg; refuse · LXX 5 · deutero 3 · NT 12 · 1 Enoch 1
+  EN: [παραιτέομαι](paraiteomai.md) · verb · beg; refuse · LXX 5 · deutero 3 · NT 12 · 1 Enóch 1
 
 Ook verwant, maar zeldzaam (geen eigen pagina):
 EN: Also related, but rare (no page of their own):
@@ -41,8 +41,8 @@ EN: Also related, but rare (no page of their own):
 - προσαίτης · zelfstandig naamwoord · bedelaar · NT 2 (Mk 10:46, Joh 9:8)
   EN: προσαίτης · noun · beggar · NT 2 (Mark 10:46, John 9:8)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. God om iets vragen, bidden
 EN: To ask God for something, pray

@@ -7,34 +7,34 @@ Heer
 Loskoper
 
 # --- namen (Griekse vorm, keuze Marco)
-Abessalom
+Abessalóm
 Abimelech
-Abraäm
-Allelouia
+Abraä́m
+Allelóuia
 Cham
-Chanaän
+Chanaä́n
 Cherubin
-Chousi
-Dauid
-Geënna
-Iakob
-Iakobos
-Iemeni
-Iesous
-Iosef
-Ioannes
-Isaäk
+Choúsi
+Dauíd
+Géënna
+Iakób
+Iákobos
+Iemení
+Iesóus
+Ioséf
+Ioánnes
+Isaä́k
 Judeeërs
-Loukas
-Mariam
-Matthaios
-Moüses
-Raäb
-Libanos
-Sina
-Saoul
-Sumeon
-Zacharias
+Lóukas
+Mariám
+Matthaíos
+Moüsés
+Raä́b
+Líbanos
+Siná
+Saóul
+Sumeón
+Zacharías
 
 # --- Hebreeuwse letters (rubrieken in psalm 118)
 Aleph
@@ -94,4 +94,4 @@ gebrokenen
 pottenbakkersvat
 ulieden
 Ulieden
-Naoum
+Naóum

@@ -433,10 +433,10 @@ def maak(n, verzen, mt, toon, alt=""):
 # de toon van de Nederlandse ode (psalmgewijs, zonder '-nl'). (slug, Engelse naam, deel, boek, hfst, eerste, laatste,
 # vers met de inleiding (psalmtitle) of None, Engelse plaats)
 ODEN = [
-    ("zaligsprekingen", "The Beatitudes", "nt", "matteus", 5, 3, 12, None, "Matthaios 5:3–12"),
-    ("ode-mariam", "Ode of Mariam", "nt", "lucas", 1, 46, 55, None, "Loukas 1:46–55"),
-    ("ode-zacharias", "Ode of Zacharias", "nt", "lucas", 1, 68, 79, 67, "Loukas 1:68–79"),
-    ("ode-sumeon", "Ode of Sumeon", "nt", "lucas", 2, 29, 32, None, "Loukas 2:29–32"),
+    ("zaligsprekingen", "The Beatitudes", "nt", "matteus", 5, 3, 12, None, "Matthaíos 5:3–12"),
+    ("ode-mariam", "Ode of Mariám", "nt", "lucas", 1, 46, 55, None, "Lóukas 1:46–55"),
+    ("ode-zacharias", "Ode of Zacharías", "nt", "lucas", 1, 68, 79, 67, "Lóukas 1:68–79"),
+    ("ode-sumeon", "Ode of Sumeón", "nt", "lucas", 2, 29, 32, None, "Lóukas 2:29–32"),
     ("ode-filippenzen", "Philippians confession", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
     ("ode-kolossenzen", "Colossians confession", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
 ]
@@ -488,7 +488,7 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
 AFK = {"1-korintiers": "1 Kor.", "1-kronieken": "1 Aanv.", "1-petrus": "1 Petr.", "1-samuel": "1 Koninkr.",
        "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.", "daniel": "Dan.", "deuteronomium": "Deut.",
        "efeziers": "Ef.", "exodus": "Ex.", "gebed-van-manasse": "Geb. v. Man.", "habakuk": "Amb.",
-       "hebreeen": "Hebr.", "hooglied": "Hoogl.", "jeremia": "Ier.", "jesaja": "Esa.", "jona": "Ionas",
+       "hebreeen": "Hebr.", "hooglied": "Hoogl.", "jeremia": "Ier.", "jesaja": "Esa.", "jona": "Ionás",
        "judit": "Ioud.", "klaagliederen": "Klaagl.", "lucas": "Louk.", "matteus": "Matt.", "openbaring": "Op.",
        "romeinen": "Rom.", "sirach": "Sir.", "titus": "Tit.", "tobit": "Tob.", "wijsheid": "Wijsh."}
 

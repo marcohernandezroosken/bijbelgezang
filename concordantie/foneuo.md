@@ -15,7 +15,7 @@ Grondwoord: φόνος (moord), volgens Liddell–Scott–Jones bij θείνω (
 EN: Base word: φόνος (murder), according to Liddell–Scott–Jones from θείνω (strike).
 
 - [φόνος](fonos.md) · zelfstandig naamwoord · moord, slachting · LXX 17 · deutero 7 · NT 9 · 1 Henoch 1 · alleen Brenton 1
-  EN: [φόνος](fonos.md) · noun · murder, slaughter · LXX 17 · deutero 7 · NT 9 · 1 Enoch 1 · Brenton only 1
+  EN: [φόνος](fonos.md) · noun · murder, slaughter · LXX 17 · deutero 7 · NT 9 · 1 Enóch 1 · Brenton only 1
 - [φονεύς](foneus.md) · zelfstandig naamwoord · moordenaar · deutero 1 · NT 7
   EN: [φονεύς](foneus.md) · noun · murderer · deutero 1 · NT 7
 - [φονευτής](foneutes.md) · zelfstandig naamwoord · moordenaar, doodslager · LXX 17 · alleen Brenton 1
@@ -41,8 +41,8 @@ EN: Also related, but rare (no page of their own):
 - μιαιφονία · zelfstandig naamwoord · bloeddorst, bloedschuld · deutero 2 (4 Makk 9:9, 4 Makk 10:11)
   EN: μιαιφονία · noun · bloodguilt, bloodthirstiness · deutero 2 (4 Macc 9:9, 4 Macc 10:11)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. Moorden, een onschuldige doden
 EN: To murder, kill an innocent person
@@ -119,7 +119,7 @@ Possible translations: murder · commit murder · kill
 - **Jak 5:6** κατεδικάσατε, **ἐφονεύσατε** τὸν δίκαιον· οὐκ ἀντιτάσσεται ὑμῖν.
   Ye have condemned and <u>killed</u> the just; and he doth not resist you. *(KJV)*
 - **1 Henoch 22:7** καὶ ἀπεκρίθη μοι λέγων Τοῦτο τὸ πνεῦμά ἐστιν τὸ ἐξελθὸν ἀπὸ Ἄβελ ὃν **ἐφόνευσε** Κάιν ὁ ἀδελφός, καὶ Ἄβελ ἐντυγχάνει περὶ αὐτοῦ μέχρι τοῦ ἀπολέσαι τὸ σπέρμα αὐτοῦ ἀπὸ προσώπου τῆς γῆς, καὶ ἀπὸ τοῦ σπέρματος τῶν ἀνθρώπων ἀφανίσθη τὸ σπέρμα αὐτοῦ.
-  He answered me, “This is the spirit that came out of Abel, whom Kaïn, his brother, <u>murdered</u>. And Abel makes an appeal concerning him until *he* destroys his offspring from the face of the land; and his offspring disappeared from among the offspring of human beings.”
+  He answered me, “This is the spirit that came out of Ábel, whom Káïn, his brother, <u>murdered</u>. And Ábel makes an appeal concerning him until *he* destroys his offspring from the face of the land; and his offspring disappeared from among the offspring of human beings.”
 - **1 Henoch 22:12** καὶ οὕτως ἐχωρίσθη τοῖς πνεύμασιν τῶν ἐντυγχανόντων, οἵτινες ἐνφανίζουσιν περὶ τῆς ἀπωλείας, ὅταν **φονευθῶσιν** ἐν ταῖς ἡμέραις τῶν ἁμαρτωλῶν.
   And thus *a place* was set apart for the spirits of those who make appeals, who report their destruction when they are <u>murdered</u> in the days of the sinners.
 - **1 Henoch 99:15** οὐαὶ ὑμῖν οἱ ποιοῦντες τὴν ἀ[νομίαν] καὶ ἐπιβοηθοῦντες τῇ ἀδι[κίᾳ, **φονεύ]οντες** τὸν πλησίον αὐτῶ[ν ἕως τῆς] ἡμέρας τῆς κρίσεως τῆς [μεγάλης·]

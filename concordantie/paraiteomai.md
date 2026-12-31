@@ -40,8 +40,8 @@ EN: Also related, but rare (no page of their own):
 - προσαίτης · zelfstandig naamwoord · bedelaar · NT 2 (Mk 10:46, Joh 9:8)
   EN: προσαίτης · noun · beggar · NT 2 (Mark 10:46, John 9:8)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
 
 ## A. Verzoeken, iemand vrij vragen, om toestemming of genade vragen
 EN: To request, beg someone off, ask leave or mercy
@@ -66,7 +66,7 @@ Possible translations: request · beg · ask leave
 - **Hebr 12:19** καὶ σάλπιγγος ἤχῳ καὶ φωνῇ ῥημάτων, ἧς οἱ ἀκούσαντες **παρῃτήσαντο** μὴ προστεθῆναι αὐτοῖς λόγον·
   And the sound of a trumpet, and the voice of words; which voice they that heard <u>intreated</u> that the word should not be spoken to them any more: *(KJV)*
 - **1 Henoch 106:7** καὶ **παραιτοῦμαι**, π[άτερ, καὶ] δέομαι, βάδισον πρὸς Ἑνὼ[χ τὸν πατέρα ἡμῶν καὶ ἐρώτησον] . . .
-  And I <u>ask</u> *you*, ⟦father, and⟧ I beg *you*: go to Eno⟦ch, our father, and ask⟧ […]”
+  And I <u>ask</u> *you*, ⟦father, and⟧ I beg *you*: go to Enó⟦ch, our father, and ask⟧ […]”
 
 ## B. Afwijzen, vermijden, zich verontschuldigen
 EN: To refuse, avoid, excuse oneself

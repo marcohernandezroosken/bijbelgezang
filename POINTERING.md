@@ -48,7 +48,7 @@ op voordat de formule klaar is, dan vallen de laatste noten weg. Zo ontstaat de 
   Is de eerste halfregel te kort voor intonatie én mediatie, dan doe je een van deze (Palmer p. ix–x):
   (a) de mediatie weglaten, (b) de intonatie inkorten, (c) beide inkorten, of (d) de intonatie
   helemaal weglaten. Bij toon IV is (d) altijd de oplossing.
-* **Magnificat en Benedictus** (bij ons de Ode van Maria en de Ode van Zacharias): de intonatie
+* **Magnificat en Benedictus** (bij ons de Ode van Maria en de Ode van Zacharías): de intonatie
   heeft een **sierlijker vorm** en komt in **elk vers** terug (p. ix). Zie § 6.
 * **Benedicite, Quicunque en Nunc dimittis** (Simeon) behandel je als psalm.
 
@@ -133,7 +133,7 @@ en hebben de volken zich toegewijd aan ij|del|he|den?   (was: |aan |ij|del=he=de
 
 ## 6. Plechtige vorm: Magnificat en Benedictus (p. 276–278)
 
-Bij de Ode van Maria en de Ode van Zacharias zet `plechtig: ja` in de header
+Bij de Ode van Maria en de Ode van Zacharías zet `plechtig: ja` in de header
 de intonatie en de mediatie op Palmers plechtige vorm (`<toon>-plechtig` in `modi.txt`).
 De intonatie klinkt dan in elk vers.
 
@@ -171,7 +171,7 @@ afgebroken vorm. De korte verzen gebruiken de ingekorte intonatie, net als Palme
 ```
 46  Mijn(G-A) ziel(G-C) | maakt(C-B) de(C-D) Heer(D) GROOT(C-D)          afgebroken, ingekorte intonatie
 48  om dat Hij(G-C) ... Zijn | sla vin heeft AAN ge zien                 overtollig: ge, zien op C
-71  red(C-D) ding(C-F) | van on ze VIJ an den                         Zacharias, toon II
+71  red(C-D) ding(C-F) | van on ze VIJ an den                         Zacharías, toon II
 75  met hei lig ... rechtvaar|dig heid voor HEM                       afgebroken
 ```
 
@@ -227,7 +227,7 @@ De intonatie van vers 1 vervalt als de halfregel er te kort voor is (Palmer p. x
 
 * **Volgens Palmer gepointeerd met `tools/palmer.py`:** psalm 1–10, 15–18, 24, 33, 39, 94, 97, 104,
   116 en 118, de Ode van Simeon, de Zaligsprekingen en de belijdenissen uit Filippenzen
-  (VII.1) en Kolossenzen (VIII.1), keuze Marco. De Ode van Maria en de Ode van Zacharias zijn met de
+  (VII.1) en Kolossenzen (VIII.1), keuze Marco. De Ode van Maria en de Ode van Zacharías zijn met de
   hand gepointeerd in de plechtige vorm (§ 6).
 * **Mediatie van toon I zonder accent:** het `^` is uit de mediatie van I.1–I.12 in `modi.txt`
   gehaald (p. xj). Daar wordt geen lettergreep meer vet gezet.
@@ -347,7 +347,7 @@ blijft 0,5 (`die |Mijn hoofd opheft`). Twee noten erbij kost 3,4 (was 3,2), zoda
 volk` niet `tien|DUIzenden van =het =volk` wordt. Klemtonen erbij in tools/klemtoon.txt: GLO-rie,
 pu-PIL, el-LEN-de, aan-SCHOU-wen, BE-ker, BE-ving, hoog-MOE-dig en andere.
 
-**Bijgesteld 18 dec. (Marco: te vaak een verkorte slotformule, o.a. bij Zacharias):** bij formules van
+**Bijgesteld 18 dec. (Marco: te vaak een verkorte slotformule, o.a. bij Zacharías):** bij formules van
 meer dan twee noten gaan **twee noten erbij** (laatste noot twee keer herhaald, 2,0) vóór **één noot weg**
 (2,6; ook bij een slotmelisme, 2,2): `in de |weg |van |de =vre=de`, `|zal |voor|spoe|dig =zijn`. Een
 lidwoord, voorzetsel of voegwoord onder de eerste noot kost nu 2,8. Bij de **korte formules** (1–2 noten,
@@ -393,7 +393,7 @@ Nederlands en Engels.
 formule het liefst op de eerste lettergreep na de intonatie (of van de regel), dan wordt opnieuw gekozen zonder die plek, en
 kost één noot weg nog maar 1,0 (`KOST_WEG_RECITATIE`): het slot wordt ingekort. `God was manifest |in |the |flesh` (was
 `God was |ma|ni|fest |in =the =flesh`), `O Lord, thou |hast |proved |me`, `Hallowed |be |thy |name`. Vervangt
-`KOST_GEEN_RECITATIE`. De plechtige vorm van de odes van Maria en Zacharias houdt de oude pointering.
+`KOST_GEEN_RECITATIE`. De plechtige vorm van de odes van Maria en Zacharías houdt de oude pointering.
 
 **Palmer** (de vorige standaard) is de andere optie. `tools/latex2bron.py` schrijft beide:
 `bronnen/<naam>.txt` (versimpeld) en `bronnen/palmer/<naam>.txt` (Palmer); build.py maakt van de tweede

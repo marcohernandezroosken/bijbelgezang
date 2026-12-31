@@ -26,7 +26,7 @@ EN: Also related, but rare (no page of their own):
 - ὑπερεντυγχάνω · werkwoord · pleiten ten behoeve van · NT 1 (Rom 8:26)
   EN: ὑπερεντυγχάνω · verb · plead on behalf of · NT 1 (Rom 8:26)
 - ἔντευξις · zelfstandig naamwoord · verzoek, voorbede; ontmoeting · deutero 1 · NT 2 · 1 Henoch 2
-  EN: ἔντευξις · noun · petition, intercession; meeting · deutero 1 · NT 2 · 1 Enoch 2
+  EN: ἔντευξις · noun · petition, intercession; meeting · deutero 1 · NT 2 · 1 Enóch 2
 - ἐντυχία · zelfstandig naamwoord · verzoek · deutero 1 (3 Makk 6:40)
   EN: ἐντυχία · noun · petition · deutero 1 (3 Macc 6:40)
 - συντυγχάνω · werkwoord · ontmoeten, bereiken · deutero 1 · NT 1 (2 Makk 8:14, Lk 8:19)
@@ -44,8 +44,8 @@ EN: Also related, but rare (no page of their own):
 - ἀτυχία · zelfstandig naamwoord · ongeluk, tegenslag · deutero 2 (2 Makk 12:30, 2 Makk 14:14)
   EN: ἀτυχία · noun · misfortune · deutero 2 (2 Macc 12:30, 2 Macc 14:14)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιτυγχάνω.
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιτυγχάνω.
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιτυγχάνω.
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιτυγχάνω.
 
 ## A. Bij iemand een klacht of aanklacht indienen
 EN: To bring a complaint or charge
@@ -78,9 +78,9 @@ Possible translations: complain · accuse · appeal against
 - **1 Henoch 22:5** τεθέαμαι ἀνθρώπους νεκροὺς **ἐντυγχάνοντας**, καὶ ἡ φωνὴ αὐτοῦ μέχρι τοῦ οὐρανοῦ προέβαινεν καὶ **ἐνετύγχανεν**.
   I saw dead people making an <u>appeal</u>, and his voice reached as far as heaven and made an <u>appeal</u>.
 - **1 Henoch 22:6** καὶ ἠρώτησα Ῥαφαὴλ τὸν ἄγγελον ὃς μετ᾽ ἐμοῦ ἦν, καὶ εἶπα αὐτῷ Τοῦτο τὸ πνεῦμα τὸ **ἐντυγχάνον** τίνος ἐστιν, δι᾽ ὃ οὕτως ἡ φωνὴ αὐτοῦ προβαίνει καὶ **ἐντυγχάνει** ἕως τοῦ οὐρανοῦ;
-  And I asked Rafaël, the messenger who was with me, and said to him, “Whose is this spirit that is making an <u>appeal</u>, that his voice should reach so far and make an <u>appeal</u> as far as heaven?”
+  And I asked Rafaél, the messenger who was with me, and said to him, “Whose is this spirit that is making an <u>appeal</u>, that his voice should reach so far and make an <u>appeal</u> as far as heaven?”
 - **1 Henoch 22:7** καὶ ἀπεκρίθη μοι λέγων Τοῦτο τὸ πνεῦμά ἐστιν τὸ ἐξελθὸν ἀπὸ Ἄβελ ὃν ἐφόνευσε Κάιν ὁ ἀδελφός, καὶ Ἄβελ **ἐντυγχάνει** περὶ αὐτοῦ μέχρι τοῦ ἀπολέσαι τὸ σπέρμα αὐτοῦ ἀπὸ προσώπου τῆς γῆς, καὶ ἀπὸ τοῦ σπέρματος τῶν ἀνθρώπων ἀφανίσθη τὸ σπέρμα αὐτοῦ.
-  He answered me, “This is the spirit that came out of Abel, whom Kaïn, his brother, murdered. And Abel makes an <u>appeal</u> concerning him until *he* destroys his offspring from the face of the land; and his offspring disappeared from among the offspring of human beings.”
+  He answered me, “This is the spirit that came out of Ábel, whom Káïn, his brother, murdered. And Ábel makes an <u>appeal</u> concerning him until *he* destroys his offspring from the face of the land; and his offspring disappeared from among the offspring of human beings.”
 - **1 Henoch 22:12** καὶ οὕτως ἐχωρίσθη τοῖς πνεύμασιν τῶν **ἐντυγχανόντων**, οἵτινες ἐνφανίζουσιν περὶ τῆς ἀπωλείας, ὅταν φονευθῶσιν ἐν ταῖς ἡμέραις τῶν ἁμαρτωλῶν.
   And thus *a place* was set apart for the spirits of those who <u>make appeals</u>, who report their destruction when they are murdered in the days of the sinners.
 

@@ -48,7 +48,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
   Griekse woorden krijgen juist verschillende Nederlandse woorden, zodat het onderscheid in het
   Nederlands zichtbaar blijft (bv. ἐλπίζω *hopen* naast πέποιθα *vertrouwen stellen*; θυμός *woede*
   naast ὀργή *toorn*). Zie de tabel in § 4.
-- Leidend voor een vaste weergave zijn **Psalm 1–15 en Iakobos** (het nieuwere werk); oudere teksten
+- Leidend voor een vaste weergave zijn **Psalm 1–15 en Iákobos** (het nieuwere werk); oudere teksten
   zijn daarmee gelijkgetrokken.
 - **Griekse constructies blijven zichtbaar:** deelwoorden (“wetende dat”, “verlost zijnde”,
   “verblijdende het hart”), herhalingen als “Ik heb wachtend gewacht”, meervouden waar het Grieks
@@ -74,20 +74,21 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 
 ### Namen
 - **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen een letterlijke transliteratie van het Grieks** (Marco 31 dec.;
-  vervangt Latijns via het Grieks van 29 dec.), zonder klemtoonteken: υ = u (Sumeon, Moüses), ι altijd i, nooit j (Iesous, Iakobos), αυ/ευ/ου
-  altijd au/eu/ou, nooit v (Dauid, Nauë), θ = th, χ = ch, κ = k, φ = f, σ = s (Isaäk). Een trema staat in Moüses en Kaïn en op een
-  e of a die na een klinker een eigen lettergreep opent (Daniël, Abraäm, Nauë), niet op de i (Esaias, Allelouia). De spiritus asper wordt weggelaten
-  (Esaias, Oseë, Enoch, Abraäm). Volledige lijst: `tools/naamgeving/namen.txt`, kolom E.
-  Personen: Dauid, Iesous, Moüses, Mariam, Iakob, Abraäm, Isaäk, Iosef, Saoul, Abessalom, Zacharias, Sumeon, Raäb, Chanaän, Chousi, Iemeni.
-- Boeknamen: Matthaios, Markos, Loukas, Ioannes, Iakobos, Petros, Ioudas, Timotheos, Titos, Filemon;
-  Iesous Nauë, Routh, Samouël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.), Gezegdes (Παροιμίαι, niet Spreuken; 29 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Ioudith, Tobit, Iob, Salomon, Sirach,
-  Oseë, Amos, Michaias, Ioël, Abdiou, Ionas, Naoum, Ambakoum, Sofonias, Aggaios, Zacharias, Malachias,
-  Esaias, Ieremias, Barouch, Iezekiël, Sousanna, Daniël, Manasses.
+  vervangt Latijns via het Grieks van 29 dec.), met klemtoonteken: υ = u (Sumeón, Moüsés), ι altijd i, nooit j (Iesóus, Iákobos), αυ en ου
+  altijd au en ou, nooit v (Dauíd, Naué), ευ = ew (Éwa, Lewí, Ewfrátes), θ = th, χ = ch, κ = k, φ = f, σ = s (Isaä́k). Een trema staat in Moüsés en Káïn en op een
+  e of a die na een klinker een eigen lettergreep opent (Neëmías, Abraä́m); bij een e met klemtoonteken na a, i, o of ou vervalt het trema (Daniél, Naué, Samouél); geen trema op de i (Esaías, Allelóuia). De spiritus asper wordt weggelaten
+  (Esaías, Oseë́, Enóch, Abraä́m). Volledige lijst: `tools/naamgeving/namen.txt`, kolom E.
+  Personen: Dauíd, Iesóus, Moüsés, Mariám, Iakób, Abraä́m, Isaä́k, Ioséf, Saóul, Abessalóm, Zacharías, Sumeón, Raä́b, Chanaä́n, Choúsi, Iemení.
+- Boeknamen: Matthaíos, Márkos, Lóukas, Ioánnes, Iákobos, Pétros, Ióudas, Timótheos, Títos, Filémon;
+  Iesóus Naué, Routh, Samouél; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.), Gezegdes (Παροιμίαι, niet Spreuken; 29 dec.) en 1–2 Ésdras (zonder andere naam tussen haakjes, 26 dec.); Ésdras, Esthér, Ioudíth, Tobít, Iób, Salomón, Sirách,
+  Oseë́, Amós, Michaías, Ioél, Abdióu, Ionás, Naóum, Ambakóum, Sofonías, Aggaíos, Zacharías, Malachías,
+  Esaías, Ieremías, Baróuch, Iezekiél, Sousánna, Daniél, Manassés.
   Niet-persoonsnamen blijven Nederlands: Korintiërs, Tessalonicenzen, Filippenzen, Kolossenzen, Psalmen,
   Makkabeeën (aanname, niet bevestigd).
 - Volksnamen en ingeburgerde plaatsnamen blijven Nederlands (Israël, Sion, Egypte(naren), Judeeërs); andere plaatsnamen volgen het Grieks:
-  Libanos (niet Libanon), Sina (niet Sinaï), Chanaän.- Χριστός = **de Gezalfde** (“Iesous de Gezalfde”), niet *Christus*.
-- ᾅδης = **Hades**; Γέεννα = **Geënna**; δαιμόνιον = **daimon**.
+  Líbanos (niet Libanon), Siná (niet Sinaï), Chanaä́n.
+- Χριστός = **de Gezalfde** (“Iesóus de Gezalfde”), niet *Christus*.
+- ᾅδης = **Hades**; Γέεννα = **Géënna**; δαιμόνιον = **daimon**.
 
 ### Liturgie en zang
 - **Geen Gloria Patri**: alles moet uit de Schrift komen. Na een gezongen psalm volgt de bijbelse
@@ -105,7 +106,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 
 | Wat | Schrijf |
 | --- | --- |
-| boek / hoofdstuk | `# Iakobos` / `## 2` |
+| boek / hoofdstuk | `# Iákobos` / `## 2` |
 | psalmkop | `# Psalm 11 (12) \| beginwoorden` |
 | versnummer | `[12]`, ook midden in een regel |
 | nieuwe alinea | lege regel |
@@ -115,7 +116,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 | OT-citaat in het NT (kleinkapitaal) | `{u zult uw naaste liefhebben}` |
 | voetnoot | `[^Of *tevergeefs*]`, `[^Let. *houd*]` (Let. = letterlijk) |
 | verwijzing | `[@Gen. 1:16]` |
-| opschrift psalm | `> Een psalm van Dauid.` |
+| opschrift psalm | `> Een psalm van Dauíd.` |
 | rubriek | `~ Diapsalma` |
 
 - Aanhalingstekens: typografisch “…” en ’ (’s nachts).
@@ -230,7 +231,7 @@ laat ze staan tenzij Marco anders beslist.
 
 ## 6. Woorden die goed zijn (geen spelfout)
 
-Namen (§ 2), de Hebreeuwse letters in Psalm 118 (Aleph … Tau), Diapsalma, Allelouia, Cherubin,
+Namen (§ 2), de Hebreeuwse letters in Psalm 118 (Aleph … Tau), Diapsalma, Allelóuia, Cherubin,
 Loskoper, en deze bewuste vormen:
 
 barensnoden, behagens, bijwonerschappen, bovenwezenlijk, daimonen, daimonisch, gebrokenen,

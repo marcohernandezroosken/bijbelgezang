@@ -8,8 +8,8 @@ psalm 17: 34
 
 # καταρτίζω
 
-## A. Bouwen en voltooien: muren, een huis, de voorbereiding ervan (2 Esdras)
-EN: Building and completing walls or a house (2 Esdras)
+## A. Bouwen en voltooien: muren, een huis, de voorbereiding ervan (2 Ésdras)
+EN: Building and completing walls or a house (2 Ésdras)
 
 Mogelijke vertalingen: voltooien · herstellen · opbouwen
 Possible translations: complete · finish · set up

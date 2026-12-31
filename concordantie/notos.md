@@ -57,7 +57,7 @@ Possible translations: turn the back · take to flight · turn away
   And thou hast caused mine enemies <u>to flee</u> before me, even them that hated me, and thou hast slain them.
 - **2 Esdr 19:29** καὶ ἐπεμαρτύρω αὐτοῖς ἐπιστρέψαι αὐτοὺς εἰς τὸν νόμον σου καὶ οὐκ ἤκουσαν ἀλλὰ ἐν ταῖς ἐντολαῖς σου καὶ ἐν τοῖς κρίμασί σου ἡμάρτοσαν ἃ ποιήσας αὐτὰ ἄνθρωπος ζήσεται ἐν αὐτοῖς καὶ ἔδωκαν **νῶτον** ἀπειθοῦντα καὶ τράχηλον αὐτῶν ἐσκλήρυναν καὶ οὐκ ἤκουσαν
   And thou didst testify against them, to bring them back to thy law: but they hearkened not, but sinned against thy commandments and thy judgments, which if a man do, he shall live in them; and they <u>turned their back</u>, and hardened their neck, and heard not.
-  NB: Bij Brenton Neëmias 9:29.
+  NB: Bij Brenton Neëmías 9:29.
   Note: Brenton: Neh 9:29.
 - **Ps 17:41** καὶ τοὺς ἐχθρούς μου ἔδωκάς μοι **νῶτον** καὶ τοὺς μισοῦντάς με ἐξωλέθρευσας
   And thou hast made mine enemies <u>turn their backs</u> before me; and thou hast destroyed them that hated me.
@@ -113,7 +113,7 @@ Possible translations: behind · rear · rim
   and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over <u>behind</u> Bætharaba northward, and shall go down to the borders behind the sea northward.
 - **Joz 18:19** ἐπὶ τὰ ὅρια ἐπὶ **νώτου** Βαιθαγλα ἀπὸ βορρᾶ καὶ ἔσται ἡ διέξοδος τῶν ὁρίων ἐπὶ λοφιὰν τῆς θαλάσσης τῶν ἁλῶν ἐπὶ βορρᾶν εἰς μέρος τοῦ Ιορδάνου ἀπὸ λιβός ταῦτα τὰ ὅριά ἐστιν ἀπὸ λιβός
   and shall proceed to Galiloth, which is in front by the going up of Æthamin; and they shall come down to the stone of Bæon of the sons of Ruben; and shall pass over behind Bætharaba northward, and shall go down to the borders <u>behind</u> the sea northward.
-  NB: Bij Brenton aan het eind van Nauë 18:18.
+  NB: Bij Brenton aan het eind van Naué 18:18.
   Note: Brenton: at the end of Josh 18:18.
 - **3 Koninkr 7:19** καὶ τὸ ἔργον τῶν τροχῶν ἔργον τροχῶν ἅρματος αἱ χεῖρες αὐτῶν καὶ οἱ **νῶτοι** αὐτῶν καὶ ἡ πραγματεία αὐτῶν τὰ πάντα χωνευτά
   And the work of the wheels was as the work of chariot wheels: their axles, and their <u>felloes</u>, and the rest of their work, were all molten.

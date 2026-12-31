@@ -15,7 +15,7 @@ Grondwoord: ἥδομαι (genieten); ἡδύς is “zoet, aangenaam”.
 EN: Base word: ἥδομαι (enjoy); ἡδύς is “sweet, pleasant”.
 
 - [ἡδύς](hedus.md) · bijvoeglijk naamwoord · zoet, aangenaam · LXX 7 · deutero 8 · 1 Henoch 1
-  EN: [ἡδύς](hedus.md) · adjective · sweet, pleasant · LXX 7 · deutero 8 · 1 Enoch 1
+  EN: [ἡδύς](hedus.md) · adjective · sweet, pleasant · LXX 7 · deutero 8 · 1 Enóch 1
 - [ἡδέως](hedeos.md) · bijwoord · graag, met genoegen · LXX 3 · deutero 7 · NT 5
   EN: [ἡδέως](hedeos.md) · adverb · gladly, with pleasure · LXX 3 · deutero 7 · NT 5
 - [ἡδύνω](heduno.md) · werkwoord · aangenaam maken of zijn · LXX 8 · deutero 1
@@ -41,8 +41,8 @@ EN: Also related, but rare (no page of their own):
 - ἡδύοσμον · zelfstandig naamwoord · munt (letterlijk: wat aangenaam ruikt) · NT 2 (Mt 23:23, Lk 11:42)
   EN: ἡδύοσμον · noun · mint (literally: what smells sweet) · NT 2 (Matt 23:23, Luke 11:42)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. Smaak, wat aangenaam is
 EN: Taste, what is pleasant

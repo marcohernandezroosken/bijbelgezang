@@ -14,7 +14,7 @@ Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά
 EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
 
 - [πόλεμος](polemos.md) · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1
-  EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1
+  EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enóch 1 · Brenton only 1
 - [πολεμέω](polemeo.md) · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2
   EN: [πολεμέω](polemeo.md) · verb · make war, fight · LXX 134 · deutero 62 · NT 7 · Brenton only 2
 - [ἐκπολεμέω](ekpolemeo.md) · werkwoord · beoorlogen, uitvechten · LXX 8 · deutero 4
@@ -40,8 +40,8 @@ EN: Also related, but rare (no page of their own):
 - πολεμοτροφέω · werkwoord · de oorlog gaande houden · deutero 3 (2 Makk 10:14, 2 Makk 10:15, 2 Makk 14:6)
   EN: πολεμοτροφέω · verb · keep up the war · deutero 3 (2 Macc 10:14, 2 Macc 10:15, 2 Macc 14:6)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: πόλεμος, πολεμέω.
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: πόλεμος, πολεμέω.
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: πόλεμος, πολεμέω.
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md) in this word family: πόλεμος, πολεμέω.
 
 ## A. Krijgsman, soldaat
 EN: Man of war, soldier

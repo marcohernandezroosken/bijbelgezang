@@ -17,7 +17,7 @@ EN: Base word: τυγχάνω (hit, meet with); ἐπιτυγχάνω is literal
 - [τυγχάνω](tunchano.md) · werkwoord · verkrijgen; toevallig zijn · LXX 6 · deutero 18 · NT 12
   EN: [τυγχάνω](tunchano.md) · verb · obtain; happen to be · LXX 6 · deutero 18 · NT 12
 - [ἐντυγχάνω](entunchano.md) · werkwoord · zich tot iemand wenden, pleiten, aanklagen; lezen · deutero 12 · NT 5 · 1 Henoch 9
-  EN: [ἐντυγχάνω](entunchano.md) · verb · appeal to, plead, accuse; read · deutero 12 · NT 5 · 1 Enoch 9
+  EN: [ἐντυγχάνω](entunchano.md) · verb · appeal to, plead, accuse; read · deutero 12 · NT 5 · 1 Enóch 9
 
 Ook verwant, maar zeldzaam (geen eigen pagina):
 EN: Also related, but rare (no page of their own):
@@ -27,7 +27,7 @@ EN: Also related, but rare (no page of their own):
 - ὑπερεντυγχάνω · werkwoord · pleiten ten behoeve van · NT 1 (Rom 8:26)
   EN: ὑπερεντυγχάνω · verb · plead on behalf of · NT 1 (Rom 8:26)
 - ἔντευξις · zelfstandig naamwoord · verzoek, voorbede; ontmoeting · deutero 1 · NT 2 · 1 Henoch 2
-  EN: ἔντευξις · noun · petition, intercession; meeting · deutero 1 · NT 2 · 1 Enoch 2
+  EN: ἔντευξις · noun · petition, intercession; meeting · deutero 1 · NT 2 · 1 Enóch 2
 - ἐντυχία · zelfstandig naamwoord · verzoek · deutero 1 (3 Makk 6:40)
   EN: ἐντυχία · noun · petition · deutero 1 (3 Macc 6:40)
 - συντυγχάνω · werkwoord · ontmoeten, bereiken · deutero 1 · NT 1 (2 Makk 8:14, Lk 8:19)
@@ -45,8 +45,8 @@ EN: Also related, but rare (no page of their own):
 - ἀτυχία · zelfstandig naamwoord · ongeluk, tegenslag · deutero 2 (2 Makk 12:30, 2 Makk 14:14)
   EN: ἀτυχία · noun · misfortune · deutero 2 (2 Macc 12:30, 2 Macc 14:14)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. Verkrijgen wat men zoekt of verwacht
 EN: To obtain what one seeks or expects

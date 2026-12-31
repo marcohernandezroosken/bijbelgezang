@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Volledige concordantie (Marco 27 dec. 2026): elk Grieks woord van de Septuaginta (Brenton), het Nieuwe Testament (Nestle 1904)
-en Enoch, op één pagina (docs/concordantie/index.html), alle vindplaatsen gesorteerd op deel van de Bijbel. Geen indeling op
+en Enóch, op één pagina (docs/concordantie/index.html), alle vindplaatsen gesorteerd op deel van de Bijbel. Geen indeling op
 betekenis en geen AI: de lemma's staan in bronnen/grieks/lemma/ (gemaakt met tools/concordantie_lemmas.py).
 
 build() (aangeroepen door concordantie.py) schrijft
@@ -29,7 +29,7 @@ DELEN = [('wet', 'De Wet', 'The Law', 'genesis'),
          ('geschiedenis', 'Geschiedenis', 'History', 'jozua'),
          ('wijsheid', 'Psalmen en wijsheid', 'Psalms and wisdom', 'psalmen'),
          ('profeten', 'Profeten', 'Prophets', 'hosea'),
-         ('enoch', 'Enoch', 'Enoch', 'enoch'),
+         ('enoch', 'Enóch', 'Enóch', 'enoch'),
          ('evangelien', 'Evangeliën en Handelingen', 'Gospels and Acts', 'matteus'),
          ('brieven', 'Brieven', 'Epistles', 'romeinen'),
          ('openbaring', 'Openbaring', 'Revelation', 'openbaring')]
@@ -37,7 +37,7 @@ DELEN = [('wet', 'De Wet', 'The Law', 'genesis'),
 # boekcodes in _rahlfs.tsv (plaatsen die alleen in Rahlfs staan): code -> (Nederlands, Engels)
 RAHLFS = {'JoshA': ('Joz (A)', 'Josh (A)'), 'JudgA': ('Richt (A)', 'Judg (A)'), 'TobS': ('Tob (S)', 'Tob (S)'),
           'DanOG': ('Dan (OG)', 'Dan (OG)'), 'SusOG': ('Sus (OG)', 'Sus (OG)'), 'BelOG': ('Bel (OG)', 'Bel (OG)'),
-          'PsSol': ('Psalmen van Salomon', 'Psalms of Salomon'), 'Odes': ('Odes', 'Odes')}
+          'PsSol': ('Psalmen van Salomón', 'Psalms of Salomón'), 'Odes': ('Odes', 'Odes')}
 
 CSS = """
 .cv-zoek{display:flex;gap:.6em;margin:0 0 .7em}
@@ -210,9 +210,9 @@ def pagina(n, n_lemma):
     pnl, pen = (lambda x: f'{x:,}'.replace(',', '.')), (lambda x: f'{x:,}')
     bron_nl = [
         'Tekst: Septuaginta in de Griekse uitgave van Brenton (Londen, 1851; publiek domein), met alle deuterocanonieke boeken, '
-        '3 en 4 Makkabeeën, het Gebed van Manasses en Psalm 151; Nieuwe Testament: Nestle 1904 (CC0); Enoch: de Griekse delen '
+        '3 en 4 Makkabeeën, het Gebed van Manassés en Psalm 151; Nieuwe Testament: Nestle 1904 (CC0); Enóch: de Griekse delen '
         '(hoofdstuk 1–32, 89 en 97–107; Online Critical Pseudepigrapha, CC BY 4.0).',
-        'Engels: Brenton (Septuaginta), King James Version (Nieuwe Testament). Van 3 en 4 Makkabeeën is er geen Engelse tekst; bij Enoch '
+        'Engels: Brenton (Septuaginta), King James Version (Nieuwe Testament). Van 3 en 4 Makkabeeën is er geen Engelse tekst; bij Enóch '
         'is het Engels een voorlopige AI-vertaling uit het Grieks.',
         'Lemma\'s (woordenboekvormen): Septuaginta naar het Open Scriptures Septuagint Project (CC BY 4.0), dat de lemma\'s van CCAT '
         'bij de tekst van Rahlfs (1935) heeft verbeterd; Nieuwe Testament: Nestle 1904 (biblicalhumanities.org); woorden die daar niet in staan: '
@@ -223,10 +223,10 @@ def pagina(n, n_lemma):
         'Korte Engelse omschrijvingen: Dodson (publiek domein) en Logeion/Perseus.']
     bron_en = [
         'Text: the Septuagint in Brenton\'s Greek edition (London, 1851; public domain), with all deuterocanonical books, 3 and 4 '
-        'Maccabees, the Prayer of Manasses and Psalm 151; New Testament: Nestle 1904 (CC0); Enoch: the Greek portions (chapters 1–32, 89 '
+        'Maccabees, the Prayer of Manassés and Psalm 151; New Testament: Nestle 1904 (CC0); Enóch: the Greek portions (chapters 1–32, 89 '
         'and 97–107; Online Critical Pseudepigrapha, CC BY 4.0).',
         'English: Brenton (Septuagint), King James Version (New Testament). There is no English text for 3 and 4 Maccabees; the English '
-        'of Enoch is a provisional AI translation from the Greek.',
+        'of Enóch is a provisional AI translation from the Greek.',
         'Lemmas (dictionary forms): Septuagint after the Open Scriptures Septuagint Project (CC BY 4.0), which corrected the CCAT lemmas '
         'of Rahlfs\' text (1935); New Testament: Nestle 1904 (biblicalhumanities.org); words not found there: the classical word list of '
         'the Classical Language Toolkit (MIT). A word for which no lemma was found is listed under its own form, under "No lemma". The '

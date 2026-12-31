@@ -51,28 +51,28 @@ LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'),
 NT = [(n, s) for n, s, _ in bijbel.NT]
 # Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Joudith"; sinds 31 dec. met i: Ioudith),
 # op de Nederlandse en de Engelse site. (Nederlandse naam, Engelse naam)
-NAAM = {'jozua': ('Iesous Nauë', 'Iesous Nauë'), 'ruth': ('Routh', 'Routh'),
-        # Marco 26 dec.: overal 1-4 Koninkrijken en 2 Esdras, zonder andere naam tussen haakjes (het zoekveld kent de oude namen nog)
+NAAM = {'jozua': ('Iesóus Naué', 'Iesóus Naué'), 'ruth': ('Routh', 'Routh'),
+        # Marco 26 dec.: overal 1-4 Koninkrijken en 2 Ésdras, zonder andere naam tussen haakjes (het zoekveld kent de oude namen nog)
         '1-samuel': ('1 Koninkrijken', '1 Kingdoms'), '2-samuel': ('2 Koninkrijken', '2 Kingdoms'),
         '1-koningen': ('3 Koninkrijken', '3 Kingdoms'), '2-koningen': ('4 Koninkrijken', '4 Kingdoms'),
         # Marco 27 dec.: Paraleipomenon = Aanvullingen (EN Supplements, zoals NETS)
         '1-kronieken': ('1 Aanvullingen', '1 Supplements'), '2-kronieken': ('2 Aanvullingen', '2 Supplements'),
-        '1-esdras': ('1 Esdras', '1 Esdras'), '2-esdras': ('2 Esdras', '2 Esdras'),
-        'esther': ('Esther', 'Esther'), 'judit': ('Ioudith', 'Ioudith'), 'tobit': ('Tobit', 'Tobit'),
-        'gebed-van-manasse': ('Gebed van Manasses', 'Prayer of Manasses'), 'job': ('Iob', 'Iob'),
-        'wijsheid': ('Wijsheid van Salomon', 'Wisdom of Salomon'), 'sirach': ('Sirach', 'Sirach'),
+        '1-esdras': ('1 Ésdras', '1 Ésdras'), '2-esdras': ('2 Ésdras', '2 Ésdras'),
+        'esther': ('Esthér', 'Esthér'), 'judit': ('Ioudíth', 'Ioudíth'), 'tobit': ('Tobít', 'Tobít'),
+        'gebed-van-manasse': ('Gebed van Manassés', 'Prayer of Manassés'), 'job': ('Iób', 'Iób'),
+        'wijsheid': ('Wijsheid van Salomón', 'Wisdom of Salomón'), 'sirach': ('Sirách', 'Sirách'),
         'spreuken': ('Gezegdes', 'Proverbs'),      # Παροιμίαι (Marco 29 dec.)
-        'hosea': ('Oseë', 'Oseë'), 'amos': ('Amos', 'Amos'), 'micha': ('Michaias', 'Michaias'), 'joel': ('Ioël', 'Ioël'),
-        'obadja': ('Abdiou', 'Abdiou'), 'jona': ('Ionas', 'Ionas'), 'nahum': ('Naoum', 'Naoum'),
-        'habakuk': ('Ambakoum', 'Ambakoum'), 'sefanja': ('Sofonias', 'Sofonias'), 'haggai': ('Aggaios', 'Aggaios'),
-        'zacharia': ('Zacharias', 'Zacharias'), 'maleachi': ('Malachias', 'Malachias'), 'jesaja': ('Esaias', 'Esaias'),
-        'jeremia': ('Ieremias', 'Ieremias'), 'baruch': ('Barouch', 'Barouch'),
-        'brief-van-jeremia': ('Brief van Ieremias', 'Letter of Ieremias'), 'ezechiel': ('Iezekiël', 'Iezekiël'),
-        'susanna': ('Sousanna', 'Sousanna'), 'daniel': ('Daniël', 'Daniël'), 'enoch': ('Enoch', 'Enoch')}
-NAAM_EN_NT = {'matteus': 'Matthaios', 'marcus': 'Markos', 'lucas': 'Loukas', 'johannes': 'Ioannes',
-              'jakobus': 'Iakobos', '1-petrus': '1 Petros', '2-petrus': '2 Petros', '1-johannes': '1 Ioannes',
-              '2-johannes': '2 Ioannes', '3-johannes': '3 Ioannes', 'judas': 'Ioudas', '1-timoteus': '1 Timotheos',
-              '2-timoteus': '2 Timotheos', 'titus': 'Titos', 'filemon': 'Filemon'}
+        'hosea': ('Oseë́', 'Oseë́'), 'amos': ('Amós', 'Amós'), 'micha': ('Michaías', 'Michaías'), 'joel': ('Ioél', 'Ioél'),
+        'obadja': ('Abdióu', 'Abdióu'), 'jona': ('Ionás', 'Ionás'), 'nahum': ('Naóum', 'Naóum'),
+        'habakuk': ('Ambakóum', 'Ambakóum'), 'sefanja': ('Sofonías', 'Sofonías'), 'haggai': ('Aggaíos', 'Aggaíos'),
+        'zacharia': ('Zacharías', 'Zacharías'), 'maleachi': ('Malachías', 'Malachías'), 'jesaja': ('Esaías', 'Esaías'),
+        'jeremia': ('Ieremías', 'Ieremías'), 'baruch': ('Baróuch', 'Baróuch'),
+        'brief-van-jeremia': ('Brief van Ieremías', 'Letter of Ieremías'), 'ezechiel': ('Iezekiél', 'Iezekiél'),
+        'susanna': ('Sousánna', 'Sousánna'), 'daniel': ('Daniél', 'Daniél'), 'enoch': ('Enóch', 'Enóch')}
+NAAM_EN_NT = {'matteus': 'Matthaíos', 'marcus': 'Márkos', 'lucas': 'Lóukas', 'johannes': 'Ioánnes',
+              'jakobus': 'Iákobos', '1-petrus': '1 Pétros', '2-petrus': '2 Pétros', '1-johannes': '1 Ioánnes',
+              '2-johannes': '2 Ioánnes', '3-johannes': '3 Ioánnes', 'judas': 'Ióudas', '1-timoteus': '1 Timótheos',
+              '2-timoteus': '2 Timótheos', 'titus': 'Títos', 'filemon': 'Filémon'}
 # eerdere spellingen van de boeknamen, alleen voor het zoekveld (J-vormen en Latijnse vormen; Engelse namen van het NT)
 ZOEK = {'jozua': 'Jezus Nave, Jesous Naue, Joshua', 'ruth': 'Ruth', 'judit': 'Judith, Joudith', 'job': 'Job', 'micha': 'Micheas', 'joel': 'Joël',
         'obadja': 'Abdias', 'jona': 'Jonas', 'nahum': 'Nahum, Naüm', 'habakuk': 'Ambakum', 'haggai': 'Aggeüs', 'jesaja': 'Esaias, Esajas',
@@ -89,14 +89,14 @@ KOL = {'g': 'el', 'e': 'en', 'n': 'nl'}
 
 BRON = {'lxx': 'Grieks van de Septuaginta-uitgave van Brenton (Londen, 1851; publiek domein).',
         'nt': 'Nestle 1904, met parse (biblicalhumanities.org, CC0).',
-        'overig': 'Grieks van 1 Enoch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
+        'overig': 'Grieks van 1 Enóch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
                   'Chester Beatty–Michigan); versgrenzen en tekens bewerkt.'}
 BRON_EN = {'lxx': 'Greek and English: Brenton’s edition of the Septuagint (London, 1851; public domain).',
            'nt': 'Greek: Nestle 1904, with parsing (biblicalhumanities.org, CC0). English: King James Version (public domain).',
-           'overig': 'Greek of 1 Enoch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
+           'overig': 'Greek of 1 Enóch: Online Critical Pseudepigrapha (CC BY 4.0; Akhmim, Syncellus, Vat. gr. 1809, '
                      'Chester Beatty–Michigan); verse divisions and signs adapted. English: AI translation from the Greek '
                      '(provisional); 97:1–5 after R. H. Charles (1917, from the Ethiopic; public domain).'}
-# parse (tools/parse_bron.py), alleen bij Septuaginta en Enoch; CC BY 4.0 vraagt naam, licentie en vermelding van de bewerking
+# parse (tools/parse_bron.py), alleen bij Septuaginta en Enóch; CC BY 4.0 vraagt naam, licentie en vermelding van de bewerking
 PARSE_NL = ('Parse: LXX-morfologie van Seth Kushniryk (github.com/OpenScriptorium/lxx-morph, CC BY 4.0; tekst van Rahlfs, deels met AI '
             'bepaald), met de computer op deze tekst overgezet en niet per plaats nagelezen.')
 PARSE_EN = ('Parsing: LXX morphology data by Seth Kushniryk (github.com/OpenScriptorium/lxx-morph, CC BY 4.0; Rahlfs’ text, partly determined '
@@ -107,16 +107,16 @@ EN_BRON = {'lxx': 'Engels: Brentons vertaling (1851; publiek domein).',
                      'publiek domein).'}
 NL_BRON = 'Nederlands: vertaling van Marco Hernandez Roosken (CC BY-NC 4.0).'
 NL_BRON_EN = 'Dutch: translation by Marco Hernandez Roosken (CC BY-NC 4.0).'
-# Enoch (Marco 16 dec. 2026): de Nederlandse tekst is een AI-vertaling; Marco vertaalt Enoch zelf als eerste na de psalmen
+# Enóch (Marco 16 dec. 2026): de Nederlandse tekst is een AI-vertaling; Marco vertaalt Enóch zelf als eerste na de psalmen
 AI_BOEKEN = {'enoch'}
 OPMAAK_EN = {'enoch'}    # Engels met opmaak zoals tekst/ (*cursief*, [^voetnoot]); Brenton/KJV zijn platte tekst
 AI_BRON = 'Nederlands: AI-vertaling (voorlopig), nog niet de vertaling van Marco Hernandez Roosken.'
 AI_BRON_EN = 'Dutch: AI translation (provisional), not yet the translation by Marco Hernandez Roosken.'
-AI_LET = ('De Nederlandse en Engelse tekst van Enoch zijn voorlopige vertalingen, gemaakt met AI uit het Grieks. '
-          'Aangezien er geen Nederlandse of Engelse vertaling van Enoch uit het Grieks bestaat, ben ik (Marco) van plan '
+AI_LET = ('De Nederlandse en Engelse tekst van Enóch zijn voorlopige vertalingen, gemaakt met AI uit het Grieks. '
+          'Aangezien er geen Nederlandse of Engelse vertaling van Enóch uit het Grieks bestaat, ben ik (Marco) van plan '
           'dit boek als eerste te vertalen wanneer ik klaar ben met de Psalmen.')
-AI_LET_EN = ('The Dutch and English texts of Enoch are provisional translations, made with AI from the Greek. '
-             'Since no Dutch or English translation of Enoch from the Greek exists, I (Marco) plan to translate '
+AI_LET_EN = ('The Dutch and English texts of Enóch are provisional translations, made with AI from the Greek. '
+             'Since no Dutch or English translation of Enóch from the Greek exists, I (Marco) plan to translate '
              'this book first when I have finished the Psalms.')
 
 CSS = """
@@ -329,15 +329,15 @@ JAARPLAN_AAN = True
 # Overzichten van de roosters (Marco 29 dec.; LIVE in tools/jaarplan.py is sinds 30 dec. het gewone rooster), nergens gelinkt behalve onderling: map (sleutel van ROOSTERS in tools/jaarplan.py) -> titel en uitleg (NL, EN)
 TESTVERSIES = {
     'rooster-chronologisch': {
-        'nl': ('Chronologisch leesrooster (testversie)', 'De ochtend loopt van Enoch tot en met 4 Koninkrijken; de avond begint met de Aanvullingen, als context bij '
+        'nl': ('Chronologisch leesrooster (testversie)', 'De ochtend loopt van Enóch tot en met 4 Koninkrijken; de avond begint met de Aanvullingen, als context bij '
                'de profeten, en loopt door tot en met Makkabeeën.'),
-        'en': ('Chronological reading plan (test version)', 'The morning runs from Enoch to 4 Kingdoms; the evening begins with Supplements, as context for the '
+        'en': ('Chronological reading plan (test version)', 'The morning runs from Enóch to 4 Kingdoms; the evening begins with Supplements, as context for the '
                'prophets, and runs on to Maccabees.')},
     'rooster-geschiedenis-profeten': {
         'nl': ('Leesrooster geschiedenis en profeten', '’s Ochtends de geschiedenis, van Genesis tot en met Makkabeeën; ’s avonds de profeten en de '
-               'wijsheid. Beide in tijdsvolgorde, met Enoch achteraan. De brieven staan in de ochtend, de evangeliën en Handelingen in de avond.'),
+               'wijsheid. Beide in tijdsvolgorde, met Enóch achteraan. De brieven staan in de ochtend, de evangeliën en Handelingen in de avond.'),
         'en': ('Reading plan: history and prophets', 'History in the morning, from Genesis to Maccabees; the prophets and wisdom in the evening. '
-               'Both in chronological order, with Enoch at the end. The epistles are in the morning, the gospels and Acts in the evening.')},
+               'Both in chronological order, with Enóch at the end. The epistles are in the morning, the gospels and Acts in the evening.')},
 }
 
 def lees(path, lemmas=None):
@@ -599,7 +599,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             naar = '<p class="naar nl-only">' + ' · '.join(links) + '</p>'
         elif not nl_site and ps:
             naar = f'<p class="naar"><a href="{root}en/psalms/psalm{c}.html">Sing along</a></p>'
-        bd = 'overig' if slug == 'enoch' else deel       # Enoch: eigen bron (OCP), geen Brenton
+        bd = 'overig' if slug == 'enoch' else deel       # Enóch: eigen bron (OCP), geen Brenton
         bron = (f'<p class="bron"><span data-en="{html.escape(BRON_EN[bd])}">{BRON[bd]} {EN_BRON[bd]}</span>'
                 + (f'<span data-en="{html.escape(PARSE_EN)}">{PARSE_NL}</span>' if deel == 'lxx' else '')
                 + ((f'<span data-en="{html.escape(AI_BRON_EN)}">{AI_BRON}</span>' if slug in AI_BOEKEN else
@@ -650,8 +650,8 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
     nav_site = (f'<a href="{root}index.html">Psalmboek</a><a href="index.html" class="on" aria-current="page">Bijbel</a>'
                 if nl_site else
                 f'<a href="{root}en/index.html">Psalter</a><a href="index.html" class="on" aria-current="page">Bible</a>')
-    bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} Enoch: {BRON["overig"]} {PARSE_NL} {NL_BRON}'
-                 if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enoch: {BRON_EN["overig"]} {PARSE_EN} {NL_BRON_EN}')
+    bronregel = (f'Septuaginta: {BRON["lxx"]} {EN_BRON["lxx"]} Nieuwe Testament: {BRON["nt"]} {EN_BRON["nt"]} Enóch: {BRON["overig"]} {PARSE_NL} {NL_BRON}'
+                 if nl_site else f'Septuagint: {BRON_EN["lxx"]} New Testament: {BRON_EN["nt"]} Enóch: {BRON_EN["overig"]} {PARSE_EN} {NL_BRON_EN}')
     body = f"""<header class="site"><h1>{'Septuaginta Bijbel' if nl_site else 'Septuagint Bible'}</h1>
 <nav class="sitenav hoofd">{nav_site}</nav></header>
 <p class="uitleg">{uitleg_nl if nl_site else uitleg_en}</p>

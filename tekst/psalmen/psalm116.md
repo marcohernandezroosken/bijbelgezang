@@ -4,7 +4,7 @@ alternatief: VII.5
 pointering: palmer
 transpose: G
 
-> Allelouia!
+> Allelóuia!
 
 [1] Prijs de Heer, alle natiën;
     loof Hem, alle volken,

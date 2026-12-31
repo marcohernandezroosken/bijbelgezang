@@ -63,8 +63,8 @@ EN: Also related, but rare (no page of their own):
 - ἀκαταμάχητος · bijvoeglijk naamwoord · onoverwinnelijk · deutero 1 (Wijsh 5:19)
   EN: ἀκαταμάχητος · adjective · invincible · deutero 1 (Wis 5:19)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. Gevecht in een veldslag
 EN: Fighting in battle

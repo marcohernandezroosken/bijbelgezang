@@ -16,7 +16,7 @@ EN: Base word: ἥδομαι (enjoy); ἡδύς is “sweet, pleasant”.
 - [ἡδονή](hedone.md) · zelfstandig naamwoord · genoegen, genot, lust · LXX 2 · deutero 13 · NT 5
   EN: [ἡδονή](hedone.md) · noun · pleasure, enjoyment, lust · LXX 2 · deutero 13 · NT 5
 - [ἡδύς](hedus.md) · bijvoeglijk naamwoord · zoet, aangenaam · LXX 7 · deutero 8 · 1 Henoch 1
-  EN: [ἡδύς](hedus.md) · adjective · sweet, pleasant · LXX 7 · deutero 8 · 1 Enoch 1
+  EN: [ἡδύς](hedus.md) · adjective · sweet, pleasant · LXX 7 · deutero 8 · 1 Enóch 1
 - [ἡδύνω](heduno.md) · werkwoord · aangenaam maken of zijn · LXX 8 · deutero 1
   EN: [ἡδύνω](heduno.md) · verb · make or be pleasant · LXX 8 · deutero 1
 
@@ -40,8 +40,8 @@ EN: Also related, but rare (no page of their own):
 - ἡδύοσμον · zelfstandig naamwoord · munt (letterlijk: wat aangenaam ruikt) · NT 2 (Mt 23:23, Lk 11:42)
   EN: ἡδύοσμον · noun · mint (literally: what smells sweet) · NT 2 (Matt 23:23, Luke 11:42)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἡδονή.
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: ἡδονή.
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἡδονή.
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md) in this word family: ἡδονή.
 
 ## A. Graag, met genoegen
 EN: Gladly, with pleasure

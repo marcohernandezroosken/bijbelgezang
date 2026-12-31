@@ -14,7 +14,7 @@ Samengesteld uit ἐπί en θυμός (gemoed, drift): het hart op iets zetten.
 EN: Compound of ἐπί and θυμός (spirit, passion): to set the heart on something.
 
 - [ἐπιθυμέω](epithumeo.md) · werkwoord · begeren, verlangen · LXX 41 · deutero 14 · NT 16 · 1 Henoch 2
-  EN: [ἐπιθυμέω](epithumeo.md) · verb · desire, covet · LXX 41 · deutero 14 · NT 16 · 1 Enoch 2
+  EN: [ἐπιθυμέω](epithumeo.md) · verb · desire, covet · LXX 41 · deutero 14 · NT 16 · 1 Enóch 2
 - [ἐπιθυμία](epithumia.md) · zelfstandig naamwoord · begeerte, verlangen · LXX 40 · deutero 39 · NT 38
   EN: [ἐπιθυμία](epithumia.md) · noun · desire, lust · LXX 40 · deutero 39 · NT 38
 - [ἐπιθύμημα](epithumema.md) · zelfstandig naamwoord · wat begeerd wordt · LXX 13 · deutero 2 · alleen Brenton 1
@@ -28,8 +28,8 @@ EN: Also related, but rare (no page of their own):
 - κατεπίθυμος · bijvoeglijk naamwoord · vol begeerte · deutero 1 (Judit 12:16)
   EN: κατεπίθυμος · adjective · very desirous · deutero 1 (Jdt 12:16)
 
-Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιθυμέω.
-EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιθυμέω.
+Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιθυμέω.
+EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιθυμέω.
 
 ## A. Kostbaar, begeerd (vaten, huizen, wijngaarden)
 EN: Precious, prized (vessels, houses, vineyards)

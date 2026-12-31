@@ -26,21 +26,21 @@ import build  # noqa: E402
 # Uitspraak voor de stem: alleen in de voorleestekst, niet op de site. Eerst gaan de
 # klemtoontekens (accent aigu) van de namen af, daarna worden deze namen fonetisch gespeld.
 UITSPRAAK = {
-    "Iesous": "Jesoes",
-    "Dauid": "Dawied",
-    "Iakob": "Jakob",
-    "Iakobos": "Jakobos",
-    "Ioannes": "Jo-annes",
-    "Loukas": "Loekas",
-    "Matthaios": "Mattaajos",
-    "Ioudas": "Joedas",
-    "Timotheos": "Timotte-os",
-    "Allelouia": "Alleloeja",
-    "Chousi": "Choesie",
-    "Iemeni": "Jemenie",
-    "Moüses": "Mo-oesees",
-    "Saoul": "Sa-oel",
-    "Iosef": "Jozef",
+    "Iesóus": "Jesoes",
+    "Dauíd": "Dawied",
+    "Iakób": "Jakob",
+    "Iákobos": "Jakobos",
+    "Ioánnes": "Jo-annes",
+    "Lóukas": "Loekas",
+    "Matthaíos": "Mattaajos",
+    "Ióudas": "Joedas",
+    "Timótheos": "Timotte-os",
+    "Allelóuia": "Alleloeja",
+    "Choúsi": "Choesie",
+    "Iemení": "Jemenie",
+    "Moüsés": "Mo-oesees",
+    "Saóul": "Sa-oel",
+    "Ioséf": "Jozef",
 }
 
 
