@@ -4,7 +4,7 @@ alternatief: I.1
 pointering: palmer
 transpose: G
 
-> Een psalm van David, die hij zong tot de Heer vanwege de woorden van Chusi, de zoon van Jemeni.
+> Een psalm van Dauid, die hij zong tot de Heer vanwege de woorden van Chousi, de zoon van Iemeni.
 
 [2] O Heer, Mijn God, op U heb Ik gehoopt;
     red Mij van allen die Mij vervolgen, en verlos Mij,

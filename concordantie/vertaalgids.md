@@ -30,7 +30,7 @@ EN: Concordant and literal
   EN: One Greek word receives one fixed Dutch rendering, as far as the context allows.
 - Verwante Griekse woorden krijgen verschillende Nederlandse woorden, zodat het onderscheid zichtbaar blijft: ἐλπίζω *hopen* naast πέποιθα *vertrouwen stellen*, θυμός *woede* naast ὀργή *toorn*.
   EN: Related Greek words receive different Dutch words, so that the distinction remains visible: ἐλπίζω *hopen* (hope) beside πέποιθα *vertrouwen stellen* (put trust), θυμός *woede* (rage) beside ὀργή *toorn* (wrath).
-- Leidend voor een vaste weergave zijn Psalm 1–15 en Jakobus.
+- Leidend voor een vaste weergave zijn Psalm 1–15 en Iakobos.
   EN: Psalms 1–15 and James set the standard for a fixed rendering.
 - Griekse constructies blijven zichtbaar: deelwoorden (“verblijdende het hart”), herhalingen (“Ik heb wachtend gewacht”), meervouden (“de wegen van het leven”) en dubbele genitieven (“tot in de eeuwigheid van de eeuwigheid”).
   EN: Greek constructions remain visible: participles (“verblijdende het hart”), repetitions (“Ik heb wachtend gewacht”), plurals (“de wegen van het leven”) and double genitives (“tot in de eeuwigheid van de eeuwigheid”).
@@ -57,16 +57,18 @@ EN: Forms of address
 
 ### Namen
 EN: Names
-- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks via het Latijn, in Nederlandse spelling: David, Jezus, Moÿses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Waar de gewone naam uit het Hebreeuws komt, staat de Grieks-Latijnse vorm: Jezus Nave, Esaias, Jezekiël, Ambakum.
-  EN: Personal names, and book names that are personal names, follow the Greek by way of Latin, in Dutch spelling: David, Jezus, Moÿses, Maria, Abraham, Mattheüs, Lukas, Johannes, Jakobus. Where the usual name comes from the Hebrew, the Greek-Latin form is used: Jezus Nave, Esaias, Jezekiël, Ambakum.
-- Een κ wordt een k (of een c waar dat in het Latijn gewoon was), nooit ch; ch staat alleen voor een χ: Jezekiël, Ezekias, maar Zacharias, Malachias.
-  EN: A κ becomes k (or c where that was usual in Latin), never ch; ch only stands for a χ: Jezekiël, Ezekias, but Zacharias, Malachias.
-- De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch. De h tussen klinkers blijft, zoals in het Latijn: Abraham, Rahab, Nehemias (maar Naüm).
-  EN: The rough breathing is omitted: Esaias, Oseë, Enoch. The h between vowels remains, as in Latin: Abraham, Rahab, Nehemias (but Naüm).
-- Namen van volken en plaatsen volgen dezelfde weg: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Andere boeknamen blijven Nederlands: Gezegdes, Psalmen.
-  EN: Names of peoples and places follow the same route: Libanus, Sina, Chanaän, Israël, Sion, Egypte, Korinthiërs. Other book names remain Dutch: Gezegdes, Psalmen.
-- Χριστός is “de Gezalfde”, ᾅδης “Hades”, Γέεννα “Gehenna” en δαιμόνιον “daimon”.
-  EN: Χριστός is “de Gezalfde” (the Anointed One), ᾅδης “Hades”, Γέεννα “Gehenna” and δαιμόνιον “daimon”.
+- Persoonsnamen, en boeknamen die persoonsnamen zijn, volgen het Grieks letter voor letter: Dauid, Iesous, Moüses, Mariam, Abraäm, Matthaios, Loukas, Ioannes, Iakobos. Ze staan zonder klemtoonteken.
+  EN: Personal names, and book names that are personal names, follow the Greek letter by letter: Dauid, Iesous, Moüses, Mariam, Abraäm, Matthaios, Loukas, Ioannes, Iakobos. They have no accent mark.
+- Een υ wordt u (Sumeon), een ι altijd i en nooit j (Iesous, Iakob), en αυ, ευ en ου blijven au, eu en ou (Dauid, Nauë). Een θ is th, een χ ch, een κ k en een φ f.
+  EN: A υ becomes u (Sumeon), an ι is always i and never j (Iesous, Iakob), and αυ, ευ and ου remain au, eu and ou (Dauid, Nauë). A θ is th, a χ ch, a κ k and a φ f.
+- Een trema staat in Moüses en Kaïn, en op een e of a die na een klinker een eigen lettergreep opent (Daniël, Abraäm).
+  EN: A diaeresis is used in Moüses and Kaïn, and on an e or a that opens its own syllable after a vowel (Daniël, Abraäm).
+- De spiritus asper wordt weggelaten: Esaias, Oseë, Enoch.
+  EN: The rough breathing is omitted: Esaias, Oseë, Enoch.
+- Volksnamen, ingeburgerde plaatsnamen en andere boeknamen blijven Nederlands: Israël, Sion, Egypte, Korintiërs, Gezegdes, Psalmen. Andere plaatsnamen volgen het Grieks: Libanos, Sina, Chanaän.
+  EN: Names of peoples, familiar place names and other book names remain Dutch: Israël, Sion, Egypte, Korintiërs, Gezegdes, Psalmen. Other place names follow the Greek: Libanos, Sina, Chanaän.
+- Χριστός is “de Gezalfde”, ᾅδης “Hades”, Γέεννα “Geënna” en δαιμόνιον “daimon”.
+  EN: Χριστός is “de Gezalfde” (the Anointed One), ᾅδης “Hades”, Γέεννα “Geënna” and δαιμόνιον “daimon”.
 
 ### Liturgie en zang
 EN: Liturgy and song

@@ -49,31 +49,38 @@ LXX = [('Genesis', 'genesis'), ('Exodus', 'exodus'), ('Leviticus', 'leviticus'),
        ('Daniël', 'daniel'), ('Bel en de draak', 'bel'),
        ('Enoch', 'enoch')]   # Griekse delen van 1 Enoch, achteraan bij de profeten (Marco 16 dec.)
 NT = [(n, s) for n, s, _ in bijbel.NT]
-# Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Joudith"),
+# Boeken met de naam van een persoon: onze Griekse transliteratie (Marco 15 dec.: "Judith is dan Joudith"; sinds 31 dec. met i: Ioudith),
 # op de Nederlandse en de Engelse site. (Nederlandse naam, Engelse naam)
-NAAM = {'jozua': ('Jezus Nave', 'Jesus Nave'), 'ruth': ('Ruth', 'Ruth'),
+NAAM = {'jozua': ('Iesous Nauë', 'Iesous Nauë'), 'ruth': ('Routh', 'Routh'),
         # Marco 26 dec.: overal 1-4 Koninkrijken en 2 Esdras, zonder andere naam tussen haakjes (het zoekveld kent de oude namen nog)
         '1-samuel': ('1 Koninkrijken', '1 Kingdoms'), '2-samuel': ('2 Koninkrijken', '2 Kingdoms'),
         '1-koningen': ('3 Koninkrijken', '3 Kingdoms'), '2-koningen': ('4 Koninkrijken', '4 Kingdoms'),
         # Marco 27 dec.: Paraleipomenon = Aanvullingen (EN Supplements, zoals NETS)
         '1-kronieken': ('1 Aanvullingen', '1 Supplements'), '2-kronieken': ('2 Aanvullingen', '2 Supplements'),
         '1-esdras': ('1 Esdras', '1 Esdras'), '2-esdras': ('2 Esdras', '2 Esdras'),
-        'esther': ('Esther', 'Esther'), 'judit': ('Judith', 'Judith'), 'tobit': ('Tobit', 'Tobit'),
-        'gebed-van-manasse': ('Gebed van Manasses', 'Prayer of Manasses'), 'job': ('Job', 'Job'),
+        'esther': ('Esther', 'Esther'), 'judit': ('Ioudith', 'Ioudith'), 'tobit': ('Tobit', 'Tobit'),
+        'gebed-van-manasse': ('Gebed van Manasses', 'Prayer of Manasses'), 'job': ('Iob', 'Iob'),
         'wijsheid': ('Wijsheid van Salomon', 'Wisdom of Salomon'), 'sirach': ('Sirach', 'Sirach'),
         'spreuken': ('Gezegdes', 'Proverbs'),      # Παροιμίαι (Marco 29 dec.)
-        'hosea': ('Oseë', 'Oseë'), 'amos': ('Amos', 'Amos'), 'micha': ('Micheas', 'Micheas'), 'joel': ('Joël', 'Joël'),
-        'obadja': ('Abdias', 'Abdias'), 'jona': ('Jonas', 'Jonas'), 'nahum': ('Naüm', 'Naüm'),
-        'habakuk': ('Ambakum', 'Ambakum'), 'sefanja': ('Sofonias', 'Sophonias'), 'haggai': ('Aggeüs', 'Aggeüs'),
+        'hosea': ('Oseë', 'Oseë'), 'amos': ('Amos', 'Amos'), 'micha': ('Michaias', 'Michaias'), 'joel': ('Ioël', 'Ioël'),
+        'obadja': ('Abdiou', 'Abdiou'), 'jona': ('Ionas', 'Ionas'), 'nahum': ('Naoum', 'Naoum'),
+        'habakuk': ('Ambakoum', 'Ambakoum'), 'sefanja': ('Sofonias', 'Sofonias'), 'haggai': ('Aggaios', 'Aggaios'),
         'zacharia': ('Zacharias', 'Zacharias'), 'maleachi': ('Malachias', 'Malachias'), 'jesaja': ('Esaias', 'Esaias'),
-        'jeremia': ('Jeremias', 'Jeremias'), 'baruch': ('Baruch', 'Baruch'),
-        'brief-van-jeremia': ('Brief van Jeremias', 'Letter of Jeremias'), 'ezechiel': ('Jezekiël', 'Jezekiël'),
-        'susanna': ('Susanna', 'Susanna'), 'daniel': ('Daniël', 'Daniël'), 'enoch': ('Enoch', 'Enoch')}
-NAAM_EN_NT = {'matteus': 'Matthew', 'marcus': 'Mark', 'lucas': 'Luke', 'johannes': 'John',
-              'jakobus': 'James', '1-petrus': '1 Peter', '2-petrus': '2 Peter', '1-johannes': '1 John',
-              '2-johannes': '2 John', '3-johannes': '3 John', 'judas': 'Jude', '1-timoteus': '1 Timothy',
-              '2-timoteus': '2 Timothy', 'titus': 'Titus', 'filemon': 'Philemon'}
-OUDE_NAAM = {s: n for n, s in LXX}                 # voor het zoekveld: 'judit' vindt Joudith
+        'jeremia': ('Ieremias', 'Ieremias'), 'baruch': ('Barouch', 'Barouch'),
+        'brief-van-jeremia': ('Brief van Ieremias', 'Letter of Ieremias'), 'ezechiel': ('Iezekiël', 'Iezekiël'),
+        'susanna': ('Sousanna', 'Sousanna'), 'daniel': ('Daniël', 'Daniël'), 'enoch': ('Enoch', 'Enoch')}
+NAAM_EN_NT = {'matteus': 'Matthaios', 'marcus': 'Markos', 'lucas': 'Loukas', 'johannes': 'Ioannes',
+              'jakobus': 'Iakobos', '1-petrus': '1 Petros', '2-petrus': '2 Petros', '1-johannes': '1 Ioannes',
+              '2-johannes': '2 Ioannes', '3-johannes': '3 Ioannes', 'judas': 'Ioudas', '1-timoteus': '1 Timotheos',
+              '2-timoteus': '2 Timotheos', 'titus': 'Titos', 'filemon': 'Filemon'}
+# eerdere spellingen van de boeknamen, alleen voor het zoekveld (J-vormen en Latijnse vormen; Engelse namen van het NT)
+ZOEK = {'jozua': 'Jezus Nave, Jesous Naue, Joshua', 'ruth': 'Ruth', 'judit': 'Judith, Joudith', 'job': 'Job', 'micha': 'Micheas', 'joel': 'Joël',
+        'obadja': 'Abdias', 'jona': 'Jonas', 'nahum': 'Nahum, Naüm', 'habakuk': 'Ambakum', 'haggai': 'Aggeüs', 'jesaja': 'Esaias, Esajas',
+        'jeremia': 'Jeremias', 'brief-van-jeremia': 'Jeremias', 'baruch': 'Baruch', 'ezechiel': 'Jezekiël, Ezechiël', 'susanna': 'Susanna',
+        'matteus': 'Matthew', 'marcus': 'Mark', 'lucas': 'Luke', 'johannes': 'John', 'jakobus': 'James', '1-petrus': '1 Peter', '2-petrus': '2 Peter',
+        '1-johannes': '1 John', '2-johannes': '2 John', '3-johannes': '3 John', 'judas': 'Jude', '1-timoteus': '1 Timothy',
+        '2-timoteus': '2 Timothy', 'titus': 'Titus', 'filemon': 'Philemon'}
+OUDE_NAAM = {s: n for n, s in LXX}                 # voor het zoekveld: 'judit' vindt Ioudith
 LXX = [(NAAM.get(s, (n,))[0], s) for n, s in LXX]
 EN_LXX = {'3-makkabeeen': '3 Maccabees', '4-makkabeeen': '4 Maccabees'}     # Brenton heeft ze niet in het Engels
 
@@ -628,7 +635,7 @@ def build(out_dir, odes=None, site='nl', en_dir=None, brenton=()):
             bcls = 'book' + (' zonder' if nl_site and not met else '')
             n_tekst = (f'<span class="nlcnt">{len(met)} van {len(b[4])} vertaald</span>' if nl_site and met
                        and len(b[4]) > 1 and b[2] not in AI_BOEKEN else '')
-            items.append(f'<details class="{bcls}" id="{b[2]}" data-name="{html.escape(bijbel.zoeknaam(b[1]) + " | " + bijbel.zoeknaam(b[6]) + " | " + bijbel.zoeknaam(OUDE_NAAM.get(b[2], b[1])) + ' | ' + bijbel.zoeknaam(b[1]).replace('j', 'i'))}">'
+            items.append(f'<details class="{bcls}" id="{b[2]}" data-name="{html.escape(bijbel.zoeknaam(b[1]) + " | " + bijbel.zoeknaam(b[6]) + " | " + bijbel.zoeknaam(OUDE_NAAM.get(b[2], b[1])) + ' | ' + bijbel.zoeknaam(ZOEK.get(b[2], b[1])))}">'
                          f'<summary><span class="t" data-en="{html.escape(b[6])}">{html.escape(b[1])}</span>'
                          + (f'<span class="ai" title="AI-vertaling (voorlopig)" data-en="AI translation">AI-vertaling</span>'
                             if b[2] in AI_BOEKEN else '') + f'{n_tekst}'

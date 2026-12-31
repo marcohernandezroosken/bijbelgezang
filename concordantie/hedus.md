@@ -40,8 +40,8 @@ EN: Also related, but rare (no page of their own):
 - ἡδύοσμον · zelfstandig naamwoord · munt (letterlijk: wat aangenaam ruikt) · NT 2 (Mt 23:23, Lk 11:42)
   EN: ἡδύοσμον · noun · mint (literally: what smells sweet) · NT 2 (Matt 23:23, Luke 11:42)
 
-Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἡδονή.
-EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ἡδονή.
+Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἡδονή.
+EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: ἡδονή.
 
 ## A. Aangenaam van smaak, geur, klank of gevoel
 EN: Pleasant in taste, smell, sound or feeling

@@ -1,4 +1,4 @@
-# Jakobus
+# Iakobos
 
 ## 4:3 | uit te geven
 

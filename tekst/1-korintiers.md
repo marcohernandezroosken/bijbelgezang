@@ -1,4 +1,4 @@
-# 1 Korinthiërs
+# 1 Korintiërs
 
 ## 11
 bron: De Liturgie (Heilig Avondmaal)

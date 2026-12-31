@@ -1,10 +1,10 @@
-# Johannes
+# Ioannes
 
 ## 6
 bron: De Liturgie (Heilig Avondmaal)
 
 [52] Dus ruzieden de Judeeërs met elkaar, zeggende: “Hoe kan deze man ons Zijn vlees te eten geven?”
-[53] Dus Jezus zei tot hen: “Amen, amen, ik zeg ulieden: als ulieden het vlees van de Zoon van de mens niet eten en Zijn bloed niet drinken, hebben ulieden geen leven in uzelf.
+[53] Dus Iesous zei tot hen: “Amen, amen, ik zeg ulieden: als ulieden het vlees van de Zoon van de mens niet eten en Zijn bloed niet drinken, hebben ulieden geen leven in uzelf.
 [54] Wie Mijn vlees eet en Mijn bloed drinkt heeft eeuwig leven, en Ik zal hem doen opstaan op de laatste dag.
 [55] Mijn vlees is waar eten en Mijn bloed waar drinken.
 [56] Wie Mijn vlees eet en Mijn bloed drinkt blijft in Mij en Ik in hem.

@@ -433,10 +433,10 @@ def maak(n, verzen, mt, toon, alt=""):
 # de toon van de Nederlandse ode (psalmgewijs, zonder '-nl'). (slug, Engelse naam, deel, boek, hfst, eerste, laatste,
 # vers met de inleiding (psalmtitle) of None, Engelse plaats)
 ODEN = [
-    ("zaligsprekingen", "The Beatitudes", "nt", "matteus", 5, 3, 12, None, "Matthew 5:3–12"),
-    ("ode-mariam", "Ode of Mary", "nt", "lucas", 1, 46, 55, None, "Luke 1:46–55"),
-    ("ode-zacharias", "Ode of Zacharias", "nt", "lucas", 1, 68, 79, 67, "Luke 1:68–79"),
-    ("ode-sumeon", "Ode of Symeon", "nt", "lucas", 2, 29, 32, None, "Luke 2:29–32"),
+    ("zaligsprekingen", "The Beatitudes", "nt", "matteus", 5, 3, 12, None, "Matthaios 5:3–12"),
+    ("ode-mariam", "Ode of Mariam", "nt", "lucas", 1, 46, 55, None, "Loukas 1:46–55"),
+    ("ode-zacharias", "Ode of Zacharias", "nt", "lucas", 1, 68, 79, 67, "Loukas 1:68–79"),
+    ("ode-sumeon", "Ode of Sumeon", "nt", "lucas", 2, 29, 32, None, "Loukas 2:29–32"),
     ("ode-filippenzen", "Philippians confession", "nt", "filippenzen", 2, 6, 11, None, "Philippians 2:6–11"),
     ("ode-kolossenzen", "Colossians confession", "nt", "kolossenzen", 1, 15, 20, None, "Colossians 1:15–20"),
 ]
@@ -488,8 +488,8 @@ def maak_ode(slug, naam, deel, boek, h, v1, v2, lead, plaats, toon):
 AFK = {"1-korintiers": "1 Kor.", "1-kronieken": "1 Aanv.", "1-petrus": "1 Petr.", "1-samuel": "1 Koninkr.",
        "1-timoteus": "1 Tim.", "2-timoteus": "2 Tim.", "daniel": "Dan.", "deuteronomium": "Deut.",
        "efeziers": "Ef.", "exodus": "Ex.", "gebed-van-manasse": "Geb. v. Man.", "habakuk": "Amb.",
-       "hebreeen": "Hebr.", "hooglied": "Hoogl.", "jeremia": "Jer.", "jesaja": "Esa.", "jona": "Jonas",
-       "judit": "Jdt.", "klaagliederen": "Klaagl.", "lucas": "Luk.", "matteus": "Matt.", "openbaring": "Op.",
+       "hebreeen": "Hebr.", "hooglied": "Hoogl.", "jeremia": "Ier.", "jesaja": "Esa.", "jona": "Ionas",
+       "judit": "Ioud.", "klaagliederen": "Klaagl.", "lucas": "Louk.", "matteus": "Matt.", "openbaring": "Op.",
        "romeinen": "Rom.", "sirach": "Sir.", "titus": "Tit.", "tobit": "Tob.", "wijsheid": "Wijsh."}
 
 

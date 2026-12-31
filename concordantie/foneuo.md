@@ -41,8 +41,8 @@ EN: Also related, but rare (no page of their own):
 - μιαιφονία · zelfstandig naamwoord · bloeddorst, bloedschuld · deutero 2 (4 Makk 9:9, 4 Makk 10:11)
   EN: μιαιφονία · noun · bloodguilt, bloodthirstiness · deutero 2 (4 Macc 9:9, 4 Macc 10:11)
 
-Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
-EN: Word from [James 4:1–2](jakobos-4-1-2.md).
+Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md).
+EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md).
 
 ## A. Moorden, een onschuldige doden
 EN: To murder, kill an innocent person

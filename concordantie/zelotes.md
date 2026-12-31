@@ -36,8 +36,8 @@ EN: Also related, but rare (no page of their own):
 - ὁμοζηλία · zelfstandig naamwoord · gelijke ijver · deutero 1 (4 Makk 13:25)
   EN: ὁμοζηλία · noun · shared zeal · deutero 1 (4 Macc 13:25)
 
-Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ζηλόω.
-EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ζηλόω.
+Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ζηλόω.
+EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: ζηλόω.
 
 ## A. Van God: een God Die ijvert, jaloers is op Zijn volk
 EN: Of God: a jealous God

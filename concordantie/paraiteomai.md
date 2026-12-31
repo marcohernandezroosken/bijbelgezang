@@ -40,8 +40,8 @@ EN: Also related, but rare (no page of their own):
 - προσαίτης · zelfstandig naamwoord · bedelaar · NT 2 (Mk 10:46, Joh 9:8)
   EN: προσαίτης · noun · beggar · NT 2 (Mark 10:46, John 9:8)
 
-Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
-EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
+Woord uit [Iakobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
+EN: Word from [Iakobos 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
 
 ## A. Verzoeken, iemand vrij vragen, om toestemming of genade vragen
 EN: To request, beg someone off, ask leave or mercy

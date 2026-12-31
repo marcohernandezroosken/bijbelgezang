@@ -120,8 +120,9 @@ BOEK_EN = {
 
 
 # afkortingen op de site volgens de naamgeving (de .md-bestanden houden de oude afkorting)
-AFK_NL = {'Joz': 'Nave', 'Joz(A)': 'Nave(A)', 'Judit': 'Judith', 'Hos': 'Oseë', 'Micha': 'Mich', 'Jona': 'Jonas',
-          'Obadja': 'Abd', 'Nah': 'Naüm', 'Hab': 'Amb', 'Sef': 'Sof', 'Hag': 'Agg', 'Jes': 'Esa', 'Ezech': 'Jezek', '1 Henoch': '1 Enoch'}
+AFK_NL = {'Joz': 'Nauë', 'Joz(A)': 'Nauë(A)', 'Ruth': 'Routh', 'Judit': 'Ioudith', 'Job': 'Iob', 'Joël': 'Ioël', 'Jer': 'Ier', 'Br Jer': 'Br Ier',
+          'Joh': 'Ioan', '1 Joh': '1 Ioan', '2 Joh': '2 Ioan', '3 Joh': '3 Ioan', 'Jak': 'Iak', 'Jud': 'Ioudas', 'Hos': 'Oseë', 'Micha': 'Mich', 'Jona': 'Ionas',
+          'Obadja': 'Abd', 'Nah': 'Naoum', 'Hab': 'Amb', 'Sef': 'Sof', 'Hag': 'Agg', 'Jes': 'Esa', 'Ezech': 'Iezek', '1 Henoch': '1 Enoch'}
 
 
 def ref_nl(ref):
@@ -278,9 +279,9 @@ def ps17(v):
 
 
 def jak4(v):
-    """'1' of '1, 2' -> (nl, en); Jakobus / James."""
+    """'1' of '1, 2' -> (nl, en); Iakobos."""
     meer = ',' in v
-    return (f'Jakobus 4: {"verzen" if meer else "vers"} {v}', f'James 4: {"verses" if meer else "verse"} {v}')
+    return (f'Iakobos 4: {"verzen" if meer else "vers"} {v}', f'Iakobos 4: {"verses" if meer else "verse"} {v}')
 
 
 def meta_delen(meta):

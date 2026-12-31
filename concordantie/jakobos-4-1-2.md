@@ -1,11 +1,11 @@
 ---
-titel: Jakobus 4:1–2
-titel en: James 4:1–2
+titel: Iakobos 4:1–2
+titel en: Iakobos 4:1–2
 soort: alle lemma’s, met de verwante woorden
 kind: all lemmas, with the related words
 ---
 
-# Jakobus 4:1–2
+# Iakobos 4:1–2
 
 ## Tekst
 EN: Text
