@@ -44,19 +44,19 @@ OT = [
     ("Sefanja", "sefanja", 3), ("Haggaï", "haggai", 2), ("Zacharia", "zacharia", 14),
     ("Maleachi", "maleachi", 4),
     # Griekse delen van 1 Enoch (Marco 16 dec. 2026): alleen hoofdstukken met Grieks hebben een bron
-    ("Enóch", "enoch", 107),
+    ("Enoch", "enoch", 107),
 ]
 NT = [
-    ("Matthaíos", "matteus", 28), ("Márkos", "marcus", 16), ("Lóukas", "lucas", 24),
-    ("Ioánnes", "johannes", 21), ("Handelingen", "handelingen", 28), ("Romeinen", "romeinen", 16),
-    ("1 Korintiërs", "1-korintiers", 16), ("2 Korintiërs", "2-korintiers", 13),
+    ("Mattheüs", "matteus", 28), ("Markus", "marcus", 16), ("Lukas", "lucas", 24),
+    ("Johannes", "johannes", 21), ("Handelingen", "handelingen", 28), ("Romeinen", "romeinen", 16),
+    ("1 Korinthiërs", "1-korintiers", 16), ("2 Korinthiërs", "2-korintiers", 13),
     ("Galaten", "galaten", 6), ("Efeziërs", "efeziers", 6), ("Filippenzen", "filippenzen", 4),
-    ("Kolossenzen", "kolossenzen", 4), ("1 Tessalonicenzen", "1-tessalonicenzen", 5),
-    ("2 Tessalonicenzen", "2-tessalonicenzen", 3), ("1 Timótheos", "1-timoteus", 6),
-    ("2 Timótheos", "2-timoteus", 4), ("Títos", "titus", 3), ("Filémon", "filemon", 1),
-    ("Hebreeën", "hebreeen", 13), ("Iákobos", "jakobus", 5), ("1 Pétros", "1-petrus", 5),
-    ("2 Pétros", "2-petrus", 3), ("1 Ioánnes", "1-johannes", 5), ("2 Ioánnes", "2-johannes", 1),
-    ("3 Ioánnes", "3-johannes", 1), ("Ióudas", "judas", 1), ("Openbaring", "openbaring", 22),
+    ("Kolossenzen", "kolossenzen", 4), ("1 Thessalonicenzen", "1-tessalonicenzen", 5),
+    ("2 Thessalonicenzen", "2-tessalonicenzen", 3), ("1 Timotheüs", "1-timoteus", 6),
+    ("2 Timotheüs", "2-timoteus", 4), ("Titus", "titus", 3), ("Filemon", "filemon", 1),
+    ("Hebreeën", "hebreeen", 13), ("Jakobus", "jakobus", 5), ("1 Petrus", "1-petrus", 5),
+    ("2 Petrus", "2-petrus", 3), ("1 Johannes", "1-johannes", 5), ("2 Johannes", "2-johannes", 1),
+    ("3 Johannes", "3-johannes", 1), ("Judas", "judas", 1), ("Openbaring", "openbaring", 22),
 ]
 BOOKS = OT + NT
 # hoofdstukken die nog niet helemaal vertaald zijn: alleen daar staat "verzen 1–8" onder de titel
@@ -82,34 +82,26 @@ def parse(path):
 
 # Griekse boeknamen (keuze Marco 7 dec. 2026; zonder klemtoontekens en met J sinds 25 dec.); de oude namen werken nog in 'boek:' en 'heading:'.
 # De slugs (URL's) blijven dezelfde.
-ALIAS = {
-         "Mattheüs": "Matthaíos", "Matteüs": "Matthaíos", "Matthaios": "Matthaíos",
-         "Markus": "Márkos", "Marcus": "Márkos", "Markos": "Márkos",
-         "Lukas": "Lóukas", "Lucas": "Lóukas", "Loukas": "Lóukas",
-         "Johannes": "Ioánnes", "Joannes": "Ioánnes", "Ioannes": "Ioánnes",
-         "Jakobus": "Iákobos", "Jacobus": "Iákobos", "Jakobos": "Iákobos", "Iakobos": "Iákobos",
-         "Petrus": "Pétros", "Petros": "Pétros",
-         "Judas": "Ióudas", "Joudas": "Ióudas", "Ioudas": "Ióudas",
-         "Timotheüs": "Timótheos", "Timoteüs": "Timótheos", "Timotheos": "Timótheos",
-         "Titus": "Títos", "Titos": "Títos",
-         "Filemon": "Filémon",
-         "Enoch": "Enóch", "Henoch": "Enóch",
-         "1 Korinthiërs": "1 Korintiërs", "2 Korinthiërs": "2 Korintiërs",
-         "1 Thessalonicenzen": "1 Tessalonicenzen", "2 Thessalonicenzen": "2 Tessalonicenzen",
+ALIAS = {"Lucas": "Lukas", "Loukas": "Lukas", "Matteüs": "Mattheüs", "Matthaios": "Mattheüs", "Marcus": "Markus", "Markos": "Markus",
+         "Joannes": "Johannes", "Ioannes": "Johannes", "Jakobos": "Jakobus", "Jacobus": "Jakobus", "Iakobos": "Jakobus",
+         "Petros": "Petrus", "Joudas": "Judas", "Timoteüs": "Timotheüs", "Timotheos": "Timotheüs", "Titos": "Titus",
+         "1 Korintiërs": "1 Korinthiërs", "2 Korintiërs": "2 Korinthiërs",
+         "1 Tessalonicenzen": "1 Thessalonicenzen", "2 Tessalonicenzen": "2 Thessalonicenzen",
          "1 Samuël": "1 Koninkrijken", "2 Samuël": "2 Koninkrijken", "1 Koningen": "3 Koninkrijken", "2 Koningen": "4 Koninkrijken",
          "1 Kronieken": "1 Aanvullingen", "2 Kronieken": "2 Aanvullingen",
          "Spreuken": "Gezegdes",   # Marco 29 dec. 2026 (Παροιμίαι)
          "1 Chronicles": "1 Supplements", "2 Chronicles": "2 Supplements",   # alleen voor het Engelse zoekveld
-         }
+         # de namen met klemtoonteken (tot 25 dec. 2026) blijven werken in tekst/
+         "Matthaíos": "Mattheüs", "Márkos": "Markus", "Lóukas": "Lukas", "Ioánnes": "Johannes", "Iákobos": "Jakobus", "Pétros": "Petrus", "Ióudas": "Judas", "Timótheos": "Timotheüs", "Títos": "Titus", "Filémon": "Filemon"}
 for _k, _v in list(ALIAS.items()):
     for _n in "123":
-        if _v in ("Ioánnes", "Pétros", "Timótheos"):
+        if _v in ("Johannes", "Petrus", "Timotheüs"):
             ALIAS[f"{_n} {_k}"] = f"{_n} {_v}"
 
 
 def zoeknaam(name):
     """Zoektekst van een boek: de naam zonder accenten, plus de oude Nederlandse namen
-    (Johannes vindt Ioánnes)."""
+    (Joannes vindt Johannes)."""
     namen = [name] + [k for k, v in ALIAS.items() if v == name]
     kaal = lambda t: "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c))
     return " | ".join(dict.fromkeys(kaal(n).lower() for n in namen))
@@ -205,7 +197,7 @@ def parse_body(meta, body, path):
 
 
 def merge(chs):
-    """Meerdere bronnen voor één hoofdstuk (bv. Lucas 1: Mariám en Zacharías) -> één pagina.
+    """Meerdere bronnen voor één hoofdstuk (bv. Lucas 1: Maria en Zacharias) -> één pagina.
     Hetzelfde vers in twee bronnen is een fout: elke tekst heeft precies één bron."""
     groups = {}
     for c in chs:

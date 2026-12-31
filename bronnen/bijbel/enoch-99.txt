@@ -1,6 +1,6 @@
-# controle: 33b909e7db83d7b4
+# controle: 861ef5bfe0fba0ac
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 99
 
 [1] Wee ulieden, die daden van dwaling doen en met leugenachtige werken eer en glorie ontvangen. Ulieden zijn verloren; er is voor ulieden geen redding ten goede.

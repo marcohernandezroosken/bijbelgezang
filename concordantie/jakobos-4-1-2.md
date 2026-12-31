@@ -1,11 +1,11 @@
 ---
-titel: Iákobos 4:1–2
-titel en: Iákobos 4:1–2
+titel: Jakobus 4:1–2
+titel en: James 4:1–2
 soort: alle lemma’s, met de verwante woorden
 kind: all lemmas, with the related words
 ---
 
-# Iákobos 4:1–2
+# Jakobus 4:1–2
 
 ## Tekst
 EN: Text
@@ -97,7 +97,7 @@ Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά
 EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
 
 - [πόλεμος](polemos.md) · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1
-  EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enóch 1 · Brenton only 1
+  EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1
 - [πολεμέω](polemeo.md) · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2
   EN: [πολεμέω](polemeo.md) · verb · make war, fight · LXX 134 · deutero 62 · NT 7 · Brenton only 2
 - [ἐκπολεμέω](ekpolemeo.md) · werkwoord · beoorlogen, uitvechten · LXX 8 · deutero 4
@@ -248,7 +248,7 @@ EN: Base word: ἥδομαι (enjoy); ἡδύς is “sweet, pleasant”.
 - [ἡδονή](hedone.md) · zelfstandig naamwoord · genoegen, genot, lust · LXX 2 · deutero 13 · NT 5
   EN: [ἡδονή](hedone.md) · noun · pleasure, enjoyment, lust · LXX 2 · deutero 13 · NT 5
 - [ἡδύς](hedus.md) · bijvoeglijk naamwoord · zoet, aangenaam · LXX 7 · deutero 8 · 1 Henoch 1
-  EN: [ἡδύς](hedus.md) · adjective · sweet, pleasant · LXX 7 · deutero 8 · 1 Enóch 1
+  EN: [ἡδύς](hedus.md) · adjective · sweet, pleasant · LXX 7 · deutero 8 · 1 Enoch 1
 - [ἡδέως](hedeos.md) · bijwoord · graag, met genoegen · LXX 3 · deutero 7 · NT 5
   EN: [ἡδέως](hedeos.md) · adverb · gladly, with pleasure · LXX 3 · deutero 7 · NT 5
 - [ἡδύνω](heduno.md) · werkwoord · aangenaam maken of zijn · LXX 8 · deutero 1
@@ -302,7 +302,7 @@ Samengesteld uit ἐπί en θυμός (gemoed, drift): het hart op iets zetten.
 EN: Compound of ἐπί and θυμός (spirit, passion): to set the heart on something.
 
 - [ἐπιθυμέω](epithumeo.md) · werkwoord · begeren, verlangen · LXX 41 · deutero 14 · NT 16 · 1 Henoch 2
-  EN: [ἐπιθυμέω](epithumeo.md) · verb · desire, covet · LXX 41 · deutero 14 · NT 16 · 1 Enóch 2
+  EN: [ἐπιθυμέω](epithumeo.md) · verb · desire, covet · LXX 41 · deutero 14 · NT 16 · 1 Enoch 2
 - [ἐπιθυμία](epithumia.md) · zelfstandig naamwoord · begeerte, verlangen · LXX 40 · deutero 39 · NT 38
   EN: [ἐπιθυμία](epithumia.md) · noun · desire, lust · LXX 40 · deutero 39 · NT 38
 - [ἐπιθύμημα](epithumema.md) · zelfstandig naamwoord · wat begeerd wordt · LXX 13 · deutero 2 · alleen Brenton 1
@@ -325,9 +325,9 @@ Grondwoord: φόνος (moord), volgens Liddell–Scott–Jones bij θείνω (
 EN: Base word: φόνος (murder), according to Liddell–Scott–Jones from θείνω (strike).
 
 - [φονεύω](foneuo.md) · werkwoord · moord plegen, doden · LXX 45 · deutero 6 · NT 12 · 1 Henoch 5 · alleen Brenton 1
-  EN: [φονεύω](foneuo.md) · verb · murder, kill · LXX 45 · deutero 6 · NT 12 · 1 Enóch 5 · Brenton only 1
+  EN: [φονεύω](foneuo.md) · verb · murder, kill · LXX 45 · deutero 6 · NT 12 · 1 Enoch 5 · Brenton only 1
 - [φόνος](fonos.md) · zelfstandig naamwoord · moord, slachting · LXX 17 · deutero 7 · NT 9 · 1 Henoch 1 · alleen Brenton 1
-  EN: [φόνος](fonos.md) · noun · murder, slaughter · LXX 17 · deutero 7 · NT 9 · 1 Enóch 1 · Brenton only 1
+  EN: [φόνος](fonos.md) · noun · murder, slaughter · LXX 17 · deutero 7 · NT 9 · 1 Enoch 1 · Brenton only 1
 - [φονεύς](foneus.md) · zelfstandig naamwoord · moordenaar · deutero 1 · NT 7
   EN: [φονεύς](foneus.md) · noun · murderer · deutero 1 · NT 7
 - [φονευτής](foneutes.md) · zelfstandig naamwoord · moordenaar, doodslager · LXX 17 · alleen Brenton 1
@@ -395,7 +395,7 @@ EN: Base word: τυγχάνω (hit, meet with); ἐπιτυγχάνω is literal
 - [τυγχάνω](tunchano.md) · werkwoord · verkrijgen; toevallig zijn · LXX 6 · deutero 18 · NT 12
   EN: [τυγχάνω](tunchano.md) · verb · obtain; happen to be · LXX 6 · deutero 18 · NT 12
 - [ἐντυγχάνω](entunchano.md) · werkwoord · zich tot iemand wenden, pleiten, aanklagen; lezen · deutero 12 · NT 5 · 1 Henoch 9
-  EN: [ἐντυγχάνω](entunchano.md) · verb · appeal to, plead, accuse; read · deutero 12 · NT 5 · 1 Enóch 9
+  EN: [ἐντυγχάνω](entunchano.md) · verb · appeal to, plead, accuse; read · deutero 12 · NT 5 · 1 Enoch 9
 
 Zeldzaam:
 EN: Rare:
@@ -405,7 +405,7 @@ EN: Rare:
 - ὑπερεντυγχάνω · werkwoord · pleiten ten behoeve van · NT 1 (Rom 8:26)
   EN: ὑπερεντυγχάνω · verb · plead on behalf of · NT 1 (Rom 8:26)
 - ἔντευξις · zelfstandig naamwoord · verzoek, voorbede; ontmoeting · deutero 1 · NT 2 · 1 Henoch 2
-  EN: ἔντευξις · noun · petition, intercession; meeting · deutero 1 · NT 2 · 1 Enóch 2
+  EN: ἔντευξις · noun · petition, intercession; meeting · deutero 1 · NT 2 · 1 Enoch 2
 - ἐντυχία · zelfstandig naamwoord · verzoek · deutero 1 (3 Makk 6:40)
   EN: ἐντυχία · noun · petition · deutero 1 (3 Macc 6:40)
 - συντυγχάνω · werkwoord · ontmoeten, bereiken · deutero 1 · NT 1 (2 Makk 8:14, Lk 8:19)
@@ -438,7 +438,7 @@ EN: Base word: αἰτέω (ask). αἰτία (cause, charge) and αἴτιος 
 - [ἀπαιτέω](apaiteo.md) · werkwoord · terugvragen, opeisen · LXX 9 · deutero 2 · NT 2
   EN: [ἀπαιτέω](apaiteo.md) · verb · ask back, demand · LXX 9 · deutero 2 · NT 2
 - [παραιτέομαι](paraiteomai.md) · werkwoord · verzoeken; afwijzen · LXX 5 · deutero 3 · NT 12 · 1 Henoch 1
-  EN: [παραιτέομαι](paraiteomai.md) · verb · beg; refuse · LXX 5 · deutero 3 · NT 12 · 1 Enóch 1
+  EN: [παραιτέομαι](paraiteomai.md) · verb · beg; refuse · LXX 5 · deutero 3 · NT 12 · 1 Enoch 1
 
 Zeldzaam:
 EN: Rare:

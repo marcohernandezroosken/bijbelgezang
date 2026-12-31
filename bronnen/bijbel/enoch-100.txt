@@ -1,6 +1,6 @@
-# controle: 1e8bf78a3b1a1549
+# controle: 09b686ac80e69493
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 100
 
 [1] […] En dan op één plaats […] ⟦zal hun bloed vloeien⟧.

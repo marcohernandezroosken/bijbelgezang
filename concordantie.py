@@ -120,9 +120,8 @@ BOEK_EN = {
 
 
 # afkortingen op de site volgens de naamgeving (de .md-bestanden houden de oude afkorting)
-AFK_NL = {'Joz': 'Naué', 'Joz(A)': 'Naué(A)', 'Ruth': 'Routh', 'Judit': 'Ioudíth', 'Job': 'Iób', 'Joël': 'Ioél', 'Jer': 'Ier', 'Br Jer': 'Br Ier',
-          'Joh': 'Ioan', '1 Joh': '1 Ioan', '2 Joh': '2 Ioan', '3 Joh': '3 Ioan', 'Jak': 'Iak', 'Jud': 'Ióudas', 'Hos': 'Oseë́', 'Micha': 'Mich', 'Amos': 'Amós', 'Jona': 'Ionás',
-          'Obadja': 'Abd', 'Nah': 'Naóum', 'Hab': 'Amb', 'Sef': 'Sof', 'Hag': 'Agg', 'Jes': 'Esa', 'Ezech': 'Iezek', '1 Henoch': '1 Enóch'}
+AFK_NL = {'Joz': 'Nave', 'Joz(A)': 'Nave(A)', 'Judit': 'Judith', 'Hos': 'Oseë', 'Micha': 'Mich', 'Jona': 'Jonas',
+          'Obadja': 'Abd', 'Nah': 'Naüm', 'Hab': 'Amb', 'Sef': 'Sof', 'Hag': 'Agg', 'Jes': 'Esa', 'Ezech': 'Jezek', '1 Henoch': '1 Enoch'}
 
 
 def ref_nl(ref):
@@ -263,8 +262,8 @@ def page(title, body, extra_css=''):
 """
 
 
-TEL_EN = {'Henoch': '1 Enóch', 'Brenton': 'Brenton only'}
-TEL_NL = {'Henoch': '1 Enóch', 'Brenton': 'alleen Brenton'}
+TEL_EN = {'Henoch': '1 Enoch', 'Brenton': 'Brenton only'}
+TEL_NL = {'Henoch': '1 Enoch', 'Brenton': 'alleen Brenton'}
 
 
 def tel(v, d):
@@ -279,9 +278,9 @@ def ps17(v):
 
 
 def jak4(v):
-    """'1' of '1, 2' -> (nl, en); Iákobos."""
+    """'1' of '1, 2' -> (nl, en); Jakobus / James."""
     meer = ',' in v
-    return (f'Iákobos 4: {"verzen" if meer else "vers"} {v}', f'Iákobos 4: {"verses" if meer else "verse"} {v}')
+    return (f'Jakobus 4: {"verzen" if meer else "vers"} {v}', f'James 4: {"verses" if meer else "verse"} {v}')
 
 
 def meta_delen(meta):
@@ -310,16 +309,16 @@ def inleiding(meta, text):
     nl = (f'<p class="l-nl" lang="nl">Per vers: de Griekse tekst ({L} vet), daaronder de Engelse tekst van Brenton '
           f'(1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat {L} weergeeft '
           'onderstreept.</p>\n<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke '
-          'boeken, 3 en 4 Makkabeeën, Psalm 151, de Odes en de Psalmen van Salomón), Nieuwe Testament (Nestle 1904), '
-          'de Griekse tekst van Brenton en het Griekse 1 Enóch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).'
-          + ('' if henoch else f' In 1 Enóch komt {L} niet voor.')
+          'boeken, 3 en 4 Makkabeeën, Psalm 151, de Odes en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), '
+          'de Griekse tekst van Brenton en het Griekse 1 Enoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).'
+          + ('' if henoch else f' In 1 Enoch komt {L} niet voor.')
           + (' Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.' if brenton else '') + '</p>')
     en = (f'<p class="l-en" lang="en">For each verse: the Greek text ({L} in bold), below it the English text of Brenton '
           f'(1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders {L} '
           'underlined.</p>\n<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical '
           'books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), '
-          'Brenton\'s Greek text and the Greek 1 Enóch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).'
-          + ('' if henoch else f' {L} does not occur in 1 Enóch.')
+          'Brenton\'s Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).'
+          + ('' if henoch else f' {L} does not occur in 1 Enoch.')
           + (' Verses found only in Brenton\'s Greek text are marked.' if brenton else '') + '</p>')
     return nl + '\n' + en
 

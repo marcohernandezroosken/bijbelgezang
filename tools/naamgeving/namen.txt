@@ -2,8 +2,8 @@
 # Pas gerust aan en draai daarna opnieuw: python3 tools/naamgeving.py a b c d
 #
 # A = de gewone Latijns-Nederlandse namen; waar de gewone naam uit het Hebreeuws komt: Grieks -> Latijn -> Nederlands.
-# Van 29 t/m 31 dec. 2026 was kolom A de naamgeving van de hele site.
-# Moÿses (met trema) en Symeon in kolom A: keuze Marco 29 dec. (was Moyzes en Simeon).
+# Kolom A is de naamgeving van de hele site (Marco 29 dec., opnieuw sinds 31 dec. 2026; eerder die dag kort versie E: Griekse transliteratie met i).
+# Moÿzes (met trema; sinds 31 dec. met z, zoals in het Nederlands gebruikelijk is: Jezus, Jozef, Izaäk) en Symeon in kolom A: keuzes Marco.
 # Jezekiël, Ezekias, Ezekiël (engel): een kappa wordt k (of c als dat in het Latijn gewoon was), nooit ch; ch is alleen de chi (Marco 29 dec.); de h tussen klinkers blijft (Rahab, Nehemias; uitzondering Naüm), want de Romeinen herstelden die ook.
 # B = hetzelfde, maar de uitgang -us wordt -os (en Johannes/Maria/Simeon volgen het Grieks dichter).
 #     In A en B wordt een Griekse theta altijd th.
@@ -12,135 +12,129 @@
 # D = de huidige namen zonder klemtoontekens (het trema blijft), en een I aan het begin van een lettergreep vóór een klinker
 #     wordt J (Jesous, Jakob, Esajas; Marco 25 dec.): maakt het script zelf, zonder kolom.
 #
-# E = DE NAAMGEVING VAN DE SITE sinds 31 dec. 2026 (Marco): Griekse transliteratie met klemtoontekens zoals vóór 25 dec., maar iota altijd i
-#     (Iesóus, Iákobos), sigma = s (Isaä́k), geen trema op de i (Esaías), plaatsnamen Grieks (Líbanos, Siná) en eu = ew (Éwa, Lewí);
-#     au en ou blijven, ypsilon = u (Sumeón), phi = f.
-#     Namen met ew, nog niet in de vertaalde teksten: Éwa (Εὔα), Ewfrátes, Lewí (Λευεί), Ninewé (Νινευή), Thewdás, Seléwkeia, Éwtuchos,
-#     Ewodía, Ewníke, Éwboulos, Ewpólemos, Ewpátor.
-#
-# naam vóór 25 dec. | A | B | C | lettergrepen en klemtoon A | idem B | idem C | E | idem E     (klemtoon in HOOFDLETTERS; leeg = automatisch)
+# naam nu | A | B | C | lettergrepen en klemtoon A | idem B | idem C     (klemtoon in HOOFDLETTERS; leeg = automatisch)
 # --- Nieuwe Testament: namen op -us (A) / -os (B)
-Matthaíos | Mattheüs | Mattheös | Mattheos | mat-THE-üs | mat-THE-ös | mat-THE-os | Matthaíos | mat-THAI-os
-Márkos | Markus | Markos | Markos |  |  |  | Márkos | MAR-kos
-Lóukas | Lukas | Lukas | Loukas |  |  |  | Lóukas | LOU-kas
-Ioánnes | Johannes | Joannes | Ioannis | jo-HAN-nes | jo-AN-nes | i-o-AN-nis | Ioánnes | i-o-AN-nes
-Iákobos | Jakobus | Jakobos | Iakobos | ja-KO-bus | ja-KO-bos | i-A-ko-bos | Iákobos | i-A-ko-bos
-Pétros | Petrus | Petros | Petros |  |  |  | Pétros | PE-tros
-Páulos | Paulus | Paulos | Pavlos |  |  | PAV-los | Páulos | PAU-los
-Timótheos | Timotheüs | Timotheös | Timotheos | ti-MO-the-üs | ti-MO-the-ös |  | Timótheos | ti-MO-the-os
-Títos | Titus | Titos | Titos |  |  |  | Títos | TI-tos
-Filémon | Filemon | Filemon | Filimon |  |  |  | Filémon | fi-LE-mon
-Ióudas | Judas | Judas | Ioudas |  |  |  | Ióudas | i-OU-das
-Iesóus | Jezus | Jezus | Iisous | JE-zus | JE-zus | i-i-SOUS | Iesóus | i-e-SOUS
-Mariám | Maria | Mariam | Mariam | ma-RI-a | MA-ri-am | ma-ri-AM | Mariám | ma-ri-AM
-Sumeón | Symeon | Symeon | Symeon | SY-me-on | SY-me-on | sy-me-ON | Sumeón | su-me-ON
-Zacharías | Zacharias | Zacharias | Zacharias | za-cha-RI-as | za-cha-RI-as | za-cha-RI-as | Zacharías | za-cha-RI-as
-Tessalonicenzen | Thessalonicenzen | Thessalonicenzen | Thessalonicenzen |  |  |  | Tessalonicenzen
-Korintiërs | Korinthiërs | Korinthiërs | Korinthiërs |  |  |  | Korintiërs
+Matthaíos | Mattheüs | Mattheös | Mattheos | mat-THE-üs | mat-THE-ös | mat-THE-os
+Márkos | Markus | Markos | Markos
+Lóukas | Lukas | Lukas | Loukas
+Ioánnes | Johannes | Joannes | Ioannis | jo-HAN-nes | jo-AN-nes | i-o-AN-nis
+Iákobos | Jakobus | Jakobos | Iakobos | ja-KO-bus | ja-KO-bos | i-A-ko-bos
+Pétros | Petrus | Petros | Petros
+Páulos | Paulus | Paulos | Pavlos |  |  | PAV-los
+Timótheos | Timotheüs | Timotheös | Timotheos | ti-MO-the-üs | ti-MO-the-ös
+Títos | Titus | Titos | Titos
+Filémon | Filemon | Filemon | Filimon
+Ióudas | Judas | Judas | Ioudas
+Iesóus | Jezus | Jezus | Iisous | JE-zus | JE-zus | i-i-SOUS
+Mariám | Maria | Mariam | Mariam | ma-RI-a | MA-ri-am | ma-ri-AM
+Sumeón | Symeon | Symeon | Symeon | SY-me-on | SY-me-on | sy-me-ON
+Zacharías | Zacharias | Zacharias | Zacharias | za-cha-RI-as | za-cha-RI-as | za-cha-RI-as
+Tessalonicenzen | Thessalonicenzen | Thessalonicenzen | Thessalonicenzen
+Korintiërs | Korinthiërs | Korinthiërs | Korinthiërs
 # --- Oude Testament: personen
-Abraä́m | Abraham | Abraham | Abraäm | A-bra-ham | A-bra-ham | a-bra-ÄM | Abraä́m | a-bra-ÄM
-Izaä́k | Izaäk | Izaäk | Isaäk | I-za-äk | I-za-äk | i-sa-ÄK | Isaä́k | i-sa-ÄK
-Iakób | Jakob | Jakob | Iakob | JA-kob | JA-kob | i-a-KOB | Iakób | i-a-KOB
-Ioséf | Jozef | Jozef | Iosif | JO-zef | JO-zef | i-o-SIF | Ioséf | i-o-SEF
-Moüsés | Moÿses | Moyzes | Moÿsis | MO-ÿ-ses | MOY-zes | mo-ÿ-SIS | Moüsés | mo-ü-SES
-Dauíd | David | David | David | DA-vid | DA-vid | da-VID | Dauíd | dau-ID
-Saóul | Saul | Saul | Saoul | SAUL | SAUL | sa-OUL | Saóul | sa-OUL
-Abessalóm | Abessalom | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom | a-bes-sa-LOM | Abessalóm | a-bes-sa-LOM
-Choúsi | Chusi | Chusi | Chousi | CHU-si | CHU-si | chou-SI | Choúsi | CHOU-si
-Iemení | Jemeni | Jemeni | Iemeni | JE-me-ni | JE-me-ni | i-e-me-NI | Iemení | i-e-me-NI
-Raä́b | Rahab | Rahab | Raäb | RA-hab | RA-hab | ra-ÄB | Raä́b | ra-ÄB
-Chanaä́n | Chanaän | Chanaän | Chanaän | CHA-na-än | CHA-na-än | cha-na-ÄN | Chanaä́n | cha-na-ÄN
-Ezekías | Ezekias | Ezechias | Ezekias | e-ze-KI-as | e-ze-CHI-as | e-ze-KI-as | Ezekías | e-ze-KI-as
-Azarías | Azarias | Azarias | Azarias |  |  |  | Azarías | a-za-RI-as
+Abraä́m | Abraham | Abraham | Abraäm | A-bra-ham | A-bra-ham | a-bra-ÄM
+Izaä́k | Izaäk | Izaäk | Isaäk | I-za-äk | I-za-äk | i-sa-ÄK
+Iakób | Jakob | Jakob | Iakob | JA-kob | JA-kob | i-a-KOB
+Ioséf | Jozef | Jozef | Iosif | JO-zef | JO-zef | i-o-SIF
+Moüsés | Moÿzes | Moyzes | Moÿsis | MO-ÿ-zes | MOY-zes | mo-ÿ-SIS
+Dauíd | David | David | David | DA-vid | DA-vid | da-VID
+Saóul | Saul | Saul | Saoul | SAUL | SAUL | sa-OUL
+Abessalóm | Abessalom | Abessalom | Abessalom | a-BES-sa-lom | a-BES-sa-lom | a-bes-sa-LOM
+Choúsi | Chusi | Chusi | Chousi | CHU-si | CHU-si | chou-SI
+Iemení | Jemeni | Jemeni | Iemeni | JE-me-ni | JE-me-ni | i-e-me-NI
+Raä́b | Rahab | Rahab | Raäb | RA-hab | RA-hab | ra-ÄB
+Chanaä́n | Chanaän | Chanaän | Chanaän | CHA-na-än | CHA-na-än | cha-na-ÄN
+Ezekías | Ezekias | Ezechias | Ezekias | e-ze-KI-as | e-ze-CHI-as | e-ze-KI-as
+Azarías | Azarias | Azarias | Azarias
 # --- Oude Testament: boeken
-Naué | Nave | Nave | Navi |  |  |  | Naué | nau-Ë
-Routh | Ruth | Ruth | Routh |  |  |  | Routh
-Samouél | Samuël | Samuël | Samouil |  |  |  | Samouél | sa-mou-ËL
-Ésdras | Esdras | Esdras | Esdras |  |  |  | Ésdras | ES-dras
-Neemías | Nehemias | Nehemias | Neemias |  |  |  | Neëmías | ne-ë-MI-as
-Esthér | Esther | Esther | Esthir |  |  |  | Esthér | es-THER
-Ioudíth | Judith | Judith | Ioudith |  |  |  | Ioudíth | i-ou-DITH
-Tobít | Tobit | Tobit | Tobit |  |  |  | Tobít | to-BIT
-Manassés | Manasses | Manasses | Manassis |  |  |  | Manassés | ma-nas-SES
-Iób | Job | Job | Iob |  |  |  | Iób | i-OB
-Salomón | Salomon | Salomon | Salomon |  |  |  | Salomón | sa-lo-MON
-Sirách | Sirach | Sirach | Sirach |  |  |  | Sirách | si-RACH
-Oseë́ | Oseë | Oseë | Osië |  |  |  | Oseë́ | o-se-Ë
-Amós | Amos | Amos | Amos |  |  |  | Amós | a-MOS
-Michaías | Micheas | Micheas | Micheas |  |  |  | Michaías | mi-CHAI-as
-Ioél | Joël | Joël | Ioïl |  |  |  | Ioél | i-o-ËL
-Abdióu | Abdias | Abdias | Abdiou |  |  |  | Abdióu | ab-di-OU
-Ionás | Jonas | Jonas | Ionas |  |  |  | Ionás | i-o-NAS
-Naóum | Naüm | Nahum | Naoum |  |  |  | Naóum | na-OUM
-Ambakóum | Ambakum | Ambakum | Ambakoum |  |  |  | Ambakóum | am-ba-KOUM
-Sofonías | Sofonias | Sofonias | Sofonias |  |  |  | Sofonías | so-fo-NI-as
-Aggaíos | Aggeüs | Aggeös | Aggeos |  |  |  | Aggaíos | ag-GAI-os
-Malachías | Malachias | Malachias | Malachias |  |  |  | Malachías | ma-la-CHI-as
-Esaḯas | Esaias | Esaias | Isaïas |  |  |  | Esaías | e-sa-I-as
-Ieremías | Jeremias | Jeremias | Ieremias |  |  |  | Ieremías | i-e-re-MI-as
-Baróuch | Baruch | Baruch | Barouch |  |  |  | Baróuch | ba-ROUCH
-Iezekiél | Jezekiël | Ezechiël | Iezekiil |  |  |  | Iezekiél | i-e-ze-ki-ËL
-Sousánna | Susanna | Susanna | Sousanna |  |  |  | Sousánna | sou-SAN-na
-Daniél | Daniël | Daniël | Daniil |  |  |  | Daniél | da-ni-ËL
-Enóch | Enoch | Enoch | Enoch |  |  |  | Enóch | e-NOCH
-Enó | Eno | Eno | Eno |  |  |  | Enó | e-NO
+Naué | Nave | Nave | Navi
+Routh | Ruth | Ruth | Routh
+Samouél | Samuël | Samuël | Samouil
+Ésdras | Esdras | Esdras | Esdras
+Neemías | Nehemias | Nehemias | Neemias
+Esthér | Esther | Esther | Esthir
+Ioudíth | Judith | Judith | Ioudith
+Tobít | Tobit | Tobit | Tobit
+Manassés | Manasses | Manasses | Manassis
+Iób | Job | Job | Iob
+Salomón | Salomon | Salomon | Salomon
+Sirách | Sirach | Sirach | Sirach
+Oseë́ | Oseë | Oseë | Osië
+Amós | Amos | Amos | Amos
+Michaías | Micheas | Micheas | Micheas
+Ioél | Joël | Joël | Ioïl
+Abdióu | Abdias | Abdias | Abdiou
+Ionás | Jonas | Jonas | Ionas
+Naóum | Naüm | Nahum | Naoum
+Ambakóum | Ambakum | Ambakum | Ambakoum
+Sofonías | Sofonias | Sofonias | Sofonias
+Aggaíos | Aggeüs | Aggeös | Aggeos
+Malachías | Malachias | Malachias | Malachias
+Esaḯas | Esaias | Esaias | Isaïas
+Ieremías | Jeremias | Jeremias | Ieremias
+Baróuch | Baruch | Baruch | Barouch
+Iezekiél | Jezekiël | Ezechiël | Iezekiil
+Sousánna | Susanna | Susanna | Sousanna
+Daniél | Daniël | Daniël | Daniil
+Enóch | Enoch | Enoch | Enoch
+Enó | Eno | Eno | Eno
 # --- overig
-Allelóuia | Alleluja | Alleluja | Allilouia | al-le-LU-ja | al-le-LU-ja | al-li-LOU-i-a | Allelóuia | al-le-LOU-i-a
-Géënna | Gehenna | Gehenna | Geënna |  |  |  | Géënna | GE-ën-na
-Tártaros | Tartarus | Tartaros | Tartaros |  |  |  | Tártaros | TAR-ta-ros
+Allelóuia | Alleluja | Alleluja | Allilouia | al-le-LU-ja | al-le-LU-ja | al-li-LOU-i-a
+Géënna | Gehenna | Gehenna | Geënna
+Tártaros | Tartarus | Tartaros | Tartaros
 # --- Enoch: personen, engelen en plaatsen
-Ábel | Abel | Abel | Abel |  |  |  | Ábel | A-bel
-Káïn | Kaïn | Kaïn | Kaïn |  |  |  | Káïn | KA-ïn
-Nóë | Noë | Noë | Noë |  |  |  | Nóë | NO-ë
-Iáred | Jared | Jared | Iared |  |  |  | Iáred | i-A-red
-Lámech | Lamech | Lamech | Lamech |  |  |  | Lámech | LA-mech
-Lémech | Lemech | Lemech | Lemech |  |  |  | Lémech | LE-mech
-Mathousálek | Mathusalek | Mathusalek | Mathousalek |  |  |  | Mathousálek | ma-thou-SA-lek
-Michaél | Michaël | Michaël | Michaïl |  |  |  | Michaél | mi-cha-ËL
-Gabriél | Gabriël | Gabriël | Gabriil |  |  |  | Gabriél | ga-bri-ËL
-Rafaél | Rafaël | Rafaël | Rafaïl |  |  |  | Rafaél | ra-fa-ËL
-Ouriél | Uriël | Uriël | Ouriil |  |  |  | Ouriél | ou-ri-ËL
-Sariél | Sariël | Sariël | Sariil |  |  |  | Sariél | sa-ri-ËL
-Ragouél | Raguël | Raguël | Ragouil |  |  |  | Ragouél | ra-gou-ËL
-Remiél | Remiël | Remiël | Remiil |  |  |  | Remiél | re-mi-ËL
-Istraél | Istraël | Istraël | Istraïl |  |  |  | Istraél | is-tra-ËL
-Azaél | Azaël | Azaël | Azaïl |  |  |  | Azaél | a-za-ËL
-Aséäl | Aseäl | Aseäl | Aseäl |  |  |  | Aséäl | a-SE-äl
-Semiazás | Semiazas | Semiazas | Semiazas |  |  |  | Semiazás | se-mi-a-ZAS
-Semiazá | Semiaza | Semiaza | Semiaza |  |  |  | Semiazá | se-mi-a-ZA
-Arathák | Arathak | Arathak | Arathak |  |  |  | Arathák | a-ra-THAK
-Kimbrá | Kimbra | Kimbra | Kimbra |  |  |  | Kimbrá | kim-BRA
-Sammané | Sammane | Sammane | Sammani |  |  |  | Sammané | sam-ma-NE
-Arearós | Arearos | Arearos | Arearos |  |  |  | Arearós | a-re-a-ROS
-Semiél | Semiël | Semiël | Semiil |  |  |  | Semiél | se-mi-ËL
-Iomiél | Jomiël | Jomiël | Iomiil |  |  |  | Iomiél | i-o-mi-ËL
-Chochariél | Chochariël | Chochariël | Chochariil |  |  |  | Chochariél | cho-cha-ri-ËL
-Ezekiél | Ezekiël | Ezechiël | Ezekiil |  |  |  | Ezekiél | e-ze-ki-ËL
-Batriél | Batriël | Batriël | Batriil |  |  |  | Batriél | ba-tri-ËL
-Sathiél | Sathiël | Sathiël | Sathiil |  |  |  | Sathiél | sa-thi-ËL
-Atriél | Atriël | Atriël | Atriil |  |  |  | Atriél | a-tri-ËL
-Tamiél | Tamiël | Tamiël | Tamiil |  |  |  | Tamiél | ta-mi-ËL
-Barakiél | Barakiël | Barakiël | Barakiil |  |  |  | Barakiél | ba-ra-ki-ËL
-Ananthná | Ananthna | Ananthna | Ananthna |  |  |  | Ananthná | a-nanth-NA
-Thoniél | Thoniël | Thoniël | Thoniil |  |  |  | Thoniél | tho-ni-ËL
-Ramiél | Ramiël | Ramiël | Ramiil |  |  |  | Ramiél | ra-mi-ËL
-Rakiél | Rakiël | Rakiël | Rakiil |  |  |  | Rakiél | ra-ki-ËL
-Touriél | Turiël | Turiël | Touriil |  |  |  | Touriél | tou-ri-ËL
-Armarós | Armaros | Armaros | Armaros |  |  |  | Armarós | ar-ma-ROS
-Chochiél | Chochiël | Chochiël | Chochiil |  |  |  | Chochiél | cho-chi-ËL
-Dadouél | Daduël | Daduël | Dadouil |  |  |  | Dadouél | da-dou-ËL
-Zotiél | Zotiël | Zotiël | Zotiil |  |  |  | Zotiél | zo-ti-ËL
-Seriél | Seriël | Seriël | Seriil |  |  |  | Seriél | se-ri-ËL
-Senisél | Senisel | Senisel | Senisil |  |  |  | Senisél | se-ni-SEL
-Ebelsatá | Ebelsata | Ebelsata | Ebelsata |  |  |  | Ebelsatá | e-bel-sa-TA
-Mandobará | Mandobara | Mandobara | Mandobara |  |  |  | Mandobará | man-do-ba-RA
-Babderá | Babdera | Babdera | Babdira |  |  |  | Babderá | bab-de-RA
-Hermoniím | Hermoniïm | Hermoniïm | Hermoniïm |  |  |  | Hermoniím | her-mo-ni-ÏM
-Hermóm | Hermom | Hermom | Hermom |  |  |  | Hermóm | her-MOM
+Ábel | Abel | Abel | Abel
+Káïn | Kaïn | Kaïn | Kaïn
+Nóë | Noë | Noë | Noë
+Iáred | Jared | Jared | Iared
+Lámech | Lamech | Lamech | Lamech
+Lémech | Lemech | Lemech | Lemech
+Mathousálek | Mathusalek | Mathusalek | Mathousalek
+Michaél | Michaël | Michaël | Michaïl
+Gabriél | Gabriël | Gabriël | Gabriil
+Rafaél | Rafaël | Rafaël | Rafaïl
+Ouriél | Uriël | Uriël | Ouriil
+Sariél | Sariël | Sariël | Sariil
+Ragouél | Raguël | Raguël | Ragouil
+Remiél | Remiël | Remiël | Remiil
+Istraél | Istraël | Istraël | Istraïl
+Azaél | Azaël | Azaël | Azaïl
+Aséäl | Aseäl | Aseäl | Aseäl
+Semiazás | Semiazas | Semiazas | Semiazas
+Semiazá | Semiaza | Semiaza | Semiaza
+Arathák | Arathak | Arathak | Arathak
+Kimbrá | Kimbra | Kimbra | Kimbra
+Sammané | Sammane | Sammane | Sammani
+Arearós | Arearos | Arearos | Arearos
+Semiél | Semiël | Semiël | Semiil
+Iomiél | Jomiël | Jomiël | Iomiil
+Chochariél | Chochariël | Chochariël | Chochariil
+Ezekiél | Ezekiël | Ezechiël | Ezekiil
+Batriél | Batriël | Batriël | Batriil
+Sathiél | Sathiël | Sathiël | Sathiil
+Atriél | Atriël | Atriël | Atriil
+Tamiél | Tamiël | Tamiël | Tamiil
+Barakiél | Barakiël | Barakiël | Barakiil
+Ananthná | Ananthna | Ananthna | Ananthna
+Thoniél | Thoniël | Thoniël | Thoniil
+Ramiél | Ramiël | Ramiël | Ramiil
+Rakiél | Rakiël | Rakiël | Rakiil
+Touriél | Turiël | Turiël | Touriil
+Armarós | Armaros | Armaros | Armaros
+Chochiél | Chochiël | Chochiël | Chochiil
+Dadouél | Daduël | Daduël | Dadouil
+Zotiél | Zotiël | Zotiël | Zotiil
+Seriél | Seriël | Seriël | Seriil
+Senisél | Senisel | Senisel | Senisil
+Ebelsatá | Ebelsata | Ebelsata | Ebelsata
+Mandobará | Mandobara | Mandobara | Mandobara
+Babderá | Babdera | Babdera | Babdira
+Hermoniím | Hermoniïm | Hermoniïm | Hermoniïm
+Hermóm | Hermom | Hermom | Hermom
 # --- nog niet in de vertaalde teksten (24 dec.); alvast vastgelegd. Marco 24 dec.: in B ook hier de Griekse vorm
-Aléxandros | Alexander | Alexandros | Alexandros |  |  |  | Aléxandros | a-LE-xan-dros
-Kúros | Cyrus | Kyros | Kyros |  |  |  | Kúros | KU-ros
-Akúlas | Aquila | Akylas | Akylas |  |  |  | Akúlas | a-KU-las
+Aléxandros | Alexander | Alexandros | Alexandros
+Kúros | Cyrus | Kyros | Kyros
+Akúlas | Aquila | Akylas | Akylas
 # --- plaatsnamen (Marco 29 dec. 2026: ook Grieks -> Latijn -> Nederlands; alleen kolom A is hier een keuze)
-Libanon | Libanus | Libanon | Livanos | LI-ba-nus |  |  | Líbanos | LI-ba-nos
-Sinaï | Sina | Sinaï | Sina | SI-na |  |  | Siná | si-NA
+Libanon | Libanus | Libanon | Livanos | LI-ba-nus
+Sinaï | Sina | Sinaï | Sina | SI-na

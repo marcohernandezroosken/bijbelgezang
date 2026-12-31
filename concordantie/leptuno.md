@@ -8,7 +8,7 @@ psalm 17: 43
 
 # λεπτύνω
 
-## A. Afgodsbeelden, altaren en heilige palen fijnmaken (hervormingen van Iosias e.a.)
+## A. Afgodsbeelden, altaren en heilige palen fijnmaken (hervormingen van Josias e.a.)
 EN: Grinding idols, altars and groves to powder (the reforms of Josiah and others)
 
 Mogelijke vertalingen: verpulveren · fijnmalen · vergruizen
@@ -23,7 +23,7 @@ Possible translations: grind to powder · pulverise · crush
 - **2 Aanv 34:4** καὶ κατέσπασεν κατὰ πρόσωπον αὐτοῦ τὰ θυσιαστήρια τῶν Βααλιμ καὶ τὰ ὑψηλὰ τὰ ἐπ᾿ αὐτῶν καὶ ἔκοψεν τὰ ἄλση καὶ τὰ γλυπτὰ καὶ τὰ χωνευτὰ συνέτριψεν καὶ **ἐλέπτυνεν** καὶ ἔρριψεν ἐπὶ πρόσωπον τῶν μνημάτων τῶν θυσιαζόντων αὐτοῖς
   And he pulled down the altars of Baalim that were before his face, and the high places that were above them; and he cut down the groves, and the graven images, and broke in pieces the molten images, and <u>reduced them to powder</u>, and cast it upon the surface of the tombs of those who had sacrificed to them.
 
-## B. Vijanden, volken en koninkrijken verbrijzelen (ook in Daniél)
+## B. Vijanden, volken en koninkrijken verbrijzelen (ook in Daniël)
 EN: Crushing enemies, nations and kingdoms (also in Daniel)
 
 Mogelijke vertalingen: vermorzelen · vergruizen · fijnwrijven

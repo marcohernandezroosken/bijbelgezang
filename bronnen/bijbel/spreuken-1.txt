@@ -1,9 +1,9 @@
-# controle: 4a400feee6300ff5
+# controle: 905c5b2da1b9752d
 # GEGENEREERD uit tekst/spreuken.md door tools/latex2bron.py; bewerk tekst/spreuken.md, niet dit bestand
 boek: Gezegdes
 hoofdstuk: 1
 
-[1] De gezegdes van Salomón, de zoon van Dauíd, die regeerde in Israël,
+[1] De gezegdes van Salomon, de zoon van David, die regeerde in Israël,
 [2] om wijsheid en tucht te kennen,
 	woorden van verstand in te zien,
 [3] ingewikkelde woorden te ontvangen,

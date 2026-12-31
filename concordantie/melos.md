@@ -27,8 +27,8 @@ EN: Also related, but rare (no page of their own):
 - εὐμελής · bijvoeglijk naamwoord · welluidend · deutero 1 (Wijsh 17:17)
   EN: εὐμελής · adjective · melodious · deutero 1 (Wis 17:17)
 
-Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
+EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
 ## A. Deel van het lichaam of stuk van een offerdier
 EN: Part of the body or piece of a sacrificial animal

@@ -1,9 +1,9 @@
-# controle: 528c4ecbfe50e8cd
+# controle: 044006185955aad7
 # GEGENEREERD uit tekst/matteus.md door tools/latex2bron.py; bewerk tekst/matteus.md, niet dit bestand
 label:         Zaligsprekingen
 chapter:       
 psalmtitle:    
-heading:       Matthaíos 5:3–12
+heading:       Mattheüs 5:3–12
 toon:          I.1
 pointering:    palmer
 transpose:     G

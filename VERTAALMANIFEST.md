@@ -48,7 +48,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
   Griekse woorden krijgen juist verschillende Nederlandse woorden, zodat het onderscheid in het
   Nederlands zichtbaar blijft (bv. ἐλπίζω *hopen* naast πέποιθα *vertrouwen stellen*; θυμός *woede*
   naast ὀργή *toorn*). Zie de tabel in § 4.
-- Leidend voor een vaste weergave zijn **Psalm 1–15 en Iákobos** (het nieuwere werk); oudere teksten
+- Leidend voor een vaste weergave zijn **Psalm 1–15 en Jakobus** (het nieuwere werk); oudere teksten
   zijn daarmee gelijkgetrokken.
 - **Griekse constructies blijven zichtbaar:** deelwoorden (“wetende dat”, “verlost zijnde”,
   “verblijdende het hart”), herhalingen als “Ik heb wachtend gewacht”, meervouden waar het Grieks
@@ -73,22 +73,22 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 - κύριος = **Heer** (nooit *Heere*); aanroep “o Heer”.
 
 ### Namen
-- **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen een letterlijke transliteratie van het Grieks** (Marco 31 dec.;
-  vervangt Latijns via het Grieks van 29 dec.), met klemtoonteken: υ = u (Sumeón, Moüsés), ι altijd i, nooit j (Iesóus, Iákobos), αυ en ου
-  altijd au en ou, nooit v (Dauíd, Naué), ευ = ew (Éwa, Lewí, Ewfrátes), θ = th, χ = ch, κ = k, φ = f, σ = s (Isaä́k). Een trema staat in Moüsés en Káïn en op een
-  e of a die na een klinker een eigen lettergreep opent (Neëmías, Abraä́m); bij een e met klemtoonteken na a, i, o of ou vervalt het trema (Daniél, Naué, Samouél); geen trema op de i (Esaías, Allelóuia). De spiritus asper wordt weggelaten
-  (Esaías, Oseë́, Enóch, Abraä́m). Volledige lijst: `tools/naamgeving/namen.txt`, kolom E.
-  Personen: Dauíd, Iesóus, Moüsés, Mariám, Iakób, Abraä́m, Isaä́k, Ioséf, Saóul, Abessalóm, Zacharías, Sumeón, Raä́b, Chanaä́n, Choúsi, Iemení.
-- Boeknamen: Matthaíos, Márkos, Lóukas, Ioánnes, Iákobos, Pétros, Ióudas, Timótheos, Títos, Filémon;
-  Iesóus Naué, Routh, Samouél; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.), Gezegdes (Παροιμίαι, niet Spreuken; 29 dec.) en 1–2 Ésdras (zonder andere naam tussen haakjes, 26 dec.); Ésdras, Esthér, Ioudíth, Tobít, Iób, Salomón, Sirách,
-  Oseë́, Amós, Michaías, Ioél, Abdióu, Ionás, Naóum, Ambakóum, Sofonías, Aggaíos, Zacharías, Malachías,
-  Esaías, Ieremías, Baróuch, Iezekiél, Sousánna, Daniél, Manassés.
-  Niet-persoonsnamen blijven Nederlands: Korintiërs, Tessalonicenzen, Filippenzen, Kolossenzen, Psalmen,
+- **Persoonsnamen en boeknamen die persoonsnamen zijn, volgen het Grieks via het
+  Latijn, in Nederlandse spelling** (Marco 29 dec.; was de Griekse transliteratie: Jesous, Dauid): de gewone Latijns-Nederlandse
+  naam, maar waar die uit het Hebreeuws komt de Grieks-Latijnse vorm (Jezus Nave, Esaias, Jezekiël, Ambakum). Een theta is altijd th; een kappa wordt k (of c als dat in het Latijn gewoon was), nooit ch, want ch is de chi (Jezekiël, Ezekias; 29 dec.): David, Jezus, Moÿzes, Maria, Jakob, Abraham, Izaäk, Jozef, Saul,
+  Abessalom, Zacharias, Symeon, Rahab, Chanaän, Chusi, Jemeni.
+  Een z waar het Nederlands die gewoonlijk heeft (Moÿzes, Jezus, Jozef, Izaäk; 31 dec.); geen klemtoontekens.
+  Spiritus asper wordt weggelaten (Esaias, Oseë, Enoch), maar de h tussen klinkers blijft, zoals in het Latijn (Abraham, Rahab, Nehemias; 29 dec.); uitzondering: Naüm (Marco 29 dec.).
+- Boeknamen: Mattheüs, Markus, Lukas, Johannes, Jakobus, Petrus, Judas, Timotheüs, Titus, Filemon;
+  Jezus Nave, Ruth, Samuël; de boeken heten 1–4 Koninkrijken, 1–2 Aanvullingen (Paraleipomenon, niet Kronieken; 27 dec.), Gezegdes (Παροιμίαι, niet Spreuken; 29 dec.) en 1–2 Esdras (zonder andere naam tussen haakjes, 26 dec.); Esdras, Esther, Judith, Tobit, Job, Salomon, Sirach,
+  Oseë, Amos, Micheas, Joël, Abdias, Jonas, Naüm, Ambakum, Sofonias, Aggeüs, Zacharias, Malachias,
+  Esaias, Jeremias, Baruch, Jezekiël, Susanna, Daniël, Manasses.
+  Niet-persoonsnamen blijven Nederlands: Korinthiërs, Filippenzen, Kolossenzen, Gezegdes, Psalmen,
   Makkabeeën (aanname, niet bevestigd).
-- Volksnamen en ingeburgerde plaatsnamen blijven Nederlands (Israël, Sion, Egypte(naren), Judeeërs); andere plaatsnamen volgen het Grieks:
-  Líbanos (niet Libanon), Siná (niet Sinaï), Chanaä́n.
-- Χριστός = **de Gezalfde** (“Iesóus de Gezalfde”), niet *Christus*.
-- ᾅδης = **Hades**; Γέεννα = **Géënna**; δαιμόνιον = **daimon**.
+- Volks- en plaatsnamen volgen dezelfde weg, Grieks -> Latijn -> gebruikelijk Nederlands (Marco 29 dec.): Libanus (niet Libanon), Sina (niet Sinaï), Chanaän;
+  Israël, Sion, Egypte(naren), Judeeërs komen al zo uit het Latijn.
+- Χριστός = **de Gezalfde** (“Jezus de Gezalfde”), niet *Christus*.
+- ᾅδης = **Hades**; Γέεννα = **Gehenna**; δαιμόνιον = **daimon**.
 
 ### Liturgie en zang
 - **Geen Gloria Patri**: alles moet uit de Schrift komen. Na een gezongen psalm volgt de bijbelse
@@ -106,7 +106,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 
 | Wat | Schrijf |
 | --- | --- |
-| boek / hoofdstuk | `# Iákobos` / `## 2` |
+| boek / hoofdstuk | `# Jakobus` / `## 2` |
 | psalmkop | `# Psalm 11 (12) \| beginwoorden` |
 | versnummer | `[12]`, ook midden in een regel |
 | nieuwe alinea | lege regel |
@@ -116,7 +116,7 @@ de projectmap `vertaalkeuzes/overzicht.md`. Waar dit document en de tekst in `te
 | OT-citaat in het NT (kleinkapitaal) | `{u zult uw naaste liefhebben}` |
 | voetnoot | `[^Of *tevergeefs*]`, `[^Let. *houd*]` (Let. = letterlijk) |
 | verwijzing | `[@Gen. 1:16]` |
-| opschrift psalm | `> Een psalm van Dauíd.` |
+| opschrift psalm | `> Een psalm van David.` |
 | rubriek | `~ Diapsalma` |
 
 - Aanhalingstekens: typografisch “…” en ’ (’s nachts).
@@ -231,7 +231,7 @@ laat ze staan tenzij Marco anders beslist.
 
 ## 6. Woorden die goed zijn (geen spelfout)
 
-Namen (§ 2), de Hebreeuwse letters in Psalm 118 (Aleph … Tau), Diapsalma, Allelóuia, Cherubin,
+Namen (§ 2), de Hebreeuwse letters in Psalm 118 (Aleph … Tau), Diapsalma, Alleluja, Cherubin,
 Loskoper, en deze bewuste vormen:
 
 barensnoden, behagens, bijwonerschappen, bovenwezenlijk, daimonen, daimonisch, gebrokenen,

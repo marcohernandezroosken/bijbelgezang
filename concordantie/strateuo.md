@@ -63,8 +63,8 @@ EN: Also related, but rare (no page of their own):
 - καταστρατοπεδεύω · werkwoord · zich legeren · LXX 1 · deutero 3 (Joz 4:19, Judit 3:10, Judit 7:18, 2 Makk 4:22)
   EN: καταστρατοπεδεύω · verb · encamp · LXX 1 · deutero 3 (Josh 4:19, Jdt 3:10, Jdt 7:18, 2 Macc 4:22)
 
-Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
+EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
 ## A. Als soldaat dienen, op veldtocht gaan
 EN: To serve as a soldier, go on campaign

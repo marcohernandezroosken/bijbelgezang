@@ -14,7 +14,7 @@ Grondwoord: φόνος (moord), volgens Liddell–Scott–Jones bij θείνω (
 EN: Base word: φόνος (murder), according to Liddell–Scott–Jones from θείνω (strike).
 
 - [φονεύω](foneuo.md) · werkwoord · moord plegen, doden · LXX 45 · deutero 6 · NT 12 · 1 Henoch 5 · alleen Brenton 1
-  EN: [φονεύω](foneuo.md) · verb · murder, kill · LXX 45 · deutero 6 · NT 12 · 1 Enóch 5 · Brenton only 1
+  EN: [φονεύω](foneuo.md) · verb · murder, kill · LXX 45 · deutero 6 · NT 12 · 1 Enoch 5 · Brenton only 1
 - [φονεύς](foneus.md) · zelfstandig naamwoord · moordenaar · deutero 1 · NT 7
   EN: [φονεύς](foneus.md) · noun · murderer · deutero 1 · NT 7
 - [φονευτής](foneutes.md) · zelfstandig naamwoord · moordenaar, doodslager · LXX 17 · alleen Brenton 1
@@ -40,8 +40,8 @@ EN: Also related, but rare (no page of their own):
 - μιαιφονία · zelfstandig naamwoord · bloeddorst, bloedschuld · deutero 2 (4 Makk 9:9, 4 Makk 10:11)
   EN: μιαιφονία · noun · bloodguilt, bloodthirstiness · deutero 2 (4 Macc 9:9, 4 Macc 10:11)
 
-Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: φονεύω.
-EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md) in this word family: φονεύω.
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: φονεύω.
+EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: φονεύω.
 
 ## A. Moord
 EN: Murder

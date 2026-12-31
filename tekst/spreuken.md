@@ -2,7 +2,7 @@
 
 ## 1
 
-[1] De gezegdes van Salomón, de zoon van Dauíd, die regeerde in Israël,
+[1] De gezegdes van Salomon, de zoon van David, die regeerde in Israël,
 [2] om wijsheid en tucht te kennen,
     woorden van verstand in te zien,
 [3] ingewikkelde woorden te ontvangen,

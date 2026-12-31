@@ -108,7 +108,7 @@ Possible translations: pursue · chase · follow after
   And Asa and his people <u>pursued</u> them to Gedor; and the Ethiopians fell, so that they could not recover themselves; for they were crushed before the Lord, and before his host; and they took many spoils.
 - **2 Esdr 19:11** καὶ τὴν θάλασσαν ἔρρηξας ἐνώπιον αὐτῶν καὶ παρήλθοσαν ἐν μέσῳ τῆς θαλάσσης ἐν ξηρασίᾳ καὶ τοὺς **καταδιώξαντας** αὐτοὺς ἔρριψας εἰς βυθὸν ὡσεὶ λίθον ἐν ὕδατι σφοδρῷ
   And thou didst cleave the sea before them, and they passed through the midst of the sea on dry land; and thou didst cast into the deep them that were about to <u>pursue</u> them, as a stone in the mighty water.
-  NB: Bij Brenton Neëmías 9:11.
+  NB: Bij Brenton Nehemias 9:11.
   Note: Brenton: Neh 9:11.
 - **1 Makk 7:45** καὶ **κατεδίωκον** αὐτοὺς ὁδὸν ἡμέρας μιᾶς ἀπὸ Αδασα ἕως τοῦ ἐλθεῖν εἰς Γαζηρα καὶ ἐσάλπιζον ὀπίσω αὐτῶν ταῖς σάλπιγξιν τῶν σημασιῶν
   Then they <u>pursued after</u> them a day's journey, from Adasa unto Gazera, sounding an alarm after them with their trumpets.
@@ -147,7 +147,7 @@ Possible translations: persecute · hunt down · harass
   And now let not my blood fall to the ground before the Lord, for the king of Israel has come forth to seek thy life, as the night hawk <u>pursues</u> its prey in the mountains.
 - **Judit 16:2** ὅτι θεὸς συντρίβων πολέμους κύριος ὅτι εἰς παρεμβολὰς αὐτοῦ ἐν μέσῳ λαοῦ ἐξείλατό με ἐκ χειρὸς **καταδιωκόντων** με
   For God breaketh the battles: for among the camps in the midst of the people he hath delivered me out of the hands of them that <u>persecuted</u> me.
-  NB: Bij Brenton Ioudíth 16:3.
+  NB: Bij Brenton Judith 16:3.
   Note: Brenton: Jdt 16:3.
 - **Ps 7:6** **καταδιώξαι** ἄρα ὁ ἐχθρὸς τὴν ψυχήν μου καὶ καταλάβοι καὶ καταπατήσαι εἰς γῆν τὴν ζωήν μου καὶ τὴν δόξαν μου εἰς χοῦν κατασκηνώσαι διάψαλμα
   Let the enemy <u>persecute</u> my soul, and take it; and let him trample my life on the ground, and lay my glory in the dust. Pause.

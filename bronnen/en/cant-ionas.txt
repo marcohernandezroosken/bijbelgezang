@@ -1,8 +1,8 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Prayer of Ionás
+label:         Prayer of Jonas
 chapter:       
-heading:       Ionás 2:3–10
+heading:       Jonas 2:3–10
 toon:          I.3
 pointering:    palmer
 transpose:     G

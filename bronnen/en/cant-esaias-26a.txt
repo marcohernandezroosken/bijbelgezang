@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         Song of the strong city
 chapter:       
-heading:       Esaías 26:1–7
+heading:       Esaias 26:1–7
 toon:          V.2
 pointering:    palmer
 transpose:     G

@@ -1,6 +1,6 @@
-# controle: 4a685f7ffdadf571
+# controle: 199bb1ffceb4c7a1
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enóch
+boek: Enoch
 hoofdstuk: 102
 
 [1] En wanneer Hij over u de golfslag uitslingert van het vuur waarin ulieden verbranden, waarheen zullen ulieden vluchten en gered worden? En wanneer Hij Zijn stem tegen u verheft,

@@ -1,8 +1,8 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Prayer of Ieremías
+label:         Prayer of Jeremias
 chapter:       
-heading:       Ieremías 14:17–21
+heading:       Jeremias 14:17–21
 toon:          II.2
 pointering:    palmer
 transpose:     G

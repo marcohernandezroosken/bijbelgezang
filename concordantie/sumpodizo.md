@@ -18,8 +18,8 @@ Possible translations: bind · tie up · bind the feet together
   came to the place which God spoke of to him; and there Abraam built the altar, and laid the wood on it, and having <u>bound the feet</u> of Isaac his son <u>together</u>, he laid him on the altar upon the wood.
 - **Tob(S) 8:3** καὶ ἡ ὀσμὴ τοῦ ἰχθύος ἐκώλυσεν καὶ ἀπέδραμεν τὸ δαιμόνιον ἄνω εἰς τὰ μέρη Αἰγύπτου καὶ βαδίσας Ραφαηλ **συνεπόδισεν** αὐτὸν ἐκεῖ καὶ ἐπέδησεν παραχρῆμα
   —
-  NB: Brenton vertaalt de andere tekstvorm van Tobít (BA); daar geen Engelse tekst bij deze vorm.
-  Note: Brenton translates the other text form of Tobít (BA); no English text for this form.
+  NB: Brenton vertaalt de andere tekstvorm van Tobit (BA); daar geen Engelse tekst bij deze vorm.
+  Note: Brenton translates the other text form of Tobit (BA); no English text for this form.
 - **Zach 13:3** καὶ ἔσται ἐὰν προφητεύσῃ ἄνθρωπος ἔτι καὶ ἐρεῖ πρὸς αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτόν οὐ ζήσῃ ὅτι ψευδῆ ἐλάλησας ἐπ᾿ ὀνόματι κυρίου καὶ **συμποδιοῦσιν** αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτὸν ἐν τῷ προφητεύειν αὐτόν
   And it shall come to pass, if a man will yet prophesy, that his father and his mother which gave birth to him shall say to him, Thou shalt not live; for thou hast spoken lies in the name of the Lord: and his father and his mother who gave him birth shall <u>bind</u> him as he is prophesying.
 - **Dan(OG) 3:20** καὶ ἄνδρας ἰσχυροτάτους τῶν ἐν τῇ δυνάμει ἐπέταξε **συμποδίσαντας** τὸν Σεδραχ Μισαχ Αβδεναγω ἐμβαλεῖν εἰς τὴν κάμινον τοῦ πυρὸς τὴν καιομένην

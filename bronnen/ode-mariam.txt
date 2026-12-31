@@ -1,9 +1,9 @@
-# controle: 6853dd4d9eca0a87
+# controle: 90e00cfbe711929b
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
-label:         Ode van Mariám
+label:         Ode van Maria
 chapter:       
-psalmtitle:    En Mariám zei:
-heading:       Lóukas 1:46–55
+psalmtitle:    En Maria zei:
+heading:       Lukas 1:46–55
 toon:          VIII.1
 plechtig:      ja
 psalmgewijs:   standaard
@@ -34,7 +34,7 @@ transpose:     G
    om Zijn genade |te |ge|den|ken.
 
 55. Zo/als Hij gesproken heeft |tot |on|ze |va|ders:
-   tot Abraä́m, en zijn zaad tot |in |eeu|wig|heid.”
+   tot Abraham, en zijn zaad |tot |in |eeu|wig=heid.”
 
 Op. 5:13 Aan Hem die op de |troon |zit |en |aan |het =Lam
    zij de |ze|gen |en |de =eer

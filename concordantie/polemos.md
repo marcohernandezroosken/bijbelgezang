@@ -42,8 +42,8 @@ EN: Also related, but rare (no page of their own):
 - πολεμοτροφέω · werkwoord · de oorlog gaande houden · deutero 3 (2 Makk 10:14, 2 Makk 10:15, 2 Makk 14:6)
   EN: πολεμοτροφέω · verb · keep up the war · deutero 3 (2 Macc 10:14, 2 Macc 10:15, 2 Macc 14:6)
 
-Woord uit [Iákobos 4:1–2](jakobos-4-1-2.md).
-EN: Word from [Iákobos 4:1–2](jakobos-4-1-2.md).
+Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
+EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
 ## A. Oorlog of veldslag tussen volken en legers
 EN: War or battle between peoples and armies
@@ -850,7 +850,7 @@ Possible translations: war · battle · conflict
 - **Jes 42:25** καὶ ἐπήγαγεν ἐπ᾿ αὐτοὺς ὀργὴν θυμοῦ αὐτοῦ καὶ κατίσχυσεν αὐτοὺς **πόλεμος** καὶ οἱ συμφλέγοντες αὐτοὺς κύκλῳ καὶ οὐκ ἔγνωσαν ἕκαστος αὐτῶν οὐδὲ ἔθεντο ἐπὶ ψυχήν
   So he brought upon them the fury of his wrath; and the <u>war</u>, and those that burnt round about them, prevailed against them; yet no one of them knew it, neither did they lay it to heart.
 - **1 Henoch 10:9** καὶ τῷ Γαβριὴλ εἶπεν ὁ κύριος· Πορεύου ἐπὶ τοὺς μαζηρέους, ἐπὶ τοὺς κιβδήλους καὶ τοὺς υἱοὺς τῆς πορνείας, καὶ ἀπόλεσον τοὺς υἱοὺς τῶν ἐγρηγόρων ἀπὸ τῶν ἀνθρώπων· πέμψον αὐτοὺς ἐν **πολέμῳ** ἀπωλείας. μακρότης γὰρ ἡμερῶν οὐκ ἔστιν αὐτῶν
-  And to Gabriél the Lord said, “Go against the Mazereans, against the spurious ones and the sons of sexual immorality. Destroy the sons of the Watchers from among the people. Send them into a <u>war</u> of destruction, for length of days is not theirs.
+  And to Gabriël the Lord said, “Go against the Mazereans, against the spurious ones and the sons of sexual immorality. Destroy the sons of the Watchers from among the people. Send them into a <u>war</u> of destruction, for length of days is not theirs.
 
 ## D. Overdrachtelijk: strijd tussen mensen onderling of in de mens zelf
 EN: Figurative: conflict between people or within a person
