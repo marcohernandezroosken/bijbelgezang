@@ -2,7 +2,7 @@
 Prayer (1662), met elke dag een ochtend en een avond.
 
   - vier leesreeksen naast elkaar ('boekenleggers'), in tijdsvolgorde (ROOSTERS[LIVE], Marco 30 dec.), hele hoofdstukken, verdeeld op Griekse woorden:
-      ochtend OT = de geschiedenis, Genesis t/m Makkabeeën    avond OT = Enoch, Job, wijsheid en profeten
+      ochtend OT = de geschiedenis, Genesis t/m Makkabeeën    avond OT = Job, wijsheid, profeten, Sirach en Enoch
       ochtend NT = de brieven                                 avond NT = evangeliën en Handelingen (EVANGELIE)
     Oude Testament (Septuaginta, orthodoxe canon zonder 4 Makkabeeën, met de Griekse delen van Enoch; zonder de psalmen, Hooglied,
     Klaagliederen en het Gebed van Manasses, die worden gezongen) één keer per jaar, Nieuwe Testament drie keer, Openbaring één keer als slot van het jaar;
@@ -54,12 +54,13 @@ ROOSTERS = {
         ["enoch", *_WET, "job", "jozua", "richteren", "ruth", "1-samuel", "2-samuel", ("1-koningen", 1, 11), *_SALOMO, ("1-koningen", 12, 99), "2-koningen"],
         ["1-kronieken", "2-kronieken", "obadja", "joel", "jona", "amos", "hosea", "micha", "tobit", *_PROFETEN,
          "1-esdras", "2-esdras", "haggai", "zacharia", "esther", "judit", "maleachi", "3-makkabeeen", "sirach", "1-makkabeeen", "2-makkabeeen"]),
-    # Marco 22:26: ochtend = geschiedenis, avond = profeten en wijsheid, elk chronologisch; 22:42: de Aanvullingen 's ochtends, na 4 Koninkrijken
+    # Marco 22:26: ochtend = geschiedenis, avond = profeten en wijsheid, elk chronologisch; 22:42: de Aanvullingen 's ochtends, na 4 Koninkrijken;
+    # 31 dec.: Enoch achteraan, omdat Marco de AI-transcriptie en -vertaling nog niet vertrouwt
     "rooster-geschiedenis-profeten": (
         [*_WET, "jozua", "richteren", "ruth", "1-samuel", "2-samuel", "1-koningen", "2-koningen", "1-kronieken", "2-kronieken", "tobit", "1-esdras", "2-esdras", "esther", "judit",
          "3-makkabeeen", "1-makkabeeen", "2-makkabeeen"],
-        ["enoch", "job", *_SALOMO,
-         "obadja", "joel", "jona", "amos", "hosea", "micha", *_PROFETEN, "haggai", "zacharia", "maleachi", "sirach"])
+        ["job", *_SALOMO,
+         "obadja", "joel", "jona", "amos", "hosea", "micha", *_PROFETEN, "haggai", "zacharia", "maleachi", "sirach", "enoch"])
 }
 
 # psalm van de week (Marco 25-26 dec.): de psalmen met eigen vertaling, elke maandag de volgende. Tot en met de datum in EERST is het die psalm,
