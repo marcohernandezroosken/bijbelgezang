@@ -1,8 +1,8 @@
-# controle: 61dc0f57206abc7a
+# controle: df034d33669acab1
 # GEGENEREERD uit tekst/psalmen/psalm097.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm097.md, niet dit bestand
 label:         Psalm
 chapter:       97 (98)
-psalmtitle:    Een psalm van David.
+psalmtitle:    Een psalm van Dauid.
 heading:       Zing een nieuw lied voor de Heer
 toon:          VI
 alternatief:   I.4
@@ -17,7 +17,7 @@ transpose:     G
 2. De Heer heeft Zijn redding bekend ge|maakt;
    tegenover de natiën heeft Hij Zijn rechtvaardigheid ge|o|pen|baard.
 
-3. Hij heeft Zijn genade aan Jakob gedacht en Zijn waarheid aan het huis van |Is|ra=ël;
+3. Hij heeft Zijn genade aan Iakob gedacht en Zijn waarheid aan het huis van |Is|ra=ël;
    alle einden van het land hebben de redding van |on|ze |God |ge=zien.
 
 4. Jubel voor God, heel het |land;

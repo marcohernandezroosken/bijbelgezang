@@ -1,9 +1,9 @@
-# controle: f5e17cb9f38e150a
+# controle: e698f3c6b51f641c
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
-label:         Ode van Symeon
+label:         Ode van Sumeon
 chapter:       
 psalmtitle:    
-heading:       Lukas 2:29–32
+heading:       Loukas 2:29–32
 toon:          III.1
 pointering:    palmer
 transpose:     G

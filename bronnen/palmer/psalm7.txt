@@ -1,8 +1,8 @@
-# controle: 272d79609c22f7b1
+# controle: 27381139394c2f08
 # GEGENEREERD uit tekst/psalmen/psalm007.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm007.md, niet dit bestand
 label:         Psalm
 chapter:       7
-psalmtitle:    Een psalm van David, die hij zong tot de Heer vanwege de woorden van Chusi, de zoon van Jemeni.
+psalmtitle:    Een psalm van Dauid, die hij zong tot de Heer vanwege de woorden van Chousi, de zoon van Iemeni.
 heading:       O Heer, Mijn God, op U heb Ik gehoopt
 toon:          I.3
 alternatief:   I.1

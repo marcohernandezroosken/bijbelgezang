@@ -2,7 +2,7 @@
 # niet met de hand bewerken
 label:         The Mystery of Godliness
 chapter:       
-heading:       1 Timothy 3:16; 2 Timothy 2:11–13
+heading:       1 Timotheos 3:16; 2 Timotheos 2:11–13
 toon:          III.5
 pointering:    palmer
 transpose:     G

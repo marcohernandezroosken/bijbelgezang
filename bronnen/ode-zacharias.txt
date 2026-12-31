@@ -1,9 +1,9 @@
-# controle: bc3301129517ca4e
+# controle: ab5e77f72b2d2cc5
 # GEGENEREERD uit tekst/lucas.md door tools/latex2bron.py; bewerk tekst/lucas.md, niet dit bestand
 label:         Ode van Zacharias
 chapter:       
 psalmtitle:    En Zacharias, zijn vader, werd vervuld met de Heilige Geest en profeteerde, zeggende:
-heading:       Lukas 1:68–79
+heading:       Loukas 1:68–79
 toon:          II.1-nl
 plechtig:      ja
 psalmgewijs:   standaard
@@ -14,7 +14,7 @@ transpose:     G
    en loskoping teweeggebracht voor |Zijn |volk,
 
 69. en Hij heeft een hoorn van red|ding |op|ge|he|ven
-   in het huis van David, |Zijn |knecht,
+   in het huis van Dau|id, |Zijn |knecht,
 
 70. zo/als Hij gesproken heeft tot Zijn hei|li|ge |pro|fe|ten,
    die er vanaf de eeuwigheid |ge|weest |zijn:
@@ -26,7 +26,7 @@ transpose:     G
    en om Zijn heilig testament te |ge|den|ken;
 
 73. de eed |die |Hij |ge|zwo|ren =heeft
-   aan Abraham, on|ze |va|der;
+   aan Abraäm, |on|ze |va=der;
    om ons te geven dat wij, †
 
 74. verlost zijnde uit de hand |van |on|ze |vij|an=den,

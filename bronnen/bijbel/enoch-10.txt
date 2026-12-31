@@ -1,4 +1,4 @@
-# controle: a7499449257f205c
+# controle: 043fe8f4db8b775a
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
 boek: Enoch
 hoofdstuk: 10
@@ -6,7 +6,7 @@ hoofdstuk: 10
 [1] Toen sprak de Allerhoogste hierover, de grote Heilige. Hij sprak en zei, en Hij zond Istraël naar de zoon van Lemech:
 [2] “Zeg hem in Mijn naam: ‘Verberg u’, en maak hem het komende einde bekend. Want heel het land gaat te gronde en er staat een vloed over heel het land te gebeuren; die zal alles wat erop is verdelgen.
 [3] Leer hem hoe hij kan ontkomen. Zijn zaad zal blijven in alle generaties van de eeuw.”
-[4] Tegen Rafaël zei Hij: “Bind Azaël aan voeten en handen en werp hem in de duisternis. Open de wildernis die in Daduël is en werp hem daarin.
+[4] Tegen Rafaël zei Hij: “Bind Azaël aan voeten en handen en werp hem in de duisternis. Open de wildernis die in Dadouël is en werp hem daarin.
 [5] Leg ruwe en scherpe stenen onder hem en bedek hem met de duisternis. Laat hem daar wonen tot in de eeuwen. Sluit zijn ogen af, zodat hij geen licht ziet.
 [6] Op de dag van het grote oordeel zal hij naar het brandende vuur worden weggevoerd.
 [7] Het land dat de boodschappers hebben verwoest zal worden genezen. Maak de genezing van het land bekend, zodat zij de wond genezen, zodat niet alle zonen van de mensen omkomen door heel het geheim dat de Wachters hebben opgedragen en aan hun zonen hebben geleerd.

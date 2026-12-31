@@ -1,6 +1,6 @@
-# controle: 70d5065c429777d5
+# controle: 413e35f1d9f31ae9
 # GEGENEREERD uit tekst/1-korintiers.md door tools/latex2bron.py; bewerk tekst/1-korintiers.md, niet dit bestand
-boek: 1 Korinthiërs
+boek: 1 Korintiërs
 hoofdstuk: 11
 bron: De Liturgie (Heilig Avondmaal)
 
