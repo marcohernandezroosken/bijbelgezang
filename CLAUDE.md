@@ -396,12 +396,11 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   lezer.js haalt de hoofdstukken uit de hoofdstukpagina's (`laadPlan`). **De gezangen staan er met noten en "Zing mee" in** (Marco 29 dec., 14:48):
   `tools/zingmee.py` maakt docs/lezer/zing.css, zing.js en zing-en.js uit SING_CSS/SING_JS/INSTR_JS in psalmpoint.py (één bron; de bouw stopt als een
   vervangen stukje daar verandert) en haalt de tekst uit de meezing-pagina zelf (bij Psalm 118 alleen de verzen van die dag). Elk gezang een eigen
-  kader `.zing`; één speelt tegelijk, Autoplay gaat door naar het volgende gezang op de pagina, instellingen gelden voor alle. Geen notenbalk bovenaan.
+  kader `.zing`; één speelt tegelijk, Autoplay gaat door naar het volgende gezang op de pagina, instellingen gelden voor alle. Boven elk gezang staan zijn toon en de notenbalk met de toonformule (Marco 31 dec.; `balk` in tools/zingmee.py voert het OSMD-script van de meezing-pagina uit, ook bij een andere pointing).
   **Doxologie** op de leespagina's (Marco 29 dec., 15:01) alleen na het laatste gezang van het psalmendeel en na de NT-ode (vierde waarde in `data-zang`); de
-  losse psalm- en odepagina's houden hem. **Parallel** (Marco 29 dec.): de taalbalk staat bovenaan de leespagina en geldt ook voor de gezangen: `zangPar` in lezer.js zet
-  onder elk gezongen vers de parallelle tekst (`.zpar`) uit de hoofdstukpagina, met docs/lezer/zang-plaatsen.json (bijbelplaats per element, `bijbelplaatsen` in
-  tools/zangtekst.py). Lettertype van de gezangen hier hoogstens 17px (Marco 29 dec.: kleiner op laptop), op de meezing-pagina's ongewijzigd.
-  Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen en gezangen:
+  losse psalm- en odepagina's houden hem. **Parallel** geldt alleen voor de gelezen tekst, niet voor de gezangen (Marco 31 dec.; vervangt 29 dec.):
+  de taalbalk staat vlak boven de lezingen. Lettertype van de gezangen hier hoogstens 17px (Marco 29 dec.: kleiner op laptop), op de meezing-pagina's ongewijzigd.
+  Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen (niet van de gezangen, Marco 31 dec.):
   kale tekst zonder versnummers (gezangen via `tools/zangtekst.py`), alles in de pagina zelf, voor een voorleesapp zoals ElevenReader. `dag-<n>.html` stuurt door (vanaf 15 uur
   naar de avond). Zonder Nederlandse zangpagina (en bij de delen van psalm 118 na vers 24) staat er Engels, met label.
 - **Kaartje Vandaag** (`tools/vandaag.js` -> docs/lezer/vandaag.js, `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's

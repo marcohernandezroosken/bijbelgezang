@@ -96,7 +96,6 @@
     arts.forEach(function (art) {
       if (art.querySelector('.c.g:not([hidden]):not(.leeg)')) woorden(art, aan(CW), aan(PARSE));
     });
-    document.querySelectorAll('.zpar').forEach(function (z) { if (z.querySelector('.c.g:not([hidden]):not(.leeg)')) woorden(z, aan(CW), aan(PARSE)); });
   }
 
   // ---- parse (Marco 27 dec.): venstertje bij aanwijzen of aantikken; codes in tools/parse_bron.py ----
@@ -247,58 +246,12 @@
     i18n(document);
     var alle = function (sel, f) { return Array.prototype.map.call(document.querySelectorAll(sel), f); };
     voorkeur();
-    var plan = alle('.plandag[data-chs], #plan[data-chs]', laadPlan), zang = window.BG_ZANG ? alle('[data-zang]', function (sec) {      // gezangen met Zing mee: zing.js (tools/zingmee.py)
-      return BG_ZANG(sec).then(function () { zangen.push(sec); return zangPar(sec); });
-    }) : [];
+    var plan = alle('.plandag[data-chs], #plan[data-chs]', laadPlan), zang = window.BG_ZANG ? alle('[data-zang]', function (sec) { return BG_ZANG(sec); }) : [];      // gezangen met notenbalk en Zing mee: zing.js (tools/zingmee.py)
     if (!plan.length) { initTekst(); return; }
     Promise.all(plan).then(initTekst);
     Promise.all(plan.concat(zang)).then(function () {        // een #adres klopt pas als alle teksten er staan
       var doel = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
       if (doel) doel.scrollIntoView();
-    });
-  }
-
-  // ---- parallelle tekst onder de gezongen verzen op een leespagina (Marco 29 dec.): uit de hoofdstukpagina's, per bijbelplaats (data-b) ----
-  var zangen = [], hoofdstuk = {};
-  function haalHoofdstuk(p) {
-    var url = new URL('../' + p + '.html', location.href);
-    return hoofdstuk[p] = hoofdstuk[p] || fetch(url).then(function (r) { return r.text(); }).then(function (t) {
-      var a = new DOMParser().parseFromString(t, 'text/html').querySelector('article.par');
-      a.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); });
-      a.querySelectorAll('a[href]').forEach(function (e) { e.setAttribute('href', new URL(e.getAttribute('href'), url).href); });
-      return a;
-    });
-  }
-  function zangPar(sec) {
-    if (!S.par) { sec.querySelectorAll('.zpar').forEach(function (z) { z.hidden = true; }); return; }
-    if (!sec._par) {
-      var els = Array.prototype.slice.call(sec.querySelectorAll('[data-b]'));
-      els = els.filter(function (e, i) { return !els[i + 1] || els[i + 1].dataset.b !== e.dataset.b; });      // na het laatste stuk van een vers
-      sec._par = Promise.all(els.map(function (e) {
-        var m = /^(.*):(\d+)(?:-(\d+))?$/.exec(e.dataset.b);
-        return haalHoofdstuk(m[1]).then(function (a) {
-          var z = document.createElement('div');
-          z.className = 'par zpar'; z.dataset.page = m[1]; z.dataset.have = a.dataset.have; z.hidden = true;
-          for (var v = +m[2]; v <= +(m[3] || m[2]); v++) {
-            var vr = a.querySelector('.vr[data-v="' + v + '"]');
-            if (vr) z.appendChild(document.importNode(vr, true));
-          }
-          if (z.firstChild) e.after(z);
-        });
-      })).catch(function () { sec._par = null; });
-    }
-    return sec._par.then(function () {
-      if (!S.par) { zangPar(sec); return; }
-      var k = sec.querySelector('.zing'), L = k && k.lang === 'en' ? 'e' : 'n';
-      sec.querySelectorAll('.zpar').forEach(function (z) {
-        var hv = z.dataset.have.split(' '), w = [S.t2, S.t1, 'g', 'e', 'n'].filter(function (x) { return x !== L && hv.indexOf(x) >= 0; })[0], leeg = true;
-        z.querySelectorAll('.c').forEach(function (c) {
-          c.hidden = !c.classList.contains(w);
-          if (!c.hidden && !c.classList.contains('leeg')) leeg = false;
-        });
-        z.hidden = leeg;
-        if (!leeg && w === 'g') woorden(z, aan(CW), aan(PARSE));
-      });
     });
   }
 
@@ -381,7 +334,6 @@
     document.querySelectorAll('.nl-only').forEach(function (e) { e.hidden = !metN; });
     if (bij) sluit();
     grieks();
-    zangen.forEach(zangPar);
   }
 
   // ---- leesplan: het kaartje "Vandaag" staat nu in tools/vandaag.js ----

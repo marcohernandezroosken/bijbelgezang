@@ -4,7 +4,8 @@ psalmpoint.py), zodat er één bron blijft. De tekst met noten haalt zing.js op 
 
 Op een meezing-pagina staat één gezang; hier staan er meer. Daarom krijgt elk gezang een eigen kader (div.zing, `D`), werken de regels
 van de opmaak alleen daarbinnen, en gaat er één tegelijk: een ander gezang starten zet het vorige stil. Autoplay gaat door naar het
-volgende gezang op de pagina; tempo, toonhoogte, klank en 'toon noten' gelden voor alle gezangen tegelijk."""
+volgende gezang op de pagina. Boven elk gezang staan zijn toon en de notenbalk met de toonformule (Marco 31 dec. 2026), getekend met
+het script uit de meezing-pagina zelf; tempo, toonhoogte, klank en 'toon noten' gelden voor alle gezangen tegelijk."""
 import json
 import re
 
@@ -49,9 +50,15 @@ def _css(css):
     return "\n".join(uit)
 
 
+OSMD_LAAD = ("var s=document.createElement('script');s.src=python_options.osmd_src;"        # uit osmd_fragment in psalmpoint.py
+             "s.onload=function(){renderScore(window.opensheetmusicdisplay);};document.head.appendChild(s);")
+
+
 def css(pagina):
     """pagina: een gebouwde meezing-pagina, met de ingevulde maten."""
     s = open(pagina, encoding="utf-8").read()
+    if OSMD_LAAD not in s:
+        raise SystemExit("tools/zingmee.py: het script van de notenbalk (osmd_fragment) is veranderd")
     s = re.search(r"<style>(.*?)</style>", s, re.S).group(1).split(pp.THEMA_CSS)[0]
     s, n = re.subn(r"(\.ln,\.mel,\.rc\{padding-top:)[\d.]+em", r"\1var(--lp,1.5em)", s)      # de enige maat die per gezang verschilt
     if n != 1:
@@ -60,7 +67,11 @@ def css(pagina):
             "html:not([data-theme=dark]){--note:#49494b;--note-rgb:73,73,75}\n"
             ".zing{max-width:44em;margin:0 auto;text-align:left;line-height:normal;font-size:clamp(15px,1.5vw + 9.5px,17px)}\n"
             + _css(s) + "\n.zing.simpel .acc{font-weight:inherit}\n.zing .psalmtitle.intext{margin:.4em 0 .9em}\n"
-            ".zing .verse:last-child{margin-bottom:0}\n")
+            ".zing .verse:last-child{margin-bottom:0}\n"
+            ".zing .music{text-align:center;margin:.1em auto .4em;max-width:640px;min-height:60px}\n"
+            ".zing .music svg{display:inline-block;max-width:100%;height:auto}\n"
+            "html[data-theme=dark] .zing .music svg [fill=\"#49494b\"]{fill:var(--note)}\n"
+            "html[data-theme=dark] .zing .music svg [stroke=\"#49494b\"]{stroke:var(--note)}\n")
 
 
 def _speler():
@@ -95,10 +106,9 @@ def _speler():
 
 KADER = r"""
 // de gezangen op de leespagina: <section data-zang='["<meezing-pagina>", van, tot, doxologie]'> -> tekst met noten en speler
-// (doxologie 0 = zonder; elk opschrift, elke rubriek en elk vers krijgt in data-b zijn bijbelplaats, voor de parallelle tekst van lezer.js)
+// (doxologie 0 = zonder)
 (function(){
- var NAAR_NL=@@, HIER=document.currentScript.src, DOCS=new URL('../',HIER).href;
- var plaatsen=fetch(new URL('zang-plaatsen.json',HIER).href).then(function(r){ return r.json(); }).catch(function(){ return {}; });
+ var NAAR_NL=@@;
  window.__bgPop=true;                                         // geen herladen bij een sprong naar een #adres
  var alle=[];                                                 // {D: kader, s: speler}, in de volgorde van de pagina
  function volg(ik){ return { start:function(){ alle.forEach(function(x){ if(x!==ik && x.s) x.s.stop(); }); },
@@ -117,8 +127,18 @@ KADER = r"""
    try{ w=localStorage.getItem('bg_pointering'); }catch(e){}
    if(pm && palmer!==false && w && w!==pm.content) return haal(new URL(pm.dataset.ander,url).href,false);
    return [d,t,url]; }); }
+ // de notenbalk: het script van de meezing-pagina, met een eigen id per gezang en OSMD maar één keer geladen
+ var osmd=null, nr_=0;
+ window.BG_OSMD=function(src,f){ osmd=osmd || new Promise(function(ok,mis){ var s=document.createElement('script'); s.src=src;
+   s.onload=function(){ ok(window.opensheetmusicdisplay); }; s.onerror=mis; document.head.appendChild(s); });
+   osmd.then(f).catch(function(e){ console.warn('notenbalk niet geladen',e); }); };
+ function balk(k,code,url){ var el=k.querySelector('.music > div'); if(!el || !code) return;
+  var id='toonbalk-'+(++nr_), P=JSON.parse(/"osmd_src": ("[^"]*")/.exec(code)[1]); el.id=id;
+  return new Promise(function(ok){ var mo=new MutationObserver(function(){ if(el.querySelector('svg')){ mo.disconnect(); ok(); } });
+   mo.observe(el,{childList:true,subtree:true}); setTimeout(ok,4000);       // de pagina wacht hierop vóór een sprong naar een #adres
+   new Function(code.split('tone-staff').join(id).split(LAAD).join('BG_OSMD('+JSON.stringify(new URL(P,url).href)+',renderScore);'))(); }); }
  window.BG_ZANG=function(sec){ var a=JSON.parse(sec.dataset.zang), ik={}, adres=new URL(a[0],location.href).href; alle.push(ik);
-  return Promise.all([haal(adres),plaatsen]).then(function(rp){ var r=rp[0], b=rp[1][adres.slice(DOCS.length)]||[];
+  return haal(adres).then(function(r){
    var d=r[0], t=r[1], m=/var seq=(\[\[.*?\]\]), baseM=(\d+), OPN=(null|\{.*?\});/.exec(t), main=d.querySelector('main');
    var seq=JSON.parse(m[1]), opn=JSON.parse(m[3]), k=document.createElement('div'); k.className='zing';
    var lp=/\.ln,\.mel,\.rc\{padding-top:([\d.]+em)/.exec(t); if(lp) k.style.setProperty('--lp',lp[1]);
@@ -130,10 +150,12 @@ KADER = r"""
    if(d.documentElement.lang==='en') NAAR_NL.forEach(function(x){ bar.innerHTML=bar.innerHTML.split(x[0]).join(x[1]); });   // Engelse pagina op de NL-site
    bar.querySelectorAll('[list]').forEach(function(e){ e.removeAttribute('list'); });
    bar.querySelectorAll('[id]').forEach(function(e){ e.dataset.z=e.id; e.removeAttribute('id'); });
+   var toon=main.querySelector('.tone'), mus=main.querySelector('.music'), code=mus && mus.nextElementSibling;
+   if(toon){ toon.className='tone'; if(NAAR_NL.length) toon.textContent=toon.textContent.replace(/^Tone /,'Toon '); k.appendChild(toon); }
+   if(mus) k.appendChild(mus);
    k.appendChild(bar);
    var clef=main.querySelector('.clef'), los=[], nr=0;        // verzen a[1]-a[2] (Psalm 118), met de letterkoppen erboven en de doxologie
    var delen=main.querySelectorAll('.psalmtitle,.rubric,.perikoop,.verse');
-   if(b.length===delen.length) delen.forEach(function(e,i){ if(b[i]) e.dataset.b=b[i]; });
    var dox=a[3]===0 && delen[delen.length-1]; if(dox && !(dox.classList.contains('glo') && /5:13$/.test(dox.querySelector('.vnum').textContent.trim()))) dox=null;
    delen.forEach(function(e){ if(e===dox) return;
     if(!a[1]){ k.appendChild(e); return; }
@@ -151,6 +173,7 @@ KADER = r"""
    var D={ getElementById:function(i){ return k.querySelector('[data-z="'+i+'"]'); }, body:k,
      querySelector:function(s){ return k.querySelector(s); }, querySelectorAll:function(s){ return k.querySelectorAll(s); } };
    ik.s=BG_SPEEL(D,seq,+m[2],opn,volg(ik)); lijn(k);
+   return balk(k,code && code.textContent,r[2]);
   }).catch(function(e){ console.warn('gezang niet geladen',a[0],e); }); };       // dan blijft de kop met de link staan
 })();
 """
@@ -164,4 +187,4 @@ def js(taal):
     else:                                    # de delen van Psalm 118 komen op de NL-site van de Engelse pagina: bediening terug naar het Nederlands
         terug = [[b, a] for a, b in pp.UI_EN if a[0] != '"' and not a.startswith("[")]
     return ("// gemaakt door tools/zingmee.py uit psalmpoint.py: niet bewerken\n" + speler
-            + KADER.replace("@@", json.dumps(terug, ensure_ascii=False)))
+            + KADER.replace("@@", json.dumps(terug, ensure_ascii=False)).replace("LAAD", json.dumps(OSMD_LAAD)))
