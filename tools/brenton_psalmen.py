@@ -49,6 +49,8 @@ ALTERNATIEF = {113: "VIII.1"}
 # vier halfregels, geen deling vlak vóór 'O Sion').
 INDELING = {
     (57, "1"): "Destroy not: by David, / for a memorial.",      # anders geen reciteernoot na de intonatie (Marco 27 dec.)
+    (64, "2"): "Praise becomes thee, / O God, in Sion; † and to thee shall the vow be performed.",   # één melodie, drie regels (Marco 31 dec.)
+    (64, "3"): "Hear my prayer; / to thee all flesh shall come.",
     (145, "4"): "His breath shall go forth, † and he shall return to his earth; / in that day all his thoughts shall perish.",
     (145, "8"): "the Lord gives wisdom to the blind: / The Lord sets up the broken down: / "
                 "the Lord loves the righteous: / the Lord preserves the strangers;",
