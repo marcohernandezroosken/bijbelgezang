@@ -120,3 +120,7 @@ html:not([data-theme=dark]){--note:#49494b;--note-rgb:73,73,75}
 .zing.simpel .acc{font-weight:inherit}
 .zing .psalmtitle.intext{margin:.4em 0 .9em}
 .zing .verse:last-child{margin-bottom:0}
+.zing .music{text-align:center;margin:.1em auto .4em;max-width:640px;min-height:60px}
+.zing .music svg{display:inline-block;max-width:100%;height:auto}
+html[data-theme=dark] .zing .music svg [fill="#49494b"]{fill:var(--note)}
+html[data-theme=dark] .zing .music svg [stroke="#49494b"]{stroke:var(--note)}

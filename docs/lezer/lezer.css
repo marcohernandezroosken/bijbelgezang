@@ -192,9 +192,6 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .par.two .vn{position:absolute;left:0;top:.45em;font-size:.62em}
 .par.two .pb{height:.6em}
 .par .c[hidden]{display:none!important}
-/* de parallelle tekst onder een gezongen vers (Marco 29 dec.) */
-.zpar{font-size:.98em;line-height:1.55;color:var(--mute);margin:.1em 0 1.1em;padding-left:.9em;border-left:2px solid var(--line)}
-.zpar[hidden]{display:none}.zpar .vn{font-size:.62em;margin-right:.4em}.zpar .vr:only-child .vn{display:none}.zpar .c{display:inline}
 .par .fn{color:var(--accent);cursor:pointer;font-size:.7em;padding:0 .15em}
 .par .fnt{font-size:.85em;color:var(--mute);font-style:italic}
 /* vertaalnoot (Marco 27 dec.): rustig grijs rondje achter het vers, opent de verdediging van een vertaalkeuze */
@@ -213,6 +210,7 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .lzpar{display:inline-flex;align-items:center;gap:.3em;color:var(--accent);cursor:pointer;user-select:none}
 .lzpar input{accent-color:var(--accent)}
 #lzT2[hidden]{display:none}
+.plz+.lzbar{margin-top:2.6em}              /* leespagina's: de taalbalk staat tussen de gezangen en de lezingen */
 @media (max-width:700px){
  .par{font-size:.95em;line-height:1.55}
  .par.two .vr{column-gap:1em;padding-left:1.35em}

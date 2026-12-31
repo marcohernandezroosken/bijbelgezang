@@ -278,10 +278,9 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
  return { stop:function(){ if(playing) pause(); }, speel:function(){ playFrom(0); }, voorkeuren:voorkeuren, bezig:function(){ return playing; } };
 };
 // de gezangen op de leespagina: <section data-zang='["<meezing-pagina>", van, tot, doxologie]'> -> tekst met noten en speler
-// (doxologie 0 = zonder; elk opschrift, elke rubriek en elk vers krijgt in data-b zijn bijbelplaats, voor de parallelle tekst van lezer.js)
+// (doxologie 0 = zonder)
 (function(){
- var NAAR_NL=[], HIER=document.currentScript.src, DOCS=new URL('../',HIER).href;
- var plaatsen=fetch(new URL('zang-plaatsen.json',HIER).href).then(function(r){ return r.json(); }).catch(function(){ return {}; });
+ var NAAR_NL=[];
  window.__bgPop=true;                                         // geen herladen bij een sprong naar een #adres
  var alle=[];                                                 // {D: kader, s: speler}, in de volgorde van de pagina
  function volg(ik){ return { start:function(){ alle.forEach(function(x){ if(x!==ik && x.s) x.s.stop(); }); },
@@ -300,8 +299,18 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
    try{ w=localStorage.getItem('bg_pointering'); }catch(e){}
    if(pm && palmer!==false && w && w!==pm.content) return haal(new URL(pm.dataset.ander,url).href,false);
    return [d,t,url]; }); }
+ // de notenbalk: het script van de meezing-pagina, met een eigen id per gezang en OSMD maar één keer geladen
+ var osmd=null, nr_=0;
+ window.BG_OSMD=function(src,f){ osmd=osmd || new Promise(function(ok,mis){ var s=document.createElement('script'); s.src=src;
+   s.onload=function(){ ok(window.opensheetmusicdisplay); }; s.onerror=mis; document.head.appendChild(s); });
+   osmd.then(f).catch(function(e){ console.warn('notenbalk niet geladen',e); }); };
+ function balk(k,code,url){ var el=k.querySelector('.music > div'); if(!el || !code) return;
+  var id='toonbalk-'+(++nr_), P=JSON.parse(/"osmd_src": ("[^"]*")/.exec(code)[1]); el.id=id;
+  return new Promise(function(ok){ var mo=new MutationObserver(function(){ if(el.querySelector('svg')){ mo.disconnect(); ok(); } });
+   mo.observe(el,{childList:true,subtree:true}); setTimeout(ok,4000);       // de pagina wacht hierop vóór een sprong naar een #adres
+   new Function(code.split('tone-staff').join(id).split("var s=document.createElement('script');s.src=python_options.osmd_src;s.onload=function(){renderScore(window.opensheetmusicdisplay);};document.head.appendChild(s);").join('BG_OSMD('+JSON.stringify(new URL(P,url).href)+',renderScore);'))(); }); }
  window.BG_ZANG=function(sec){ var a=JSON.parse(sec.dataset.zang), ik={}, adres=new URL(a[0],location.href).href; alle.push(ik);
-  return Promise.all([haal(adres),plaatsen]).then(function(rp){ var r=rp[0], b=rp[1][adres.slice(DOCS.length)]||[];
+  return haal(adres).then(function(r){
    var d=r[0], t=r[1], m=/var seq=(\[\[.*?\]\]), baseM=(\d+), OPN=(null|\{.*?\});/.exec(t), main=d.querySelector('main');
    var seq=JSON.parse(m[1]), opn=JSON.parse(m[3]), k=document.createElement('div'); k.className='zing';
    var lp=/\.ln,\.mel,\.rc\{padding-top:([\d.]+em)/.exec(t); if(lp) k.style.setProperty('--lp',lp[1]);
@@ -313,10 +322,12 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
    if(d.documentElement.lang==='en') NAAR_NL.forEach(function(x){ bar.innerHTML=bar.innerHTML.split(x[0]).join(x[1]); });   // Engelse pagina op de NL-site
    bar.querySelectorAll('[list]').forEach(function(e){ e.removeAttribute('list'); });
    bar.querySelectorAll('[id]').forEach(function(e){ e.dataset.z=e.id; e.removeAttribute('id'); });
+   var toon=main.querySelector('.tone'), mus=main.querySelector('.music'), code=mus && mus.nextElementSibling;
+   if(toon){ toon.className='tone'; if(NAAR_NL.length) toon.textContent=toon.textContent.replace(/^Tone /,'Toon '); k.appendChild(toon); }
+   if(mus) k.appendChild(mus);
    k.appendChild(bar);
    var clef=main.querySelector('.clef'), los=[], nr=0;        // verzen a[1]-a[2] (Psalm 118), met de letterkoppen erboven en de doxologie
    var delen=main.querySelectorAll('.psalmtitle,.rubric,.perikoop,.verse');
-   if(b.length===delen.length) delen.forEach(function(e,i){ if(b[i]) e.dataset.b=b[i]; });
    var dox=a[3]===0 && delen[delen.length-1]; if(dox && !(dox.classList.contains('glo') && /5:13$/.test(dox.querySelector('.vnum').textContent.trim()))) dox=null;
    delen.forEach(function(e){ if(e===dox) return;
     if(!a[1]){ k.appendChild(e); return; }
@@ -334,5 +345,6 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
    var D={ getElementById:function(i){ return k.querySelector('[data-z="'+i+'"]'); }, body:k,
      querySelector:function(s){ return k.querySelector(s); }, querySelectorAll:function(s){ return k.querySelectorAll(s); } };
    ik.s=BG_SPEEL(D,seq,+m[2],opn,volg(ik)); lijn(k);
+   return balk(k,code && code.textContent,r[2]);
   }).catch(function(e){ console.warn('gezang niet geladen',a[0],e); }); };       // dan blijft de kop met de link staan
 })();
