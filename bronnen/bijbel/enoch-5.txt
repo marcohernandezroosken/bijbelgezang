@@ -1,6 +1,6 @@
-# controle: 8ebbc4578e53327b
+# controle: d6c24eb9be4e5f97
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enoch
+boek: Enóch
 hoofdstuk: 5
 
 [1] Hoe de bladeren eraan groen zijn en de bomen bedekken, en al hun vrucht tot eer en glorie is. Denk na en leer al Zijn werken kennen, en begrijp dat een levende God ze zo heeft gemaakt en dat Hij leeft in alle eeuwen.

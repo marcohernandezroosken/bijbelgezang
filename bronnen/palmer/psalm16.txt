@@ -1,8 +1,8 @@
-# controle: 63fb264ae19a4ece
+# controle: 5271855f67bcea46
 # GEGENEREERD uit tekst/psalmen/psalm016.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm016.md, niet dit bestand
 label:         Psalm
 chapter:       16 (17)
-psalmtitle:    Een gebed van Dauid.
+psalmtitle:    Een gebed van Dauíd.
 heading:       Luister, o Heer, naar Mijn rechtvaardigheid
 toon:          VII.7
 alternatief:   III.5

@@ -1,8 +1,8 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Prayer of Ambakoum
+label:         Prayer of Ambakóum
 chapter:       
-heading:       Ambakoum 3:2–19
+heading:       Ambakóum 3:2–19
 toon:          IV.1
 pointering:    palmer
 transpose:     G

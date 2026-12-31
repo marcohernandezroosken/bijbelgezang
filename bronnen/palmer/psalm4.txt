@@ -1,8 +1,8 @@
-# controle: e2f77b03012e3673
+# controle: 2cbec8ca6c766500
 # GEGENEREERD uit tekst/psalmen/psalm004.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm004.md, niet dit bestand
 label:         Psalm
 chapter:       4
-psalmtitle:    Ten einde toe; een ode van Dauid onder de psalmen.
+psalmtitle:    Ten einde toe; een ode van Dauíd onder de psalmen.
 heading:       Toen Ik Hem aanriep
 toon:          VIII.1
 pointering:    palmer

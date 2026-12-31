@@ -1,8 +1,8 @@
-# controle: 0fdc614121134932
+# controle: ce522478a27524de
 # GEGENEREERD uit tekst/psalmen/psalm018.md door tools/latex2bron.py; bewerk tekst/psalmen/psalm018.md, niet dit bestand
 label:         Psalm
 chapter:       18 (19)
-psalmtitle:    Ten einde toe; een psalm van Dauid.
+psalmtitle:    Ten einde toe; een psalm van Dauíd.
 heading:       De hemelen vermelden de glorie van God
 toon:          III.5
 pointering:    palmer

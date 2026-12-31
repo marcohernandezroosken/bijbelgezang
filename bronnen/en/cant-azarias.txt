@@ -1,8 +1,8 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Prayer of Azarias
+label:         Prayer of Azarías
 chapter:       
-heading:       Daniël 3:26–45
+heading:       Daniél 3:26–45
 toon:          II.1
 pointering:    palmer
 transpose:     G

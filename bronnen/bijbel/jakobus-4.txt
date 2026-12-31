@@ -1,6 +1,6 @@
-# controle: f9aee2585e85b06d
+# controle: 29f719b77e6a2008
 # GEGENEREERD uit tekst/jakobus.md door tools/latex2bron.py; bewerk tekst/jakobus.md, niet dit bestand
-boek: Iakobos
+boek: Iákobos
 hoofdstuk: 4
 bron: jacobus.tex
 

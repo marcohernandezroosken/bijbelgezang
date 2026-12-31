@@ -1,6 +1,6 @@
 # GEGENEREERD door tools/brenton_psalmen.py uit tools/cantica.py en bronnen/engels/ (KJV / Brenton, publiek domein);
 # niet met de hand bewerken
-label:         Blessing of Dauid
+label:         Blessing of Dauíd
 chapter:       
 psalmtitle:    10 And king David blessed the Lord before the congregation, saying,
 heading:       1 Supplements 29:10–13

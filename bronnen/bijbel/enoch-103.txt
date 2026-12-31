@@ -1,6 +1,6 @@
-# controle: 3dfa4eaddbe30f1b
+# controle: 5e59aeeff1d4b32c
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enoch
+boek: Enóch
 hoofdstuk: 103
 
 [1] Ik zweer ulieden […]

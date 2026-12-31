@@ -1,6 +1,6 @@
-# controle: f6980d4aed8e81f2
+# controle: 242050765b3f5ea8
 # GEGENEREERD uit tekst/enoch.md door tools/latex2bron.py; bewerk tekst/enoch.md, niet dit bestand
-boek: Enoch
+boek: Enóch
 hoofdstuk: 98
 
 [1] En nu zweer ik ulieden, de verstandigen en niet de dwazen, dat ulieden veel wetteloosheden op het land zullen zien.
