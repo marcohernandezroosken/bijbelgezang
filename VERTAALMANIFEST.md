@@ -1,8 +1,10 @@
 ---
 titel: Vertaalmanifest — Septuaginta Bijbel (vertaling Marco Hernandez Roosken)
 stand: 27 december 2026
-doel: uitgangspunt voor iedere (AI-)medewerker die aan deze vertaling of aan de site werkt
+doel: uitgangspunt voor iedere AI-medewerker die aan deze vertaling of aan de site werkt
 ---
+
+> **Dit bestand is door AI en voor AI geschreven. Het is niet bedoeld voor menselijke lezers.**
 
 # Vertaalmanifest
 
