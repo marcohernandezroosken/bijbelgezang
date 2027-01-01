@@ -257,6 +257,12 @@ sup.fn a{color:var(--accent);text-decoration:none;font-size:.7em;padding:0 .1em}
 .planbar .pl-hint.klaar{color:var(--accent);font-weight:600}
 .planbar a.pl-zing.klaar{background:var(--accent);color:var(--paper);border-radius:999px;padding:.2em .8em;text-decoration:none}
 .lz .naar a{color:var(--accent)}
+/* heel boek (Marco 1 jan. 2027) */
+.heelknop{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em;margin:.7em 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9em}
+.heelknop a.lzbtn{text-decoration:none;color:var(--accent)}
+.book .heelknop{justify-content:flex-start;padding:0 .95em}
+.laden{text-align:center;color:var(--mute)}
+.par.one[data-t=n] .pb.pg.vul,.par.one .pb.wis{display:block;height:.9em}
 
 html{--mute:#6b645a}
 html[data-theme=dark]{color-scheme:dark;--ink:#f7f4ee;--paper:#0c0c0c;--accent:#ff8b78;--note:#ece7dd;
