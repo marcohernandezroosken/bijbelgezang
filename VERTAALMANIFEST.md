@@ -1,6 +1,6 @@
 ---
 titel: Vertaalmanifest — Septuaginta Bijbel (vertaling Marco Hernandez Roosken)
-stand: 27 december 2026
+stand: 1 januari 2027
 doel: uitgangspunt voor iedere AI-medewerker die aan deze vertaling of aan de site werkt
 ---
 
@@ -155,6 +155,7 @@ tenzij in § 5 anders staat.
 | πέρατα (τῆς γῆς) | einden (van het land) | niet *hoeken* | Ps 2:8; 94:4 |
 | γλῶσσα | tong | | Ps 5:10; 11:4; 13:3; 14:3; 15:9 |
 | γνωρίζω | bekendmaken | *leren* = διδάσκω | Ps 15:11; 24:4; 97:2 |
+| διάβολος | tegenstander (ὁ διάβολος = de tegenstander) | niet *duivel*, *diabolos* (Marco 1 jan. 2027) | |
 | δόξα | glorie (als titel: Glorie) | *eer* = τιμή | Ps 3:4; 7:6; 8:6; 16:15; Jak 2:1; Fil 2:11 |
 | τιμή | eer | | Ps 8:6; Op 5:13 |
 | δοῦλος / δούλη | slaaf / slavin | | Jak 1:1; Lk 1:48 |

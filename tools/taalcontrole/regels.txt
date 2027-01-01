@@ -24,6 +24,9 @@ mijd: \b(toegewijd|toewijding\w*|toewijden)\b => zich oefenen in / oefening | μ
 mijd: \b[Ss]preuk(en)?\b => gezegde(s) | παροιμία; het boek heet Gezegdes
 mijd: \b[Oo]den\b => odes
 
+# διάβολος (Marco 1 jan. 2027)
+mijd: \b([Dd]uivel\w*|[Dd]iabolos)\b => tegenstander | ὁ διάβολος = de tegenstander
+
 # μάχη = strijd (fysiek) of conflict (verbaal, persoonlijk); πόλεμος = oorlog (campagne) of strijd (een enkel gewapend conflict)
 # (Marco 27 dec. 2026). Hangt van de context af, daarom geen automatische controle; zie VERTAALMANIFEST.md § 4.
 
