@@ -380,6 +380,12 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   (`## 4:3 | woorden`, notatie in tekst/LEESMIJ.md) -> `vertaalnoten()` in lezer.py: grijs rondje (`.vnb`) achter het vers dat de noot (`.vnt`)
   opent; niet in de PDF of de eenvoudige dagweergave. Tekst van Marco zelf: alleen spelling en grammatica verbeteren.
 
+- **Heel boek** (Marco 1 jan. 2027): knop "Heel het boek lezen" bij elk boek op de index en op elke hoofdstukpagina -> `<slug>-heel.html` (EN `-whole`),
+  alle hoofdstukken onder elkaar (lezer.js haalt ze op met `laadPlan`, `data-map=""`). Knop "Eenvoudige weergave" -> `<slug>-heel-eenvoudig.html`
+  (EN `-whole-simple`), met `-gr` het Grieks eronder: kale tekst in de pagina zelf (`hele_boeken` en `kaal_maker` in lezer.py). Op de Nederlandse site staat
+  wat nog niet vertaald is er in het Engels, ook losse verzen in een deels vertaald hoofdstuk (`vul` in lezer.py en lezer.js), zodat er niets wegvalt.
+  Boeken met één hoofdstuk hebben alleen de eenvoudige weergave.
+
 ## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026; ochtend en avond in BCP-tempo sinds 29 dec. 2026)
 - `tools/jaarplan.py` = het plan (besluit Marco 29 dec., tempo van het BCP 1662; vervangt de indeling Psalm van de week, Zingen, Lezen van
   26 dec.). `plan()` geeft per dag `[ochtend, avond]`. **Volgorde van een dagdeel** (Marco 29 dec., 14:48): psalmen of OT-odes, OT-lezing,

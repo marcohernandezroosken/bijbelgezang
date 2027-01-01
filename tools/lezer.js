@@ -216,12 +216,14 @@
 
   // leespagina van het leesplan (Marco 19 dec.; ochtend en avond 29 dec.): de hoofdstukken uit de hoofdstukpagina's halen
   function laadPlan(box) {
-    var chs = JSON.parse(box.dataset.chs);
+    var chs = JSON.parse(box.dataset.chs), map = box.dataset.map === undefined ? '../' : box.dataset.map;      // heel boek: dezelfde map
     return Promise.all(chs.map(function (c) {
-      var url = '../' + c[0] + '.html';
-      return fetch(url).then(function (r) { return r.text(); }).then(function (t) { return [c, url, t]; })
+      var url = map + c[0] + '.html';
+      return fetch(url).then(function (r) { if (!r.ok) throw r.status; return r.text(); }).then(function (t) { return [c, url, t]; })
         .catch(function () { return [c, url, '']; });
     })).then(function (lijst) {
+      var wacht = box.querySelector('.laden');
+      if (wacht) wacht.remove();
       lijst.forEach(function (x) {
         var c = x[0], url = new URL(x[1], location.href);
         var doc = new DOMParser().parseFromString(x[2], 'text/html'), a = doc.querySelector('article.par');
@@ -236,7 +238,7 @@
             if (!/^(#|[a-z]+:|\/)/.test(h)) e.setAttribute('href', new URL(h, url).href);
           });
           sec.appendChild(document.importNode(a, true));
-        }
+        } else sec.insertAdjacentHTML('beforeend', '<p class="laden">' + esc(pt('mis')) + '</p>');
         box.appendChild(sec);
       });
     });
@@ -328,6 +330,7 @@
           c.hidden = i < 0; c.style.order = i < 0 ? '' : i + 1; c.classList.toggle('tweede', i === 1);
         });
       });
+      if (art.closest('.heel')) vul(art, cols.length === 1 && a === 'n');
       var sec = art.closest('.pldeel'), en = sec && sec.querySelector('.pl-en');
       if (en) en.hidden = !(lang() === 'nl' && S.t1 === 'n' && a === 'e');
     });
@@ -336,8 +339,27 @@
     grieks();
   }
 
+  // heel boek: in een deels vertaald hoofdstuk de verzen zonder Nederlands in het Engels, zodat er niets wegvalt
+  function vul(art, doen) {
+    art.querySelectorAll('.pb.wis').forEach(function (x) { x.remove(); });
+    art.querySelectorAll('.pb.vul').forEach(function (x) { x.classList.remove('vul'); });
+    if (!doen) return;
+    var vorig = null;
+    art.querySelectorAll('.vr').forEach(function (vr) {
+      var n = vr.querySelector('.c.n'), e = vr.querySelector('.c.e'), eng = n.classList.contains('leeg');
+      if (eng && e.classList.contains('leeg')) return;
+      if (eng) { n.hidden = true; e.hidden = false; }
+      var pb = vr.previousElementSibling;
+      if (vorig !== null && vorig !== eng) {
+        if (!pb || !pb.matches('.pb.pn')) { var w = document.createElement('span'); w.className = 'pb wis'; vr.before(w); }
+      } else if (eng && pb && pb.matches('.pb.pg')) pb.classList.add('vul');
+      vorig = eng;
+    });
+  }
+
   // ---- leesplan: het kaartje "Vandaag" staat nu in tools/vandaag.js ----
-  var PT = { nl: { en: 'Engels' }, en: { en: 'English' } };
+  var PT = { nl: { en: 'Engels', mis: 'Dit hoofdstuk kon niet worden geladen. Herlaad de pagina om het opnieuw te proberen.' },
+    en: { en: 'English', mis: 'This chapter could not be loaded. Reload the page to try again.' } };
   function pt(k) { return (PT[lang()] || PT.nl)[k]; }
 
   init();
