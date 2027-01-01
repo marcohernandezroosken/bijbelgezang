@@ -10,9 +10,6 @@ voorkomens: LXX 2 · deutero 5 · NT 1
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: στρατός (leger). στρατεύομαι is dus letterlijk “als leger of soldaat optrekken”. Het is niet verwant aan πόλεμος (oorlog); het naamwoord bij dit werkwoord is στρατεία (veldtocht, krijgsdienst).
-EN: Base word: στρατός (army). So στρατεύομαι is literally “to march out as an army or soldier”. It is not related to πόλεμος (war); the noun that goes with this verb is στρατεία (campaign, military service).
-
 - [στρατεύω](strateuo.md) · werkwoord · te velde trekken, als soldaat dienen · LXX 3 · deutero 4 · NT 7 · alleen Brenton 1
   EN: [στρατεύω](strateuo.md) · verb · go on campaign, serve as a soldier · LXX 3 · deutero 4 · NT 7 · Brenton only 1
 - [στρατεία](strateia.md) · zelfstandig naamwoord · veldtocht, krijgsdienst · deutero 1 · NT 2 · alleen Brenton 1
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: στρατεύω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: στρατεύω.
 
-## A. Legerkamp, en vandaar: het leger zelf
-EN: Army camp, and so: the army itself
-
-Mogelijke vertalingen: leger · legerkamp · legermacht
-Possible translations: army · camp · host
+## Vindplaatsen
+EN: Occurrences
 
 - **2 Makk 8:12** τῷ δὲ Ιουδα προσέπεσεν περὶ τῆς τοῦ Νικάνορος ἐφόδου καὶ μεταδόντος τοῖς σὺν αὐτῷ τὴν παρουσίαν τοῦ **στρατοπέδου**
   Now when word was brought unto Judas of Nicanor's coming, and he had imparted unto those that were with him that the <u>army</u> was at hand,

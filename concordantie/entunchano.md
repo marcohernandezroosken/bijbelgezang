@@ -10,9 +10,6 @@ voorkomens: deutero 12 · NT 5 · Henoch 9
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: τυγχάνω (treffen, raken); ἐπιτυγχάνω is letterlijk “het doel treffen”.
-EN: Base word: τυγχάνω (hit, meet with); ἐπιτυγχάνω is literally “to hit the mark”.
-
 - [ἐπιτυγχάνω](epitunchano.md) · werkwoord · verkrijgen, slagen · LXX 2 · NT 5
   EN: [ἐπιτυγχάνω](epitunchano.md) · verb · obtain, succeed · LXX 2 · NT 5
 - [τυγχάνω](tunchano.md) · werkwoord · verkrijgen; toevallig zijn · LXX 6 · deutero 18 · NT 12
@@ -47,11 +44,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιτυγχάνω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιτυγχάνω.
 
-## A. Bij iemand een klacht of aanklacht indienen
-EN: To bring a complaint or charge
-
-Mogelijke vertalingen: klagen over · aanklagen · zich beklagen
-Possible translations: complain · accuse · appeal against
+## Vindplaatsen
+EN: Occurrences
 
 - **1 Makk 8:32** ἐὰν οὖν ἔτι **ἐντύχωσιν** κατὰ σοῦ ποιήσομεν αὐτοῖς τὴν κρίσιν καὶ πολεμήσομέν σε διὰ τῆς θαλάσσης καὶ διὰ τῆς ξηρᾶς
   If therefore they <u>complain</u> any more against thee, we will do them justice, and fight with thee by sea and by land.
@@ -63,33 +57,14 @@ Possible translations: complain · accuse · appeal against
   Now when his <u>accusers</u> saw that he was honoured according to the proclamation, and clothed in purple, they fled all away.
 - **1 Makk 11:25** καὶ **ἐνετύγχανον** κατ᾿ αὐτοῦ τινες ἄνομοι τῶν ἐκ τοῦ ἔθνους
   And though certain ungodly men of the people had <u>made complaints</u> against him,
+- **2 Makk 2:25** ἐφροντίσαμεν τοῖς μὲν βουλομένοις ἀναγινώσκειν ψυχαγωγίαν τοῖς δὲ φιλοφρονοῦσιν εἰς τὸ διὰ μνήμης ἀναλαβεῖν εὐκοπίαν πᾶσιν δὲ τοῖς **ἐντυγχάνουσιν** ὠφέλειαν
+  we have been careful, that they that will <u>read</u> may have delight, and that they that are desirous to commit to memory might have ease, and that all into whose hands it comes might have profit.
 - **2 Makk 4:36** τοῦ δὲ βασιλέως ἐπανελθόντος ἀπὸ τῶν κατὰ Κιλικίαν τόπων **ἐνετύγχανον** οἱ κατὰ πόλιν Ιουδαῖοι συμμισοπονηρούντων καὶ τῶν Ἑλλήνων ὑπὲρ τοῦ παρὰ λόγον τὸν Ονιαν ἀπεκτονῆσθαι
   And when the king was come again from the places about Cilicia, the Jews that were in the city, and certain of the Greeks that abhorred the fact also, <u>complained</u> because Onias was slain without cause.
-- **Dan(OG) 6:13** τότε οὗτοι οἱ ἄνθρωποι **ἐνέτυχον** τῷ βασιλεῖ καὶ εἶπαν Δαρεῖε βασιλεῦ οὐχ ὁρισμὸν ὡρίσω ἵνα πᾶς ἄνθρωπος μὴ εὔξηται εὐχὴν μηδὲ ἀξιώσῃ ἀξίωμα παρὰ παντὸς θεοῦ ἕως ἡμερῶν τριάκοντα ἀλλὰ παρὰ σοῦ βασιλεῦ εἰ δὲ μή ῥιφήσεται εἰς τὸν λάκκον τῶν λεόντων ἀποκριθεὶς δὲ ὁ βασιλεὺς εἶπεν αὐτοῖς ἀκριβὴς ὁ λόγος καὶ μενεῖ ὁ ὁρισμός
-  —
-  NB: Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.
-  Note: Old Greek version (OG); Brenton translates Theodotion.
-- **Hand 25:24** καί φησιν ὁ Φῆστος Ἀγρίππα βασιλεῦ καὶ πάντες οἱ συνπαρόντες ἡμῖν ἄνδρες, θεωρεῖτε τοῦτον περὶ οὗ ἅπαν τὸ πλῆθος τῶν Ἰουδαίων **ἐνέτυχόν** μοι ἔν τε Ἱεροσολύμοις καὶ ἐνθάδε, βοῶντες μὴ δεῖν αὐτὸν ζῆν μηκέτι.
-  And Festus said, King Agrippa, and all men which are here present with us, ye see this man, about whom all the multitude of the Jews have <u>dealt with</u> me, both at Jerusalem, and also here, crying that he ought not to live any longer. *(KJV)*
-- **Rom 11:2** οὐκ ἀπώσατο ὁ Θεὸς τὸν λαὸν αὐτοῦ ὃν προέγνω. ἢ οὐκ οἴδατε ἐν Ἡλείᾳ τί λέγει ἡ γραφή, ὡς **ἐντυγχάνει** τῷ Θεῷ κατὰ τοῦ Ἰσραήλ;
-  God hath not cast away his people which he foreknew. Wot ye not what the scripture saith of Elias? how he maketh <u>intercession</u> to God against Israel, saying, *(KJV)*
-- **1 Henoch 7:6** τότε ἡ γῆ **ἐνέτυχεν** κατὰ τῶν ἀνόμων.
-  Then the land <u>brought an accusation</u> against the lawless.
-- **1 Henoch 22:5** τεθέαμαι ἀνθρώπους νεκροὺς **ἐντυγχάνοντας**, καὶ ἡ φωνὴ αὐτοῦ μέχρι τοῦ οὐρανοῦ προέβαινεν καὶ **ἐνετύγχανεν**.
-  I saw dead people making an <u>appeal</u>, and his voice reached as far as heaven and made an <u>appeal</u>.
-- **1 Henoch 22:6** καὶ ἠρώτησα Ῥαφαὴλ τὸν ἄγγελον ὃς μετ᾽ ἐμοῦ ἦν, καὶ εἶπα αὐτῷ Τοῦτο τὸ πνεῦμα τὸ **ἐντυγχάνον** τίνος ἐστιν, δι᾽ ὃ οὕτως ἡ φωνὴ αὐτοῦ προβαίνει καὶ **ἐντυγχάνει** ἕως τοῦ οὐρανοῦ;
-  And I asked Rafaël, the messenger who was with me, and said to him, “Whose is this spirit that is making an <u>appeal</u>, that his voice should reach so far and make an <u>appeal</u> as far as heaven?”
-- **1 Henoch 22:7** καὶ ἀπεκρίθη μοι λέγων Τοῦτο τὸ πνεῦμά ἐστιν τὸ ἐξελθὸν ἀπὸ Ἄβελ ὃν ἐφόνευσε Κάιν ὁ ἀδελφός, καὶ Ἄβελ **ἐντυγχάνει** περὶ αὐτοῦ μέχρι τοῦ ἀπολέσαι τὸ σπέρμα αὐτοῦ ἀπὸ προσώπου τῆς γῆς, καὶ ἀπὸ τοῦ σπέρματος τῶν ἀνθρώπων ἀφανίσθη τὸ σπέρμα αὐτοῦ.
-  He answered me, “This is the spirit that came out of Abel, whom Kaïn, his brother, murdered. And Abel makes an <u>appeal</u> concerning him until *he* destroys his offspring from the face of the land; and his offspring disappeared from among the offspring of human beings.”
-- **1 Henoch 22:12** καὶ οὕτως ἐχωρίσθη τοῖς πνεύμασιν τῶν **ἐντυγχανόντων**, οἵτινες ἐνφανίζουσιν περὶ τῆς ἀπωλείας, ὅταν φονευθῶσιν ἐν ταῖς ἡμέραις τῶν ἁμαρτωλῶν.
-  And thus *a place* was set apart for the spirits of those who <u>make appeals</u>, who report their destruction when they are murdered in the days of the sinners.
-
-## B. Zich met een smeekbede tot God of de koning wenden, voorspraak doen
-EN: To appeal to God or the king, intercede
-
-Mogelijke vertalingen: pleiten · voorspraak doen · smeken
-Possible translations: plead · intercede · petition
-
+- **2 Makk 6:12** παρακαλῶ οὖν τοὺς **ἐντυγχάνοντας** τῇδε τῇ βίβλῳ μὴ συστέλλεσθαι διὰ τὰς συμφοράς λογίζεσθαι δὲ τὰς τιμωρίας μὴ πρὸς ὄλεθρον ἀλλὰ πρὸς παιδείαν τοῦ γένους ἡμῶν εἶναι
+  Now I beseech those that <u>read</u> this book, that they be not discouraged for these calamities, but that they judge those punishments not to be for destruction, but for a chastening of our nation.
+- **2 Makk 15:39** καθάπερ γὰρ οἶνον κατὰ μόνας πίνειν ὡσαύτως δὲ καὶ ὕδωρ πάλιν πολέμιον ὃν δὲ τρόπον οἶνος ὕδατι συγκερασθεὶς ἡδὺς καὶ ἐπιτερπῆ τὴν χάριν ἀποτελεῖ οὕτως καὶ τὸ τῆς κατασκευῆς τοῦ λόγου τέρπει τὰς ἀκοὰς τῶν **ἐντυγχανόντων** τῇ συντάξει ἐνταῦθα δὲ ἔσται ἡ τελευτή
+  For as it is hurtful to drink wine or water alone; and as wine mingled with water is pleasant, and delighteth the taste: even so speech finely framed delighteth the ears of them that <u>read</u> the story. And here shall be an end.
 - **3 Makk 6:37** **ἐνέτυχον** δὲ τῷ βασιλεῖ τὴν ἀπόλυσιν αὐτῶν εἰς τὰ ἴδια αἰτούμενοι
   —
   NB: Niet in Brentons Engelse vertaling.
@@ -98,29 +73,34 @@ Possible translations: plead · intercede · petition
   Nevertheless, when I perceived that I could not otherwise obtain her, except God gave her me; and that was a point of wisdom also to know whose gift she was; I <u>prayed</u> unto the Lord, and besought him, and with my whole heart I said,
 - **Wijsh 16:28** ὅπως γνωστὸν ᾖ ὅτι δεῖ φθάνειν τὸν ἥλιον ἐπ᾿ εὐχαριστίαν σου καὶ πρὸς ἀνατολὴν φωτὸς **ἐντυγχάνειν** σοι
   that it might be known, that we must prevent the sun to give thee thanks, and at the dayspring <u>pray</u> unto thee.
-- **Rom 8:27** ὁ δὲ ἐραυνῶν τὰς καρδίας οἶδεν τί τὸ φρόνημα τοῦ Πνεύματος, ὅτι κατὰ Θεὸν **ἐντυγχάνει** ὑπὲρ ἁγίων.
-  And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh <u>intercession</u> for the saints according to the will of God. *(KJV)*
-- **Rom 8:34** τίς ὁ κατακρινῶν; Χριστὸς Ἰησοῦς ὁ ἀποθανών, μᾶλλον δὲ ἐγερθείς, ὅς ἐστιν ἐν δεξιᾷ τοῦ Θεοῦ, ὃς καὶ **ἐντυγχάνει** ὑπὲρ ἡμῶν.
-  Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh <u>intercession</u> for us. *(KJV)*
-- **Hebr 7:25** ὅθεν καὶ σῴζειν εἰς τὸ παντελὲς δύναται τοὺς προσερχομένους δι’ αὐτοῦ τῷ Θεῷ, πάντοτε ζῶν εἰς τὸ **ἐντυγχάνειν** ὑπὲρ αὐτῶν.
-  Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make <u>intercession</u> for them. *(KJV)*
+- **Dan(OG) 6:13** τότε οὗτοι οἱ ἄνθρωποι **ἐνέτυχον** τῷ βασιλεῖ καὶ εἶπαν Δαρεῖε βασιλεῦ οὐχ ὁρισμὸν ὡρίσω ἵνα πᾶς ἄνθρωπος μὴ εὔξηται εὐχὴν μηδὲ ἀξιώσῃ ἀξίωμα παρὰ παντὸς θεοῦ ἕως ἡμερῶν τριάκοντα ἀλλὰ παρὰ σοῦ βασιλεῦ εἰ δὲ μή ῥιφήσεται εἰς τὸν λάκκον τῶν λεόντων ἀποκριθεὶς δὲ ὁ βασιλεὺς εἶπεν αὐτοῖς ἀκριβὴς ὁ λόγος καὶ μενεῖ ὁ ὁρισμός
+  —
+  NB: Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.
+  Note: Old Greek version (OG); Brenton translates Theodotion.
+- **1 Henoch 7:6** τότε ἡ γῆ **ἐνέτυχεν** κατὰ τῶν ἀνόμων.
+  Then the land <u>brought an accusation</u> against the lawless.
 - **1 Henoch 9:3** **ἐντυγχάνουσιν** αἱ ψυχαὶ τῶν ἀνθρώπων λεγόντων· Εἰσαγάγετε τὴν κρίσιν ἡμῶν πρὸς τὸν ὕψιστον.
   The souls of the people <u>appeal</u>, saying, “Bring our case before the Most High.”
 - **1 Henoch 9:10** καὶ νῦν ἰδοὺ βοῶσιν αἱ ψυχαὶ τῶν τετελευτηκότων καὶ **ἐντυγχάνουσιν** μέχρι τῶν πυλῶν τοῦ οὐρανοῦ, καὶ ἀνέβη ὁ στεναγμὸς αὐτῶν καὶ οὐ δύναται ἐξελθεῖν ἀπὸ προσώπου τῶν ἐπὶ τῆς γῆς γινομένων ἀνομημάτων.
   And now, look, the souls of the dead cry out and <u>appeal</u> as far as the gates of heaven. Their groaning has risen and cannot escape the presence of the lawless acts being done on the land.
-
-## C. Lezen (een boek “ontmoeten”)
-EN: To read (“meet with” a book)
-
-Mogelijke vertalingen: lezen · ter hand nemen · tegenkomen
-Possible translations: read · come across · meet with
-
-- **2 Makk 2:25** ἐφροντίσαμεν τοῖς μὲν βουλομένοις ἀναγινώσκειν ψυχαγωγίαν τοῖς δὲ φιλοφρονοῦσιν εἰς τὸ διὰ μνήμης ἀναλαβεῖν εὐκοπίαν πᾶσιν δὲ τοῖς **ἐντυγχάνουσιν** ὠφέλειαν
-  we have been careful, that they that will <u>read</u> may have delight, and that they that are desirous to commit to memory might have ease, and that all into whose hands it comes might have profit.
-- **2 Makk 6:12** παρακαλῶ οὖν τοὺς **ἐντυγχάνοντας** τῇδε τῇ βίβλῳ μὴ συστέλλεσθαι διὰ τὰς συμφοράς λογίζεσθαι δὲ τὰς τιμωρίας μὴ πρὸς ὄλεθρον ἀλλὰ πρὸς παιδείαν τοῦ γένους ἡμῶν εἶναι
-  Now I beseech those that <u>read</u> this book, that they be not discouraged for these calamities, but that they judge those punishments not to be for destruction, but for a chastening of our nation.
-- **2 Makk 15:39** καθάπερ γὰρ οἶνον κατὰ μόνας πίνειν ὡσαύτως δὲ καὶ ὕδωρ πάλιν πολέμιον ὃν δὲ τρόπον οἶνος ὕδατι συγκερασθεὶς ἡδὺς καὶ ἐπιτερπῆ τὴν χάριν ἀποτελεῖ οὕτως καὶ τὸ τῆς κατασκευῆς τοῦ λόγου τέρπει τὰς ἀκοὰς τῶν **ἐντυγχανόντων** τῇ συντάξει ἐνταῦθα δὲ ἔσται ἡ τελευτή
-  For as it is hurtful to drink wine or water alone; and as wine mingled with water is pleasant, and delighteth the taste: even so speech finely framed delighteth the ears of them that <u>read</u> the story. And here shall be an end.
+- **1 Henoch 22:5** τεθέαμαι ἀνθρώπους νεκροὺς **ἐντυγχάνοντας**, καὶ ἡ φωνὴ αὐτοῦ μέχρι τοῦ οὐρανοῦ προέβαινεν καὶ **ἐνετύγχανεν**.
+  I saw dead people making an <u>appeal</u>, and his voice reached as far as heaven and made an <u>appeal</u>.
+- **1 Henoch 22:6** καὶ ἠρώτησα Ῥαφαὴλ τὸν ἄγγελον ὃς μετ᾽ ἐμοῦ ἦν, καὶ εἶπα αὐτῷ Τοῦτο τὸ πνεῦμα τὸ **ἐντυγχάνον** τίνος ἐστιν, δι᾽ ὃ οὕτως ἡ φωνὴ αὐτοῦ προβαίνει καὶ **ἐντυγχάνει** ἕως τοῦ οὐρανοῦ;
+  And I asked Rafaël, the messenger who was with me, and said to him, “Whose is this spirit that is making an <u>appeal</u>, that his voice should reach so far and make an <u>appeal</u> as far as heaven?”
+- **1 Henoch 22:7** καὶ ἀπεκρίθη μοι λέγων Τοῦτο τὸ πνεῦμά ἐστιν τὸ ἐξελθὸν ἀπὸ Ἄβελ ὃν ἐφόνευσε Κάιν ὁ ἀδελφός, καὶ Ἄβελ **ἐντυγχάνει** περὶ αὐτοῦ μέχρι τοῦ ἀπολέσαι τὸ σπέρμα αὐτοῦ ἀπὸ προσώπου τῆς γῆς, καὶ ἀπὸ τοῦ σπέρματος τῶν ἀνθρώπων ἀφανίσθη τὸ σπέρμα αὐτοῦ.
+  He answered me, “This is the spirit that came out of Abel, whom Kaïn, his brother, murdered. And Abel makes an <u>appeal</u> concerning him until *he* destroys his offspring from the face of the land; and his offspring disappeared from among the offspring of human beings.”
+- **1 Henoch 22:12** καὶ οὕτως ἐχωρίσθη τοῖς πνεύμασιν τῶν **ἐντυγχανόντων**, οἵτινες ἐνφανίζουσιν περὶ τῆς ἀπωλείας, ὅταν φονευθῶσιν ἐν ταῖς ἡμέραις τῶν ἁμαρτωλῶν.
+  And thus *a place* was set apart for the spirits of those who <u>make appeals</u>, who report their destruction when they are murdered in the days of the sinners.
+- **Hand 25:24** καί φησιν ὁ Φῆστος Ἀγρίππα βασιλεῦ καὶ πάντες οἱ συνπαρόντες ἡμῖν ἄνδρες, θεωρεῖτε τοῦτον περὶ οὗ ἅπαν τὸ πλῆθος τῶν Ἰουδαίων **ἐνέτυχόν** μοι ἔν τε Ἱεροσολύμοις καὶ ἐνθάδε, βοῶντες μὴ δεῖν αὐτὸν ζῆν μηκέτι.
+  And Festus said, King Agrippa, and all men which are here present with us, ye see this man, about whom all the multitude of the Jews have <u>dealt with</u> me, both at Jerusalem, and also here, crying that he ought not to live any longer. *(KJV)*
+- **Rom 8:27** ὁ δὲ ἐραυνῶν τὰς καρδίας οἶδεν τί τὸ φρόνημα τοῦ Πνεύματος, ὅτι κατὰ Θεὸν **ἐντυγχάνει** ὑπὲρ ἁγίων.
+  And he that searcheth the hearts knoweth what is the mind of the Spirit, because he maketh <u>intercession</u> for the saints according to the will of God. *(KJV)*
+- **Rom 8:34** τίς ὁ κατακρινῶν; Χριστὸς Ἰησοῦς ὁ ἀποθανών, μᾶλλον δὲ ἐγερθείς, ὅς ἐστιν ἐν δεξιᾷ τοῦ Θεοῦ, ὃς καὶ **ἐντυγχάνει** ὑπὲρ ἡμῶν.
+  Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh <u>intercession</u> for us. *(KJV)*
+- **Rom 11:2** οὐκ ἀπώσατο ὁ Θεὸς τὸν λαὸν αὐτοῦ ὃν προέγνω. ἢ οὐκ οἴδατε ἐν Ἡλείᾳ τί λέγει ἡ γραφή, ὡς **ἐντυγχάνει** τῷ Θεῷ κατὰ τοῦ Ἰσραήλ;
+  God hath not cast away his people which he foreknew. Wot ye not what the scripture saith of Elias? how he maketh <u>intercession</u> to God against Israel, saying, *(KJV)*
+- **Hebr 7:25** ὅθεν καὶ σῴζειν εἰς τὸ παντελὲς δύναται τοὺς προσερχομένους δι’ αὐτοῦ τῷ Θεῷ, πάντοτε ζῶν εἰς τὸ **ἐντυγχάνειν** ὑπὲρ αὐτῶν.
+  Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make <u>intercession</u> for them. *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

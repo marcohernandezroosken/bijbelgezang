@@ -10,9 +10,6 @@ voorkomens: LXX 3 · deutero 7 · NT 5
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: ἥδομαι (genieten); ἡδύς is “zoet, aangenaam”.
-EN: Base word: ἥδομαι (enjoy); ἡδύς is “sweet, pleasant”.
-
 - [ἡδονή](hedone.md) · zelfstandig naamwoord · genoegen, genot, lust · LXX 2 · deutero 13 · NT 5
   EN: [ἡδονή](hedone.md) · noun · pleasure, enjoyment, lust · LXX 2 · deutero 13 · NT 5
 - [ἡδύς](hedus.md) · bijvoeglijk naamwoord · zoet, aangenaam · LXX 7 · deutero 8 · 1 Henoch 1
@@ -43,36 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἡδονή.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ἡδονή.
 
-## A. Graag, met genoegen
-EN: Gladly, with pleasure
-
-Mogelijke vertalingen: graag · met genoegen · van harte
-Possible translations: gladly · with pleasure · willingly
-
-- **2 Makk 2:27** καθάπερ τῷ παρασκευάζοντι συμπόσιον καὶ ζητοῦντι τὴν ἑτέρων λυσιτέλειαν οὐκ εὐχερές ὅμως διὰ τὴν τῶν πολλῶν εὐχαριστίαν **ἡδέως** τὴν κακοπάθειαν ὑποίσομεν
-  even as it is no ease unto him that prepareth a banquet, and seeketh the benefit of others: yet for the pleasuring of many we will undertake <u>gladly</u> this great pains;
-- **2 Makk 6:30** μέλλων δὲ ταῖς πληγαῖς τελευτᾶν ἀναστενάξας εἶπεν τῷ κυρίῳ τῷ τὴν ἁγίαν γνῶσιν ἔχοντι φανερόν ἐστιν ὅτι δυνάμενος ἀπολυθῆναι τοῦ θανάτου σκληρὰς ὑποφέρω κατὰ τὸ σῶμα ἀλγηδόνας μαστιγούμενος κατὰ ψυχὴν δὲ **ἡδέως** διὰ τὸν αὐτοῦ φόβον ταῦτα πάσχω
-  But when he was ready to die with stripes, he groaned, and said, It is manifest unto the Lord, that hath the holy knowledge, that whereas I might have been delivered from death, I now endure sore pains in body by being beaten: but in soul am <u>well content</u> to suffer these things, because I fear him.
-- **4 Makk 10:20** **ἡδέως** ὑπὲρ τοῦ θεοῦ τὰ τοῦ σώματος μέλη ἀκρωτηριαζόμεθα
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **Mk 6:20** ὁ γὰρ Ἡρῴδης ἐφοβεῖτο τὸν Ἰωάνην, εἰδὼς αὐτὸν ἄνδρα δίκαιον καὶ ἅγιον, καὶ συνετήρει αὐτόν, καὶ ἀκούσας αὐτοῦ πολλὰ ἠπόρει, καὶ **ἡδέως** αὐτοῦ ἤκουεν.
-  For Herod feared John, knowing that he was a just man and an holy, and observed him; and when he heard him, he did many things, and heard him <u>gladly</u>. *(KJV)*
-- **Mk 12:37** αὐτὸς Δαυεὶδ λέγει αὐτὸν Κύριον, καὶ πόθεν αὐτοῦ ἐστιν υἱός; Καὶ ὁ πολὺς ὄχλος ἤκουεν αὐτοῦ **ἡδέως**.
-  David therefore himself calleth him Lord; and whence is he then his son? And the common people heard him <u>gladly</u>. *(KJV)*
-- **2 Kor 11:19** **ἡδέως** γὰρ ἀνέχεσθε τῶν ἀφρόνων φρόνιμοι ὄντες·
-  For ye suffer fools <u>gladly</u>, seeing ye yourselves are wise. *(KJV)*
-- **2 Kor 12:9** καὶ εἴρηκέν μοι Ἀρκεῖ σοι ἡ χάρις μου· ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται. **Ἥδιστα** οὖν μᾶλλον καυχήσομαι ἐν ταῖς ἀσθενείαις, ἵνα ἐπισκηνώσῃ ἐπ’ ἐμὲ ἡ δύναμις τοῦ Χριστοῦ.
-  And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most <u>gladly</u> therefore will I rather glory in my infirmities, that the power of Christ may rest upon me. *(KJV)*
-- **2 Kor 12:15** ἐγὼ δὲ **ἥδιστα** δαπανήσω καὶ ἐκδαπανηθήσομαι ὑπὲρ τῶν ψυχῶν ὑμῶν. εἰ περισσοτέρως ὑμᾶς ἀγαπῶ, ἧσσον ἀγαπῶμαι;
-  And I will very <u>gladly</u> spend and be spent for you; though the more abundantly I love you, the less I be loved. *(KJV)*
-
-## B. Vrolijk, goedgemutst
-EN: Cheerful, in good spirits
-
-Mogelijke vertalingen: vrolijk · opgewekt · welgemoed
-Possible translations: merry · cheerfully · in good spirits
+## Vindplaatsen
+EN: Occurrences
 
 - **Est 1:10** ἐν δὲ τῇ ἡμέρᾳ τῇ ἑβδόμῃ **ἡδέως** γενόμενος ὁ βασιλεὺς εἶπεν τῷ Αμαν καὶ Βαζαν καὶ Θαρρα καὶ Βωραζη καὶ Ζαθολθα καὶ Αβαταζα καὶ Θαραβα τοῖς ἑπτὰ εὐνούχοις τοῖς διακόνοις τοῦ βασιλέως Ἀρταξέρξου
   Now on the seventh day the king, being <u>merry</u>, told Aman, and Bazan, and Tharrha, and Barazi, and Zatholtha, and Abataza, and Tharaba, the seven chamberlains, servants of king Artaxerxes,
@@ -86,21 +55,32 @@ Possible translations: merry · cheerfully · in good spirits
   —
   NB: Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.
   Note: Text of Codex Sinaiticus; Brenton translates the shorter text.
+- **2 Makk 2:27** καθάπερ τῷ παρασκευάζοντι συμπόσιον καὶ ζητοῦντι τὴν ἑτέρων λυσιτέλειαν οὐκ εὐχερές ὅμως διὰ τὴν τῶν πολλῶν εὐχαριστίαν **ἡδέως** τὴν κακοπάθειαν ὑποίσομεν
+  even as it is no ease unto him that prepareth a banquet, and seeketh the benefit of others: yet for the pleasuring of many we will undertake <u>gladly</u> this great pains;
+- **2 Makk 6:30** μέλλων δὲ ταῖς πληγαῖς τελευτᾶν ἀναστενάξας εἶπεν τῷ κυρίῳ τῷ τὴν ἁγίαν γνῶσιν ἔχοντι φανερόν ἐστιν ὅτι δυνάμενος ἀπολυθῆναι τοῦ θανάτου σκληρὰς ὑποφέρω κατὰ τὸ σῶμα ἀλγηδόνας μαστιγούμενος κατὰ ψυχὴν δὲ **ἡδέως** διὰ τὸν αὐτοῦ φόβον ταῦτα πάσχω
+  But when he was ready to die with stripes, he groaned, and said, It is manifest unto the Lord, that hath the holy knowledge, that whereas I might have been delivered from death, I now endure sore pains in body by being beaten: but in soul am <u>well content</u> to suffer these things, because I fear him.
 - **2 Makk 11:26** εὖ οὖν ποιήσεις διαπεμψάμενος πρὸς αὐτοὺς καὶ δοὺς δεξιάς ὅπως εἰδότες τὴν ἡμετέραν προαίρεσιν εὔθυμοί τε ὦσιν καὶ **ἡδέως** διαγίνωνται πρὸς τῇ τῶν ἰδίων ἀντιλήμψει
   Thou shalt do well therefore to send unto them, and grant them peace, that when they are certified of our mind, they may be of good comfort, and ever go <u>cheerfully</u> about their own affairs.
-
-## C. Zoet, zacht
-EN: Sweetly, softly
-
-Mogelijke vertalingen: zoet · zacht · aangenaam
-Possible translations: sweetly · softly · pleasantly
-
+- **4 Makk 10:20** **ἡδέως** ὑπὲρ τοῦ θεοῦ τὰ τοῦ σώματος μέλη ἀκρωτηριαζόμεθα
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
 - **Gez 3:24** ἐὰν γὰρ κάθῃ ἄφοβος ἔσῃ ἐὰν δὲ καθεύδῃς **ἡδέως** ὑπνώσεις
   For if thou rest, thou shalt be undismayed; and if thou sleep, thou shalt slumber <u>sweetly</u>.
 - **Gez 9:17** ἄρτων κρυφίων **ἡδέως** ἅψασθε καὶ ὕδατος κλοπῆς γλυκεροῦ
   Take and enjoy secret bread, and the <u>sweet</u> water of theft.
 - **Sir 22:11** ἐπὶ νεκρῷ κλαῦσον ἐξέλιπεν γὰρ φῶς καὶ ἐπὶ μωρῷ κλαῦσον ἐξέλιπεν γὰρ σύνεσιν **ἥδιον** κλαῦσον ἐπὶ νεκρῷ ὅτι ἀνεπαύσατο τοῦ δὲ μωροῦ ὑπὲρ θάνατον ἡ ζωὴ πονηρά
   Weep for the dead, for he hath lost the light: and weep for the fool, for he wanteth understanding: make <u>little</u> weeping for the dead, for he is at rest: but the life of the fool is worse than death.
+- **Mk 6:20** ὁ γὰρ Ἡρῴδης ἐφοβεῖτο τὸν Ἰωάνην, εἰδὼς αὐτὸν ἄνδρα δίκαιον καὶ ἅγιον, καὶ συνετήρει αὐτόν, καὶ ἀκούσας αὐτοῦ πολλὰ ἠπόρει, καὶ **ἡδέως** αὐτοῦ ἤκουεν.
+  For Herod feared John, knowing that he was a just man and an holy, and observed him; and when he heard him, he did many things, and heard him <u>gladly</u>. *(KJV)*
+- **Mk 12:37** αὐτὸς Δαυεὶδ λέγει αὐτὸν Κύριον, καὶ πόθεν αὐτοῦ ἐστιν υἱός; Καὶ ὁ πολὺς ὄχλος ἤκουεν αὐτοῦ **ἡδέως**.
+  David therefore himself calleth him Lord; and whence is he then his son? And the common people heard him <u>gladly</u>. *(KJV)*
+- **2 Kor 11:19** **ἡδέως** γὰρ ἀνέχεσθε τῶν ἀφρόνων φρόνιμοι ὄντες·
+  For ye suffer fools <u>gladly</u>, seeing ye yourselves are wise. *(KJV)*
+- **2 Kor 12:9** καὶ εἴρηκέν μοι Ἀρκεῖ σοι ἡ χάρις μου· ἡ γὰρ δύναμις ἐν ἀσθενείᾳ τελεῖται. **Ἥδιστα** οὖν μᾶλλον καυχήσομαι ἐν ταῖς ἀσθενείαις, ἵνα ἐπισκηνώσῃ ἐπ’ ἐμὲ ἡ δύναμις τοῦ Χριστοῦ.
+  And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most <u>gladly</u> therefore will I rather glory in my infirmities, that the power of Christ may rest upon me. *(KJV)*
+- **2 Kor 12:15** ἐγὼ δὲ **ἥδιστα** δαπανήσω καὶ ἐκδαπανηθήσομαι ὑπὲρ τῶν ψυχῶν ὑμῶν. εἰ περισσοτέρως ὑμᾶς ἀγαπῶ, ἧσσον ἀγαπῶμαι;
+  And I will very <u>gladly</u> spend and be spent for you; though the more abundantly I love you, the less I be loved. *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

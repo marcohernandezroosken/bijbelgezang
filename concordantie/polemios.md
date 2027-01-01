@@ -10,9 +10,6 @@ voorkomens: LXX 4 · deutero 37 · Brenton 2
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά, στρατεύομαι) en “gevecht” (μάχη) horen bij andere stammen.
-EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
-
 - [πόλεμος](polemos.md) · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1
   EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1
 - [πολεμέω](polemeo.md) · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: πόλεμος, πολεμέω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: πόλεμος, πολεμέω.
 
-## A. De vijand in de oorlog
-EN: The enemy in war
-
-Mogelijke vertalingen: vijand · tegenstander · vijandelijk
-Possible translations: enemy · adversary · hostile
+## Vindplaatsen
+EN: Occurrences
 
 - **1 Aanv 18:10** καὶ ἀπέστειλεν τὸν Ιδουραμ υἱὸν αὐτοῦ πρὸς τὸν βασιλέα Δαυιδ τοῦ ἐρωτῆσαι αὐτὸν τὰ εἰς εἰρήνην καὶ τοῦ εὐλογῆσαι αὐτὸν ὑπὲρ οὗ ἐπολέμησεν τὸν Αδρααζαρ καὶ ἐπάταξεν αὐτόν ὅτι ἀνὴρ **πολέμιος** Θωα ἦν τῷ Αδρααζαρ καὶ πάντα τὰ σκεύη ἀργυρᾶ καὶ χρυσᾶ
   And he sent Aduram his son to king David to ask how he was, and to congratulate him because he had fought against Adraazar, and smitten him; for Thoa was the <u>enemy</u> of Adraazar.
@@ -59,6 +53,12 @@ Possible translations: enemy · adversary · hostile
   And the rest of the Jews who were in the kingdom assembled, and helped one another, and obtained rest from their <u>enemies</u>: for they destroyed fifteen thousand of them on the thirteenth day of Adar, but took no spoil.
 - **Judit 15:4** καὶ ἀπέστειλεν Οζιας εἰς Βαιτομασθαιμ καὶ Βηβαι καὶ Χωβαι καὶ Κωλα καὶ εἰς πᾶν ὅριον Ισραηλ τοὺς ἀπαγγέλλοντας ὑπὲρ τῶν συντετελεσμένων καὶ ἵνα πάντες ἐπεκχυθῶσιν τοῖς **πολεμίοις** εἰς τὴν ἀναίρεσιν αὐτῶν
   Then sent Ozias to Betomasthem, and to Chobai, and Chola, and to all the coasts of Israel, such as should tell the things that were done, and that all should rush forth upon their <u>enemies</u> to destroy them.
+- **Tob 12:10** οἱ δὲ ἁμαρτάνοντες **πολέμιοί** εἰσιν τῆς ἑαυτῶν ζωῆς
+  but they that sin are <u>enemies</u> to their own life.
+- **Tob(S) 12:10** οἱ ποιοῦντες ἁμαρτίαν καὶ ἀδικίαν **πολέμιοί** εἰσιν τῆς ἑαυτῶν ψυχῆς
+  —
+  NB: Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.
+  Note: Text of Codex Sinaiticus; Brenton translates the shorter text.
 - **1 Makk 7:29** καὶ ἦλθεν πρὸς Ιουδαν καὶ ἠσπάσαντο ἀλλήλους εἰρηνικῶς καὶ οἱ **πολέμιοι** ἕτοιμοι ἦσαν ἐξαρπάσαι τὸν Ιουδαν
   He came therefore to Judas, and they saluted one another peaceably. Howbeit the <u>enemies</u> were prepared to take away Judas by violence.
 - **1 Makk 14:33** καὶ ὠχύρωσεν τὰς πόλεις τῆς Ιουδαίας καὶ τὴν Βαιθσουραν τὴν ἐπὶ τῶν ὁρίων τῆς Ιουδαίας οὗ ἦν τὰ ὅπλα τῶν **πολεμίων** τὸ πρότερον καὶ ἔθετο ἐκεῖ φρουρὰν ἄνδρας Ιουδαίους
@@ -101,6 +101,16 @@ Possible translations: enemy · adversary · hostile
   And now, when as all looked what should be the trial, and the <u>enemies</u> were already come near, and the army was set in array, and the beasts conveniently placed, and the horsemen set in wings,
 - **2 Makk 15:26** οἱ δὲ περὶ τὸν Ιουδαν μετὰ ἐπικλήσεως καὶ εὐχῶν συνέμειξαν τοῖς **πολεμίοις**
   But Judas and his company encountered the <u>enemies</u> with invocation and prayer.
+- **2 Makk 15:39** καθάπερ γὰρ οἶνον κατὰ μόνας πίνειν ὡσαύτως δὲ καὶ ὕδωρ πάλιν **πολέμιον** ὃν δὲ τρόπον οἶνος ὕδατι συγκερασθεὶς ἡδὺς καὶ ἐπιτερπῆ τὴν χάριν ἀποτελεῖ οὕτως καὶ τὸ τῆς κατασκευῆς τοῦ λόγου τέρπει τὰς ἀκοὰς τῶν ἐντυγχανόντων τῇ συντάξει ἐνταῦθα δὲ ἔσται ἡ τελευτή
+  For as it is <u>hurtful</u> to drink wine or water alone; and as wine mingled with water is pleasant, and delighteth the taste: even so speech finely framed delighteth the ears of them that read the story. And here shall be an end.
+- **3 Makk 2:33** εὐέλπιδές τε καθειστήκεισαν ἀντιλήμψεως τεύξασθαι καὶ τοὺς ἀποχωροῦντας ἐξ αὐτῶν ἐβδελύσσοντο καὶ ὡς **πολεμίους** τοῦ ἔθνους ἔκρινον καὶ τῆς κοινῆς συναναστροφῆς καὶ εὐχρηστίας ἐστέρουν
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
+- **3 Makk 3:24** διὸ καὶ τεκμηρίοις καλῶς πεπεισμένοι τούτους κατὰ πάντα δυσνοεῖν ἡμῖν τρόπον καὶ προνοούμενοι μήποτε αἰφνιδίου μετέπειτα ταραχῆς ἐνστάσης ἡμῖν τοὺς δυσσεβεῖς τούτους κατὰ νώτου προδότας καὶ βαρβάρους ἔχωμεν **πολεμίους**
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
 - **4 Makk 2:14** καὶ μὴ νομίσητε παράδοξον εἶναι ὅπου καὶ ἔχθρας ἐπικρατεῖν ὁ λογισμὸς δύναται διὰ τὸν νόμον μήτε δενδροτομῶν τὰ ἥμερα τῶν **πολεμίων** φυτά τὰ δὲ τῶν ἐχθρῶν τοῖς ἀπολέσασι διασῴζων καὶ τὰ πεπτωκότα συνεγείρων
   —
   NB: Niet in Brentons Engelse vertaling.
@@ -114,6 +124,14 @@ Possible translations: enemy · adversary · hostile
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
 - **4 Makk 3:13** καὶ λαθόντες τοὺς τῶν πυλῶν ἀκροφύλακας διεξῄεσαν ἀνερευνώμενοι κατὰ πᾶν τὸ τῶν **πολεμίων** στρατόπεδον
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
+- **4 Makk 8:10** κατελεήσατε οὖν ἑαυτούς οὓς καὶ ὁ **πολέμιος** ἔγωγε καὶ τῆς ἡλικίας καὶ τῆς εὐμορφίας οἰκτίρομαι
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
+- **4 Makk 11:23** μέγαν σοὶ καὶ αὐτὸς προσβάλλων ἀλάστορα καινουργὲ τῶν βασάνων καὶ **πολέμιε** τῶν ἀληθῶς εὐσεβούντων
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
@@ -145,37 +163,6 @@ Possible translations: enemy · adversary · hostile
   Moreover they cannot withstand any king or <u>enemies</u>: how can it then be thought or said that they be gods?
   NB: Bij Brenton 1:56.
   Note: Brenton: 1:56.
-
-## B. Vijandig of schadelijk in ruimere zin
-EN: Hostile or harmful in a wider sense
-
-Mogelijke vertalingen: vijandig · vijand · schadelijk
-Possible translations: hostile · enemy · harmful
-
-- **Tob 12:10** οἱ δὲ ἁμαρτάνοντες **πολέμιοί** εἰσιν τῆς ἑαυτῶν ζωῆς
-  but they that sin are <u>enemies</u> to their own life.
-- **Tob(S) 12:10** οἱ ποιοῦντες ἁμαρτίαν καὶ ἀδικίαν **πολέμιοί** εἰσιν τῆς ἑαυτῶν ψυχῆς
-  —
-  NB: Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.
-  Note: Text of Codex Sinaiticus; Brenton translates the shorter text.
-- **2 Makk 15:39** καθάπερ γὰρ οἶνον κατὰ μόνας πίνειν ὡσαύτως δὲ καὶ ὕδωρ πάλιν **πολέμιον** ὃν δὲ τρόπον οἶνος ὕδατι συγκερασθεὶς ἡδὺς καὶ ἐπιτερπῆ τὴν χάριν ἀποτελεῖ οὕτως καὶ τὸ τῆς κατασκευῆς τοῦ λόγου τέρπει τὰς ἀκοὰς τῶν ἐντυγχανόντων τῇ συντάξει ἐνταῦθα δὲ ἔσται ἡ τελευτή
-  For as it is <u>hurtful</u> to drink wine or water alone; and as wine mingled with water is pleasant, and delighteth the taste: even so speech finely framed delighteth the ears of them that read the story. And here shall be an end.
-- **3 Makk 2:33** εὐέλπιδές τε καθειστήκεισαν ἀντιλήμψεως τεύξασθαι καὶ τοὺς ἀποχωροῦντας ἐξ αὐτῶν ἐβδελύσσοντο καὶ ὡς **πολεμίους** τοῦ ἔθνους ἔκρινον καὶ τῆς κοινῆς συναναστροφῆς καὶ εὐχρηστίας ἐστέρουν
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **3 Makk 3:24** διὸ καὶ τεκμηρίοις καλῶς πεπεισμένοι τούτους κατὰ πάντα δυσνοεῖν ἡμῖν τρόπον καὶ προνοούμενοι μήποτε αἰφνιδίου μετέπειτα ταραχῆς ἐνστάσης ἡμῖν τοὺς δυσσεβεῖς τούτους κατὰ νώτου προδότας καὶ βαρβάρους ἔχωμεν **πολεμίους**
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **4 Makk 8:10** κατελεήσατε οὖν ἑαυτούς οὓς καὶ ὁ **πολέμιος** ἔγωγε καὶ τῆς ἡλικίας καὶ τῆς εὐμορφίας οἰκτίρομαι
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **4 Makk 11:23** μέγαν σοὶ καὶ αὐτὸς προσβάλλων ἀλάστορα καινουργὲ τῶν βασάνων καὶ **πολέμιε** τῶν ἀληθῶς εὐσεβούντων
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

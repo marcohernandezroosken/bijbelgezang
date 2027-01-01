@@ -8,11 +8,8 @@ psalm 17: 40
 
 # συμποδίζω
 
-## A. Letterlijk: iemand de voeten (of handen en voeten) samenbinden
-EN: Literal: binding someone's feet (or hands and feet) together
-
-Mogelijke vertalingen: vastbinden · knevelen · de voeten samenbinden
-Possible translations: bind · tie up · bind the feet together
+## Vindplaatsen
+EN: Occurrences
 
 - **Gen 22:9** ἦλθον ἐπὶ τὸν τόπον ὃν εἶπεν αὐτῷ ὁ θεός καὶ ᾠκοδόμησεν ἐκεῖ Αβρααμ θυσιαστήριον καὶ ἐπέθηκεν τὰ ξύλα καὶ **συμποδίσας** Ισαακ τὸν υἱὸν αὐτοῦ ἐπέθηκεν αὐτὸν ἐπὶ τὸ θυσιαστήριον ἐπάνω τῶν ξύλων
   came to the place which God spoke of to him; and there Abraam built the altar, and laid the wood on it, and having <u>bound the feet</u> of Isaac his son <u>together</u>, he laid him on the altar upon the wood.
@@ -20,6 +17,16 @@ Possible translations: bind · tie up · bind the feet together
   —
   NB: Brenton vertaalt de andere tekstvorm van Tobit (BA); daar geen Engelse tekst bij deze vorm.
   Note: Brenton translates the other text form of Tobit (BA); no English text for this form.
+- **Ps 17:40** καὶ περιέζωσάς με δύναμιν εἰς πόλεμον **συνεπόδισας** πάντας τοὺς ἐπανιστανομένους ἐπ᾿ ἐμὲ ὑποκάτω μου
+  For thou hast girded me with strength for war: thou hast <u>beaten down</u> under me all that rose up against me.
+- **Ps 19:9** αὐτοὶ **συνεποδίσθησαν** καὶ ἔπεσαν ἡμεῖς δὲ ἀνέστημεν καὶ ἀνωρθώθημεν
+  They are <u>overthrown</u> and fallen: but we are risen, and have been set upright.
+- **Ps 77:31** καὶ ὀργὴ τοῦ θεοῦ ἀνέβη ἐπ᾿ αὐτοὺς καὶ ἀπέκτεινεν ἐν τοῖς πίοσιν αὐτῶν καὶ τοὺς ἐκλεκτοὺς τοῦ Ισραηλ **συνεπόδισεν**
+  then the indignation of God rose up against them, and slew the fattest of them, and <u>overthrew</u> the choice men of Israel.
+- **Gez 20:11** καὶ ὁ ποιῶν αὐτὰ ἐν τοῖς ἐπιτηδεύμασιν αὐτοῦ **συμποδισθήσεται** νεανίσκος μετὰ ὁσίου καὶ εὐθεῖα ἡ ὁδὸς αὐτοῦ
+  A youth when in company with a godly man, will be <u>restrained</u> in his devices, and then his way will be straight.
+- **Hos 11:3** καὶ ἐγὼ **συνεπόδισα** τὸν Εφραιμ ἀνέλαβον αὐτὸν ἐπὶ τὸν βραχίονά μου καὶ οὐκ ἔγνωσαν ὅτι ἴαμαι αὐτούς
+  Yet I <u>bound the feet</u> of Ephraim, I took him on my arm; but they knew not that I healed them.
 - **Zach 13:3** καὶ ἔσται ἐὰν προφητεύσῃ ἄνθρωπος ἔτι καὶ ἐρεῖ πρὸς αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτόν οὐ ζήσῃ ὅτι ψευδῆ ἐλάλησας ἐπ᾿ ὀνόματι κυρίου καὶ **συμποδιοῦσιν** αὐτὸν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ αὐτοῦ οἱ γεννήσαντες αὐτὸν ἐν τῷ προφητεύειν αὐτόν
   And it shall come to pass, if a man will yet prophesy, that his father and his mother which gave birth to him shall say to him, Thou shalt not live; for thou hast spoken lies in the name of the Lord: and his father and his mother who gave him birth shall <u>bind</u> him as he is prophesying.
 - **Dan(OG) 3:20** καὶ ἄνδρας ἰσχυροτάτους τῶν ἐν τῇ δυνάμει ἐπέταξε **συμποδίσαντας** τὸν Σεδραχ Μισαχ Αβδεναγω ἐμβαλεῖν εἰς τὴν κάμινον τοῦ πυρὸς τὴν καιομένην
@@ -38,30 +45,6 @@ Possible translations: bind · tie up · bind the feet together
   —
   NB: Oude Griekse vertaling (OG); Brenton vertaalt Theodotion, die hier een ander werkwoord heeft.
   Note: Old Greek (OG); Brenton translates Theodotion, which has a different verb here.
-
-## B. Vijanden die ten val komen of neergeworpen worden
-EN: Enemies brought down or thrown to the ground
-
-Mogelijke vertalingen: doen struikelen · ten val brengen · kluisteren
-Possible translations: trip up · bring down · fetter
-
-- **Ps 17:40** καὶ περιέζωσάς με δύναμιν εἰς πόλεμον **συνεπόδισας** πάντας τοὺς ἐπανιστανομένους ἐπ᾿ ἐμὲ ὑποκάτω μου
-  For thou hast girded me with strength for war: thou hast <u>beaten down</u> under me all that rose up against me.
-- **Ps 19:9** αὐτοὶ **συνεποδίσθησαν** καὶ ἔπεσαν ἡμεῖς δὲ ἀνέστημεν καὶ ἀνωρθώθημεν
-  They are <u>overthrown</u> and fallen: but we are risen, and have been set upright.
-- **Ps 77:31** καὶ ὀργὴ τοῦ θεοῦ ἀνέβη ἐπ᾿ αὐτοὺς καὶ ἀπέκτεινεν ἐν τοῖς πίοσιν αὐτῶν καὶ τοὺς ἐκλεκτοὺς τοῦ Ισραηλ **συνεπόδισεν**
-  then the indignation of God rose up against them, and slew the fattest of them, and <u>overthrew</u> the choice men of Israel.
-
-## C. Iemand binden of in toom houden, zonder geweld
-EN: Binding or restraining someone, without violence
-
-Mogelijke vertalingen: in toom houden · beteugelen · binden
-Possible translations: restrain · curb · bind
-
-- **Gez 20:11** καὶ ὁ ποιῶν αὐτὰ ἐν τοῖς ἐπιτηδεύμασιν αὐτοῦ **συμποδισθήσεται** νεανίσκος μετὰ ὁσίου καὶ εὐθεῖα ἡ ὁδὸς αὐτοῦ
-  A youth when in company with a godly man, will be <u>restrained</u> in his devices, and then his way will be straight.
-- **Hos 11:3** καὶ ἐγὼ **συνεπόδισα** τὸν Εφραιμ ἀνέλαβον αὐτὸν ἐπὶ τὸν βραχίονά μου καὶ οὐκ ἔγνωσαν ὅτι ἴαμαι αὐτούς
-  Yet I <u>bound the feet</u> of Ephraim, I took him on my arm; but they knew not that I healed them.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

@@ -10,9 +10,6 @@ voorkomens: LXX 1 · deutero 15
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: μάχομαι (vechten). Of μάχαιρα (zwaard, mes) hierbij hoort, is onzeker; dat woord is daarom niet opgenomen.
-EN: Base word: μάχομαι (fight). Whether μάχαιρα (sword, knife) belongs here is uncertain, so it is not included.
-
 - [μάχη](mache.md) · zelfstandig naamwoord · gevecht, twist · LXX 17 · deutero 15 · NT 4
   EN: [μάχη](mache.md) · noun · fight, strife · LXX 17 · deutero 15 · NT 4
 - [μάχομαι](machomai.md) · werkwoord · vechten, twisten · LXX 20 · deutero 2 · NT 4
@@ -65,18 +62,21 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μάχη, μάχομαι.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: μάχη, μάχομαι.
 
-## A. Bondgenootschap, verdrag van wederzijdse hulp
-EN: Alliance, treaty of mutual help
+## Vindplaatsen
+EN: Occurrences
 
-Mogelijke vertalingen: bondgenootschap · verbond · verdrag
-Possible translations: alliance · league · confederacy
-
+- **Judit 3:6** καὶ κατέβη ἐπὶ τὴν παραλίαν αὐτὸς καὶ ἡ δύναμις αὐτοῦ καὶ ἐφρούρωσε τὰς πόλεις τὰς ὑψηλὰς καὶ ἔλαβεν ἐξ αὐτῶν εἰς **συμμαχίαν** ἄνδρας ἐπιλέκτους
+  Then came he down toward the sea coast, both he and his army, and set garrisons in the high cities, and took out of them chosen men for <u>aid</u>.
+- **Judit 7:1** τῇ δὲ ἐπαύριον παρήγγειλεν Ολοφέρνης πάσῃ τῇ στρατιᾷ αὐτοῦ καὶ παντὶ τῷ λαῷ αὐτοῦ οἳ παρεγένοντο ἐπὶ τὴν **συμμαχίαν** αὐτοῦ ἀναζευγνύειν ἐπὶ Βαιτυλουα καὶ τὰς ἀναβάσεις τῆς ὀρεινῆς προκαταλαμβάνεσθαι καὶ ποιεῖν πόλεμον πρὸς τοὺς υἱοὺς Ισραηλ
+  The next day Holofernes commanded all his army, and all his people which were come <u>to take his part</u>, that they should remove their camp against Bethulia, to take aforehand the ascents of the hill country, and to make war against the children of Israel.
 - **1 Makk 8:17** καὶ ἐπελέξατο Ιουδας τὸν Εὐπόλεμον υἱὸν Ιωαννου τοῦ Ακκως καὶ Ἰάσονα υἱὸν Ελεαζαρου καὶ ἀπέστειλεν αὐτοὺς εἰς Ῥώμην στῆσαι φιλίαν καὶ **συμμαχίαν**
   In consideration of these things, Judas chose Eupolemus the son of John, the son of Accos, and Jason the son of Eleazar, and sent them to Rome, to make a league of amity and <u>confederacy</u> with them,
 - **1 Makk 8:20** Ιουδας ὁ καὶ Μακκαβαῖος καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ τὸ πλῆθος τῶν Ιουδαίων ἀπέστειλαν ἡμᾶς πρὸς ὑμᾶς στῆσαι μεθ᾿ ὑμῶν **συμμαχίαν** καὶ εἰρήνην καὶ γραφῆναι ἡμᾶς συμμάχους καὶ φίλους ὑμῶν
   Judas Maccabeus with his brethren, and the people of the Jews, have sent us unto you, to make a <u>confederacy</u> and peace with you, and that we might be registered your confederates and friends.
 - **1 Makk 8:22** καὶ τοῦτο τὸ ἀντίγραφον τῆς ἐπιστολῆς ἧς ἀντέγραψαν ἐπὶ δέλτοις χαλκαῖς καὶ ἀπέστειλαν εἰς Ιερουσαλημ εἶναι παρ᾿ αὐτοῖς ἐκεῖ μνημόσυνον εἰρήνης καὶ **συμμαχίας**
   And this is the copy of the epistle which the senate wrote back again in tables of brass, and sent to Jerusalem, that there they might have by them a memorial of peace and <u>confederacy</u>:
+- **1 Makk 11:60** καὶ ἐξῆλθεν Ιωναθαν καὶ διεπορεύετο πέραν τοῦ ποταμοῦ καὶ ἐν ταῖς πόλεσιν καὶ ἠθροίσθησαν πρὸς αὐτὸν πᾶσα δύναμις Συρίας εἰς **συμμαχίαν** καὶ ἦλθεν εἰς Ἀσκαλῶνα καὶ ἀπήντησαν αὐτῷ οἱ ἐκ τῆς πόλεως ἐνδόξως
+  Then Jonathan went forth, and passed through the cities beyond the water, and all the forces of Syria gathered themselves unto him for to <u>help</u> him: and when he came to Ascalon, they of the city met him honourably.
 - **1 Makk 12:3** καὶ ἐπορεύθησαν εἰς Ῥώμην καὶ εἰσῆλθον εἰς τὸ βουλευτήριον καὶ εἶπον Ιωναθαν ὁ ἀρχιερεὺς καὶ τὸ ἔθνος τῶν Ιουδαίων ἀπέστειλεν ἡμᾶς ἀνανεώσασθαι τὴν φιλίαν ἑαυτοῖς καὶ τὴν **συμμαχίαν** κατὰ τὸ πρότερον
   So they went unto Rome, and entered into the senate, and said, Jonathan the high priest, and the people of the Jews, sent us unto you, to the end ye should renew the friendship, which ye had with them, and <u>league</u>, as in former time.
 - **1 Makk 12:8** καὶ ἐπεδέξατο ὁ Ονιας τὸν ἄνδρα τὸν ἀπεσταλμένον ἐνδόξως καὶ ἔλαβεν τὰς ἐπιστολάς ἐν αἷς διεσαφεῖτο περὶ **συμμαχίας** καὶ φιλίας
@@ -91,24 +91,11 @@ Possible translations: alliance · league · confederacy
   The Jews' ambassadors, our friends and confederates, came unto us to renew the old friendship and <u>league</u>, being sent from Simon the high priest, and from the people of the Jews:
 - **2 Makk 4:11** καὶ τὰ κείμενα τοῖς Ιουδαίοις φιλάνθρωπα βασιλικὰ διὰ Ιωάννου τοῦ πατρὸς Εὐπολέμου τοῦ ποιησαμένου τὴν πρεσβείαν ὑπὲρ φιλίας καὶ **συμμαχίας** πρὸς τοὺς Ῥωμαίους παρώσας καὶ τὰς μὲν νομίμους καταλύων πολιτείας παρανόμους ἐθισμοὺς ἐκαίνιζεν
   And the royal privileges granted of special favour to the Jews by the means of John the father of Eupolemus, who went ambassador to Rome for amity and <u>aid</u>, he took away; and putting down the governments which were according to the law, he brought up new customs against the law:
-- **3 Makk 3:21** ἐν δὲ τούτοις πρὸς τοὺς ὁμοφύλους αὐτῶν ἀμνησικακίαν ἅπασιν γνωρίζοντες διά τε τὴν **συμμαχίαν** καὶ τὰ πεπιστευμένα μετὰ ἁπλότητος αὐτοῖς ἀρχῆθεν μύρια πράγματα τολμήσαντες ἐξαλλοιῶσαι ἐβουλήθημεν καὶ πολιτείας αὐτοὺς Ἀλεξανδρέων καταξιῶσαι καὶ μετόχους τῶν ἀεὶ ἱερῶν καταστῆσαι
+- **3 Makk 3:14** τῆς εἰς τὴν Ἀσίαν γενομένης ἡμῖν ἐπιστρατείας ἧς ἴστε καὶ αὐτοί τῇ τῶν θεῶν ἀπροπτώτῳ **συμμαχίᾳ** κατὰ λόγον ἐπὶ τέλος ἀχθείσης
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-
-## B. Hulp in de strijd, hulptroepen
-EN: Help in battle, auxiliary troops
-
-Mogelijke vertalingen: hulptroepen · steun · bijstand
-Possible translations: auxiliaries · support · aid
-
-- **Judit 3:6** καὶ κατέβη ἐπὶ τὴν παραλίαν αὐτὸς καὶ ἡ δύναμις αὐτοῦ καὶ ἐφρούρωσε τὰς πόλεις τὰς ὑψηλὰς καὶ ἔλαβεν ἐξ αὐτῶν εἰς **συμμαχίαν** ἄνδρας ἐπιλέκτους
-  Then came he down toward the sea coast, both he and his army, and set garrisons in the high cities, and took out of them chosen men for <u>aid</u>.
-- **Judit 7:1** τῇ δὲ ἐπαύριον παρήγγειλεν Ολοφέρνης πάσῃ τῇ στρατιᾷ αὐτοῦ καὶ παντὶ τῷ λαῷ αὐτοῦ οἳ παρεγένοντο ἐπὶ τὴν **συμμαχίαν** αὐτοῦ ἀναζευγνύειν ἐπὶ Βαιτυλουα καὶ τὰς ἀναβάσεις τῆς ὀρεινῆς προκαταλαμβάνεσθαι καὶ ποιεῖν πόλεμον πρὸς τοὺς υἱοὺς Ισραηλ
-  The next day Holofernes commanded all his army, and all his people which were come <u>to take his part</u>, that they should remove their camp against Bethulia, to take aforehand the ascents of the hill country, and to make war against the children of Israel.
-- **1 Makk 11:60** καὶ ἐξῆλθεν Ιωναθαν καὶ διεπορεύετο πέραν τοῦ ποταμοῦ καὶ ἐν ταῖς πόλεσιν καὶ ἠθροίσθησαν πρὸς αὐτὸν πᾶσα δύναμις Συρίας εἰς **συμμαχίαν** καὶ ἦλθεν εἰς Ἀσκαλῶνα καὶ ἀπήντησαν αὐτῷ οἱ ἐκ τῆς πόλεως ἐνδόξως
-  Then Jonathan went forth, and passed through the cities beyond the water, and all the forces of Syria gathered themselves unto him for to <u>help</u> him: and when he came to Ascalon, they of the city met him honourably.
-- **3 Makk 3:14** τῆς εἰς τὴν Ἀσίαν γενομένης ἡμῖν ἐπιστρατείας ἧς ἴστε καὶ αὐτοί τῇ τῶν θεῶν ἀπροπτώτῳ **συμμαχίᾳ** κατὰ λόγον ἐπὶ τέλος ἀχθείσης
+- **3 Makk 3:21** ἐν δὲ τούτοις πρὸς τοὺς ὁμοφύλους αὐτῶν ἀμνησικακίαν ἅπασιν γνωρίζοντες διά τε τὴν **συμμαχίαν** καὶ τὰ πεπιστευμένα μετὰ ἁπλότητος αὐτοῖς ἀρχῆθεν μύρια πράγματα τολμήσαντες ἐξαλλοιῶσαι ἐβουλήθημεν καὶ πολιτείας αὐτοὺς Ἀλεξανδρέων καταξιῶσαι καὶ μετόχους τῶν ἀεὶ ἱερῶν καταστῆσαι
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.

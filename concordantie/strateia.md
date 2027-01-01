@@ -10,9 +10,6 @@ voorkomens: deutero 1 · NT 2 · Brenton 1
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: στρατός (leger). στρατεύομαι is dus letterlijk “als leger of soldaat optrekken”. Het is niet verwant aan πόλεμος (oorlog); het naamwoord bij dit werkwoord is στρατεία (veldtocht, krijgsdienst).
-EN: Base word: στρατός (army). So στρατεύομαι is literally “to march out as an army or soldier”. It is not related to πόλεμος (war); the noun that goes with this verb is στρατεία (campaign, military service).
-
 - [στρατεύω](strateuo.md) · werkwoord · te velde trekken, als soldaat dienen · LXX 3 · deutero 4 · NT 7 · alleen Brenton 1
   EN: [στρατεύω](strateuo.md) · verb · go on campaign, serve as a soldier · LXX 3 · deutero 4 · NT 7 · Brenton only 1
 - [στρατιά](stratia.md) · zelfstandig naamwoord · leger, hemelse legermacht · LXX 28 · deutero 13 · NT 2
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: στρατεύω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: στρατεύω.
 
-## A. Veldtocht, krijgsdienst; hier overdrachtelijk: strijd voor het geloof
-EN: Campaign, military service; here figurative: the fight for faith
-
-Mogelijke vertalingen: strijd · veldtocht · krijgsdienst
-Possible translations: warfare · campaign · military service
+## Vindplaatsen
+EN: Occurrences
 
 - **1 Aanv 20:1** Καὶ ἐγένετο ἐν τῷ ἐπιόντι ἔτει ἐν τῇ ἐξόδῳ τῶν βασιλέων καὶ ἤγαγεν Ἰωὰβ πᾶσαν τὴν δὺναμιν τῆς **στρατείας**, καὶ ἔφθειραν τὴν χώραν υἱῶν Ἀμμών· καὶ ἦλθεν καὶ περιεκάθισεν τὴν Ῥάββαν. καὶ Δαυεὶδ ἐκάθητο ἐν Ἰερουσαλήμ· καὶ ἐπάταξεν τὴν Ῥαββὰ καὶ κατέσκαψεν αὐτήν.
   And it came to pass at the return of the year, at the time of the going forth of kings to war, that Joab gathered the whole force of the <u>army</u>, and they ravaged the land of the children of Ammon; and he came and besieged Rabba. But David abode in Jerusalem. And Joab smote Rabba and destroyed it.

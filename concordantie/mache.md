@@ -11,9 +11,6 @@ jakobos 4: 1
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: μάχομαι (vechten). Of μάχαιρα (zwaard, mes) hierbij hoort, is onzeker; dat woord is daarom niet opgenomen.
-EN: Base word: μάχομαι (fight). Whether μάχαιρα (sword, knife) belongs here is uncertain, so it is not included.
-
 - [μάχομαι](machomai.md) · werkwoord · vechten, twisten · LXX 20 · deutero 2 · NT 4
   EN: [μάχομαι](machomai.md) · verb · fight, quarrel · LXX 20 · deutero 2 · NT 4
 - [μαχητής](machetes.md) · zelfstandig naamwoord · strijder · LXX 22
@@ -66,12 +63,13 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
 EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
-## A. Gevecht in een veldslag
-EN: Fighting in battle
+## Vindplaatsen
+EN: Occurrences
 
-Mogelijke vertalingen: gevecht · slag · strijd
-Possible translations: battle · fight · combat
-
+- **Gen 13:7** καὶ ἐγένετο **μάχη** ἀνὰ μέσον τῶν ποιμένων τῶν κτηνῶν τοῦ Αβραμ καὶ ἀνὰ μέσον τῶν ποιμένων τῶν κτηνῶν τοῦ Λωτ οἱ δὲ Χαναναῖοι καὶ οἱ Φερεζαῖοι τότε κατῴκουν τὴν γῆν
+  And there was a <u>strife</u> between the herdmen of Abram's cattle, and the herdmen of Lot's cattle, and the Chananites and the Pherezites then inhabited the land.
+- **Gen 13:8** εἶπεν δὲ Αβραμ τῷ Λωτ μὴ ἔστω **μάχη** ἀνὰ μέσον ἐμοῦ καὶ σοῦ καὶ ἀνὰ μέσον τῶν ποιμένων μου καὶ ἀνὰ μέσον τῶν ποιμένων σου ὅτι ἄνθρωποι ἀδελφοὶ ἡμεῖς ἐσμεν
+  And Abram said to Lot, Let there not be a <u>strife</u> between me and thee, and between my herdmen and thy herdmen, for we are brethren.
 - **Joz 4:13** τετρακισμύριοι εὔζωνοι εἰς **μάχην** διέβησαν ἐναντίον κυρίου εἰς πόλεμον πρὸς τὴν Ιεριχω πόλιν
   Forty thousand armed for <u>battle</u> went over before the Lord to war, to the city of Jericho.
 - **Richt 20:38** καὶ σημεῖον ἦν τοῖς υἱοῖς Ισραηλ μετὰ τοῦ ἐνέδρου τῆς **μάχης** ἀνενέγκαι αὐτοὺς σύσσημον καπνοῦ ἀπὸ τῆς πόλεως
@@ -80,6 +78,8 @@ Possible translations: battle · fight · combat
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A-text of Judges; Brenton translates the B-text.
+- **2 Koninkr 22:44** καὶ ῥύσῃ με ἐκ **μάχης** λαῶν φυλάξεις με εἰς κεφαλὴν ἐθνῶν λαός ὃν οὐκ ἔγνων ἐδούλευσάν μοι
+  And thou shalt deliver me from the <u>striving</u> of the peoples, thou shalt keep me to be the head of the Gentiles: a people which I knew not served me.
 - **1 Esdr 1:28** καὶ εἶπεν ὁ βασιλεὺς τοῖς παισὶν αὐτοῦ ἀποστήσατέ με ἀπὸ τῆς **μάχης** ἠσθένησα γὰρ λίαν καὶ εὐθέως ἀπέστησαν αὐτὸν οἱ παῖδες αὐτοῦ ἀπὸ τῆς παρατάξεως
   Then said the king unto his servants, Carry me away out of the <u>battle</u>; for I am very weak. And immediately his servants took him away out of the battle.
   NB: Bij Brenton 1:30.
@@ -96,21 +96,6 @@ Possible translations: battle · fight · combat
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-- **Job 38:23** ἀπόκειται δέ σοι εἰς ὥραν ἐχθρῶν εἰς ἡμέραν πολέμου καὶ **μάχης**
-  And is there a store of them, for thee against the time of thine enemies, for the day of wars and <u>battle</u>?
-
-## B. Twist en ruzie tussen mensen
-EN: Strife and quarrels between people
-
-Mogelijke vertalingen: twist · ruzie · gevecht
-Possible translations: strife · quarrel · fighting
-
-- **Gen 13:7** καὶ ἐγένετο **μάχη** ἀνὰ μέσον τῶν ποιμένων τῶν κτηνῶν τοῦ Αβραμ καὶ ἀνὰ μέσον τῶν ποιμένων τῶν κτηνῶν τοῦ Λωτ οἱ δὲ Χαναναῖοι καὶ οἱ Φερεζαῖοι τότε κατῴκουν τὴν γῆν
-  And there was a <u>strife</u> between the herdmen of Abram's cattle, and the herdmen of Lot's cattle, and the Chananites and the Pherezites then inhabited the land.
-- **Gen 13:8** εἶπεν δὲ Αβραμ τῷ Λωτ μὴ ἔστω **μάχη** ἀνὰ μέσον ἐμοῦ καὶ σοῦ καὶ ἀνὰ μέσον τῶν ποιμένων μου καὶ ἀνὰ μέσον τῶν ποιμένων σου ὅτι ἄνθρωποι ἀδελφοὶ ἡμεῖς ἐσμεν
-  And Abram said to Lot, Let there not be a <u>strife</u> between me and thee, and between my herdmen and thy herdmen, for we are brethren.
-- **2 Koninkr 22:44** καὶ ῥύσῃ με ἐκ **μάχης** λαῶν φυλάξεις με εἰς κεφαλὴν ἐθνῶν λαός ὃν οὐκ ἔγνων ἐδούλευσάν μοι
-  And thou shalt deliver me from the <u>striving</u> of the peoples, thou shalt keep me to be the head of the Gentiles: a people which I knew not served me.
 - **Gez 15:18** ἀνὴρ θυμώδης παρασκευάζει **μάχας** μακρόθυμος δὲ καὶ τὴν μέλλουσαν καταπραΰνει
   A passionate man stirs up <u>strife</u>; but he that is slow to anger appeases even a rising one.
 - **Gez 17:1** κρείσσων ψωμὸς μεθ᾿ ἡδονῆς ἐν εἰρήνῃ ἢ οἶκος πλήρης πολλῶν ἀγαθῶν καὶ ἀδίκων θυμάτων μετὰ **μάχης**
@@ -135,6 +120,8 @@ Possible translations: strife · quarrel · fighting
   Milk out milk, and there shall be butter, and if thou wring one's nostrils there shall come out blood: so if thou extort words, there will come forth quarrels and <u>strifes</u>.
   NB: Bij Brenton 24:53.
   Note: Brenton: 24:53.
+- **Job 38:23** ἀπόκειται δέ σοι εἰς ὥραν ἐχθρῶν εἰς ἡμέραν πολέμου καὶ **μάχης**
+  And is there a store of them, for thee against the time of thine enemies, for the day of wars and <u>battle</u>?
 - **Sir 6:9** καὶ ἔστιν φίλος μετατιθέμενος εἰς ἔχθραν καὶ **μάχην** ὀνειδισμοῦ σου ἀποκαλύψει
   And there is a friend, who being turned to enmity and <u>strife</u> will discover thy reproach.
 - **Sir 8:16** μετὰ θυμώδους μὴ ποιήσῃς **μάχην** καὶ μὴ διαπορεύου μετ᾿ αὐτοῦ τὴν ἔρημον ὅτι ὡς οὐδὲν ἐν ὀφθαλμοῖς αὐτοῦ αἷμα καὶ ὅπου οὐκ ἔστιν βοήθεια καταβαλεῖ σε
@@ -157,19 +144,12 @@ Possible translations: strife · quarrel · fighting
   If ye fast for quarrels and <u>strifes</u>, and smite the lowly with your fists, wherefore do ye fast to me as ye do this day, so that your voice may be heard in crying?
 - **2 Kor 7:5** Καὶ γὰρ ἐλθόντων ἡμῶν εἰς Μακεδονίαν οὐδεμίαν ἔσχηκεν ἄνεσιν ἡ σὰρξ ἡμῶν, ἀλλ’ ἐν παντὶ θλιβόμενοι· ἔξωθεν **μάχαι**, ἔσωθεν φόβοι.
   For, when we were come into Macedonia, our flesh had no rest, but we were troubled on every side; without were <u>fightings</u>, within were fears. *(KJV)*
-- **Jak 4:1** Πόθεν πόλεμοι καὶ πόθεν **μάχαι** ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν;
-  From whence come wars and <u>fightings</u> among you? come they not hence, even of your lusts that war in your members? *(KJV)*
-
-## C. Twist over woorden en leer
-EN: Disputes about words and teaching
-
-Mogelijke vertalingen: woordenstrijd · twist · geschil
-Possible translations: dispute · quarrel · controversy
-
 - **2 Tim 2:23** τὰς δὲ μωρὰς καὶ ἀπαιδεύτους ζητήσεις παραιτοῦ, εἰδὼς ὅτι γεννῶσιν **μάχας·**
   But foolish and unlearned questions avoid, knowing that they do gender <u>strifes</u>. *(KJV)*
 - **Tit 3:9** μωρὰς δὲ ζητήσεις καὶ γενεαλογίας καὶ ἔριν καὶ **μάχας** νομικὰς περιΐστασο· εἰσὶν γὰρ ἀνωφελεῖς καὶ μάταιοι.
   But avoid foolish questions, and genealogies, and contentions, and <u>strivings</u> about the law; for they are unprofitable and vain. *(KJV)*
+- **Jak 4:1** Πόθεν πόλεμοι καὶ πόθεν **μάχαι** ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν;
+  From whence come wars and <u>fightings</u> among you? come they not hence, even of your lusts that war in your members? *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

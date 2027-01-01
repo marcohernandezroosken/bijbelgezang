@@ -10,9 +10,6 @@ voorkomens: LXX 41 · deutero 9
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά, στρατεύομαι) en “gevecht” (μάχη) horen bij andere stammen.
-EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
-
 - [πόλεμος](polemos.md) · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1
   EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1
 - [πολεμέω](polemeo.md) · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: πόλεμος, πολεμέω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: πόλεμος, πολεμέω.
 
-## A. Krijgsman, soldaat
-EN: Man of war, soldier
-
-Mogelijke vertalingen: krijgsman · strijder · soldaat
-Possible translations: warrior · fighter · soldier
+## Vindplaatsen
+EN: Occurrences
 
 - **Num 31:27** καὶ διελεῖτε τὰ σκῦλα ἀνὰ μέσον τῶν **πολεμιστῶν** τῶν ἐκπορευομένων εἰς τὴν παράταξιν καὶ ἀνὰ μέσον πάσης συναγωγῆς
   And ye shall divide the spoils between the <u>warriors</u> that went out to battle, and the whole congregation.
@@ -125,8 +119,14 @@ Possible translations: warrior · fighter · soldier
   Then camped Antiochus against Dora, having with him an hundred and twenty thousand <u>men of war</u>, and eight thousand horsemen.
 - **1 Makk 16:4** καὶ ἐπέλεξεν ἐκ τῆς χώρας εἴκοσι χιλιάδας ἀνδρῶν **πολεμιστῶν** καὶ ἱππεῖς καὶ ἐπορεύθησαν ἐπὶ τὸν Κενδεβαῖον καὶ ἐκοιμήθησαν ἐν Μωδεϊν
   So he chose out of the country twenty thousand <u>men of war</u> with horsemen, who went out against Cendebeus, and rested that night at Modin.
+- **Wijsh 18:15** ὁ παντοδύναμός σου λόγος ἀπ᾿ οὐρανῶν ἐκ θρόνων βασιλείων ἀπότομος **πολεμιστὴς** εἰς μέσον τῆς ὀλεθρίας ἥλατο γῆς ξίφος ὀξὺ τὴν ἀνυπόκριτον ἐπιταγήν σου φέρων
+  thine Almighty word leaped from heaven out of thy royal throne, as a fierce <u>man of war</u> into the midst of a land of destruction,
 - **Sir 26:28** ἐπὶ δυσὶ λελύπηται ἡ καρδία μου καὶ ἐπὶ τῷ τρίτῳ θυμός μοι ἐπῆλθεν ἀνὴρ **πολεμιστὴς** ὑστερῶν δι᾿ ἔνδειαν καὶ ἄνδρες συνετοὶ ἐὰν σκυβαλισθῶσιν ἐπανάγων ἀπὸ δικαιοσύνης ἐπὶ ἁμαρτίαν ὁ κύριος ἑτοιμάσει εἰς ῥομφαίαν αὐτόν
   There be two things that grieve my heart; and the third maketh me angry: a <u>man of war</u> that suffereth poverty; and men of understanding that are not set by: and one that returneth from righteousness to sin; the Lord prepareth such an one for the sword.
+- **Joël 2:7** ὡς μαχηταὶ δραμοῦνται καὶ ὡς ἄνδρες **πολεμισταὶ** ἀναβήσονται ἐπὶ τὰ τείχη καὶ ἕκαστος ἐν τῇ ὁδῷ αὐτοῦ πορεύσεται καὶ οὐ μὴ ἐκκλίνωσιν τὰς τρίβους αὐτῶν
+  As <u>warriors</u> shall they run, and as men of war shall they mount on the walls; and each shall move in his right path, and they shall not turn aside from their tracks:
+- **Joël 4:9** κηρύξατε ταῦτα ἐν τοῖς ἔθνεσιν ἁγιάσατε πόλεμον ἐξεγείρατε τοὺς μαχητάς προσαγάγετε καὶ ἀναβαίνετε πάντες ἄνδρες **πολεμισταί**
+  Proclaim these things among the Gentiles; declare war, arouse the warriors, draw near and go up, all ye <u>men of war</u>.
 - **Jes 3:2** γίγαντα καὶ ἰσχύοντα καὶ ἄνθρωπον **πολεμιστὴν** καὶ δικαστὴν καὶ προφήτην καὶ στοχαστὴν καὶ πρεσβύτερον
   the great and mighty man, the <u>warrior</u> and the judge, and the prophet, and the counsellor, and the elder,
 - **Jer 27:30** διὰ τοῦτο πεσοῦνται οἱ νεανίσκοι αὐτῆς ἐν ταῖς πλατείαις αὐτῆς καὶ πάντες οἱ ἄνδρες οἱ **πολεμισταὶ** αὐτῆς ῥιφήσονται εἶπεν κύριος
@@ -143,19 +143,6 @@ Possible translations: warrior · fighter · soldier
   Persians and Lydians and Libyans were in thine army: thy <u>warriors</u> hung in thee shields and helmets; these gave thee thy glory.
 - **Ezech 27:27** ἦσαν δυνάμεις σου καὶ ὁ μισθός σου καὶ τῶν συμμίκτων σου καὶ οἱ κωπηλάται σου καὶ οἱ κυβερνῆταί σου καὶ οἱ σύμβουλοί σου καὶ οἱ σύμμικτοί σου ἐκ τῶν συμμίκτων σου καὶ πάντες οἱ ἄνδρες οἱ **πολεμισταί** σου οἱ ἐν σοὶ καὶ πᾶσα ἡ συναγωγή σου ἐν μέσῳ σου πεσοῦνται ἐν καρδίᾳ θαλάσσης ἐν τῇ ἡμέρᾳ τῆς πτώσεώς σου
   Thy forces, and thy gain, and that of thy traders, and thy rowers, and thy pilots, and thy counsellors, and they that traffic with thee, and all thy <u>warriors</u> that are in thee: and all thy company in the midst of thee shall perish in the heart of the sea, in the day of thy fall.
-
-## B. In beeldspraak en profetische oproepen
-EN: In imagery and prophetic summons
-
-Mogelijke vertalingen: krijgsman · strijder · krijger
-Possible translations: warrior · fighter · man of war
-
-- **Wijsh 18:15** ὁ παντοδύναμός σου λόγος ἀπ᾿ οὐρανῶν ἐκ θρόνων βασιλείων ἀπότομος **πολεμιστὴς** εἰς μέσον τῆς ὀλεθρίας ἥλατο γῆς ξίφος ὀξὺ τὴν ἀνυπόκριτον ἐπιταγήν σου φέρων
-  thine Almighty word leaped from heaven out of thy royal throne, as a fierce <u>man of war</u> into the midst of a land of destruction,
-- **Joël 2:7** ὡς μαχηταὶ δραμοῦνται καὶ ὡς ἄνδρες **πολεμισταὶ** ἀναβήσονται ἐπὶ τὰ τείχη καὶ ἕκαστος ἐν τῇ ὁδῷ αὐτοῦ πορεύσεται καὶ οὐ μὴ ἐκκλίνωσιν τὰς τρίβους αὐτῶν
-  As <u>warriors</u> shall they run, and as men of war shall they mount on the walls; and each shall move in his right path, and they shall not turn aside from their tracks:
-- **Joël 4:9** κηρύξατε ταῦτα ἐν τοῖς ἔθνεσιν ἁγιάσατε πόλεμον ἐξεγείρατε τοὺς μαχητάς προσαγάγετε καὶ ἀναβαίνετε πάντες ἄνδρες **πολεμισταί**
-  Proclaim these things among the Gentiles; declare war, arouse the warriors, draw near and go up, all ye <u>men of war</u>.
 - **Ezech 39:20** καὶ ἐμπλησθήσεσθε ἐπὶ τῆς τραπέζης μου ἵππον καὶ ἀναβάτην γίγαντα καὶ πάντα ἄνδρα **πολεμιστήν** λέγει κύριος
   And ye shall be filled at my table, eating horse, and rider, and mighty man, and every <u>warrior</u>, saith the Lord.
 

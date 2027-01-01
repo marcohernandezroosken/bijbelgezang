@@ -13,10 +13,8 @@ Opbouw van zo'n bestand:
     jakobos 4: 1, 2
     ---
     # ἀντιλογία
-    ## A. Omschrijving van de groep
-    EN: Description of the group
-    Mogelijke vertalingen: geschil · twistzaak · rechtszaak
-    Possible translations: dispute · controversy · lawsuit
+    ## Vindplaatsen
+    EN: Occurrences
     - **Ex 18:16** ὅταν γὰρ γένηται αὐτοῖς **ἀντιλογία** καὶ ἔλθωσι πρός με ...
       For whenever there is a <u>dispute</u> among them ...
       NB: Nederlandse opmerking bij dit vers
@@ -34,10 +32,14 @@ Opbouw van zo'n bestand:
 
 Tweetalig (Marco 15 dec. 2026): alles wat beschrijving is staat in het Nederlands en het Engels; een
 schakelaar NL | EN bovenaan (`bg_taal` in localStorage) toont één van beide. Een regel `EN: ...` direct onder
-een kop of alinea is de Engelse versie daarvan; `Mogelijke vertalingen:`/`Possible translations:`,
+een kop of alinea is de Engelse versie daarvan;
 `*Bron:`/`*Source:` en bij een vers `NB:`/`Note:` zijn de twee talen naast elkaar. De standaardinleiding
 (werkwijze, doorzochte teksten) en de regel onder de titel komen uit de kop (`soort`, `kind`, `voorkomens`,
 `psalm 17`, `jakobos 4`), niet uit de tekst. Griekse tekst en de Engelse bijbeltekst (Brenton/KJV) staan in beide talen.
+
+De verzen staan op volgorde van de Bijbelboeken, zonder betekenisgroepen, vertaalsuggesties of eigen toelichting
+(Marco 1 jan. 2027: geen AI-tekst). Zelf geschreven groepen mogen nog wel: `## A. kop`, `Mogelijke vertalingen: ...` en
+`Possible translations: ...` worden nog gelezen.
 
 Overzichtspagina bij een bijbelgedeelte (bv. jakobos-4-1-2.md): in de kop `titel:` en `titel en:` in plaats van
 `lemma`. Zo'n pagina krijgt geen standaardinleiding en staat in de index boven de woorden.
@@ -379,8 +381,8 @@ def build(src_dir, out_dir):
     body = (nav(HOME, LEZER) + '\n<h1>' + tw('Concordantie', 'Concordance') + '</h1>\n' + gidslink + vol
             + '<details class="studies" id="woordstudies"><summary>' + tw('Woordstudies', 'Word studies') + f' ({len(entries)})</summary>\n'
             '<p class="uitleg">' + tw(
-                'Uitgewerkte pagina\'s van een kleiner aantal woorden, ingedeeld in groepen, met mogelijke vertalingen en lexicontekst.',
-                'Worked-out pages for a smaller number of words, arranged in groups, with possible translations and lexicon text.') + '</p>\n'
+                'Een kleiner aantal woorden, met alle verzen in het Grieks en Engels en met lexicontekst.',
+                'A smaller number of words, with all verses in Greek and English and with lexicon text.') + '</p>\n'
             + ('<h2>' + tw('Per bijbelgedeelte', 'By passage') + '</h2>\n<ul class="woorden">\n' + '\n'.join(overzicht)
                + '\n</ul>\n<h2>' + tw('Alle woordstudies', 'All word studies') + '</h2>\n' if overzicht else '')
             + '<ul class="woorden">\n' + '\n'.join(items) + '\n</ul></details>')

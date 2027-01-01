@@ -8,16 +8,15 @@ psalm 17: 38
 
 # καταδιώκω
 
-## A. Achtervolgen in oorlog of op de vlucht (letterlijk)
-EN: Pursuing in war or flight (literal)
-
-Mogelijke vertalingen: achtervolgen · nazetten · najagen
-Possible translations: pursue · chase · follow after
+## Vindplaatsen
+EN: Occurrences
 
 - **Gen 14:14** ἀκούσας δὲ Αβραμ ὅτι ᾐχμαλώτευται Λωτ ὁ ἀδελφὸς αὐτοῦ ἠρίθμησεν τοὺς ἰδίους οἰκογενεῖς αὐτοῦ τριακοσίους δέκα καὶ ὀκτώ καὶ **κατεδίωξεν** ὀπίσω αὐτῶν ἕως Δαν
   And Abram having heard that Lot his nephew had been taken captive, numbered his own home-born servants three hundred and eighteen, and <u>pursued after</u> them to Dan.
 - **Gen 31:36** ὠργίσθη δὲ Ιακωβ καὶ ἐμαχέσατο τῷ Λαβαν ἀποκριθεὶς δὲ Ιακωβ εἶπεν τῷ Λαβαν τί τὸ ἀδίκημά μου καὶ τί τὸ ἁμάρτημά μου ὅτι **κατεδίωξας** ὀπίσω μου
   And Jacob was angry, and strove with Laban; and Jacob answered and said to Laban, What is my injustice, and what my sin, that thou hast <u>pursued after</u> me,
+- **Gen 33:13** εἶπεν δὲ αὐτῷ ὁ κύριός μου γινώσκει ὅτι τὰ παιδία ἁπαλώτερα καὶ τὰ πρόβατα καὶ αἱ βόες λοχεύονται ἐπ᾿ ἐμέ ἐὰν οὖν **καταδιώξω** αὐτοὺς ἡμέραν μίαν ἀποθανοῦνται πάντα τὰ κτήνη
+  And he said to him, My lord knows, that the children are very tender, and the flocks and the herds with me are with young; if then I shall <u>drive them hard</u> one day, all the cattle will die.
 - **Gen 35:5** καὶ ἐξῆρεν Ισραηλ ἐκ Σικιμων καὶ ἐγένετο φόβος θεοῦ ἐπὶ τὰς πόλεις τὰς κύκλῳ αὐτῶν καὶ οὐ **κατεδίωξαν** ὀπίσω τῶν υἱῶν Ισραηλ
   So Israel departed from Secima, and the fear of God was upon the cities round about them, and they did not <u>pursue after</u> the children of Israel.
 - **Ex 14:4** ἐγὼ δὲ σκληρυνῶ τὴν καρδίαν Φαραω καὶ **καταδιώξεται** ὀπίσω αὐτῶν καὶ ἐνδοξασθήσομαι ἐν Φαραω καὶ ἐν πάσῃ τῇ στρατιᾷ αὐτοῦ καὶ γνώσονται πάντες οἱ Αἰγύπτιοι ὅτι ἐγώ εἰμι κύριος καὶ ἐποίησαν οὕτως
@@ -32,6 +31,10 @@ Possible translations: pursue · chase · follow after
   And the Amorite who dwelt in that mountain came out to meet you, and <u>pursued</u> you as bees do, and wounded you from Seir to Herma.
 - **Deut 11:4** καὶ ὅσα ἐποίησεν τὴν δύναμιν τῶν Αἰγυπτίων τὰ ἅρματα αὐτῶν καὶ τὴν ἵππον αὐτῶν ὡς ἐπέκλυσεν τὸ ὕδωρ τῆς θαλάσσης τῆς ἐρυθρᾶς ἐπὶ προσώπου αὐτῶν **καταδιωκόντων** αὐτῶν ἐκ τῶν ὀπίσω ὑμῶν καὶ ἀπώλεσεν αὐτοὺς κύριος ἕως τῆς σήμερον ἡμέρας
   and what he did to the host of the Egyptians, and to their chariots, and their cavalry, and their host; how he made the water of the Red Sea to overwhelm the face of them as they <u>pursued after</u> you, and the Lord destroyed them until this day;
+- **Deut 28:22** πατάξαι σε κύριος ἀπορίᾳ καὶ πυρετῷ καὶ ῥίγει καὶ ἐρεθισμῷ καὶ φόνῳ καὶ ἀνεμοφθορίᾳ καὶ τῇ ὤχρᾳ καὶ **καταδιώξονταί** σε ἕως ἂν ἀπολέσωσίν σε
+  The Lord smite thee with distress, and fever, and cold, and inflammation, and blighting, and paleness, and they shall <u>pursue</u> thee until they have destroyed thee.
+- **Deut 28:45** καὶ ἐλεύσονται ἐπὶ σὲ πᾶσαι αἱ κατάραι αὗται καὶ **καταδιώξονταί** σε καὶ καταλήμψονταί σε ἕως ἂν ἐξολεθρεύσῃ σε καὶ ἕως ἂν ἀπολέσῃ σε ὅτι οὐκ εἰσήκουσας τῆς φωνῆς κυρίου τοῦ θεοῦ σου φυλάξαι τὰς ἐντολὰς αὐτοῦ καὶ τὰ δικαιώματα αὐτοῦ ὅσα ἐνετείλατό σοι
+  And all these curses shall come upon thee, and shall <u>pursue</u> thee, and shall overtake thee, until he shall have consumed thee, and until he shall have destroyed thee; because thou didst not hearken to the voice of the Lord thy God, to keep his commands, and his ordinances which he has commanded thee.
 - **Joz 2:5** ὡς δὲ ἡ πύλη ἐκλείετο ἐν τῷ σκότει καὶ οἱ ἄνδρες ἐξῆλθον οὐκ ἐπίσταμαι ποῦ πεπόρευνται **καταδιώξατε** ὀπίσω αὐτῶν εἰ καταλήμψεσθε αὐτούς
   but when the gate was shut in the evening, the men went out; I know not whither they are gone: <u>follow after</u> them, if ye may overtake them.
 - **Joz 2:7** καὶ οἱ ἄνδρες **κατεδίωξαν** ὀπίσω αὐτῶν ὁδὸν τὴν ἐπὶ τοῦ Ιορδάνου ἐπὶ τὰς διαβάσεις καὶ ἡ πύλη ἐκλείσθη καὶ ἐγένετο ὡς ἐξήλθοσαν οἱ διώκοντες ὀπίσω αὐτῶν
@@ -82,6 +85,14 @@ Possible translations: pursue · chase · follow after
   And Saul and his men went to seek him: and they brought word to David, and he went down to the rock that was in the wilderness of Maon: and Saul heard, and <u>followed after</u> David to the wilderness of Maon.
 - **1 Koninkr 23:28** καὶ ἀνέστρεψεν Σαουλ μὴ **καταδιώκειν** ὀπίσω Δαυιδ καὶ ἐπορεύθη εἰς συνάντησιν τῶν ἀλλοφύλων διὰ τοῦτο ἐπεκλήθη ὁ τόπος ἐκεῖνος Πέτρα ἡ μερισθεῖσα
   So Saul returned from <u>following after</u> David, and went to meet the Philistines: therefore that place was called The divided Rock.
+- **1 Koninkr 24:15** καὶ νῦν ὀπίσω τίνος σὺ ἐκπορεύῃ βασιλεῦ Ισραηλ ὀπίσω τίνος **καταδιώκεις** σύ ὀπίσω κυνὸς τεθνηκότος καὶ ὀπίσω ψύλλου ἑνός
+  And now after whom dost thou come forth, O king of Israel? after whom dost thou <u>pursue</u>? after a dead dog, and after a flea?
+- **1 Koninkr 25:29** καὶ ἀναστήσεται ἄνθρωπος **καταδιώκων** σε καὶ ζητῶν τὴν ψυχήν σου καὶ ἔσται ἡ ψυχὴ κυρίου μου ἐνδεδεμένη ἐν δεσμῷ τῆς ζωῆς παρὰ κυρίῳ τῷ θεῷ καὶ ψυχὴν ἐχθρῶν σου σφενδονήσεις ἐν μέσῳ τῆς σφενδόνης
+  And if a man shall rise up <u>persecuting</u> thee and seeking thy life, yet shall the life of my lord be bound up in the bundle of life with the Lord God, and thou shalt whirl the life of thine enemies as in the midst of a sling.
+- **1 Koninkr 26:18** καὶ εἶπεν ἵνα τί τοῦτο **καταδιώκει** ὁ κύριός μου ὀπίσω τοῦ δούλου αὐτοῦ ὅτι τί ἡμάρτηκα καὶ τί εὑρέθη ἐν ἐμοὶ ἀδίκημα
+  And he said, Why does my lord thus <u>pursue after</u> his servant? for in what have I sinned? and what unrighteousness has been found in me?
+- **1 Koninkr 26:20** καὶ νῦν μὴ πέσοι τὸ αἷμά μου ἐπὶ τὴν γῆν ἐξ ἐναντίας προσώπου κυρίου ὅτι ἐξελήλυθεν ὁ βασιλεὺς Ισραηλ ζητεῖν τὴν ψυχήν μου καθὼς **καταδιώκει** ὁ νυκτικόραξ ἐν τοῖς ὄρεσιν
+  And now let not my blood fall to the ground before the Lord, for the king of Israel has come forth to seek thy life, as the night hawk <u>pursues</u> its prey in the mountains.
 - **1 Koninkr 30:8** καὶ ἐπηρώτησεν Δαυιδ διὰ τοῦ κυρίου λέγων εἰ **καταδιώξω** ὀπίσω τοῦ γεδδουρ τούτου εἰ καταλήμψομαι αὐτούς καὶ εἶπεν αὐτῷ **καταδίωκε** ὅτι καταλαμβάνων καταλήμψῃ καὶ ἐξαιρούμενος ἐξελῇ
   And David enquired of the Lord, saying, Shall I <u>pursue after</u> this troop? shall I overtake them? and he said to him, <u>Pursue</u>, for thou shalt surely overtake them, and thou shalt surely rescue the captives.
 - **1 Koninkr 30:10** καὶ **κατεδίωξεν** ἐν τετρακοσίοις ἀνδράσιν ὑπέστησαν δὲ διακόσιοι ἄνδρες οἵτινες ἐκάθισαν πέραν τοῦ χειμάρρου τοῦ Βοσορ
@@ -110,6 +121,10 @@ Possible translations: pursue · chase · follow after
   And thou didst cleave the sea before them, and they passed through the midst of the sea on dry land; and thou didst cast into the deep them that were about to <u>pursue</u> them, as a stone in the mighty water.
   NB: Bij Brenton Nehemias 9:11.
   Note: Brenton: Neh 9:11.
+- **Judit 16:2** ὅτι θεὸς συντρίβων πολέμους κύριος ὅτι εἰς παρεμβολὰς αὐτοῦ ἐν μέσῳ λαοῦ ἐξείλατό με ἐκ χειρὸς **καταδιωκόντων** με
+  For God breaketh the battles: for among the camps in the midst of the people he hath delivered me out of the hands of them that <u>persecuted</u> me.
+  NB: Bij Brenton Judith 16:3.
+  Note: Brenton: Jdt 16:3.
 - **1 Makk 7:45** καὶ **κατεδίωκον** αὐτοὺς ὁδὸν ἡμέρας μιᾶς ἀπὸ Αδασα ἕως τοῦ ἐλθεῖν εἰς Γαζηρα καὶ ἐσάλπιζον ὀπίσω αὐτῶν ταῖς σάλπιγξιν τῶν σημασιῶν
   Then they <u>pursued after</u> them a day's journey, from Adasa unto Gazera, sounding an alarm after them with their trumpets.
 - **1 Makk 10:78** καὶ **κατεδίωξεν** ὀπίσω αὐτοῦ εἰς Ἄζωτον καὶ συνῆψαν αἱ παρεμβολαὶ εἰς πόλεμον
@@ -118,49 +133,28 @@ Possible translations: pursue · chase · follow after
   Then Jonathan <u>pursued after</u> them, but overtook them not: for they were gone over the river Eleutherus.
 - **1 Makk 16:9** τότε ἐτραυματίσθη Ιουδας ὁ ἀδελφὸς Ιωαννου Ιωαννης δὲ **κατεδίωξεν** αὐτούς ἕως ἦλθεν εἰς Κεδρων ἣν ᾠκοδόμησεν
   At that time was Judas John's brother wounded; but John still <u>followed after</u> them, until he came to Cedron, which Cendebeus had built.
-- **Ps 17:38** **καταδιώξω** τοὺς ἐχθρούς μου καὶ καταλήμψομαι αὐτοὺς καὶ οὐκ ἀποστραφήσομαι ἕως ἂν ἐκλίπωσιν
-  I will <u>pursue</u> mine enemies, and overtake them; and I will not turn back until they are consumed.
-- **Hos 8:3** ὅτι Ισραηλ ἀπεστρέψατο ἀγαθά ἐχθρὸν **κατεδίωξαν**
-  For Israel has turned away from good things; they have <u>pursued</u> an enemy.
-- **Micha 2:11** **κατεδιώχθητε** οὐδενὸς διώκοντος πνεῦμα ἔστησεν ψεῦδος ἐστάλαξέν σοι εἰς οἶνον καὶ μέθυσμα καὶ ἔσται ἐκ τῆς σταγόνος τοῦ λαοῦ τούτου
-  ye have fled, no one <u>pursuing</u> you: thy spirit has framed falsehood, it has dropped on thee for wine and strong drink. But it shall come to pass, that out of the dropping of this people,
-- **Joël 2:4** ὡς ὅρασις ἵππων ἡ ὄψις αὐτῶν καὶ ὡς ἱππεῖς οὕτως **καταδιώξονται**
-  Their appearance is as the appearance of horses; and as horsemen, so shall they <u>pursue</u>.
-- **Jer 52:8** καὶ **κατεδίωξεν** ἡ δύναμις τῶν Χαλδαίων ὀπίσω τοῦ βασιλέως καὶ κατέλαβον αὐτὸν ἐν τῷ πέραν Ιεριχω καὶ πάντες οἱ παῖδες αὐτοῦ διεσπάρησαν ἀπ᾿ αὐτοῦ
-  But the host of the Chaldeans <u>pursued after</u> the king, and overtook him in the country beyond Jericho; and all his servants were dispersed from about him.
-- **Mk 1:36** καὶ **κατεδίωξεν** αὐτὸν Σίμων καὶ οἱ μετ’ αὐτοῦ,
-  And Simon and they that were with him <u>followed after</u> him. *(KJV)*
-
-## B. Vervolgen: de rechtvaardige, de arme of de bidder belagen (vooral in de Psalmen)
-EN: Persecuting the righteous, the poor or the one who prays (above all in the Psalms)
-
-Mogelijke vertalingen: vervolgen · belagen · opjagen
-Possible translations: persecute · hunt down · harass
-
-- **1 Koninkr 24:15** καὶ νῦν ὀπίσω τίνος σὺ ἐκπορεύῃ βασιλεῦ Ισραηλ ὀπίσω τίνος **καταδιώκεις** σύ ὀπίσω κυνὸς τεθνηκότος καὶ ὀπίσω ψύλλου ἑνός
-  And now after whom dost thou come forth, O king of Israel? after whom dost thou <u>pursue</u>? after a dead dog, and after a flea?
-- **1 Koninkr 25:29** καὶ ἀναστήσεται ἄνθρωπος **καταδιώκων** σε καὶ ζητῶν τὴν ψυχήν σου καὶ ἔσται ἡ ψυχὴ κυρίου μου ἐνδεδεμένη ἐν δεσμῷ τῆς ζωῆς παρὰ κυρίῳ τῷ θεῷ καὶ ψυχὴν ἐχθρῶν σου σφενδονήσεις ἐν μέσῳ τῆς σφενδόνης
-  And if a man shall rise up <u>persecuting</u> thee and seeking thy life, yet shall the life of my lord be bound up in the bundle of life with the Lord God, and thou shalt whirl the life of thine enemies as in the midst of a sling.
-- **1 Koninkr 26:18** καὶ εἶπεν ἵνα τί τοῦτο **καταδιώκει** ὁ κύριός μου ὀπίσω τοῦ δούλου αὐτοῦ ὅτι τί ἡμάρτηκα καὶ τί εὑρέθη ἐν ἐμοὶ ἀδίκημα
-  And he said, Why does my lord thus <u>pursue after</u> his servant? for in what have I sinned? and what unrighteousness has been found in me?
-- **1 Koninkr 26:20** καὶ νῦν μὴ πέσοι τὸ αἷμά μου ἐπὶ τὴν γῆν ἐξ ἐναντίας προσώπου κυρίου ὅτι ἐξελήλυθεν ὁ βασιλεὺς Ισραηλ ζητεῖν τὴν ψυχήν μου καθὼς **καταδιώκει** ὁ νυκτικόραξ ἐν τοῖς ὄρεσιν
-  And now let not my blood fall to the ground before the Lord, for the king of Israel has come forth to seek thy life, as the night hawk <u>pursues</u> its prey in the mountains.
-- **Judit 16:2** ὅτι θεὸς συντρίβων πολέμους κύριος ὅτι εἰς παρεμβολὰς αὐτοῦ ἐν μέσῳ λαοῦ ἐξείλατό με ἐκ χειρὸς **καταδιωκόντων** με
-  For God breaketh the battles: for among the camps in the midst of the people he hath delivered me out of the hands of them that <u>persecuted</u> me.
-  NB: Bij Brenton Judith 16:3.
-  Note: Brenton: Jdt 16:3.
 - **Ps 7:6** **καταδιώξαι** ἄρα ὁ ἐχθρὸς τὴν ψυχήν μου καὶ καταλάβοι καὶ καταπατήσαι εἰς γῆν τὴν ζωήν μου καὶ τὴν δόξαν μου εἰς χοῦν κατασκηνώσαι διάψαλμα
   Let the enemy <u>persecute</u> my soul, and take it; and let him trample my life on the ground, and lay my glory in the dust. Pause.
+- **Ps 17:38** **καταδιώξω** τοὺς ἐχθρούς μου καὶ καταλήμψομαι αὐτοὺς καὶ οὐκ ἀποστραφήσομαι ἕως ἂν ἐκλίπωσιν
+  I will <u>pursue</u> mine enemies, and overtake them; and I will not turn back until they are consumed.
+- **Ps 22:6** καὶ τὸ ἔλεός σου **καταδιώξεταί** με πάσας τὰς ἡμέρας τῆς ζωῆς μου καὶ τὸ κατοικεῖν με ἐν οἴκῳ κυρίου εἰς μακρότητα ἡμερῶν
+  Thy mercy also shall <u>follow</u> me all the days of my life: and my dwelling shall be in the house of the Lord for a very long time.
 - **Ps 30:16** ἐν ταῖς χερσίν σου οἱ καιροί μου ῥῦσαί με ἐκ χειρὸς ἐχθρῶν μου καὶ ἐκ τῶν **καταδιωκόντων** με
   My lots are in thy hands: deliver me from the hand of mine enemies, and from them that <u>persecute</u> me.
   NB: Bij Brenton deels in vers 17.
   Note: Brenton: partly in verse 17.
 - **Ps 34:3** ἔκχεον ῥομφαίαν καὶ σύγκλεισον ἐξ ἐναντίας τῶν **καταδιωκόντων** με εἰπὸν τῇ ψυχῇ μου σωτηρία σου ἐγώ εἰμι
   Bring forth a sword, and stop the way against them that <u>persecute</u> me: say to my soul, I am thy salvation.
+- **Ps 34:6** γενηθήτω ἡ ὁδὸς αὐτῶν σκότος καὶ ὀλίσθημα καὶ ἄγγελος κυρίου **καταδιώκων** αὐτούς
+  Let their way be dark and slippery, and an angel of the Lord <u>persecuting</u> them.
+- **Ps 37:21** οἱ ἀνταποδιδόντες κακὰ ἀντὶ ἀγαθῶν ἐνδιέβαλλόν με ἐπεὶ **κατεδίωκον** δικαιοσύνην καὶ ἀπέρριψάν με τὸν ἀγαπητὸν ὡσεὶ νεκρὸν ἐβδελυγμένον
+  They that reward evil for good slandered me; because I <u>followed</u> righteousness.
 - **Ps 68:27** ὅτι ὃν σὺ ἐπάταξας αὐτοὶ **κατεδίωξαν** καὶ ἐπὶ τὸ ἄλγος τῶν τραυματιῶν σου προσέθηκαν
   because they <u>persecuted</u> him whom thou hast smitten; and they have added to the grief of my wounds.
 - **Ps 70:11** λέγοντες ὁ θεὸς ἐγκατέλιπεν αὐτόν **καταδιώξατε** καὶ καταλάβετε αὐτόν ὅτι οὐκ ἔστιν ὁ ῥυόμενος
   saying, God has forsaken him: <u>persecute</u> ye and take him; for there is none to deliver him.
+- **Ps 82:16** οὕτως **καταδιώξεις** αὐτοὺς ἐν τῇ καταιγίδι σου καὶ ἐν τῇ ὀργῇ σου ταράξεις αὐτούς
+  so shalt thou <u>persecute</u> them with thy tempest, and trouble them in thine anger.
 - **Ps 108:16** ἀνθ᾿ ὧν οὐκ ἐμνήσθη τοῦ ποιῆσαι ἔλεος καὶ **κατεδίωξεν** ἄνθρωπον πένητα καὶ πτωχὸν καὶ κατανενυγμένον τῇ καρδίᾳ τοῦ θανατῶσαι
   Because he remembered not to shew mercy, but <u>persecuted</u> the needy and poor man, and that to slay him that was pricked in the heart.
 - **Ps 108:31** ὅτι παρέστη ἐκ δεξιῶν πένητος τοῦ σῶσαι ἐκ τῶν **καταδιωκόντων** τὴν ψυχήν μου
@@ -179,33 +173,6 @@ Possible translations: persecute · hunt down · harass
   A Psalm of David, when his son <u>pursued</u> him. O Lord, attend to my prayer: hearken to my supplication in thy truth; hear me in thy righteousness.
 - **Ps 142:3** ὅτι **κατεδίωξεν** ὁ ἐχθρὸς τὴν ψυχήν μου ἐταπείνωσεν εἰς γῆν τὴν ζωήν μου ἐκάθισέν με ἐν σκοτεινοῖς ὡς νεκροὺς αἰῶνος
   For the enemy has <u>persecuted</u> my soul; he has brought my life down to the ground; he has made me to dwell in a dark place, as those that have been long dead.
-- **Jer 15:15** κύριε μνήσθητί μου καὶ ἐπίσκεψαί με καὶ ἀθῴωσόν με ἀπὸ τῶν **καταδιωκόντων** με μὴ εἰς μακροθυμίαν γνῶθι ὡς ἔλαβον περὶ σοῦ ὀνειδισμὸν
-  O Lord, remember me, and visit me, and vindicate me before them that <u>persecute</u> me; do not bear long with them; know how I have met with reproach for thy sake, from those who set at nought thy words;
-- **Bar 4:25** τέκνα μακροθυμήσατε τὴν παρὰ τοῦ θεοῦ ἐπελθοῦσαν ὑμῖν ὀργήν **κατεδίωξέν** σε ὁ ἐχθρός σου καὶ ὄψει αὐτοῦ τὴν ἀπώλειαν ἐν τάχει καὶ ἐπὶ τραχήλους αὐτῶν ἐπιβήσῃ
-  My children, suffer patiently the wrath that is come upon you from God: for thine enemy hath <u>persecuted</u> thee; but shortly thou shalt see his destruction, and shalt tread upon his neck.
-- **Klaagl 1:3** μετῳκίσθη ἡ Ιουδαία ἀπὸ ταπεινώσεως αὐτῆς καὶ ἀπὸ πλήθους δουλείας αὐτῆς ἐκάθισεν ἐν ἔθνεσιν οὐχ εὗρεν ἀνάπαυσιν πάντες οἱ **καταδιώκοντες** αὐτὴν κατέλαβον αὐτὴν ἀνὰ μέσον τῶν θλιβόντων
-  Gimel. Judea is gone into captivity by reason of her affliction, and by reason of the abundance of her servitude: she dwells among the nations, she has not found rest: all her <u>pursuers</u> have overtaken her between her oppressors.
-- **Klaagl 3:11** **κατεδίωξεν** ἀφεστηκότα καὶ κατέπαυσέν με ἔθετό με ἠφανισμένην
-  He <u>pursued</u> me after I departed, and brought me to a stand: he has utterly ruined me.
-
-## C. Overdrachtelijk: onheil, vloek of genade die iemand achtervolgt; God die vijanden achtervolgt; zelf iets najagen
-EN: Figurative: evil, curses or mercy that pursue someone; God pursuing enemies; pursuing something oneself
-
-Mogelijke vertalingen: achtervolgen · najagen · volgen
-Possible translations: pursue · chase after · follow
-
-- **Deut 28:22** πατάξαι σε κύριος ἀπορίᾳ καὶ πυρετῷ καὶ ῥίγει καὶ ἐρεθισμῷ καὶ φόνῳ καὶ ἀνεμοφθορίᾳ καὶ τῇ ὤχρᾳ καὶ **καταδιώξονταί** σε ἕως ἂν ἀπολέσωσίν σε
-  The Lord smite thee with distress, and fever, and cold, and inflammation, and blighting, and paleness, and they shall <u>pursue</u> thee until they have destroyed thee.
-- **Deut 28:45** καὶ ἐλεύσονται ἐπὶ σὲ πᾶσαι αἱ κατάραι αὗται καὶ **καταδιώξονταί** σε καὶ καταλήμψονταί σε ἕως ἂν ἐξολεθρεύσῃ σε καὶ ἕως ἂν ἀπολέσῃ σε ὅτι οὐκ εἰσήκουσας τῆς φωνῆς κυρίου τοῦ θεοῦ σου φυλάξαι τὰς ἐντολὰς αὐτοῦ καὶ τὰ δικαιώματα αὐτοῦ ὅσα ἐνετείλατό σοι
-  And all these curses shall come upon thee, and shall <u>pursue</u> thee, and shall overtake thee, until he shall have consumed thee, and until he shall have destroyed thee; because thou didst not hearken to the voice of the Lord thy God, to keep his commands, and his ordinances which he has commanded thee.
-- **Ps 22:6** καὶ τὸ ἔλεός σου **καταδιώξεταί** με πάσας τὰς ἡμέρας τῆς ζωῆς μου καὶ τὸ κατοικεῖν με ἐν οἴκῳ κυρίου εἰς μακρότητα ἡμερῶν
-  Thy mercy also shall <u>follow</u> me all the days of my life: and my dwelling shall be in the house of the Lord for a very long time.
-- **Ps 34:6** γενηθήτω ἡ ὁδὸς αὐτῶν σκότος καὶ ὀλίσθημα καὶ ἄγγελος κυρίου **καταδιώκων** αὐτούς
-  Let their way be dark and slippery, and an angel of the Lord <u>persecuting</u> them.
-- **Ps 37:21** οἱ ἀνταποδιδόντες κακὰ ἀντὶ ἀγαθῶν ἐνδιέβαλλόν με ἐπεὶ **κατεδίωκον** δικαιοσύνην καὶ ἀπέρριψάν με τὸν ἀγαπητὸν ὡσεὶ νεκρὸν ἐβδελυγμένον
-  They that reward evil for good slandered me; because I <u>followed</u> righteousness.
-- **Ps 82:16** οὕτως **καταδιώξεις** αὐτοὺς ἐν τῇ καταιγίδι σου καὶ ἐν τῇ ὀργῇ σου ταράξεις αὐτούς
-  so shalt thou <u>persecute</u> them with thy tempest, and trouble them in thine anger.
 - **Gez 12:26** ἐπιγνώμων δίκαιος ἑαυτοῦ φίλος ἔσται αἱ δὲ γνῶμαι τῶν ἀσεβῶν ἀνεπιεικεῖς ἁμαρτάνοντας **καταδιώξεται** κακά ἡ δὲ ὁδὸς τῶν ἀσεβῶν πλανήσει αὐτούς
   A just arbitrator shall be his own friend; but mischief shall <u>pursue</u> sinners; and the way of ungodly men shall lead them astray.
 - **Gez 13:21** ἁμαρτάνοντας **καταδιώξεται** κακά τοὺς δὲ δικαίους καταλήμψεται ἀγαθά
@@ -218,17 +185,26 @@ Possible translations: pursue · chase after · follow
   Note: Not in Brenton.
 - **Hos 2:9** καὶ **καταδιώξεται** τοὺς ἐραστὰς αὐτῆς καὶ οὐ μὴ καταλάβῃ αὐτούς καὶ ζητήσει αὐτοὺς καὶ οὐ μὴ εὕρῃ αὐτούς καὶ ἐρεῖ πορεύσομαι καὶ ἐπιστρέψω πρὸς τὸν ἄνδρα μου τὸν πρότερον ὅτι καλῶς μοι ἦν τότε ἢ νῦν
   And she shall <u>follow after</u> her lovers, and shall not overtake them; and she shall seek them, but shall not find them: and she shall say, I will go, and return to my former husband; for it was better with me than now.
+- **Hos 8:3** ὅτι Ισραηλ ἀπεστρέψατο ἀγαθά ἐχθρὸν **κατεδίωξαν**
+  For Israel has turned away from good things; they have <u>pursued</u> an enemy.
+- **Micha 2:11** **κατεδιώχθητε** οὐδενὸς διώκοντος πνεῦμα ἔστησεν ψεῦδος ἐστάλαξέν σοι εἰς οἶνον καὶ μέθυσμα καὶ ἔσται ἐκ τῆς σταγόνος τοῦ λαοῦ τούτου
+  ye have fled, no one <u>pursuing</u> you: thy spirit has framed falsehood, it has dropped on thee for wine and strong drink. But it shall come to pass, that out of the dropping of this people,
+- **Joël 2:4** ὡς ὅρασις ἵππων ἡ ὄψις αὐτῶν καὶ ὡς ἱππεῖς οὕτως **καταδιώξονται**
+  Their appearance is as the appearance of horses; and as horsemen, so shall they <u>pursue</u>.
+- **Jer 15:15** κύριε μνήσθητί μου καὶ ἐπίσκεψαί με καὶ ἀθῴωσόν με ἀπὸ τῶν **καταδιωκόντων** με μὴ εἰς μακροθυμίαν γνῶθι ὡς ἔλαβον περὶ σοῦ ὀνειδισμὸν
+  O Lord, remember me, and visit me, and vindicate me before them that <u>persecute</u> me; do not bear long with them; know how I have met with reproach for thy sake, from those who set at nought thy words;
+- **Jer 52:8** καὶ **κατεδίωξεν** ἡ δύναμις τῶν Χαλδαίων ὀπίσω τοῦ βασιλέως καὶ κατέλαβον αὐτὸν ἐν τῷ πέραν Ιεριχω καὶ πάντες οἱ παῖδες αὐτοῦ διεσπάρησαν ἀπ᾿ αὐτοῦ
+  But the host of the Chaldeans <u>pursued after</u> the king, and overtook him in the country beyond Jericho; and all his servants were dispersed from about him.
+- **Bar 4:25** τέκνα μακροθυμήσατε τὴν παρὰ τοῦ θεοῦ ἐπελθοῦσαν ὑμῖν ὀργήν **κατεδίωξέν** σε ὁ ἐχθρός σου καὶ ὄψει αὐτοῦ τὴν ἀπώλειαν ἐν τάχει καὶ ἐπὶ τραχήλους αὐτῶν ἐπιβήσῃ
+  My children, suffer patiently the wrath that is come upon you from God: for thine enemy hath <u>persecuted</u> thee; but shortly thou shalt see his destruction, and shalt tread upon his neck.
+- **Klaagl 1:3** μετῳκίσθη ἡ Ιουδαία ἀπὸ ταπεινώσεως αὐτῆς καὶ ἀπὸ πλήθους δουλείας αὐτῆς ἐκάθισεν ἐν ἔθνεσιν οὐχ εὗρεν ἀνάπαυσιν πάντες οἱ **καταδιώκοντες** αὐτὴν κατέλαβον αὐτὴν ἀνὰ μέσον τῶν θλιβόντων
+  Gimel. Judea is gone into captivity by reason of her affliction, and by reason of the abundance of her servitude: she dwells among the nations, she has not found rest: all her <u>pursuers</u> have overtaken her between her oppressors.
+- **Klaagl 3:11** **κατεδίωξεν** ἀφεστηκότα καὶ κατέπαυσέν με ἔθετό με ἠφανισμένην
+  He <u>pursued</u> me after I departed, and brought me to a stand: he has utterly ruined me.
 - **Klaagl 3:66** **καταδιώξεις** ἐν ὀργῇ καὶ ἐξαναλώσεις αὐτοὺς ὑποκάτω τοῦ οὐρανοῦ κύριε
   Thou wilt <u>persecute</u> them in anger, and wilt consume them from under the heaven, O Lord.
-
-## D. Een kudde opdrijven
-EN: Driving a flock
-
-Mogelijke vertalingen: opdrijven · afjakkeren · hard drijven
-Possible translations: drive · overdrive · drive hard
-
-- **Gen 33:13** εἶπεν δὲ αὐτῷ ὁ κύριός μου γινώσκει ὅτι τὰ παιδία ἁπαλώτερα καὶ τὰ πρόβατα καὶ αἱ βόες λοχεύονται ἐπ᾿ ἐμέ ἐὰν οὖν **καταδιώξω** αὐτοὺς ἡμέραν μίαν ἀποθανοῦνται πάντα τὰ κτήνη
-  And he said to him, My lord knows, that the children are very tender, and the flocks and the herds with me are with young; if then I shall <u>drive them hard</u> one day, all the cattle will die.
+- **Mk 1:36** καὶ **κατεδίωξεν** αὐτὸν Σίμων καὶ οἱ μετ’ αὐτοῦ,
+  And Simon and they that were with him <u>followed after</u> him. *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

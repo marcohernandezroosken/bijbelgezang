@@ -10,9 +10,6 @@ voorkomens: LXX 6 · NT 8
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: ζῆλος, dat zowel “ijver” als “jaloezie” kan zijn; het werkwoord heeft dezelfde twee kanten.
-EN: Base word: ζῆλος, which can be both “zeal” and “jealousy”; the verb has the same two sides.
-
 - [ζηλόω](zeloo.md) · werkwoord · ijveren, jaloers zijn · LXX 32 · deutero 15 · NT 11
   EN: [ζηλόω](zeloo.md) · verb · be zealous, be jealous · LXX 32 · deutero 15 · NT 11
 - [ζῆλος](zelos.md) · zelfstandig naamwoord · ijver, jaloezie · LXX 29 · deutero 10 · NT 16
@@ -39,11 +36,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ζηλόω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ζηλόω.
 
-## A. Van God: een God Die ijvert, jaloers is op Zijn volk
-EN: Of God: a jealous God
-
-Mogelijke vertalingen: jaloers · naijverig · Die ijvert
-Possible translations: jealous · zealous · impassioned
+## Vindplaatsen
+EN: Occurrences
 
 - **Ex 20:5** οὐ προσκυνήσεις αὐτοῖς οὐδὲ μὴ λατρεύσῃς αὐτοῖς ἐγὼ γάρ εἰμι κύριος ὁ θεός σου θεὸς **ζηλωτὴς** ἀποδιδοὺς ἁμαρτίας πατέρων ἐπὶ τέκνα ἕως τρίτης καὶ τετάρτης γενεᾶς τοῖς μισοῦσίν με
   Thou shalt not bow down to them, nor serve them; for I am the Lord thy God, a <u>jealous</u> God, recompensing the sins of the fathers upon the children, to the third and fourth generation to them that hate me,
@@ -57,13 +51,10 @@ Possible translations: jealous · zealous · impassioned
   for the Lord thy God in the midst of thee is a <u>jealous</u> God, lest the Lord thy God be very angry with thee, and destroy thee from off the face of the earth.
 - **Nah 1:2** θεὸς **ζηλωτὴς** καὶ ἐκδικῶν κύριος ἐκδικῶν κύριος μετὰ θυμοῦ ἐκδικῶν κύριος τοὺς ὑπεναντίους αὐτοῦ καὶ ἐξαίρων αὐτὸς τοὺς ἐχθροὺς αὐτοῦ
   God is <u>jealous</u>, and the Lord avenges; the Lord avenges with wrath; the Lord takes vengeance on his adversaries, and he cuts off his enemies.
-
-## B. Iemand die ijvert voor God, de wet of het goede
-EN: One who is zealous for God, the law or what is good
-
-Mogelijke vertalingen: ijveraar · wie ijvert · ijverig
-Possible translations: zealot · enthusiast · eager
-
+- **Lk 6:15** καὶ Μαθθαῖον καὶ Θωμᾶν, καὶ Ἰάκωβον Ἀλφαίου καὶ Σίμωνα τὸν καλούμενον **Ζηλωτὴν**,
+  Matthew and Thomas, James the son of Alphaeus, and Simon called <u>Zelotes</u>, *(KJV)*
+- **Hand 1:13** καὶ ὅτε εἰσῆλθον, εἰς τὸ ὑπερῷον ἀνέβησαν οὗ ἦσαν καταμένοντες, ὅ τε Πέτρος καὶ Ἰωάνης καὶ Ἰάκωβος καὶ Ἀνδρέας, Φίλιππος καὶ Θωμᾶς, Βαρθολομαῖος καὶ Μαθθαῖος, Ἰάκωβος Ἀλφαίου καὶ Σίμων ὁ **Ζηλωτὴς** καὶ Ἰούδας Ἰακώβου.
+  And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alphaeus, and Simon <u>Zelotes</u>, and Judas the brother of James. *(KJV)*
 - **Hand 21:20** οἱ δὲ ἀκούσαντες ἐδόξαζον τὸν Θεόν, εἶπάν τε αὐτῷ Θεωρεῖς, ἀδελφέ, πόσαι μυριάδες εἰσὶν ἐν τοῖς Ἰουδαίοις τῶν πεπιστευκότων, καὶ πάντες **ζηλωταὶ** τοῦ νόμου ὑπάρχουσιν·
   And when they heard it, they glorified the Lord, and said unto him, Thou seest, brother, how many thousands of Jews there are which believe; and they are all <u>zealous</u> of the law: *(KJV)*
 - **Hand 22:3** Ἐγώ εἰμι ἀνὴρ Ἰουδαῖος, γεγεννημένος ἐν Ταρσῷ τῆς Κιλικίας, ἀνατεθραμμένος δὲ ἐν τῇ πόλει ταύτῃ, παρὰ τοὺς πόδας Γαμαλιήλ πεπαιδευμένος κατὰ ἀκρίβειαν τοῦ πατρῴου νόμου, **ζηλωτὴς** ὑπάρχων τοῦ Θεοῦ καθὼς πάντες ὑμεῖς ἐστε σήμερον·
@@ -76,17 +67,6 @@ Possible translations: zealot · enthusiast · eager
   Who gave himself for us, that he might redeem us from all iniquity, and purify unto himself a peculiar people, <u>zealous</u> of good works. *(KJV)*
 - **1 Petr 3:13** Καὶ τίς ὁ κακώσων ὑμᾶς ἐὰν τοῦ ἀγαθοῦ **ζηλωταὶ** γένησθε;
   And who is he that will harm you, if ye be <u>followers</u> of that which is good? *(KJV)*
-
-## C. Bijnaam van de apostel Simon
-EN: Surname of the apostle Simon
-
-Mogelijke vertalingen: de Zeloot · de IJveraar
-Possible translations: the Zealot · Zelotes
-
-- **Lk 6:15** καὶ Μαθθαῖον καὶ Θωμᾶν, καὶ Ἰάκωβον Ἀλφαίου καὶ Σίμωνα τὸν καλούμενον **Ζηλωτὴν**,
-  Matthew and Thomas, James the son of Alphaeus, and Simon called <u>Zelotes</u>, *(KJV)*
-- **Hand 1:13** καὶ ὅτε εἰσῆλθον, εἰς τὸ ὑπερῷον ἀνέβησαν οὗ ἦσαν καταμένοντες, ὅ τε Πέτρος καὶ Ἰωάνης καὶ Ἰάκωβος καὶ Ἀνδρέας, Φίλιππος καὶ Θωμᾶς, Βαρθολομαῖος καὶ Μαθθαῖος, Ἰάκωβος Ἀλφαίου καὶ Σίμων ὁ **Ζηλωτὴς** καὶ Ἰούδας Ἰακώβου.
-  And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alphaeus, and Simon <u>Zelotes</u>, and Judas the brother of James. *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

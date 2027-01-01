@@ -10,9 +10,6 @@ voorkomens: LXX 7 · deutero 1 · NT 4
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: ζῆλος, dat zowel “ijver” als “jaloezie” kan zijn; het werkwoord heeft dezelfde twee kanten.
-EN: Base word: ζῆλος, which can be both “zeal” and “jealousy”; the verb has the same two sides.
-
 - [ζηλόω](zeloo.md) · werkwoord · ijveren, jaloers zijn · LXX 32 · deutero 15 · NT 11
   EN: [ζηλόω](zeloo.md) · verb · be zealous, be jealous · LXX 32 · deutero 15 · NT 11
 - [ζῆλος](zelos.md) · zelfstandig naamwoord · ijver, jaloezie · LXX 29 · deutero 10 · NT 16
@@ -39,16 +36,19 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ζηλόω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ζηλόω.
 
-## A. Tot jaloersheid wekken, tarten
-EN: To provoke to jealousy, challenge
-
-Mogelijke vertalingen: jaloers maken · tot naijver wekken · tergen
-Possible translations: make jealous · provoke · challenge
+## Vindplaatsen
+EN: Occurrences
 
 - **Deut 32:21** αὐτοὶ **παρεζήλωσάν** με ἐπ᾿ οὐ θεῷ παρώργισάν με ἐν τοῖς εἰδώλοις αὐτῶν κἀγὼ **παραζηλώσω** αὐτοὺς ἐπ᾿ οὐκ ἔθνει ἐπ᾿ ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς
   They have <u>provoked me to jealousy</u> with that which is not God, they have exasperated me with their idols; and I will <u>provoke them to jealousy</u> with them that are no nation, I will anger them with a nation void of understanding.
 - **3 Koninkr 14:22** καὶ ἐποίησεν Ροβοαμ τὸ πονηρὸν ἐνώπιον κυρίου καὶ **παρεζήλωσεν** αὐτὸν ἐν πᾶσιν οἷς ἐποίησαν οἱ πατέρες αὐτοῦ καὶ ἐν ταῖς ἁμαρτίαις αὐτῶν αἷς ἥμαρτον
   And Roboam did evil in the sight of the Lord; and he <u>provoked</u> him in all the things which their fathers did in their sins which they sinned.
+- **Ps 36:1** τοῦ Δαυιδ μὴ **παραζήλου** ἐν πονηρευομένοις μηδὲ ζήλου τοὺς ποιοῦντας τὴν ἀνομίαν
+  A Psalm of David. <u>Fret</u> not thyself because of evil-doers, neither be envious of them that do iniquity.
+- **Ps 36:7** ὑποτάγηθι τῷ κυρίῳ καὶ ἱκέτευσον αὐτόν μὴ **παραζήλου** ἐν τῷ κατευοδουμένῳ ἐν τῇ ὁδῷ αὐτοῦ ἐν ἀνθρώπῳ ποιοῦντι παρανομίας
+  Submit thyself to the Lord, and supplicate him: <u>fret</u> not thyself because of him that prospers in his way, at the man that does unlawful deeds.
+- **Ps 36:8** παῦσαι ἀπὸ ὀργῆς καὶ ἐγκατάλιπε θυμόν μὴ **παραζήλου** ὥστε πονηρεύεσθαι
+  Cease from anger, and forsake wrath: <u>fret</u> not thyself so as to do evil.
 - **Ps 77:58** καὶ παρώργισαν αὐτὸν ἐν τοῖς βουνοῖς αὐτῶν καὶ ἐν τοῖς γλυπτοῖς αὐτῶν **παρεζήλωσαν** αὐτόν
   And they provoked him with their high places, and <u>moved him to jealousy</u> with their graven images.
 - **Odes 2:21** αὐτοὶ **παρεζήλωσάν** με ἐπ᾿ οὐ θεῷ παρώργισάν με ἐν τοῖς εἰδώλοις αὐτῶν κἀγὼ **παραζηλώσω** αὐτοὺς ἐπ᾿ οὐκ ἔθνει ἐπ᾿ ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς
@@ -65,19 +65,6 @@ Possible translations: make jealous · provoke · challenge
   If by any means I may <u>provoke to emulation</u> them which are my flesh, and might save some of them. *(KJV)*
 - **1 Kor 10:22** ἢ **παραζηλοῦμεν** τὸν Κύριον; μὴ ἰσχυρότεροι αὐτοῦ ἐσμεν;
   Do we <u>provoke</u> the Lord to jealousy? are we stronger than he? *(KJV)*
-
-## B. Zich ergeren, zich opwinden
-EN: To fret, get worked up
-
-Mogelijke vertalingen: zich opwinden · afgunstig worden · zich ergeren
-Possible translations: fret · become envious · be vexed
-
-- **Ps 36:1** τοῦ Δαυιδ μὴ **παραζήλου** ἐν πονηρευομένοις μηδὲ ζήλου τοὺς ποιοῦντας τὴν ἀνομίαν
-  A Psalm of David. <u>Fret</u> not thyself because of evil-doers, neither be envious of them that do iniquity.
-- **Ps 36:7** ὑποτάγηθι τῷ κυρίῳ καὶ ἱκέτευσον αὐτόν μὴ **παραζήλου** ἐν τῷ κατευοδουμένῳ ἐν τῇ ὁδῷ αὐτοῦ ἐν ἀνθρώπῳ ποιοῦντι παρανομίας
-  Submit thyself to the Lord, and supplicate him: <u>fret</u> not thyself because of him that prospers in his way, at the man that does unlawful deeds.
-- **Ps 36:8** παῦσαι ἀπὸ ὀργῆς καὶ ἐγκατάλιπε θυμόν μὴ **παραζήλου** ὥστε πονηρεύεσθαι
-  Cease from anger, and forsake wrath: <u>fret</u> not thyself so as to do evil.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

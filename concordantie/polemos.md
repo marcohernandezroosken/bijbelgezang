@@ -12,9 +12,6 @@ psalm 17: 35, 40
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά, στρατεύομαι) en “gevecht” (μάχη) horen bij andere stammen.
-EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
-
 - [πολεμέω](polemeo.md) · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2
   EN: [πολεμέω](polemeo.md) · verb · make war, fight · LXX 134 · deutero 62 · NT 7 · Brenton only 2
 - [ἐκπολεμέω](ekpolemeo.md) · werkwoord · beoorlogen, uitvechten · LXX 8 · deutero 4
@@ -45,11 +42,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
 EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
-## A. Oorlog of veldslag tussen volken en legers
-EN: War or battle between peoples and armies
-
-Mogelijke vertalingen: oorlog · strijd · veldslag
-Possible translations: war · battle · fight
+## Vindplaatsen
+EN: Occurrences
 
 - **Gen 14:2** ἐποίησαν **πόλεμον** μετὰ Βαλλα βασιλέως Σοδομων καὶ μετὰ Βαρσα βασιλέως Γομορρας καὶ Σεννααρ βασιλέως Αδαμα καὶ Συμοβορ βασιλέως Σεβωιμ καὶ βασιλέως Βαλακ αὕτη ἐστὶν Σηγωρ
   made <u>war</u> with Balla king of Sodom, and with Barsa king of Gomorrha, and with Sennaar, king of Adama, and with Symobor king of Seboim and the king of Balac, this is Segor.
@@ -59,8 +53,14 @@ Possible translations: war · battle · fight
   come then, let us deal craftily with them, lest at any time they be increased, and whensoever <u>war</u> shall happen to us, these also shall be added to our enemies, and having prevailed against us in war, they will depart out of the land.
 - **Ex 13:17** ὡς δὲ ἐξαπέστειλεν Φαραω τὸν λαόν οὐχ ὡδήγησεν αὐτοὺς ὁ θεὸς ὁδὸν γῆς Φυλιστιιμ ὅτι ἐγγὺς ἦν εἶπεν γὰρ ὁ θεός μήποτε μεταμελήσῃ τῷ λαῷ ἰδόντι **πόλεμον** καὶ ἀποστρέψῃ εἰς Αἴγυπτον
   And when Pharao sent forth the people, God led them not by the way of the land of the Phylistines, because it was near; for God said, Lest at any time the people repent when they see <u>war</u>, and return to Egypt.
+- **Ex 15:3** κύριος συντρίβων **πολέμους** κύριος ὄνομα αὐτῷ
+  The Lord bringing <u>wars</u> to nought, the Lord is his name.
 - **Ex 32:17** καὶ ἀκούσας Ἰησοῦς τὴν φωνὴν τοῦ λαοῦ κραζόντων λέγει πρὸς Μωυσῆν φωνὴ **πολέμου** ἐν τῇ παρεμβολῇ
   And Joshua having heard the voice of the people crying, says to Moses, There is a noise of <u>war</u> in the camp.
+- **Lev 26:6** καὶ **πόλεμος** οὐ διελεύσεται διὰ τῆς γῆς ὑμῶν καὶ δώσω εἰρήνην ἐν τῇ γῇ ὑμῶν καὶ κοιμηθήσεσθε καὶ οὐκ ἔσται ὑμᾶς ὁ ἐκφοβῶν καὶ ἀπολῶ θηρία πονηρὰ ἐκ τῆς γῆς ὑμῶν
+  And your threshing time shall overtake the vintage, and your vintage shall overtake your seed time; and ye shall eat your bread to the full; and ye shall dwell safely upon your land, and <u>war</u> shall not go through your land.
+  NB: Bij Brenton 26:5.
+  Note: Brenton: 26:5.
 - **Lev 26:36** καὶ τοῖς καταλειφθεῖσιν ἐξ ὑμῶν ἐπάξω δειλίαν εἰς τὴν καρδίαν αὐτῶν ἐν τῇ γῇ τῶν ἐχθρῶν αὐτῶν καὶ διώξεται αὐτοὺς φωνὴ φύλλου φερομένου καὶ φεύξονται ὡς φεύγοντες ἀπὸ **πολέμου** καὶ πεσοῦνται οὐθενὸς διώκοντος
   And to those who are left of you I will bring bondage into their heart in the land of their enemies; and the sound of a shaken leaf shall chase them, and they shall flee as fleeing from <u>war</u>, and shall fall when none pursues them.
 - **Lev 26:37** καὶ ὑπερόψεται ὁ ἀδελφὸς τὸν ἀδελφὸν ὡσεὶ ἐν **πολέμῳ** οὐθενὸς κατατρέχοντος καὶ οὐ δυνήσεσθε ἀντιστῆναι τοῖς ἐχθροῖς ὑμῶν
@@ -71,6 +71,8 @@ Possible translations: war · battle · fight
   Would we had died in the land of Egypt! or in this wilderness, would we had died! and why does the Lord bring us into this land to fall in <u>war</u>? our wives and our children shall be for a prey: now then it is better to return into Egypt.
 - **Num 20:18** καὶ εἶπεν πρὸς αὐτὸν Εδωμ οὐ διελεύσῃ δι᾿ ἐμοῦ εἰ δὲ μή ἐν **πολέμῳ** ἐξελεύσομαι εἰς συνάντησίν σοι
   And Edom said to him, Thou shalt not pass through me, and if otherwise, I will go forth to meet thee in <u>war</u>.
+- **Num 21:14** διὰ τοῦτο λέγεται ἐν βιβλίῳ **πόλεμος** τοῦ κυρίου τὴν Ζωοβ ἐφλόγισεν καὶ τοὺς χειμάρρους Αρνων
+  Therefore it is said in a book, A <u>war</u> of the Lord has set on fire Zoob, and the brooks of Arnon.
 - **Num 21:33** καὶ ἐπιστρέψαντες ἀνέβησαν ὁδὸν τὴν εἰς Βασαν καὶ ἐξῆλθεν Ωγ βασιλεὺς τῆς Βασαν εἰς συνάντησιν αὐτοῖς καὶ πᾶς ὁ λαὸς αὐτοῦ εἰς **πόλεμον** εἰς Εδραϊν
   And having returned, they went up the road that leads to Basan; and Og the king of Basan went forth to meet them, and all his people to <u>war</u> to Edrain.
 - **Num 31:14** καὶ ὠργίσθη Μωυσῆς ἐπὶ τοῖς ἐπισκόποις τῆς δυνάμεως χιλιάρχοις καὶ ἑκατοντάρχοις τοῖς ἐρχομένοις ἐκ τῆς παρατάξεως τοῦ **πολέμου**
@@ -101,6 +103,8 @@ Possible translations: war · battle · fight
   And Seon the king of Esebon came forth to meet us, he and all his people to <u>war</u> at Jassa.
 - **Deut 3:1** καὶ ἐπιστραφέντες ἀνέβημεν ὁδὸν τὴν εἰς Βασαν καὶ ἐξῆλθεν Ωγ βασιλεὺς τῆς Βασαν εἰς συνάντησιν ἡμῖν αὐτὸς καὶ πᾶς ὁ λαὸς αὐτοῦ εἰς **πόλεμον** εἰς Εδραϊν
   And we turned and went by the way leading to Basan; and Og the king of Basan came out to meet us, he and all his people, to <u>battle</u> at Edraim.
+- **Deut 4:34** εἰ ἐπείρασεν ὁ θεὸς εἰσελθὼν λαβεῖν ἑαυτῷ ἔθνος ἐκ μέσου ἔθνους ἐν πειρασμῷ καὶ ἐν σημείοις καὶ ἐν τέρασιν καὶ ἐν **πολέμῳ** καὶ ἐν χειρὶ κραταιᾷ καὶ ἐν βραχίονι ὑψηλῷ καὶ ἐν ὁράμασιν μεγάλοις κατὰ πάντα ὅσα ἐποίησεν κύριος ὁ θεὸς ἡμῶν ἐν Αἰγύπτῳ ἐνώπιόν σου βλέποντος
+  if God has assayed to go and take to himself a nation out of the midst of another nation with trial, and with signs, and with wonders, and with <u>war</u>, and with a mighty hand, and with a high arm, and with great sights, according to all the things which the Lord our God did in Egypt in thy sight.
 - **Deut 20:1** ἐὰν δὲ ἐξέλθῃς εἰς **πόλεμον** ἐπὶ τοὺς ἐχθρούς σου καὶ ἴδῃς ἵππον καὶ ἀναβάτην καὶ λαὸν πλείονά σου οὐ φοβηθήσῃ ἀπ᾿ αὐτῶν ὅτι κύριος ὁ θεός σου μετὰ σοῦ ὁ ἀναβιβάσας σε ἐκ γῆς Αἰγύπτου
   And if thou shouldest go forth to <u>war</u> against thine enemies, and shouldest see horse, and rider, and a people more numerous than thyself; thou shalt not be afraid of them, for the Lord thy God is with thee, who brought thee up out of the land of Egypt.
 - **Deut 20:2** καὶ ἔσται ὅταν ἐγγίσῃς τῷ **πολέμῳ** καὶ προσεγγίσας ὁ ἱερεὺς λαλήσει τῷ λαῷ
@@ -131,10 +135,14 @@ Possible translations: war · battle · fight
   And it came to pass when the king of Gai saw it, he hasted and went out to meet them direct to the <u>battle</u>, he and all the people that were with him: and he knew not that there was an ambuscade formed against him behind the city.
 - **Joz 10:11** ἐν τῷ δὲ φεύγειν αὐτοὺς ἀπὸ προσώπου τῶν υἱῶν Ισραηλ ἐπὶ τῆς καταβάσεως Ωρωνιν καὶ κύριος ἐπέρριψεν αὐτοῖς λίθους χαλάζης ἐκ τοῦ οὐρανοῦ ἕως Αζηκα καὶ ἐγένοντο πλείους οἱ ἀποθανόντες διὰ τοὺς λίθους τῆς χαλάζης ἢ οὓς ἀπέκτειναν οἱ υἱοὶ Ισραηλ μαχαίρᾳ ἐν τῷ **πολέμῳ**
   And when they fled from the face of the children of Israel at the descent of Oronin, then the Lord cast upon them hailstones from heaven to Azeca; and they were more that died by the hailstones, than those whom the children of Israel slew with the sword in the <u>battle</u>.
+- **Joz 10:24** καὶ ἐπεὶ ἐξήγαγον αὐτοὺς πρὸς Ἰησοῦν καὶ συνεκάλεσεν Ἰησοῦς πάντα Ισραηλ καὶ τοὺς ἐναρχομένους τοῦ **πολέμου** τοὺς συμπορευομένους αὐτῷ λέγων αὐτοῖς προπορεύεσθε καὶ ἐπίθετε τοὺς πόδας ὑμῶν ἐπὶ τοὺς τραχήλους αὐτῶν καὶ προσελθόντες ἐπέθηκαν τοὺς πόδας αὐτῶν ἐπὶ τοὺς τραχήλους αὐτῶν
+  And when they brought them out to Joshua, then Joshua called together all Israel, and the chiefs of the <u>army</u> that went with him, saying to them, Come forward and set your feet on their necks; and they came and set their feet on their necks.
 - **Joz 11:18** καὶ πλείους ἡμέρας ἐποίησεν Ἰησοῦς πρὸς τοὺς βασιλεῖς τούτους τὸν **πόλεμον**
   And for many days Joshua waged <u>war</u> with these kings.
 - **Joz 11:19** καὶ οὐκ ἦν πόλις ἣν οὐκ ἔλαβεν Ισραηλ πάντα ἐλάβοσαν ἐν **πολέμῳ**
   And there was no city which Israel took not; they took all in <u>war</u>.
+- **Joz 11:20** ὅτι διὰ κυρίου ἐγένετο κατισχῦσαι αὐτῶν τὴν καρδίαν συναντᾶν εἰς **πόλεμον** πρὸς Ισραηλ ἵνα ἐξολεθρευθῶσιν ὅπως μὴ δοθῇ αὐτοῖς ἔλεος ἀλλ᾿ ἵνα ἐξολεθρευθῶσιν ὃν τρόπον εἶπεν κύριος πρὸς Μωυσῆν
+  For it was of the Lord to harden their hearts to go forth to <u>war</u> against Israel, that they might be utterly destroyed, that mercy should not be granted to them, but that they should be utterly destroyed, as the Lord said to Moses.
 - **Joz 14:11** ἔτι εἰμὶ σήμερον ἰσχύων ὡσεὶ ὅτε ἀπέστειλέν με Μωυσῆς ὡσαύτως ἰσχύω νῦν ἐξελθεῖν καὶ εἰσελθεῖν εἰς τὸν **πόλεμον**
   I am still strong this day, as when the Lord sent me: just so strong am I now to go out and to come in for <u>war</u>.
 - **Joz 14:15** τὸ δὲ ὄνομα τῆς Χεβρων ἦν τὸ πρότερον πόλις Αρβοκ μητρόπολις τῶν Ενακιμ αὕτη καὶ ἡ γῆ ἐκόπασεν τοῦ **πολέμου**
@@ -221,10 +229,14 @@ Possible translations: war · battle · fight
   And Saul and the men of Israel gather together, and they encamp in the valley, and set the <u>battle</u> in array against the Philistines.
 - **1 Koninkr 17:8** καὶ ἔστη καὶ ἀνεβόησεν εἰς τὴν παράταξιν Ισραηλ καὶ εἶπεν αὐτοῖς τί ἐκπορεύεσθε παρατάξασθαι **πολέμῳ** ἐξ ἐναντίας ἡμῶν οὐκ ἐγώ εἰμι ἀλλόφυλος καὶ ὑμεῖς Εβραῖοι τοῦ Σαουλ ἐκλέξασθε ἑαυτοῖς ἄνδρα καὶ καταβήτω πρός με
   And he stood and cried to the army of Israel, and said to them, Why are ye come forth to set yourselves in <u>battle</u> array against us? Am not I a Philistine, and ye Hebrews of Saul? choose for yourselves a man, and let him come down to me.
+- **1 Koninkr 17:47** καὶ γνώσεται πᾶσα ἡ ἐκκλησία αὕτη ὅτι οὐκ ἐν ῥομφαίᾳ καὶ δόρατι σῴζει κύριος ὅτι τοῦ κυρίου ὁ **πόλεμος** καὶ παραδώσει κύριος ὑμᾶς εἰς χεῖρας ἡμῶν
+  And all this assembly shall know that the Lord delivers not by sword or spear, for the <u>battle</u> is the Lord's, and the Lord will deliver you into our hands.
 - **1 Koninkr 19:8** καὶ προσέθετο ὁ **πόλεμος** γενέσθαι πρὸς Σαουλ καὶ κατίσχυσεν Δαυιδ καὶ ἐπολέμησεν τοὺς ἀλλοφύλους καὶ ἐπάταξεν ἐν αὐτοῖς πληγὴν μεγάλην σφόδρα καὶ ἔφυγον ἐκ προσώπου αὐτοῦ
   And there was again <u>war</u> against Saul; and David did valiantly, and fought against the Philistines, and smote them with a very great slaughter, and they fled from before him.
 - **1 Koninkr 23:8** καὶ παρήγγειλεν Σαουλ παντὶ τῷ λαῷ εἰς **πόλεμον** καταβαίνειν εἰς Κεϊλα συνέχειν τὸν Δαυιδ καὶ τοὺς ἄνδρας αὐτοῦ
   And Saul charged all the people to go down to <u>war</u> to Keila, to besiege David and his men.
+- **1 Koninkr 25:28** ἆρον δὴ τὸ ἀνόμημα τῆς δούλης σου ὅτι ποιῶν ποιήσει κύριος τῷ κυρίῳ μου οἶκον πιστόν ὅτι **πόλεμον** κυρίου ὁ κύριός μου πολεμεῖ καὶ κακία οὐχ εὑρεθήσεται ἐν σοὶ πώποτε
+  Remove, I pray thee, the trespass of thy servant; for the Lord will surely make for my lord a sure house, for the Lord fights the <u>battles</u> of my lord, and there shall no evil be ever found in thee.
 - **1 Koninkr 26:10** καὶ εἶπεν Δαυιδ ζῇ κύριος ἐὰν μὴ κύριος παίσῃ αὐτόν ἢ ἡ ἡμέρα αὐτοῦ ἔλθῃ καὶ ἀποθάνῃ ἢ εἰς **πόλεμον** καταβῇ καὶ προστεθῇ
   And David said, As the Lord lives, if the Lord smite him not, or his day come and he die, or he go down to <u>battle</u> and be added to his fathers, do not so.
 - **1 Koninkr 28:1** καὶ ἐγενήθη ἐν ταῖς ἡμέραις ἐκείναις καὶ συναθροίζονται ἀλλόφυλοι ἐν ταῖς παρεμβολαῖς αὐτῶν ἐξελθεῖν πολεμεῖν μετὰ Ισραηλ καὶ εἶπεν Αγχους πρὸς Δαυιδ γινώσκων γνώσει ὅτι μετ᾿ ἐμοῦ ἐξελεύσει εἰς **πόλεμον** σὺ καὶ οἱ ἄνδρες σου
@@ -287,6 +299,10 @@ Possible translations: war · battle · fight
   And there was a <u>battle</u> in Rom with the Philistines; and Eleanan son of Ariorgim the Bethleemite slew Goliath the Gittite; and the staff of his spear was as a weaver's beam.
 - **2 Koninkr 21:20** καὶ ἐγένετο ἔτι **πόλεμος** ἐν Γεθ καὶ ἦν ἀνὴρ Μαδων καὶ οἱ δάκτυλοι τῶν χειρῶν αὐτοῦ καὶ οἱ δάκτυλοι τῶν ποδῶν αὐτοῦ ἓξ καὶ ἕξ εἴκοσι τέσσαρες ἀριθμῷ καί γε αὐτὸς ἐτέχθη τῷ Ραφα
   And there was yet a <u>battle</u> in Geth: and there was a man of stature, and the fingers of his hands and the toes of his feet were six on each, four and twenty in number: and he also was born to Rapha.
+- **2 Koninkr 22:35** διδάσκων χεῖράς μου εἰς **πόλεμον** καὶ κατάξας τόξον χαλκοῦν ἐν βραχίονί μου
+  He teaches my hands to <u>war</u>, and has broken a brazen bow by my arm.
+- **2 Koninkr 22:40** καὶ ἐνισχύσεις με δυνάμει εἰς **πόλεμον** κάμψεις τοὺς ἐπανιστανομένους μοι ὑποκάτω μου
+  And thou shalt strengthen me with power for the <u>war</u>; thou shalt cause them that rise up against me to bow down under me.
 - **2 Koninkr 23:9** καὶ μετ᾿ αὐτὸν Ελεαζαρ υἱὸς πατραδέλφου αὐτοῦ υἱὸς Σουσίτου ἐν τοῖς τρισὶν δυνατοῖς οὗτος ἦν μετὰ Δαυιδ ἐν Σερραν καὶ ἐν τῷ ὀνειδίσαι αὐτὸν ἐν τοῖς ἀλλοφύλοις συνήχθησαν ἐκεῖ εἰς **πόλεμον** καὶ ἀνέβησαν ἀνὴρ Ισραηλ
   And after him Eleanan the son of his uncle, son of Dudi who was among the three mighty men with David; and when he defied the Philistines they were gathered there to <u>war</u>, and the men of Israel went up.
 - **3 Koninkr 2:5** καί γε σὺ ἔγνως ὅσα ἐποίησέν μοι Ιωαβ υἱὸς Σαρουιας ὅσα ἐποίησεν τοῖς δυσὶν ἄρχουσιν τῶν δυνάμεων Ισραηλ τῷ Αβεννηρ υἱῷ Νηρ καὶ τῷ Αμεσσαϊ υἱῷ Ιεθερ καὶ ἀπέκτεινεν αὐτοὺς καὶ ἔταξεν τὰ αἵματα **πολέμου** ἐν εἰρήνῃ καὶ ἔδωκεν αἷμα ἀθῷον ἐν τῇ ζώνῃ αὐτοῦ τῇ ἐν τῇ ὀσφύι αὐτοῦ καὶ ἐν τῷ ὑποδήματι αὐτοῦ τῷ ἐν τῷ ποδὶ αὐτοῦ
@@ -295,6 +311,8 @@ Possible translations: war · battle · fight
   Thou knewest my father David, that he could not build a house to the name of the Lord my God because of the <u>wars</u> that compassed him about, until the Lord put them under the soles of his feet.
 - **3 Koninkr 8:44** ὅτι ἐξελεύσεται ὁ λαός σου εἰς **πόλεμον** ἐπὶ τοὺς ἐχθροὺς αὐτοῦ ἐν ὁδῷ ᾗ ἐπιστρέψεις αὐτούς καὶ προσεύξονται ἐν ὀνόματι κυρίου ὁδὸν τῆς πόλεως ἧς ἐξελέξω ἐν αὐτῇ καὶ τοῦ οἴκου οὗ ᾠκοδόμησα τῷ ὀνόματί σου
   If it be that thy people shall go forth to <u>war</u> against their enemies in the way by which thou shalt turn them, and pray in the name of the Lord toward the city which thou hast chosen, and the house which I have built to thy name,
+- **3 Koninkr 12:21** καὶ Ροβοαμ εἰσῆλθεν εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὴν συναγωγὴν Ιουδα καὶ σκῆπτρον Βενιαμιν ἑκατὸν καὶ εἴκοσι χιλιάδες νεανιῶν ποιούντων **πόλεμον** τοῦ πολεμεῖν πρὸς οἶκον Ισραηλ ἐπιστρέψαι τὴν βασιλείαν Ροβοαμ υἱῷ Σαλωμων
+  And Roboam went into Jerusalem, and he assembled the congregation of Juda, and the tribe of Benjamin, a hundred and twenty thousand young men, <u>warriors</u>, to fight against the house of Israel, to recover the kingdom to Roboam the son of Solomon.
 - **3 Koninkr 14:30** καὶ **πόλεμος** ἦν ἀνὰ μέσον Ροβοαμ καὶ ἀνὰ μέσον Ιεροβοαμ πάσας τὰς ἡμέρας
   And there was <u>war</u> between Roboam and Jeroboam continually.
 - **3 Koninkr 15:7** καὶ τὰ λοιπὰ τῶν λόγων Αβιου καὶ πάντα ἃ ἐποίησεν οὐκ ἰδοὺ ταῦτα γεγραμμένα ἐπὶ βιβλίῳ λόγων τῶν ἡμερῶν τοῖς βασιλεῦσιν Ιουδα καὶ **πόλεμος** ἦν ἀνὰ μέσον Αβιου καὶ ἀνὰ μέσον Ιεροβοαμ
@@ -341,20 +359,36 @@ Possible translations: war · battle · fight
   Then went up Raasson king of Syria and Phakee son of Romelias king of Israel against Jerusalem to <u>war</u>, and besieged Achaz, but could not prevail against him.
 - **4 Koninkr 18:20** εἶπας πλὴν λόγοι χειλέων βουλὴ καὶ δύναμις εἰς **πόλεμον** νῦν οὖν τίνι πεποιθὼς ἠθέτησας ἐν ἐμοί
   Thou hast said, (but they are mere words,) I have counsel and strength for <u>war</u>. Now then in whom dost thou trust, that thou hast revolted from me?
+- **4 Koninkr 24:16** καὶ πάντας τοὺς ἄνδρας τῆς δυνάμεως ἑπτακισχιλίους καὶ τὸν τέκτονα καὶ τὸν συγκλείοντα χιλίους πάντες δυνατοὶ ποιοῦντες **πόλεμον** καὶ ἤγαγεν αὐτοὺς βασιλεὺς Βαβυλῶνος μετοικεσίαν εἰς Βαβυλῶνα
+  And all the men of might, even seven thousand, and one thousand artificers and smiths: all were mighty men fit for <u>war</u>; and the king of Babylon carried them captive to Babylon.
+- **4 Koninkr 25:4** καὶ ἐρράγη ἡ πόλις καὶ πάντες οἱ ἄνδρες τοῦ **πολέμου** ἐξῆλθον νυκτὸς ὁδὸν πύλης τῆς ἀνὰ μέσον τῶν τειχέων αὕτη ἥ ἐστιν τοῦ κήπου τοῦ βασιλέως καὶ οἱ Χαλδαῖοι ἐπὶ τὴν πόλιν κύκλῳ καὶ ἐπορεύθη ὁδὸν τὴν Αραβα
+  And the city was broken up, and all the men of <u>war</u> went forth by night, by the way of the gate between the walls, this is the gate of the king's garden: and the Chaldeans were set against the city round about: and the king went by the way of the plain.
 - **1 Aanv 5:10** καὶ ἐν ἡμέραις Σαουλ ἐποίησαν **πόλεμον** πρὸς τοὺς παροίκους καὶ ἔπεσον ἐν χερσὶν αὐτῶν κατοικοῦντες ἐν σκηναῖς ἕως πάντες κατ᾿ ἀνατολὰς τῆς Γαλααδ
   And in the days of Saul they made <u>war</u> upon the sojourners in the land; and they fell into their hands, all of them dwelling in their tents eastward of Galaad.
+- **1 Aanv 5:18** υἱοὶ Ρουβην καὶ Γαδ καὶ ἥμισυ φυλῆς Μανασση ἐξ υἱῶν δυνάμεως ἄνδρες αἴροντες ἀσπίδας καὶ μάχαιραν καὶ τείνοντες τόξον καὶ δεδιδαγμένοι **πόλεμον** τεσσαράκοντα καὶ τέσσαρες χιλιάδες καὶ ἑπτακόσιοι καὶ ἑξήκοντα ἐκπορευόμενοι εἰς παράταξιν
+  The sons of Ruben and Gad, and the half-tribe of Manasse, of mighty men, bearing shields and sword, and bending the bow, and skilled in <u>war</u>, were forty and four thousand and seven hundred and sixty, going forth to battle.
 - **1 Aanv 5:19** καὶ ἐποίουν **πόλεμον** μετὰ τῶν Αγαρηνῶν καὶ Ιτουραίων καὶ Ναφισαίων καὶ Ναδαβαίων
   And they made <u>war</u> with the Agarenes, and Itureans, and Naphiseans, and Nadabeans,
 - **1 Aanv 5:20** καὶ κατίσχυσαν ἐπ᾿ αὐτῶν καὶ ἐδόθησαν εἰς χεῖρας αὐτῶν οἱ Αγαραῖοι καὶ πάντα τὰ σκηνώματα αὐτῶν ὅτι πρὸς τὸν θεὸν ἐβόησαν ἐν τῷ **πολέμῳ** καὶ ἐπήκουσεν αὐτοῖς ὅτι ἤλπισαν ἐπ᾿ αὐτόν
   and they prevailed against them: and the Agaræans were given into their hands, they and all their tents: for they cried to God in the <u>battle</u>, and he hearkened to them, because they trusted on him.
+- **1 Aanv 5:22** ὅτι τραυματίαι πολλοὶ ἔπεσον ὅτι παρὰ τοῦ θεοῦ ὁ **πόλεμος** καὶ κατῴκησαν ἀντ᾿ αὐτῶν ἕως τῆς μετοικεσίας
+  For many fell slain, because the <u>war</u> was of God. And they dwelt in their place until the captivity.
+- **1 Aanv 7:4** καὶ ἐπ᾿ αὐτῶν κατὰ γενέσεις αὐτῶν κατ᾿ οἴκους πατρικοὺς αὐτῶν ἰσχυροὶ παρατάξασθαι εἰς **πόλεμον** τριάκοντα καὶ ἓξ χιλιάδες ὅτι ἐπλήθυναν γυναῖκας καὶ υἱούς
+  And with them, according to their generations, according to the houses of their families, were men mighty to set armies in array for <u>war</u>, thirty and six thousand, for they had multiplied their wives and children.
 - **1 Aanv 10:3** καὶ ἐβαρύνθη ὁ **πόλεμος** ἐπὶ Σαουλ καὶ εὗρον αὐτὸν οἱ τοξόται ἐν τοῖς τόξοις καὶ πόνοις καὶ ἐπόνεσεν ἀπὸ τῶν τόξων
   And the <u>battle</u> prevailed against Saul, and the archers hit him with bows and arrows, and they were wounded of the bows.
 - **1 Aanv 11:13** οὗτος ἦν μετὰ Δαυιδ ἐν Φασοδομιν καὶ οἱ ἀλλόφυλοι συνήχθησαν ἐκεῖ εἰς **πόλεμον** καὶ ἦν μερὶς τοῦ ἀγροῦ πλήρης κριθῶν καὶ ὁ λαὸς ἔφυγεν ἀπὸ προσώπου ἀλλοφύλων
   He was with David in Phasodamin, and the Philistines were gathered there to <u>battle</u>, and there was a portion of the field full of barley; and the people fled before the Philistines.
+- **1 Aanv 12:1** καὶ οὗτοι οἱ ἐλθόντες πρὸς Δαυιδ εἰς Σωκλαγ ἔτι συνεχομένου ἀπὸ προσώπου Σαουλ υἱοῦ Κις καὶ οὗτοι ἐν τοῖς δυνατοῖς βοηθοῦντες ἐν **πολέμῳ**
+  And these are they that came to Sikelag, when he yet kept himself close because of Saul the son of Kis; and these were among the mighty, aiding him in <u>war</u>,
+- **1 Aanv 12:9** καὶ ἀπὸ τοῦ Γαδδι ἐχωρίσθησαν πρὸς Δαυιδ ἀπὸ τῆς ἐρήμου ἰσχυροὶ δυνατοὶ ἄνδρες παρατάξεως **πολέμου** αἴροντες θυρεοὺς καὶ δόρατα καὶ πρόσωπον λέοντος πρόσωπα αὐτῶν καὶ κοῦφοι ὡς δορκάδες ἐπὶ τῶν ὀρέων τῷ τάχει
+  And from Gad these separated themselves to David from the wilderness, strong mighty men of <u>war</u>, bearing shields and spears, and their faces were as the face of a lion, and they were nimble as roes upon the mountains in speed.
 - **1 Aanv 12:20** καὶ ἀπὸ Μανασση προσεχώρησαν πρὸς Δαυιδ ἐν τῷ ἐλθεῖν τοὺς ἀλλοφύλους ἐπὶ Σαουλ εἰς **πόλεμον** καὶ οὐκ ἐβοήθησεν αὐτοῖς ὅτι ἐν βουλῇ ἐγένετο παρὰ τῶν στρατηγῶν τῶν ἀλλοφύλων λεγόντων ἐν ταῖς κεφαλαῖς τῶν ἀνδρῶν ἐκείνων ἐπιστρέψει πρὸς τὸν κύριον αὐτοῦ Σαουλ
   And some came to David from Manasse, when the Philistines came against Saul to <u>war</u>: and he helped them not, because the captains of the Philistines took counsel, saying, With the heads of those men will he return to his master Saul.
 - **1 Aanv 12:34** καὶ ἀπὸ Ζαβουλων ἐκπορευόμενοι εἰς παράταξιν **πολέμου** ἐν πᾶσιν σκεύεσιν πολεμικοῖς πεντήκοντα χιλιάδες βοηθῆσαι τῷ Δαυιδ οὐχ ἑτεροκλινῶς
   And of Zabulon they that went out to <u>battle</u>, with all weapons of war, were fifty thousand to help David, not weak-handed.
+- **1 Aanv 12:36** καὶ ἀπὸ τῶν Δανιτῶν παρατασσόμενοι εἰς **πόλεμον** εἴκοσι ὀκτὼ χιλιάδες καὶ ὀκτακόσιοι
+  And of the Danites men ready for <u>war</u> twenty-eight thousand and eight hundred.
 - **1 Aanv 12:37** καὶ ἀπὸ τοῦ Ασηρ ἐκπορευόμενοι βοηθῆσαι εἰς **πόλεμον** τεσσαράκοντα χιλιάδες
   And of Aser, they that went out to give aid in <u>war</u>, forty thousand.
 - **1 Aanv 14:15** καὶ ἔσται ἐν τῷ ἀκοῦσαί σε τὴν φωνὴν τοῦ συσσεισμοῦ τῶν ἄκρων τῶν ἀπίων τότε ἐξελεύσῃ εἰς τὸν **πόλεμον** ὅτι ἐξῆλθεν ὁ θεὸς ἔμπροσθέν σου τοῦ πατάξαι τὴν παρεμβολὴν τῶν ἀλλοφύλων
@@ -377,6 +411,8 @@ Possible translations: war · battle · fight
   Note: Brenton's Greek text reads πόλεων (steden) here.
 - **2 Aanv 6:34** ἐὰν δὲ ἐξέλθῃ ὁ λαός σου εἰς **πόλεμον** ἐπὶ τοὺς ἐχθροὺς αὐτοῦ ἐν ὁδῷ ᾗ ἀποστελεῖς αὐτούς καὶ προσεύξωνται πρὸς σὲ κατὰ τὴν ὁδὸν τῆς πόλεως ταύτης ἣν ἐξελέξω ἐν αὐτῇ καὶ οἴκου οὗ ᾠκοδόμησα τῷ ὀνόματί σου
   And if thy people shall go forth to <u>war</u> against their enemies by the way by which thou shalt send them, and shall pray to thee toward this city which thou hast chosen, and toward the house which I have built to thy name;
+- **2 Aanv 11:1** καὶ ἦλθεν Ροβοαμ εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὸν Ιουδαν καὶ Βενιαμιν ἑκατὸν ὀγδοήκοντα χιλιάδας νεανίσκων ποιούντων **πόλεμον** καὶ ἐπολέμει πρὸς Ισραηλ τοῦ ἐπιστρέψαι τὴν βασιλείαν τῷ Ροβοαμ
+  And Roboam came to Jerusalem; and he assembled Juda and Benjamin, a hundred and eighty thousand young men fit for <u>war</u>, and he waged war with Israel to recover the kingdom to Roboam.
 - **2 Aanv 13:2** ἔτη τρία ἐβασίλευσεν ἐν Ιερουσαλημ καὶ ὄνομα τῇ μητρὶ αὐτοῦ Μααχα θυγάτηρ Ουριηλ ἀπὸ Γαβαων καὶ **πόλεμος** ἦν ἀνὰ μέσον Αβια καὶ ἀνὰ μέσον Ιεροβοαμ
   He reigned three years in Jerusalem. And his mother's name was Maacha, daughter of Uriel of Gabaon. And there was <u>war</u> between Abia and Jeroboam.
 - **2 Aanv 13:3** καὶ παρετάξατο Αβια τὸν **πόλεμον** ἐν δυνάμει πολεμισταῖς δυνάμεως τετρακοσίαις χιλιάσιν ἀνδρῶν δυνατῶν καὶ Ιεροβοαμ παρετάξατο πρὸς αὐτὸν **πόλεμον** ἐν ὀκτακοσίαις χιλιάσιν δυνατοὶ πολεμισταὶ δυνάμεως
@@ -391,6 +427,8 @@ Possible translations: war · battle · fight
   And there was no <u>war</u> waged with him until the thirty-fifth year of the reign of Asa.
 - **2 Aanv 16:9** ὅτι οἱ ὀφθαλμοὶ κυρίου ἐπιβλέπουσιν ἐν πάσῃ τῇ γῇ κατισχῦσαι ἐν πάσῃ καρδίᾳ πλήρει πρὸς αὐτόν ἠγνόηκας ἐπὶ τούτῳ ἀπὸ τοῦ νῦν ἔσται μετὰ σοῦ **πόλεμος**
   For the eyes of the Lord look upon all the earth, to strengthen every heart that is perfect toward him. In this thou hast done foolishly; henceforth there shall be <u>war</u> with thee.
+- **2 Aanv 17:18** καὶ μετ᾿ αὐτὸν Ιωζαβαδ καὶ μετ᾿ αὐτοῦ ἑκατὸν ὀγδοήκοντα χιλιάδες δυνατοὶ **πολέμου**
+  And after him Jozabad, and with him a hundred and eighty thousand mighty men of <u>war</u>.
 - **2 Aanv 18:3** καὶ εἶπεν Αχααβ βασιλεὺς Ισραηλ πρὸς Ιωσαφατ βασιλέα Ιουδα πορεύσῃ μετ᾿ ἐμοῦ εἰς Ραμωθ τῆς Γαλααδίτιδος καὶ εἶπεν αὐτῷ ὡς ἐγώ οὕτως καὶ σύ ὡς ὁ λαός σου καὶ ὁ λαός μου μετὰ σοῦ εἰς **πόλεμον**
   And Achaab king of Israel said to Josaphat king of Juda, Wilt thou go with me to Ramoth of the country of Galaad? And he said to him, As I am, so also art thou, as thy people, so also is my people with thee for the <u>war</u>.
 - **2 Aanv 18:5** καὶ συνήγαγεν ὁ βασιλεὺς Ισραηλ τοὺς προφήτας τετρακοσίους ἄνδρας καὶ εἶπεν αὐτοῖς εἰ πορευθῶ εἰς Ραμωθ Γαλααδ εἰς **πόλεμον** ἢ ἐπίσχω καὶ εἶπαν ἀνάβαινε καὶ δώσει ὁ θεὸς εἰς τὰς χεῖρας τοῦ βασιλέως
@@ -407,12 +445,24 @@ Possible translations: war · battle · fight
   And after this came the children of Moab, and the children of Ammon, and with them some of the Minæans, against Josaphat to <u>battle</u>.
 - **2 Aanv 22:5** καὶ ἐν ταῖς βουλαῖς αὐτῶν ἐπορεύθη καὶ ἐπορεύθη μετὰ Ιωραμ υἱοῦ Αχααβ εἰς **πόλεμον** ἐπὶ Αζαηλ βασιλέα Συρίας εἰς Ραμα Γαλααδ καὶ ἐπάταξαν οἱ τοξόται τὸν Ιωραμ
   And he walked in their counsels, and he went with Joram son of Achaab king of Israel to <u>war</u> against Azael king of Syria to Ramoth Galaad: and the archers smote Joram.
+- **2 Aanv 25:5** καὶ συνήγαγεν Αμασιας τὸν οἶκον Ιουδα καὶ ἀνέστησεν αὐτοὺς κατ᾿ οἴκους πατριῶν αὐτῶν εἰς χιλιάρχους καὶ ἑκατοντάρχους ἐν παντὶ Ιουδα καὶ Ιερουσαλημ καὶ ἠρίθμησεν αὐτοὺς ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω καὶ εὗρεν αὐτοὺς τριακοσίας χιλιάδας δυνατοὺς ἐξελθεῖν εἰς **πόλεμον** κρατοῦντας δόρυ καὶ θυρεόν
+  And Amasias assembled the house of Juda, and appointed them according to the houses of their families for captains of thousands and captains of hundreds in all Juda and Jerusalem: and he numbered them from twenty years old and upwards, and found them three hundred thousand able to go out to <u>war</u>, holding spear and shield.
 - **2 Aanv 25:13** καὶ οἱ υἱοὶ τῆς δυνάμεως οὓς ἀπέστρεψεν Αμασιας τοῦ μὴ πορευθῆναι μετ᾿ αὐτοῦ εἰς **πόλεμον** καὶ ἐπέθεντο ἐπὶ τὰς πόλεις Ιουδα ἀπὸ Σαμαρείας ἕως Βαιθωρων καὶ ἐπάταξαν ἐν αὐτοῖς τρεῖς χιλιάδας καὶ ἐσκύλευσαν σκῦλα πολλά
   And the men of the host whom Amasias sent back so that they should not go with him to <u>battle</u>, went and attacked the cities of Juda, from Samaria to Bæthoron; and they smote three thousand among them, and took much spoil.
+- **2 Aanv 26:11** καὶ ἐγένετο τῷ Οζια δυνάμεις ποιοῦσαι **πόλεμον** καὶ ἐκπορευόμεναι εἰς παράταξιν εἰς ἀριθμόν καὶ ὁ ἀριθμὸς αὐτῶν διὰ χειρὸς Ιιηλ τοῦ γραμματέως καὶ Μαασαιου τοῦ κριτοῦ διὰ χειρὸς Ανανιου τοῦ διαδόχου τοῦ βασιλέως
+  And Ozias had a host of warriors, and that went out orderly to <u>war</u>, and returned orderly in number; and their number was made by the hand of Jeiel the scribe, and Maasias the judge, by the hand of Ananias the king's deputy.
+- **2 Aanv 26:12** πᾶς ὁ ἀριθμὸς τῶν πατριαρχῶν τῶν δυνατῶν εἰς **πόλεμον** δισχίλιοι ἑξακόσιοι
+  The whole number of the chiefs of families of the mighty men of <u>war</u> was two thousand six hundred;
+- **2 Aanv 26:13** καὶ μετ᾿ αὐτῶν δύναμις πολεμικὴ τριακόσιαι χιλιάδες καὶ ἑπτακισχίλιοι πεντακόσιοι οὗτοι οἱ ποιοῦντες **πόλεμον** ἐν δυνάμει ἰσχύος βοηθῆσαι τῷ βασιλεῖ ἐπὶ τοὺς ὑπεναντίους
+  and with them was a warrior force, three hundred thousand and seven thousand and five hundred: these waged <u>war</u> mightily to help the king against his enemies.
 - **2 Aanv 27:7** καὶ οἱ λοιποὶ λόγοι Ιωαθαμ καὶ ὁ **πόλεμος** καὶ αἱ πράξεις αὐτοῦ ἰδοὺ γεγραμμένοι ἐπὶ βιβλίῳ βασιλέων Ιουδα καὶ Ισραηλ
   And the rest of the acts of Joatham, and his <u>war</u>, and his deeds, behold, they are written in the book of the kings of Juda and Israel.
 - **2 Aanv 28:12** καὶ ἀνέστησαν ἄρχοντες ἀπὸ τῶν υἱῶν Εφραιμ Ουδια ὁ τοῦ Ιωανου καὶ Βαραχιας ὁ τοῦ Μοσολαμωθ καὶ Εζεκιας ὁ τοῦ Σελλημ καὶ Αμασιας ὁ τοῦ Χοδλι ἐπὶ τοὺς ἐρχομένους ἀπὸ τοῦ **πολέμου**
   And the chiefs of the sons of Ephraim rose up, Udias the son of Joanas, and Barachias the son of Mosolamoth, and Ezekias the son of Sellem, and Amasias the son of Eldai, against those that came from the <u>war</u>,
+- **2 Aanv 32:6** καὶ ἔθετο ἄρχοντας τοῦ **πολέμου** ἐπὶ τὸν λαόν καὶ συνήχθησαν πρὸς αὐτὸν εἰς τὴν πλατεῖαν τῆς πύλης τῆς φάραγγος καὶ ἐλάλησεν ἐπὶ καρδίαν αὐτῶν λέγων
+  And he appointed captains of <u>war</u> over the people, and they were gathered to meet him to the open place of the gate of the valley, and he encouraged them, saying,
+- **2 Aanv 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ πολεμεῖν τὸν **πόλεμον** ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
+  With him are arms of flesh; but with us is the Lord our God to save us, and to fight our <u>battle</u>. And the people were encouraged at the words of Ezekias king of Juda.
 - **2 Aanv 35:21** καὶ ἀπέστειλεν πρὸς αὐτὸν ἀγγέλους λέγων τί ἐμοὶ καὶ σοί βασιλεῦ Ιουδα οὐκ ἐπὶ σὲ ἥκω σήμερον **πόλεμον** ποιῆσαι καὶ ὁ θεὸς εἶπεν κατασπεῦσαί με πρόσεχε ἀπὸ τοῦ θεοῦ τοῦ μετ᾿ ἐμοῦ μὴ καταφθείρῃ σε
   And he sent messengers to him, saying, What have I to do with thee, O king of Juda? I am not come to-day to <u>war</u> against thee; and God has told me to hasten: beware of the God that is with me, lest he destroy thee.
 - **1 Esdr 1:23** καὶ μετὰ πᾶσαν τὴν πρᾶξιν ταύτην Ιωσιου συνέβη Φαραω βασιλέα Αἰγύπτου ἐλθόντα **πόλεμον** ἐγεῖραι ἐν Χαρκαμυς ἐπὶ τοῦ Εὐφράτου καὶ ἐξῆλθεν εἰς ἀπάντησιν αὐτῷ Ιωσιας
@@ -453,8 +503,16 @@ Possible translations: war · battle · fight
   The next day Holofernes commanded all his army, and all his people which were come to take his part, that they should remove their camp against Bethulia, to take aforehand the ascents of the hill country, and to make <u>war</u> against the children of Israel.
 - **Judit 7:11** καὶ νῦν δέσποτα μὴ πολέμει πρὸς αὐτοὺς καθὼς γίνεται **πόλεμος** παρατάξεως καὶ οὐ πεσεῖται ἐκ τοῦ λαοῦ σου ἀνὴρ εἷς
   Now therefore, my lord, fight not against them in <u>battle</u> array, and there shall not so much as one man of thy people perish.
+- **Judit 9:7** ἰδοὺ γὰρ Ἀσσύριοι ἐπληθύνθησαν ἐν δυνάμει αὐτῶν ὑψώθησαν ἐφ᾿ ἵππῳ καὶ ἀναβάτῃ ἐγαυρίασαν ἐν βραχίονι πεζῶν ἤλπισαν ἐν ἀσπίδι καὶ ἐν γαίσῳ καὶ τόξῳ καὶ σφενδόνῃ καὶ οὐκ ἔγνωσαν ὅτι σὺ εἶ κύριος συντρίβων **πολέμους**
+  For, behold, the Assyrians are multiplied in their power; they are exalted with horse and man; they glory in the strength of their footmen; they trust in shield, and spear, and bow, and sling; and know not that thou art the Lord that breakest the <u>battles</u>: the Lord is thy name.
+- **Judit 11:8** ἠκούσαμεν γὰρ τὴν σοφίαν σου καὶ τὰ πανουργεύματα τῆς ψυχῆς σου καὶ ἀνηγγέλη πάσῃ τῇ γῇ ὅτι σὺ μόνος ἀγαθὸς ἐν πάσῃ βασιλείᾳ καὶ δυνατὸς ἐν ἐπιστήμῃ καὶ θαυμαστὸς ἐν στρατεύμασιν **πολέμου**
+  For we have heard of thy wisdom and thy policies, and it is reported in all the earth, that thou only art excellent in all the kingdom, and mighty in knowledge, and wonderful in feats of <u>war</u>.
 - **Judit 14:13** καὶ παρεγένοντο ἐπὶ τὴν σκηνὴν Ολοφέρνου καὶ εἶπαν τῷ ὄντι ἐπὶ πάντων τῶν αὐτοῦ ἔγειρον δὴ τὸν κύριον ἡμῶν ὅτι ἐτόλμησαν οἱ δοῦλοι καταβαίνειν ἐφ᾿ ἡμᾶς εἰς **πόλεμον** ἵνα ἐξολεθρευθῶσιν εἰς τέλος
   So they came to Holofernes' tent, and said to him that had the charge of all his things, Waken now our lord: for the slaves have been bold to come down upon us to <u>battle</u>, that they may be utterly destroyed.
+- **Judit 16:2** ὅτι θεὸς συντρίβων **πολέμους** κύριος ὅτι εἰς παρεμβολὰς αὐτοῦ ἐν μέσῳ λαοῦ ἐξείλατό με ἐκ χειρὸς καταδιωκόντων με
+  For God breaketh the <u>battles</u>: for among the camps in the midst of the people he hath delivered me out of the hands of them that persecuted me.
+  NB: Bij Brenton 16:3.
+  Note: Brenton: 16:3.
 - **1 Makk 1:2** καὶ συνεστήσατο **πολέμους** πολλοὺς καὶ ἐκράτησεν ὀχυρωμάτων καὶ ἔσφαξεν βασιλεῖς τῆς γῆς
   and made many <u>wars</u>, and won many strong holds, and slew the kings of the earth,
 - **1 Makk 1:18** καὶ συνεστήσατο **πόλεμον** πρὸς Πτολεμαῖον βασιλέα Αἰγύπτου καὶ ἐνετράπη Πτολεμαῖος ἀπὸ προσώπου αὐτοῦ καὶ ἔφυγεν καὶ ἔπεσον τραυματίαι πολλοί
@@ -481,6 +539,8 @@ Possible translations: war · battle · fight
   Then the congregation gathered together, that they might be ready for <u>battle</u>, and that they might pray, and ask mercy and compassion.
 - **1 Makk 3:59** ὅτι κρεῖσσον ἡμᾶς ἀποθανεῖν ἐν τῷ **πολέμῳ** ἢ ἐπιδεῖν ἐπὶ τὰ κακὰ τοῦ ἔθνους ἡμῶν καὶ τῶν ἁγίων
   for it is better for us to die in <u>battle</u>, than to behold the calamities of our people and our sanctuary.
+- **1 Makk 4:7** καὶ εἶδον παρεμβολὴν ἐθνῶν ἰσχυρὰν καὶ τεθωρακισμένην καὶ ἵππον κυκλοῦσαν αὐτήν καὶ οὗτοι διδακτοὶ **πολέμου**
+  And they saw the camp of the heathen, that it was strong and well harnessed, and compassed round about with horsemen; and these were expert of <u>war</u>.
 - **1 Makk 4:13** καὶ ἐξῆλθον ἐκ τῆς παρεμβολῆς εἰς **πόλεμον** καὶ ἐσάλπισαν οἱ παρὰ Ιουδου
   Wherefore they went out of the camp to <u>battle</u>; but they that were with Judas sounded their trumpets.
 - **1 Makk 4:17** καὶ εἶπεν πρὸς τὸν λαόν μὴ ἐπιθυμήσητε τῶν σκύλων ὅτι **πόλεμος** ἐξ ἐναντίας ἡμῶν
@@ -497,12 +557,16 @@ Possible translations: war · battle · fight
   He hath also hired the Arabians to help them, and they have pitched their tents beyond the brook, ready to come and <u>fight</u> against thee. Upon this Judas went to meet them.
 - **1 Makk 5:42** ὡς δὲ ἤγγισεν Ιουδας ἐπὶ τὸν χειμάρρουν τοῦ ὕδατος ἔστησεν τοὺς γραμματεῖς τοῦ λαοῦ ἐπὶ τοῦ χειμάρρου καὶ ἐνετείλατο αὐτοῖς λέγων μὴ ἀφῆτε πάντα ἄνθρωπον παρεμβαλεῖν ἀλλὰ ἐρχέσθωσαν πάντες εἰς τὸν **πόλεμον**
   Now when Judas came near the brook, he caused the scribes of the people to remain by the brook: unto whom he gave commandment, saying, Suffer no man to remain in the camp, but let all come to the <u>battle</u>.
+- **1 Makk 5:56** ἤκουσεν Ιωσηφ ὁ τοῦ Ζαχαριου καὶ Αζαριας ἄρχοντες τῆς δυνάμεως τῶν ἀνδραγαθιῶν καὶ τοῦ **πολέμου** οἷα ἐποίησαν
+  Joseph the son of Zacharias, and Azarias, captains of the garrisons, heard of the valiant acts and <u>warlike</u> deeds which they had done.
 - **1 Makk 5:59** καὶ ἐξῆλθεν Γοργίας ἐκ τῆς πόλεως καὶ οἱ ἄνδρες αὐτοῦ εἰς συνάντησιν αὐτοῖς εἰς **πόλεμον**
   Then came Gorgias and his men out of the city to <u>fight</u> against them.
 - **1 Makk 5:67** ἐν τῇ ἡμέρᾳ ἐκείνῃ ἔπεσον ἱερεῖς ἐν **πολέμῳ** βουλόμενοι ἀνδραγαθῆσαι ἐν τῷ αὐτοὺς ἐξελθεῖν εἰς **πόλεμον** ἀβουλεύτως
   At that time certain priests, desirous to shew their valour, were slain in <u>battle</u>, for that they went out <u>to fight</u> unadvisedly.
 - **1 Makk 6:4** καὶ ἀντέστησαν αὐτῷ εἰς **πόλεμον** καὶ ἔφυγεν καὶ ἀπῆρεν ἐκεῖθεν μετὰ λύπης μεγάλης ἀποστρέψαι εἰς Βαβυλῶνα
   rose up against him in <u>battle</u>: so he fled, and departed thence with great heaviness, and returned to Babylon.
+- **1 Makk 6:30** καὶ ἦν ὁ ἀριθμὸς τῶν δυνάμεων αὐτοῦ ἑκατὸν χιλιάδες πεζῶν καὶ εἴκοσι χιλιάδες ἱππέων καὶ ἐλέφαντες δύο καὶ τριάκοντα εἰδότες **πόλεμον**
+  So that the number of his army was an hundred thousand footmen, and twenty thousand horsemen, and two and thirty elephants exercised in <u>battle</u>.
 - **1 Makk 6:33** καὶ ὤρθρισεν ὁ βασιλεὺς τὸ πρωὶ καὶ ἀπῆρεν τὴν παρεμβολὴν ἐν ὁρμήματι αὐτῆς κατὰ τὴν ὁδὸν Βαιθζαχαρια καὶ διεσκευάσθησαν αἱ δυνάμεις εἰς τὸν **πόλεμον** καὶ ἐσάλπισαν ταῖς σάλπιγξιν
   Then the king rising very early marched fiercely with his host toward Bethzacharias, where his armies made them ready to <u>battle</u>, and sounded the trumpets.
 - **1 Makk 6:34** καὶ τοῖς ἐλέφασιν ἔδειξαν αἷμα σταφυλῆς καὶ μόρων τοῦ παραστῆσαι αὐτοὺς εἰς τὸν **πόλεμον**
@@ -573,6 +637,8 @@ Possible translations: war · battle · fight
   Fight thou our <u>battles</u>, and whatsoever thou commandest us, that will we do.
 - **1 Makk 13:14** καὶ ἐπέγνω Τρύφων ὅτι ἀνέστη Σιμων ἀντὶ Ιωναθου τοῦ ἀδελφοῦ αὐτοῦ καὶ ὅτι συνάπτειν αὐτῷ μέλλει **πόλεμον** καὶ ἀπέστειλεν πρὸς αὐτὸν πρέσβεις λέγων
   Now when Tryphon knew that Simon was risen up instead of his brother Jonathan, and meant to join <u>battle</u> with him, he sent messengers unto him, saying,
+- **1 Makk 14:9** πρεσβύτεροι ἐν ταῖς πλατείαις ἐκάθηντο πάντες περὶ ἀγαθῶν ἐκοινολογοῦντο καὶ οἱ νεανίσκοι ἐνεδύσαντο δόξας καὶ στολὰς **πολέμου**
+  The ancient men sat all in the streets, communing together of good things, and the young men put on glorious and <u>warlike</u> apparel.
 - **1 Makk 14:13** καὶ ἐξέλιπεν **πολεμῶν** αὐτοὺς ἐπὶ τῆς γῆς καὶ οἱ βασιλεῖς συνετρίβησαν ἐν ταῖς ἡμέραις ἐκείναις
   neither was there any left in the land to <u>fight</u> against them: yea, the kings themselves were overthrown in those days.
 - **1 Makk 14:29** ἐπεὶ πολλάκις ἐγενήθησαν **πόλεμοι** ἐν τῇ χώρᾳ Σιμων δὲ υἱὸς Ματταθιου ἱερεὺς τῶν υἱῶν Ιωαριβ καὶ οἱ ἀδελφοὶ αὐτοῦ ἔδωκαν αὑτοὺς τῷ κινδύνῳ καὶ ἀντέστησαν τοῖς ὑπεναντίοις τοῦ ἔθνους αὐτῶν ὅπως σταθῇ τὰ ἅγια αὐτῶν καὶ ὁ νόμος καὶ δόξῃ μεγάλῃ ἐδόξασαν τὸ ἔθνος αὐτῶν
@@ -595,16 +661,34 @@ Possible translations: war · battle · fight
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **Ps 17:35** διδάσκων χεῖράς μου εἰς **πόλεμον** καὶ ἔθου τόξον χαλκοῦν τοὺς βραχίονάς μου
+  He instructs my hands for <u>war</u>; and thou hast made my arms as a brazen bow.
+- **Ps 17:40** καὶ περιέζωσάς με δύναμιν εἰς **πόλεμον** συνεπόδισας πάντας τοὺς ἐπανιστανομένους ἐπ᾿ ἐμὲ ὑποκάτω μου
+  For thou hast girded me with strength for <u>war</u>: thou hast beaten down under me all that rose up against me.
+- **Ps 23:8** τίς ἐστιν οὗτος ὁ βασιλεὺς τῆς δόξης κύριος κραταιὸς καὶ δυνατός κύριος δυνατὸς ἐν **πολέμῳ**
+  Who is this king of glory? the Lord strong and mighty, the Lord mighty in <u>battle</u>.
 - **Ps 26:3** ἐὰν παρατάξηται ἐπ᾿ ἐμὲ παρεμβολή οὐ φοβηθήσεται ἡ καρδία μου ἐὰν ἐπαναστῇ ἐπ᾿ ἐμὲ **πόλεμος** ἐν ταύτῃ ἐγὼ ἐλπίζω
   Though an army should set itself in array against me, my heart shall not be afraid: though <u>war</u> should rise up against me, in this am I confident.
+- **Ps 45:10** ἀνταναιρῶν **πολέμους** μέχρι τῶν περάτων τῆς γῆς τόξον συντρίψει καὶ συγκλάσει ὅπλον καὶ θυρεοὺς κατακαύσει ἐν πυρί
+  Putting an end to <u>wars</u> as for the ends of the earth; he will crush the bow, and break in pieces the weapon, and burn the bucklers with fire.
 - **Ps 67:31** ἐπιτίμησον τοῖς θηρίοις τοῦ καλάμου ἡ συναγωγὴ τῶν ταύρων ἐν ταῖς δαμάλεσιν τῶν λαῶν τοῦ μὴ ἀποκλεισθῆναι τοὺς δεδοκιμασμένους τῷ ἀργυρίῳ διασκόρπισον ἔθνη τὰ τοὺς **πολέμους** θέλοντα
   Rebuke the wild beasts of the reed: let the crowd of bulls with the heifers of the nations be rebuked, so that they who have been proved with silver may not be shut out: scatter thou the nations that wish for <u>wars</u>.
+- **Ps 75:4** ἐκεῖ συνέτριψεν τὰ κράτη τῶν τόξων ὅπλον καὶ ῥομφαίαν καὶ **πόλεμον** διάψαλμα
+  There he broke the power of the bows, the shield, and the sword, and the <u>battle</u>. Pause.
 - **Ps 77:9** υἱοὶ Εφραιμ ἐντείνοντες καὶ βάλλοντες τόξοις ἐστράφησαν ἐν ἡμέρᾳ **πολέμου**
   The children of Ephraim, bending and shooting with the bow, turned back in the day of <u>battle</u>.
 - **Ps 88:44** ἀπέστρεψας τὴν βοήθειαν τῆς ῥομφαίας αὐτοῦ καὶ οὐκ ἀντελάβου αὐτοῦ ἐν τῷ **πολέμῳ**
   Thou hast turned back the help of his sword, and hast not helped him in the <u>battle</u>.
+- **Ps 139:3** οἵτινες ἐλογίσαντο ἀδικίας ἐν καρδίᾳ ὅλην τὴν ἡμέραν παρετάσσοντο **πολέμους**
+  Who have devised injustice in their hearts; all the day they prepared <u>war</u>.
 - **Ps 139:8** κύριε κύριε δύναμις τῆς σωτηρίας μου ἐπεσκίασας ἐπὶ τὴν κεφαλήν μου ἐν ἡμέρᾳ **πολέμου**
   O Lord God, the strength of my salvation; thou hast screened my head in the day of <u>battle</u>.
+- **Ps 143:1** τῷ Δαυιδ πρὸς τὸν Γολιαδ εὐλογητὸς κύριος ὁ θεός μου ὁ διδάσκων τὰς χεῖράς μου εἰς παράταξιν τοὺς δακτύλους μου εἰς **πόλεμον**
+  A Psalm of David concerning Goliad. Blessed be the Lord my God, who instructs my hands for <u>battle</u>, and my fingers for war.
+- **Odes 1:3** κύριος συντρίβων **πολέμους** κύριος ὄνομα αὐτῷ
+  —
+  NB: Odes herhaalt hier Ex 15:3; zie daar voor Brentons Engels.
+  Note: The Odes repeat Exod 15:3 here; see there for Brenton's English.
 - **Gez 21:31** ἵππος ἑτοιμάζεται εἰς ἡμέραν **πολέμου** παρὰ δὲ κυρίου ἡ βοήθεια
   A horse is prepared for the day of <u>battle</u>; but help is of the Lord.
 - **Gez 24:6** μετὰ κυβερνήσεως γίνεται **πόλεμος** βοήθεια δὲ μετὰ καρδίας βουλευτικῆς
@@ -615,8 +699,16 @@ Possible translations: war · battle · fight
   There is no man that has power over the spirit to retain the spirit; and there is no power in the day of death: and there is no discharge in the day of <u>battle</u>; neither shall ungodliness save her votary.
 - **Pred 9:11** ἐπέστρεψα καὶ εἶδον ὑπὸ τὸν ἥλιον ὅτι οὐ τοῖς κούφοις ὁ δρόμος καὶ οὐ τοῖς δυνατοῖς ὁ **πόλεμος** καί γε οὐ τοῖς σοφοῖς ἄρτος καί γε οὐ τοῖς συνετοῖς πλοῦτος καί γε οὐ τοῖς γινώσκουσιν χάρις ὅτι καιρὸς καὶ ἀπάντημα συναντήσεται τοῖς πᾶσιν αὐτοῖς
   I returned, and saw under the sun, that the race is not to the swift, nor the <u>battle</u> to the strong, nor yet bread to the wise, nor yet wealth to men of understanding, nor yet favour to men of knowledge; for time and chance will happen to them all.
+- **Pred 9:18** ἀγαθὴ σοφία ὑπὲρ σκεύη **πολέμου** καὶ ἁμαρτάνων εἷς ἀπολέσει ἀγαθωσύνην πολλήν
+  Wisdom is better than weapons of <u>war</u>: and one sinner will destroy much good.
+- **Hgl 3:8** πάντες κατέχοντες ῥομφαίαν δεδιδαγμένοι **πόλεμον** ἀνὴρ ῥομφαία αὐτοῦ ἐπὶ μηρὸν αὐτοῦ ἀπὸ θάμβους ἐν νυξίν
+  They all hold a sword, being expert in <u>war</u>: every man has his sword upon his thigh because of fear by night.
 - **Job 5:15** ἀπόλοιντο δὲ ἐν **πολέμῳ** ἀδύνατος δὲ ἐξέλθοι ἐκ χειρὸς δυνάστου
   and let them perish in <u>war</u>, and let the weak escape from the hand of the mighty.
+- **Job 5:20** ἐν λιμῷ ῥύσεταί σε ἐκ θανάτου ἐν **πολέμῳ** δὲ ἐκ χειρὸς σιδήρου λύσει σε
+  In famine he shall deliver thee from death: and in <u>war</u> he shall free thee from the power of the sword.
+- **Job 22:10** τοιγαροῦν ἐκύκλωσάν σε παγίδες καὶ ἐσπούδασέν σε **πόλεμος** ἐξαίσιος
+  Therefore snares have compassed thee, and disastrous <u>war</u> has troubled thee.
 - **Job 33:18** ἐφείσατο δὲ τῆς ψυχῆς αὐτοῦ ἀπὸ θανάτου καὶ μὴ πεσεῖν αὐτὸν ἐν **πολέμῳ**
   He spares also his soul from death, and suffers him not to fall in <u>war</u>.
 - **Job 38:23** ἀπόκειται δέ σοι εἰς ὥραν ἐχθρῶν εἰς ἡμέραν **πολέμου** καὶ μάχης
@@ -625,13 +717,39 @@ Possible translations: war · battle · fight
   And when the trumpet sounds, he says, Aha! and afar off he smells the <u>war</u> with prancing and neighing.
 - **Job 40:32** ἐπιθήσεις δὲ αὐτῷ χεῖρα μνησθεὶς **πόλεμον** τὸν γινόμενον ἐν σώματι αὐτοῦ καὶ μηκέτι γινέσθω
   But thou shalt lay thy hand upon him once, remembering the <u>war</u> that is waged by his mouth; and let it not be done any more.
+- **Wijsh 8:15** φοβηθήσονταί με ἀκούσαντες τύραννοι φρικτοί ἐν πλήθει φανοῦμαι ἀγαθὸς καὶ ἐν **πολέμῳ** ἀνδρεῖος
+  Horrible tyrants shall be afraid when they do but hear of me; I shall be found good among the multitude, and valiant in <u>war</u>.
+- **Wijsh 14:22** εἶτ᾿ οὐκ ἤρκεσεν τὸ πλανᾶσθαι περὶ τὴν τοῦ θεοῦ γνῶσιν ἀλλὰ καὶ ἐν μεγάλῳ ζῶντες ἀγνοίας **πολέμῳ** τὰ τοσαῦτα κακὰ εἰρήνην προσαγορεύουσιν
+  Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great <u>war</u> of ignorance, those so great plagues called they peace.
+- **Sir 37:5** ἑταῖρος φίλῳ συμπονεῖ χάριν γαστρός ἔναντι **πολέμου** λήμψεται ἀσπίδα
+  There is a companion, which helpeth his friend for the belly, and taketh up the buckler against the <u>enemy</u>.
+- **Sir 37:11** μετὰ γυναικὸς περὶ τῆς ἀντιζήλου αὐτῆς καὶ μετὰ δειλοῦ περὶ **πολέμου** μετὰ ἐμπόρου περὶ μεταβολίας καὶ μετὰ ἀγοράζοντος περὶ πράσεως μετὰ βασκάνου περὶ εὐχαριστίας καὶ μετὰ ἀνελεήμονος περὶ χρηστοηθείας μετὰ ὀκνηροῦ περὶ παντὸς ἔργου καὶ μετὰ μισθίου ἐφετίου περὶ συντελείας οἰκέτῃ ἀργῷ περὶ πολλῆς ἐργασίας μὴ ἔπεχε ἐπὶ τούτοις περὶ πάσης συμβουλίας
+  Neither consult with a woman touching her of whom she is jealous; neither with a coward in matters of <u>war</u>; nor with a merchant concerning exchange; nor with a buyer of selling; nor with an envious man of thankfulness; nor with an unmerciful man touching kindness; nor with the slothful for any work; nor with an hireling for a year of finishing work; nor with an idle servant of much business: hearken not unto these in any matter of counsel.
 - **Sir 40:6** ὀλίγον ὡς οὐδὲν ἐν ἀναπαύσει καὶ ἀπ᾿ ἐκείνου ἐν ὕπνοις ὡς ἐν ἡμέρᾳ σκοπιᾶς τεθορυβημένος ἐν ὁράσει καρδίας αὐτοῦ ὡς ἐκπεφευγὼς ἀπὸ προσώπου **πολέμου**
   Little or nothing is his rest, and afterward he is in his sleep as in a day of keeping watch, troubled in the vision of his heart, as if he were escaped out of a <u>battle</u>.
+- **Sir 46:1** κραταιὸς ἐν **πολέμῳ** Ἰησοῦς Ναυη καὶ διάδοχος Μωυσῆ ἐν προφητείαις ὃς ἐγένετο κατὰ τὸ ὄνομα αὐτοῦ μέγας ἐπὶ σωτηρίᾳ ἐκλεκτῶν αὐτοῦ ἐκδικῆσαι ἐπεγειρομένους ἐχθρούς ὅπως κατακληρονομήσῃ τὸν Ισραηλ
+  Jesus the son of Nave was valiant in the <u>wars</u>, and was the successor of Moses in prophecies, who according to his name was made great for the saving of the elect of God, and taking vengeance of the enemies that rose up against them, that he might set Israel in their inheritance.
+- **Sir 46:3** τίς πρότερος αὐτοῦ οὕτως ἔστη τοὺς γὰρ **πολέμους** κυρίου αὐτὸς ἐπήγαγεν
+  Who before him has so stood? for the Lord himself brought his <u>enemies</u> over to him.
+  NB: Brentons Griekse tekst leest hier πολεμίους (vijanden).
+  Note: Brenton's Greek text reads πολεμίους (vijanden) here.
+- **Sir 46:6** κατέρραξεν ἐπ᾿ ἔθνος **πόλεμον** καὶ ἐν καταβάσει ἀπώλεσεν ἀνθεστηκότας ἵνα γνῶσιν ἔθνη πανοπλίαν αὐτοῦ ὅτι ἐναντίον κυρίου ὁ **πόλεμος** αὐτοῦ
+  And with hailstones of mighty power he made the <u>battle</u> to fall violently upon the nations, and by their falling he destroyed them that resisted, that the nations might know all their strength, because he fought in the sight of the Lord, and he followed the Mighty One.
+- **Sir 47:5** ἐπεκαλέσατο γὰρ κύριον τὸν ὕψιστον καὶ ἔδωκεν ἐν τῇ δεξιᾷ αὐτοῦ κράτος ἐξᾶραι ἄνθρωπον δυνατὸν ἐν **πολέμῳ** ἀνυψῶσαι κέρας λαοῦ αὐτοῦ
+  for he called upon the most high Lord; and he gave him strength in his right hand to slay that mighty <u>warrior</u>, and set up the horn of his people.
 - **PsSal 1:2** ἐξάπινα ἠκούσθη κραυγὴ **πολέμου** ἐνώπιόν μου εἶπα ἐπακούσεταί μου ὅτι ἐπλήσθην δικαιοσύνης
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
 - **PsSal 8:1** θλῖψιν καὶ φωνὴν **πολέμου** ἤκουσεν τὸ οὖς μου φωνὴν σάλπιγγος ἠχούσης σφαγὴν καὶ ὄλεθρον
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
+- **PsSal 8:15** ἤγαγεν τὸν ἀπ᾿ ἐσχάτου τῆς γῆς τὸν παίοντα κραταιῶς ἔκρινεν τὸν **πόλεμον** ἐπὶ Ιερουσαλημ καὶ τὴν γῆν αὐτῆς
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
+- **PsSal 12:3** ἡ παροικία αὐτοῦ ἐμπρῆσαι οἴκους ἐν γλώσσῃ ψευδεῖ ἐκκόψαι δένδρα εὐφροσύνης φλογιζούσης παρανόμους συγχέαι οἴκους ἐν **πολέμῳ** χείλεσιν ψιθύροις
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
@@ -643,12 +761,24 @@ Possible translations: war · battle · fight
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **Hos 1:7** τοὺς δὲ υἱοὺς Ιουδα ἐλεήσω καὶ σώσω αὐτοὺς ἐν κυρίῳ θεῷ αὐτῶν καὶ οὐ σώσω αὐτοὺς ἐν τόξῳ οὐδὲ ἐν ῥομφαίᾳ οὐδὲ ἐν **πολέμῳ** οὐδὲ ἐν ἅρμασιν οὐδὲ ἐν ἵπποις οὐδὲ ἐν ἱππεῦσιν
+  But I will have mercy on the house of Juda, and will save them by the Lord their God, and will not save them with bow, nor with sword, nor by <u>war</u>, nor by horses, nor by horsemen.
+- **Hos 2:20** καὶ διαθήσομαι αὐτοῖς ἐν ἐκείνῃ τῇ ἡμέρᾳ διαθήκην μετὰ τῶν θηρίων τοῦ ἀγροῦ καὶ μετὰ τῶν πετεινῶν τοῦ οὐρανοῦ καὶ μετὰ τῶν ἑρπετῶν τῆς γῆς καὶ τόξον καὶ ῥομφαίαν καὶ **πόλεμον** συντρίψω ἀπὸ τῆς γῆς καὶ κατοικιῶ σε ἐπ᾿ ἐλπίδι
+  And I will make for them in that day a covenant with the wild beasts of the field, and with the birds of the sky, and with the reptiles of the earth: and I will break the bow and the sword and the <u>battle</u> from off the earth, and will cause thee to dwell safely.
 - **Hos 10:9** ἀφ᾿ οὗ οἱ βουνοί ἥμαρτεν Ισραηλ ἐκεῖ ἔστησαν οὐ μὴ καταλάβῃ αὐτοὺς ἐν τῷ βουνῷ **πόλεμος** ἐπὶ τὰ τέκνα ἀδικίας
   From the time the hills existed Israel has sinned: there they stood: <u>war</u> waged against the children of iniquity
 - **Hos 10:14** καὶ ἐξαναστήσεται ἀπώλεια ἐν τῷ λαῷ σου καὶ πάντα τὰ περιτετειχισμένα σου οἰχήσεται ὡς ἄρχων Σαλαμαν ἐκ τοῦ οἴκου Ιεροβααλ ἐν ἡμέραις **πολέμου** μητέρα ἐπὶ τέκνοις ἠδάφισαν
   Therefore shall destruction rise up among thy people, and all thy strong places shall be ruined: as prince Solomon departed out of the house of Jeroboam, in the days of <u>battle</u> they dashed the mother to the ground upon the children,
 - **Amos 1:14** καὶ ἀνάψω πῦρ ἐπὶ τὰ τείχη Ραββα καὶ καταφάγεται θεμέλια αὐτῆς μετὰ κραυγῆς ἐν ἡμέρᾳ **πολέμου** καὶ σεισθήσεται ἐν ἡμέρᾳ συντελείας αὐτῆς
   And I will kindle a fire on the walls of Rabbath, and it shall devour her foundations with shouting in the day of <u>war</u>, and she shall be shaken in the days of her destruction:
+- **Micha 2:8** καὶ ἔμπροσθεν ὁ λαός μου εἰς ἔχθραν ἀντέστη κατέναντι τῆς εἰρήνης αὐτοῦ τὴν δορὰν αὐτοῦ ἐξέδειραν τοῦ ἀφελέσθαι ἐλπίδα συντριμμὸν **πολέμου**
+  Even beforetime my people withstood him as an enemy against his peace; they have stripped off his skin to remove hope in the conflict of <u>war</u>.
+- **Micha 3:5** τάδε λέγει κύριος ἐπὶ τοὺς προφήτας τοὺς πλανῶντας τὸν λαόν μου τοὺς δάκνοντας ἐν τοῖς ὀδοῦσιν αὐτῶν καὶ κηρύσσοντας ἐπ᾿ αὐτὸν εἰρήνην καὶ οὐκ ἐδόθη εἰς τὸ στόμα αὐτῶν ἤγειραν ἐπ᾿ αὐτὸν **πόλεμον**
+  Thus saith the Lord concerning the prophets that lead my people astray, that bite with their teeth, and proclaim peace to them; and when nothing was put into their mouth, they raised up <u>war</u> against them:
+- **Joël 2:5** ὡς φωνὴ ἁρμάτων ἐπὶ τὰς κορυφὰς τῶν ὀρέων ἐξαλοῦνται καὶ ὡς φωνὴ φλογὸς πυρὸς κατεσθιούσης καλάμην καὶ ὡς λαὸς πολὺς καὶ ἰσχυρὸς παρατασσόμενος εἰς **πόλεμον**
+  As the sound of chariots on the tops of mountains shall they leap, and as the sound of a flame of fire devouring stubble, and as a numerous and strong people setting themselves in array for <u>battle</u>.
+- **Joël 4:9** κηρύξατε ταῦτα ἐν τοῖς ἔθνεσιν ἁγιάσατε **πόλεμον** ἐξεγείρατε τοὺς μαχητάς προσαγάγετε καὶ ἀναβαίνετε πάντες ἄνδρες πολεμισταί
+  Proclaim these things among the Gentiles; declare <u>war</u>, arouse the warriors, draw near and go up, all ye men of war.
 - **Obadja 1:1** ὅρασις Αβδιου τάδε λέγει κύριος ὁ θεὸς τῇ Ιδουμαίᾳ ἀκοὴν ἤκουσα παρὰ κυρίου καὶ περιοχὴν εἰς τὰ ἔθνη ἐξαπέστειλεν ἀνάστητε καὶ ἐξαναστῶμεν ἐπ᾿ αὐτὴν εἰς **πόλεμον**
   Arise ye, and let us rise up against her to <u>war</u>.
   NB: Bij Brenton 1:2.
@@ -657,6 +787,10 @@ Possible translations: war · battle · fight
   Mine anger was kindled against the shepherds, and I will visit the lambs; and the Lord God Almighty shall visit his flock, the house of Juda, and he shall make them as his goodly horse in <u>war</u>.
 - **Zach 10:5** καὶ ἔσονται ὡς μαχηταὶ πατοῦντες πηλὸν ἐν ταῖς ὁδοῖς ἐν **πολέμῳ** καὶ παρατάξονται διότι κύριος μετ᾿ αὐτῶν καὶ καταισχυνθήσονται ἀναβάται ἵππων
   And they shall be as warriors treading clay in the ways in <u>war</u>; and they shall set the battle in array, because the Lord is with them, and the riders on horses shall be put to shame.
+- **Zach 14:2** καὶ ἐπισυνάξω πάντα τὰ ἔθνη ἐπὶ Ιερουσαλημ εἰς **πόλεμον** καὶ ἁλώσεται ἡ πόλις καὶ διαρπαγήσονται αἱ οἰκίαι καὶ αἱ γυναῖκες μολυνθήσονται καὶ ἐξελεύσεται τὸ ἥμισυ τῆς πόλεως ἐν αἰχμαλωσίᾳ οἱ δὲ κατάλοιποι τοῦ λαοῦ μου οὐ μὴ ἐξολεθρευθῶσιν ἐκ τῆς πόλεως
+  And I will gather all the Gentiles to Jerusalem to <u>war</u>, and the city shall be taken, and the houses plundered, and the women ravished; and half of the city shall go forth into captivity, but the rest of my people shall not be utterly cut off from the city.
+- **Zach 14:3** καὶ ἐξελεύσεται κύριος καὶ παρατάξεται ἐν τοῖς ἔθνεσιν ἐκείνοις καθὼς ἡμέρα παρατάξεως αὐτοῦ ἐν ἡμέρᾳ **πολέμου**
+  And the Lord shall go forth, and fight with those Gentiles as when he fought in the day of <u>war</u>.
 - **Jes 14:21** Ἑτοίμασον τὰ τέκνα σου σφαγῆναι ταῖς ἁμαρτίαις τοῦ πατρὸς αὐτῶν, ἵνα μὴ ἀναστῶσι καὶ κληρονομήσωσι τὴν γῆν, καὶ ἐμπλήσωσι τὴν γῆν **πολέμων**.
   Prepare thy children to be slain for the sins of their father; that they arise not, and inherit the earth, nor fill the earth with <u>wars</u>.
   NB: Alleen in de Griekse tekst van Brenton.
@@ -665,6 +799,10 @@ Possible translations: war · battle · fight
   meet the fugitives with bread, because of the multitude of the slain, and because of the multitude of them that lose their way, and because of the multitude of swords, and because of the multitude of bent bows, and because of the multitude of them that have fallen in <u>war</u>.
 - **Jes 22:2** μάταια ἐνεπλήσθη ἡ πόλις βοώντων οἱ τραυματίαι σου οὐ τραυματίαι μαχαίρας οὐδὲ οἱ νεκροί σου νεκροὶ **πολέμου**
   The city is filled with shouting men: thy slain are not slain with swords, nor are thy dead those who have died in <u>battle</u>.
+- **Jes 42:13** κύριος ὁ θεὸς τῶν δυνάμεων ἐξελεύσεται καὶ συντρίψει **πόλεμον** ἐπεγερεῖ ζῆλον καὶ βοήσεται ἐπὶ τοὺς ἐχθροὺς αὐτοῦ μετὰ ἰσχύος
+  The Lord God of hosts shall go forth, and crush the <u>war</u>: he shall stir up jealousy, and shall shout mightily against his enemies.
+- **Jes 42:25** καὶ ἐπήγαγεν ἐπ᾿ αὐτοὺς ὀργὴν θυμοῦ αὐτοῦ καὶ κατίσχυσεν αὐτοὺς **πόλεμος** καὶ οἱ συμφλέγοντες αὐτοὺς κύκλῳ καὶ οὐκ ἔγνωσαν ἕκαστος αὐτῶν οὐδὲ ἔθεντο ἐπὶ ψυχήν
+  So he brought upon them the fury of his wrath; and the <u>war</u>, and those that burnt round about them, prevailed against them; yet no one of them knew it, neither did they lay it to heart.
 - **Jes 46:2** καὶ πεινῶντι καὶ ἐκλελυμένῳ οὐκ ἰσχύοντι ἅμα οἳ οὐ δυνήσονται σωθῆναι ἀπὸ **πολέμου** αὐτοὶ δὲ αἰχμάλωτοι ἤχθησαν
   who will not be able to save themselves from <u>war</u>, but they themselves are led away captive.
 - **Jer 4:19** τὴν κοιλίαν μου τὴν κοιλίαν μου ἀλγῶ καὶ τὰ αἰσθητήρια τῆς καρδίας μου μαιμάσσει ἡ ψυχή μου σπαράσσεται ἡ καρδία μου οὐ σιωπήσομαι ὅτι φωνὴν σάλπιγγος ἤκουσεν ἡ ψυχή μου κραυγὴν **πολέμου**
@@ -681,14 +819,20 @@ Possible translations: war · battle · fight
   A sound of <u>war</u>, and great destruction in the land of the Chaldeans!
 - **Jer 27:42** τόξον καὶ ἐγχειρίδιον ἔχοντες ἰταμός ἐστιν καὶ οὐ μὴ ἐλεήσῃ φωνὴ αὐτῶν ὡς θάλασσα ἠχήσει ἐφ᾿ ἵπποις ἱππάσονται παρεσκευασμένοι ὥσπερ πῦρ εἰς **πόλεμον** πρὸς σέ θύγατερ Βαβυλῶνος
   the people is fierce, and will have no mercy: their voices shall sound as the sea, they shall ride upon horses, prepared for <u>war</u>, like fire, against thee, O daughter of Babylon.
+- **Jer 28:20** διασκορπίζεις σύ μοι σκεύη **πολέμου** καὶ διασκορπιῶ ἐν σοὶ ἔθνη καὶ ἐξαρῶ ἐκ σοῦ βασιλεῖς
+  Thou scatterest for me the weapons of <u>war</u>: and I will scatter nations by thee, and will destroy kings by means of thee.
 - **Jer 30:8** ἀκοὴν ἤκουσα παρὰ κυρίου καὶ ἀγγέλους εἰς ἔθνη ἀπέστειλεν συνάχθητε καὶ παραγένεσθε εἰς αὐτήν ἀνάστητε εἰς **πόλεμον**
   I have heard a report from the Lord, and he has sent messengers to the nations, saying, Assemble yourselves, and come against her; rise ye up to <u>war</u>.
 - **Jer 30:18** διὰ τοῦτο ἰδοὺ ἡμέραι ἔρχονται φησὶν κύριος καὶ ἀκουτιῶ ἐπὶ Ραββαθ θόρυβον **πολέμων** καὶ ἔσονται εἰς ἄβατον καὶ εἰς ἀπώλειαν καὶ βωμοὶ αὐτῆς ἐν πυρὶ κατακαυθήσονται καὶ παραλήμψεται Ισραηλ τὴν ἀρχὴν αὐτοῦ
   Therefore, behold, the days come, saith the Lord, when I will cause to be heard in Rabbath a tumult of <u>wars</u>; and they shall become a waste and ruined place, and her altars shall be burned with fire; then shall Israel succeed to his dominion.
 - **Jer 35:8** οἱ προφῆται οἱ γεγονότες πρότεροί μου καὶ πρότεροι ὑμῶν ἀπὸ τοῦ αἰῶνος καὶ ἐπροφήτευσαν ἐπὶ γῆς πολλῆς καὶ ἐπὶ βασιλείας μεγάλας εἰς **πόλεμον**
   The prophets that were before me and before you of old, also prophesied over much country, and against great kingdoms, concerning <u>war</u>.
+- **Jer 48:16** καὶ ἔλαβεν Ιωαναν καὶ πάντες οἱ ἡγεμόνες τῆς δυνάμεως οἱ μετ᾿ αὐτοῦ πάντας τοὺς καταλοίπους τοῦ λαοῦ οὕς ἀπέστρεψεν ἀπὸ Ισμαηλ δυνατοὺς ἄνδρας ἐν **πολέμῳ** καὶ τὰς γυναῖκας καὶ τὰ λοιπὰ καὶ τοὺς εὐνούχους οὓς ἀπέστρεψεν ἀπὸ Γαβαων
+  And Joanan, and all the leaders of the host that were with him, took all the remnant of the people, whom he had brought back from Ismael, mighty men in <u>war</u>, and the women, and the other property, and the eunuchs, whom they had brought back from Gabaon:
 - **Jer 49:14** ὅτι εἰς γῆν Αἰγύπτου εἰσελευσόμεθα καὶ οὐ μὴ ἴδωμεν **πόλεμον** καὶ φωνὴν σάλπιγγος οὐ μὴ ἀκούσωμεν καὶ ἐν ἄρτοις οὐ μὴ πεινάσωμεν καὶ ἐκεῖ οἰκήσομεν
   for we will go into the land of Egypt, and we shall see no <u>war</u>, and shall not hear the sound of a trumpet, and we shall not hunger for bread; and there we will dwell:
+- **Bar 3:26** ἐκεῖ ἐγεννήθησαν οἱ γίγαντες οἱ ὀνομαστοὶ οἱ ἀπ᾿ ἀρχῆς γενόμενοι εὐμεγέθεις ἐπιστάμενοι **πόλεμον**
+  There were the giants famous from the beginning, that were of so great stature, and so expert in <u>war</u>.
 - **Br Jer 1:13** ἔχει δὲ ἐγχειρίδιον ἐν δεξιᾷ καὶ πέλεκυν ἑαυτὸν δὲ ἐκ **πολέμου** καὶ λῃστῶν οὐκ ἐξελεῖται
   He hath also in his right hand a dagger and an axe: but cannot deliver himself from <u>war</u> and thieves.
   NB: Bij Brenton 1:15.
@@ -701,194 +845,6 @@ Possible translations: war · battle · fight
   There shall be <u>war</u> with the sword without, and famine and pestilence within: he that is in the field shall die by the sword; and famine and pestilence shall destroy them that are in the city.
 - **Ezech 17:17** καὶ οὐκ ἐν δυνάμει μεγάλῃ οὐδ᾿ ἐν ὄχλῳ πολλῷ ποιήσει πρὸς αὐτὸν Φαραω **πόλεμον** ἐν χαρακοβολίᾳ καὶ ἐν οἰκοδομῇ βελοστάσεων τοῦ ἐξᾶραι ψυχάς
   And Pharao shall make <u>war</u> upon him not with a large force or great multitude, in throwing up a mound, and in building of forts, to cut off souls.
-- **Lk 14:31** Ἢ τίς βασιλεὺς πορευόμενος ἑτέρῳ βασιλεῖ συμβαλεῖν εἰς **πόλεμον** οὐχὶ καθίσας πρῶτον βουλεύσεται εἰ δυνατός ἐστιν ἐν δέκα χιλιάσιν ὑπαντῆσαι τῷ μετὰ εἴκοσι χιλιάδων ἐρχομένῳ ἐπ’ αὐτόν;
-  Or what king, going to make <u>war</u> against another king, sitteth not down first, and consulteth whether he be able with ten thousand to meet him that cometh against him with twenty thousand? *(KJV)*
-- **1 Kor 14:8** καὶ γὰρ ἐὰν ἄδηλον σάλπιγξ φωνὴν δῷ, τίς παρασκευάσεται εἰς **πόλεμον;**
-  For if the trumpet give an uncertain sound, who shall prepare himself to the <u>battle</u>? *(KJV)*
-- **Hebr 11:34** ἔσβεσαν δύναμιν πυρός, ἔφυγον στόματα μαχαίρης, ἐδυναμώθησαν ἀπὸ ἀσθενείας, ἐγενήθησαν ἰσχυροὶ ἐν **πολέμῳ**, παρεμβολὰς ἔκλιναν ἀλλοτρίων.
-  Quenched the violence of fire, escaped the edge of the sword, out of weakness were made strong, waxed valiant in <u>fight</u>, turned to flight the armies of the aliens. *(KJV)*
-
-## B. In vaste verbindingen: mannen, wapens en ervaring “van oorlog”
-EN: In set phrases: men, weapons and skill “of war”
-
-Mogelijke vertalingen: van oorlog · voor de strijd · krijgs-
-Possible translations: of war · for battle · warlike
-
-- **Joz 10:24** καὶ ἐπεὶ ἐξήγαγον αὐτοὺς πρὸς Ἰησοῦν καὶ συνεκάλεσεν Ἰησοῦς πάντα Ισραηλ καὶ τοὺς ἐναρχομένους τοῦ **πολέμου** τοὺς συμπορευομένους αὐτῷ λέγων αὐτοῖς προπορεύεσθε καὶ ἐπίθετε τοὺς πόδας ὑμῶν ἐπὶ τοὺς τραχήλους αὐτῶν καὶ προσελθόντες ἐπέθηκαν τοὺς πόδας αὐτῶν ἐπὶ τοὺς τραχήλους αὐτῶν
-  And when they brought them out to Joshua, then Joshua called together all Israel, and the chiefs of the <u>army</u> that went with him, saying to them, Come forward and set your feet on their necks; and they came and set their feet on their necks.
-- **3 Koninkr 12:21** καὶ Ροβοαμ εἰσῆλθεν εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὴν συναγωγὴν Ιουδα καὶ σκῆπτρον Βενιαμιν ἑκατὸν καὶ εἴκοσι χιλιάδες νεανιῶν ποιούντων **πόλεμον** τοῦ πολεμεῖν πρὸς οἶκον Ισραηλ ἐπιστρέψαι τὴν βασιλείαν Ροβοαμ υἱῷ Σαλωμων
-  And Roboam went into Jerusalem, and he assembled the congregation of Juda, and the tribe of Benjamin, a hundred and twenty thousand young men, <u>warriors</u>, to fight against the house of Israel, to recover the kingdom to Roboam the son of Solomon.
-- **4 Koninkr 24:16** καὶ πάντας τοὺς ἄνδρας τῆς δυνάμεως ἑπτακισχιλίους καὶ τὸν τέκτονα καὶ τὸν συγκλείοντα χιλίους πάντες δυνατοὶ ποιοῦντες **πόλεμον** καὶ ἤγαγεν αὐτοὺς βασιλεὺς Βαβυλῶνος μετοικεσίαν εἰς Βαβυλῶνα
-  And all the men of might, even seven thousand, and one thousand artificers and smiths: all were mighty men fit for <u>war</u>; and the king of Babylon carried them captive to Babylon.
-- **4 Koninkr 25:4** καὶ ἐρράγη ἡ πόλις καὶ πάντες οἱ ἄνδρες τοῦ **πολέμου** ἐξῆλθον νυκτὸς ὁδὸν πύλης τῆς ἀνὰ μέσον τῶν τειχέων αὕτη ἥ ἐστιν τοῦ κήπου τοῦ βασιλέως καὶ οἱ Χαλδαῖοι ἐπὶ τὴν πόλιν κύκλῳ καὶ ἐπορεύθη ὁδὸν τὴν Αραβα
-  And the city was broken up, and all the men of <u>war</u> went forth by night, by the way of the gate between the walls, this is the gate of the king's garden: and the Chaldeans were set against the city round about: and the king went by the way of the plain.
-- **1 Aanv 5:18** υἱοὶ Ρουβην καὶ Γαδ καὶ ἥμισυ φυλῆς Μανασση ἐξ υἱῶν δυνάμεως ἄνδρες αἴροντες ἀσπίδας καὶ μάχαιραν καὶ τείνοντες τόξον καὶ δεδιδαγμένοι **πόλεμον** τεσσαράκοντα καὶ τέσσαρες χιλιάδες καὶ ἑπτακόσιοι καὶ ἑξήκοντα ἐκπορευόμενοι εἰς παράταξιν
-  The sons of Ruben and Gad, and the half-tribe of Manasse, of mighty men, bearing shields and sword, and bending the bow, and skilled in <u>war</u>, were forty and four thousand and seven hundred and sixty, going forth to battle.
-- **1 Aanv 7:4** καὶ ἐπ᾿ αὐτῶν κατὰ γενέσεις αὐτῶν κατ᾿ οἴκους πατρικοὺς αὐτῶν ἰσχυροὶ παρατάξασθαι εἰς **πόλεμον** τριάκοντα καὶ ἓξ χιλιάδες ὅτι ἐπλήθυναν γυναῖκας καὶ υἱούς
-  And with them, according to their generations, according to the houses of their families, were men mighty to set armies in array for <u>war</u>, thirty and six thousand, for they had multiplied their wives and children.
-- **1 Aanv 12:1** καὶ οὗτοι οἱ ἐλθόντες πρὸς Δαυιδ εἰς Σωκλαγ ἔτι συνεχομένου ἀπὸ προσώπου Σαουλ υἱοῦ Κις καὶ οὗτοι ἐν τοῖς δυνατοῖς βοηθοῦντες ἐν **πολέμῳ**
-  And these are they that came to Sikelag, when he yet kept himself close because of Saul the son of Kis; and these were among the mighty, aiding him in <u>war</u>,
-- **1 Aanv 12:9** καὶ ἀπὸ τοῦ Γαδδι ἐχωρίσθησαν πρὸς Δαυιδ ἀπὸ τῆς ἐρήμου ἰσχυροὶ δυνατοὶ ἄνδρες παρατάξεως **πολέμου** αἴροντες θυρεοὺς καὶ δόρατα καὶ πρόσωπον λέοντος πρόσωπα αὐτῶν καὶ κοῦφοι ὡς δορκάδες ἐπὶ τῶν ὀρέων τῷ τάχει
-  And from Gad these separated themselves to David from the wilderness, strong mighty men of <u>war</u>, bearing shields and spears, and their faces were as the face of a lion, and they were nimble as roes upon the mountains in speed.
-- **1 Aanv 12:36** καὶ ἀπὸ τῶν Δανιτῶν παρατασσόμενοι εἰς **πόλεμον** εἴκοσι ὀκτὼ χιλιάδες καὶ ὀκτακόσιοι
-  And of the Danites men ready for <u>war</u> twenty-eight thousand and eight hundred.
-- **2 Aanv 11:1** καὶ ἦλθεν Ροβοαμ εἰς Ιερουσαλημ καὶ ἐξεκκλησίασεν τὸν Ιουδαν καὶ Βενιαμιν ἑκατὸν ὀγδοήκοντα χιλιάδας νεανίσκων ποιούντων **πόλεμον** καὶ ἐπολέμει πρὸς Ισραηλ τοῦ ἐπιστρέψαι τὴν βασιλείαν τῷ Ροβοαμ
-  And Roboam came to Jerusalem; and he assembled Juda and Benjamin, a hundred and eighty thousand young men fit for <u>war</u>, and he waged war with Israel to recover the kingdom to Roboam.
-- **2 Aanv 17:18** καὶ μετ᾿ αὐτὸν Ιωζαβαδ καὶ μετ᾿ αὐτοῦ ἑκατὸν ὀγδοήκοντα χιλιάδες δυνατοὶ **πολέμου**
-  And after him Jozabad, and with him a hundred and eighty thousand mighty men of <u>war</u>.
-- **2 Aanv 25:5** καὶ συνήγαγεν Αμασιας τὸν οἶκον Ιουδα καὶ ἀνέστησεν αὐτοὺς κατ᾿ οἴκους πατριῶν αὐτῶν εἰς χιλιάρχους καὶ ἑκατοντάρχους ἐν παντὶ Ιουδα καὶ Ιερουσαλημ καὶ ἠρίθμησεν αὐτοὺς ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω καὶ εὗρεν αὐτοὺς τριακοσίας χιλιάδας δυνατοὺς ἐξελθεῖν εἰς **πόλεμον** κρατοῦντας δόρυ καὶ θυρεόν
-  And Amasias assembled the house of Juda, and appointed them according to the houses of their families for captains of thousands and captains of hundreds in all Juda and Jerusalem: and he numbered them from twenty years old and upwards, and found them three hundred thousand able to go out to <u>war</u>, holding spear and shield.
-- **2 Aanv 26:11** καὶ ἐγένετο τῷ Οζια δυνάμεις ποιοῦσαι **πόλεμον** καὶ ἐκπορευόμεναι εἰς παράταξιν εἰς ἀριθμόν καὶ ὁ ἀριθμὸς αὐτῶν διὰ χειρὸς Ιιηλ τοῦ γραμματέως καὶ Μαασαιου τοῦ κριτοῦ διὰ χειρὸς Ανανιου τοῦ διαδόχου τοῦ βασιλέως
-  And Ozias had a host of warriors, and that went out orderly to <u>war</u>, and returned orderly in number; and their number was made by the hand of Jeiel the scribe, and Maasias the judge, by the hand of Ananias the king's deputy.
-- **2 Aanv 26:12** πᾶς ὁ ἀριθμὸς τῶν πατριαρχῶν τῶν δυνατῶν εἰς **πόλεμον** δισχίλιοι ἑξακόσιοι
-  The whole number of the chiefs of families of the mighty men of <u>war</u> was two thousand six hundred;
-- **2 Aanv 26:13** καὶ μετ᾿ αὐτῶν δύναμις πολεμικὴ τριακόσιαι χιλιάδες καὶ ἑπτακισχίλιοι πεντακόσιοι οὗτοι οἱ ποιοῦντες **πόλεμον** ἐν δυνάμει ἰσχύος βοηθῆσαι τῷ βασιλεῖ ἐπὶ τοὺς ὑπεναντίους
-  and with them was a warrior force, three hundred thousand and seven thousand and five hundred: these waged <u>war</u> mightily to help the king against his enemies.
-- **2 Aanv 32:6** καὶ ἔθετο ἄρχοντας τοῦ **πολέμου** ἐπὶ τὸν λαόν καὶ συνήχθησαν πρὸς αὐτὸν εἰς τὴν πλατεῖαν τῆς πύλης τῆς φάραγγος καὶ ἐλάλησεν ἐπὶ καρδίαν αὐτῶν λέγων
-  And he appointed captains of <u>war</u> over the people, and they were gathered to meet him to the open place of the gate of the valley, and he encouraged them, saying,
-- **Judit 11:8** ἠκούσαμεν γὰρ τὴν σοφίαν σου καὶ τὰ πανουργεύματα τῆς ψυχῆς σου καὶ ἀνηγγέλη πάσῃ τῇ γῇ ὅτι σὺ μόνος ἀγαθὸς ἐν πάσῃ βασιλείᾳ καὶ δυνατὸς ἐν ἐπιστήμῃ καὶ θαυμαστὸς ἐν στρατεύμασιν **πολέμου**
-  For we have heard of thy wisdom and thy policies, and it is reported in all the earth, that thou only art excellent in all the kingdom, and mighty in knowledge, and wonderful in feats of <u>war</u>.
-- **1 Makk 4:7** καὶ εἶδον παρεμβολὴν ἐθνῶν ἰσχυρὰν καὶ τεθωρακισμένην καὶ ἵππον κυκλοῦσαν αὐτήν καὶ οὗτοι διδακτοὶ **πολέμου**
-  And they saw the camp of the heathen, that it was strong and well harnessed, and compassed round about with horsemen; and these were expert of <u>war</u>.
-- **1 Makk 5:56** ἤκουσεν Ιωσηφ ὁ τοῦ Ζαχαριου καὶ Αζαριας ἄρχοντες τῆς δυνάμεως τῶν ἀνδραγαθιῶν καὶ τοῦ **πολέμου** οἷα ἐποίησαν
-  Joseph the son of Zacharias, and Azarias, captains of the garrisons, heard of the valiant acts and <u>warlike</u> deeds which they had done.
-- **1 Makk 6:30** καὶ ἦν ὁ ἀριθμὸς τῶν δυνάμεων αὐτοῦ ἑκατὸν χιλιάδες πεζῶν καὶ εἴκοσι χιλιάδες ἱππέων καὶ ἐλέφαντες δύο καὶ τριάκοντα εἰδότες **πόλεμον**
-  So that the number of his army was an hundred thousand footmen, and twenty thousand horsemen, and two and thirty elephants exercised in <u>battle</u>.
-- **1 Makk 14:9** πρεσβύτεροι ἐν ταῖς πλατείαις ἐκάθηντο πάντες περὶ ἀγαθῶν ἐκοινολογοῦντο καὶ οἱ νεανίσκοι ἐνεδύσαντο δόξας καὶ στολὰς **πολέμου**
-  The ancient men sat all in the streets, communing together of good things, and the young men put on glorious and <u>warlike</u> apparel.
-- **Pred 9:18** ἀγαθὴ σοφία ὑπὲρ σκεύη **πολέμου** καὶ ἁμαρτάνων εἷς ἀπολέσει ἀγαθωσύνην πολλήν
-  Wisdom is better than weapons of <u>war</u>: and one sinner will destroy much good.
-- **Hgl 3:8** πάντες κατέχοντες ῥομφαίαν δεδιδαγμένοι **πόλεμον** ἀνὴρ ῥομφαία αὐτοῦ ἐπὶ μηρὸν αὐτοῦ ἀπὸ θάμβους ἐν νυξίν
-  They all hold a sword, being expert in <u>war</u>: every man has his sword upon his thigh because of fear by night.
-- **Wijsh 8:15** φοβηθήσονταί με ἀκούσαντες τύραννοι φρικτοί ἐν πλήθει φανοῦμαι ἀγαθὸς καὶ ἐν **πολέμῳ** ἀνδρεῖος
-  Horrible tyrants shall be afraid when they do but hear of me; I shall be found good among the multitude, and valiant in <u>war</u>.
-- **Sir 37:11** μετὰ γυναικὸς περὶ τῆς ἀντιζήλου αὐτῆς καὶ μετὰ δειλοῦ περὶ **πολέμου** μετὰ ἐμπόρου περὶ μεταβολίας καὶ μετὰ ἀγοράζοντος περὶ πράσεως μετὰ βασκάνου περὶ εὐχαριστίας καὶ μετὰ ἀνελεήμονος περὶ χρηστοηθείας μετὰ ὀκνηροῦ περὶ παντὸς ἔργου καὶ μετὰ μισθίου ἐφετίου περὶ συντελείας οἰκέτῃ ἀργῷ περὶ πολλῆς ἐργασίας μὴ ἔπεχε ἐπὶ τούτοις περὶ πάσης συμβουλίας
-  Neither consult with a woman touching her of whom she is jealous; neither with a coward in matters of <u>war</u>; nor with a merchant concerning exchange; nor with a buyer of selling; nor with an envious man of thankfulness; nor with an unmerciful man touching kindness; nor with the slothful for any work; nor with an hireling for a year of finishing work; nor with an idle servant of much business: hearken not unto these in any matter of counsel.
-- **Sir 46:1** κραταιὸς ἐν **πολέμῳ** Ἰησοῦς Ναυη καὶ διάδοχος Μωυσῆ ἐν προφητείαις ὃς ἐγένετο κατὰ τὸ ὄνομα αὐτοῦ μέγας ἐπὶ σωτηρίᾳ ἐκλεκτῶν αὐτοῦ ἐκδικῆσαι ἐπεγειρομένους ἐχθρούς ὅπως κατακληρονομήσῃ τὸν Ισραηλ
-  Jesus the son of Nave was valiant in the <u>wars</u>, and was the successor of Moses in prophecies, who according to his name was made great for the saving of the elect of God, and taking vengeance of the enemies that rose up against them, that he might set Israel in their inheritance.
-- **Sir 47:5** ἐπεκαλέσατο γὰρ κύριον τὸν ὕψιστον καὶ ἔδωκεν ἐν τῇ δεξιᾷ αὐτοῦ κράτος ἐξᾶραι ἄνθρωπον δυνατὸν ἐν **πολέμῳ** ἀνυψῶσαι κέρας λαοῦ αὐτοῦ
-  for he called upon the most high Lord; and he gave him strength in his right hand to slay that mighty <u>warrior</u>, and set up the horn of his people.
-- **Jer 28:20** διασκορπίζεις σύ μοι σκεύη **πολέμου** καὶ διασκορπιῶ ἐν σοὶ ἔθνη καὶ ἐξαρῶ ἐκ σοῦ βασιλεῖς
-  Thou scatterest for me the weapons of <u>war</u>: and I will scatter nations by thee, and will destroy kings by means of thee.
-- **Jer 48:16** καὶ ἔλαβεν Ιωαναν καὶ πάντες οἱ ἡγεμόνες τῆς δυνάμεως οἱ μετ᾿ αὐτοῦ πάντας τοὺς καταλοίπους τοῦ λαοῦ οὕς ἀπέστρεψεν ἀπὸ Ισμαηλ δυνατοὺς ἄνδρας ἐν **πολέμῳ** καὶ τὰς γυναῖκας καὶ τὰ λοιπὰ καὶ τοὺς εὐνούχους οὓς ἀπέστρεψεν ἀπὸ Γαβαων
-  And Joanan, and all the leaders of the host that were with him, took all the remnant of the people, whom he had brought back from Ismael, mighty men in <u>war</u>, and the women, and the other property, and the eunuchs, whom they had brought back from Gabaon:
-- **Bar 3:26** ἐκεῖ ἐγεννήθησαν οἱ γίγαντες οἱ ὀνομαστοὶ οἱ ἀπ᾿ ἀρχῆς γενόμενοι εὐμεγέθεις ἐπιστάμενοι **πόλεμον**
-  There were the giants famous from the beginning, that were of so great stature, and so expert in <u>war</u>.
-
-## C. God en de oorlog: Hij voert oorlog, maakt er een einde aan of oefent ervoor
-EN: God and war: he wages it, ends it or trains for it
-
-Mogelijke vertalingen: oorlog · strijd · oorlogsgeweld
-Possible translations: war · battle · conflict
-
-- **Ex 15:3** κύριος συντρίβων **πολέμους** κύριος ὄνομα αὐτῷ
-  The Lord bringing <u>wars</u> to nought, the Lord is his name.
-- **Lev 26:6** καὶ **πόλεμος** οὐ διελεύσεται διὰ τῆς γῆς ὑμῶν καὶ δώσω εἰρήνην ἐν τῇ γῇ ὑμῶν καὶ κοιμηθήσεσθε καὶ οὐκ ἔσται ὑμᾶς ὁ ἐκφοβῶν καὶ ἀπολῶ θηρία πονηρὰ ἐκ τῆς γῆς ὑμῶν
-  And your threshing time shall overtake the vintage, and your vintage shall overtake your seed time; and ye shall eat your bread to the full; and ye shall dwell safely upon your land, and <u>war</u> shall not go through your land.
-  NB: Bij Brenton 26:5.
-  Note: Brenton: 26:5.
-- **Num 21:14** διὰ τοῦτο λέγεται ἐν βιβλίῳ **πόλεμος** τοῦ κυρίου τὴν Ζωοβ ἐφλόγισεν καὶ τοὺς χειμάρρους Αρνων
-  Therefore it is said in a book, A <u>war</u> of the Lord has set on fire Zoob, and the brooks of Arnon.
-- **Deut 4:34** εἰ ἐπείρασεν ὁ θεὸς εἰσελθὼν λαβεῖν ἑαυτῷ ἔθνος ἐκ μέσου ἔθνους ἐν πειρασμῷ καὶ ἐν σημείοις καὶ ἐν τέρασιν καὶ ἐν **πολέμῳ** καὶ ἐν χειρὶ κραταιᾷ καὶ ἐν βραχίονι ὑψηλῷ καὶ ἐν ὁράμασιν μεγάλοις κατὰ πάντα ὅσα ἐποίησεν κύριος ὁ θεὸς ἡμῶν ἐν Αἰγύπτῳ ἐνώπιόν σου βλέποντος
-  if God has assayed to go and take to himself a nation out of the midst of another nation with trial, and with signs, and with wonders, and with <u>war</u>, and with a mighty hand, and with a high arm, and with great sights, according to all the things which the Lord our God did in Egypt in thy sight.
-- **Joz 11:20** ὅτι διὰ κυρίου ἐγένετο κατισχῦσαι αὐτῶν τὴν καρδίαν συναντᾶν εἰς **πόλεμον** πρὸς Ισραηλ ἵνα ἐξολεθρευθῶσιν ὅπως μὴ δοθῇ αὐτοῖς ἔλεος ἀλλ᾿ ἵνα ἐξολεθρευθῶσιν ὃν τρόπον εἶπεν κύριος πρὸς Μωυσῆν
-  For it was of the Lord to harden their hearts to go forth to <u>war</u> against Israel, that they might be utterly destroyed, that mercy should not be granted to them, but that they should be utterly destroyed, as the Lord said to Moses.
-- **1 Koninkr 17:47** καὶ γνώσεται πᾶσα ἡ ἐκκλησία αὕτη ὅτι οὐκ ἐν ῥομφαίᾳ καὶ δόρατι σῴζει κύριος ὅτι τοῦ κυρίου ὁ **πόλεμος** καὶ παραδώσει κύριος ὑμᾶς εἰς χεῖρας ἡμῶν
-  And all this assembly shall know that the Lord delivers not by sword or spear, for the <u>battle</u> is the Lord's, and the Lord will deliver you into our hands.
-- **1 Koninkr 25:28** ἆρον δὴ τὸ ἀνόμημα τῆς δούλης σου ὅτι ποιῶν ποιήσει κύριος τῷ κυρίῳ μου οἶκον πιστόν ὅτι **πόλεμον** κυρίου ὁ κύριός μου πολεμεῖ καὶ κακία οὐχ εὑρεθήσεται ἐν σοὶ πώποτε
-  Remove, I pray thee, the trespass of thy servant; for the Lord will surely make for my lord a sure house, for the Lord fights the <u>battles</u> of my lord, and there shall no evil be ever found in thee.
-- **2 Koninkr 22:35** διδάσκων χεῖράς μου εἰς **πόλεμον** καὶ κατάξας τόξον χαλκοῦν ἐν βραχίονί μου
-  He teaches my hands to <u>war</u>, and has broken a brazen bow by my arm.
-- **2 Koninkr 22:40** καὶ ἐνισχύσεις με δυνάμει εἰς **πόλεμον** κάμψεις τοὺς ἐπανιστανομένους μοι ὑποκάτω μου
-  And thou shalt strengthen me with power for the <u>war</u>; thou shalt cause them that rise up against me to bow down under me.
-- **1 Aanv 5:22** ὅτι τραυματίαι πολλοὶ ἔπεσον ὅτι παρὰ τοῦ θεοῦ ὁ **πόλεμος** καὶ κατῴκησαν ἀντ᾿ αὐτῶν ἕως τῆς μετοικεσίας
-  For many fell slain, because the <u>war</u> was of God. And they dwelt in their place until the captivity.
-- **2 Aanv 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ πολεμεῖν τὸν **πόλεμον** ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
-  With him are arms of flesh; but with us is the Lord our God to save us, and to fight our <u>battle</u>. And the people were encouraged at the words of Ezekias king of Juda.
-- **Judit 9:7** ἰδοὺ γὰρ Ἀσσύριοι ἐπληθύνθησαν ἐν δυνάμει αὐτῶν ὑψώθησαν ἐφ᾿ ἵππῳ καὶ ἀναβάτῃ ἐγαυρίασαν ἐν βραχίονι πεζῶν ἤλπισαν ἐν ἀσπίδι καὶ ἐν γαίσῳ καὶ τόξῳ καὶ σφενδόνῃ καὶ οὐκ ἔγνωσαν ὅτι σὺ εἶ κύριος συντρίβων **πολέμους**
-  For, behold, the Assyrians are multiplied in their power; they are exalted with horse and man; they glory in the strength of their footmen; they trust in shield, and spear, and bow, and sling; and know not that thou art the Lord that breakest the <u>battles</u>: the Lord is thy name.
-- **Judit 16:2** ὅτι θεὸς συντρίβων **πολέμους** κύριος ὅτι εἰς παρεμβολὰς αὐτοῦ ἐν μέσῳ λαοῦ ἐξείλατό με ἐκ χειρὸς καταδιωκόντων με
-  For God breaketh the <u>battles</u>: for among the camps in the midst of the people he hath delivered me out of the hands of them that persecuted me.
-  NB: Bij Brenton 16:3.
-  Note: Brenton: 16:3.
-- **Ps 17:35** διδάσκων χεῖράς μου εἰς **πόλεμον** καὶ ἔθου τόξον χαλκοῦν τοὺς βραχίονάς μου
-  He instructs my hands for <u>war</u>; and thou hast made my arms as a brazen bow.
-- **Ps 17:40** καὶ περιέζωσάς με δύναμιν εἰς **πόλεμον** συνεπόδισας πάντας τοὺς ἐπανιστανομένους ἐπ᾿ ἐμὲ ὑποκάτω μου
-  For thou hast girded me with strength for <u>war</u>: thou hast beaten down under me all that rose up against me.
-- **Ps 23:8** τίς ἐστιν οὗτος ὁ βασιλεὺς τῆς δόξης κύριος κραταιὸς καὶ δυνατός κύριος δυνατὸς ἐν **πολέμῳ**
-  Who is this king of glory? the Lord strong and mighty, the Lord mighty in <u>battle</u>.
-- **Ps 45:10** ἀνταναιρῶν **πολέμους** μέχρι τῶν περάτων τῆς γῆς τόξον συντρίψει καὶ συγκλάσει ὅπλον καὶ θυρεοὺς κατακαύσει ἐν πυρί
-  Putting an end to <u>wars</u> as for the ends of the earth; he will crush the bow, and break in pieces the weapon, and burn the bucklers with fire.
-- **Ps 75:4** ἐκεῖ συνέτριψεν τὰ κράτη τῶν τόξων ὅπλον καὶ ῥομφαίαν καὶ **πόλεμον** διάψαλμα
-  There he broke the power of the bows, the shield, and the sword, and the <u>battle</u>. Pause.
-- **Ps 143:1** τῷ Δαυιδ πρὸς τὸν Γολιαδ εὐλογητὸς κύριος ὁ θεός μου ὁ διδάσκων τὰς χεῖράς μου εἰς παράταξιν τοὺς δακτύλους μου εἰς **πόλεμον**
-  A Psalm of David concerning Goliad. Blessed be the Lord my God, who instructs my hands for <u>battle</u>, and my fingers for war.
-- **Odes 1:3** κύριος συντρίβων **πολέμους** κύριος ὄνομα αὐτῷ
-  —
-  NB: Odes herhaalt hier Ex 15:3; zie daar voor Brentons Engels.
-  Note: The Odes repeat Exod 15:3 here; see there for Brenton's English.
-- **Job 5:20** ἐν λιμῷ ῥύσεταί σε ἐκ θανάτου ἐν **πολέμῳ** δὲ ἐκ χειρὸς σιδήρου λύσει σε
-  In famine he shall deliver thee from death: and in <u>war</u> he shall free thee from the power of the sword.
-- **Sir 46:3** τίς πρότερος αὐτοῦ οὕτως ἔστη τοὺς γὰρ **πολέμους** κυρίου αὐτὸς ἐπήγαγεν
-  Who before him has so stood? for the Lord himself brought his <u>enemies</u> over to him.
-  NB: Brentons Griekse tekst leest hier πολεμίους (vijanden).
-  Note: Brenton's Greek text reads πολεμίους (vijanden) here.
-- **Sir 46:6** κατέρραξεν ἐπ᾿ ἔθνος **πόλεμον** καὶ ἐν καταβάσει ἀπώλεσεν ἀνθεστηκότας ἵνα γνῶσιν ἔθνη πανοπλίαν αὐτοῦ ὅτι ἐναντίον κυρίου ὁ **πόλεμος** αὐτοῦ
-  And with hailstones of mighty power he made the <u>battle</u> to fall violently upon the nations, and by their falling he destroyed them that resisted, that the nations might know all their strength, because he fought in the sight of the Lord, and he followed the Mighty One.
-- **PsSal 8:15** ἤγαγεν τὸν ἀπ᾿ ἐσχάτου τῆς γῆς τὸν παίοντα κραταιῶς ἔκρινεν τὸν **πόλεμον** ἐπὶ Ιερουσαλημ καὶ τὴν γῆν αὐτῆς
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **Hos 1:7** τοὺς δὲ υἱοὺς Ιουδα ἐλεήσω καὶ σώσω αὐτοὺς ἐν κυρίῳ θεῷ αὐτῶν καὶ οὐ σώσω αὐτοὺς ἐν τόξῳ οὐδὲ ἐν ῥομφαίᾳ οὐδὲ ἐν **πολέμῳ** οὐδὲ ἐν ἅρμασιν οὐδὲ ἐν ἵπποις οὐδὲ ἐν ἱππεῦσιν
-  But I will have mercy on the house of Juda, and will save them by the Lord their God, and will not save them with bow, nor with sword, nor by <u>war</u>, nor by horses, nor by horsemen.
-- **Hos 2:20** καὶ διαθήσομαι αὐτοῖς ἐν ἐκείνῃ τῇ ἡμέρᾳ διαθήκην μετὰ τῶν θηρίων τοῦ ἀγροῦ καὶ μετὰ τῶν πετεινῶν τοῦ οὐρανοῦ καὶ μετὰ τῶν ἑρπετῶν τῆς γῆς καὶ τόξον καὶ ῥομφαίαν καὶ **πόλεμον** συντρίψω ἀπὸ τῆς γῆς καὶ κατοικιῶ σε ἐπ᾿ ἐλπίδι
-  And I will make for them in that day a covenant with the wild beasts of the field, and with the birds of the sky, and with the reptiles of the earth: and I will break the bow and the sword and the <u>battle</u> from off the earth, and will cause thee to dwell safely.
-- **Zach 14:3** καὶ ἐξελεύσεται κύριος καὶ παρατάξεται ἐν τοῖς ἔθνεσιν ἐκείνοις καθὼς ἡμέρα παρατάξεως αὐτοῦ ἐν ἡμέρᾳ **πολέμου**
-  And the Lord shall go forth, and fight with those Gentiles as when he fought in the day of <u>war</u>.
-- **Jes 42:13** κύριος ὁ θεὸς τῶν δυνάμεων ἐξελεύσεται καὶ συντρίψει **πόλεμον** ἐπεγερεῖ ζῆλον καὶ βοήσεται ἐπὶ τοὺς ἐχθροὺς αὐτοῦ μετὰ ἰσχύος
-  The Lord God of hosts shall go forth, and crush the <u>war</u>: he shall stir up jealousy, and shall shout mightily against his enemies.
-- **Jes 42:25** καὶ ἐπήγαγεν ἐπ᾿ αὐτοὺς ὀργὴν θυμοῦ αὐτοῦ καὶ κατίσχυσεν αὐτοὺς **πόλεμος** καὶ οἱ συμφλέγοντες αὐτοὺς κύκλῳ καὶ οὐκ ἔγνωσαν ἕκαστος αὐτῶν οὐδὲ ἔθεντο ἐπὶ ψυχήν
-  So he brought upon them the fury of his wrath; and the <u>war</u>, and those that burnt round about them, prevailed against them; yet no one of them knew it, neither did they lay it to heart.
-- **1 Henoch 10:9** καὶ τῷ Γαβριὴλ εἶπεν ὁ κύριος· Πορεύου ἐπὶ τοὺς μαζηρέους, ἐπὶ τοὺς κιβδήλους καὶ τοὺς υἱοὺς τῆς πορνείας, καὶ ἀπόλεσον τοὺς υἱοὺς τῶν ἐγρηγόρων ἀπὸ τῶν ἀνθρώπων· πέμψον αὐτοὺς ἐν **πολέμῳ** ἀπωλείας. μακρότης γὰρ ἡμερῶν οὐκ ἔστιν αὐτῶν
-  And to Gabriël the Lord said, “Go against the Mazereans, against the spurious ones and the sons of sexual immorality. Destroy the sons of the Watchers from among the people. Send them into a <u>war</u> of destruction, for length of days is not theirs.
-
-## D. Overdrachtelijk: strijd tussen mensen onderling of in de mens zelf
-EN: Figurative: conflict between people or within a person
-
-Mogelijke vertalingen: oorlog · strijd · conflict
-Possible translations: war · strife · conflict
-
-- **Ps 139:3** οἵτινες ἐλογίσαντο ἀδικίας ἐν καρδίᾳ ὅλην τὴν ἡμέραν παρετάσσοντο **πολέμους**
-  Who have devised injustice in their hearts; all the day they prepared <u>war</u>.
-- **Job 22:10** τοιγαροῦν ἐκύκλωσάν σε παγίδες καὶ ἐσπούδασέν σε **πόλεμος** ἐξαίσιος
-  Therefore snares have compassed thee, and disastrous <u>war</u> has troubled thee.
-- **Wijsh 14:22** εἶτ᾿ οὐκ ἤρκεσεν τὸ πλανᾶσθαι περὶ τὴν τοῦ θεοῦ γνῶσιν ἀλλὰ καὶ ἐν μεγάλῳ ζῶντες ἀγνοίας **πολέμῳ** τὰ τοσαῦτα κακὰ εἰρήνην προσαγορεύουσιν
-  Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great <u>war</u> of ignorance, those so great plagues called they peace.
-- **Sir 37:5** ἑταῖρος φίλῳ συμπονεῖ χάριν γαστρός ἔναντι **πολέμου** λήμψεται ἀσπίδα
-  There is a companion, which helpeth his friend for the belly, and taketh up the buckler against the <u>enemy</u>.
-- **PsSal 12:3** ἡ παροικία αὐτοῦ ἐμπρῆσαι οἴκους ἐν γλώσσῃ ψευδεῖ ἐκκόψαι δένδρα εὐφροσύνης φλογιζούσης παρανόμους συγχέαι οἴκους ἐν **πολέμῳ** χείλεσιν ψιθύροις
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **Micha 2:8** καὶ ἔμπροσθεν ὁ λαός μου εἰς ἔχθραν ἀντέστη κατέναντι τῆς εἰρήνης αὐτοῦ τὴν δορὰν αὐτοῦ ἐξέδειραν τοῦ ἀφελέσθαι ἐλπίδα συντριμμὸν **πολέμου**
-  Even beforetime my people withstood him as an enemy against his peace; they have stripped off his skin to remove hope in the conflict of <u>war</u>.
-- **Micha 3:5** τάδε λέγει κύριος ἐπὶ τοὺς προφήτας τοὺς πλανῶντας τὸν λαόν μου τοὺς δάκνοντας ἐν τοῖς ὀδοῦσιν αὐτῶν καὶ κηρύσσοντας ἐπ᾿ αὐτὸν εἰρήνην καὶ οὐκ ἐδόθη εἰς τὸ στόμα αὐτῶν ἤγειραν ἐπ᾿ αὐτὸν **πόλεμον**
-  Thus saith the Lord concerning the prophets that lead my people astray, that bite with their teeth, and proclaim peace to them; and when nothing was put into their mouth, they raised up <u>war</u> against them:
-- **Jak 4:1** Πόθεν **πόλεμοι** καὶ πόθεν μάχαι ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν;
-  From whence come <u>wars</u> and fightings among you? come they not hence, even of your lusts that war in your members? *(KJV)*
-
-## E. Oorlog in visioenen en aan het einde van de tijden
-EN: War in visions and at the end of the age
-
-Mogelijke vertalingen: oorlog · strijd · krijg
-Possible translations: war · battle · warfare
-
-- **Joël 2:5** ὡς φωνὴ ἁρμάτων ἐπὶ τὰς κορυφὰς τῶν ὀρέων ἐξαλοῦνται καὶ ὡς φωνὴ φλογὸς πυρὸς κατεσθιούσης καλάμην καὶ ὡς λαὸς πολὺς καὶ ἰσχυρὸς παρατασσόμενος εἰς **πόλεμον**
-  As the sound of chariots on the tops of mountains shall they leap, and as the sound of a flame of fire devouring stubble, and as a numerous and strong people setting themselves in array for <u>battle</u>.
-- **Joël 4:9** κηρύξατε ταῦτα ἐν τοῖς ἔθνεσιν ἁγιάσατε **πόλεμον** ἐξεγείρατε τοὺς μαχητάς προσαγάγετε καὶ ἀναβαίνετε πάντες ἄνδρες πολεμισταί
-  Proclaim these things among the Gentiles; declare <u>war</u>, arouse the warriors, draw near and go up, all ye men of war.
-- **Zach 14:2** καὶ ἐπισυνάξω πάντα τὰ ἔθνη ἐπὶ Ιερουσαλημ εἰς **πόλεμον** καὶ ἁλώσεται ἡ πόλις καὶ διαρπαγήσονται αἱ οἰκίαι καὶ αἱ γυναῖκες μολυνθήσονται καὶ ἐξελεύσεται τὸ ἥμισυ τῆς πόλεως ἐν αἰχμαλωσίᾳ οἱ δὲ κατάλοιποι τοῦ λαοῦ μου οὐ μὴ ἐξολεθρευθῶσιν ἐκ τῆς πόλεως
-  And I will gather all the Gentiles to Jerusalem to <u>war</u>, and the city shall be taken, and the houses plundered, and the women ravished; and half of the city shall go forth into captivity, but the rest of my people shall not be utterly cut off from the city.
 - **Dan(OG) 7:8** καὶ βουλαὶ πολλαὶ ἐν τοῖς κέρασιν αὐτοῦ καὶ ἰδοὺ ἄλλο ἓν κέρας ἀνεφύη ἀνὰ μέσον αὐτῶν μικρὸν ἐν τοῖς κέρασιν αὐτοῦ καὶ τρία τῶν κεράτων τῶν πρώτων ἐξηράνθησαν δι᾿ αὐτοῦ καὶ ἰδοὺ ὀφθαλμοὶ ὥσπερ ὀφθαλμοὶ ἀνθρώπινοι ἐν τῷ κέρατι τούτῳ καὶ στόμα λαλοῦν μεγάλα καὶ ἐποίει **πόλεμον** πρὸς τοὺς ἁγίους
   —
   NB: Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.
@@ -921,12 +877,22 @@ Possible translations: war · battle · warfare
   And there shall arise out of his root one that shall cause a plant of the kingdom to pass over his place, earning kingly glory: and yet in those days shall he be broken, yet not openly, nor in <u>war</u>.
 - **Dan 11:25** καὶ ἐξεγερθήσεται ἡ ἰσχὺς αὐτοῦ καὶ ἡ καρδία αὐτοῦ ἐπὶ βασιλέα τοῦ νότου ἐν δυνάμει μεγάλῃ καὶ ὁ βασιλεὺς τοῦ νότου συνάψει **πόλεμον** ἐν δυνάμει μεγάλῃ καὶ ἰσχυρᾷ σφόδρα καὶ οὐ στήσεται ὅτι λογιοῦνται ἐπ᾿ αὐτὸν λογισμούς
   And his strength and his heart shall be stirred up against the king of the south with a great force; and the king of the south shall engage in <u>war</u> with a great and very strong force; but his forces shall not stand, for they shall devise plans against him:
+- **1 Henoch 10:9** καὶ τῷ Γαβριὴλ εἶπεν ὁ κύριος· Πορεύου ἐπὶ τοὺς μαζηρέους, ἐπὶ τοὺς κιβδήλους καὶ τοὺς υἱοὺς τῆς πορνείας, καὶ ἀπόλεσον τοὺς υἱοὺς τῶν ἐγρηγόρων ἀπὸ τῶν ἀνθρώπων· πέμψον αὐτοὺς ἐν **πολέμῳ** ἀπωλείας. μακρότης γὰρ ἡμερῶν οὐκ ἔστιν αὐτῶν
+  And to Gabriël the Lord said, “Go against the Mazereans, against the spurious ones and the sons of sexual immorality. Destroy the sons of the Watchers from among the people. Send them into a <u>war</u> of destruction, for length of days is not theirs.
 - **Mt 24:6** μελλήσετε δὲ ἀκούειν **πολέμους** καὶ ἀκοὰς **πολέμων·** ὁρᾶτε, μὴ θροεῖσθε· δεῖ γὰρ γενέσθαι, ἀλλ’ οὔπω ἐστὶν τὸ τέλος.
   And ye shall hear of <u>wars</u> and rumours of <u>wars</u>: see that ye be not troubled: for all these things must come to pass, but the end is not yet. *(KJV)*
 - **Mk 13:7** ὅταν δὲ ἀκούσητε **πολέμους** καὶ ἀκοὰς **πολέμων**, μὴ θροεῖσθε· δεῖ γενέσθαι, ἀλλ’ οὔπω τὸ τέλος.
   And when ye shall hear of <u>wars</u> and rumours of <u>wars</u>, be ye not troubled: for such things must needs be; but the end shall not be yet. *(KJV)*
+- **Lk 14:31** Ἢ τίς βασιλεὺς πορευόμενος ἑτέρῳ βασιλεῖ συμβαλεῖν εἰς **πόλεμον** οὐχὶ καθίσας πρῶτον βουλεύσεται εἰ δυνατός ἐστιν ἐν δέκα χιλιάσιν ὑπαντῆσαι τῷ μετὰ εἴκοσι χιλιάδων ἐρχομένῳ ἐπ’ αὐτόν;
+  Or what king, going to make <u>war</u> against another king, sitteth not down first, and consulteth whether he be able with ten thousand to meet him that cometh against him with twenty thousand? *(KJV)*
 - **Lk 21:9** ὅταν δὲ ἀκούσητε **πολέμους** καὶ ἀκαταστασίας, μὴ πτοηθῆτε· δεῖ γὰρ ταῦτα γενέσθαι πρῶτον, ἀλλ’ οὐκ εὐθέως τὸ τέλος.
   But when ye shall hear of <u>wars</u> and commotions, be not terrified: for these things must first come to pass; but the end is not by and by. *(KJV)*
+- **1 Kor 14:8** καὶ γὰρ ἐὰν ἄδηλον σάλπιγξ φωνὴν δῷ, τίς παρασκευάσεται εἰς **πόλεμον;**
+  For if the trumpet give an uncertain sound, who shall prepare himself to the <u>battle</u>? *(KJV)*
+- **Hebr 11:34** ἔσβεσαν δύναμιν πυρός, ἔφυγον στόματα μαχαίρης, ἐδυναμώθησαν ἀπὸ ἀσθενείας, ἐγενήθησαν ἰσχυροὶ ἐν **πολέμῳ**, παρεμβολὰς ἔκλιναν ἀλλοτρίων.
+  Quenched the violence of fire, escaped the edge of the sword, out of weakness were made strong, waxed valiant in <u>fight</u>, turned to flight the armies of the aliens. *(KJV)*
+- **Jak 4:1** Πόθεν **πόλεμοι** καὶ πόθεν μάχαι ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς μέλεσιν ὑμῶν;
+  From whence come <u>wars</u> and fightings among you? come they not hence, even of your lusts that war in your members? *(KJV)*
 - **Op 9:7** καὶ τὰ ὁμοιώματα τῶν ἀκρίδων ὅμοιοι ἵπποις ἡτοιμασμένοις εἰς **πόλεμον**, καὶ ἐπὶ τὰς κεφαλὰς αὐτῶν ὡς στέφανοι ὅμοιοι χρυσῷ, καὶ τὰ πρόσωπα αὐτῶν ὡς πρόσωπα ἀνθρώπων,
   And the shapes of the locusts were like unto horses prepared unto <u>battle</u>; and on their heads were as it were crowns like gold, and their faces were as the faces of men. *(KJV)*
 - **Op 9:9** καὶ εἶχον θώρακας ὡς θώρακας σιδηροῦς, καὶ ἡ φωνὴ τῶν πτερύγων αὐτῶν ὡς φωνὴ ἁρμάτων ἵππων πολλῶν τρεχόντων εἰς **πόλεμον**.

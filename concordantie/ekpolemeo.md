@@ -10,9 +10,6 @@ voorkomens: LXX 8 · deutero 4
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά, στρατεύομαι) en “gevecht” (μάχη) horen bij andere stammen.
-EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
-
 - [πόλεμος](polemos.md) · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1
   EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1
 - [πολεμέω](polemeo.md) · werkwoord · oorlog voeren, strijden · LXX 134 · deutero 62 · NT 7 · alleen Brenton 2
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: πόλεμος, πολεμέω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: πόλεμος, πολεμέω.
 
-## A. Met oorlog aanvallen of innemen
-EN: To attack or capture by war
-
-Mogelijke vertalingen: beoorlogen · aanvallen · innemen
-Possible translations: make war on · attack · capture
+## Vindplaatsen
+EN: Occurrences
 
 - **Ex 1:10** δεῦτε οὖν κατασοφισώμεθα αὐτούς μήποτε πληθυνθῇ καί ἡνίκα ἂν συμβῇ ἡμῖν πόλεμος προστεθήσονται καὶ οὗτοι πρὸς τοὺς ὑπεναντίους καὶ **ἐκπολεμήσαντες** ἡμᾶς ἐξελεύσονται ἐκ τῆς γῆς
   come then, let us deal craftily with them, lest at any time they be increased, and whensoever <u>war</u> shall happen to us, these also shall be added to our enemies, and having prevailed against us in war, they will depart out of the land.
@@ -61,6 +55,10 @@ Possible translations: make war on · attack · capture
   Come up hither to me, and help me, and let us <u>take</u> Gabaon; for the Gabaonites have gone over to Joshua and to the children of Israel.
 - **Joz 22:12** καὶ συνηθροίσθησαν πάντες οἱ υἱοὶ Ισραηλ εἰς Σηλω ὥστε ἀναβάντες **ἐκπολεμῆσαι** αὐτούς
   And all the children of Israel gathered together to Selo, so as to go up and <u>fight</u> against them.
+- **Joz 23:3** ὑμεῖς δὲ ἑωράκατε ὅσα ἐποίησεν κύριος ὁ θεὸς ὑμῶν πᾶσιν τοῖς ἔθνεσιν τούτοις ἀπὸ προσώπου ὑμῶν ὅτι κύριος ὁ θεὸς ὑμῶν ὁ **ἐκπολεμήσας** ὑμῖν
+  And ye have seen all that the Lord our God has done to all these nations before us; for it is the Lord our God who has <u>fought</u> for you.
+- **Joz 23:10** εἷς ὑμῶν ἐδίωξεν χιλίους ὅτι κύριος ὁ θεὸς ὑμῶν **ἐξεπολέμει** ὑμῖν καθάπερ εἶπεν ὑμῖν
+  One of you has chased a thousand, for the Lord our God, he <u>fought</u> for you, as he said to you.
 - **Richt(A) 9:52** καὶ ἦλθεν Αβιμελεχ ἕως τοῦ πύργου καὶ **ἐξεπολέμησαν** αὐτόν καὶ ἤγγισεν Αβιμελεχ ἕως τῆς θύρας τοῦ πύργου ἐμπρῆσαι αὐτὸν ἐν πυρί
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
@@ -77,17 +75,6 @@ Possible translations: make war on · attack · capture
   At the same time Jonathan gathered together them that were in Judea, to take the tower that was in Jerusalem: and he made many engines of <u>war</u> against it.
 - **1 Makk 15:31** εἰ δὲ μή δότε ἀντ᾿ αὐτῶν πεντακόσια τάλαντα ἀργυρίου καὶ τῆς καταφθορᾶς ἧς κατεφθάρκατε καὶ τῶν φόρων τῶν πόλεων ἄλλα τάλαντα πεντακόσια εἰ δὲ μή παραγενόμενοι **ἐκπολεμήσομεν** ὑμᾶς
   or else give me for them five hundred talents of silver; and for the harm that ye have done, and the tributes of the cities, other five hundred talents: if not, we will come and <u>fight</u> against you.
-
-## B. God strijdt voor zijn volk
-EN: God fights for his people
-
-Mogelijke vertalingen: strijden voor · oorlog voeren voor · uitvechten
-Possible translations: fight for · make war for · fight out
-
-- **Joz 23:3** ὑμεῖς δὲ ἑωράκατε ὅσα ἐποίησεν κύριος ὁ θεὸς ὑμῶν πᾶσιν τοῖς ἔθνεσιν τούτοις ἀπὸ προσώπου ὑμῶν ὅτι κύριος ὁ θεὸς ὑμῶν ὁ **ἐκπολεμήσας** ὑμῖν
-  And ye have seen all that the Lord our God has done to all these nations before us; for it is the Lord our God who has <u>fought</u> for you.
-- **Joz 23:10** εἷς ὑμῶν ἐδίωξεν χιλίους ὅτι κύριος ὁ θεὸς ὑμῶν **ἐξεπολέμει** ὑμῖν καθάπερ εἶπεν ὑμῖν
-  One of you has chased a thousand, for the Lord our God, he <u>fought</u> for you, as he said to you.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

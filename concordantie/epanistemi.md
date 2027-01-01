@@ -8,16 +8,33 @@ psalm 17: 40, 49
 
 # ἐπανίστημι
 
-## A. Vijanden die tegen iemand opstaan (vaak het deelwoord: "wie tegen mij opstaan")
-EN: Enemies rising up against someone (often the participle: "those who rise up against me")
+## Vindplaatsen
+EN: Occurrences
 
-Mogelijke vertalingen: wie tegen mij opstaan · belagers · tegenstanders
-Possible translations: those who rise up against me · assailants · adversaries
-
+- **Deut 19:11** ἐὰν δὲ γένηται ἄνθρωπος μισῶν τὸν πλησίον καὶ ἐνεδρεύσῃ αὐτὸν καὶ **ἐπαναστῇ** ἐπ᾿ αὐτὸν καὶ πατάξῃ αὐτοῦ ψυχήν καὶ ἀπεθάνῃ καὶ φύγῃ εἰς μίαν τῶν πόλεων τούτων
+  But if there should be in thee a man hating his neighbour, and he should lay wait for him, and <u>rise up against</u> him, and smite him, that he die, and he should flee to one of these cities,
+- **Deut 22:26** καὶ τῇ νεάνιδι οὐ ποιήσετε οὐδέν οὐκ ἔστιν τῇ νεάνιδι ἁμάρτημα θανάτου ὅτι ὡς εἴ τις **ἐπαναστῇ** ἄνθρωπος ἐπὶ τὸν πλησίον καὶ φονεύσῃ αὐτοῦ ψυχήν οὕτως τὸ πρᾶγμα τοῦτο
+  And the damsel has not committed a sin worthy of death; as if a man should <u>rise up against</u> his neighbour, and slay him, so is this thing;
 - **Deut 33:11** εὐλόγησον κύριε τὴν ἰσχὺν αὐτοῦ καὶ τὰ ἔργα τῶν χειρῶν αὐτοῦ δέξαι κάταξον ὀσφὺν ἐχθρῶν **ἐπανεστηκότων** αὐτῷ καὶ οἱ μισοῦντες αὐτὸν μὴ ἀναστήτωσαν
   Bless, Lord, his strength, and accept the works of his hands; break the loins of his enemies that have <u>risen up against</u> him, and let not them that hate him rise up.
 - **Richt 6:31** καὶ εἶπεν Ιωας τοῖς ἀνδράσιν πᾶσιν οἳ **ἐπανέστησαν** αὐτῷ μὴ ὑμεῖς νῦν δικάζεσθε ὑπὲρ τοῦ Βααλ ἢ ὑμεῖς σώσετε αὐτόν ὃς ἐὰν δικάσηται αὐτῷ θανατωθήτω ἕως πρωί εἰ θεός ἐστιν δικαζέσθω αὐτῷ ὅτι καθεῖλεν τὸ θυσιαστήριον αὐτοῦ
   And Gedeon the son of Joas said to all the men who <u>rose up against</u> him, Do ye now plead for Baal, or will ye save him? whoever will plead for him, let him be slain this morning: if he be a god let him plead for himself, because one has thrown down his altar.
+- **Richt 9:18** καὶ ὑμεῖς **ἐπανέστητε** ἐπὶ τὸν οἶκον τοῦ πατρός μου σήμερον καὶ ἀπεκτείνατε τοὺς υἱοὺς αὐτοῦ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα καὶ ἐβασιλεύσατε τὸν Αβιμελεχ υἱὸν παιδίσκης αὐτοῦ ἐπὶ τοὺς ἄνδρας Σικιμων ὅτι ἀδελφὸς ὑμῶν ἐστιν
+  and ye are <u>risen up</u> this day against the house of my father, and have slain his sons, being seventy men, upon one stone, and have made Abimelech the son of his bondwoman king over the men of Sicima, because he is your brother:
+- **Richt(A) 9:18** καὶ ὑμεῖς **ἐπανέστητε** ἐπὶ τὸν οἶκον τοῦ πατρός μου σήμερον καὶ ἀπεκτείνατε τοὺς υἱοὺς αὐτοῦ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα καὶ ἐβασιλεύσατε τὸν Αβιμελεχ υἱὸν τῆς παιδίσκης αὐτοῦ ἐπὶ τοὺς ἄνδρας Σικιμων ὅτι ἀδελφὸς ὑμῶν ἐστιν
+  —
+  NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
+  Note: A text of Judges; Brenton translates the B text.
+- **Richt(A) 9:43** καὶ παρέλαβεν τὸν λαὸν καὶ διεῖλεν αὐτὸν τρεῖς ἀρχὰς καὶ ἐνήδρευσεν ἐν αὐτῷ καὶ εἶδεν καὶ ἰδοὺ λαὸς ἐξῆλθεν ἐκ τῆς πόλεως καὶ **ἐπανέστη** αὐτοῖς καὶ ἐπάταξεν αὐτούς
+  —
+  NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
+  Note: A text of Judges; Brenton translates the B text.
+- **1 Koninkr 4:15** καὶ Ηλι υἱὸς ἐνενήκοντα ἐτῶν καὶ οἱ ὀφθαλμοὶ αὐτοῦ **ἐπανέστησαν** καὶ οὐκ ἔβλεπεν καὶ εἶπεν Ηλὶ τοῖς ἀνδράσιν τοῖς περιεστηκόσιν αὐτῷ τίς ἡ φωνὴ τοῦ ἤχους τούτου
+  Now Heli was ninety years old, and his eyes <u>were fixed</u>, and he saw not.
+- **1 Koninkr 17:35** καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ καὶ ἐπάταξα αὐτὸν καὶ ἐξέσπασα ἐκ τοῦ στόματος αὐτοῦ καὶ εἰ **ἐπανίστατο** ἐπ᾿ ἐμέ καὶ ἐκράτησα τοῦ φάρυγγος αὐτοῦ καὶ ἐπάταξα καὶ ἐθανάτωσα αὐτόν
+  then I went forth after him, and smote him, and drew the spoil out of his mouth: and as he <u>rose up against</u> me, then I caught hold of his throat, and smote him, and slew him.
+- **2 Koninkr 14:7** καὶ ἰδοὺ **ἐπανέστη** ὅλη ἡ πατριὰ πρὸς τὴν δούλην σου καὶ εἶπαν δὸς τὸν παίσαντα τὸν ἀδελφὸν αὐτοῦ καὶ θανατώσομεν αὐτὸν ἀντὶ τῆς ψυχῆς τοῦ ἀδελφοῦ αὐτοῦ οὗ ἀπέκτεινεν καὶ ἐξαροῦμεν καί γε τὸν κληρονόμον ὑμῶν καὶ σβέσουσιν τὸν ἄνθρακά μου τὸν καταλειφθέντα ὥστε μὴ θέσθαι τῷ ἀνδρί μου κατάλειμμα καὶ ὄνομα ἐπὶ προσώπου τῆς γῆς
+  And behold the whole family <u>rose up against</u> thine handmaid, and they said, Give up the one that smote his brother, and we will put him to death for the life of his brother, whom he slew, and we will take away even your heir: so they will quench my coal that is left, so as not to leave my husband remnant or name on the face of the earth.
 - **2 Koninkr 18:32** καὶ εἶπεν ὁ βασιλεὺς πρὸς τὸν Χουσι εἰ εἰρήνη τῷ παιδαρίῳ τῷ Αβεσσαλωμ καὶ εἶπεν ὁ Χουσι γένοιντο ὡς τὸ παιδάριον οἱ ἐχθροὶ τοῦ κυρίου μου τοῦ βασιλέως καὶ πάντες ὅσοι **ἐπανέστησαν** ἐπ᾿ αὐτὸν εἰς κακά
   And the king said to Chusi, Is it well with the young man Abessalom? and Chusi said, Let the enemies of my lord the king, and all whosoever have <u>risen up against</u> him for evil, be as that young man.
 - **2 Koninkr 22:40** καὶ ἐνισχύσεις με δυνάμει εἰς πόλεμον κάμψεις τοὺς **ἐπανιστανομένους** μοι ὑποκάτω μου
@@ -54,8 +71,12 @@ Possible translations: those who rise up against me · assailants · adversaries
   Let them curse, but thou shalt bless: let them that <u>rise up against</u> me be ashamed, but let thy servant rejoice.
 - **Ps 123:2** εἰ μὴ ὅτι κύριος ἦν ἐν ἡμῖν ἐν τῷ **ἐπαναστῆναι** ἀνθρώπους ἐφ᾿ ἡμᾶς
   if it had not been that the Lord was among us, when men <u>rose up against</u> us;
+- **Job 17:8** θαῦμα ἔσχεν ἀληθινοὺς ἐπὶ τούτῳ δίκαιος δὲ ἐπὶ παρανόμῳ **ἐπανασταίη**
+  Wonder has seized true men upon this; and let the just <u>rise up against</u> the transgressor.
 - **Job 19:19** ἐβδελύξαντο δέ με οἱ εἰδότες με οὓς δὴ ἠγαπήκειν **ἐπανέστησάν** μοι
   They that saw me abhorred me: the very persons whom I had loved, <u>rose up against</u> me.
+- **Job 20:27** ἀνακαλύψαι δὲ αὐτοῦ ὁ οὐρανὸς τὰς ἀνομίας γῆ δὲ **ἐπανασταίη** αὐτῷ
+  And let the heaven reveal his iniquities, and the earth <u>rise up against</u> him.
 - **Job 27:7** οὐ μὴν δὲ ἀλλὰ εἴησαν οἱ ἐχθροί μου ὥσπερ ἡ καταστροφὴ τῶν ἀσεβῶν καὶ οἱ ἐπ᾿ ἐμὲ **ἐπανιστανόμενοι** ὥσπερ ἡ ἀπώλεια τῶν παρανόμων
   Nay rather, but let mine enemies be as the overthrow of the ungodly, and they that <u>rise up against</u> me, as the destruction of transgressors.
 - **Job 30:5** **ἐπανέστησάν** μοι κλέπται
@@ -70,52 +91,16 @@ Possible translations: those who rise up against me · assailants · adversaries
   —
   NB: Niet in Brenton.
   Note: Not in Brenton.
-- **Jes 9:10** καὶ ῥάξει ὁ θεὸς τοὺς **ἐπανιστανομένους** ἐπ᾿ ὄρος Σιων ἐπ᾿ αὐτοὺς καὶ τοὺς ἐχθροὺς αὐτῶν διασκεδάσει
-  And God shall dash down them that <u>rise up against</u> him on mount Sion, and shall scatter his enemies;
-- **Klaagl 3:62** χείλη **ἐπανιστανομένων** μοι καὶ μελέτας αὐτῶν κατ᾿ ἐμοῦ ὅλην τὴν ἡμέραν
-  the lips of them that <u>rose up against</u> me, and their plots against me all the day;
-
-## B. Een gewelddadige aanval op één persoon of dier
-EN: A violent attack on one person or animal
-
-Mogelijke vertalingen: aanvallen · overvallen · zich werpen op
-Possible translations: attack · assault · fall upon
-
-- **Deut 19:11** ἐὰν δὲ γένηται ἄνθρωπος μισῶν τὸν πλησίον καὶ ἐνεδρεύσῃ αὐτὸν καὶ **ἐπαναστῇ** ἐπ᾿ αὐτὸν καὶ πατάξῃ αὐτοῦ ψυχήν καὶ ἀπεθάνῃ καὶ φύγῃ εἰς μίαν τῶν πόλεων τούτων
-  But if there should be in thee a man hating his neighbour, and he should lay wait for him, and <u>rise up against</u> him, and smite him, that he die, and he should flee to one of these cities,
-- **Deut 22:26** καὶ τῇ νεάνιδι οὐ ποιήσετε οὐδέν οὐκ ἔστιν τῇ νεάνιδι ἁμάρτημα θανάτου ὅτι ὡς εἴ τις **ἐπαναστῇ** ἄνθρωπος ἐπὶ τὸν πλησίον καὶ φονεύσῃ αὐτοῦ ψυχήν οὕτως τὸ πρᾶγμα τοῦτο
-  And the damsel has not committed a sin worthy of death; as if a man should <u>rise up against</u> his neighbour, and slay him, so is this thing;
-- **Richt(A) 9:43** καὶ παρέλαβεν τὸν λαὸν καὶ διεῖλεν αὐτὸν τρεῖς ἀρχὰς καὶ ἐνήδρευσεν ἐν αὐτῷ καὶ εἶδεν καὶ ἰδοὺ λαὸς ἐξῆλθεν ἐκ τῆς πόλεως καὶ **ἐπανέστη** αὐτοῖς καὶ ἐπάταξεν αὐτούς
-  —
-  NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
-  Note: A text of Judges; Brenton translates the B text.
-- **1 Koninkr 17:35** καὶ ἐξεπορευόμην ὀπίσω αὐτοῦ καὶ ἐπάταξα αὐτὸν καὶ ἐξέσπασα ἐκ τοῦ στόματος αὐτοῦ καὶ εἰ **ἐπανίστατο** ἐπ᾿ ἐμέ καὶ ἐκράτησα τοῦ φάρυγγος αὐτοῦ καὶ ἐπάταξα καὶ ἐθανάτωσα αὐτόν
-  then I went forth after him, and smote him, and drew the spoil out of his mouth: and as he <u>rose up against</u> me, then I caught hold of his throat, and smote him, and slew him.
-
-## C. Opstand en verzet: in familie of volk, tussen koninkrijken; ook God, de rechtvaardige of de aarde die opstaat tegen de goddeloze
-EN: Revolt and resistance: within a family or people, between kingdoms; also God, the righteous or the earth rising up against the wicked
-
-Mogelijke vertalingen: in opstand komen · zich keren tegen · opstaan tegen
-Possible translations: revolt · turn against · rise up against
-
-- **Richt 9:18** καὶ ὑμεῖς **ἐπανέστητε** ἐπὶ τὸν οἶκον τοῦ πατρός μου σήμερον καὶ ἀπεκτείνατε τοὺς υἱοὺς αὐτοῦ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα καὶ ἐβασιλεύσατε τὸν Αβιμελεχ υἱὸν παιδίσκης αὐτοῦ ἐπὶ τοὺς ἄνδρας Σικιμων ὅτι ἀδελφὸς ὑμῶν ἐστιν
-  and ye are <u>risen up</u> this day against the house of my father, and have slain his sons, being seventy men, upon one stone, and have made Abimelech the son of his bondwoman king over the men of Sicima, because he is your brother:
-- **Richt(A) 9:18** καὶ ὑμεῖς **ἐπανέστητε** ἐπὶ τὸν οἶκον τοῦ πατρός μου σήμερον καὶ ἀπεκτείνατε τοὺς υἱοὺς αὐτοῦ ἑβδομήκοντα ἄνδρας ἐπὶ λίθον ἕνα καὶ ἐβασιλεύσατε τὸν Αβιμελεχ υἱὸν τῆς παιδίσκης αὐτοῦ ἐπὶ τοὺς ἄνδρας Σικιμων ὅτι ἀδελφὸς ὑμῶν ἐστιν
-  —
-  NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
-  Note: A text of Judges; Brenton translates the B text.
-- **2 Koninkr 14:7** καὶ ἰδοὺ **ἐπανέστη** ὅλη ἡ πατριὰ πρὸς τὴν δούλην σου καὶ εἶπαν δὸς τὸν παίσαντα τὸν ἀδελφὸν αὐτοῦ καὶ θανατώσομεν αὐτὸν ἀντὶ τῆς ψυχῆς τοῦ ἀδελφοῦ αὐτοῦ οὗ ἀπέκτεινεν καὶ ἐξαροῦμεν καί γε τὸν κληρονόμον ὑμῶν καὶ σβέσουσιν τὸν ἄνθρακά μου τὸν καταλειφθέντα ὥστε μὴ θέσθαι τῷ ἀνδρί μου κατάλειμμα καὶ ὄνομα ἐπὶ προσώπου τῆς γῆς
-  And behold the whole family <u>rose up against</u> thine handmaid, and they said, Give up the one that smote his brother, and we will put him to death for the life of his brother, whom he slew, and we will take away even your heir: so they will quench my coal that is left, so as not to leave my husband remnant or name on the face of the earth.
-- **Job 17:8** θαῦμα ἔσχεν ἀληθινοὺς ἐπὶ τούτῳ δίκαιος δὲ ἐπὶ παρανόμῳ **ἐπανασταίη**
-  Wonder has seized true men upon this; and let the just <u>rise up against</u> the transgressor.
-- **Job 20:27** ἀνακαλύψαι δὲ αὐτοῦ ὁ οὐρανὸς τὰς ἀνομίας γῆ δὲ **ἐπανασταίη** αὐτῷ
-  And let the heaven reveal his iniquities, and the earth <u>rise up against</u> him.
 - **Micha 7:6** διότι υἱὸς ἀτιμάζει πατέρα θυγάτηρ **ἐπαναστήσεται** ἐπὶ τὴν μητέρα αὐτῆς νύμφη ἐπὶ τὴν πενθερὰν αὐτῆς ἐχθροὶ ἀνδρὸς πάντες οἱ ἄνδρες οἱ ἐν τῷ οἴκῳ αὐτοῦ
   For the son dishonours his father, the daughter will <u>rise up against</u> her mother, the daughter-in-law against her mother-in-law: those in his house shall be all a man's enemies.
+- **Jes 9:10** καὶ ῥάξει ὁ θεὸς τοὺς **ἐπανιστανομένους** ἐπ᾿ ὄρος Σιων ἐπ᾿ αὐτοὺς καὶ τοὺς ἐχθροὺς αὐτῶν διασκεδάσει
+  And God shall dash down them that <u>rise up against</u> him on mount Sion, and shall scatter his enemies;
 - **Jes 14:22** καὶ **ἐπαναστήσομαι** αὐτοῖς λέγει κύριος σαβαωθ καὶ ἀπολῶ αὐτῶν ὄνομα καὶ κατάλειμμα καὶ σπέρμα τάδε λέγει κύριος
   And I will <u>rise up against</u> them, saith the Lord of hosts, and I will destroy their name, and remnant, and seed: thus saith the Lord.
 - **Jes 31:2** καὶ αὐτὸς σοφὸς ἦγεν ἐπ᾿ αὐτοὺς κακά καὶ ὁ λόγος αὐτοῦ οὐ μὴ ἀθετηθῇ καὶ **ἐπαναστήσεται** ἐπ᾿ οἴκους ἀνθρώπων πονηρῶν καὶ ἐπὶ τὴν ἐλπίδα αὐτῶν τὴν ματαίαν
   Therefore he has wisely brought evils upon them, and his word shall not be frustrated; and he shall <u>rise up against</u> the houses of wicked men, and against their vain hope,
+- **Klaagl 3:62** χείλη **ἐπανιστανομένων** μοι καὶ μελέτας αὐτῶν κατ᾿ ἐμοῦ ὅλην τὴν ἡμέραν
+  the lips of them that <u>rose up against</u> me, and their plots against me all the day;
 - **Dan(OG) 11:2** καὶ νῦν ἦλθον τὴν ἀλήθειαν ὑποδεῖξαί σοι ἰδοὺ τρεῖς βασιλεῖς ἀνθεστήκασιν ἐν τῇ Περσίδι καὶ ὁ τέταρτος πλουτήσει πλοῦτον μέγαν παρὰ πάντας καὶ ἐν τῷ κατισχῦσαι αὐτὸν ἐν τῷ πλούτῳ αὐτοῦ **ἐπαναστήσεται** παντὶ βασιλεῖ Ἑλλήνων
   —
   NB: Oude Griekse vertaling (OG); Brenton vertaalt Theodotion (zie Dan hieronder of hierboven).
@@ -128,15 +113,6 @@ Possible translations: revolt · turn against · rise up against
   And the brother shall deliver up the brother to death, and the father the child: and the children shall <u>rise up against</u> their parents, and cause them to be put to death. *(KJV)*
 - **Mk 13:12** καὶ παραδώσει ἀδελφὸς ἀδελφὸν εἰς θάνατον καὶ πατὴρ τέκνον, καὶ **ἐπαναστήσονται** τέκνα ἐπὶ γονεῖς καὶ θανατώσουσιν αὐτούς·
   Now the brother shall betray the brother to death, and the father the son; and children shall <u>rise up against</u> their parents, and shall cause them to be put to death. *(KJV)*
-
-## D. Ogen die star worden
-EN: Eyes becoming fixed
-
-Mogelijke vertalingen: star worden · verstarren · blijven staan
-Possible translations: become fixed · grow rigid · stand still
-
-- **1 Koninkr 4:15** καὶ Ηλι υἱὸς ἐνενήκοντα ἐτῶν καὶ οἱ ὀφθαλμοὶ αὐτοῦ **ἐπανέστησαν** καὶ οὐκ ἔβλεπεν καὶ εἶπεν Ηλὶ τοῖς ἀνδράσιν τοῖς περιεστηκόσιν αὐτῷ τίς ἡ φωνὴ τοῦ ἤχους τούτου
-  Now Heli was ninety years old, and his eyes <u>were fixed</u>, and he saw not.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

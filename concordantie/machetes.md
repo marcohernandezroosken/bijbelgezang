@@ -10,9 +10,6 @@ voorkomens: LXX 22
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: μάχομαι (vechten). Of μάχαιρα (zwaard, mes) hierbij hoort, is onzeker; dat woord is daarom niet opgenomen.
-EN: Base word: μάχομαι (fight). Whether μάχαιρα (sword, knife) belongs here is uncertain, so it is not included.
-
 - [μάχη](mache.md) · zelfstandig naamwoord · gevecht, twist · LXX 17 · deutero 15 · NT 4
   EN: [μάχη](mache.md) · noun · fight, strife · LXX 17 · deutero 15 · NT 4
 - [μάχομαι](machomai.md) · werkwoord · vechten, twisten · LXX 20 · deutero 2 · NT 4
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μάχη, μάχομαι.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: μάχη, μάχομαι.
 
-## A. Strijder, krijgsman
-EN: Fighter, warrior
-
-Mogelijke vertalingen: strijder · krijgsman · vechter
-Possible translations: fighter · warrior · man of war
+## Vindplaatsen
+EN: Occurrences
 
 - **Richt 12:2** καὶ εἶπεν Ιεφθαε πρὸς αὐτούς ἀνὴρ **μαχητὴς** ἤμην ἐγὼ καὶ ὁ λαός μου καὶ οἱ υἱοὶ Αμμων σφόδρα καὶ ἐβόησα ὑμᾶς καὶ οὐκ ἐσώσατέ με ἐκ χειρὸς αὐτῶν
   And Jephthae said to them, I and my people and the children of Ammon were very much <u>engaged in war</u>; and I called for you, and ye did not save me out of their hand.
@@ -89,6 +83,8 @@ Possible translations: fighter · warrior · man of war
   And David assembled all the chief men of Israel, the chief of the judges, and all the chief men of the courses of attendance on the person of the king, and the captains of thousands and hundreds, and the treasurers, and the lords of his substance, and of all the king's property, and of his sons, together with the eunuchs, and the <u>mighty men</u>, and the warriors of the army, at Jerusalem.
 - **Amos 2:14** καὶ ἀπολεῖται φυγὴ ἐκ δρομέως καὶ ὁ κραταιὸς οὐ μὴ κρατήσῃ τῆς ἰσχύος αὐτοῦ καὶ ὁ **μαχητὴς** οὐ μὴ σώσῃ τὴν ψυχὴν αὐτοῦ
   And flight shall perish from the runner, and the strong shall not hold fast his strength, and the <u>warrior</u> shall not save his life:
+- **Joël 2:7** ὡς **μαχηταὶ** δραμοῦνται καὶ ὡς ἄνδρες πολεμισταὶ ἀναβήσονται ἐπὶ τὰ τείχη καὶ ἕκαστος ἐν τῇ ὁδῷ αὐτοῦ πορεύσεται καὶ οὐ μὴ ἐκκλίνωσιν τὰς τρίβους αὐτῶν
+  As <u>warriors</u> shall they run, and as men of war shall they mount on the walls; and each shall move in his right path, and they shall not turn aside from their tracks:
 - **Joël 4:9** κηρύξατε ταῦτα ἐν τοῖς ἔθνεσιν ἁγιάσατε πόλεμον ἐξεγείρατε τοὺς **μαχητάς** προσαγάγετε καὶ ἀναβαίνετε πάντες ἄνδρες πολεμισταί
   Proclaim these things among the Gentiles; declare war, arouse the <u>warriors</u>, draw near and go up, all ye men of war.
 - **Joël 4:11** συναθροίζεσθε καὶ εἰσπορεύεσθε πάντα τὰ ἔθνη κυκλόθεν καὶ συνάχθητε ἐκεῖ ὁ πραῢς ἔστω **μαχητής**
@@ -99,6 +95,14 @@ Possible translations: fighter · warrior · man of war
   Wherefore, behold, I stir up the Chaldeans, the bitter and hasty nation, that walks upon the breadth of the earth, to inherit tabernacles not his own.
   NB: Het woord ontbreekt in Brentons Griekse tekst.
   Note: The word is missing in Brenton's Greek text.
+- **Zach 9:13** διότι ἐνέτεινά σε Ιουδα ἐμαυτῷ τόξον ἔπλησα τὸν Εφραιμ καὶ ἐπεγερῶ τὰ τέκνα σου Σιων ἐπὶ τὰ τέκνα τῶν Ἑλλήνων καὶ ψηλαφήσω σε ὡς ῥομφαίαν **μαχητοῦ**
+  For I have bent thee, O Juda, for myself as a bow, I have filled Ephraim; and I will raise up thy children, O Sion, against the children of the Greeks, and I will handle thee as the sword of a <u>warrior</u>.
+- **Zach 10:5** καὶ ἔσονται ὡς **μαχηταὶ** πατοῦντες πηλὸν ἐν ταῖς ὁδοῖς ἐν πολέμῳ καὶ παρατάξονται διότι κύριος μετ᾿ αὐτῶν καὶ καταισχυνθήσονται ἀναβάται ἵππων
+  And they shall be as <u>warriors</u> treading clay in the ways in war; and they shall set the battle in array, because the Lord is with them, and the riders on horses shall be put to shame.
+- **Zach 10:7** καὶ ἔσονται ὡς **μαχηταὶ** τοῦ Εφραιμ καὶ χαρήσεται ἡ καρδία αὐτῶν ὡς ἐν οἴνῳ καὶ τὰ τέκνα αὐτῶν ὄψονται καὶ εὐφρανθήσονται καὶ χαρεῖται ἡ καρδία αὐτῶν ἐπὶ τῷ κυρίῳ
+  And they shall be as the <u>warriors</u> of Ephraim, and their heart shall rejoice as with wine: and their children also shall see it, and be glad; and their heart shall rejoice in the Lord.
+- **Jer 20:11** καὶ κύριος μετ᾿ ἐμοῦ καθὼς **μαχητὴς** ἰσχύων διὰ τοῦτο ἐδίωξαν καὶ νοῆσαι οὐκ ἠδύναντο ᾐσχύνθησαν σφόδρα ὅτι οὐκ ἐνόησαν ἀτιμίας αὐτῶν αἳ δι᾿ αἰῶνος οὐκ ἐπιλησθήσονται
+  But the Lord was with me as a <u>mighty man</u> of war: therefore they persecuted me, but could not perceive anything against me; they were greatly confounded, for they perceived not their disgrace, which shall never be forgotten.
 - **Jer 26:9** ἐπίβητε ἐπὶ τοὺς ἵππους παρασκευάσατε τὰ ἅρματα ἐξέλθατε οἱ **μαχηταὶ** Αἰθιόπων καὶ Λίβυες καθωπλισμένοι ὅπλοις καὶ Λυδοί ἀνάβητε ἐντείνατε τόξον
   Mount ye the horses, prepare the chariots; go forth, ye <u>warriors</u> of the Ethiopians, and Libyans armed with shields; and mount, ye Lydians, bend the bow.
 - **Jer 26:12** ἤκουσαν ἔθνη φωνήν σου καὶ τῆς κραυγῆς σου ἐπλήσθη ἡ γῆ ὅτι **μαχητὴς** πρὸς **μαχητὴν** ἠσθένησεν ἐπὶ τὸ αὐτὸ ἔπεσαν ἀμφότεροι
@@ -113,23 +117,6 @@ Possible translations: fighter · warrior · man of war
   The <u>warrior</u> of Babylon has failed to fight; they shall sit there in the siege; their power is broken; they are become like women; her tabernacles have been set on fire; her bars are broken.
 - **Jer 28:56** ὅτι ἦλθεν ἐπὶ Βαβυλῶνα ταλαιπωρία ἑάλωσαν οἱ **μαχηταὶ** αὐτῆς ἐπτόηται τὸ τόξον αὐτῶν ὅτι θεὸς ἀνταποδίδωσιν αὐτοῖς κύριος ἀνταποδίδωσιν αὐτῇ τὴν ἀνταπόδοσιν
   For distress has come upon Babylon, her <u>warriors</u> are taken, their bows are useless: for God recompenses them.
-
-## B. In vergelijkingen: als een strijder (ook van de Heer)
-EN: In comparisons: like a warrior (also of the Lord)
-
-Mogelijke vertalingen: strijder · held · krijgsman
-Possible translations: warrior · champion · fighter
-
-- **Joël 2:7** ὡς **μαχηταὶ** δραμοῦνται καὶ ὡς ἄνδρες πολεμισταὶ ἀναβήσονται ἐπὶ τὰ τείχη καὶ ἕκαστος ἐν τῇ ὁδῷ αὐτοῦ πορεύσεται καὶ οὐ μὴ ἐκκλίνωσιν τὰς τρίβους αὐτῶν
-  As <u>warriors</u> shall they run, and as men of war shall they mount on the walls; and each shall move in his right path, and they shall not turn aside from their tracks:
-- **Zach 9:13** διότι ἐνέτεινά σε Ιουδα ἐμαυτῷ τόξον ἔπλησα τὸν Εφραιμ καὶ ἐπεγερῶ τὰ τέκνα σου Σιων ἐπὶ τὰ τέκνα τῶν Ἑλλήνων καὶ ψηλαφήσω σε ὡς ῥομφαίαν **μαχητοῦ**
-  For I have bent thee, O Juda, for myself as a bow, I have filled Ephraim; and I will raise up thy children, O Sion, against the children of the Greeks, and I will handle thee as the sword of a <u>warrior</u>.
-- **Zach 10:5** καὶ ἔσονται ὡς **μαχηταὶ** πατοῦντες πηλὸν ἐν ταῖς ὁδοῖς ἐν πολέμῳ καὶ παρατάξονται διότι κύριος μετ᾿ αὐτῶν καὶ καταισχυνθήσονται ἀναβάται ἵππων
-  And they shall be as <u>warriors</u> treading clay in the ways in war; and they shall set the battle in array, because the Lord is with them, and the riders on horses shall be put to shame.
-- **Zach 10:7** καὶ ἔσονται ὡς **μαχηταὶ** τοῦ Εφραιμ καὶ χαρήσεται ἡ καρδία αὐτῶν ὡς ἐν οἴνῳ καὶ τὰ τέκνα αὐτῶν ὄψονται καὶ εὐφρανθήσονται καὶ χαρεῖται ἡ καρδία αὐτῶν ἐπὶ τῷ κυρίῳ
-  And they shall be as the <u>warriors</u> of Ephraim, and their heart shall rejoice as with wine: and their children also shall see it, and be glad; and their heart shall rejoice in the Lord.
-- **Jer 20:11** καὶ κύριος μετ᾿ ἐμοῦ καθὼς **μαχητὴς** ἰσχύων διὰ τοῦτο ἐδίωξαν καὶ νοῆσαι οὐκ ἠδύναντο ᾐσχύνθησαν σφόδρα ὅτι οὐκ ἐνόησαν ἀτιμίας αὐτῶν αἳ δι᾿ αἰῶνος οὐκ ἐπιλησθήσονται
-  But the Lord was with me as a <u>mighty man</u> of war: therefore they persecuted me, but could not perceive anything against me; they were greatly confounded, for they perceived not their disgrace, which shall never be forgotten.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

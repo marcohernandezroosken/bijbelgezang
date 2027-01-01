@@ -10,9 +10,6 @@ voorkomens: LXX 5 · deutero 3 · NT 12 · Henoch 1
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: αἰτέω (vragen). αἰτία (oorzaak, aanklacht) en αἴτιος (schuldig) hebben een andere betekenis en zijn niet opgenomen.
-EN: Base word: αἰτέω (ask). αἰτία (cause, charge) and αἴτιος (guilty) have a different meaning and are not included.
-
 - [αἰτέω](aiteo.md) · werkwoord · vragen, verzoeken · LXX 74 · deutero 13 · NT 70
   EN: [αἰτέω](aiteo.md) · verb · ask, request · LXX 74 · deutero 13 · NT 70
 - [αἴτημα](aitema.md) · zelfstandig naamwoord · verzoek, wat gevraagd wordt · LXX 14 · deutero 1 · NT 3
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
 
-## A. Verzoeken, iemand vrij vragen, om toestemming of genade vragen
-EN: To request, beg someone off, ask leave or mercy
-
-Mogelijke vertalingen: verzoeken · smeken · toestemming vragen
-Possible translations: request · beg · ask leave
+## Vindplaatsen
+EN: Occurrences
 
 - **1 Koninkr 20:6** ἐὰν ἐπισκεπτόμενος ἐπισκέψηταί με ὁ πατήρ σου καὶ ἐρεῖς **παραιτούμενος** **παρῃτήσατο** ἀπ᾿ ἐμοῦ Δαυιδ δραμεῖν ἕως εἰς Βηθλεεμ τὴν πόλιν αὐτοῦ ὅτι θυσία τῶν ἡμερῶν ἐκεῖ ὅλῃ τῇ φυλῇ
   And if thy father do in anywise enquire for me, then shalt thou say, David earnestly <u>asked</u> <u>leave</u> of me to run to Bethleem his city, for there is there a yearly sacrifice for all the family.
@@ -57,29 +51,20 @@ Possible translations: request · beg · ask leave
   And he gave him the copy of the writing that was published in Susa concerning their destruction, to shew to Esther; and told him to charge her to go in and intreat the king, and to <u>beg</u> him for the people, remembering, said he, the days of thy low estate, how thou wert nursed by my hand: because Aman who holds the next place to the king has spoken against us for death. Do thou call upon the Lord, and speak to the king concerning us, to deliver us from death.
 - **Est 7:7** ὁ δὲ βασιλεὺς ἐξανέστη ἐκ τοῦ συμποσίου εἰς τὸν κῆπον ὁ δὲ Αμαν **παρῃτεῖτο** τὴν βασίλισσαν ἑώρα γὰρ ἑαυτὸν ἐν κακοῖς ὄντα
   And the king rose up from the banquet to go into the garden: and Aman began to <u>intreat</u> the queen; for he saw that he was in an evil case.
+- **2 Makk 2:31** τὸ δὲ σύντομον τῆς λέξεως μεταδιώκειν καὶ τὸ ἐξεργαστικὸν τῆς πραγματείας **παραιτεῖσθαι** τῷ τὴν μετάφρασιν ποιουμένῳ συγχωρητέον
+  but to use brevity, and <u>avoid</u> much labouring of the work, is to be granted to him that will make an abridgement.
 - **3 Makk 6:27** λύσατε ἐκλύσατε ἄδικα δεσμά εἰς τὰ ἴδια μετ᾿ εἰρήνης ἐξαποστείλατε τὰ προπεπραγμένα **παραιτησάμενοι**
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-- **Mk 15:6** Κατὰ δὲ ἑορτὴν ἀπέλυεν αὐτοῖς ἕνα δέσμιον ὃν **παρῃτοῦντο**.
-  Now at that feast he released unto them one prisoner, whomsoever they <u>desired</u>. *(KJV)*
-- **Hebr 12:19** καὶ σάλπιγγος ἤχῳ καὶ φωνῇ ῥημάτων, ἧς οἱ ἀκούσαντες **παρῃτήσαντο** μὴ προστεθῆναι αὐτοῖς λόγον·
-  And the sound of a trumpet, and the voice of words; which voice they that heard <u>intreated</u> that the word should not be spoken to them any more: *(KJV)*
-- **1 Henoch 106:7** καὶ **παραιτοῦμαι**, π[άτερ, καὶ] δέομαι, βάδισον πρὸς Ἑνὼ[χ τὸν πατέρα ἡμῶν καὶ ἐρώτησον] . . .
-  And I <u>ask</u> *you*, ⟦father, and⟧ I beg *you*: go to Eno⟦ch, our father, and ask⟧ […]”
-
-## B. Afwijzen, vermijden, zich verontschuldigen
-EN: To refuse, avoid, excuse oneself
-
-Mogelijke vertalingen: afwijzen · weigeren · zich verontschuldigen
-Possible translations: refuse · avoid · make excuse
-
-- **2 Makk 2:31** τὸ δὲ σύντομον τῆς λέξεως μεταδιώκειν καὶ τὸ ἐξεργαστικὸν τῆς πραγματείας **παραιτεῖσθαι** τῷ τὴν μετάφρασιν ποιουμένῳ συγχωρητέον
-  but to use brevity, and <u>avoid</u> much labouring of the work, is to be granted to him that will make an abridgement.
 - **4 Makk 11:2** οὐ μέλλω τύραννε πρὸς τὸν ὑπὲρ τῆς ἀρετῆς βασανισμὸν **παραιτεῖσθαι**
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **1 Henoch 106:7** καὶ **παραιτοῦμαι**, π[άτερ, καὶ] δέομαι, βάδισον πρὸς Ἑνὼ[χ τὸν πατέρα ἡμῶν καὶ ἐρώτησον] . . .
+  And I <u>ask</u> *you*, ⟦father, and⟧ I beg *you*: go to Eno⟦ch, our father, and ask⟧ […]”
+- **Mk 15:6** Κατὰ δὲ ἑορτὴν ἀπέλυεν αὐτοῖς ἕνα δέσμιον ὃν **παρῃτοῦντο**.
+  Now at that feast he released unto them one prisoner, whomsoever they <u>desired</u>. *(KJV)*
 - **Lk 14:18** καὶ ἤρξαντο ἀπὸ μιᾶς πάντες **παραιτεῖσθαι**. ὁ πρῶτος εἶπεν αὐτῷ Ἀγρὸν ἠγόρασα, καὶ ἔχω ἀνάγκην ἐξελθὼν ἰδεῖν αὐτόν· ἐρωτῶ σε, ἔχε με **παρῃτημένον**.
   And they all with one consent began to <u>make excuse</u>. The first said unto him, I have bought a piece of ground, and I must needs go and see it: I pray thee have me <u>excused</u>. *(KJV)*
 - **Lk 14:19** καὶ ἕτερος εἶπεν Ζεύγη βοῶν ἠγόρασα πέντε, καὶ πορεύομαι δοκιμάσαι αὐτά· ἐρωτῶ σε, ἔχε με **παρῃτημένον**.
@@ -94,6 +79,8 @@ Possible translations: refuse · avoid · make excuse
   But foolish and unlearned questions <u>avoid</u>, knowing that they do gender strifes. *(KJV)*
 - **Tit 3:10** αἱρετικὸν ἄνθρωπον μετὰ μίαν καὶ δευτέραν νουθεσίαν **παραιτοῦ**,
   A man that is an heretick after the first and second admonition <u>reject</u>; *(KJV)*
+- **Hebr 12:19** καὶ σάλπιγγος ἤχῳ καὶ φωνῇ ῥημάτων, ἧς οἱ ἀκούσαντες **παρῃτήσαντο** μὴ προστεθῆναι αὐτοῖς λόγον·
+  And the sound of a trumpet, and the voice of words; which voice they that heard <u>intreated</u> that the word should not be spoken to them any more: *(KJV)*
 - **Hebr 12:25** Βλέπετε μὴ **παραιτήσησθε** τὸν λαλοῦντα· εἰ γὰρ ἐκεῖνοι οὐκ ἐξέφυγον ἐπὶ γῆς **παραιτησάμενοι** τὸν χρηματίζοντα, πολὺ μᾶλλον ἡμεῖς οἱ τὸν ἀπ’ οὐρανῶν ἀποστρεφόμενοι·
   See that ye <u>refuse</u> not him that speaketh. For if they escaped not who <u>refused</u> him that spake on earth, much more shall not we escape, if we turn away from him that speaketh from heaven: *(KJV)*
 

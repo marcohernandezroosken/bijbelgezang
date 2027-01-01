@@ -8,43 +8,21 @@ psalm 17: 36
 
 # ἀντιλαμβάνω
 
-## A. Vastpakken, grijpen; zich vasthouden aan (God, wijsheid, de wet, vreemde goden)
-EN: Taking hold of, grasping; clinging to (God, wisdom, the law, foreign gods)
-
-Mogelijke vertalingen: vastpakken · grijpen · zich vastklampen aan
-Possible translations: take hold of · grasp · cling to
+## Vindplaatsen
+EN: Occurrences
 
 - **Gen 48:17** ἰδὼν δὲ Ιωσηφ ὅτι ἐπέβαλεν ὁ πατὴρ τὴν δεξιὰν αὐτοῦ ἐπὶ τὴν κεφαλὴν Εφραιμ βαρὺ αὐτῷ κατεφάνη καὶ **ἀντελάβετο** Ιωσηφ τῆς χειρὸς τοῦ πατρὸς αὐτοῦ ἀφελεῖν αὐτὴν ἀπὸ τῆς κεφαλῆς Εφραιμ ἐπὶ τὴν κεφαλὴν Μανασση
   And Joseph having seen that his father put his right hand on the head of Ephraim—it seemed grievous to him; and Joseph <u>took hold of</u> the hand of his father, to remove it from the head of Ephraim to the head of Manasse.
-- **3 Koninkr 9:9** καὶ ἐροῦσιν ἀνθ᾿ ὧν ἐγκατέλιπον κύριον θεὸν αὐτῶν ὃς ἐξήγαγεν τοὺς πατέρας αὐτῶν ἐξ Αἰγύπτου ἐξ οἴκου δουλείας καὶ **ἀντελάβοντο** θεῶν ἀλλοτρίων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν κύριος ἐπ᾿ αὐτοὺς τὴν κακίαν ταύτην
-  And men shall say, Because they forsook the Lord their God, who brought out their fathers from Egypt, out of the house of bondage, and they <u>attached themselves</u> to strange gods, and worshipped them, and served them: therefore the Lord has brought this evil upon them.
-- **2 Aanv 7:22** καὶ ἐροῦσιν διότι ἐγκατέλιπον κύριον τὸν θεὸν τῶν πατέρων αὐτῶν τὸν ἐξαγαγόντα αὐτοὺς ἐκ γῆς Αἰγύπτου καὶ **ἀντελάβοντο** θεῶν ἑτέρων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν ἐπ᾿ αὐτοὺς πᾶσαν τὴν κακίαν ταύτην
-  And men shall say, Because they forsook the Lord God of their fathers, who brought them out of the land of Egypt, and they <u>attached themselves</u> to other gods, and worshipped them, and served them: and therefore he has brought upon them all this evil.
-- **1 Makk 2:48** καὶ **ἀντελάβοντο** τοῦ νόμου ἐκ χειρὸς τῶν ἐθνῶν καὶ τῶν βασιλέων καὶ οὐκ ἔδωκαν κέρας τῷ ἁμαρτωλῷ
-  So they <u>recovered</u> the law out of the hand of the Gentiles, and out of the hand of kings, neither suffered they the sinner to triumph.
-- **Micha 6:6** ἐν τίνι καταλάβω τὸν κύριον **ἀντιλήμψομαι** θεοῦ μου ὑψίστου εἰ καταλήμψομαι αὐτὸν ἐν ὁλοκαυτώμασιν ἐν μόσχοις ἐνιαυσίοις
-  Wherewithal shall I reach the Lord, and <u>lay hold of</u> my God most high? shall I reach him by whole-burnt-offerings, by calves of a year old?
-- **Jes 41:9** οὗ **ἀντελαβόμην** ἀπ᾿ ἄκρων τῆς γῆς καὶ ἐκ τῶν σκοπιῶν αὐτῆς ἐκάλεσά σε καὶ εἶπά σοι παῖς μου εἶ ἐξελεξάμην σε καὶ οὐκ ἐγκατέλιπόν σε
-  whom I have <u>taken hold of</u> from the ends of the earth, and from the high places of it I have called thee, and said to thee, Thou art my servant; I have chosen thee, and I have not forsaken thee.
-- **Jes 51:18** καὶ οὐκ ἦν ὁ παρακαλῶν σε ἀπὸ πάντων τῶν τέκνων σου ὧν ἔτεκες καὶ οὐκ ἦν ὁ **ἀντιλαμβανόμενος** τῆς χειρός σου οὐδὲ ἀπὸ πάντων τῶν υἱῶν σου ὧν ὕψωσας
-  and there was none to comfort thee of all the children whom thou borest; and there was none to <u>take hold of</u> thine hand, not even of all the children whom thou hast reared.
-- **Jes 64:6** καὶ οὐκ ἔστιν ὁ ἐπικαλούμενος τὸ ὄνομά σου καὶ ὁ μνησθεὶς **ἀντιλαβέσθαι** σου ὅτι ἀπέστρεψας τὸ πρόσωπόν σου ἀφ᾿ ἡμῶν καὶ παρέδωκας ἡμᾶς διὰ τὰς ἁμαρτίας ἡμῶν
-  And there is none that calls upon thy name, or that remembers to <u>take hold on</u> thee: for thou hast turned thy face away from us, and hast delivered us up because of our sins.
-- **Bar 3:21** οὐδὲ συνῆκαν τρίβους αὐτῆς οὐδὲ **ἀντελάβοντο** αὐτῆς οἱ υἱοὶ αὐτῶν ἀπὸ τῆς ὁδοῦ αὐτῶν πόρρω ἐγενήθησαν
-  nor understood the paths thereof, nor <u>laid hold of</u> it: their children were far off from that way.
-
-## B. Helpen, bijstaan, ondersteunen (vooral God die helpt; ook mensen onder elkaar)
-EN: Helping, supporting (above all God who helps; also people helping each other)
-
-Mogelijke vertalingen: helpen · bijstaan · ondersteunen
-Possible translations: help · support · uphold
-
 - **Lev 25:35** ἐὰν δὲ πένηται ὁ ἀδελφός σου καὶ ἀδυνατήσῃ ταῖς χερσὶν παρὰ σοί **ἀντιλήμψῃ** αὐτοῦ ὡς προσηλύτου καὶ παροίκου καὶ ζήσεται ὁ ἀδελφός σου μετὰ σοῦ
   And if thy brother who is with thee become poor, and he fail in resources with thee, thou shalt <u>help</u> him as a stranger and a sojourner, and thy brother shall live with thee.
+- **3 Koninkr 9:9** καὶ ἐροῦσιν ἀνθ᾿ ὧν ἐγκατέλιπον κύριον θεὸν αὐτῶν ὃς ἐξήγαγεν τοὺς πατέρας αὐτῶν ἐξ Αἰγύπτου ἐξ οἴκου δουλείας καὶ **ἀντελάβοντο** θεῶν ἀλλοτρίων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν κύριος ἐπ᾿ αὐτοὺς τὴν κακίαν ταύτην
+  And men shall say, Because they forsook the Lord their God, who brought out their fathers from Egypt, out of the house of bondage, and they <u>attached themselves</u> to strange gods, and worshipped them, and served them: therefore the Lord has brought this evil upon them.
 - **3 Koninkr 9:11** Χιραμ βασιλεὺς Τύρου **ἀντελάβετο** τοῦ Σαλωμων ἐν ξύλοις κεδρίνοις καὶ ἐν ξύλοις πευκίνοις καὶ ἐν χρυσίῳ καὶ ἐν παντὶ θελήματι αὐτοῦ τότε ἔδωκεν ὁ βασιλεὺς τῷ Χιραμ εἴκοσι πόλεις ἐν τῇ γῇ τῇ Γαλιλαίᾳ
   Chiram king of Tyre <u>helped</u> Solomon with cedar wood, and fir wood, and with gold, and all that he wished for: then the king gave Chiram twenty cities in the land of Galilee.
 - **1 Aanv 22:17** καὶ ἐνετείλατο Δαυιδ τοῖς πᾶσιν ἄρχουσιν Ισραηλ **ἀντιλαβέσθαι** τῷ Σαλωμων υἱῷ αὐτοῦ
   And David charged all the chief men of Israel to <u>help</u> Solomon his son, saying,
+- **2 Aanv 7:22** καὶ ἐροῦσιν διότι ἐγκατέλιπον κύριον τὸν θεὸν τῶν πατέρων αὐτῶν τὸν ἐξαγαγόντα αὐτοὺς ἐκ γῆς Αἰγύπτου καὶ **ἀντελάβοντο** θεῶν ἑτέρων καὶ προσεκύνησαν αὐτοῖς καὶ ἐδούλευσαν αὐτοῖς διὰ τοῦτο ἐπήγαγεν ἐπ᾿ αὐτοὺς πᾶσαν τὴν κακίαν ταύτην
+  And men shall say, Because they forsook the Lord God of their fathers, who brought them out of the land of Egypt, and they <u>attached themselves</u> to other gods, and worshipped them, and served them: and therefore he has brought upon them all this evil.
 - **2 Aanv 28:15** καὶ ἀνέστησαν ἄνδρες οἳ ἐπεκλήθησαν ἐν ὀνόματι καὶ **ἀντελάβοντο** τῆς αἰχμαλωσίας καὶ πάντας τοὺς γυμνοὺς περιέβαλον ἀπὸ τῶν σκύλων καὶ ἐνέδυσαν αὐτοὺς καὶ ὑπέδησαν αὐτοὺς καὶ ἔδωκαν φαγεῖν καὶ ἀλείψασθαι καὶ **ἀντελάβοντο** ἐν ὑποζυγίοις παντὸς ἀσθενοῦντος καὶ κατέστησαν αὐτοὺς εἰς Ιεριχω πόλιν φοινίκων πρὸς τοὺς ἀδελφοὺς αὐτῶν καὶ ἐπέστρεψαν εἰς Σαμάρειαν
   And the men who were called by name rose up, and <u>took hold of</u> the prisoners, and clothed all the naked from the spoils, and gave them garments and shoes, and gave them food to eat, and oil to anoint themselves with, and they <u>helped</u> also every one that was weak with asses, and placed them in Jericho, the city of palm-trees, with their brethren; and they returned to Samaria.
 - **2 Aanv 28:23** ἐκζητήσω τοὺς θεοὺς Δαμασκοῦ τοὺς τύπτοντάς με καὶ εἶπεν ὅτι θεοὶ βασιλέως Συρίας αὐτοὶ κατισχύσουσιν αὐτούς αὐτοῖς τοίνυν θύσω καὶ **ἀντιλήμψονταί** μου καὶ αὐτοὶ ἐγένοντο αὐτῷ εἰς σκῶλον καὶ παντὶ Ισραηλ
@@ -53,6 +31,8 @@ Possible translations: help · support · uphold
   But the priests were few, and could not flay the whole-burnt-offering, so their brethren the Levites <u>helped</u> them, until the work was finished, and until the priests had purified themselves: for the Levites more zealously purified themselves than the priests.
 - **Judit 13:5** ὅτι νῦν καιρὸς **ἀντιλαβέσθαι** τῆς κληρονομίας σου καὶ ποιῆσαι τὸ ἐπιτήδευμά μου εἰς θραῦσμα ἐχθρῶν οἳ ἐπανέστησαν ἡμῖν
   For now is the time to <u>help</u> thine inheritance, and to execute my enterprise to the destruction of the enemies which are risen against us.
+- **1 Makk 2:48** καὶ **ἀντελάβοντο** τοῦ νόμου ἐκ χειρὸς τῶν ἐθνῶν καὶ τῶν βασιλέων καὶ οὐκ ἔδωκαν κέρας τῷ ἁμαρτωλῷ
+  So they <u>recovered</u> the law out of the hand of the Gentiles, and out of the hand of kings, neither suffered they the sinner to triumph.
 - **2 Makk 14:15** ἀκούσαντες δὲ τὴν τοῦ Νικάνορος ἔφοδον καὶ τὴν ἐπίθεσιν τῶν ἐθνῶν καταπασάμενοι γῆν ἐλιτάνευον τὸν ἄχρι αἰῶνος συστήσαντα τὸν αὑτοῦ λαόν ἀεὶ δὲ μετ᾿ ἐπιφανείας **ἀντιλαμβανόμενον** τῆς ἑαυτοῦ μερίδος
   Now when the Jews heard of Nicanor's coming, and that the heathen were up against them, they cast earth upon their heads, and made supplication to him that had established his people for ever, and who always <u>helpeth</u> his portion with manifestation of his presence.
 - **Ps 3:6** ἐγὼ ἐκοιμήθην καὶ ὕπνωσα ἐξηγέρθην ὅτι κύριος **ἀντιλήμψεταί** μου
@@ -109,20 +89,30 @@ Possible translations: help · support · uphold
   —
   NB: Niet in Brenton.
   Note: Not in Brenton.
+- **Micha 6:6** ἐν τίνι καταλάβω τὸν κύριον **ἀντιλήμψομαι** θεοῦ μου ὑψίστου εἰ καταλήμψομαι αὐτὸν ἐν ὁλοκαυτώμασιν ἐν μόσχοις ἐνιαυσίοις
+  Wherewithal shall I reach the Lord, and <u>lay hold of</u> my God most high? shall I reach him by whole-burnt-offerings, by calves of a year old?
 - **Jes 9:6** μεγάλη ἡ ἀρχὴ αὐτοῦ καὶ τῆς εἰρήνης αὐτοῦ οὐκ ἔστιν ὅριον ἐπὶ τὸν θρόνον Δαυιδ καὶ τὴν βασιλείαν αὐτοῦ κατορθῶσαι αὐτὴν καὶ **ἀντιλαβέσθαι** αὐτῆς ἐν δικαιοσύνῃ καὶ ἐν κρίματι ἀπὸ τοῦ νῦν καὶ εἰς τὸν αἰῶνα χρόνον ὁ ζῆλος κυρίου σαβαωθ ποιήσει ταῦτα
   His government shall be great, and of his peace there is no end: it shall be upon the throne of David, and upon his kingdom, to establish it, and to <u>support</u> it with judgment and with righteousness, from henceforth and for ever. The zeal of the Lord of hosts shall perform this.
 - **Jes 26:3** **ἀντιλαμβανόμενος** ἀληθείας καὶ φυλάσσων εἰρήνην ὅτι ἐπὶ σοὶ
   <u>supporting</u> truth, and keeping peace: for on thee, O Lord,
+- **Jes 41:9** οὗ **ἀντελαβόμην** ἀπ᾿ ἄκρων τῆς γῆς καὶ ἐκ τῶν σκοπιῶν αὐτῆς ἐκάλεσά σε καὶ εἶπά σοι παῖς μου εἶ ἐξελεξάμην σε καὶ οὐκ ἐγκατέλιπόν σε
+  whom I have <u>taken hold of</u> from the ends of the earth, and from the high places of it I have called thee, and said to thee, Thou art my servant; I have chosen thee, and I have not forsaken thee.
 - **Jes 42:1** Ιακωβ ὁ παῖς μου **ἀντιλήμψομαι** αὐτοῦ Ισραηλ ὁ ἐκλεκτός μου προσεδέξατο αὐτὸν ἡ ψυχή μου ἔδωκα τὸ πνεῦμά μου ἐπ᾿ αὐτόν κρίσιν τοῖς ἔθνεσιν ἐξοίσει
   Jacob is my servant, I will <u>help</u> him: Israel is my chosen, my soul has accepted him; I have put my Spirit upon him; he shall bring forth judgment to the Gentiles.
 - **Jes 49:26** καὶ φάγονται οἱ θλίψαντές σε τὰς σάρκας αὐτῶν καὶ πίονται ὡς οἶνον νέον τὸ αἷμα αὐτῶν καὶ μεθυσθήσονται καὶ αἰσθανθήσεται πᾶσα σὰρξ ὅτι ἐγὼ κύριος ὁ ῥυσάμενός σε καὶ **ἀντιλαμβανόμενος** ἰσχύος Ιακωβ
   And they that afflicted thee shall eat their own flesh; and they shall drink their own blood as new wine, and shall be drunken: and all flesh shall perceive that I am the Lord that delivers thee, and that <u>upholds</u> the strength of Jacob.
+- **Jes 51:18** καὶ οὐκ ἦν ὁ παρακαλῶν σε ἀπὸ πάντων τῶν τέκνων σου ὧν ἔτεκες καὶ οὐκ ἦν ὁ **ἀντιλαμβανόμενος** τῆς χειρός σου οὐδὲ ἀπὸ πάντων τῶν υἱῶν σου ὧν ὕψωσας
+  and there was none to comfort thee of all the children whom thou borest; and there was none to <u>take hold of</u> thine hand, not even of all the children whom thou hast reared.
 - **Jes 59:16** καὶ εἶδεν καὶ οὐκ ἦν ἀνήρ καὶ κατενόησεν καὶ οὐκ ἦν ὁ **ἀντιλημψόμενος** καὶ ἠμύνατο αὐτοὺς τῷ βραχίονι αὐτοῦ καὶ τῇ ἐλεημοσύνῃ ἐστηρίσατο
   And he looked, and there was no man, and he observed, and there was none to <u>help</u>: so he defended them with his arm, and stablished them with his mercy.
 - **Jes 63:5** καὶ ἐπέβλεψα καὶ οὐδεὶς βοηθός καὶ προσενόησα καὶ οὐθεὶς **ἀντελαμβάνετο** καὶ ἐρρύσατο αὐτοὺς ὁ βραχίων μου καὶ ὁ θυμός μου ἐπέστη
   And I looked, and there was no helper; and I observed, and none <u>upheld</u>: therefore my arm delivered them, and mine anger drew nigh.
+- **Jes 64:6** καὶ οὐκ ἔστιν ὁ ἐπικαλούμενος τὸ ὄνομά σου καὶ ὁ μνησθεὶς **ἀντιλαβέσθαι** σου ὅτι ἀπέστρεψας τὸ πρόσωπόν σου ἀφ᾿ ἡμῶν καὶ παρέδωκας ἡμᾶς διὰ τὰς ἁμαρτίας ἡμῶν
+  And there is none that calls upon thy name, or that remembers to <u>take hold on</u> thee: for thou hast turned thy face away from us, and hast delivered us up because of our sins.
 - **Jer 23:14** καὶ ἐν τοῖς προφήταις Ιερουσαλημ ἑώρακα φρικτά μοιχωμένους καὶ πορευομένους ἐν ψεύδεσι καὶ **ἀντιλαμβανομένους** χειρῶν πονηρῶν τοῦ μὴ ἀποστραφῆναι ἕκαστον ἀπὸ τῆς ὁδοῦ αὐτοῦ τῆς πονηρᾶς ἐγενήθησάν μοι πάντες ὡς Σοδομα καὶ οἱ κατοικοῦντες αὐτὴν ὥσπερ Γομορρα
   Also in the prophets of Jerusalem I have seen horrible things: as they committed adultery, and walked in lies, and <u>strengthened</u> the hands of many, that they should not return each from his evil way: they are all become to me as Sodoma, and the inhabitants thereof as Gomorrha.
+- **Bar 3:21** οὐδὲ συνῆκαν τρίβους αὐτῆς οὐδὲ **ἀντελάβοντο** αὐτῆς οἱ υἱοὶ αὐτῶν ἀπὸ τῆς ὁδοῦ αὐτῶν πόρρω ἐγενήθησαν
+  nor understood the paths thereof, nor <u>laid hold of</u> it: their children were far off from that way.
 - **Ezech 12:14** καὶ πάντας τοὺς κύκλῳ αὐτοῦ τοὺς βοηθοὺς αὐτοῦ καὶ πάντας τοὺς **ἀντιλαμβανομένους** αὐτοῦ διασπερῶ εἰς πάντα ἄνεμον καὶ ῥομφαίαν ἐκκενώσω ὀπίσω αὐτῶν
   And I will scatter to every wind all his assistants round about him, and all that <u>help</u> him; and I will draw out a sword after them.
 - **Ezech 16:49** πλὴν τοῦτο τὸ ἀνόμημα Σοδομων τῆς ἀδελφῆς σου ὑπερηφανία ἐν πλησμονῇ ἄρτων καὶ ἐν εὐθηνίᾳ οἴνου ἐσπατάλων αὐτὴ καὶ αἱ θυγατέρες αὐτῆς τοῦτο ὑπῆρχεν αὐτῇ καὶ ταῖς θυγατράσιν αὐτῆς καὶ χεῖρα πτωχοῦ καὶ πένητος οὐκ **ἀντελαμβάνοντο**
@@ -133,10 +123,6 @@ Possible translations: help · support · uphold
   in that day I <u>helped</u> them with my hand, to bring them out of the land of Egypt into the land which I prepared for them, a land flowing with milk and honey, it is abundant beyond every land.
 - **Dan 6:28** **ἀντιλαμβάνεται** καὶ ῥύεται καὶ ποιεῖ σημεῖα καὶ τέρατα ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς ὅστις ἐξείλατο τὸν Δανιηλ ἐκ χειρὸς τῶν λεόντων
   He <u>helps</u> and delivers, and works signs and wonders in the heaven and on the earth, who has rescued Daniel from the power of the lions.
-- **Lk 1:54** **ἀντελάβετο** Ἰσραὴλ παιδὸς αὐτοῦ, μνησθῆναι ἐλέους,
-  He hath <u>holpen</u> his servant Israel, in remembrance of his mercy; *(KJV)*
-- **Hand 20:35** πάντα ὑπέδειξα ὑμῖν, ὅτι οὕτως κοπιῶντας δεῖ **ἀντιλαμβάνεσθαι** τῶν ἀσθενούντων, μνημονεύειν τε τῶν λόγων τοῦ Κυρίου Ἰησοῦ, ὅτι αὐτὸς εἶπεν Μακάριόν ἐστιν μᾶλλον διδόναι ἢ λαμβάνειν.
-  I have shewed you all things, how that so labouring ye ought to <u>support</u> the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive. *(KJV)*
 - **1 Henoch 1:8** καὶ μετὰ τῶν δικαίων τὴν εἰρήνην ποιήσει, καὶ ἐπὶ τοὺς ἐκλεκτοὺς ἔσται συντήρησις καὶ εἰρήνη, καὶ ἐπʼ αὐτοὺς γενήσεται ἔλεος, καὶ ἔσονται πάντες τοῦ θεοῦ, καὶ τὴν εὐδοκίαν δώσει αὐτοῖς καὶ πάντας εὐλογήσει καὶ πάντων **ἀντιλήμψεται** καὶ βοηθήσει ἡμῖν, καὶ φανήσεται αὐτοῖς φῶς καὶ ποιήσει ἐπʼ αὐτοὺς εἰρήνην.
   —
   NB: Geen Engelse vertaling van de Griekse tekst beschikbaar (Charles vertaalde uit het Ethiopisch).
@@ -145,13 +131,10 @@ Possible translations: help · support · uphold
   Woe to you all, hard of heart, who keep awake to devise evil. Fear surrounds you all, and there is no one who <u>stands by</u> you all.
 - **1 Henoch 103:15** καὶ οὐκ **ἀντελαμβάνοντο** ἡμῶν, οὐχ εὑρόντες κατὰ τῶν βιαζομένων καὶ κατεσθόντων ἡμᾶς, ἀλλὰ στερεοῦσιν αὐτοὺς ἐφ᾽ ἡμᾶς· ἀπέκτειναν ἡμᾶς καὶ εἰς ὀλίγους ἤγαγον. καὶ οὐχ ὑποδεικνύουσιν περὶ τῶν πεφονευμένων ἡμῶν, καὶ οὐκ ἀναμιμνήσκουσιν περὶ τῶν ἁμαρτωλῶν αὐτῶν τὰς ἁμαρτίας αὐτῶν.
   And they did not <u>stand by</u> us, because they found nothing against those who treated us violently and devoured us. Instead, they strengthen them against us. They killed us and reduced us to a few. And they bring forward nothing about those of us who were murdered, and they do not call those sinners’ sins to remembrance.
-
-## C. Deel hebben aan, genieten van
-EN: Partaking of, benefiting from
-
-Mogelijke vertalingen: deel hebben aan · genieten van · ontvangen
-Possible translations: partake of · benefit from · receive
-
+- **Lk 1:54** **ἀντελάβετο** Ἰσραὴλ παιδὸς αὐτοῦ, μνησθῆναι ἐλέους,
+  He hath <u>holpen</u> his servant Israel, in remembrance of his mercy; *(KJV)*
+- **Hand 20:35** πάντα ὑπέδειξα ὑμῖν, ὅτι οὕτως κοπιῶντας δεῖ **ἀντιλαμβάνεσθαι** τῶν ἀσθενούντων, μνημονεύειν τε τῶν λόγων τοῦ Κυρίου Ἰησοῦ, ὅτι αὐτὸς εἶπεν Μακάριόν ἐστιν μᾶλλον διδόναι ἢ λαμβάνειν.
+  I have shewed you all things, how that so labouring ye ought to <u>support</u> the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive. *(KJV)*
 - **1 Tim 6:2** οἱ δὲ πιστοὺς ἔχοντες δεσπότας μὴ καταφρονείτωσαν, ὅτι ἀδελφοί εἰσιν, ἀλλὰ μᾶλλον δουλευέτωσαν, ὅτι πιστοί εἰσιν καὶ ἀγαπητοὶ οἱ τῆς εὐεργεσίας **ἀντιλαμβανόμενοι**. Ταῦτα δίδασκε καὶ παρακάλει.
   And they that have believing masters, let them not despise them, because they are brethren; but rather do them service, because they are faithful and beloved, <u>partakers</u> of the benefit. These things teach and exhort. *(KJV)*
 

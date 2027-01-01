@@ -10,9 +10,6 @@ voorkomens: LXX 2 · deutero 10
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: μάχομαι (vechten). Of μάχαιρα (zwaard, mes) hierbij hoort, is onzeker; dat woord is daarom niet opgenomen.
-EN: Base word: μάχομαι (fight). Whether μάχαιρα (sword, knife) belongs here is uncertain, so it is not included.
-
 - [μάχη](mache.md) · zelfstandig naamwoord · gevecht, twist · LXX 17 · deutero 15 · NT 4
   EN: [μάχη](mache.md) · noun · fight, strife · LXX 17 · deutero 15 · NT 4
 - [μάχομαι](machomai.md) · werkwoord · vechten, twisten · LXX 20 · deutero 2 · NT 4
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μάχη, μάχομαι.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: μάχη, μάχομαι.
 
-## A. Meestrijden, een bondgenoot bijstaan
-EN: To fight alongside, support an ally
-
-Mogelijke vertalingen: meestrijden · bijstaan · helpen
-Possible translations: fight alongside · support · help
+## Vindplaatsen
+EN: Occurrences
 
 - **Joz 1:14** αἱ γυναῖκες ὑμῶν καὶ τὰ παιδία ὑμῶν καὶ τὰ κτήνη ὑμῶν κατοικείτωσαν ἐν τῇ γῇ ᾗ ἔδωκεν ὑμῖν ὑμεῖς δὲ διαβήσεσθε εὔζωνοι πρότεροι τῶν ἀδελφῶν ὑμῶν πᾶς ὁ ἰσχύων καὶ **συμμαχήσετε** αὐτοῖς
   Let your wives and your children and your cattle dwell in the land, which he has given you; and ye shall go over well armed before your brethren, every one of you who is strong; and ye shall <u>fight on their side</u>;
@@ -89,26 +83,12 @@ Possible translations: fight alongside · support · help
   We thought it good therefore to write unto the kings and countries, that they should do them no harm, nor fight against them, their cities, or countries, nor yet <u>aid</u> their enemies against them.
 - **1 Makk 15:26** καὶ ἀπέστειλεν αὐτῷ Σιμων δισχιλίους ἄνδρας ἐκλεκτοὺς **συμμαχῆσαι** αὐτῷ καὶ ἀργύριον καὶ χρυσίον καὶ σκεύη ἱκανά
   At that time Simon sent him two thousand chosen men to <u>aid</u> him; silver also, and gold, and much armour.
-
-## B. God strijdt mee
-EN: God fights alongside
-
-Mogelijke vertalingen: meestrijden · bijstaan · helpen
-Possible translations: fight alongside · support · help
-
 - **2 Makk 11:13** οὐκ ἄνους δὲ ὑπάρχων πρὸς ἑαυτὸν ἀντιβάλλων τὸ γεγονὸς περὶ αὐτὸν ἐλάττωμα καὶ συννοήσας ἀνικήτους εἶναι τοὺς Εβραίους τοῦ δυναμένου θεοῦ **συμμαχοῦντος** αὐτοῖς
   Who, as he was a man of understanding, casting with himself what loss he had had, and considering that the Hebrews could not be overcome, because the Almighty God <u>helped</u> them, he sent unto them,
 - **3 Makk 7:6** ἡμεῖς δὲ ἐπὶ τούτοις σκληρότερον διαπειλησάμενοι καθ᾿ ἣν ἔχομεν πρὸς ἅπαντας ἀνθρώπους ἐπιείκειαν μόγις τὸ ζῆν αὐτοῖς χαρισάμενοι καὶ τὸν ἐπουράνιον θεὸν ἐγνωκότες ἀσφαλῶς ὑπερησπικότα τῶν Ιουδαίων ὡς πατέρα ὑπὲρ υἱῶν διὰ παντὸς **συμμαχοῦντα**
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-
-## C. Overdrachtelijk: de rede helpt in de strijd tegen de hartstochten
-EN: Figurative: reason helps in the fight against the passions
-
-Mogelijke vertalingen: bijstaan · meestrijden · helpen
-Possible translations: support · fight alongside · help
-
 - **4 Makk 3:4** κακοήθειάν τις ἡμῶν οὐ δύναται ἐκκόψαι ἀλλὰ τὸ μὴ καμφθῆναι τῇ κακοηθείᾳ δύναιτ᾿ ἂν ὁ λογισμὸς **συμμαχῆσαι**
   —
   NB: Niet in Brentons Engelse vertaling.

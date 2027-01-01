@@ -10,9 +10,6 @@ voorkomens: LXX 8 · deutero 2 · Brenton 2
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: στρατός (leger). στρατεύομαι is dus letterlijk “als leger of soldaat optrekken”. Het is niet verwant aan πόλεμος (oorlog); het naamwoord bij dit werkwoord is στρατεία (veldtocht, krijgsdienst).
-EN: Base word: στρατός (army). So στρατεύομαι is literally “to march out as an army or soldier”. It is not related to πόλεμος (war); the noun that goes with this verb is στρατεία (campaign, military service).
-
 - [στρατεύω](strateuo.md) · werkwoord · te velde trekken, als soldaat dienen · LXX 3 · deutero 4 · NT 7 · alleen Brenton 1
   EN: [στρατεύω](strateuo.md) · verb · go on campaign, serve as a soldier · LXX 3 · deutero 4 · NT 7 · Brenton only 1
 - [στρατεία](strateia.md) · zelfstandig naamwoord · veldtocht, krijgsdienst · deutero 1 · NT 2 · alleen Brenton 1
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: στρατεύω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: στρατεύω.
 
-## A. Het kamp opslaan (op reis)
-EN: To pitch camp (on a journey)
-
-Mogelijke vertalingen: zich legeren · het kamp opslaan · kamperen
-Possible translations: encamp · pitch camp · camp
+## Vindplaatsen
+EN: Occurrences
 
 - **Gen 12:9** καὶ ἀπῆρεν Αβραμ καὶ πορευθεὶς **ἐστρατοπέδευσεν** ἐν τῇ ἐρήμῳ
   And Abram departed and went and <u>encamped</u> in the wilderness.
@@ -77,21 +71,12 @@ Possible translations: encamp · pitch camp · camp
   And the children of Israel departed from Socchoth, and <u>encamped</u> in Othom by the wilderness.
 - **Ex 14:2** λάλησον τοῖς υἱοῖς Ισραηλ καὶ ἀποστρέψαντες **στρατοπεδευσάτωσαν** ἀπέναντι τῆς ἐπαύλεως ἀνὰ μέσον Μαγδώλου καὶ ἀνὰ μέσον τῆς θαλάσσης ἐξ ἐναντίας Βεελσεπφων ἐνώπιον αὐτῶν **στρατοπεδεύσεις** ἐπὶ τῆς θαλάσσης
   Speak to the children of Israel, and let them turn and <u>encamp</u> before the village, between Magdol and the sea, opposite Beel-sepphon: before them shalt thou <u>encamp</u> by the sea.
+- **Ex 14:10** καὶ Φαραω προσῆγεν καὶ ἀναβλέψαντες οἱ υἱοὶ Ισραηλ τοῖς ὀφθαλμοῖς ὁρῶσιν καὶ οἱ Αἰγύπτιοι **ἐστρατοπέδευσαν** ὀπίσω αὐτῶν καὶ ἐφοβήθησαν σφόδρα ἀνεβόησαν δὲ οἱ υἱοὶ Ισραηλ πρὸς κύριον
+  And Pharao approached, and the children of Israel having looked up, beheld, and the Egyptians <u>encamped</u> behind them: and they were very greatly terrified, and the children of Israel cried to the Lord;
 - **Num 24:2** καὶ ἐξάρας Βαλααμ τοὺς ὀφθαλμοὺς αὐτοῦ καθορᾷ τὸν Ισραηλ **ἐστρατοπεδευκότα** κατὰ φυλάς καὶ ἐγένετο πνεῦμα θεοῦ ἐν αὐτῷ
   And Balaam lifted up his eyes, and sees Israel <u>encamped</u> by their tribes; and the Spirit of God came upon him.
 - **Deut 1:40** καὶ ὑμεῖς ἐπιστραφέντες **ἐστρατοπεδεύσατε** εἰς τὴν ἔρημον ὁδὸν τὴν ἐπὶ τῆς ἐρυθρᾶς θαλάσσης
   And ye turned and <u>marched</u> into the wilderness, in the way by the Red Sea.
-- **Gez 4:15** ἐν ᾧ ἂν τόπῳ **στρατοπεδεύσωσιν** μὴ ἐπέλθῃς ἐκεῖ ἔκκλινον δὲ ἀπ᾿ αὐτῶν καὶ παράλλαξον
-  In whatever place they shall <u>pitch their camp</u>, go not thither; but turn from them, and pass away.
-
-## B. Met een leger gelegerd zijn of optrekken
-EN: To be encamped or march with an army
-
-Mogelijke vertalingen: zich legeren · gelegerd zijn · te velde zijn
-Possible translations: encamp · be encamped · be in the field
-
-- **Ex 14:10** καὶ Φαραω προσῆγεν καὶ ἀναβλέψαντες οἱ υἱοὶ Ισραηλ τοῖς ὀφθαλμοῖς ὁρῶσιν καὶ οἱ Αἰγύπτιοι **ἐστρατοπέδευσαν** ὀπίσω αὐτῶν καὶ ἐφοβήθησαν σφόδρα ἀνεβόησαν δὲ οἱ υἱοὶ Ισραηλ πρὸς κύριον
-  And Pharao approached, and the children of Israel having looked up, beheld, and the Egyptians <u>encamped</u> behind them: and they were very greatly terrified, and the children of Israel cried to the Lord;
 - **2 Makk 9:23** θεωρῶν δὲ ὅτι καὶ ὁ πατήρ καθ᾿ οὓς καιροὺς εἰς τοὺς ἄνω τόπους **ἐστρατοπέδευσεν** ἀνέδειξεν τὸν διαδεξάμενον
   But considering that even my father, at what time he <u>led an army</u> into the high countries, appointed a successor,
 - **2 Makk 15:17** Παρακληθέντες δὲ τοῖς Ἰούδα λόγοις πάνυ καλοῖς καὶ δυναμένοις ἐπʼ ἀρετὴν παρορμῆσαι, καὶ ψυχὰς νέων ἐπανορθῶσαι, διέγνωσαν μὴ **στρατοπεδεύεσθαι**, γενναίως δὲ ἐμφέρεσθαι, καὶ μετὰ πάσης εὐανδρίας ἐμπλακέντες κρῖναι τὰ πράγματα, διὰ τὸ καὶ τὴν πόλιν, καὶ τὰ ἅγια, καὶ τὸ ἱερὸν κινδυνεύειν.
@@ -106,6 +91,8 @@ Possible translations: encamp · be encamped · be in the field
   —
   NB: Alleen in de Griekse tekst van Brenton; Rahlfs (18:5) ἐστράτευσεν. Niet in Brentons Engelse vertaling.
   Note: Only in Brenton's Greek text; Rahlfs (18:5) ἐστράτευσεν. Not in Brenton's English translation.
+- **Gez 4:15** ἐν ᾧ ἂν τόπῳ **στρατοπεδεύσωσιν** μὴ ἐπέλθῃς ἐκεῖ ἔκκλινον δὲ ἀπ᾿ αὐτῶν καὶ παράλλαξον
+  In whatever place they shall <u>pitch their camp</u>, go not thither; but turn from them, and pass away.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

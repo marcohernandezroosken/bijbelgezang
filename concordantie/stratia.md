@@ -10,9 +10,6 @@ voorkomens: LXX 28 · deutero 13 · NT 2
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: στρατός (leger). στρατεύομαι is dus letterlijk “als leger of soldaat optrekken”. Het is niet verwant aan πόλεμος (oorlog); het naamwoord bij dit werkwoord is στρατεία (veldtocht, krijgsdienst).
-EN: Base word: στρατός (army). So στρατεύομαι is literally “to march out as an army or soldier”. It is not related to πόλεμος (war); the noun that goes with this verb is στρατεία (campaign, military service).
-
 - [στρατεύω](strateuo.md) · werkwoord · te velde trekken, als soldaat dienen · LXX 3 · deutero 4 · NT 7 · alleen Brenton 1
   EN: [στρατεύω](strateuo.md) · verb · go on campaign, serve as a soldier · LXX 3 · deutero 4 · NT 7 · Brenton only 1
 - [στρατεία](strateia.md) · zelfstandig naamwoord · veldtocht, krijgsdienst · deutero 1 · NT 2 · alleen Brenton 1
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: στρατεύω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: στρατεύω.
 
-## A. Leger
-EN: Army
-
-Mogelijke vertalingen: leger · legermacht · troepen
-Possible translations: army · force · troops
+## Vindplaatsen
+EN: Occurrences
 
 - **Ex 14:4** ἐγὼ δὲ σκληρυνῶ τὴν καρδίαν Φαραω καὶ καταδιώξεται ὀπίσω αὐτῶν καὶ ἐνδοξασθήσομαι ἐν Φαραω καὶ ἐν πάσῃ τῇ **στρατιᾷ** αὐτοῦ καὶ γνώσονται πάντες οἱ Αἰγύπτιοι ὅτι ἐγώ εἰμι κύριος καὶ ἐποίησαν οὕτως
   And I will harden the heart of Pharao, and he shall pursue after them; and I will be glorified in Pharao, and in all his <u>host</u>, and all the Egyptians shall know that I am the Lord. And they did so.
@@ -95,6 +89,10 @@ Possible translations: army · force · troops
   And Ader heard in Egypt that David slept with his fathers, and that Joab the captain of the <u>host</u> was dead; and Ader said to Pharao, Let me go, and I will return to my country.
 - **3 Koninkr 16:16** καὶ ἤκουσεν ὁ λαὸς ἐν τῇ παρεμβολῇ λεγόντων συνεστράφη Ζαμβρι καὶ ἔπαισεν τὸν βασιλέα καὶ ἐβασίλευσαν ἐν Ισραηλ τὸν Αμβρι τὸν ἡγούμενον τῆς **στρατιᾶς** ἐπὶ Ισραηλ ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐν τῇ παρεμβολῇ
   And the people heard in the <u>army</u>, saying, Zambri has conspired and smitten the king: and the people of Israel made Ambri the captain of the host king in that day in the camp over Israel.
+- **3 Koninkr 21:39** καὶ ἐγένετο ὡς ὁ βασιλεὺς παρεπορεύετο καὶ οὗτος ἐβόα πρὸς τὸν βασιλέα καὶ εἶπεν ὁ δοῦλός σου ἐξῆλθεν ἐπὶ τὴν **στρατιὰν** τοῦ πολέμου καὶ ἰδοὺ ἀνὴρ εἰσήγαγεν πρός με ἄνδρα καὶ εἶπεν πρός με φύλαξον τοῦτον τὸν ἄνδρα ἐὰν δὲ ἐκπηδῶν ἐκπηδήσῃ καὶ ἔσται ἡ ψυχή σου ἀντὶ τῆς ψυχῆς αὐτοῦ ἢ τάλαντον ἀργυρίου στήσεις
+  And it came to pass as the king passed by, that he cried aloud to the king, and said, Thy servant went out to <u>war</u>, and, behold, a man brought another man to me, and said to me, Keep this man; and if he should by any means escape, then thy life shall go for his life, or thou shalt pay a talent of silver.
+- **3 Koninkr 22:19** καὶ εἶπεν Μιχαιας οὐχ οὕτως οὐκ ἐγώ ἄκουε ῥῆμα κυρίου οὐχ οὕτως εἶδον τὸν κύριον θεὸν Ισραηλ καθήμενον ἐπὶ θρόνου αὐτοῦ καὶ πᾶσα ἡ **στρατιὰ** τοῦ οὐρανοῦ εἱστήκει περὶ αὐτὸν ἐκ δεξιῶν αὐτοῦ καὶ ἐξ εὐωνύμων αὐτοῦ
+  And Michaias said, Not so, it is not I: hear the word of the Lord; it is not so. I saw the God of Israel sitting on his throne, and all the <u>host</u> of heaven stood about him on his right hand and on his left.
 - **1 Aanv 12:15** οὗτοι ἐκ τῶν υἱῶν Γαδ ἄρχοντες τῆς **στρατιᾶς** εἷς τοῖς ἑκατὸν μικρὸς καὶ μέγας τοῖς χιλίοις
   These were chiefs of the <u>army</u> of the sons of Gad, the least one commander of a hundred, and the greatest one of a thousand.
 - **1 Aanv 12:22** καὶ αὐτοὶ συνεμάχησαν τῷ Δαυιδ ἐπὶ τὸν γεδδουρ ὅτι δυνατοὶ ἰσχύος πάντες καὶ ἦσαν ἡγούμενοι ἐν τῇ **στρατιᾷ** ἐν τῇ δυνάμει
@@ -113,6 +111,12 @@ Possible translations: army · force · troops
   And David assembled all the chief men of Israel, the chief of the judges, and all the chief men of the courses of attendance on the person of the king, and the captains of thousands and hundreds, and the treasurers, and the lords of his substance, and of all the king's property, and of his sons, together with the eunuchs, and the mighty men, and the warriors of the <u>army</u>, at Jerusalem.
 - **2 Aanv 32:9** καὶ μετὰ ταῦτα ἀπέστειλεν Σενναχηριμ βασιλεὺς Ἀσσυρίων τοὺς παῖδας αὐτοῦ ἐπὶ Ιερουσαλημ καὶ αὐτὸς ἐπὶ Λαχις καὶ πᾶσα ἡ **στρατιὰ** μετ᾿ αὐτοῦ καὶ ἀπέστειλεν πρὸς Εζεκιαν βασιλέα Ιουδα καὶ πρὸς πάντα Ιουδαν τὸν ἐν Ιερουσαλημ λέγων
   And afterward Sennacherim king of the Assyrians sent his servants to Jerusalem; and he went himself against Lachis, and all his <u>army</u> with him, and sent to Ezekias king of Juda, and to all Juda that was in Jerusalem, saying,
+- **2 Aanv 33:3** καὶ ἐπέστρεψεν καὶ ᾠκοδόμησεν τὰ ὑψηλά ἃ κατέσπασεν Εζεκιας ὁ πατὴρ αὐτοῦ καὶ ἔστησεν στήλας ταῖς Βααλιμ καὶ ἐποίησεν ἄλση καὶ προσεκύνησεν πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ καὶ ἐδούλευσεν αὐτοῖς
+  And he returned and built the high places, which his father Ezekias had pulled down, and set up images to Baalim, and made groves, and worshipped all the <u>host</u> of heaven, and served them.
+- **2 Aanv 33:5** καὶ ᾠκοδόμησεν θυσιαστήρια πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ ἐν ταῖς δυσὶν αὐλαῖς οἴκου κυρίου
+  And he built altars to all the <u>host</u> of heaven in the two courts of the house of the Lord.
+- **2 Esdr 19:6** καὶ εἶπεν Εσδρας σὺ εἶ αὐτὸς κύριος μόνος σὺ ἐποίησας τὸν οὐρανὸν καὶ τὸν οὐρανὸν τοῦ οὐρανοῦ καὶ πᾶσαν τὴν στάσιν αὐτῶν τὴν γῆν καὶ πάντα ὅσα ἐστὶν ἐν αὐτῇ τὰς θαλάσσας καὶ πάντα τὰ ἐν αὐταῖς καὶ σὺ ζωοποιεῖς τὰ πάντα καὶ σοὶ προσκυνοῦσιν αἱ **στρατιαὶ** τῶν οὐρανῶν
+  And Esdras said, Thou art the only true Lord; thou madest the heaven, and the heaven of heavens, and all their array, the earth, and all things that are in it, the seas, and all things in them; and thou quickenest all things, and the <u>hosts</u> of heaven worship thee.
 - **Judit 5:3** καὶ εἶπεν αὐτοῖς ἀναγγείλατε δή μοι υἱοὶ Χανααν τίς ὁ λαὸς οὗτος ὁ καθήμενος ἐν τῇ ὀρεινῇ καὶ τίνες ἃς κατοικοῦσιν πόλεις καὶ τὸ πλῆθος τῆς δυνάμεως αὐτῶν καὶ ἐν τίνι τὸ κράτος αὐτῶν καὶ ἡ ἰσχὺς αὐτῶν καὶ τίς ἀνέστηκεν ἐπ᾿ αὐτῶν βασιλεὺς ἡγούμενος **στρατιᾶς** αὐτῶν
   and he said unto them, Tell me now, ye sons of Chanaan, who this people is, that dwelleth in the hill country, and what are the cities that they inhabit, and what is the multitude of their <u>army</u>, and wherein is their power and strength, and what king is set over them, or captain of their army;
 - **Judit 5:24** διὸ δὴ ἀναβησόμεθα καὶ ἔσονται εἰς κατάβρωσιν πάσης τῆς **στρατιᾶς** σου δέσποτα Ολοφέρνη
@@ -145,21 +149,6 @@ Possible translations: army · force · troops
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
-
-## B. Het leger van de hemel: engelen of sterren
-EN: The host of heaven: angels or stars
-
-Mogelijke vertalingen: leger · menigte · heerschaar
-Possible translations: host · army · multitude
-
-- **3 Koninkr 22:19** καὶ εἶπεν Μιχαιας οὐχ οὕτως οὐκ ἐγώ ἄκουε ῥῆμα κυρίου οὐχ οὕτως εἶδον τὸν κύριον θεὸν Ισραηλ καθήμενον ἐπὶ θρόνου αὐτοῦ καὶ πᾶσα ἡ **στρατιὰ** τοῦ οὐρανοῦ εἱστήκει περὶ αὐτὸν ἐκ δεξιῶν αὐτοῦ καὶ ἐξ εὐωνύμων αὐτοῦ
-  And Michaias said, Not so, it is not I: hear the word of the Lord; it is not so. I saw the God of Israel sitting on his throne, and all the <u>host</u> of heaven stood about him on his right hand and on his left.
-- **2 Aanv 33:3** καὶ ἐπέστρεψεν καὶ ᾠκοδόμησεν τὰ ὑψηλά ἃ κατέσπασεν Εζεκιας ὁ πατὴρ αὐτοῦ καὶ ἔστησεν στήλας ταῖς Βααλιμ καὶ ἐποίησεν ἄλση καὶ προσεκύνησεν πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ καὶ ἐδούλευσεν αὐτοῖς
-  And he returned and built the high places, which his father Ezekias had pulled down, and set up images to Baalim, and made groves, and worshipped all the <u>host</u> of heaven, and served them.
-- **2 Aanv 33:5** καὶ ᾠκοδόμησεν θυσιαστήρια πάσῃ τῇ **στρατιᾷ** τοῦ οὐρανοῦ ἐν ταῖς δυσὶν αὐλαῖς οἴκου κυρίου
-  And he built altars to all the <u>host</u> of heaven in the two courts of the house of the Lord.
-- **2 Esdr 19:6** καὶ εἶπεν Εσδρας σὺ εἶ αὐτὸς κύριος μόνος σὺ ἐποίησας τὸν οὐρανὸν καὶ τὸν οὐρανὸν τοῦ οὐρανοῦ καὶ πᾶσαν τὴν στάσιν αὐτῶν τὴν γῆν καὶ πάντα ὅσα ἐστὶν ἐν αὐτῇ τὰς θαλάσσας καὶ πάντα τὰ ἐν αὐταῖς καὶ σὺ ζωοποιεῖς τὰ πάντα καὶ σοὶ προσκυνοῦσιν αἱ **στρατιαὶ** τῶν οὐρανῶν
-  And Esdras said, Thou art the only true Lord; thou madest the heaven, and the heaven of heavens, and all their array, the earth, and all things that are in it, the seas, and all things in them; and thou quickenest all things, and the <u>hosts</u> of heaven worship thee.
 - **Hos 13:4** ἐγὼ δὲ κύριος ὁ θεός σου στερεῶν οὐρανὸν καὶ κτίζων γῆν οὗ αἱ χεῖρες ἔκτισαν πᾶσαν τὴν **στρατιὰν** τοῦ οὐρανοῦ καὶ οὐ παρέδειξά σοι αὐτὰ τοῦ πορεύεσθαι ὀπίσω αὐτῶν καὶ ἐγὼ ἀνήγαγόν σε ἐκ γῆς Αἰγύπτου καὶ θεὸν πλὴν ἐμοῦ οὐ γνώσῃ καὶ σῴζων οὐκ ἔστιν πάρεξ ἐμοῦ
   But I am the Lord thy God that establishes the heaven, and creates the earth, whose hands have framed the whole <u>host</u> of heaven: but I shewed them not to thee that thou shouldest go after them: and I brought thee up out of the land of Egypt, and thou shalt know no God but me; and there is no Saviour beside me.
 - **Sef 1:5** καὶ τοὺς προσκυνοῦντας ἐπὶ τὰ δώματα τῇ **στρατιᾷ** τοῦ οὐρανοῦ καὶ τοὺς ὀμνύοντας κατὰ τοῦ κυρίου καὶ τοὺς ὀμνύοντας κατὰ τοῦ βασιλέως αὐτῶν
@@ -174,15 +163,6 @@ Possible translations: host · army · multitude
   And suddenly there was with the angel a multitude of the heavenly <u>host</u> praising God, and saying, *(KJV)*
 - **Hand 7:42** ἔστρεψεν δὲ ὁ Θεὸς καὶ παρέδωκεν αὐτοὺς λατρεύειν τῇ **στρατιᾷ** τοῦ οὐρανοῦ, καθὼς γέγραπται ἐν βίβλῳ τῶν προφητῶν Μὴ σφάγια καὶ θυσίας προσηνέγκατέ μοι ἔτη τεσσεράκοντα ἐν τῇ ἐρήμῳ, οἶκος Ἰσραήλ,
   Then God turned, and gave them up to worship the <u>host</u> of heaven; as it is written in the book of the prophets, O ye house of Israel, have ye offered to me slain beasts and sacrifices by the space of forty years in the wilderness? *(KJV)*
-
-## C. Veldtocht, krijgsdienst
-EN: Campaign, military service
-
-Mogelijke vertalingen: veldtocht · krijgsdienst · strijd
-Possible translations: campaign · military service · war
-
-- **3 Koninkr 21:39** καὶ ἐγένετο ὡς ὁ βασιλεὺς παρεπορεύετο καὶ οὗτος ἐβόα πρὸς τὸν βασιλέα καὶ εἶπεν ὁ δοῦλός σου ἐξῆλθεν ἐπὶ τὴν **στρατιὰν** τοῦ πολέμου καὶ ἰδοὺ ἀνὴρ εἰσήγαγεν πρός με ἄνδρα καὶ εἶπεν πρός με φύλαξον τοῦτον τὸν ἄνδρα ἐὰν δὲ ἐκπηδῶν ἐκπηδήσῃ καὶ ἔσται ἡ ψυχή σου ἀντὶ τῆς ψυχῆς αὐτοῦ ἢ τάλαντον ἀργυρίου στήσεις
-  And it came to pass as the king passed by, that he cried aloud to the king, and said, Thy servant went out to <u>war</u>, and, behold, a man brought another man to me, and said to me, Keep this man; and if he should by any means escape, then thy life shall go for his life, or thou shalt pay a talent of silver.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

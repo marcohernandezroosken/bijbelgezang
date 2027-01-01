@@ -10,9 +10,6 @@ voorkomens: LXX 7
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: μάχομαι (vechten). Of μάχαιρα (zwaard, mes) hierbij hoort, is onzeker; dat woord is daarom niet opgenomen.
-EN: Base word: μάχομαι (fight). Whether μάχαιρα (sword, knife) belongs here is uncertain, so it is not included.
-
 - [μάχη](mache.md) · zelfstandig naamwoord · gevecht, twist · LXX 17 · deutero 15 · NT 4
   EN: [μάχη](mache.md) · noun · fight, strife · LXX 17 · deutero 15 · NT 4
 - [μάχομαι](machomai.md) · werkwoord · vechten, twisten · LXX 20 · deutero 2 · NT 4
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μάχη, μάχομαι.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: μάχη, μάχομαι.
 
-## A. Strijdbaar, weerbaar (van mannen en legers)
-EN: Fit to fight (of men and armies)
-
-Mogelijke vertalingen: strijdbaar · weerbaar · gewapend
-Possible translations: fighting · fit for battle · warlike
+## Vindplaatsen
+EN: Occurrences
 
 - **Joz 5:6** τεσσαράκοντα γὰρ καὶ δύο ἔτη ἀνέστραπται Ισραηλ ἐν τῇ ἐρήμῳ τῇ Μαδβαρίτιδι διὸ ἀπερίτμητοι ἦσαν οἱ πλεῖστοι αὐτῶν τῶν **μαχίμων** τῶν ἐξεληλυθότων ἐκ γῆς Αἰγύπτου οἱ ἀπειθήσαντες τῶν ἐντολῶν τοῦ θεοῦ οἷς καὶ διώρισεν μὴ ἰδεῖν αὐτοὺς τὴν γῆν ἣν ὤμοσεν κύριος τοῖς πατράσιν αὐτῶν δοῦναι ἡμῖν γῆν ῥέουσαν γάλα καὶ μέλι
   Wherefore most of the <u>fighting</u> men that came out of the land of Egypt, were uncircumcised, who disobeyed the commands of God; concerning whom also he determined that they should not see the land, which the Lord sware to give to their fathers, even a land flowing with milk and honey.
@@ -83,13 +77,6 @@ Possible translations: fighting · fit for battle · warlike
   And the seven priests bearing the seven trumpets went on before the Lord; and afterwards the <u>men of war</u> went on, and the remainder of the multitude went after the ark of the covenant of the Lord, and the priests sounded with the trumpets.
 - **4 Koninkr 19:25** ἔπλασα αὐτήν νῦν ἤγαγον αὐτήν καὶ ἐγενήθη εἰς ἐπάρσεις ἀποικεσιῶν **μαχίμων** πόλεις ὀχυράς
   I have brought about the matter, I have brought it to a conclusion; and it is come to the destruction of the bands of <u>warlike</u> prisoners, even of strong cities.
-
-## B. Ruziezoekend
-EN: Quarrelsome
-
-Mogelijke vertalingen: ruzieachtig · twistziek · strijdlustig
-Possible translations: quarrelsome · contentious · combative
-
 - **Gez 21:19** κρεῖσσον οἰκεῖν ἐν γῇ ἐρήμῳ ἢ μετὰ γυναικὸς **μαχίμου** καὶ γλωσσώδους καὶ ὀργίλου
   It is better to dwell in a wilderness than with a <u>quarrelsome</u> and talkative and passionate woman.
 

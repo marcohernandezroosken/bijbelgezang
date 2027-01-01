@@ -8,12 +8,11 @@ psalm 17: 43
 
 # λεπτύνω
 
-## A. Afgodsbeelden, altaren en heilige palen fijnmaken (hervormingen van Josias e.a.)
-EN: Grinding idols, altars and groves to powder (the reforms of Josiah and others)
+## Vindplaatsen
+EN: Occurrences
 
-Mogelijke vertalingen: verpulveren · fijnmalen · vergruizen
-Possible translations: grind to powder · pulverise · crush
-
+- **2 Koninkr 22:43** καὶ ἐλέανα αὐτοὺς ὡς χοῦν γῆς ὡς πηλὸν ἐξόδων **ἐλέπτυνα** αὐτούς
+  And I <u>ground</u> them as the dust of the earth, I beat them small as the mire of the streets.
 - **4 Koninkr 23:6** καὶ ἐξήνεγκεν τὸ ἄλσος ἐξ οἴκου κυρίου ἔξωθεν Ιερουσαλημ εἰς τὸν χειμάρρουν Κεδρων καὶ κατέκαυσεν αὐτὸν ἐν τῷ χειμάρρῳ Κεδρων καὶ **ἐλέπτυνεν** εἰς χοῦν καὶ ἔρριψεν τὸν χοῦν αὐτοῦ εἰς τὸν τάφον τῶν υἱῶν τοῦ λαοῦ
   And he carried out the grove from the house of the Lord to the brook Kedron, and burned it at the brook Kedron, and <u>reduced it to powder</u>, and cast its powder on the sepulchres of the sons of the people.
 - **4 Koninkr 23:15** καί γε τὸ θυσιαστήριον τὸ ἐν Βαιθηλ τὸ ὑψηλόν ὃ ἐποίησεν Ιεροβοαμ υἱὸς Ναβατ ὃς ἐξήμαρτεν τὸν Ισραηλ καί γε τὸ θυσιαστήριον ἐκεῖνο καὶ τὸ ὑψηλὸν κατέσπασεν καὶ συνέτριψεν τοὺς λίθους αὐτοῦ καὶ **ἐλέπτυνεν** εἰς χοῦν καὶ κατέκαυσεν τὸ ἄλσος
@@ -22,15 +21,6 @@ Possible translations: grind to powder · pulverise · crush
   And all the people of the land went into the house of Baal, and tore down it and its altars, and they <u>ground</u> his images to powder, and they slew Matthan the priest of Baal before his altars.
 - **2 Aanv 34:4** καὶ κατέσπασεν κατὰ πρόσωπον αὐτοῦ τὰ θυσιαστήρια τῶν Βααλιμ καὶ τὰ ὑψηλὰ τὰ ἐπ᾿ αὐτῶν καὶ ἔκοψεν τὰ ἄλση καὶ τὰ γλυπτὰ καὶ τὰ χωνευτὰ συνέτριψεν καὶ **ἐλέπτυνεν** καὶ ἔρριψεν ἐπὶ πρόσωπον τῶν μνημάτων τῶν θυσιαζόντων αὐτοῖς
   And he pulled down the altars of Baalim that were before his face, and the high places that were above them; and he cut down the groves, and the graven images, and broke in pieces the molten images, and <u>reduced them to powder</u>, and cast it upon the surface of the tombs of those who had sacrificed to them.
-
-## B. Vijanden, volken en koninkrijken verbrijzelen (ook in Daniël)
-EN: Crushing enemies, nations and kingdoms (also in Daniel)
-
-Mogelijke vertalingen: vermorzelen · vergruizen · fijnwrijven
-Possible translations: crush · beat small · shatter
-
-- **2 Koninkr 22:43** καὶ ἐλέανα αὐτοὺς ὡς χοῦν γῆς ὡς πηλὸν ἐξόδων **ἐλέπτυνα** αὐτούς
-  And I <u>ground</u> them as the dust of the earth, I beat them small as the mire of the streets.
 - **Ps 17:43** καὶ **λεπτυνῶ** αὐτοὺς ὡς χοῦν κατὰ πρόσωπον ἀνέμου ὡς πηλὸν πλατειῶν λεανῶ αὐτούς
   I will grind them as the mud of the streets: and I will <u>beat them small</u> as dust before the wind.
   NB: Brenton keert de twee helften om: λεπτυνῶ … ὡς χοῦν = "beat them small as dust".

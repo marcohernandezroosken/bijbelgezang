@@ -11,9 +11,6 @@ jakobos 4: 1
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: ἥδομαι (genieten); ἡδύς is “zoet, aangenaam”.
-EN: Base word: ἥδομαι (enjoy); ἡδύς is “sweet, pleasant”.
-
 - [ἡδύς](hedus.md) · bijvoeglijk naamwoord · zoet, aangenaam · LXX 7 · deutero 8 · 1 Henoch 1
   EN: [ἡδύς](hedus.md) · adjective · sweet, pleasant · LXX 7 · deutero 8 · 1 Enoch 1
 - [ἡδέως](hedeos.md) · bijwoord · graag, met genoegen · LXX 3 · deutero 7 · NT 5
@@ -44,25 +41,11 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
 EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
-## A. Smaak, wat aangenaam is
-EN: Taste, what is pleasant
-
-Mogelijke vertalingen: smaak · genot · genoegen
-Possible translations: taste · delight · pleasure
+## Vindplaatsen
+EN: Occurrences
 
 - **Num 11:8** καὶ διεπορεύετο ὁ λαὸς καὶ συνέλεγον καὶ ἤληθον αὐτὸ ἐν τῷ μύλῳ καὶ ἔτριβον ἐν τῇ θυίᾳ καὶ ἥψουν αὐτὸ ἐν τῇ χύτρᾳ καὶ ἐποίουν αὐτὸ ἐγκρυφίας καὶ ἦν ἡ **ἡδονὴ** αὐτοῦ ὡσεὶ γεῦμα ἐγκρὶς ἐξ ἐλαίου
   And the people went through the field, and gathered, and ground it in the mill, or pounded it in a mortar, and baked it in a pan, and made cakes of it; and the sweetness of it was as the <u>taste</u> of wafer made with oil.
-- **Gez 17:1** κρείσσων ψωμὸς μεθ᾿ **ἡδονῆς** ἐν εἰρήνῃ ἢ οἶκος πλήρης πολλῶν ἀγαθῶν καὶ ἀδίκων θυμάτων μετὰ μάχης
-  Better is a morsel with <u>pleasure</u> in peace, than a house full of many good things and unjust sacrifices, with strife.
-- **Wijsh 16:20** ἀνθ᾿ ὧν ἀγγέλων τροφὴν ἐψώμισας τὸν λαόν σου καὶ ἕτοιμον ἄρτον ἀπ᾿ οὐρανοῦ παρέσχες αὐτοῖς ἀκοπιάτως πᾶσαν **ἡδονὴν** ἰσχύοντα καὶ πρὸς πᾶσαν ἁρμόνιον γεῦσιν
-  Instead whereof thou feddest thine own people with angels' food, and didst send them from heaven bread prepared without their labour, able to content every man's <u>delight</u>, and agreeing to every taste.
-
-## B. Genot als gevoel van lichaam of ziel, vaak tegenover pijn (πόνος)
-EN: Pleasure as a feeling of body or soul, often opposed to pain (πόνος)
-
-Mogelijke vertalingen: genot · genoegen · lust
-Possible translations: pleasure · enjoyment · delight
-
 - **4 Makk 1:20** παθῶν δὲ φύσεις εἰσὶν αἱ περιεκτικώταται δύο **ἡδονή** τε καὶ πόνος τούτων δὲ ἑκάτερον καὶ περὶ τὸ σῶμα καὶ περὶ τὴν ψυχὴν πέφυκεν
   —
   NB: Niet in Brentons Engelse vertaling.
@@ -103,15 +86,12 @@ Possible translations: pleasure · enjoyment · delight
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **Gez 17:1** κρείσσων ψωμὸς μεθ᾿ **ἡδονῆς** ἐν εἰρήνῃ ἢ οἶκος πλήρης πολλῶν ἀγαθῶν καὶ ἀδίκων θυμάτων μετὰ μάχης
+  Better is a morsel with <u>pleasure</u> in peace, than a house full of many good things and unjust sacrifices, with strife.
 - **Wijsh 7:2** δεκαμηνιαίῳ χρόνῳ παγεὶς ἐν αἵματι ἐκ σπέρματος ἀνδρὸς καὶ **ἡδονῆς** ὕπνῳ συνελθούσης
   and in my mother's womb was fashioned to be flesh in the time of ten months, being compacted in blood, of the seed of man, and the <u>pleasure</u> that came with sleep.
-
-## C. Genoegens die de mens beheersen
-EN: Pleasures that control a person
-
-Mogelijke vertalingen: genoegens · lusten · genietingen
-Possible translations: pleasures · lusts · passions
-
+- **Wijsh 16:20** ἀνθ᾿ ὧν ἀγγέλων τροφὴν ἐψώμισας τὸν λαόν σου καὶ ἕτοιμον ἄρτον ἀπ᾿ οὐρανοῦ παρέσχες αὐτοῖς ἀκοπιάτως πᾶσαν **ἡδονὴν** ἰσχύοντα καὶ πρὸς πᾶσαν ἁρμόνιον γεῦσιν
+  Instead whereof thou feddest thine own people with angels' food, and didst send them from heaven bread prepared without their labour, able to content every man's <u>delight</u>, and agreeing to every taste.
 - **Lk 8:14** τὸ δὲ εἰς τὰς ἀκάνθας πεσόν, οὗτοί εἰσιν οἱ ἀκούσαντες, καὶ ὑπὸ μεριμνῶν καὶ πλούτου καὶ **ἡδονῶν** τοῦ βίου πορευόμενοι συνπνίγονται καὶ οὐ τελεσφοροῦσιν.
   And that which fell among thorns are they, which, when they have heard, go forth, and are choked with cares and riches and <u>pleasures</u> of this life, and bring no fruit to perfection. *(KJV)*
 - **Tit 3:3** Ἦμεν γάρ ποτε καὶ ἡμεῖς ἀνόητοι, ἀπειθεῖς, πλανώμενοι, δουλεύοντες ἐπιθυμίαις καὶ **ἡδοναῖς** ποικίλαις, ἐν κακίᾳ καὶ φθόνῳ διάγοντες, στυγητοί, μισοῦντες ἀλλήλους.

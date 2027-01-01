@@ -260,9 +260,9 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 `concordantie/<naam>.md` = één Grieks woord per bestand, eenvoudige Markdown die Marco zelf bewerkt (opbouw in de
 docstring van `concordantie.py`). `concordantie.py` (aangeroepen door build.py) maakt `docs/concordantie/index.html`
 + één pagina per woord; knop "Concordantie" naast "Septuaginta Voorleesbijbel" bovenaan de beginpagina (`.sitenav`). Per woord: alle verzen (LXX Rahlfs, NT Nestle 1904)
-met de volledige Griekse verstekst (woord vet; Marco 15 dec.) en daaronder (ingesprongen regel) Brenton (LXX) of KJV (NT), het weergevende Engelse woord `<u>onderstreept</u>`, gegroepeerd A, B, C... met
-"Mogelijke vertalingen" (±3 per groep), en onderaan menselijke lexiconanalyse (LSJ via Perseus, Abbott-Smith; Hebreeuws
-eruit). Gegenereerd met de scripts in de projectmap `woordstudie/concordantie/` (spec.py = indeling per vers); daarna is de
+met de volledige Griekse verstekst (woord vet; Marco 15 dec.) en daaronder (ingesprongen regel) Brenton (LXX) of KJV (NT), het weergevende Engelse woord `<u>onderstreept</u>`, op volgorde van de Bijbelboeken, en onderaan menselijke lexiconanalyse (LSJ via Perseus, Abbott-Smith; Hebreeuws
+eruit). **Marco 1 jan. 2027: geen AI-tekst in de woordstudies**: de betekenisgroepen A, B, C, "Mogelijke vertalingen" en de toelichting bij de woordfamilie zijn weg
+en komen ook bij nieuwe woorden niet terug (tenzij Marco ze zelf schrijft). Gegenereerd met de scripts in de projectmap `woordstudie/concordantie/` (spec.py = indeling per vers); daarna is de
 .md leidend. Vindplaatsen = exacte zoektocht op lemma (geen woordenboeken, geen semantische zoektocht), gecontroleerd met
 een zoektocht op woordvorm in Rahlfs, Nestle, Brenton-Grieks en 1 Henoch (Swete, First1KGreek tlg1463: hfst. 1–32, 89; 97–107 uit bronnen/grieks/lxx/enoch.txt);
 Marco wil dat ALLES gevonden wordt, ook deuterocanoniek/orthodox en Henoch. Lemmafouten in de LXX-database: `LEMMAFIX`
@@ -273,7 +273,7 @@ alleen genoemd, met telling. `concordantie/jakobos-4-1-2.md` = overzichtspagina 
 en de tien woordfamilies; staat in de index bovenaan onder "Per bijbelgedeelte". Kopregel `jakobos 4: 1, 2` naast `psalm 17`. Links in de .md:
 `[woord](naam.md)` of `[tekst](../lezer/...html)`; lijstregels met een link beginnen met `- [`, niet met `- **` (dat leest lezer.py als vers).
 Ingesprongen `EN: ` onder een lijstregel = Engelse versie van die regel. Scripts in de projectmap `woordstudie/concordantie/jakobos4/`: spec4.py, maak_md4.py, verwant.py, maak_overzicht.py.
-**Tweetalig** (Marco 15 dec.: alle beschrijvingen ook in het Engels, voor een latere Engelse site): in de .md staat onder elke kop een regel `EN: ...`, naast `Mogelijke vertalingen:` een regel `Possible translations:`, naast `*Bron:` een `*Source:`, en bij een vers `NB:`/`Note:`; de kop heeft `soort` en `kind`. Standaardinleiding en regel onder de titel maakt concordantie.py uit de kop. Schakelaar NL | EN bovenaan (`bg_taal` in localStorage, `html[data-taal]`, klassen `.l-nl`/`.l-en`); boekafkortingen in het Engels via `BOEK_EN`.
+**Tweetalig** (Marco 15 dec.: alle beschrijvingen ook in het Engels, voor een latere Engelse site): in de .md staat onder elke kop een regel `EN: ...`, naast `*Bron:` een `*Source:`, en bij een vers `NB:`/`Note:`; de kop heeft `soort` en `kind`. Standaardinleiding en regel onder de titel maakt concordantie.py uit de kop. Schakelaar NL | EN bovenaan (`bg_taal` in localStorage, `html[data-taal]`, klassen `.l-nl`/`.l-en`); boekafkortingen in het Engels via `BOEK_EN`.
 
 **Volledige concordantie** (Marco 27 dec. 2026: hele Bijbel, geen AI-classificatie of betekenisgroepen, gesorteerd op deel van de Bijbel, één pagina):
 `concordantie_vol.py` (aangeroepen door concordantie.py) + `tools/concordantie.js` -> bovenaan `docs/concordantie/index.html`, gegevens in

@@ -10,9 +10,6 @@ voorkomens: deutero 1 · NT 7
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: φόνος (moord), volgens Liddell–Scott–Jones bij θείνω (slaan).
-EN: Base word: φόνος (murder), according to Liddell–Scott–Jones from θείνω (strike).
-
 - [φονεύω](foneuo.md) · werkwoord · moord plegen, doden · LXX 45 · deutero 6 · NT 12 · 1 Henoch 5 · alleen Brenton 1
   EN: [φονεύω](foneuo.md) · verb · murder, kill · LXX 45 · deutero 6 · NT 12 · 1 Enoch 5 · Brenton only 1
 - [φόνος](fonos.md) · zelfstandig naamwoord · moord, slachting · LXX 17 · deutero 7 · NT 9 · 1 Henoch 1 · alleen Brenton 1
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: φονεύω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: φονεύω.
 
-## A. Moordenaar
-EN: Murderer
-
-Mogelijke vertalingen: moordenaar · doodslager · wie moord pleegt
-Possible translations: murderer · killer · slayer
+## Vindplaatsen
+EN: Occurrences
 
 - **Wijsh 12:5** τέκνων τε **φονὰς** ἀνελεήμονας καὶ σπλαγχνοφάγον ἀνθρωπίνων σαρκῶν θοῖναν καὶ αἵματος ἐκ μέσου μύστας θιάσου
   and also those merciless <u>murderers</u> of children, and devourers of man's flesh, and the feasts of blood,

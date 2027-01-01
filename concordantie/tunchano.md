@@ -10,9 +10,6 @@ voorkomens: LXX 6 · deutero 18 · NT 12
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: τυγχάνω (treffen, raken); ἐπιτυγχάνω is letterlijk “het doel treffen”.
-EN: Base word: τυγχάνω (hit, meet with); ἐπιτυγχάνω is literally “to hit the mark”.
-
 - [ἐπιτυγχάνω](epitunchano.md) · werkwoord · verkrijgen, slagen · LXX 2 · NT 5
   EN: [ἐπιτυγχάνω](epitunchano.md) · verb · obtain, succeed · LXX 2 · NT 5
 - [ἐντυγχάνω](entunchano.md) · werkwoord · zich tot iemand wenden, pleiten, aanklagen; lezen · deutero 12 · NT 5 · 1 Henoch 9
@@ -47,11 +44,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιτυγχάνω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιτυγχάνω.
 
-## A. Verkrijgen, deel krijgen aan (met genitief)
-EN: To obtain, get a share in (with genitive)
-
-Mogelijke vertalingen: verkrijgen · ten deel vallen · ontvangen
-Possible translations: obtain · receive · meet with
+## Vindplaatsen
+EN: Occurrences
 
 - **1 Esdr 8:53** καὶ πάλιν ἐδεήθημεν τοῦ κυρίου ἡμῶν κατὰ ταῦτα καὶ εὐιλάτου **ἐτύχομεν**
   And again we besought our Lord as touching these things, and <u>found</u> him favourable unto us.
@@ -61,14 +55,40 @@ Possible translations: obtain · receive · meet with
   Note: Brenton does not render the word separately.
 - **Est 8:12l** **ἔτυχεν** ἧς ἔχομεν πρὸς πᾶν ἔθνος φιλανθρωπίας ἐπὶ τοσοῦτον ὥστε ἀναγορεύεσθαι ἡμῶν πατέρα καὶ προσκυνούμενον ὑπὸ πάντων τὸ δεύτερον τοῦ βασιλικοῦ θρόνου πρόσωπον διατελεῖν
   <u>obtained</u> so large a share of our universal kindness, as to be called our father, and to continue the person next to the royal throne, reverenced of all;
+- **Tob 5:14** καὶ εἶπεν αὐτῷ ὑγιαίνων ἔλθοις ἄδελφε καὶ μή μοι ὀργισθῇς ὅτι ἐζήτησα τὴν φυλήν σου καὶ τὴν πατριάν σου ἐπιγνῶναι καὶ σὺ **τυγχάνεις** ἀδελφός μου ἐκ τῆς καλῆς καὶ ἀγαθῆς γενεᾶς ἐπεγίνωσκον γὰρ ἐγὼ Ανανιαν καὶ Ιαθαν τοὺς υἱοὺς Σεμειου τοῦ μεγάλου ὡς ἐπορευόμεθα κοινῶς εἰς Ιεροσόλυμα προσκυνεῖν ἀναφέροντες τὰ πρωτότοκα καὶ τὰς δεκάτας τῶν γενημάτων καὶ οὐκ ἐπλανήθησαν ἐν τῇ πλάνῃ τῶν ἀδελφῶν ἡμῶν ἐκ ῥίζης καλῆς εἶ ἄδελφε
+  Then Tobit said, Thou art welcome, brother; be not now angry with me, because I have enquired to know thy tribe and thy family; for thou art my brother, of an honest and good stock: for I know Ananias and Jonathas, sons of that great Samaias, as we went together to Jerusalem to worship, and offered the firstborn, and the tenths of the fruits; and they were not seduced with the error of our brethren: my brother, thou art of a good stock.
+  NB: Bij Brenton 5:13. Brenton geeft het woord niet afzonderlijk weer.
+  Note: Brenton: 5:13. Brenton does not render the word separately.
+- **Tob(S) 5:14** καὶ εἶπεν αὐτῷ ὑγιαίνων ἔλθοις καὶ σῳζόμενος ἄδελφε καὶ μή μοι πικρανθῇς ἄδελφε ὅτι τὴν ἀλήθειαν ἐβουλόμην γνῶναι καὶ τὴν πατριάν σου καὶ σὺ **τυγχάνεις** ἀδελφὸς ὤν καὶ ἐκ γενεᾶς καλῆς καὶ ἀγαθῆς εἶ σύ ἐγίνωσκον Ανανιαν καὶ Ναθαν τοὺς δύο υἱοὺς Σεμελιου τοῦ μεγάλου καὶ αὐτοὶ συνεπορεύοντό μοι εἰς Ιερουσαλημ καὶ προσεκύνουν μετ᾿ ἐμοῦ ἐκεῖ καὶ οὐκ ἐπλανήθησαν οἱ ἀδελφοί σου ἄνθρωποι ἀγαθοί ἐκ ῥίζης ἀγαθῆς εἶ σύ καὶ χαίρων ἔλθοις
+  —
+  NB: Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.
+  Note: Text of Codex Sinaiticus; Brenton translates the shorter text.
+- **Tob(S) 6:1** καὶ ἐξῆλθεν τὸ παιδίον καὶ ὁ ἄγγελος μετ᾿ αὐτοῦ καὶ ὁ κύων ἐξῆλθεν μετ᾿ αὐτοῦ καὶ ἐπορεύθη μετ᾿ αὐτῶν καὶ ἐπορεύθησαν ἀμφότεροι καὶ **ἔτυχεν** αὐτοῖς νὺξ μία καὶ ηὐλίσθησαν ἐπὶ τοῦ Τίγριδος ποταμοῦ
+  —
+  NB: Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.
+  Note: Text of Codex Sinaiticus; Brenton translates the shorter text.
 - **1 Makk 11:42** καὶ ἀπέστειλεν Δημήτριος πρὸς Ιωναθαν λέγων οὐ ταῦτα μόνον ποιήσω σοι καὶ τῷ ἔθνει σου ἀλλὰ δόξῃ δοξάσω σε καὶ τὸ ἔθνος σου ἐὰν εὐκαιρίας **τύχω**
   So Demetrius sent unto Jonathan, saying, I will not only do this for thee and thy people, but I will greatly honour thee and thy nation, if opportunity <u>serve</u>.
+- **2 Makk 3:9** παραγενηθεὶς δὲ εἰς Ιεροσόλυμα καὶ φιλοφρόνως ὑπὸ τοῦ ἀρχιερέως τῆς πόλεως ἀποδεχθεὶς ἀνέθετο περὶ τοῦ γεγονότος ἐμφανισμοῦ καὶ τίνος ἕνεκεν πάρεστιν διεσάφησεν ἐπυνθάνετο δὲ εἰ ταῖς ἀληθείαις ταῦτα οὕτως ἔχοντα **τυγχάνει**
+  And when he was come to Jerusalem, and had been courteously received of the high priest of the city, he told him what intelligence was given of the money, and declared wherefore he came, and asked if these things <u>were</u> so indeed.
 - **2 Makk 4:6** ἑώρα γὰρ ἄνευ βασιλικῆς προνοίας ἀδύνατον εἶναι **τυχεῖν** εἰρήνης ἔτι τὰ πράγματα καὶ τὸν Σιμωνα παῦλαν οὐ λημψόμενον τῆς ἀνοίας
   for he saw that it was impossible that the state should <u>continue</u> quiet, and Simon leave his folly, unless the king did look thereunto.
+- **2 Makk 4:32** νομίσας δὲ ὁ Μενέλαος εἰληφέναι καιρὸν εὐφυῆ χρυσώματά τινα τῶν τοῦ ἱεροῦ νοσφισάμενος ἐχαρίσατο τῷ Ἀνδρονίκῳ καὶ ἕτερα **ἐτύγχανεν** πεπρακὼς εἴς τε Τύρον καὶ τὰς κύκλῳ πόλεις
+  Now Menelaus, supposing that he had gotten a convenient time, stole certain vessels of gold out of the temple, and gave some of them to Andronicus, and some he sold into Tyrus and the cities round about.
+  NB: Brenton geeft het woord niet afzonderlijk weer.
+  Note: Brenton does not render the word separately.
 - **2 Makk 5:8** πέρας οὖν κακῆς καταστροφῆς **ἔτυχεν** ἐγκληθεὶς πρὸς Ἀρέταν τὸν τῶν Ἀράβων τύραννον πόλιν ἐκ πόλεως φεύγων διωκόμενος ὑπὸ πάντων στυγούμενος ὡς τῶν νόμων ἀποστάτης καὶ βδελυσσόμενος ὡς πατρίδος καὶ πολιτῶν δήμιος εἰς Αἴγυπτον ἐξεβράσθη
   In the end therefore he <u>had</u> an unhappy return, being accused before Aretas the king of the Arabians, fleeing from city to city, pursued of all men, hated as a forsaker of the laws, and being had in abomination as an open enemy of his country and countrymen, he was cast out into Egypt.
 - **2 Makk 5:9** καὶ ὁ συχνοὺς τῆς πατρίδος ἀποξενώσας ἐπὶ ξένης ἀπώλετο πρὸς Λακεδαιμονίους ἀναχθεὶς ὡς διὰ τὴν συγγένειαν **τευξόμενος** σκέπης
   Thus he that had driven many out of their country perished in a strange land, retiring to the Lacedemonians, and thinking there to <u>find</u> succour by reason of his kindred:
+- **2 Makk 6:2** μολῦναι δὲ καὶ τὸν ἐν Ιεροσολύμοις νεὼ καὶ προσονομάσαι Διὸς Ὀλυμπίου καὶ τὸν ἐν Γαριζιν καθὼς **ἐτύγχανον** οἱ τὸν τόπον οἰκοῦντες Διὸς Ξενίου
+  and to pollute also the temple in Jerusalem, and to call it the temple of Jupiter Olympius; and that in Garizim, of Jupiter the defender of strangers, as they did desire that dwelt in the place.
+  NB: Brenton geeft het woord niet afzonderlijk weer.
+  Note: Brenton does not render the word separately.
+- **2 Makk 9:1** περὶ δὲ τὸν καιρὸν ἐκεῖνον **ἐτύγχανεν** Ἀντίοχος ἀναλελυκὼς ἀκόσμως ἐκ τῶν περὶ τὴν Περσίδα τόπων
+  About that time came Antiochus with dishonour out of the country of Persia.
+  NB: Brenton geeft het woord niet afzonderlijk weer.
+  Note: Brenton does not render the word separately.
 - **2 Makk 13:7** τοιούτῳ μόρῳ τὸν παράνομον συνέβη θανεῖν μηδὲ τῆς γῆς **τυχόντα** Μενέλαον
   Such a death it happened that wicked man to die, not <u>having</u> so much as burial in the earth; and that most justly:
 - **2 Makk 14:6** οἱ λεγόμενοι τῶν Ιουδαίων Ασιδαῖοι ὧν ἀφηγεῖται Ιουδας ὁ Μακκαβαῖος πολεμοτροφοῦσιν καὶ στασιάζουσιν οὐκ ἐῶντες τὴν βασιλείαν εὐσταθείας **τυχεῖν**
@@ -79,6 +99,10 @@ Possible translations: obtain · receive · meet with
   But Maccabeus had ever sure confidence that the Lord would help him:
   NB: Brenton geeft het woord niet afzonderlijk weer.
   Note: Brenton does not render the word separately.
+- **3 Makk 3:7** τὴν δὲ περὶ τῶν προσκυνήσεων καὶ τροφῶν διάστασιν ἐθρύλουν φάσκοντες μήτε τῷ βασιλεῖ μήτε ταῖς δυνάμεσιν ὁμοσπόνδους τοὺς ἀνθρώπους γίνεσθαι δυσμενεῖς δὲ εἶναι καὶ μέγα τι τοῖς πράγμασιν ἐναντιουμένους καὶ οὐ τῷ **τυχόντι** περιῆψαν ψόγῳ
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
 - **3 Makk 5:35** οἵ τε Ιουδαῖοι τὰ παρὰ τοῦ βασιλέως ἀκούσαντες τὸν ἐπιφανῆ θεὸν κύριον βασιλέα τῶν βασιλέων ᾔνουν καὶ τῆσδε τῆς βοηθείας αὐτοῦ **τετευχότες**
   —
   NB: Niet in Brentons Engelse vertaling.
@@ -97,68 +121,18 @@ Possible translations: obtain · receive · meet with
   Or as a servant that fears his master, and one who has <u>grasped</u> a shadow? or as a hireling waiting for his pay?
 - **Job 17:1** ὀλέκομαι πνεύματι φερόμενος δέομαι δὲ ταφῆς καὶ οὐ **τυγχάνω**
   I perish, carried away by the wind, and I seek for burial, and <u>obtain</u> it not.
+- **Wijsh 15:19** οὐδ᾿ ὅσον ἐπιποθῆσαι ὡς ἐν ζῴων ὄψει καλὰ **τυγχάνει** ἐκπέφευγεν δὲ καὶ τὸν τοῦ θεοῦ ἔπαινον καὶ τὴν εὐλογίαν αὐτοῦ
+  Neither <u>are</u> they beautiful, so much as to be desired in respect of beasts: but they went without the praise of God and his blessing.
 - **Lk 20:35** οἱ δὲ καταξιωθέντες τοῦ αἰῶνος ἐκείνου **τυχεῖν** καὶ τῆς ἀναστάσεως τῆς ἐκ νεκρῶν οὔτε γαμοῦσιν οὔτε γαμίζονται·
   But they which shall be accounted worthy to <u>obtain</u> that world, and the resurrection from the dead, neither marry, nor are given in marriage: *(KJV)*
+- **Hand 19:11** Δυνάμεις τε οὐ τὰς **τυχούσας** ὁ Θεὸς ἐποίει διὰ τῶν χειρῶν Παύλου,
+  And God wrought <u>special</u> miracles by the hands of Paul: *(KJV)*
 - **Hand 24:2** κληθέντος δὲ αὐτοῦ ἤρξατο κατηγορεῖν ὁ Τέρτυλλος λέγων Πολλῆς εἰρήνης **τυγχάνοντες** διὰ σοῦ καὶ διορθωμάτων γινομένων τῷ ἔθνει τούτῳ διὰ τῆς σῆς προνοίας,
   And when he was called forth, Tertullus began to accuse him, saying, Seeing that by thee we <u>enjoy</u> great quietness, and that very worthy deeds are done unto this nation by thy providence, *(KJV)*
 - **Hand 26:22** ἐπικουρίας οὖν **τυχὼν** τῆς ἀπὸ τοῦ Θεοῦ ἄχρι τῆς ἡμέρας ταύτης ἕστηκα μαρτυρόμενος μικρῷ τε καὶ μεγάλῳ, οὐδὲν ἐκτὸς λέγων ὧν τε οἱ προφῆται ἐλάλησαν μελλόντων γίνεσθαι καὶ Μωϋσῆς,
   Having therefore <u>obtained</u> help of God, I continue unto this day, witnessing both to small and great, saying none other things than those which the prophets and Moses did say should come: *(KJV)*
 - **Hand 27:3** τῇ τε ἑτέρᾳ κατήχθημεν εἰς Σιδῶνα, φιλανθρώπως τε ὁ Ἰούλιος τῷ Παύλῳ χρησάμενος ἐπέτρεψεν πρὸς τοὺς φίλους πορευθέντι ἐπιμελείας **τυχεῖν**.
   And the next day we touched at Sidon. And Julius courteously entreated Paul, and gave him liberty to go unto his friends to <u>refresh himself</u>. *(KJV)*
-- **2 Tim 2:10** διὰ τοῦτο πάντα ὑπομένω διὰ τοὺς ἐκλεκτούς, ἵνα καὶ αὐτοὶ σωτηρίας **τύχωσιν** τῆς ἐν Χριστῷ Ἰησοῦ μετὰ δόξης αἰωνίου.
-  Therefore I endure all things for the elect’s sakes, that they may also <u>obtain</u> the salvation which is in Christ Jesus with eternal glory. *(KJV)*
-- **Hebr 8:6** νῦν δὲ διαφορωτέρας **τέτυχεν** λειτουργίας, ὅσῳ καὶ κρείττονός ἐστιν διαθήκης μεσίτης, ἥτις ἐπὶ κρείττοσιν ἐπαγγελίαις νενομοθέτηται.
-  But now hath he <u>obtained</u> a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises. *(KJV)*
-- **Hebr 11:35** ἔλαβον γυναῖκες ἐξ ἀναστάσεως τοὺς νεκροὺς αὐτῶν· ἄλλοι δὲ ἐτυμπανίσθησαν, οὐ προσδεξάμενοι τὴν ἀπολύτρωσιν, ἵνα κρείττονος ἀναστάσεως **τύχωσιν·**
-  Women received their dead raised to life again: and others were tortured, not accepting deliverance; that they might <u>obtain</u> a better resurrection: *(KJV)*
-
-## B. Zich (juist) bevinden, juist zijn of gebeuren
-EN: To happen to be, to occur
-
-Mogelijke vertalingen: juist zijn · zich bevinden · toevallig zijn
-Possible translations: happen to be · chance · be just then
-
-- **Tob 5:14** καὶ εἶπεν αὐτῷ ὑγιαίνων ἔλθοις ἄδελφε καὶ μή μοι ὀργισθῇς ὅτι ἐζήτησα τὴν φυλήν σου καὶ τὴν πατριάν σου ἐπιγνῶναι καὶ σὺ **τυγχάνεις** ἀδελφός μου ἐκ τῆς καλῆς καὶ ἀγαθῆς γενεᾶς ἐπεγίνωσκον γὰρ ἐγὼ Ανανιαν καὶ Ιαθαν τοὺς υἱοὺς Σεμειου τοῦ μεγάλου ὡς ἐπορευόμεθα κοινῶς εἰς Ιεροσόλυμα προσκυνεῖν ἀναφέροντες τὰ πρωτότοκα καὶ τὰς δεκάτας τῶν γενημάτων καὶ οὐκ ἐπλανήθησαν ἐν τῇ πλάνῃ τῶν ἀδελφῶν ἡμῶν ἐκ ῥίζης καλῆς εἶ ἄδελφε
-  Then Tobit said, Thou art welcome, brother; be not now angry with me, because I have enquired to know thy tribe and thy family; for thou art my brother, of an honest and good stock: for I know Ananias and Jonathas, sons of that great Samaias, as we went together to Jerusalem to worship, and offered the firstborn, and the tenths of the fruits; and they were not seduced with the error of our brethren: my brother, thou art of a good stock.
-  NB: Bij Brenton 5:13. Brenton geeft het woord niet afzonderlijk weer.
-  Note: Brenton: 5:13. Brenton does not render the word separately.
-- **Tob(S) 5:14** καὶ εἶπεν αὐτῷ ὑγιαίνων ἔλθοις καὶ σῳζόμενος ἄδελφε καὶ μή μοι πικρανθῇς ἄδελφε ὅτι τὴν ἀλήθειαν ἐβουλόμην γνῶναι καὶ τὴν πατριάν σου καὶ σὺ **τυγχάνεις** ἀδελφὸς ὤν καὶ ἐκ γενεᾶς καλῆς καὶ ἀγαθῆς εἶ σύ ἐγίνωσκον Ανανιαν καὶ Ναθαν τοὺς δύο υἱοὺς Σεμελιου τοῦ μεγάλου καὶ αὐτοὶ συνεπορεύοντό μοι εἰς Ιερουσαλημ καὶ προσεκύνουν μετ᾿ ἐμοῦ ἐκεῖ καὶ οὐκ ἐπλανήθησαν οἱ ἀδελφοί σου ἄνθρωποι ἀγαθοί ἐκ ῥίζης ἀγαθῆς εἶ σύ καὶ χαίρων ἔλθοις
-  —
-  NB: Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.
-  Note: Text of Codex Sinaiticus; Brenton translates the shorter text.
-- **Tob(S) 6:1** καὶ ἐξῆλθεν τὸ παιδίον καὶ ὁ ἄγγελος μετ᾿ αὐτοῦ καὶ ὁ κύων ἐξῆλθεν μετ᾿ αὐτοῦ καὶ ἐπορεύθη μετ᾿ αὐτῶν καὶ ἐπορεύθησαν ἀμφότεροι καὶ **ἔτυχεν** αὐτοῖς νὺξ μία καὶ ηὐλίσθησαν ἐπὶ τοῦ Τίγριδος ποταμοῦ
-  —
-  NB: Tekst van de Codex Sinaiticus; Brenton vertaalt de kortere tekst.
-  Note: Text of Codex Sinaiticus; Brenton translates the shorter text.
-- **2 Makk 3:9** παραγενηθεὶς δὲ εἰς Ιεροσόλυμα καὶ φιλοφρόνως ὑπὸ τοῦ ἀρχιερέως τῆς πόλεως ἀποδεχθεὶς ἀνέθετο περὶ τοῦ γεγονότος ἐμφανισμοῦ καὶ τίνος ἕνεκεν πάρεστιν διεσάφησεν ἐπυνθάνετο δὲ εἰ ταῖς ἀληθείαις ταῦτα οὕτως ἔχοντα **τυγχάνει**
-  And when he was come to Jerusalem, and had been courteously received of the high priest of the city, he told him what intelligence was given of the money, and declared wherefore he came, and asked if these things <u>were</u> so indeed.
-- **2 Makk 4:32** νομίσας δὲ ὁ Μενέλαος εἰληφέναι καιρὸν εὐφυῆ χρυσώματά τινα τῶν τοῦ ἱεροῦ νοσφισάμενος ἐχαρίσατο τῷ Ἀνδρονίκῳ καὶ ἕτερα **ἐτύγχανεν** πεπρακὼς εἴς τε Τύρον καὶ τὰς κύκλῳ πόλεις
-  Now Menelaus, supposing that he had gotten a convenient time, stole certain vessels of gold out of the temple, and gave some of them to Andronicus, and some he sold into Tyrus and the cities round about.
-  NB: Brenton geeft het woord niet afzonderlijk weer.
-  Note: Brenton does not render the word separately.
-- **2 Makk 6:2** μολῦναι δὲ καὶ τὸν ἐν Ιεροσολύμοις νεὼ καὶ προσονομάσαι Διὸς Ὀλυμπίου καὶ τὸν ἐν Γαριζιν καθὼς **ἐτύγχανον** οἱ τὸν τόπον οἰκοῦντες Διὸς Ξενίου
-  and to pollute also the temple in Jerusalem, and to call it the temple of Jupiter Olympius; and that in Garizim, of Jupiter the defender of strangers, as they did desire that dwelt in the place.
-  NB: Brenton geeft het woord niet afzonderlijk weer.
-  Note: Brenton does not render the word separately.
-- **2 Makk 9:1** περὶ δὲ τὸν καιρὸν ἐκεῖνον **ἐτύγχανεν** Ἀντίοχος ἀναλελυκὼς ἀκόσμως ἐκ τῶν περὶ τὴν Περσίδα τόπων
-  About that time came Antiochus with dishonour out of the country of Persia.
-  NB: Brenton geeft het woord niet afzonderlijk weer.
-  Note: Brenton does not render the word separately.
-- **Wijsh 15:19** οὐδ᾿ ὅσον ἐπιποθῆσαι ὡς ἐν ζῴων ὄψει καλὰ **τυγχάνει** ἐκπέφευγεν δὲ καὶ τὸν τοῦ θεοῦ ἔπαινον καὶ τὴν εὐλογίαν αὐτοῦ
-  Neither <u>are</u> they beautiful, so much as to be desired in respect of beasts: but they went without the praise of God and his blessing.
-
-## C. Als vaste uitdrukking: “gewoon”, “misschien”, “bijvoorbeeld”
-EN: As a set phrase: “ordinary”, “perhaps”, “for example”
-
-Mogelijke vertalingen: gewoon · misschien · bijvoorbeeld
-Possible translations: ordinary · perhaps · for example
-
-- **3 Makk 3:7** τὴν δὲ περὶ τῶν προσκυνήσεων καὶ τροφῶν διάστασιν ἐθρύλουν φάσκοντες μήτε τῷ βασιλεῖ μήτε ταῖς δυνάμεσιν ὁμοσπόνδους τοὺς ἀνθρώπους γίνεσθαι δυσμενεῖς δὲ εἶναι καὶ μέγα τι τοῖς πράγμασιν ἐναντιουμένους καὶ οὐ τῷ **τυχόντι** περιῆψαν ψόγῳ
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **Hand 19:11** Δυνάμεις τε οὐ τὰς **τυχούσας** ὁ Θεὸς ἐποίει διὰ τῶν χειρῶν Παύλου,
-  And God wrought <u>special</u> miracles by the hands of Paul: *(KJV)*
 - **Hand 28:2** οἵ τε βάρβαροι παρεῖχαν οὐ τὴν **τυχοῦσαν** φιλανθρωπίαν ἡμῖν· ἅψαντες γὰρ πυρὰν προσελάβοντο πάντας ἡμᾶς διὰ τὸν ὑετὸν τὸν ἐφεστῶτα καὶ διὰ τὸ ψῦχος.
   And the barbarous people shewed us <u>no little</u> kindness: for they kindled a fire, and received us every one, because of the present rain, and because of the cold. *(KJV)*
 - **1 Kor 14:10** τοσαῦτα εἰ **τύχοι** γένη φωνῶν εἰσιν ἐν κόσμῳ, καὶ οὐδὲν ἄφωνον·
@@ -167,6 +141,12 @@ Possible translations: ordinary · perhaps · for example
   And that which thou sowest, thou sowest not that body that shall be, but bare grain, <u>it may chance</u> of wheat, or of some other grain: *(KJV)*
 - **1 Kor 16:6** πρὸς ὑμᾶς δὲ **τυχὸν** καταμενῶ ἢ καὶ παραχειμάσω, ἵνα ὑμεῖς με προπέμψητε οὗ ἐὰν πορεύωμαι.
   And <u>it may be</u> that I will abide, yea, and winter with you, that ye may bring me on my journey whithersoever I go. *(KJV)*
+- **2 Tim 2:10** διὰ τοῦτο πάντα ὑπομένω διὰ τοὺς ἐκλεκτούς, ἵνα καὶ αὐτοὶ σωτηρίας **τύχωσιν** τῆς ἐν Χριστῷ Ἰησοῦ μετὰ δόξης αἰωνίου.
+  Therefore I endure all things for the elect’s sakes, that they may also <u>obtain</u> the salvation which is in Christ Jesus with eternal glory. *(KJV)*
+- **Hebr 8:6** νῦν δὲ διαφορωτέρας **τέτυχεν** λειτουργίας, ὅσῳ καὶ κρείττονός ἐστιν διαθήκης μεσίτης, ἥτις ἐπὶ κρείττοσιν ἐπαγγελίαις νενομοθέτηται.
+  But now hath he <u>obtained</u> a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises. *(KJV)*
+- **Hebr 11:35** ἔλαβον γυναῖκες ἐξ ἀναστάσεως τοὺς νεκροὺς αὐτῶν· ἄλλοι δὲ ἐτυμπανίσθησαν, οὐ προσδεξάμενοι τὴν ἀπολύτρωσιν, ἵνα κρείττονος ἀναστάσεως **τύχωσιν·**
+  Women received their dead raised to life again: and others were tortured, not accepting deliverance; that they might <u>obtain</u> a better resurrection: *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

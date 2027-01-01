@@ -11,9 +11,6 @@ jakobos 4: 2
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: πόλεμος (oorlog). De woorden voor “leger” (στρατιά, στρατεύομαι) en “gevecht” (μάχη) horen bij andere stammen.
-EN: Base word: πόλεμος (war). The words for “army” (στρατιά, στρατεύομαι) and “fight” (μάχη) belong to other stems.
-
 - [πόλεμος](polemos.md) · zelfstandig naamwoord · oorlog, strijd · LXX 254 · deutero 113 · NT 18 · 1 Henoch 1 · alleen Brenton 1
   EN: [πόλεμος](polemos.md) · noun · war, battle · LXX 254 · deutero 113 · NT 18 · 1 Enoch 1 · Brenton only 1
 - [ἐκπολεμέω](ekpolemeo.md) · werkwoord · beoorlogen, uitvechten · LXX 8 · deutero 4
@@ -44,14 +41,17 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
 EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
-## A. Oorlog voeren, strijden tegen een volk, stad of leger
-EN: To wage war, fight against a people, city or army
+## Vindplaatsen
+EN: Occurrences
 
-Mogelijke vertalingen: oorlog voeren · strijden · bestrijden
-Possible translations: make war · fight · attack
-
+- **Ex 14:14** κύριος **πολεμήσει** περὶ ὑμῶν καὶ ὑμεῖς σιγήσετε
+  The Lord shall <u>fight</u> for you, and ye shall hold your peace.
+- **Ex 14:25** καὶ συνέδησεν τοὺς ἄξονας τῶν ἁρμάτων αὐτῶν καὶ ἤγαγεν αὐτοὺς μετὰ βίας καὶ εἶπαν οἱ Αἰγύπτιοι φύγωμεν ἀπὸ προσώπου Ισραηλ ὁ γὰρ κύριος **πολεμεῖ** περὶ αὐτῶν τοὺς Αἰγυπτίους
+  and bound the axle-trees of their chariots, and caused them to go with difficulty; and the Egyptians said, Let us flee from the face of Israel, for the Lord <u>fights</u> for them against the Egyptians.
 - **Ex 17:8** ἦλθεν δὲ Αμαληκ καὶ **ἐπολέμει** Ισραηλ ἐν Ραφιδιν
   And Amalec came and <u>fought</u> with Israel in Raphidin.
+- **Ex 17:16** ὅτι ἐν χειρὶ κρυφαίᾳ **πολεμεῖ** κύριος ἐπὶ Αμαληκ ἀπὸ γενεῶν εἰς γενεάς
+  For with a secret hand the Lord wages <u>war</u> upon Amalec to all generations.
 - **Num 21:1** καὶ ἤκουσεν ὁ Χανανις βασιλεὺς Αραδ ὁ κατοικῶν κατὰ τὴν ἔρημον ἦλθεν γὰρ Ισραηλ ὁδὸν Αθαριν καὶ **ἐπολέμησεν** πρὸς Ισραηλ καὶ κατεπρονόμευσαν ἐξ αὐτῶν αἰχμαλωσίαν
   And Arad the Chananitish king who dwelt by the wilderness, heard that Israel came by the way of Atharin; and he <u>made war</u> on Israel, and carried off some of them captives.
 - **Num 21:26** ἔστιν γὰρ Εσεβων πόλις Σηων τοῦ βασιλέως τῶν Αμορραίων καὶ οὗτος **ἐπολέμησεν** βασιλέα Μωαβ τὸ πρότερον καὶ ἔλαβον πᾶσαν τὴν γῆν αὐτοῦ ἀπὸ Αροηρ ἕως Αρνων
@@ -60,6 +60,8 @@ Possible translations: make war · fight · attack
   And ye answered and said, We have sinned before the Lord our God; we will go up and <u>fight</u> according to all that the Lord our God has commanded us: and having taken every one his weapons of war, and being gathered together, ye went up to the mountain.
 - **Deut 1:42** καὶ εἶπεν κύριος πρός με εἰπὸν αὐτοῖς οὐκ ἀναβήσεσθε οὐδὲ μὴ **πολεμήσετε** οὐ γάρ εἰμι μεθ᾿ ὑμῶν καὶ οὐ μὴ συντριβῆτε ἐνώπιον τῶν ἐχθρῶν ὑμῶν
   And the Lord said to me, Tell them, Ye shall not go up, neither shall ye <u>fight</u>, for I am not with you; thus shall ye not be destroyed before your enemies.
+- **Deut 3:22** οὐ φοβηθήσεσθε ὅτι κύριος ὁ θεὸς ἡμῶν αὐτὸς **πολεμήσει** περὶ ὑμῶν
+  Ye shall not be afraid of them, because the Lord our God himself shall <u>fight</u> for you.
 - **Joz 11:5** καὶ συνῆλθον πάντες οἱ βασιλεῖς οὗτοι καὶ παρεγένοντο ἐπὶ τὸ αὐτὸ καὶ παρενέβαλον ἐπὶ τοῦ ὕδατος Μαρρων **πολεμῆσαι** τὸν Ισραηλ
   And all the kings assembled in person, and came to the same place, and encamped at the waters of Maron to <u>war</u> with Israel.
 - **Joz 11:23** καὶ ἔλαβεν Ἰησοῦς πᾶσαν τὴν γῆν καθότι ἐνετείλατο κύριος τῷ Μωυσῇ καὶ ἔδωκεν αὐτοὺς Ἰησοῦς ἐν κληρονομίᾳ Ισραηλ ἐν μερισμῷ κατὰ φυλὰς αὐτῶν καὶ ἡ γῆ κατέπαυσεν **πολεμουμένη**
@@ -105,6 +107,10 @@ Possible translations: make war · fight · attack
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A-text of Judges; Brenton translates the B-text.
 - **Richt(A) 5:19** ἦλθον βασιλεῖς καὶ παρετάξαντο τότε **ἐπολέμησαν** βασιλεῖς Χανααν ἐν Θενναχ ἐπὶ ὕδατος Μαγεδδω πλεονεξίαν ἀργυρίου οὐκ ἔλαβον
+  —
+  NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
+  Note: A-text of Judges; Brenton translates the B-text.
+- **Richt(A) 5:20** ἐκ τοῦ οὐρανοῦ **ἐπολέμησαν** ἀστέρες ἐκ τῆς τάξεως αὐτῶν **ἐπολέμησαν** μετὰ Σισαρα
   —
   NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
   Note: A-text of Judges; Brenton translates the B-text.
@@ -216,6 +222,8 @@ Possible translations: make war · fight · attack
   And it was told David, saying, Behold, the Philistines <u>war</u> in Keila, and they rob, they trample on the threshing-floors.
 - **1 Koninkr 23:5** καὶ ἐπορεύθη Δαυιδ καὶ οἱ ἄνδρες οἱ μετ᾿ αὐτοῦ εἰς Κεϊλα καὶ **ἐπολέμησεν** ἐν τοῖς ἀλλοφύλοις καὶ ἔφυγον ἐκ προσώπου αὐτοῦ καὶ ἀπήγαγεν τὰ κτήνη αὐτῶν καὶ ἐπάταξεν ἐν αὐτοῖς πληγὴν μεγάλην καὶ ἔσωσεν Δαυιδ τοὺς κατοικοῦντας Κεϊλα
   So David and his men with him went to Keila, and <u>fought</u> with the Philistines; and they fled from before him, and he carried off their cattle, and smote them with a great slaughter, and David rescued the inhabitants of Keila.
+- **1 Koninkr 25:28** ἆρον δὴ τὸ ἀνόμημα τῆς δούλης σου ὅτι ποιῶν ποιήσει κύριος τῷ κυρίῳ μου οἶκον πιστόν ὅτι πόλεμον κυρίου ὁ κύριός μου **πολεμεῖ** καὶ κακία οὐχ εὑρεθήσεται ἐν σοὶ πώποτε
+  Remove, I pray thee, the trespass of thy servant; for the Lord will surely make for my lord a sure house, for the Lord <u>fights</u> the battles of my lord, and there shall no evil be ever found in thee.
 - **1 Koninkr 28:1** καὶ ἐγενήθη ἐν ταῖς ἡμέραις ἐκείναις καὶ συναθροίζονται ἀλλόφυλοι ἐν ταῖς παρεμβολαῖς αὐτῶν ἐξελθεῖν **πολεμεῖν** μετὰ Ισραηλ καὶ εἶπεν Αγχους πρὸς Δαυιδ γινώσκων γνώσει ὅτι μετ᾿ ἐμοῦ ἐξελεύσει εἰς πόλεμον σὺ καὶ οἱ ἄνδρες σου
   And it came to pass in those days that the Philistines gathered themselves together with their armies to go out to <u>fight</u> with Israel; and Anchus said to David, Know surely, that thou shalt go forth to battle with me, thou, and thy men.
 - **1 Koninkr 28:15** καὶ εἶπεν Σαμουηλ ἵνα τί παρηνώχλησάς μοι ἀναβῆναί με καὶ εἶπεν Σαουλ θλίβομαι σφόδρα καὶ οἱ ἀλλόφυλοι **πολεμοῦσιν** ἐν ἐμοί καὶ ὁ θεὸς ἀφέστηκεν ἀπ᾿ ἐμοῦ καὶ οὐκ ἐπακήκοέν μοι ἔτι καὶ ἐν χειρὶ τῶν προφητῶν καὶ ἐν τοῖς ἐνυπνίοις καὶ νῦν κέκληκά σε γνωρίσαι μοι τί ποιήσω
@@ -328,12 +336,16 @@ Possible translations: make war · fight · attack
   It is not for you to <u>fight</u>: understand these things, and see the deliverance of the Lord with you, Juda and Jerusalem: fear not, neither be afraid to go forth to-morrow to meet them; and the Lord shall be with you.
 - **2 Aanv 20:22** καὶ ἐν τῷ ἄρξασθαι τῆς αἰνέσεως αὐτοῦ τῆς ἐξομολογήσεως ἔδωκεν κύριος **πολεμεῖν** τοὺς υἱοὺς Αμμων ἐπὶ Μωαβ καὶ ὄρος Σηιρ τοὺς ἐξελθόντας ἐπὶ Ιουδαν καὶ ἐτροπώθησαν
   And when they began the praise and thanksgiving, the Lord caused the children of Ammon to <u>fight</u> against Moab, and the inhabitants of mount Seir that came out against Juda; and they were routed.
+- **2 Aanv 20:29** καὶ ἐγένετο ἔκστασις κυρίου ἐπὶ πάσας τὰς βασιλείας τῆς γῆς ἐν τῷ ἀκοῦσαι αὐτοὺς ὅτι **ἐπολέμησεν** κύριος πρὸς τοὺς ὑπεναντίους Ισραηλ
+  And there was a terror of the Lord upon all the kingdoms of the land, when they heard that the Lord <u>fought</u> against the enemies of Israel.
 - **2 Aanv 22:6** καὶ ἐπέστρεψεν Ιωραμ τοῦ ἰατρευθῆναι εἰς Ιεζραελ ἀπὸ τῶν πληγῶν ὧν ἐπάταξαν αὐτὸν οἱ Σύροι ἐν Ραμα ἐν τῷ **πολεμεῖν** αὐτὸν πρὸς Αζαηλ βασιλέα Συρίας καὶ Οχοζιας υἱὸς Ιωραμ βασιλεὺς Ιουδα κατέβη θεάσασθαι τὸν Ιωραμ υἱὸν Αχααβ εἰς Ιεζραελ ὅτι ἠρρώστει
   And Joram returned to Jezrael to be healed of the wounds wherewith the Syrians smote him in Ramoth, when he <u>fought</u> against Azael king of Syria. And Ochozias son of Joram, king of Juda, went down to see Joram the son of Achaab at Jezrael because he was sick.
 - **2 Aanv 26:6** καὶ ἐξῆλθεν καὶ **ἐπολέμησεν** πρὸς τοὺς ἀλλοφύλους καὶ κατέσπασεν τὰ τείχη Γεθ καὶ τὰ τείχη Ιαβνη καὶ τὰ τείχη Ἀζώτου καὶ ᾠκοδόμησεν πόλεις Ἀζώτου καὶ ἐν τοῖς ἀλλοφύλοις
   And he went out and <u>fought</u> against the Philistines, and pulled down the walls of Geth, and the walls of Jabner, and the walls of Azotus, and he built cities near Azotus, and among the Philistines.
 - **2 Aanv 32:2** καὶ εἶδεν Εζεκιας ὅτι ἥκει Σενναχηριμ καὶ τὸ πρόσωπον αὐτοῦ τοῦ **πολεμῆσαι** ἐπὶ Ιερουσαλημ
   And Ezekias saw that Sennacherim was come, and that his face was set to <u>fight</u> against Jerusalem.
+- **2 Aanv 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ **πολεμεῖν** τὸν πόλεμον ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
+  With him are arms of flesh; but with us is the Lord our God to save us, and to <u>fight</u> our battle. And the people were encouraged at the words of Ezekias king of Juda.
 - **2 Aanv 35:21** Καὶ ἀπέστειλε πρὸς αὐτὸν ἀγγέλους, λέγων, τί ἐμοὶ καὶ σοί βασιλεῦ Ἰούδα; οὐκ ἐπὶ σὲ ἥκω σήμερον πόλεμον **πολεμῆσαι**· καὶ ὁ Θεὸς εἶπε τοῦ κατασπεῦσαι με· πρόσεχε ἀπὸ τοῦ Θεοῦ τοῦ μετʼ ἐμοῦ, μὴ καταφθείρῃ σε.
   And he sent messengers to him, saying, What have I to do with thee, O king of Juda? I am not come to-day to <u>war</u> against thee; and God has told me to hasten: beware of the God that is with me, lest he destroy thee.
   NB: Alleen in de Griekse tekst van Brenton.
@@ -346,6 +358,8 @@ Possible translations: make war · fight · attack
   Note: Brenton: 1:28.
 - **1 Esdr 4:6** καὶ ὅσοι οὐ στρατεύονται οὐδὲ **πολεμοῦσιν** ἀλλὰ γεωργοῦσιν τὴν γῆν πάλιν ὅταν σπείρωσι θερίσαντες ἀναφέρουσιν τῷ βασιλεῖ καὶ ἕτερος τὸν ἕτερον ἀναγκάζοντες ἀναφέρουσι τοὺς φόρους τῷ βασιλεῖ
   Likewise for those that are no soldiers, and <u>have not to do with wars</u>, but use husbandry, when they have reaped again that which they had sown, they bring it to the king, and compel one another to pay tribute unto the king.
+- **2 Esdr 14:14** ἐν τόπῳ οὗ ἐὰν ἀκούσητε τὴν φωνὴν τῆς κερατίνης ἐκεῖ συναχθήσεσθε πρὸς ἡμᾶς καὶ ὁ θεὸς ἡμῶν **πολεμήσει** περὶ ἡμῶν
+  In whatsoever place ye shall hear the sound of the cornet, thither gather yourselves together to us; and our God shall <u>fight</u> for us.
 - **Est 1:1f** καὶ τῇ φωνῇ αὐτῶν ἡτοιμάσθη πᾶν ἔθνος εἰς πόλεμον ὥστε **πολεμῆσαι** δικαίων ἔθνος
   and by their voice every nation was prepared for battle, even to <u>fight</u> against the nation of the just.
 - **Est 4:17s** δὸς λόγον εὔρυθμον εἰς τὸ στόμα μου ἐνώπιον τοῦ λέοντος καὶ μετάθες τὴν καρδίαν αὐτοῦ εἰς μῖσος τοῦ **πολεμοῦντος** ἡμᾶς εἰς συντέλειαν αὐτοῦ καὶ τῶν ὁμονοούντων αὐτῷ
@@ -464,10 +478,38 @@ Possible translations: make war · fight · attack
   and commanded him to remove his host toward Judea: also he commanded him to build up Cedron, and to fortify the gates, and to <u>war</u> against the people; but as for the king himself, he pursued Tryphon.
 - **1 Makk 16:2** καὶ ἐκάλεσεν Σιμων τοὺς δύο υἱοὺς αὐτοῦ τοὺς πρεσβυτέρους Ιουδαν καὶ Ιωαννην καὶ εἶπεν αὐτοῖς ἐγὼ καὶ οἱ ἀδελφοί μου καὶ ὁ οἶκος τοῦ πατρός μου **ἐπολεμήσαμεν** τοὺς πολέμους Ισραηλ ἀπὸ νεότητος ἕως τῆς σήμερον ἡμέρας καὶ εὐοδώθη ἐν ταῖς χερσὶν ἡμῶν ῥύσασθαι τὸν Ισραηλ πλεονάκις
   Wherefore Simon called his two eldest sons, Judas and John, and said unto them, I, and my brethren, and my father's house, have ever from our youth unto this day <u>fought</u> against the enemies of Israel; and things have prospered so well in our hands, that we have delivered Israel oftentimes.
+- **4 Makk 4:21** ἐφ᾿ οἷς ἀγανακτήσασα ἡ θεία δίκη αὐτὸν αὐτοῖς τὸν Ἀντίοχον **ἐπολέμωσεν**
+  —
+  NB: Rahlfs leest ἐπολέμωσεν (van πολεμόω, tot vijand maken); Brentons Griekse tekst leest ἐπολέμησεν. Niet in Brentons Engelse vertaling.
+  Note: Rahlfs reads ἐπολέμωσεν (from πολεμόω, make an enemy); Brenton's Greek text reads ἐπολέμησεν. Not in Brenton's English translation.
 - **4 Makk 4:22** ἐπειδὴ γὰρ **πολεμῶν** ἦν κατ᾿ Αἴγυπτον Πτολεμαίῳ ἤκουσέν τε ὅτι φήμης διαδοθείσης περὶ τοῦ τεθνάναι αὐτὸν ὡς ἔνι μάλιστα χαίροιεν οἱ Ιεροσολυμῖται ταχέως ἐπ᾿ αὐτοὺς ἀνέζευξεν
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **4 Makk 11:6** νῦν ἰδὲ ἀλλότριος ὢν Θεοῦ, **πολεμεῖς** τοὺς εὐσεβοῦντας εἰς τὸν Θεόν.
+  —
+  NB: Alleen in de Griekse tekst van Brenton (11:6b). Niet in Brentons Engelse vertaling.
+  Note: Only in Brenton's Greek text (11:6b). Not in Brenton's English translation.
+- **Ps 34:1** τῷ Δαυιδ δίκασον κύριε τοὺς ἀδικοῦντάς με **πολέμησον** τοὺς **πολεμοῦντάς** με
+  A Psalm of David. Judge thou, O Lord, them that injure me, <u>fight</u> against them that <u>fight</u> against me.
+- **Ps 55:2** ἐλέησόν με κύριε ὅτι κατεπάτησέν με ἄνθρωπος ὅλην τὴν ἡμέραν **πολεμῶν** ἔθλιψέν με
+  Have mercy upon me, O God; for man has trodden me down; all the day long he <u>warring</u> has afflicted me.
+- **Ps 55:3** κατεπάτησάν με οἱ ἐχθροί μου ὅλην τὴν ἡμέραν ὅτι πολλοὶ οἱ **πολεμοῦντές** με ἀπὸ ὕψους
+  Mine enemies have trodden me down all the day from the dawning of the day; for there are many <u>warring</u> against me.
+- **Ps 108:3** καὶ λόγοις μίσους ἐκύκλωσάν με καὶ **ἐπολέμησάν** με δωρεάν
+  And they have compassed me with words of hatred; and <u>fought</u> against me without a cause.
+- **Ps 119:7** μετὰ τῶν μισούντων τὴν εἰρήνην ἤμην εἰρηνικός ὅταν ἐλάλουν αὐτοῖς **ἐπολέμουν** με δωρεάν
+  I was peaceable among them that hated peace; when I spoke to them, they <u>warred</u> against me without a cause.
+- **Ps 128:1** ᾠδὴ τῶν ἀναβαθμῶν πλεονάκις **ἐπολέμησάν** με ἐκ νεότητός μου εἰπάτω δὴ Ισραηλ
+  A Song of Degrees. Many a time have they <u>warred</u> against me from my youth, let Israel now say:
+- **Ps 128:2** πλεονάκις **ἐπολέμησάν** με ἐκ νεότητός μου καὶ γὰρ οὐκ ἠδυνήθησάν μοι
+  Many a time have they <u>warred</u> against me from my youth: and yet they prevailed not against me.
+- **Job 11:19** ἡσυχάσεις γάρ καὶ οὐκ ἔσται ὁ **πολεμῶν** σε μεταβαλόμενοι δὲ πολλοί σου δεηθήσονται
+  For thou shalt be at ease, and there shall be no one to <u>fight</u> against thee; and many shall charge, and make supplication to thee.
+- **Sir 4:28** ἕως θανάτου ἀγώνισαι περὶ τῆς ἀληθείας καὶ κύριος ὁ θεὸς **πολεμήσει** ὑπὲρ σοῦ
+  Strive for the truth unto death, and the Lord shall <u>fight</u> for thee.
+- **Sir 29:13** ὑπὲρ ἀσπίδα κράτους καὶ ὑπὲρ δόρυ ὁλκῆς κατέναντι ἐχθροῦ **πολεμήσει** ὑπὲρ σοῦ
+  It shall <u>fight</u> for thee against thine enemies better than a mighty shield and strong spear.
 - **Micha 4:3** καὶ κρινεῖ ἀνὰ μέσον λαῶν πολλῶν καὶ ἐξελέγξει ἔθνη ἰσχυρὰ ἕως εἰς γῆν μακράν καὶ κατακόψουσιν τὰς ῥομφαίας αὐτῶν εἰς ἄροτρα καὶ τὰ δόρατα αὐτῶν εἰς δρέπανα καὶ οὐκέτι μὴ ἀντάρῃ ἔθνος ἐπ᾿ ἔθνος ῥομφαίαν καὶ οὐκέτι μὴ μάθωσιν **πολεμεῖν**
   And he shall judge among many peoples, and shall rebuke strong nations afar off; and they shall beat their swords into ploughshares, and their spears into sickles; and nation shall no more lift up sword against nation, neither shall they learn to <u>war</u> any more.
 - **Jes 2:4** καὶ κρινεῖ ἀνὰ μέσον τῶν ἐθνῶν καὶ ἐλέγξει λαὸν πολύν καὶ συγκόψουσιν τὰς μαχαίρας αὐτῶν εἰς ἄροτρα καὶ τὰς ζιβύνας αὐτῶν εἰς δρέπανα καὶ οὐ λήμψεται ἔτι ἔθνος ἐπ᾿ ἔθνος μάχαιραν καὶ οὐ μὴ μάθωσιν ἔτι **πολεμεῖν**
@@ -480,10 +522,20 @@ Possible translations: make war · fight · attack
   In the year when Tanathan came to Azotus, when he was sent by Arna king of the Assyrians, and <u>warred</u> against Azotus, and took it;
 - **Jes 29:1** οὐαὶ πόλις Αριηλ ἣν Δαυιδ **ἐπολέμησεν** συναγάγετε γενήματα ἐνιαυτὸν ἐπ᾿ ἐνιαυτόν φάγεσθε γὰρ σὺν Μωαβ
   Alas for the city Ariel, which David <u>besieged</u>. Gather ye fruits year by year; eat ye, for ye shall eat with Moab.
+- **Jes 30:32** καὶ ἔσται αὐτῷ κυκλόθεν ὅθεν ἦν αὐτῷ ἡ ἐλπὶς τῆς βοηθείας ἐφ᾿ ᾗ αὐτὸς ἐπεποίθει αὐτοὶ μετὰ αὐλῶν καὶ κιθάρας **πολεμήσουσιν** αὐτὸν ἐκ μεταβολῆς
+  And it shall happen to him from every side, that they from whom their hope of assistance was, in which he trusted, themselves shall <u>war</u> against him in turn with drums and with harp.
 - **Jes 36:10** καὶ νῦν μὴ ἄνευ κυρίου ἀνέβημεν ἐπὶ τὴν χώραν ταύτην **πολεμῆσαι** αὐτήν
   And now, Have we come up against this land to <u>fight</u> against it without the Lord? The Lord said to me, Go up against this land, and destroy it.
+- **Jes 63:10** αὐτοὶ δὲ ἠπείθησαν καὶ παρώξυναν τὸ πνεῦμα τὸ ἅγιον αὐτοῦ καὶ ἐστράφη αὐτοῖς εἰς ἔχθραν καὶ αὐτὸς **ἐπολέμησεν** αὐτούς
+  But they disobeyed, and provoked his Holy Spirit: so he turned to be an enemy, he himself <u>contended against</u> them.
+- **Jer 1:19** καὶ **πολεμήσουσίν** σε καὶ οὐ μὴ δύνωνται πρὸς σέ διότι μετὰ σοῦ ἐγώ εἰμι τοῦ ἐξαιρεῖσθαί σε εἶπεν κύριος
+  And they shall <u>fight</u> against thee; but they shall by no means prevail against thee; because I am with thee, to deliver thee, saith the Lord.
+- **Jer 15:20** καὶ δώσω σε τῷ λαῷ τούτῳ ὡς τεῖχος ὀχυρὸν χαλκοῦν καὶ **πολεμήσουσιν** πρὸς σὲ καὶ οὐ μὴ δύνωνται πρὸς σέ διότι μετὰ σοῦ εἰμι τοῦ σῴζειν σε
+  And I will make thee to this people as a strong brazen wall; and they shall <u>fight</u> against thee, but they shall by no means prevail against thee;
 - **Jer 21:4** τάδε λέγει κύριος ἰδοὺ ἐγὼ μεταστρέφω τὰ ὅπλα τὰ πολεμικά ἐν οἷς ὑμεῖς **πολεμεῖτε** ἐν αὐτοῖς πρὸς τοὺς Χαλδαίους τοὺς συγκεκλεικότας ὑμᾶς ἔξωθεν τοῦ τείχους εἰς τὸ μέσον τῆς πόλεως ταύτης
   Thus saith the Lord; Behold, I will turn back the weapons of war wherewith ye <u>fight</u> against the Chaldeans that have besieged you from outside the wall, and I will gather them into the midst of this city.
+- **Jer 21:5** καὶ **πολεμήσω** ἐγὼ ὑμᾶς ἐν χειρὶ ἐκτεταμένῃ καὶ ἐν βραχίονι κραταιῷ μετὰ θυμοῦ καὶ ὀργῆς καὶ παροργισμοῦ μεγάλου
+  And I will <u>fight</u> against you with an outstretched hand and with a strong arm, with wrath and great anger.
 - **Jer 28:30** ἐξέλιπεν μαχητὴς Βαβυλῶνος τοῦ **πολεμεῖν** καθήσονται ἐκεῖ ἐν περιοχῇ ἐθραύσθη ἡ δυναστεία αὐτῶν ἐγενήθησαν ὡσεὶ γυναῖκες ἐνεπυρίσθη τὰ σκηνώματα αὐτῆς συνετρίβησαν οἱ μοχλοὶ αὐτῆς
   The warrior of Babylon has failed to <u>fight</u>; they shall sit there in the siege; their power is broken; they are become like women; her tabernacles have been set on fire; her bars are broken.
 - **Jer 31:27** καὶ εἰ μὴ εἰς γελοιασμὸν ἦν σοι Ισραηλ εἰ ἐν κλοπαῖς σου εὑρέθη ὅτι **ἐπολέμεις** αὐτόν
@@ -510,91 +562,6 @@ Possible translations: make war · fight · attack
   —
   NB: Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.
   Note: Old Greek version (OG); Brenton translates Theodotion.
-
-## B. God voert oorlog, voor zijn volk of tegen iemand
-EN: God wages war, for his people or against someone
-
-Mogelijke vertalingen: oorlog voeren · strijden · bestrijden
-Possible translations: fight · make war · contend
-
-- **Ex 14:14** κύριος **πολεμήσει** περὶ ὑμῶν καὶ ὑμεῖς σιγήσετε
-  The Lord shall <u>fight</u> for you, and ye shall hold your peace.
-- **Ex 14:25** καὶ συνέδησεν τοὺς ἄξονας τῶν ἁρμάτων αὐτῶν καὶ ἤγαγεν αὐτοὺς μετὰ βίας καὶ εἶπαν οἱ Αἰγύπτιοι φύγωμεν ἀπὸ προσώπου Ισραηλ ὁ γὰρ κύριος **πολεμεῖ** περὶ αὐτῶν τοὺς Αἰγυπτίους
-  and bound the axle-trees of their chariots, and caused them to go with difficulty; and the Egyptians said, Let us flee from the face of Israel, for the Lord <u>fights</u> for them against the Egyptians.
-- **Ex 17:16** ὅτι ἐν χειρὶ κρυφαίᾳ **πολεμεῖ** κύριος ἐπὶ Αμαληκ ἀπὸ γενεῶν εἰς γενεάς
-  For with a secret hand the Lord wages <u>war</u> upon Amalec to all generations.
-- **Deut 3:22** οὐ φοβηθήσεσθε ὅτι κύριος ὁ θεὸς ἡμῶν αὐτὸς **πολεμήσει** περὶ ὑμῶν
-  Ye shall not be afraid of them, because the Lord our God himself shall <u>fight</u> for you.
-- **Richt(A) 5:20** ἐκ τοῦ οὐρανοῦ **ἐπολέμησαν** ἀστέρες ἐκ τῆς τάξεως αὐτῶν **ἐπολέμησαν** μετὰ Σισαρα
-  —
-  NB: A-tekst van Richteren; Brenton vertaalt de B-tekst.
-  Note: A-text of Judges; Brenton translates the B-text.
-- **1 Koninkr 25:28** ἆρον δὴ τὸ ἀνόμημα τῆς δούλης σου ὅτι ποιῶν ποιήσει κύριος τῷ κυρίῳ μου οἶκον πιστόν ὅτι πόλεμον κυρίου ὁ κύριός μου **πολεμεῖ** καὶ κακία οὐχ εὑρεθήσεται ἐν σοὶ πώποτε
-  Remove, I pray thee, the trespass of thy servant; for the Lord will surely make for my lord a sure house, for the Lord <u>fights</u> the battles of my lord, and there shall no evil be ever found in thee.
-- **2 Aanv 20:29** καὶ ἐγένετο ἔκστασις κυρίου ἐπὶ πάσας τὰς βασιλείας τῆς γῆς ἐν τῷ ἀκοῦσαι αὐτοὺς ὅτι **ἐπολέμησεν** κύριος πρὸς τοὺς ὑπεναντίους Ισραηλ
-  And there was a terror of the Lord upon all the kingdoms of the land, when they heard that the Lord <u>fought</u> against the enemies of Israel.
-- **2 Aanv 32:8** μετ᾿ αὐτοῦ βραχίονες σάρκινοι μεθ᾿ ἡμῶν δὲ κύριος ὁ θεὸς ἡμῶν τοῦ σῴζειν καὶ τοῦ **πολεμεῖν** τὸν πόλεμον ἡμῶν καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Εζεκιου βασιλέως Ιουδα
-  With him are arms of flesh; but with us is the Lord our God to save us, and to <u>fight</u> our battle. And the people were encouraged at the words of Ezekias king of Juda.
-- **2 Esdr 14:14** ἐν τόπῳ οὗ ἐὰν ἀκούσητε τὴν φωνὴν τῆς κερατίνης ἐκεῖ συναχθήσεσθε πρὸς ἡμᾶς καὶ ὁ θεὸς ἡμῶν **πολεμήσει** περὶ ἡμῶν
-  In whatsoever place ye shall hear the sound of the cornet, thither gather yourselves together to us; and our God shall <u>fight</u> for us.
-- **4 Makk 4:21** ἐφ᾿ οἷς ἀγανακτήσασα ἡ θεία δίκη αὐτὸν αὐτοῖς τὸν Ἀντίοχον **ἐπολέμωσεν**
-  —
-  NB: Rahlfs leest ἐπολέμωσεν (van πολεμόω, tot vijand maken); Brentons Griekse tekst leest ἐπολέμησεν. Niet in Brentons Engelse vertaling.
-  Note: Rahlfs reads ἐπολέμωσεν (from πολεμόω, make an enemy); Brenton's Greek text reads ἐπολέμησεν. Not in Brenton's English translation.
-- **Ps 34:1** τῷ Δαυιδ δίκασον κύριε τοὺς ἀδικοῦντάς με **πολέμησον** τοὺς **πολεμοῦντάς** με
-  A Psalm of David. Judge thou, O Lord, them that injure me, <u>fight</u> against them that <u>fight</u> against me.
-- **Sir 4:28** ἕως θανάτου ἀγώνισαι περὶ τῆς ἀληθείας καὶ κύριος ὁ θεὸς **πολεμήσει** ὑπὲρ σοῦ
-  Strive for the truth unto death, and the Lord shall <u>fight</u> for thee.
-- **Jes 30:32** καὶ ἔσται αὐτῷ κυκλόθεν ὅθεν ἦν αὐτῷ ἡ ἐλπὶς τῆς βοηθείας ἐφ᾿ ᾗ αὐτὸς ἐπεποίθει αὐτοὶ μετὰ αὐλῶν καὶ κιθάρας **πολεμήσουσιν** αὐτὸν ἐκ μεταβολῆς
-  And it shall happen to him from every side, that they from whom their hope of assistance was, in which he trusted, themselves shall <u>war</u> against him in turn with drums and with harp.
-- **Jes 63:10** αὐτοὶ δὲ ἠπείθησαν καὶ παρώξυναν τὸ πνεῦμα τὸ ἅγιον αὐτοῦ καὶ ἐστράφη αὐτοῖς εἰς ἔχθραν καὶ αὐτὸς **ἐπολέμησεν** αὐτούς
-  But they disobeyed, and provoked his Holy Spirit: so he turned to be an enemy, he himself <u>contended against</u> them.
-- **Jer 21:5** καὶ **πολεμήσω** ἐγὼ ὑμᾶς ἐν χειρὶ ἐκτεταμένῃ καὶ ἐν βραχίονι κραταιῷ μετὰ θυμοῦ καὶ ὀργῆς καὶ παροργισμοῦ μεγάλου
-  And I will <u>fight</u> against you with an outstretched hand and with a strong arm, with wrath and great anger.
-- **Op 2:16** μετανόησον οὖν· εἰ δὲ μή, ἔρχομαί σοι ταχύ καὶ **πολεμήσω** μετ’ αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.
-  Repent; or else I will come unto thee quickly, and will <u>fight</u> against them with the sword of my mouth. *(KJV)*
-- **Op 19:11** Καὶ εἶδον τὸν οὐρανὸν ἠνεῳγμένον, καὶ ἰδοὺ ἵππος λευκός, καὶ ὁ καθήμενος ἐπ’ αὐτὸν καλούμενος Πιστὸς καὶ Ἀληθινός, καὶ ἐν δικαιοσύνῃ κρίνει καὶ **πολεμεῖ**.
-  And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and <u>make war</u>. *(KJV)*
-
-## C. Overdrachtelijk: vijandig zijn tegen een mens of tegen elkaar
-EN: Figurative: being hostile to a person or to each other
-
-Mogelijke vertalingen: oorlog voeren · bestrijden · vijandig zijn
-Possible translations: make war · fight · be at war with
-
-- **4 Makk 11:6** νῦν ἰδὲ ἀλλότριος ὢν Θεοῦ, **πολεμεῖς** τοὺς εὐσεβοῦντας εἰς τὸν Θεόν.
-  —
-  NB: Alleen in de Griekse tekst van Brenton (11:6b). Niet in Brentons Engelse vertaling.
-  Note: Only in Brenton's Greek text (11:6b). Not in Brenton's English translation.
-- **Ps 55:2** ἐλέησόν με κύριε ὅτι κατεπάτησέν με ἄνθρωπος ὅλην τὴν ἡμέραν **πολεμῶν** ἔθλιψέν με
-  Have mercy upon me, O God; for man has trodden me down; all the day long he <u>warring</u> has afflicted me.
-- **Ps 55:3** κατεπάτησάν με οἱ ἐχθροί μου ὅλην τὴν ἡμέραν ὅτι πολλοὶ οἱ **πολεμοῦντές** με ἀπὸ ὕψους
-  Mine enemies have trodden me down all the day from the dawning of the day; for there are many <u>warring</u> against me.
-- **Ps 108:3** καὶ λόγοις μίσους ἐκύκλωσάν με καὶ **ἐπολέμησάν** με δωρεάν
-  And they have compassed me with words of hatred; and <u>fought</u> against me without a cause.
-- **Ps 119:7** μετὰ τῶν μισούντων τὴν εἰρήνην ἤμην εἰρηνικός ὅταν ἐλάλουν αὐτοῖς **ἐπολέμουν** με δωρεάν
-  I was peaceable among them that hated peace; when I spoke to them, they <u>warred</u> against me without a cause.
-- **Ps 128:1** ᾠδὴ τῶν ἀναβαθμῶν πλεονάκις **ἐπολέμησάν** με ἐκ νεότητός μου εἰπάτω δὴ Ισραηλ
-  A Song of Degrees. Many a time have they <u>warred</u> against me from my youth, let Israel now say:
-- **Ps 128:2** πλεονάκις **ἐπολέμησάν** με ἐκ νεότητός μου καὶ γὰρ οὐκ ἠδυνήθησάν μοι
-  Many a time have they <u>warred</u> against me from my youth: and yet they prevailed not against me.
-- **Job 11:19** ἡσυχάσεις γάρ καὶ οὐκ ἔσται ὁ **πολεμῶν** σε μεταβαλόμενοι δὲ πολλοί σου δεηθήσονται
-  For thou shalt be at ease, and there shall be no one to <u>fight</u> against thee; and many shall charge, and make supplication to thee.
-- **Sir 29:13** ὑπὲρ ἀσπίδα κράτους καὶ ὑπὲρ δόρυ ὁλκῆς κατέναντι ἐχθροῦ **πολεμήσει** ὑπὲρ σοῦ
-  It shall <u>fight</u> for thee against thine enemies better than a mighty shield and strong spear.
-- **Jer 1:19** καὶ **πολεμήσουσίν** σε καὶ οὐ μὴ δύνωνται πρὸς σέ διότι μετὰ σοῦ ἐγώ εἰμι τοῦ ἐξαιρεῖσθαί σε εἶπεν κύριος
-  And they shall <u>fight</u> against thee; but they shall by no means prevail against thee; because I am with thee, to deliver thee, saith the Lord.
-- **Jer 15:20** καὶ δώσω σε τῷ λαῷ τούτῳ ὡς τεῖχος ὀχυρὸν χαλκοῦν καὶ **πολεμήσουσιν** πρὸς σὲ καὶ οὐ μὴ δύνωνται πρὸς σέ διότι μετὰ σοῦ εἰμι τοῦ σῴζειν σε
-  And I will make thee to this people as a strong brazen wall; and they shall <u>fight</u> against thee, but they shall by no means prevail against thee;
-- **Jak 4:2** ἐπιθυμεῖτε, καὶ οὐκ ἔχετε· φονεύετε καὶ ζηλοῦτε, καὶ οὐ δύνασθε ἐπιτυχεῖν· μάχεσθε καὶ **πολεμεῖτε**. οὐκ ἔχετε διὰ τὸ μὴ αἰτεῖσθαι ὑμᾶς·
-  Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and <u>war</u>, yet ye have not, because ye ask not. *(KJV)*
-
-## D. Strijd in visioenen en in de hemel
-EN: Fighting in visions and in heaven
-
-Mogelijke vertalingen: oorlog voeren · strijden · krijg voeren
-Possible translations: make war · fight · wage war
-
 - **Dan(OG) 11:11** καὶ ὀργισθήσεται βασιλεὺς Αἰγύπτου καὶ **πολεμήσει** μετὰ βασιλέως βορρᾶ καὶ παραδοθήσεται ἡ συναγωγὴ εἰς τὰς χεῖρας αὐτοῦ
   —
   NB: Oude Griekse vertaling (OG); Brenton vertaalt Theodotion.
@@ -603,12 +570,18 @@ Possible translations: make war · fight · wage war
   And he said, Knowest thou, wherefore I am come to thee? and now I will return to <u>fight</u> with the prince of the Persians: and I was going in, and the prince of the Greeks came.
 - **Dan 11:11** καὶ ἀγριανθήσεται βασιλεὺς τοῦ νότου καὶ ἐξελεύσεται καὶ **πολεμήσει** μετὰ βασιλέως τοῦ βορρᾶ καὶ στήσει ὄχλον πολύν καὶ παραδοθήσεται ὁ ὄχλος ἐν χειρὶ αὐτοῦ
   And the king of the south shall be greatly enraged, and shall come forth, and shall <u>war</u> with the king of the north: and he shall raise a great multitude; but the multitude shall be delivered into his hand.
+- **Jak 4:2** ἐπιθυμεῖτε, καὶ οὐκ ἔχετε· φονεύετε καὶ ζηλοῦτε, καὶ οὐ δύνασθε ἐπιτυχεῖν· μάχεσθε καὶ **πολεμεῖτε**. οὐκ ἔχετε διὰ τὸ μὴ αἰτεῖσθαι ὑμᾶς·
+  Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and <u>war</u>, yet ye have not, because ye ask not. *(KJV)*
+- **Op 2:16** μετανόησον οὖν· εἰ δὲ μή, ἔρχομαί σοι ταχύ καὶ **πολεμήσω** μετ’ αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.
+  Repent; or else I will come unto thee quickly, and will <u>fight</u> against them with the sword of my mouth. *(KJV)*
 - **Op 12:7** Καὶ ἐγένετο πόλεμος ἐν τῷ οὐρανῷ, ὁ Μιχαὴλ καὶ οἱ ἄγγελοι αὐτοῦ τοῦ **πολεμῆσαι** μετὰ τοῦ δράκοντος. καὶ ὁ δράκων **ἐπολέμησεν** καὶ οἱ ἄγγελοι αὐτοῦ,
   And there was war in heaven: Michael and his angels <u>fought</u> against the dragon; and the dragon <u>fought</u> and his angels, *(KJV)*
 - **Op 13:4** καὶ προσεκύνησαν τῷ δράκοντι ὅτι ἔδωκεν τὴν ἐξουσίαν τῷ θηρίῳ, καὶ προσεκύνησαν τῷ θηρίῳ λέγοντες Τίς ὅμοιος τῷ θηρίῳ, καὶ τίς δύναται **πολεμῆσαι** μετ’ αὐτοῦ;
   And they worshipped the dragon which gave power unto the beast: and they worshipped the beast, saying, Who is like unto the beast? who is able to <u>make war</u> with him? *(KJV)*
 - **Op 17:14** οὗτοι μετὰ τοῦ Ἀρνίου **πολεμήσουσιν** καὶ τὸ Ἀρνίον νικήσει αὐτούς, ὅτι Κύριος κυρίων ἐστὶν καὶ Βασιλεὺς βασιλέων, καὶ οἱ μετ’ αὐτοῦ κλητοὶ καὶ ἐκλεκτοὶ καὶ πιστοί.
   These shall <u>make war</u> with the Lamb, and the Lamb shall overcome them: for he is Lord of lords, and King of kings: and they that are with him are called, and chosen, and faithful. *(KJV)*
+- **Op 19:11** Καὶ εἶδον τὸν οὐρανὸν ἠνεῳγμένον, καὶ ἰδοὺ ἵππος λευκός, καὶ ὁ καθήμενος ἐπ’ αὐτὸν καλούμενος Πιστὸς καὶ Ἀληθινός, καὶ ἐν δικαιοσύνῃ κρίνει καὶ **πολεμεῖ**.
+  And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and <u>make war</u>. *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

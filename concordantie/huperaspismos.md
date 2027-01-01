@@ -8,11 +8,8 @@ psalm 17: 36
 
 # ὑπερασπισμός
 
-## A. Bescherming, schild (God als beschermer)
-EN: Protection, shield (God as protector)
-
-Mogelijke vertalingen: bescherming · schild · beschutting
-Possible translations: protection · shield · defence
+## Vindplaatsen
+EN: Occurrences
 
 - **2 Koninkr 22:36** καὶ ἔδωκάς μοι **ὑπερασπισμὸν** σωτηρίας μου καὶ ἡ ὑπακοή σου ἐπλήθυνέν με
   And thou hast given me the <u>shield</u> of my salvation, and thy propitious dealing has increased me,
@@ -24,13 +21,6 @@ Possible translations: protection · shield · defence
   For the eyes of the Lord are upon them that love him, he is their <u>mighty protection</u> and strong stay, a defence from heat, and a cover from the sun at noon, a preservation from stumbling, and an help from falling;
   NB: Bij Brenton Sirach 31:16.
   Note: Brenton: Sir 31:16.
-
-## B. Bedekking, omhulsel
-EN: Covering
-
-Mogelijke vertalingen: bedekking · omhulsel · sluier
-Possible translations: covering · shroud · veil
-
 - **Klaagl 3:65** ἀποδώσεις αὐτοῖς **ὑπερασπισμὸν** καρδίας μόχθον σου αὐτοῖς
   Thau. Thou wilt give them as a <u>covering</u>, the grief of my heart.
 

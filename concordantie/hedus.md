@@ -10,9 +10,6 @@ voorkomens: LXX 7 · deutero 8 · Henoch 1
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: ἥδομαι (genieten); ἡδύς is “zoet, aangenaam”.
-EN: Base word: ἥδομαι (enjoy); ἡδύς is “sweet, pleasant”.
-
 - [ἡδονή](hedone.md) · zelfstandig naamwoord · genoegen, genot, lust · LXX 2 · deutero 13 · NT 5
   EN: [ἡδονή](hedone.md) · noun · pleasure, enjoyment, lust · LXX 2 · deutero 13 · NT 5
 - [ἡδέως](hedeos.md) · bijwoord · graag, met genoegen · LXX 3 · deutero 7 · NT 5
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἡδονή.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ἡδονή.
 
-## A. Aangenaam van smaak, geur, klank of gevoel
-EN: Pleasant in taste, smell, sound or feeling
-
-Mogelijke vertalingen: zoet · aangenaam · heerlijk
-Possible translations: sweet · pleasant · agreeable
+## Vindplaatsen
+EN: Occurrences
 
 - **Est 1:7** ποτήρια χρυσᾶ καὶ ἀργυρᾶ καὶ ἀνθράκινον κυλίκιον προκείμενον ἀπὸ ταλάντων τρισμυρίων οἶνος πολὺς καὶ **ἡδύς** ὃν αὐτὸς ὁ βασιλεὺς ἔπινεν
   gold and silver cups, and a small cup of carbuncle set out of the value of thirty thousand talents, abundant and <u>sweet</u> wine, which the king himself drank.
@@ -57,10 +51,22 @@ Possible translations: sweet · pleasant · agreeable
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **4 Makk 5:9** καὶ γὰρ ἀνόητον τοῦτο τὸ μὴ ἀπολαύειν τῶν χωρὶς ὀνείδους **ἡδέων** καὶ ἄδικον ἀποστρέφεσθαι τὰς τῆς φύσεως χάριτας
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
+- **4 Makk 8:23** τί ἐξάγομεν ἑαυτοὺς τοῦ **ἡδίστου** βίου καὶ ἀποστεροῦμεν ἑαυτοὺς τοῦ γλυκέος κόσμου
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
 - **4 Makk 9:29** ὡς **ἡδὺς** πᾶς θανάτου τρόπος διὰ τὴν πάτριον ἡμῶν εὐσέβειαν ἔφη τε πρὸς τὸν τύραννον
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **Gez 12:11a** ὅς ἐστιν **ἡδὺς** ἐν οἴνων διατριβαῖς ἐν τοῖς ἑαυτοῦ ὀχυρώμασιν καταλείψει ἀτιμίαν
+  He that <u>enjoys himself</u> in banquets of wine, shall leave dishonour in his own strong holds.
+- **Gez 14:23** ἐν παντὶ μεριμνῶντι ἔνεστιν περισσόν ὁ δὲ **ἡδὺς** καὶ ἀνάλγητος ἐν ἐνδείᾳ ἔσται
+  With every one who is careful there is abundance: but the <u>pleasure-taking</u> and indolent shall be in want.
 - **Hgl 2:14** καὶ ἐλθὲ σύ περιστερά μου ἐν σκέπῃ τῆς πέτρας ἐχόμενα τοῦ προτειχίσματος δεῖξόν μοι τὴν ὄψιν σου καὶ ἀκούτισόν με τὴν φωνήν σου ὅτι ἡ φωνή σου **ἡδεῖα** καὶ ἡ ὄψις σου ὡραία
   Thou art my dove, in the shelter of the rock, near the wall: shew me thy face, and cause me to hear thy voice; for thy voice is <u>sweet</u>, and thy countenance is beautiful.
 - **Sir 23:17** ψυχὴ θερμὴ ὡς πῦρ καιόμενον οὐ μὴ σβεσθῇ ἕως ἂν καταποθῇ ἄνθρωπος πόρνος ἐν σώματι σαρκὸς αὐτοῦ οὐ μὴ παύσηται ἕως ἂν ἐκκαύσῃ πῦρ ἀνθρώπῳ πόρνῳ πᾶς ἄρτος **ἡδύς** οὐ μὴ κοπάσῃ ἕως ἂν τελευτήσῃ
@@ -73,31 +79,12 @@ Possible translations: sweet · pleasant · agreeable
   The pipe and the psaltery make sweet melody: but a <u>pleasant</u> tongue is above them both.
 - **Jes 3:24** καὶ ἔσται ἀντὶ ὀσμῆς **ἡδείας** κονιορτός καὶ ἀντὶ ζώνης σχοινίῳ ζώσῃ καὶ ἀντὶ τοῦ κόσμου τῆς κεφαλῆς τοῦ χρυσίου φαλάκρωμα ἕξεις διὰ τὰ ἔργα σου καὶ ἀντὶ τοῦ χιτῶνος τοῦ μεσοπορφύρου περιζώσῃ σάκκον
   And there shall be instead of a <u>sweet</u> smell, dust; and instead of a girdle, thou shalt gird thyself with a rope; and instead of a golden ornament for the head, thou shalt have baldness on account of thy works; and instead of a tunic with a scarlet ground, thou shalt gird thyself with sackcloth.
+- **Jes 44:16** οὗ τὸ ἥμισυ αὐτοῦ κατέκαυσαν ἐν πυρὶ καὶ καύσαντες ἔπεψαν ἄρτους ἐπ᾿ αὐτῶν καὶ ἐπ᾿ αὐτοῦ κρέας ὀπτήσας ἔφαγεν καὶ ἐνεπλήσθη καὶ θερμανθεὶς εἶπεν **ἡδύ** μοι ὅτι ἐθερμάνθην καὶ εἶδον πῦρ
+  Half thereof he burns in the fire, and with half of it he bakes loaves on the coals; and having roasted flesh on it he eats, and is satisfied, and having warmed himself he says, I am <u>comfortable</u>, for I have warmed myself, and have seen the fire.
 - **Jer 38:26** διὰ τοῦτο ἐξηγέρθην καὶ εἶδον καὶ ὁ ὕπνος μου **ἡδύς** μοι ἐγενήθη
   Therefore I awaked, and beheld; and my sleep was <u>sweet</u> to me.
 - **1 Henoch 100:5** καὶ τάξει φυλακὴν ἐπὶ πάντας τοὺς δικαίους καὶ ἁγίους τῶν ἁγίων ἀγγέλων, καὶ τηρηθήσονται ὡς κόριον ὀφθαλμοῦ ἕως οὗ ἐκλείπῃ τὰ κακὰ καὶ ἁμαρτία. καὶ ἀπ᾽ ἐκείνου ὑπνώσουσιν εὐσεβεῖς ὕπνον **ἡδύν**, καὶ οὐκ ἔσται οὐκέτι ὁ ἐκφοβῶν αὐτούς.
   And over all the righteous and holy ones he will set a guard from among the holy messengers. And they will be guarded like the pupil of an eye until evil and sin cease. And from that *time* the reverent will sleep a <u>sweet</u> sleep, and there will no longer be anyone who terrifies them.
-
-## B. Van levensgenot en mensen die daarvan houden
-EN: Of enjoyment of life and people who love it
-
-Mogelijke vertalingen: genotzuchtig · aangenaam · plezierig
-Possible translations: pleasure-loving · pleasant · enjoyable
-
-- **4 Makk 5:9** καὶ γὰρ ἀνόητον τοῦτο τὸ μὴ ἀπολαύειν τῶν χωρὶς ὀνείδους **ἡδέων** καὶ ἄδικον ἀποστρέφεσθαι τὰς τῆς φύσεως χάριτας
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **4 Makk 8:23** τί ἐξάγομεν ἑαυτοὺς τοῦ **ἡδίστου** βίου καὶ ἀποστεροῦμεν ἑαυτοὺς τοῦ γλυκέος κόσμου
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **Gez 12:11a** ὅς ἐστιν **ἡδὺς** ἐν οἴνων διατριβαῖς ἐν τοῖς ἑαυτοῦ ὀχυρώμασιν καταλείψει ἀτιμίαν
-  He that <u>enjoys himself</u> in banquets of wine, shall leave dishonour in his own strong holds.
-- **Gez 14:23** ἐν παντὶ μεριμνῶντι ἔνεστιν περισσόν ὁ δὲ **ἡδὺς** καὶ ἀνάλγητος ἐν ἐνδείᾳ ἔσται
-  With every one who is careful there is abundance: but the <u>pleasure-taking</u> and indolent shall be in want.
-- **Jes 44:16** οὗ τὸ ἥμισυ αὐτοῦ κατέκαυσαν ἐν πυρὶ καὶ καύσαντες ἔπεψαν ἄρτους ἐπ᾿ αὐτῶν καὶ ἐπ᾿ αὐτοῦ κρέας ὀπτήσας ἔφαγεν καὶ ἐνεπλήσθη καὶ θερμανθεὶς εἶπεν **ἡδύ** μοι ὅτι ἐθερμάνθην καὶ εἶδον πῦρ
-  Half thereof he burns in the fire, and with half of it he bakes loaves on the coals; and having roasted flesh on it he eats, and is satisfied, and having warmed himself he says, I am <u>comfortable</u>, for I have warmed myself, and have seen the fire.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

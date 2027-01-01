@@ -10,9 +10,6 @@ voorkomens: LXX 2 · NT 1
 ## Verwante woorden
 EN: Related words
 
-Samengesteld uit ἐπί en θυμός (gemoed, drift): het hart op iets zetten.
-EN: Compound of ἐπί and θυμός (spirit, passion): to set the heart on something.
-
 - [ἐπιθυμέω](epithumeo.md) · werkwoord · begeren, verlangen · LXX 41 · deutero 14 · NT 16 · 1 Henoch 2
   EN: [ἐπιθυμέω](epithumeo.md) · verb · desire, covet · LXX 41 · deutero 14 · NT 16 · 1 Enoch 2
 - [ἐπιθυμία](epithumia.md) · zelfstandig naamwoord · begeerte, verlangen · LXX 40 · deutero 39 · NT 38
@@ -31,11 +28,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: ἐπιθυμέω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: ἐπιθυμέω.
 
-## A. Iemand die begeert
-EN: One who desires
-
-Mogelijke vertalingen: begerig · wie begeert · liefhebber
-Possible translations: one who craves · lover · desirer
+## Vindplaatsen
+EN: Occurrences
 
 - **Num 11:34** καὶ ἐκλήθη τὸ ὄνομα τοῦ τόπου ἐκείνου μνήματα τῆς ἐπιθυμίας ὅτι ἐκεῖ ἔθαψαν τὸν λαὸν τὸν **ἐπιθυμητήν**
   And the name of that place was called the Graves of Lust; for there they buried the people that <u>lusted</u>.

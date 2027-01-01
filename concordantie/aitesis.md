@@ -10,9 +10,6 @@ voorkomens: LXX 3
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: αἰτέω (vragen). αἰτία (oorzaak, aanklacht) en αἴτιος (schuldig) hebben een andere betekenis en zijn niet opgenomen.
-EN: Base word: αἰτέω (ask). αἰτία (cause, charge) and αἴτιος (guilty) have a different meaning and are not included.
-
 - [αἰτέω](aiteo.md) · werkwoord · vragen, verzoeken · LXX 74 · deutero 13 · NT 70
   EN: [αἰτέω](aiteo.md) · verb · ask, request · LXX 74 · deutero 13 · NT 70
 - [αἴτημα](aitema.md) · zelfstandig naamwoord · verzoek, wat gevraagd wordt · LXX 14 · deutero 1 · NT 3
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
 
-## A. Verzoek (het vragen zelf of wat gevraagd wordt)
-EN: Request (the asking or what is asked)
-
-Mogelijke vertalingen: verzoek · vraag · bede
-Possible translations: request · petition · plea
+## Vindplaatsen
+EN: Occurrences
 
 - **Richt(A) 8:24** καὶ εἶπεν πρὸς αὐτοὺς Γεδεων αἰτήσομαι παρ᾿ ὑμῶν **αἴτησιν** καὶ δότε μοι ἀνὴρ ἐνώτιον τῶν σκύλων αὐτοῦ ὅτι ἐνώτια χρυσᾶ πολλὰ ἦν αὐτοῖς ὅτι Ισμαηλῖται ἦσαν
   —

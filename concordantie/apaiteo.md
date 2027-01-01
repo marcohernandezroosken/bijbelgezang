@@ -10,9 +10,6 @@ voorkomens: LXX 9 · deutero 2 · NT 2
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: αἰτέω (vragen). αἰτία (oorzaak, aanklacht) en αἴτιος (schuldig) hebben een andere betekenis en zijn niet opgenomen.
-EN: Base word: αἰτέω (ask). αἰτία (cause, charge) and αἴτιος (guilty) have a different meaning and are not included.
-
 - [αἰτέω](aiteo.md) · werkwoord · vragen, verzoeken · LXX 74 · deutero 13 · NT 70
   EN: [αἰτέω](aiteo.md) · verb · ask, request · LXX 74 · deutero 13 · NT 70
 - [αἴτημα](aitema.md) · zelfstandig naamwoord · verzoek, wat gevraagd wordt · LXX 14 · deutero 1 · NT 3
@@ -43,11 +40,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: αἰτέω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: αἰτέω.
 
-## A. Terugvragen, een schuld opeisen
-EN: To ask back, claim a debt
-
-Mogelijke vertalingen: terugvragen · opeisen · terugvorderen
-Possible translations: ask back · reclaim · demand payment
+## Vindplaatsen
+EN: Occurrences
 
 - **Deut 15:2** καὶ οὕτως τὸ πρόσταγμα τῆς ἀφέσεως ἀφήσεις πᾶν χρέος ἴδιον ὃ ὀφείλει σοι ὁ πλησίον καὶ τὸν ἀδελφόν σου οὐκ **ἀπαιτήσεις** ὅτι ἐπικέκληται ἄφεσις κυρίῳ τῷ θεῷ σου
   And this is the ordinance of the release: thou shalt remit every private debt which thy neighbour owes thee, and thou shalt not <u>ask</u> payment of it from thy brother; for it has been called a release to the Lord thy God.
@@ -57,34 +51,20 @@ Possible translations: ask back · reclaim · demand payment
   but he had given the silver and the gold to Pharao. At that time the land began to be taxed to give the money at the command of Pharao; and every one as he could <u>borrowed</u> the silver and the gold of the people of the land, to give to Pharao Nechao.
 - **2 Esdr 15:7** καὶ ἐβουλεύσατο καρδία μου ἐπ᾿ ἐμέ καὶ ἐμαχεσάμην πρὸς τοὺς ἐντίμους καὶ τοὺς ἄρχοντας καὶ εἶπα αὐτοῖς **ἀπαιτήσει** ἀνὴρ τὸν ἀδελφὸν αὐτοῦ ὑμεῖς **ἀπαιτεῖτε** καὶ ἔδωκα ἐπ᾿ αὐτοὺς ἐκκλησίαν μεγάλην
   And my heart took counsel within me, and I contended against the nobles, and the princes, and I said to them, Should every man <u>demand</u> of his brother what ye <u>demand</u>? And I appointed against them a great assembly,
+- **Wijsh 15:8** καὶ κακόμοχθος θεὸν μάταιον ἐκ τοῦ αὐτοῦ πλάσσει πηλοῦ ὃς πρὸ μικροῦ ἐκ γῆς γενηθεὶς μετ᾿ ὀλίγον πορεύεται ἐξ ἧς ἐλήμφθη τὸ τῆς ψυχῆς **ἀπαιτηθεὶς** χρέος
+  And employing his labours lewdly, he maketh a vain god of the same clay, even he which a little before was made of earth himself, and within a little while after returneth to the same, out of the which he was taken, when his life which was lent him shall be <u>demanded</u>.
 - **Sir 20:15** ὀλίγα δώσει καὶ πολλὰ ὀνειδίσει καὶ ἀνοίξει τὸ στόμα αὐτοῦ ὡς κῆρυξ σήμερον δανιεῖ καὶ αὔριον **ἀπαιτήσει** μισητὸς ἄνθρωπος ὁ τοιοῦτος
   He giveth little, and upbraideth much; he openeth his mouth like a crier; to-day he lendeth, and to-morrow will he <u>ask</u> it again: such an one is to be hated of God and man.
-- **Lk 6:30** παντὶ αἰτοῦντί σε δίδου, καὶ ἀπὸ τοῦ αἴροντος τὰ σὰ μὴ **ἀπαίτει**.
-  Give to every man that asketh of thee; and of him that taketh away thy goods <u>ask</u> them not again. *(KJV)*
-
-## B. Afpersen: heersers die eisen stellen
-EN: To exact: rulers who make demands
-
-Mogelijke vertalingen: afpersen · uitbuiten · eisen
-Possible translations: exact · extort · demand
-
 - **Jes 3:12** λαός μου οἱ πράκτορες ὑμῶν καλαμῶνται ὑμᾶς καὶ οἱ **ἀπαιτοῦντες** κυριεύουσιν ὑμῶν λαός μου οἱ μακαρίζοντες ὑμᾶς πλανῶσιν ὑμᾶς καὶ τὸν τρίβον τῶν ποδῶν ὑμῶν ταράσσουσιν
   O my people, your <u>exactors</u> strip you, and extortioners rule over you: O my people, they that pronounce you blessed lead you astray, and pervert the path of your feet.
 - **Jes 9:3** διότι ἀφῄρηται ὁ ζυγὸς ὁ ἐπ᾿ αὐτῶν κείμενος καὶ ἡ ῥάβδος ἡ ἐπὶ τοῦ τραχήλου αὐτῶν τὴν γὰρ ῥάβδον τῶν **ἀπαιτούντων** διεσκέδασεν κύριος ὡς τῇ ἡμέρᾳ τῇ ἐπὶ Μαδιαμ
   Because the yoke that was laid upon them has been taken away, and the rod that was on their neck: for he has broken the rod of the <u>exactors</u>, as in the day of Madiam.
 - **Jes 14:4** καὶ λήμψῃ τὸν θρῆνον τοῦτον ἐπὶ τὸν βασιλέα Βαβυλῶνος καὶ ἐρεῖς ἐν τῇ ἡμέρᾳ ἐκείνῃ πῶς ἀναπέπαυται ὁ **ἀπαιτῶν** καὶ ἀναπέπαυται ὁ ἐπισπουδαστής
   And thou shalt take up this lamentation against the king of Babylon, How has the <u>extortioner</u> ceased, and the taskmaster ceased!
-
-## C. Het leven of de ziel die teruggevraagd wordt
-EN: The life or soul that is asked back
-
-Mogelijke vertalingen: opeisen · terugvragen · opvragen
-Possible translations: require · demand back · claim
-
-- **Wijsh 15:8** καὶ κακόμοχθος θεὸν μάταιον ἐκ τοῦ αὐτοῦ πλάσσει πηλοῦ ὃς πρὸ μικροῦ ἐκ γῆς γενηθεὶς μετ᾿ ὀλίγον πορεύεται ἐξ ἧς ἐλήμφθη τὸ τῆς ψυχῆς **ἀπαιτηθεὶς** χρέος
-  And employing his labours lewdly, he maketh a vain god of the same clay, even he which a little before was made of earth himself, and within a little while after returneth to the same, out of the which he was taken, when his life which was lent him shall be <u>demanded</u>.
 - **Jes 30:33** σὺ γὰρ πρὸ ἡμερῶν **ἀπαιτηθήσῃ** μὴ καὶ σοὶ ἡτοιμάσθη βασιλεύειν φάραγγα βαθεῖαν ξύλα κείμενα πῦρ καὶ ξύλα πολλά ὁ θυμὸς κυρίου ὡς φάραγξ ὑπὸ θείου καιομένη
   For thou shalt be <u>required</u> before thy time: has it been prepared for thee also to reign? nay, God has prepared for thee a deep trench, wood piled, fire and much wood: the wrath of the Lord shall be as a trench kindled with sulphur.
+- **Lk 6:30** παντὶ αἰτοῦντί σε δίδου, καὶ ἀπὸ τοῦ αἴροντος τὰ σὰ μὴ **ἀπαίτει**.
+  Give to every man that asketh of thee; and of him that taketh away thy goods <u>ask</u> them not again. *(KJV)*
 - **Lk 12:20** εἶπεν δὲ αὐτῷ ὁ Θεός Ἄφρων, ταύτῃ τῇ νυκτὶ τὴν ψυχήν σου **ἀπαιτοῦσιν** ἀπὸ σοῦ· ἃ δὲ ἡτοίμασας, τίνι ἔσται;
   But God said unto him, Thou fool, this night thy soul shall be <u>required</u> of thee: then whose shall those things be, which thou hast provided? *(KJV)*
 

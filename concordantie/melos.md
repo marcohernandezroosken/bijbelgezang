@@ -11,9 +11,6 @@ jakobos 4: 1
 ## Verwante woorden
 EN: Related words
 
-μέλος is zowel “lichaamsdeel” als “lied, melodie”. μελίζω (in stukken verdelen) hoort bij het eerste, εὐμελής en παμμελής bij het tweede.
-EN: μέλος is both “limb” and “song, melody”. μελίζω (cut in pieces) belongs to the first, εὐμελής and παμμελής to the second.
-
 - [μελίζω](melizo.md) · werkwoord · in stukken verdelen · LXX 7
   EN: [μελίζω](melizo.md) · verb · cut in pieces · LXX 7
 
@@ -30,11 +27,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
 EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
-## A. Deel van het lichaam of stuk van een offerdier
-EN: Part of the body or piece of a sacrificial animal
-
-Mogelijke vertalingen: lichaamsdeel · lid · stuk
-Possible translations: limb · member · piece
+## Vindplaatsen
+EN: Occurrences
 
 - **Ex 29:17** καὶ τὸν κριὸν διχοτομήσεις κατὰ **μέλη** καὶ πλυνεῖς τὰ ἐνδόσθια καὶ τοὺς πόδας ὕδατι καὶ ἐπιθήσεις ἐπὶ τὰ διχοτομήματα σὺν τῇ κεφαλῇ
   And thou shalt divide the ram by his several <u>limbs</u>, and thou shalt wash the inward parts and the feet with water, and thou shalt put them on the divided parts with the head.
@@ -62,6 +56,14 @@ Possible translations: limb · member · piece
   —
   NB: Niet in Brentons Engelse vertaling.
   Note: Not in Brenton's English translation.
+- **3 Makk 5:25** οἱ δὲ Ιουδαῖοι κατὰ τὸν ἀμερῆ ψυχουλκούμενοι χρόνον πολύδακρυν ἱκετείαν ἐν **μέλεσιν** γοεροῖς τείνοντες τὰς χεῖρας εἰς τὸν οὐρανὸν ἐδέοντο τοῦ μεγίστου θεοῦ πάλιν αὐτοῖς βοηθῆσαι συντόμως
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
+- **3 Makk 6:32** καταλήξαντες δὲ θρήνων πανόδυρτον **μέλος** ἀνέλαβον ᾠδὴν πάτριον τὸν σωτῆρα καὶ τερατοποιὸν αἰνοῦντες θεόν οἰμωγήν τε πᾶσαν καὶ κωκυτὸν ἀπωσάμενοι χοροὺς συνίσταντο εὐφροσύνης εἰρηνικῆς σημεῖον
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
 - **4 Makk 9:14** καὶ κατὰ πᾶν **μέλος** κλώμενος ἐκακηγόρει λέγων
   —
   NB: Niet in Brentons Engelse vertaling.
@@ -76,17 +78,28 @@ Possible translations: limb · member · piece
   Note: Not in Brenton's English translation.
 - **Job 9:28** σείομαι πᾶσιν τοῖς **μέλεσιν** οἶδα γὰρ ὅτι οὐκ ἀθῷόν με ἐάσεις
   I quake in all my <u>limbs</u>, for I know that thou wilt not leave me alone as innocent.
+- **Sir 32:6** ἐν κατασκευάσματι χρυσῷ σφραγὶς σμαράγδου **μέλος** μουσικῶν ἐφ᾿ ἡδεῖ οἴνῳ
+  As a signet of an emerald set in a work of gold, so is the <u>melody</u> of music with pleasant wine.
+  NB: Bij Brenton 35:6.
+  Note: Brenton: 35:6.
+- **Sir 40:21** αὐλὸς καὶ ψαλτήριον ἡδύνουσιν **μέλη** καὶ ὑπὲρ ἀμφότερα γλῶσσα ἡδεῖα
+  The pipe and the psaltery make sweet <u>melody</u>: but a pleasant tongue is above them both.
+  NB: Brentons Griekse tekst leest hier μέλι.
+  Note: Brenton's Greek text reads μέλι here.
+- **Sir 44:5** ἐκζητοῦντες **μέλη** μουσικῶν καὶ διηγούμενοι ἔπη ἐν γραφῇ
+  such as found out musical <u>tunes</u>, and recited verses in writing:
+- **Sir 47:9** καὶ ἔστησεν ψαλτῳδοὺς κατέναντι τοῦ θυσιαστηρίου καὶ ἐξ ἠχοῦς αὐτῶν γλυκαίνειν **μέλη**
+  He set singers also before the altar, that by their voices they might make sweet <u>melody</u>, and daily sing praises in their songs.
 - **Sir 50:12** ἐν δὲ τῷ δέχεσθαι **μέλη** ἐκ χειρῶν ἱερέων καὶ αὐτὸς ἑστὼς παρ᾿ ἐσχάρᾳ βωμοῦ κυκλόθεν αὐτοῦ στέφανος ἀδελφῶν ὡς βλάστημα κέδρων ἐν τῷ Λιβάνῳ καὶ ἐκύκλωσαν αὐτὸν ὡς στελέχη φοινίκων
   When he took the <u>portions</u> out of the priests' hands, he himself stood by the hearth of the altar, compassed with his brethren round about, as a young cedar in Libanus; and as palm trees compassed they him round about.
+- **Sir 50:18** καὶ ᾔνεσαν οἱ ψαλτῳδοὶ ἐν φωναῖς αὐτῶν ἐν πλείστῳ ἤχῳ ἐγλυκάνθη **μέλος**
+  The singers also sang praises with their voices, with great variety of sounds was there made sweet <u>melody</u>.
+- **Micha 2:4** ἐν τῇ ἡμέρᾳ ἐκείνῃ λημφθήσεται ἐφ᾿ ὑμᾶς παραβολή καὶ θρηνηθήσεται θρῆνος ἐν **μέλει** λέγων ταλαιπωρίᾳ ἐταλαιπωρήσαμεν μερὶς λαοῦ μου κατεμετρήθη ἐν σχοινίῳ καὶ οὐκ ἦν ὁ κωλύσων αὐτὸν τοῦ ἀποστρέψαι οἱ ἀγροὶ ἡμῶν διεμερίσθησαν
+  In that day shall a parable be taken up against you, and a <u>plaintive</u> lamentation shall be uttered, saying, We are thoroughly miserable: the portion of my people has been measured out with a line, and there was none to hinder him so as to turn him back; your fields have been divided.
+- **Ezech 2:10** καὶ ἀνείλησεν αὐτὴν ἐνώπιον ἐμοῦ καὶ ἐν αὐτῇ γεγραμμένα ἦν τὰ ὄπισθεν καὶ τὰ ἔμπροσθεν καὶ ἐγέγραπτο εἰς αὐτὴν θρῆνος καὶ **μέλος** καὶ οὐαί
+  And he unrolled it before me: and in it the front and the back were written upon: and there was written in it Lamentation, and mournful <u>song</u>, and woe.
 - **Ezech 24:6** διὰ τοῦτο τάδε λέγει κύριος ὦ πόλις αἱμάτων λέβης ἐν ᾧ ἐστιν ἰὸς ἐν αὐτῷ καὶ ὁ ἰὸς οὐκ ἐξῆλθεν ἐξ αὐτῆς κατὰ **μέλος** αὐτῆς ἐξήνεγκεν οὐκ ἔπεσεν ἐπ᾿ αὐτὴν κλῆρος
   Therefore thus saith the Lord; O bloody city, the caldron in which there is scum, and the scum has not gone out of, she has brought it forth <u>piece by piece</u>, no lot has fallen upon it.
-
-## B. De lichaamsdelen als werktuig of strijdperk van zonde en gerechtigheid
-EN: The members as instrument or battlefield of sin and righteousness
-
-Mogelijke vertalingen: lichaamsdelen · leden · ledematen
-Possible translations: members · limbs · parts of the body
-
 - **Mt 5:29** εἰ δὲ ὁ ὀφθαλμός σου ὁ δεξιὸς σκανδαλίζει σε, ἔξελε αὐτὸν καὶ βάλε ἀπὸ σοῦ· συμφέρει γάρ σοι ἵνα ἀπόληται ἓν τῶν **μελῶν** σου καὶ μὴ ὅλον τὸ σῶμά σου βληθῇ εἰς γέενναν.
   And if thy right eye offend thee, pluck it out, and cast it from thee: for it is profitable for thee that one of thy <u>members</u> should perish, and not that thy whole body should be cast into hell. *(KJV)*
 - **Mt 5:30** καὶ εἰ ἡ δεξιά σου χεὶρ σκανδαλίζει σε, ἔκκοψον αὐτὴν καὶ βάλε ἀπὸ σοῦ· συμφέρει γάρ σοι ἵνα ἀπόληται ἓν τῶν **μελῶν** σου καὶ μὴ ὅλον τὸ σῶμά σου εἰς γέενναν ἀπέλθῃ.
@@ -99,21 +112,6 @@ Possible translations: members · limbs · parts of the body
   For when we were in the flesh, the motions of sins, which were by the law, did work in our <u>members</u> to bring forth fruit unto death. *(KJV)*
 - **Rom 7:23** βλέπω δὲ ἕτερον νόμον ἐν τοῖς **μέλεσίν** μου ἀντιστρατευόμενον τῷ νόμῳ τοῦ νοός μου καὶ αἰχμαλωτίζοντά με ἐν τῷ νόμῳ τῆς ἁμαρτίας τῷ ὄντι ἐν τοῖς **μέλεσίν** μου.
   But I see another law in my <u>members</u>, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my <u>members</u>. *(KJV)*
-- **Kol 3:5** Νεκρώσατε οὖν τὰ **μέλη** τὰ ἐπὶ τῆς γῆς, πορνείαν, ἀκαθαρσίαν, πάθος, ἐπιθυμίαν κακήν, καὶ τὴν πλεονεξίαν ἥτις ἐστὶν εἰδωλολατρεία,
-  Mortify therefore your <u>members</u> which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry: *(KJV)*
-- **Jak 3:5** οὕτως καὶ ἡ γλῶσσα μικρὸν **μέλος** ἐστὶν καὶ μεγάλα αὐχεῖ. ἰδοὺ ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει·
-  Even so the tongue is a little <u>member</u>, and boasteth great things. Behold, how great a matter a little fire kindleth! *(KJV)*
-- **Jak 3:6** καὶ ἡ γλῶσσα πῦρ, ὁ κόσμος τῆς ἀδικίας, ἡ γλῶσσα καθίσταται ἐν τοῖς **μέλεσιν** ἡμῶν, ἡ σπιλοῦσα ὅλον τὸ σῶμα καὶ φλογίζουσα τὸν τροχὸν τῆς γενέσεως καὶ φλογιζομένη ὑπὸ τῆς γεέννης.
-  And the tongue is a fire, a world of iniquity: so is the tongue among our <u>members</u>, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell. *(KJV)*
-- **Jak 4:1** Πόθεν πόλεμοι καὶ πόθεν μάχαι ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς **μέλεσιν** ὑμῶν;
-  From whence come wars and fightings among you? come they not hence, even of your lusts that war in your <u>members</u>? *(KJV)*
-
-## C. Leden van het lichaam van de Gezalfde
-EN: Members of the body of the Anointed
-
-Mogelijke vertalingen: lid · leden · lichaamsdelen
-Possible translations: member · members · limbs
-
 - **Rom 12:4** καθάπερ γὰρ ἐν ἑνὶ σώματι πολλὰ **μέλη** ἔχομεν, τὰ δὲ **μέλη** πάντα οὐ τὴν αὐτὴν ἔχει πρᾶξιν,
   For as we have many <u>members</u> in one body, and all <u>members</u> have not the same office: *(KJV)*
 - **Rom 12:5** οὕτως οἱ πολλοὶ ἓν σῶμά ἐσμεν ἐν Χριστῷ, τὸ δὲ καθ’ εἷς ἀλλήλων **μέλη**.
@@ -142,39 +140,14 @@ Possible translations: member · members · limbs
   Wherefore putting away lying, speak every man truth with his neighbour: for we are <u>members</u> one of another. *(KJV)*
 - **Ef 5:30** ὅτι **μέλη** ἐσμὲν τοῦ σώματος αὐτοῦ.
   For we are <u>members</u> of his body, of his flesh, and of his bones. *(KJV)*
-
-## D. Lied, melodie (ander gebruik van hetzelfde woord)
-EN: Song, melody (another use of the same word)
-
-Mogelijke vertalingen: lied · melodie · wijs
-Possible translations: song · melody · tune
-
-- **3 Makk 5:25** οἱ δὲ Ιουδαῖοι κατὰ τὸν ἀμερῆ ψυχουλκούμενοι χρόνον πολύδακρυν ἱκετείαν ἐν **μέλεσιν** γοεροῖς τείνοντες τὰς χεῖρας εἰς τὸν οὐρανὸν ἐδέοντο τοῦ μεγίστου θεοῦ πάλιν αὐτοῖς βοηθῆσαι συντόμως
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **3 Makk 6:32** καταλήξαντες δὲ θρήνων πανόδυρτον **μέλος** ἀνέλαβον ᾠδὴν πάτριον τὸν σωτῆρα καὶ τερατοποιὸν αἰνοῦντες θεόν οἰμωγήν τε πᾶσαν καὶ κωκυτὸν ἀπωσάμενοι χοροὺς συνίσταντο εὐφροσύνης εἰρηνικῆς σημεῖον
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
-- **Sir 32:6** ἐν κατασκευάσματι χρυσῷ σφραγὶς σμαράγδου **μέλος** μουσικῶν ἐφ᾿ ἡδεῖ οἴνῳ
-  As a signet of an emerald set in a work of gold, so is the <u>melody</u> of music with pleasant wine.
-  NB: Bij Brenton 35:6.
-  Note: Brenton: 35:6.
-- **Sir 40:21** αὐλὸς καὶ ψαλτήριον ἡδύνουσιν **μέλη** καὶ ὑπὲρ ἀμφότερα γλῶσσα ἡδεῖα
-  The pipe and the psaltery make sweet <u>melody</u>: but a pleasant tongue is above them both.
-  NB: Brentons Griekse tekst leest hier μέλι.
-  Note: Brenton's Greek text reads μέλι here.
-- **Sir 44:5** ἐκζητοῦντες **μέλη** μουσικῶν καὶ διηγούμενοι ἔπη ἐν γραφῇ
-  such as found out musical <u>tunes</u>, and recited verses in writing:
-- **Sir 47:9** καὶ ἔστησεν ψαλτῳδοὺς κατέναντι τοῦ θυσιαστηρίου καὶ ἐξ ἠχοῦς αὐτῶν γλυκαίνειν **μέλη**
-  He set singers also before the altar, that by their voices they might make sweet <u>melody</u>, and daily sing praises in their songs.
-- **Sir 50:18** καὶ ᾔνεσαν οἱ ψαλτῳδοὶ ἐν φωναῖς αὐτῶν ἐν πλείστῳ ἤχῳ ἐγλυκάνθη **μέλος**
-  The singers also sang praises with their voices, with great variety of sounds was there made sweet <u>melody</u>.
-- **Micha 2:4** ἐν τῇ ἡμέρᾳ ἐκείνῃ λημφθήσεται ἐφ᾿ ὑμᾶς παραβολή καὶ θρηνηθήσεται θρῆνος ἐν **μέλει** λέγων ταλαιπωρίᾳ ἐταλαιπωρήσαμεν μερὶς λαοῦ μου κατεμετρήθη ἐν σχοινίῳ καὶ οὐκ ἦν ὁ κωλύσων αὐτὸν τοῦ ἀποστρέψαι οἱ ἀγροὶ ἡμῶν διεμερίσθησαν
-  In that day shall a parable be taken up against you, and a <u>plaintive</u> lamentation shall be uttered, saying, We are thoroughly miserable: the portion of my people has been measured out with a line, and there was none to hinder him so as to turn him back; your fields have been divided.
-- **Ezech 2:10** καὶ ἀνείλησεν αὐτὴν ἐνώπιον ἐμοῦ καὶ ἐν αὐτῇ γεγραμμένα ἦν τὰ ὄπισθεν καὶ τὰ ἔμπροσθεν καὶ ἐγέγραπτο εἰς αὐτὴν θρῆνος καὶ **μέλος** καὶ οὐαί
-  And he unrolled it before me: and in it the front and the back were written upon: and there was written in it Lamentation, and mournful <u>song</u>, and woe.
+- **Kol 3:5** Νεκρώσατε οὖν τὰ **μέλη** τὰ ἐπὶ τῆς γῆς, πορνείαν, ἀκαθαρσίαν, πάθος, ἐπιθυμίαν κακήν, καὶ τὴν πλεονεξίαν ἥτις ἐστὶν εἰδωλολατρεία,
+  Mortify therefore your <u>members</u> which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry: *(KJV)*
+- **Jak 3:5** οὕτως καὶ ἡ γλῶσσα μικρὸν **μέλος** ἐστὶν καὶ μεγάλα αὐχεῖ. ἰδοὺ ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει·
+  Even so the tongue is a little <u>member</u>, and boasteth great things. Behold, how great a matter a little fire kindleth! *(KJV)*
+- **Jak 3:6** καὶ ἡ γλῶσσα πῦρ, ὁ κόσμος τῆς ἀδικίας, ἡ γλῶσσα καθίσταται ἐν τοῖς **μέλεσιν** ἡμῶν, ἡ σπιλοῦσα ὅλον τὸ σῶμα καὶ φλογίζουσα τὸν τροχὸν τῆς γενέσεως καὶ φλογιζομένη ὑπὸ τῆς γεέννης.
+  And the tongue is a fire, a world of iniquity: so is the tongue among our <u>members</u>, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell. *(KJV)*
+- **Jak 4:1** Πόθεν πόλεμοι καὶ πόθεν μάχαι ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν στρατευομένων ἐν τοῖς **μέλεσιν** ὑμῶν;
+  From whence come wars and fightings among you? come they not hence, even of your lusts that war in your <u>members</u>? *(KJV)*
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

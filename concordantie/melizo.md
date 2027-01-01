@@ -10,9 +10,6 @@ voorkomens: LXX 7
 ## Verwante woorden
 EN: Related words
 
-μέλος is zowel “lichaamsdeel” als “lied, melodie”. μελίζω (in stukken verdelen) hoort bij het eerste, εὐμελής en παμμελής bij het tweede.
-EN: μέλος is both “limb” and “song, melody”. μελίζω (cut in pieces) belongs to the first, εὐμελής and παμμελής to the second.
-
 - [μέλος](melos.md) · zelfstandig naamwoord · lichaamsdeel, lid; ook: lied · LXX 11 · deutero 16 · NT 34
   EN: [μέλος](melos.md) · noun · limb, member; also: song · LXX 11 · deutero 16 · NT 34
 
@@ -29,11 +26,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μέλος.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: μέλος.
 
-## A. In stukken verdelen (offerdier, lichaam)
-EN: To cut in pieces (sacrificial animal, body)
-
-Mogelijke vertalingen: in stukken snijden · verdelen · ontleden
-Possible translations: cut in pieces · divide · dismember
+## Vindplaatsen
+EN: Occurrences
 
 - **Lev 1:6** καὶ ἐκδείραντες τὸ ὁλοκαύτωμα **μελιοῦσιν** αὐτὸ κατὰ μέλη
   And having flayed the whole burnt-offering, they shall <u>divide</u> it by its limbs.

@@ -8,11 +8,8 @@ psalm 17: 43
 
 # λεαίνω
 
-## A. Vijanden fijnmaken als slijk
-EN: Grinding enemies like mire
-
-Mogelijke vertalingen: fijnstampen · vermalen · platwalsen
-Possible translations: grind · crush · tread flat
+## Vindplaatsen
+EN: Occurrences
 
 - **2 Koninkr 22:43** καὶ **ἐλέανα** αὐτοὺς ὡς χοῦν γῆς ὡς πηλὸν ἐξόδων ἐλέπτυνα αὐτούς
   And I ground them as the dust of the earth, I <u>beat them small</u> as the mire of the streets.
@@ -20,13 +17,6 @@ Possible translations: grind · crush · tread flat
   I will <u>grind</u> them as the mud of the streets: and I will beat them small as dust before the wind.
   NB: Brenton keert de twee helften om: ὡς πηλὸν πλατειῶν λεανῶ = "grind them as the mud of the streets".
   Note: Brenton reverses the two halves: ὡς πηλὸν πλατειῶν λεανῶ = "grind them as the mud of the streets".
-
-## B. Glad slijten, uitslijten (water op stenen)
-EN: Wearing smooth, wearing away (water on stones)
-
-Mogelijke vertalingen: uitslijten · gladslijpen · afslijten
-Possible translations: wear away · smooth · erode
-
 - **Job 14:19** λίθους **ἐλέαναν** ὕδατα καὶ κατέκλυσεν ὕδατα ὕπτια τοῦ χώματος τῆς γῆς καὶ ὑπομονὴν ἀνθρώπου ἀπώλεσας
   The waters <u>wear</u> the stones, and waters falling headlong overflow a heap of the earth: and thou destroyest the hope of man.
 

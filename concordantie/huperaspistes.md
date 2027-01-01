@@ -8,16 +8,17 @@ psalm 17: 3, 31
 
 # ὑπερασπιστής
 
-## A. God als beschermer of schild van wie op Hem vertrouwt
-EN: God as protector or shield of those who trust in him
-
-Mogelijke vertalingen: beschermer · schild · verdediger
-Possible translations: protector · shield · defender
+## Vindplaatsen
+EN: Occurrences
 
 - **2 Koninkr 22:3** ὁ θεός μου φύλαξ ἔσται μου πεποιθὼς ἔσομαι ἐπ᾿ αὐτῷ **ὑπερασπιστής** μου καὶ κέρας σωτηρίας μου ἀντιλήμπτωρ μου καὶ καταφυγή μου σωτηρίας μου ἐξ ἀδίκου σώσεις με
   my God; he shall be to me my guard, I will trust in him: he is my <u>protector</u>, and the horn of my salvation, my helper, and my sure refuge; thou shalt save me from the unjust man.
 - **2 Koninkr 22:31** ὁ ἰσχυρός ἄμωμος ἡ ὁδὸς αὐτοῦ τὸ ῥῆμα κυρίου κραταιόν πεπυρωμένον **ὑπερασπιστής** ἐστιν πᾶσιν τοῖς πεποιθόσιν ἐπ᾿ αὐτῷ
   As for the Mighty One, his way is blameless: the word of the Lord is strong and tried in the fire: he is a <u>protector</u> to all that put their trust in him.
+- **4 Makk 3:12** Ὅθεν τῶν **ὑπερασπιστῶν** ἐπὶ τῇ τοῦ βασιλέως ἐπιθυμία σχετλιαζόντων, δύο νεανίσκοι στρατιῶται καρτεροὶ καταιδεσθέντες τὴν τοῦ βασιλέως ἐπιθυμίαν, τὰς πανοπλίας καθωπλίσαντο, καὶ κάλπην λαβόντες ὑπερέβησαν τοὺς τῶν πολεμίων χάρακας·
+  —
+  NB: Alleen in de Griekse tekst van Brenton; Rahlfs leest ὑπασπιστῶν (schilddragers). 4 Makkabeeën is niet in Brentons Engelse vertaling.
+  Note: Only in Brenton's Greek text; Rahlfs reads ὑπασπιστῶν (shield-bearers). 4 Maccabees is not in Brenton's English translation.
 - **Ps 17:3** κύριος στερέωμά μου καὶ καταφυγή μου καὶ ῥύστης μου ὁ θεός μου βοηθός μου καὶ ἐλπιῶ ἐπ᾿ αὐτόν **ὑπερασπιστής** μου καὶ κέρας σωτηρίας μου ἀντιλήμπτωρ μου
   The Lord is my firm support, and my refuge, and my deliverer; my God is my helper, I will hope in him; he is my <u>defender</u>, and the horn of my salvation, and my helper.
 - **Ps 17:31** ὁ θεός μου ἄμωμος ἡ ὁδὸς αὐτοῦ τὰ λόγια κυρίου πεπυρωμένα **ὑπερασπιστής** ἐστιν πάντων τῶν ἐλπιζόντων ἐπ᾿ αὐτόν
@@ -56,17 +57,6 @@ Possible translations: protector · shield · defender
   —
   NB: Niet in Brenton.
   Note: Not in Brenton.
-
-## B. Mensen: schilddragers, lijfwacht
-EN: People: shield-bearers, bodyguard
-
-Mogelijke vertalingen: schilddragers · lijfwacht · wapendragers
-Possible translations: shield-bearers · bodyguard · armour-bearers
-
-- **4 Makk 3:12** Ὅθεν τῶν **ὑπερασπιστῶν** ἐπὶ τῇ τοῦ βασιλέως ἐπιθυμία σχετλιαζόντων, δύο νεανίσκοι στρατιῶται καρτεροὶ καταιδεσθέντες τὴν τοῦ βασιλέως ἐπιθυμίαν, τὰς πανοπλίας καθωπλίσαντο, καὶ κάλπην λαβόντες ὑπερέβησαν τοὺς τῶν πολεμίων χάρακας·
-  —
-  NB: Alleen in de Griekse tekst van Brenton; Rahlfs leest ὑπασπιστῶν (schilddragers). 4 Makkabeeën is niet in Brentons Engelse vertaling.
-  Note: Only in Brenton's Greek text; Rahlfs reads ὑπασπιστῶν (shield-bearers). 4 Maccabees is not in Brenton's English translation.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

@@ -10,9 +10,6 @@ voorkomens: deutero 13
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: μάχομαι (vechten). Of μάχαιρα (zwaard, mes) hierbij hoort, is onzeker; dat woord is daarom niet opgenomen.
-EN: Base word: μάχομαι (fight). Whether μάχαιρα (sword, knife) belongs here is uncertain, so it is not included.
-
 - [μάχη](mache.md) · zelfstandig naamwoord · gevecht, twist · LXX 17 · deutero 15 · NT 4
   EN: [μάχη](mache.md) · noun · fight, strife · LXX 17 · deutero 15 · NT 4
 - [μάχομαι](machomai.md) · werkwoord · vechten, twisten · LXX 20 · deutero 2 · NT 4
@@ -65,11 +62,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: μάχη, μάχομαι.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: μάχη, μάχομαι.
 
-## A. Bondgenoot van een volk of vorst
-EN: Ally of a people or ruler
-
-Mogelijke vertalingen: bondgenoot · medestrijder · helper
-Possible translations: ally · fellow fighter · helper
+## Vindplaatsen
+EN: Occurrences
 
 - **1 Makk 8:20** Ιουδας ὁ καὶ Μακκαβαῖος καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ τὸ πλῆθος τῶν Ιουδαίων ἀπέστειλαν ἡμᾶς πρὸς ὑμᾶς στῆσαι μεθ᾿ ὑμῶν συμμαχίαν καὶ εἰρήνην καὶ γραφῆναι ἡμᾶς **συμμάχους** καὶ φίλους ὑμῶν
   Judas Maccabeus with his brethren, and the people of the Jews, have sent us unto you, to make a confederacy and peace with you, and that we might be registered your <u>confederates</u> and friends.
@@ -89,13 +83,6 @@ Possible translations: ally · fellow fighter · helper
   For he had heard say, that the Romans had called the Jews their friends and <u>confederates</u> and brethren; and that they had entertained the ambassadors of Simon honourably:
 - **1 Makk 15:17** οἱ πρεσβευταὶ τῶν Ιουδαίων ἦλθον πρὸς ἡμᾶς φίλοι ἡμῶν καὶ **σύμμαχοι** ἀνανεούμενοι τὴν ἐξ ἀρχῆς φιλίαν καὶ συμμαχίαν ἀπεσταλμένοι ἀπὸ Σιμωνος τοῦ ἀρχιερέως καὶ τοῦ δήμου τῶν Ιουδαίων
   The Jews' ambassadors, our friends and <u>confederates</u>, came unto us to renew the old friendship and league, being sent from Simon the high priest, and from the people of the Jews:
-
-## B. God als medestrijder
-EN: God as fellow fighter
-
-Mogelijke vertalingen: medestrijder · bondgenoot · helper
-Possible translations: fellow fighter · ally · helper
-
 - **2 Makk 8:24** γενομένου δὲ αὐτοῖς τοῦ παντοκράτορος **συμμάχου** κατέσφαξαν τῶν πολεμίων ὑπὲρ τοὺς ἐνακισχιλίους τραυματίας δὲ καὶ τοῖς μέλεσιν ἀναπείρους τὸ πλεῖον μέρος τῆς τοῦ Νικάνορος στρατιᾶς ἐποίησαν πάντας δὲ φυγεῖν ἠνάγκασαν
   And by the <u>help</u> of the Almighty they slew above nine thousand of their enemies, and wounded and maimed the most part of Nicanor's host, and so put all to flight;
 - **2 Makk 10:16** οἱ δὲ περὶ τὸν Μακκαβαῖον ποιησάμενοι λιτανείαν καὶ ἀξιώσαντες τὸν θεὸν **σύμμαχον** αὐτοῖς γενέσθαι ἐπὶ τὰ τῶν Ιδουμαίων ὀχυρώματα ὥρμησαν

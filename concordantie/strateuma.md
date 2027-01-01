@@ -10,9 +10,6 @@ voorkomens: deutero 7 · NT 8
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: στρατός (leger). στρατεύομαι is dus letterlijk “als leger of soldaat optrekken”. Het is niet verwant aan πόλεμος (oorlog); het naamwoord bij dit werkwoord is στρατεία (veldtocht, krijgsdienst).
-EN: Base word: στρατός (army). So στρατεύομαι is literally “to march out as an army or soldier”. It is not related to πόλεμος (war); the noun that goes with this verb is στρατεία (campaign, military service).
-
 - [στρατεύω](strateuo.md) · werkwoord · te velde trekken, als soldaat dienen · LXX 3 · deutero 4 · NT 7 · alleen Brenton 1
   EN: [στρατεύω](strateuo.md) · verb · go on campaign, serve as a soldier · LXX 3 · deutero 4 · NT 7 · Brenton only 1
 - [στρατεία](strateia.md) · zelfstandig naamwoord · veldtocht, krijgsdienst · deutero 1 · NT 2 · alleen Brenton 1
@@ -65,12 +62,11 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md) in deze woordfamilie: στρατεύω.
 EN: Word from [James 4:1–2](jakobos-4-1-2.md) in this word family: στρατεύω.
 
-## A. Leger, legerafdeling, soldaten
-EN: Army, detachment, soldiers
+## Vindplaatsen
+EN: Occurrences
 
-Mogelijke vertalingen: leger · troepen · soldaten
-Possible translations: army · troops · soldiers
-
+- **Judit 11:8** ἠκούσαμεν γὰρ τὴν σοφίαν σου καὶ τὰ πανουργεύματα τῆς ψυχῆς σου καὶ ἀνηγγέλη πάσῃ τῇ γῇ ὅτι σὺ μόνος ἀγαθὸς ἐν πάσῃ βασιλείᾳ καὶ δυνατὸς ἐν ἐπιστήμῃ καὶ θαυμαστὸς ἐν **στρατεύμασιν** πολέμου
+  For we have heard of thy wisdom and thy policies, and it is reported in all the earth, that thou only art excellent in all the kingdom, and mighty in knowledge, and wonderful in <u>feats</u> of war.
 - **1 Makk 9:34** καὶ ἔγνω Βακχίδης τῇ ἡμέρᾳ τῶν σαββάτων καὶ ἦλθεν αὐτὸς καὶ πᾶν τὸ **στράτευμα** αὐτοῦ πέραν τοῦ Ιορδάνου
   Which when Bacchides understood, he came near to Jordan with all his <u>host</u> upon the sabbath day.
 - **2 Makk 5:24** ἔπεμψεν δὲ τὸν Μυσάρχην Ἀπολλώνιον μετὰ **στρατεύματος** δισμυρίους δὲ πρὸς τοῖς δισχιλίοις προστάξας τοὺς ἐν ἡλικίᾳ πάντας κατασφάξαι τὰς δὲ γυναῖκας καὶ τοὺς νεωτέρους πωλεῖν
@@ -93,28 +89,12 @@ Possible translations: army · troops · soldiers
   And when there arose a great dissension, the chief captain, fearing lest Paul should have been pulled in pieces of them, commanded the <u>soldiers</u> to go down, and to take him by force from among them, and to bring him into the castle. *(KJV)*
 - **Hand 23:27** Τὸν ἄνδρα τοῦτον συλλημφθέντα ὑπὸ τῶν Ἰουδαίων καὶ μέλλοντα ἀναιρεῖσθαι ὑπ’ αὐτῶν ἐπιστὰς σὺν τῷ **στρατεύματι** ἐξειλάμην, μαθὼν ὅτι Ῥωμαῖός ἐστιν·
   This man was taken of the Jews, and should have been killed of them: then came I with an <u>army</u>, and rescued him, having understood that he was a Roman. *(KJV)*
-
-## B. Legers in visioenen
-EN: Armies in visions
-
-Mogelijke vertalingen: legers · legermacht · troepen
-Possible translations: armies · forces · troops
-
 - **Op 9:16** καὶ ὁ ἀριθμὸς τῶν **στρατευμάτων** τοῦ ἱππικοῦ δισμυριάδες μυριάδων· ἤκουσα τὸν ἀριθμὸν αὐτῶν.
   And the number of the <u>army</u> of the horsemen were two hundred thousand thousand: and I heard the number of them. *(KJV)*
 - **Op 19:14** καὶ τὰ **στρατεύματα** τὰ ἐν τῷ οὐρανῷ ἠκολούθει αὐτῷ ἐφ’ ἵπποις λευκοῖς, ἐνδεδυμένοι βύσσινον λευκὸν καθαρόν.
   And the <u>armies</u> which were in heaven followed him upon white horses, clothed in fine linen, white and clean. *(KJV)*
 - **Op 19:19** Καὶ εἶδον τὸ θηρίον καὶ τοὺς βασιλεῖς τῆς γῆς καὶ τὰ **στρατεύματα** αὐτῶν συνηγμένα ποιῆσαι τὸν πόλεμον μετὰ τοῦ καθημένου ἐπὶ τοῦ ἵππου καὶ μετὰ τοῦ **στρατεύματος** αὐτοῦ.
   And I saw the beast, and the kings of the earth, and their <u>armies</u>, gathered together to make war against him that sat on the horse, and against his <u>army</u>. *(KJV)*
-
-## C. Krijgsverrichting
-EN: Military exploit
-
-Mogelijke vertalingen: krijgsverrichting · veldtocht · krijgskunst
-Possible translations: exploit · campaign · feat
-
-- **Judit 11:8** ἠκούσαμεν γὰρ τὴν σοφίαν σου καὶ τὰ πανουργεύματα τῆς ψυχῆς σου καὶ ἀνηγγέλη πάσῃ τῇ γῇ ὅτι σὺ μόνος ἀγαθὸς ἐν πάσῃ βασιλείᾳ καὶ δυνατὸς ἐν ἐπιστήμῃ καὶ θαυμαστὸς ἐν **στρατεύμασιν** πολέμου
-  For we have heard of thy wisdom and thy policies, and it is reported in all the earth, that thou only art excellent in all the kingdom, and mighty in knowledge, and wonderful in <u>feats</u> of war.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons

@@ -8,11 +8,8 @@ psalm 17: 3, 49
 
 # ῥύστης
 
-## A. God als redder en bevrijder
-EN: God as rescuer and deliverer
-
-Mogelijke vertalingen: redder · bevrijder · verlosser
-Possible translations: rescuer · deliverer · saviour
+## Vindplaatsen
+EN: Occurrences
 
 - **3 Makk 7:23** εὐλογητὸς ὁ **ῥύστης** Ισραηλ εἰς τοὺς ἀεὶ χρόνους αμην
   —

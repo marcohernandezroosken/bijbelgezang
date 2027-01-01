@@ -11,9 +11,6 @@ jakobos 4: 1
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: στρατός (leger). στρατεύομαι is dus letterlijk “als leger of soldaat optrekken”. Het is niet verwant aan πόλεμος (oorlog); het naamwoord bij dit werkwoord is στρατεία (veldtocht, krijgsdienst).
-EN: Base word: στρατός (army). So στρατεύομαι is literally “to march out as an army or soldier”. It is not related to πόλεμος (war); the noun that goes with this verb is στρατεία (campaign, military service).
-
 - [στρατεία](strateia.md) · zelfstandig naamwoord · veldtocht, krijgsdienst · deutero 1 · NT 2 · alleen Brenton 1
   EN: [στρατεία](strateia.md) · noun · campaign, warfare · deutero 1 · NT 2 · Brenton only 1
 - [στρατιά](stratia.md) · zelfstandig naamwoord · leger, hemelse legermacht · LXX 28 · deutero 13 · NT 2
@@ -66,11 +63,8 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
 EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
-## A. Als soldaat dienen, op veldtocht gaan
-EN: To serve as a soldier, go on campaign
-
-Mogelijke vertalingen: als soldaat dienen · te velde trekken · in krijgsdienst zijn
-Possible translations: serve as a soldier · go on campaign · march
+## Vindplaatsen
+EN: Occurrences
 
 - **Richt 19:8** καὶ ὤρθρισεν τὸ πρωὶ τῇ ἡμέρᾳ τῇ πέμπτῃ τοῦ πορευθῆναι καὶ εἶπεν ὁ πατὴρ τῆς νεάνιδος στήρισον δὴ τὴν καρδίαν σου καὶ **στράτευσον** ἕως κλῖναι τὴν ἡμέραν καὶ ἔφαγον οἱ δύο
   And he rose early in the morning on the fifth day to depart; and the father of the damsel said, Strengthen now thine heart, and <u>quit thyself as a soldier</u> till the day decline; and the two ate.
@@ -86,6 +80,10 @@ Possible translations: serve as a soldier · go on campaign · march
   Thus being well comforted by the words of Judas, which were very good, and able to stir them up to valour, and to encourage the hearts of the young men, they determined not to <u>pitch camp</u>, but courageously to set upon them, and manfully to try the matter by conflict, because the city and the sanctuary and the temple were in danger.
   NB: Brentons Griekse tekst leest hier στρατοπεδεύεσθαι (zich legeren).
   Note: Brenton's Greek text reads στρατοπεδεύεσθαι (zich legeren) here.
+- **4 Makk 9:24** ἱερὰν καὶ εὐγενῆ στρατείαν **στρατεύσασθε** περὶ τῆς εὐσεβείας δι᾿ ἧς ἵλεως ἡ δικαία καὶ πάτριος ἡμῶν πρόνοια τῷ ἔθνει γενηθεῖσα τιμωρήσειεν τὸν ἀλάστορα τύραννον
+  —
+  NB: Niet in Brentons Engelse vertaling.
+  Note: Not in Brenton's English translation.
 - **4 Makk 18:5** καὶ ὁ τύραννος Ἀντίοχος καὶ ἐπὶ γῆς τετιμώρηται καὶ ἀποθανὼν κολάζεται ὡς γὰρ οὐδὲν οὐδαμῶς ἴσχυσεν ἀναγκάσαι τοὺς Ιεροσολυμίτας ἀλλοφυλῆσαι καὶ τῶν πατρίων ἐθῶν ἐκδιαιτηθῆναι τότε ἀπάρας ἀπὸ τῶν Ιεροσολύμων **ἐστράτευσεν** ἐπὶ Πέρσας
   —
   NB: Niet in Brentons Engelse vertaling.
@@ -102,30 +100,12 @@ Possible translations: serve as a soldier · go on campaign · march
   And the <u>soldiers</u> likewise demanded of him, saying, And what shall we do? And he said unto them, Do violence to no man, neither accuse any falsely; and be content with your wages. *(KJV)*
 - **1 Kor 9:7** τίς **στρατεύεται** ἰδίοις ὀψωνίοις ποτέ; τίς φυτεύει ἀμπελῶνα καὶ τὸν καρπὸν αὐτοῦ οὐκ ἐσθίει; ἢ τίς ποιμαίνει ποίμνην καὶ ἐκ τοῦ γάλακτος τῆς ποίμνης οὐκ ἐσθίει;
   Who goeth a <u>warfare</u> any time at his own charges? who planteth a vineyard, and eateth not of the fruit thereof? or who feedeth a flock, and eateth not of the milk of the flock? *(KJV)*
-
-## B. Overdrachtelijk: de goede strijd van het geloof
-EN: Figurative: the good fight of faith
-
-Mogelijke vertalingen: strijden · de strijd voeren · als soldaat dienen
-Possible translations: fight · wage the fight · serve as a soldier
-
-- **4 Makk 9:24** ἱερὰν καὶ εὐγενῆ στρατείαν **στρατεύσασθε** περὶ τῆς εὐσεβείας δι᾿ ἧς ἵλεως ἡ δικαία καὶ πάτριος ἡμῶν πρόνοια τῷ ἔθνει γενηθεῖσα τιμωρήσειεν τὸν ἀλάστορα τύραννον
-  —
-  NB: Niet in Brentons Engelse vertaling.
-  Note: Not in Brenton's English translation.
 - **2 Kor 10:3** Ἐν σαρκὶ γὰρ περιπατοῦντες οὐ κατὰ σάρκα **στρατευόμεθα**,
   For though we walk in the flesh, we do not <u>war</u> after the flesh: *(KJV)*
 - **1 Tim 1:18** Ταύτην τὴν παραγγελίαν παρατίθεμαί σοι, τέκνον Τιμόθεε, κατὰ τὰς προαγούσας ἐπὶ σὲ προφητείας, ἵνα **στρατεύῃ** ἐν αὐταῖς τὴν καλὴν στρατείαν,
   This charge I commit unto thee, son Timothy, according to the prophecies which went before on thee, that thou by them mightest <u>war</u> a good warfare; *(KJV)*
 - **2 Tim 2:4** οὐδεὶς **στρατευόμενος** ἐμπλέκεται ταῖς τοῦ βίου πραγματείαις, ἵνα τῷ στρατολογήσαντι ἀρέσῃ.
   No man that <u>warreth</u> entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier. *(KJV)*
-
-## C. Begeerten en genoegens die ten strijde trekken tegen de mens
-EN: Desires and pleasures that campaign against a person
-
-Mogelijke vertalingen: oorlog voeren · ten strijde trekken · strijd voeren
-Possible translations: wage war · campaign · war
-
 - **Jak 4:1** Πόθεν πόλεμοι καὶ πόθεν μάχαι ἐν ὑμῖν; οὐκ ἐντεῦθεν, ἐκ τῶν ἡδονῶν ὑμῶν τῶν **στρατευομένων** ἐν τοῖς μέλεσιν ὑμῶν;
   From whence come wars and fightings among you? come they not hence, even of your lusts that <u>war</u> in your members? *(KJV)*
 - **1 Petr 2:11** Ἀγαπητοί, παρακαλῶ ὡς παροίκους καὶ παρεπιδήμους ἀπέχεσθαι τῶν σαρκικῶν ἐπιθυμιῶν, αἵτινες **στρατεύονται** κατὰ τῆς ψυχῆς·

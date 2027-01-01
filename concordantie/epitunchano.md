@@ -11,9 +11,6 @@ jakobos 4: 2
 ## Verwante woorden
 EN: Related words
 
-Grondwoord: τυγχάνω (treffen, raken); ἐπιτυγχάνω is letterlijk “het doel treffen”.
-EN: Base word: τυγχάνω (hit, meet with); ἐπιτυγχάνω is literally “to hit the mark”.
-
 - [τυγχάνω](tunchano.md) · werkwoord · verkrijgen; toevallig zijn · LXX 6 · deutero 18 · NT 12
   EN: [τυγχάνω](tunchano.md) · verb · obtain; happen to be · LXX 6 · deutero 18 · NT 12
 - [ἐντυγχάνω](entunchano.md) · werkwoord · zich tot iemand wenden, pleiten, aanklagen; lezen · deutero 12 · NT 5 · 1 Henoch 9
@@ -48,12 +45,11 @@ EN: Also related, but rare (no page of their own):
 Woord uit [Jakobus 4:1–2](jakobos-4-1-2.md).
 EN: Word from [James 4:1–2](jakobos-4-1-2.md).
 
-## A. Verkrijgen wat men zoekt of verwacht
-EN: To obtain what one seeks or expects
+## Vindplaatsen
+EN: Occurrences
 
-Mogelijke vertalingen: verkrijgen · bereiken · slagen
-Possible translations: obtain · attain · succeed
-
+- **Gen 39:2** καὶ ἦν κύριος μετὰ Ιωσηφ καὶ ἦν ἀνὴρ **ἐπιτυγχάνων** καὶ ἐγένετο ἐν τῷ οἴκῳ παρὰ τῷ κυρίῳ τῷ Αἰγυπτίῳ
+  And the Lord was with Joseph, and he was a <u>prosperous</u> man; and he was in the house with his lord the Egyptian.
 - **Gez 12:27** οὐκ **ἐπιτεύξεται** δόλιος θήρας κτῆμα δὲ τίμιον ἀνὴρ καθαρός
   A deceitful man shall <u>catch</u> no game; but a blameless man is a precious possession.
 - **Rom 11:7** Τί οὖν; ὃ ἐπιζητεῖ Ἰσραήλ, τοῦτο οὐκ **ἐπέτυχεν**, ἡ δὲ ἐκλογὴ **ἐπέτυχεν·** οἱ δὲ λοιποὶ ἐπωρώθησαν,
@@ -64,15 +60,6 @@ Possible translations: obtain · attain · succeed
   Who through faith subdued kingdoms, wrought righteousness, <u>obtained</u> promises, stopped the mouths of lions, *(KJV)*
 - **Jak 4:2** ἐπιθυμεῖτε, καὶ οὐκ ἔχετε· φονεύετε καὶ ζηλοῦτε, καὶ οὐ δύνασθε **ἐπιτυχεῖν·** μάχεσθε καὶ πολεμεῖτε. οὐκ ἔχετε διὰ τὸ μὴ αἰτεῖσθαι ὑμᾶς·
   Ye lust, and have not: ye kill, and desire to have, and cannot <u>obtain</u>: ye fight and war, yet ye have not, because ye ask not. *(KJV)*
-
-## B. Voorspoed hebben
-EN: To prosper
-
-Mogelijke vertalingen: voorspoedig zijn · slagen · geluk hebben
-Possible translations: prosper · succeed · be successful
-
-- **Gen 39:2** καὶ ἦν κύριος μετὰ Ιωσηφ καὶ ἦν ἀνὴρ **ἐπιτυγχάνων** καὶ ἐγένετο ἐν τῷ οἴκῳ παρὰ τῷ κυρίῳ τῷ Αἰγυπτίῳ
-  And the Lord was with Joseph, and he was a <u>prosperous</u> man; and he was in the house with his lord the Egyptian.
 
 ## Analyse uit lexicons
 EN: Analysis from lexicons
