@@ -146,6 +146,8 @@ tenzij in § 5 anders staat.
 | ὑψόω | opheffen | | Ps 3:4; 9:14 |
 | ἄμωμος | onbevlekt | niet *vlekkeloos* | Ps 14:2; 17:24, 31, 33; 18:8, 14; 118:1 |
 | ἀμίαντος | onbevlekt | (zelfde Nederlands woord als ἄμωμος) | Jak 1:27 |
+| ἁγνός | zuiver | niet *rein* (= καθαρός), niet *kuis* (Marco 1 jan. 2027) | Ps 11:7; 18:10; Jak 3:17 |
+| καθαρός | rein | niet *zuiver* (= ἁγνός) (Marco 1 jan. 2027) | Mt 5:8; Jak 1:27 |
 | ἄρχων | overste | niet *heerser* | Ps 2:2; 104:20–22; 118:23 |
 | ἀσεβής / ἀσεβέω | goddeloos, goddeloze(n) / goddeloos zijn | niet *oneerbiedig*, *ontzagloos* (Marco 27 dec.) | Ps 1:1, 4, 5, 6; 9:6, 23, 34; 10:5; 16:9, 13; 17:22; Gez 1:7 |
 | ἀσέβεια | goddeloosheid | niet *oneerbiedigheid* (Marco 27 dec.) | Ps 5:11 |

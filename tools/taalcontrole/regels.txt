@@ -225,3 +225,5 @@ mijd: \beeuwen (van de|der) eeuwen\b => tot in de eeuwigheid van de eeuwigheid
 mijd: \bhoeken van het land\b => einden van het land | πέρατα
 mijd: \bZoon van de mensen\b => Zoon van de mens | ὁ υἱὸς τοῦ ἀνθρώπου
 mijd: \b[Gg]eslacht(en)?\b => generatie | als het γενεά is
+# ἁγνός = zuiver, καθαρός = rein (Marco 1 jan. 2027)
+mijd: \b[Kk]uis(e|heid)?\b => zuiver | ἁγνός
