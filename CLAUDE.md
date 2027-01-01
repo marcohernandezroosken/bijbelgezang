@@ -231,7 +231,7 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
 - **Eigen zangopname** (Marco 26 dec.): `bronnen/opnamen/<psalm<N>>.mp3` + `.json` (gezongen letters en tijden per lettergreep) geeft op de
   standaardpagina twee knoppen naast elkaar, "Instrument" en "Zang" (Marco 26 dec.: aparte knoppen, niet bij Klank; `#singBtn`/`#zangBtn`),
   in plaats van "Zing mee" (`opname` in build.py, `opname_js` in psalmpoint.py, `OPN`/`ZANG` in SING_JS). Tekst licht op volgens de tijden, klikken en tempo (stap 4 = zoals gezongen) werken, toonhoogte
-  ligt vast. Verandert de tekst van de psalm, dan verdwijnt de zangknop met een melding in de bouw. Nu Psalm 1–4 (opnamen van 1 jan. 2027; kapelgalm op -23 dB, Marco: -17 dB was te veel). Een push naar `bronnen/opnamen/` alleen start de bouw niet: `bouw.yml` met de hand starten (workflow_dispatch).
+  ligt vast. Verandert de tekst van de psalm, dan verdwijnt de zangknop met een melding in de bouw. Nu Psalm 1–4 (opnamen van 1 jan. 2027; kapelgalm op -23 dB, Marco: -17 dB was te veel). Bij Psalm 3 en 4 staat zijn gesproken opschrift vóór de zang in dezelfde mp3 (`intro` in de json = seconden; `tijden` zijn verschoven): klinkt alleen bij starten vanaf het begin. Een push naar `bronnen/opnamen/` alleen start de bouw niet: `bouw.yml` met de hand starten (workflow_dispatch).
 - **Devmodus** (Marco 8 dec.; `DEV_HEAD`, achter `THEMA_HEAD`, dus op elke pagina): `?dev=aan` (of `?keuze=aan`) achter
   een willekeurige URL zet hem aan, onthouden in `bg_keuze_aan`, zodat hij blijft staan tijdens het browsen; `?dev=uit` of het
   knopje "dev ×" linksonder zet hem uit. In devmodus (`html.dev`): klankkeuze (`.sing .instr`) en moduskeuzeknop zichtbaar;
