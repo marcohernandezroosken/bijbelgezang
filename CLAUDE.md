@@ -273,7 +273,7 @@ alleen genoemd, met telling. `concordantie/jakobos-4-1-2.md` = overzichtspagina 
 en de tien woordfamilies; staat in de index bovenaan onder "Per bijbelgedeelte". Kopregel `jakobos 4: 1, 2` naast `psalm 17`. Links in de .md:
 `[woord](naam.md)` of `[tekst](../lezer/...html)`; lijstregels met een link beginnen met `- [`, niet met `- **` (dat leest lezer.py als vers).
 Ingesprongen `EN: ` onder een lijstregel = Engelse versie van die regel. Scripts in de projectmap `woordstudie/concordantie/jakobos4/`: spec4.py, maak_md4.py, verwant.py, maak_overzicht.py.
-**Tweetalig** (Marco 15 dec.: alle beschrijvingen ook in het Engels, voor een latere Engelse site): in de .md staat onder elke kop een regel `EN: ...`, naast `*Bron:` een `*Source:`, en bij een vers `NB:`/`Note:`; de kop heeft `soort` en `kind`. Standaardinleiding en regel onder de titel maakt concordantie.py uit de kop. Schakelaar NL | EN bovenaan (`bg_taal` in localStorage, `html[data-taal]`, klassen `.l-nl`/`.l-en`); boekafkortingen in het Engels via `BOEK_EN`.
+**Tweetalig** (Marco 15 dec.: alle beschrijvingen ook in het Engels, voor een latere Engelse site): in de .md staat onder elke kop een regel `EN: ...`, naast `*Bron:` een `*Source:`, en bij een vers `NB:`/`Note:`; de kop heeft `soort` en `kind`. De regel onder de titel en de bronregel onderaan maakt concordantie.py uit de kop (de uitleg bovenaan is weg, Marco 1 jan. 2027). Schakelaar NL | EN bovenaan (`bg_taal` in localStorage, `html[data-taal]`, klassen `.l-nl`/`.l-en`); boekafkortingen in het Engels via `BOEK_EN`.
 
 **Volledige concordantie** (Marco 27 dec. 2026: hele Bijbel, geen AI-classificatie of betekenisgroepen, gesorteerd op deel van de Bijbel, één pagina):
 `concordantie_vol.py` (aangeroepen door concordantie.py) + `tools/concordantie.js` -> bovenaan `docs/concordantie/index.html`, gegevens in
@@ -413,7 +413,7 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   van Psalmboek en Bijbel, NL en EN: Psalm van de week, Ochtend, Avond, elk dagdeel met een knop naar zijn leespagina; opeenvolgende
   hoofdstukken op één rij; knoppen ‹ Gisteren / Morgen ›. Uit te zetten met `JAARPLAN_AAN` in lezer.py.
 - **Overzichten en testversie van het rooster** (Marco 29 en 30 dec.): `ROOSTERS` in tools/jaarplan.py (boeken per dagdeel; `NT_GEWISSELD` = brieven 's ochtends) + `TESTVERSIES` in
-  lezer.py (titel, uitleg), meegebouwd naar docs/lezer/<map>/ en docs/en/bible/<map>/ (index.html = kaartje, boekenleggers met data, hele jaar), alleen onderling gelinkt; zonder `-gr`.
+  lezer.py (alleen titels; uitleg weg, Marco 1 jan. 2027), meegebouwd naar docs/lezer/<map>/ en docs/en/bible/<map>/ (index.html = kaartje, boekenleggers met data, hele jaar), alleen onderling gelinkt; zonder `-gr`.
   - `rooster-geschiedenis-profeten`: gelijk aan het gewone rooster (`LIVE`).
   - `rooster-chronologisch`: testversie; ochtend Enoch t/m 4 Koninkrijken; avond Aanvullingen, profeten, 1–2 Esdras, Aggeüs, Zacharias, Esther, Judith, Malachias t/m 2 Makkabeeën.
   Het rooster van vóór 30 dec. (ochtend Enoch, Wet, Profeten; avond Job, geschiedenis, wijsheid) staat in de git-geschiedenis (commit 594c3dee).

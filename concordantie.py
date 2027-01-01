@@ -33,8 +33,8 @@ Opbouw van zo'n bestand:
 Tweetalig (Marco 15 dec. 2026): alles wat beschrijving is staat in het Nederlands en het Engels; een
 schakelaar NL | EN bovenaan (`bg_taal` in localStorage) toont één van beide. Een regel `EN: ...` direct onder
 een kop of alinea is de Engelse versie daarvan;
-`*Bron:`/`*Source:` en bij een vers `NB:`/`Note:` zijn de twee talen naast elkaar. De standaardinleiding
-(werkwijze, doorzochte teksten) en de regel onder de titel komen uit de kop (`soort`, `kind`, `voorkomens`,
+`*Bron:`/`*Source:` en bij een vers `NB:`/`Note:` zijn de twee talen naast elkaar. De bronregel
+onderaan (`bronregel`) en de regel onder de titel komen uit de kop (`soort`, `kind`, `voorkomens`,
 `psalm 17`, `jakobos 4`), niet uit de tekst. Griekse tekst en de Engelse bijbeltekst (Brenton/KJV) staan in beide talen.
 
 De verzen staan op volgorde van de Bijbelboeken, zonder betekenisgroepen, vertaalsuggesties of eigen toelichting
@@ -42,7 +42,7 @@ De verzen staan op volgorde van de Bijbelboeken, zonder betekenisgroepen, vertaa
 `Possible translations: ...` worden nog gelezen.
 
 Overzichtspagina bij een bijbelgedeelte (bv. jakobos-4-1-2.md): in de kop `titel:` en `titel en:` in plaats van
-`lemma`. Zo'n pagina krijgt geen standaardinleiding en staat in de index boven de woorden.
+`lemma`. Zo'n pagina krijgt geen bronregel en staat in de index boven de woorden.
 
 Vertaalgids: vertaalgids.md (uitgangspunten) + de tabellen uit VERTAALMANIFEST.md, zie concordantie_gids.py.
 
@@ -304,25 +304,16 @@ def meta_html(meta):
     return f'<p class="meta">{"".join(parts)}</p>' if parts else ''
 
 
-def inleiding(meta, text):
-    L = html.escape(meta.get('lemma', ''))
+def bronregel(meta):
+    """Bronnen en licentie, onderaan de pagina (Marco 1 jan. 2027: geen uitleg meer boven een woordstudie)."""
     henoch = 'Henoch' in meta.get('voorkomens', '')
-    brenton = 'Brenton' in meta.get('voorkomens', '')
-    nl = (f'<p class="l-nl" lang="nl">Per vers: de Griekse tekst ({L} vet), daaronder de Engelse tekst van Brenton '
-          f'(1851, Septuaginta) of de King James Version (KJV, Nieuwe Testament), met het woord dat {L} weergeeft '
-          'onderstreept.</p>\n<p class="l-nl" lang="nl">Doorzocht: Septuaginta (Rahlfs 1935, met alle deuterocanonieke '
-          'boeken, 3 en 4 Makkabeeën, Psalm 151, de Odes en de Psalmen van Salomon), Nieuwe Testament (Nestle 1904), '
-          'de Griekse tekst van Brenton en het Griekse 1 Enoch (hoofdstuk 1–32 en 89: Swete; 97–107: Chester Beatty–Michigan).'
-          + ('' if henoch else f' In 1 Enoch komt {L} niet voor.')
-          + (' Verzen die alleen in de Griekse tekst van Brenton staan, zijn gemarkeerd.' if brenton else '') + '</p>')
-    en = (f'<p class="l-en" lang="en">For each verse: the Greek text ({L} in bold), below it the English text of Brenton '
-          f'(1851, Septuagint) or the King James Version (KJV, New Testament), with the word that renders {L} '
-          'underlined.</p>\n<p class="l-en" lang="en">Searched: the Septuagint (Rahlfs 1935, with all deuterocanonical '
-          'books, 3 and 4 Maccabees, Psalm 151, the Odes and the Psalms of Solomon), the New Testament (Nestle 1904), '
-          'Brenton\'s Greek text and the Greek 1 Enoch (chapters 1–32 and 89: Swete; 97–107: Chester Beatty–Michigan).'
-          + ('' if henoch else f' {L} does not occur in 1 Enoch.')
-          + (' Verses found only in Brenton\'s Greek text are marked.' if brenton else '') + '</p>')
-    return nl + '\n' + en
+    nl = ('Grieks: Septuaginta (Rahlfs 1935; Brenton 1851), Nieuwe Testament (Nestle 1904)'
+          + (', 1 Enoch (Swete; 97–107: Online Critical Pseudepigrapha, CC BY 4.0)' if henoch else '')
+          + '. Engels: Brenton (1851) en King James Version (KJV).')
+    en = ('Greek: Septuagint (Rahlfs 1935; Brenton 1851), New Testament (Nestle 1904)'
+          + (', 1 Enoch (Swete; 97–107: Online Critical Pseudepigrapha, CC BY 4.0)' if henoch else '')
+          + '. English: Brenton (1851) and King James Version (KJV).')
+    return f'<p class="bron">{tw(nl, en)}</p>'
 
 
 def nav(*links):
@@ -355,7 +346,7 @@ def build(src_dir, out_dir):
             gedeelten.append((slug, meta))
             continue
         title = meta.get('lemma', title or slug)
-        body = body.replace('<!--META-->', meta_html(meta) + '\n' + gids.bij_studie(title) + inleiding(meta, text), 1)
+        body = body.replace('<!--META-->', meta_html(meta) + '\n' + gids.bij_studie(title), 1) + '\n' + bronregel(meta)
         open(os.path.join(out_dir, slug + '.html'), 'w', encoding='utf-8').write(
             page(f'{title} — Concordantie', top + '\n' + body, gids.CSS))
         entries.append((title, slug, meta))
