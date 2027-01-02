@@ -155,9 +155,20 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
  // eigen zangopname (Marco 26 dec.): eigen knop "Zang" naast "Instrument" (#zangBtn, alleen op een pagina
  // met een opname); de andere knop indrukken wisselt op dezelfde plek in de tekst. ZANG = de laatst gebruikte knop
  var ZANG=false, aud=null, zbtn=D.getElementById("zangBtn");
- if(OPN){ aud=new Audio(); aud.preload="none"; aud.src=OPN.src; aud.preservesPitch=true;
-  aud.addEventListener("pause",function(){ if(ZANG && playing && aud.paused && !aud.ended) pause(); });   // koptelefoon, telefoontje
-  aud.addEventListener("error",function(){ if(ZANG && playing) pause(); }); }
+ // Eén audio-element voor alle gezangen (window.__bgAud): Safari laat na een aantik alleen dat ene element vanzelf verder spelen
+ function geluid(){ if(!window.__bgAud){ window.__bgAud=new Audio(); window.__bgAud.preload="none"; window.__bgAud.preservesPitch=true; } return window.__bgAud; }
+ if(OPN) aud=geluid();
+ function voorbij(){ return !!OPN.eind && aud.__van===OPN && aud.currentTime>=OPN.eind; }    // eind: op de leespagina's zonder doxologie
+ function pakAud(){ if(aud.__van===OPN) return; aud.__van=OPN; aud.src=OPN.src;             // het element speelt nu dit gezang
+  aud.onpause=function(){ if(ZANG && playing && aud.paused && !aud.ended) pause(); };        // koptelefoon, telefoontje
+  aud.onerror=function(){ if(ZANG && playing) pause(); };
+  aud.ontimeupdate=function(){ if(ZANG && voorbij()) finish(); };
+  aud.onended=function(){ if(ZANG) finish(); }; }                                            // ook als het scherm uit is (dan geen stepUI)
+ function ontgrendel(){ if(!autoChk || !autoChk.checked || window.__bgOpen) return; window.__bgOpen=true;   // bij een aantik: zang en
+  var a=geluid(); if(!a.__van) a.load();                                                     // instrument mogen straks bij Autoplay allebei klinken
+  if(!window.__bgAC) window.__bgAC=new (window.AudioContext||window.webkitAudioContext)(); window.__bgAC.resume(); }
+ var AUTO=false;                                             // Autoplay begint met de zang als die er is (Marco 2 jan. 2027)
+ function autoStart(){ ZANG=!!OPN; AUTO=true; playFrom(0); AUTO=false; }
  function zangTempo(){ if(aud) aud.playbackRate=aud.defaultPlaybackRate=0.47*Math.pow(1.08,2)/slotLen(); }   // stap 4 = zoals gezongen
  function tone(t,f,dur,vel){ BG_INSTR.play(ac,INS,t,f,dur,vel,voices); }
  function killVoices(){ voices.forEach(function(o){try{o.stop();}catch(e){}}); voices=[]; }
@@ -188,10 +199,10 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
   for(k=0;k<seq.length;k++){ if(e>=cum[k] && e<cum[k]+durs[k]){ idx=k; break; } }
   if(idx>=0){ curIdx=idx; litNow(seq[idx][0]); }
   if(playing) topUp();
-  if(playing && (ZANG ? !aud.ended : e<total+0.3)){ raf=requestAnimationFrame(stepUI); }
+  if(playing && (ZANG ? !aud.ended && !voorbij() : e<total+0.3)){ raf=requestAnimationFrame(stepUI); }
   else finish(); }
  function finish(){ if(!playing) return;                      // reached the end
-  playing=false; curIdx=0; killVoices();
+  playing=false; curIdx=0; killVoices(); if(ZANG) aud.pause();
   if(raf)cancelAnimationFrame(raf); raf=null; clearLit(); lastEl=-1;
   if(LOOP){ playFrom(0); return; }                           // herhalen gaat voor Autoplay
   label(); songEnd(); }
@@ -200,7 +211,6 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
  try{ LOOP=localStorage.getItem("bg_loop")==="1"; }catch(e){}
  if(lbtn){ lbtn.setAttribute("aria-pressed",LOOP);
   lbtn.addEventListener("click",function(){ LOOP=!LOOP; lbtn.setAttribute("aria-pressed",LOOP); save("bg_loop",LOOP?"1":"0"); }); }
- if(aud) aud.addEventListener("ended",function(){ if(ZANG) finish(); });   // ook als het scherm uit is (dan geen stepUI)
  function playFrom(i){ H.start(); var bar=D.querySelector(".sing"); if(bar) bar.classList.add("on");
   if(ZANG){ zangFrom(i); return; } if(aud) aud.pause(); if(!ac) ac=window.__bgAC||(window.__bgAC=new (window.AudioContext||window.webkitAudioContext)()); ac.resume();
   killVoices(); if(raf)cancelAnimationFrame(raf); recompute();
@@ -210,16 +220,17 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
   feed=setInterval(function(){ if(playing){ topUp(); if(!ZANG && ac.currentTime-startT>=total+0.3) finish(); } else { clearInterval(feed); feed=null; } },1000);
   playing=true; label(); raf=requestAnimationFrame(stepUI); }
  function zangFrom(i){ killVoices(); if(raf)cancelAnimationFrame(raf); if(feed){ clearInterval(feed); feed=null; }
-  recompute(); if(i<0||i>=seq.length) i=0; curIdx=i; zangTempo();
-  var t=i ? cum[i] : 0;
+  recompute(); if(i<0||i>=seq.length) i=0; curIdx=i; pakAud(); zangTempo();
+  var t=i ? cum[i] : 0, auto=AUTO;
   if(aud.readyState>=1) aud.currentTime=t;                   // op iOS kan springen pas als de opname geladen is
-  else aud.addEventListener("loadedmetadata",function(){ aud.currentTime=t; },{once:true});
+  else aud.addEventListener("loadedmetadata",function(){ if(aud.__van===OPN) aud.currentTime=t; },{once:true});
   playing=true; label(); raf=requestAnimationFrame(stepUI);
-  var pr=aud.play(); if(pr) pr.catch(function(){ if(ZANG && playing && aud.paused) pause(); }); }
+  var pr=aud.play(); if(pr) pr.catch(function(e){ if(!(ZANG && playing && aud.paused && aud.__van===OPN)) return;
+   if(auto && e && e.name==="NotAllowedError"){ ZANG=false; playFrom(0); } else pause(); }); }   // de browser weigert de zang: dan het instrument
  function pause(){ killVoices(); if(aud) aud.pause(); if(raf)cancelAnimationFrame(raf); raf=null; playing=false;
   if(feed){ clearInterval(feed); feed=null; } label(); }
- btn.addEventListener("click", function(){ if(playing && !ZANG) pause(); else { ZANG=false; playFrom(curIdx); } });
- if(zbtn) zbtn.addEventListener("click", function(){ if(playing && ZANG) pause(); else { ZANG=true; playFrom(curIdx); } });
+ btn.addEventListener("click", function(){ ontgrendel(); if(playing && !ZANG) pause(); else { ZANG=false; playFrom(curIdx); } });
+ if(zbtn) zbtn.addEventListener("click", function(){ ontgrendel(); if(playing && ZANG) pause(); else { ZANG=true; playFrom(curIdx); } });
  var reTimer=null;                                           // live tempo change, coalesced
  if(tempo) tempo.addEventListener("input", function(){ showTempo(); save("bg_tempo",tempo.value);
    if(ZANG){ zangTempo(); return; }
@@ -229,7 +240,7 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
  if(isel) isel.addEventListener("change", function(){   // live van klank wisselen
    INS=isel.value; save("bg_instr",INS);
    if(playing && !ZANG) playFrom(curIdx); });
- if(autoChk) autoChk.addEventListener("change", function(){ save("bg_autoplay", autoChk.checked ? "1" : "0"); });
+ if(autoChk) autoChk.addEventListener("change", function(){ save("bg_autoplay", autoChk.checked ? "1" : "0"); ontgrendel(); });
  // --- autoplay: na het einde verder met het volgende gezang, op dezelfde pagina geladen
  // (zodat de browser het geluid niet blokkeert, zoals bij een nieuwe pagina wel gebeurt) ---
  function songEnd(){ if(autoChk && autoChk.checked) setTimeout(H.volgende,1800); return; if(!autoChk || !autoChk.checked) return;
@@ -266,7 +277,7 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
  els.forEach(function(node, ix){ node.addEventListener("click", function(){   // click a word to jump
    var k=elToSeq[ix]; if(k===undefined) return; curIdx=k;
    if(playing){ playFrom(k); } else { litNow(ix); label(); } }); });
- if(window.__bgAutoGo){ window.__bgAutoGo=false; setTimeout(function(){ playFrom(0); },400); }
+ if(window.__bgAutoGo){ window.__bgAutoGo=false; setTimeout(autoStart,400); }
  function voorkeuren(){ try{ var v;                           // een ander gezang op de pagina heeft een instelling veranderd
    if((v=localStorage.getItem("bg_tempo"))!==null && tempo){ tempo.value=v; showTempo(); }
    if((v=localStorage.getItem("bg_pitch"))!==null && sel && sel.options[+v+4]) sel.selectedIndex=+v+4;
@@ -275,7 +286,7 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
    LOOP=localStorage.getItem("bg_loop")==="1"; if(lbtn) lbtn.setAttribute("aria-pressed",LOOP);
    setView(localStorage.getItem("bg_noten2")==="0"?"tekst":"noten"); }catch(e){} }
  voorkeuren();
- return { stop:function(){ if(playing) pause(); }, speel:function(){ playFrom(0); }, voorkeuren:voorkeuren, bezig:function(){ return playing; } };
+ return { stop:function(){ if(playing) pause(); }, speel:autoStart, voorkeuren:voorkeuren, bezig:function(){ return playing; } };
 };
 // de gezangen op de leespagina: <section data-zang='["<meezing-pagina>", van, tot, doxologie]'> -> tekst met noten en speler
 // (doxologie 0 = zonder)
@@ -337,9 +348,12 @@ window.BG_SPEEL=function(D,seq,baseM,OPN,H){
      los.forEach(function(x){ k.appendChild(x); }); }
     los=[]; k.appendChild(e); });
    if(clef && !k.querySelector('.clef')){ var h=k.querySelector('.half'); h.classList.add('hasclef'); h.insertBefore(clef,h.querySelector('.ln')); }
-   if(a[1] || dox){ var idx={}, houd=false; opn=null;                 // alleen de noten van deze verzen, opnieuw genummerd
+   if(a[1] || dox){ var idx={}, houd=false, blijft=[];                 // alleen de noten van deze verzen, opnieuw genummerd
     k.querySelectorAll('.syl').forEach(function(e,i){ idx[e.dataset.i]=i; e.dataset.i=i; });
-    seq=seq.filter(function(s){ if(s[0]>=0){ houd=s[0] in idx; if(houd) s[0]=idx[s[0]]; } return houd; }); }
+    seq=seq.filter(function(s){ if(s[0]>=0){ houd=s[0] in idx; if(houd) s[0]=idx[s[0]]; } blijft.push(houd); return houd; });
+    var n=seq.length;                                         // de zangopname: tot aan de weggelaten doxologie
+    if(opn && blijft.indexOf(false)===n && opn.t[n]){ opn.eind=opn.d=opn.t[n]-0.05; opn.t=opn.t.slice(0,n); } else opn=null;
+    var zb=k.querySelector('[data-z="zangBtn"]'); if(zb && !opn) zb.remove(); }
    if(opn) opn.src=new URL(opn.src,r[2]).href;
    sec.appendChild(document.importNode(k,true)); k=sec.lastChild; ik.k=k;
    var D={ getElementById:function(i){ return k.querySelector('[data-z="'+i+'"]'); }, body:k,
