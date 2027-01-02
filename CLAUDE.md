@@ -385,6 +385,9 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   (EN `-whole-simple`), met `-gr` het Grieks eronder: kale tekst in de pagina zelf (`hele_boeken` en `kaal_maker` in lezer.py). Op de Nederlandse site staat
   wat nog niet vertaald is er in het Engels, ook losse verzen in een deels vertaald hoofdstuk (`vul` in lezer.py en lezer.js), zodat er niets wegvalt.
   Boeken met één hoofdstuk hebben alleen de eenvoudige weergave.
+- **Eenvoudige weergave per psalm** (Marco 2 jan. 2027): link naast "Lees in de Bijbel" op elke psalmpagina -> `psalm<N>-eenvoudig.html` (EN `-simple`)
+  naast de meezing-pagina: alleen de tekst (opschrift, Diapsalma en doxologie blijven), zonder noten, pointering, notenbalk en versnummers.
+  `psalmen_eenvoudig` in build.py, tekst via `tools/zangtekst.py`, opmaak `KAAL_CSS`. Niet bij de odes.
 
 ## Jaarplan: Bijbel in een jaar (Marco 16 dec. 2026; ochtend en avond in BCP-tempo sinds 29 dec. 2026)
 - `tools/jaarplan.py` = het plan (besluit Marco 29 dec., tempo van het BCP 1662; vervangt de indeling Psalm van de week, Zingen, Lezen van

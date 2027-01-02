@@ -2462,6 +2462,7 @@ THEMA_KNOP_EN = (THEMA_KNOP.replace('aria-label="Weergave"', 'aria-label="Displa
 SING_CSS = """
 .psalmtitle.intext{text-align:left;font-size:.85em;margin:1.4em 0 .9em}
 .readlink{text-align:center;margin:1.6em 0 .4em}
+.readlink a+a{margin-left:1.4em}
 .readlink a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .site-foot{margin:3em 0 1em;text-align:center;color:#9a9284;font-size:.8em;line-height:1.5}
 .site-foot p{margin:.3em 0}
@@ -3026,7 +3027,9 @@ def render_sing_html(meta, verses, out, size, step_pt, mode, verse_gap_em, nav=N
                 '</div></details></div>')
     if nav and nav.get("read"):                          # in de tekst, zoals "Zing mee" in de Voorleesbijbel
         lab = nav["read"][2] if len(nav["read"]) > 2 else "Lees in de Bijbel"
-        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">{esc(lab)}</a></p>')
+        eenv = nav.get("eenv")                           # (adres, label): de eenvoudige weergave (Marco 2 jan. 2027, alleen psalmen)
+        body.append(f'<p class="readlink"><a href="{esc(nav["read"][0])}">{esc(lab)}</a>'
+                    + (f'<a href="{esc(eenv[0])}">{esc(eenv[1])}</a>' if eenv else "") + '</p>')
     if meta["psalmtitle"]:                               # het bijbelse opschrift in de tekst, rood en klein
         body.append(f'<p class="psalmtitle intext">{esc(meta["psalmtitle"])}</p>')
     for rb in meta.get("lead_rubrics", []):
