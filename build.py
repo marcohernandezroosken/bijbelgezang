@@ -273,8 +273,6 @@ def build():
                "next": ("../" + nxt[1], nxt[2]) if nxt else None,
                "home": ("../index.html", "Septuaginta Bijbel"),
                "read": read.get(rel), "osmd": "../osmd.min.js"}
-        if isinstance(key, int):
-            nav["eenv"] = eenvoudig_link(f"psalm{key}", "nl")
         en_stem = f"psalm{key}" if isinstance(key, int) else key
         en_ps = os.path.exists(os.path.join(BRENTON_SRC, en_stem + ".txt"))
         nav["taalknop"] = pp.taal_knop("#", f"../en/psalms/{en_stem}.html" if en_ps else "../en/index.html", "nl")
@@ -320,7 +318,6 @@ def build():
         print("gezet:", rel)
 
     brenton_nums, brenton_oden = brenton(a, available)
-    psalmen_eenvoudig(available, brenton_nums)
 
     if pdf_items:
         pdf_items.sort(key=lambda t: t[0])
@@ -419,8 +416,6 @@ def brenton(a, available):
                 nav.update({
                        "osmd": osmd, "ui": ui, "bron": BRON_BRENTON[ui] if isinstance(key, int) or key in ot_cant else BRON_KJV[ui],
                        "keuze": None, "pt": None})
-                if isinstance(key, int):
-                    nav["eenv"] = eenvoudig_link(stem, ui)
                 if ui == "nl":
                     nav["home"] = ("../index.html", "Septuaginta Bijbel")
                     nav["read"] = (f"../lezer/{lees}", "", "Lees in de Bijbel")
@@ -435,42 +430,6 @@ def brenton(a, available):
         pp.zet_tekst_taal("nl")
     print(f"gezet: brenton/ en en/psalms/ ({len(nums)} psalmen, {len(oden)} odes)")
     return nums, oden
-
-
-def eenvoudig_link(stem, ui):
-    """(adres, label) van de eenvoudige weergave van een psalm, naast de meezing-pagina: psalm3-eenvoudig.html (EN psalm3-simple.html)."""
-    import lezer
-    T = lezer.PLAN_T[ui]
-    return f"{stem}-{T['e_bestand']}.html", T["eenvoudig"]
-
-
-def psalmen_eenvoudig(available, brenton_nums):
-    """De eenvoudige weergave van elke psalm (Marco 2 jan. 2027): alleen de tekst, zonder noten, pointering, notenbalk en versnummers,
-    in de vorm van de andere eenvoudige weergaven (KAAL_CSS in lezer.py). De tekst komt uit de gebouwde meezing-pagina (tools/zangtekst.py).
-    Nederlandse site: docs/psalmen/, en docs/brenton/ voor wat alleen in het Engels bestaat; Engelse site: docs/en/psalms/."""
-    import lezer
-    import zangtekst
-    nl = {n: available.get(n) or f"brenton/psalm{n}.html" for n in {*brenton_nums, *(k for k in available if isinstance(k, int))}}
-    en = {n: f"en/psalms/psalm{n}.html" for n in brenton_nums}
-    for ui, paginas in (("nl", nl), ("en", en)):
-        T, nums = lezer.PLAN_T[ui], sorted(paginas)
-        eenv = {n: os.path.join(os.path.dirname(p), eenvoudig_link(f"psalm{n}", ui)[0]) for n, p in paginas.items()}
-        for i, n in enumerate(nums):
-            map_ = os.path.dirname(paginas[n])
-            link = lambda doel, tekst: f'<a href="{os.path.relpath(doel, map_)}">{tekst}</a>'
-            engels = ui == "en" or n not in available
-            kop = f"Psalm {n}" + (f' <small>({T["engels"]})</small>' if engels and ui == "nl" else "")
-            tekst = zangtekst.als_kaal(zangtekst.lees(os.path.join(OUT, paginas[n])), "en" if engels else "nl")
-            doc = (f'<!DOCTYPE html>\n<html lang="{ui}">\n<head>\n<meta charset="utf-8">\n'
-                   '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
-                   f'<title>Psalm {n}</title>\n<style>{lezer.KAAL_CSS}</style>\n</head>\n<body>\n<nav>'
-                   + link(paginas[n], T["gewoon"])
-                   + (link(eenv[nums[i - 1]], f"‹ Psalm {nums[i - 1]}") if i else "")
-                   + (link(eenv[nums[i + 1]], f"Psalm {nums[i + 1]} ›") if i + 1 < len(nums) else "")
-                   + f'</nav>\n<main>\n<h1>{kop}</h1>\n{tekst}\n</main>\n</body>\n</html>\n')
-            with open(os.path.join(OUT, eenv[n]), "w", encoding="utf-8") as f:
-                f.write(doc)
-    print(f"gezet: eenvoudige weergave van de psalmen ({len(nl)} Nederlandse site, {len(en)} Engelse site)")
 
 
 def bron_kort(heading):
