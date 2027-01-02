@@ -240,6 +240,10 @@ Palmers sierlijker B&M-intonatie bij toon VII = (C-B)(C-D) D; bij toon III nog o
   (`.pnav a.next`) met fetch op dezelfde pagina geladen (body + style vervangen, scripts opnieuw
   uitgevoerd, `pushState`) en gestart; een echte paginawissel zou het geluid laten blokkeren
   (autoplay-beleid). AudioContext wordt gedeeld via `window.__bgAC`. Terug-knop = herladen.
+  Het volgende gezang begint met de **zang** als er een opname is, ook als het vorige met het instrument klonk; anders het instrument
+  (Marco 2 jan. 2027; `autoStart`, ook op de leespagina's). Eén gedeeld audio-element (`window.__bgAud`, `pakAud`), bij een aantik ontgrendeld
+  (`ontgrendel`) voor Safari; weigert de browser de zang toch, dan het instrument.
+  Op de leespagina's stopt de opname vóór de weggelaten doxologie (`OPN.eind`, tools/zingmee.py).
 - **Herhaalknop** (`#loopBtn`, `bg_loop`, standaard uit; Marco 26 dec.): rond knopje naast de afspeelknop(pen), op elk gezang (NL en EN),
   herhaalt het hele gezang, ook bij de zangopname; gaat voor Autoplay (`finish` in SING_JS).
 - **Vorige/volgende**: boven en onder elke pagina knoppen met alleen een pijl (‹ / ›, Marco 8 dec.: rustiger;

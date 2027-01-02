@@ -100,7 +100,7 @@ def _speler():
    LOOP=localStorage.getItem("bg_loop")==="1"; if(lbtn) lbtn.setAttribute("aria-pressed",LOOP);
    setView(localStorage.getItem("bg_noten2")==="0"?"tekst":"noten"); }catch(e){} }
  voorkeuren();
- return { stop:function(){ if(playing) pause(); }, speel:function(){ playFrom(0); }, voorkeuren:voorkeuren, bezig:function(){ return playing; } };
+ return { stop:function(){ if(playing) pause(); }, speel:autoStart, voorkeuren:voorkeuren, bezig:function(){ return playing; } };
 };"""
 
 
@@ -165,9 +165,12 @@ KADER = r"""
      los.forEach(function(x){ k.appendChild(x); }); }
     los=[]; k.appendChild(e); });
    if(clef && !k.querySelector('.clef')){ var h=k.querySelector('.half'); h.classList.add('hasclef'); h.insertBefore(clef,h.querySelector('.ln')); }
-   if(a[1] || dox){ var idx={}, houd=false; opn=null;                 // alleen de noten van deze verzen, opnieuw genummerd
+   if(a[1] || dox){ var idx={}, houd=false, blijft=[];                 // alleen de noten van deze verzen, opnieuw genummerd
     k.querySelectorAll('.syl').forEach(function(e,i){ idx[e.dataset.i]=i; e.dataset.i=i; });
-    seq=seq.filter(function(s){ if(s[0]>=0){ houd=s[0] in idx; if(houd) s[0]=idx[s[0]]; } return houd; }); }
+    seq=seq.filter(function(s){ if(s[0]>=0){ houd=s[0] in idx; if(houd) s[0]=idx[s[0]]; } blijft.push(houd); return houd; });
+    var n=seq.length;                                         // de zangopname: tot aan de weggelaten doxologie
+    if(opn && blijft.indexOf(false)===n && opn.t[n]){ opn.eind=opn.d=opn.t[n]-0.05; opn.t=opn.t.slice(0,n); } else opn=null;
+    var zb=k.querySelector('[data-z="zangBtn"]'); if(zb && !opn) zb.remove(); }
    if(opn) opn.src=new URL(opn.src,r[2]).href;
    sec.appendChild(document.importNode(k,true)); k=sec.lastChild; ik.k=k;
    var D={ getElementById:function(i){ return k.querySelector('[data-z="'+i+'"]'); }, body:k,
