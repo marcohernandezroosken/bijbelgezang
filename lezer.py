@@ -917,12 +917,11 @@ def leesplan(out_dir, site, data, boeken, nl, root, test=None):
       op uit de hoofdstukpagina's en de gezangen, met toon, notenbalk, noten en "Zing mee", uit de meezing-pagina's (zing.js, tools/zingmee.py);
       zo blijft de site klein;
     - ...-eenvoudig.html (-simple.html) en ...-gr.html: kale tekst zonder versnummers, in alinea's, om voor te laten lezen met een
-      app zoals ElevenReader, alles in de pagina zelf; -gr met het Grieks onder elk vers van de lezingen (niet onder de gezangen, Marco 31 dec.);
+      app zoals ElevenReader, alles in de pagina zelf; alleen de lezingen, geen psalmen en odes (Marco 2 jan. 2027); -gr met het Grieks onder elk vers;
     - plan/dag-<n>.html (het adres van vóór 29 dec.) stuurt door naar de ochtend of, vanaf 15 uur, de avond.
     Nederlands: de eigen vertaling waar die er is, anders Engels; Engels: Brenton/KJV.
     test = de map van een testversie: dezelfde pagina's in die map, zonder -gr (omvang), met een eigen index.html."""
     import datetime
-    import zangtekst
     import zingmee
     T = PLAN_T[site]
     if test:
@@ -946,18 +945,8 @@ def leesplan(out_dir, site, data, boeken, nl, root, test=None):
         if not os.path.exists(path) or open(path, encoding='utf-8').read() != doc:
             open(path, 'w', encoding='utf-8').write(doc)
 
-    # de gezongen teksten voor de eenvoudige weergave, uit de meezing-pagina's
-    nodig = {k for dag in data['dagen'] for x in dag for k in (*x['z'], x['c'])}
-    zkaal = {}                           # (gezang, met doxologie) -> html
     zfile = lambda k: k.replace(':', '-')
     deel = lambda k: list(map(int, re.fullmatch(r'ps\d+:(\d+)-(\d+)', k).groups())) if ':' in k else []
-    for k in sorted(nodig):
-        naam_, pad, eng = data['zang'][k]['nl' if nlsite else 'en']
-        alles = zangtekst.lees(os.path.join(docs, pad), *(deel(k) or (None, None)))
-        zonder = alles[:-1] if zangtekst.is_doxologie(alles[-1]) else alles
-        kop_ = (f'<h3>{esc(re.sub(r" [(].*[)]$", "", naam_))}' + (f' <small>({T["engels"]})</small>' if eng else '') + '</h3>\n')
-        for dox in (False, True):
-            zkaal[k, dox] = kop_ + zangtekst.als_kaal(alles if dox else zonder, 'en' if eng or not nlsite else 'nl')
     # het meezingen in de gewone weergave: tools/zingmee.py
     if nlsite:
         schrijf('zing.css', zingmee.css(os.path.join(docs, 'psalmen', 'psalm3.html')), out_dir)
@@ -988,7 +977,7 @@ def leesplan(out_dir, site, data, boeken, nl, root, test=None):
         buur = lambda j: f'{T["delen"][reeks[j % len(reeks)][1]]}, {T["dag"]} {reeks[j % len(reeks)][0]}'
         psalm = [k.startswith('ps') for k in x['z']]
         zkop = T['psalmen'] if all(psalm) else T['psodes'] if any(psalm) else T['odes']
-        # de eenvoudige weergave (kaal), met en zonder Grieks
+        # de eenvoudige weergave (kaal), met en zonder Grieks: alleen de lezingen, geen psalmen en odes (Marco 2 jan. 2027)
         for grieks in (False,) if test else (False, True):
             g = '-gr' if grieks else ''
             lees_ = lambda lijst: '\n'.join(kaal_hoofdstuk(sl, c, grieks) for sl, c in lijst)
@@ -999,9 +988,7 @@ def leesplan(out_dir, site, data, boeken, nl, root, test=None):
                    f'<a href="{adres(i + 1, e + g)}">{buur(i + 1)} ›</a>'
                    + ('' if test else f'<a href="{adres(i, e + ("" if grieks else "-gr"))}">{T["zonder"] if grieks else T["grieks"]}</a>')
                    + f'</nav>\n<main>\n<h1>{titel}</h1>\n'
-                   f'<h2>{zkop}</h2>\n' + '\n'.join(zkaal[k, j == len(x['z']) - 1] for j, k in enumerate(x['z']))
-                   + f'\n<h2>{T["ot"]}</h2>\n{lees_(x["o"])}\n<h2>{T["nt"]}</h2>\n{lees_(x["n"])}\n'
-                   + f'<h2>{T["ode"]}</h2>\n{zkaal[x["c"], True]}\n</main>\n</body>\n</html>\n')
+                   f'<h2>{T["ot"]}</h2>\n{lees_(x["o"])}\n<h2>{T["nt"]}</h2>\n{lees_(x["n"])}\n</main>\n</body>\n</html>\n')
             schrijf(adres(i, e + g), doc)
         # de gewone weergave
         js = lambda v: esc(json.dumps(v, ensure_ascii=False))

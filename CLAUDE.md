@@ -406,8 +406,8 @@ Beginpagina `.sitenav`: Septuaginta Voorleesbijbel · Griekse lezer · Concordan
   **Doxologie** op de leespagina's (Marco 29 dec., 15:01) alleen na het laatste gezang van het psalmendeel en na de NT-ode (vierde waarde in `data-zang`); de
   losse psalm- en odepagina's houden hem. **Parallel** geldt alleen voor de gelezen tekst, niet voor de gezangen (Marco 31 dec.; vervangt 29 dec.):
   de taalbalk staat vlak boven de lezingen. Lettertype van de gezangen hier hoogstens 17px (Marco 29 dec.: kleiner op laptop), op de meezing-pagina's ongewijzigd.
-  Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers van de lezingen (niet van de gezangen, Marco 31 dec.):
-  kale tekst zonder versnummers (gezangen via `tools/zangtekst.py`), alles in de pagina zelf, voor een voorleesapp zoals ElevenReader. `dag-<n>.html` stuurt door (vanaf 15 uur
+  Knop "Eenvoudige weergave" -> `-eenvoudig.html` (EN `-simple`), met `-gr` het Grieks onder elk vers: alleen de lezingen, geen psalmen en odes (Marco 2 jan. 2027),
+  kale tekst zonder versnummers, alles in de pagina zelf, voor een voorleesapp zoals ElevenReader. `dag-<n>.html` stuurt door (vanaf 15 uur
   naar de avond). Zonder Nederlandse zangpagina (en bij de delen van psalm 118 na vers 24) staat er Engels, met label.
 - **Kaartje Vandaag** (`tools/vandaag.js` -> docs/lezer/vandaag.js, `<div id="vandaag">` + script met data-root/data-site) op de beginpagina's
   van Psalmboek en Bijbel, NL en EN: Psalm van de week, Ochtend, Avond, elk dagdeel met een knop naar zijn leespagina; opeenvolgende
